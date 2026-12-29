@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -195,7 +195,7 @@
         "counter": "Opponent sits up and reaches for upper body grips to prevent your guard recovery after extraction",
         "effectiveness": "Medium",
         "your_response": "Use your freed legs to create immediate frames on their hips and shoulders before they can close distance. Establish collar or sleeve grips quickly to control their posture. If they achieve chest contact, transition to closed guard temporarily for safety.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -443,7 +443,7 @@
       {
         "action": "Scramble to top position during guard recovery",
         "when_to_use": "When extraction is nearly complete and maintaining entanglement is no longer viable, use the transition moment to scramble forward into a passing or top position",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You achieve top position in open guard, converting the lost entanglement into a passing opportunity",
         "risk": "Scramble is contested and may result in neutral open guard position with no advantage for either player"
       }
@@ -454,7 +454,7 @@
         "how": "Tighten all hooks immediately when extraction begins, drive your inside leg deeper across their hip, and clamp your legs with maximum inward pressure. Threaten heel hook or ankle lock to force them to abandon extraction and address the submission."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "If entanglement is lost, immediately scramble forward as their leg clears. Use the momentum of their extraction to drive into their guard, establishing top position before they can set up defensive frames. Prioritize speed over technique in this scramble window."
       }
     ],

@@ -73,7 +73,7 @@ In modern leg-lock systems the Leg Knot is rarely a starting point; it is reache
 
 The entry rewards patience and timing over speed. Forcing the weave while the opponent is actively kicking or framing usually surrenders the leg back to outside ashi or gives the opponent the angle to spin out to single leg X. Threaded at the right moment, however, the Leg Knot is one of the most controlling intermediate positions in leg-lock grappling, and this entry is the doorway to it from a reachable, commonly-held starting control.
 
-**From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+**From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 **Success Rate**: 55%
 
 </section>

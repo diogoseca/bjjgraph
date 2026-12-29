@@ -136,7 +136,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -230,7 +230,7 @@
         "counter": "Turning toward the trapped arm and bridging into the attacker to disrupt prone base and recover guard",
         "effectiveness": "Medium",
         "your_response": "Keep your knees closed and your base wide, and stop pressing while they turn or bridge: their own movement loads the elbow. Follow with your hips, and press again slowly only once you both lie still.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -492,7 +492,7 @@
       {
         "action": "Turn toward the trapped arm and bridge explosively into the attacker to disrupt the prone base and create a scramble",
         "when_to_use": "When the belly-down position is established but your elbow is still bent; once the arm is straight, do not turn or bridge: tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You disrupt the attacker's prone base and create enough space to retract the arm or recover to closed guard as they lose the finishing angle",
         "risk": "The turn can expose your arm to additional extension pressure if not executed with proper timing and commitment"
       }
@@ -508,7 +508,7 @@
         "how": "Prevent arm isolation by maintaining tight elbows-to-knees turtle structure, or retract the arm during the step-over transition when the attacker's grip is momentarily compromised by weight redistribution"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "If caught in the belly-down position with your elbow still bent, turn toward the trapped arm and bridge explosively into the attacker to disrupt their prone base, creating enough space to retract the arm and recover to closed guard"
       }
     ],

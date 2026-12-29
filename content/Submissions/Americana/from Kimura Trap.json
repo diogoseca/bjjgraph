@@ -155,7 +155,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 11,
         "nogi": 11
@@ -243,7 +243,7 @@
         "counter": "Pulling trapped arm across their body to reguard and create distance for guard recovery",
         "effectiveness": "Medium",
         "your_response": "If they pull the arm across their centerline, they are moving it back into Kimura territory. Immediately redirect back to the Kimura finish. This cross-body arm position also exposes arm triangle and north-south choke opportunities. Follow their arm movement and attack the opening they create.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Gripping their own belt or pants with the trapped hand to create a fixed anchor point",
@@ -506,7 +506,7 @@
       {
         "action": "Pull your trapped arm across your own body toward the opposite hip to remove it from Americana range and close the guard",
         "when_to_use": "When you have enough arm mobility to move the trapped hand across your centerline, typically before the elbow is fully pinned",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers closed guard by pulling the attacker's body forward with the arm movement, creating the space to lock your legs around them",
         "risk": "If the bottom player keeps their leg entanglement and stays on their side, the cross-body pull may not generate enough movement and exposes your arm to further control"
       }
@@ -521,7 +521,7 @@
         "how": "Straighten your arm or bridge to disrupt the Americana setup, returning to the neutral Kimura Trap position where you still have defensive options against the standard Kimura attack"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Pull your trapped arm across your body to drag the attacker forward while simultaneously locking your legs around their waist, recovering closed guard where the Kimura grip is much less dangerous"
       }
     ],

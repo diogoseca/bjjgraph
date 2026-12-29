@@ -22,7 +22,7 @@
       "result": "success"
     },
     {
-      "to": "Standing Position/Top",
+      "to": "Standing Position/Bottom",
       "probability": {
         "gi": 30,
         "nogi": 30
@@ -186,7 +186,7 @@
         "counter": "Opponent sprawls backward and drives hips away while you are mid-jump",
         "effectiveness": "High",
         "your_response": "If opponent begins sprawling, immediately adjust by opening your guard and transitioning to butterfly hooks or De La Riva hooks as you descend. Alternatively, maintain upper body grips and use momentum to establish seated guard rather than forcing closed guard. The key is recognizing the sprawl during your jump and adapting leg positioning before landing.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       },
       {
         "counter": "Opponent catches you mid-jump and uses your momentum to drive you to the mat with heavy top pressure",
@@ -204,13 +204,13 @@
         "counter": "Opponent keeps distance and refuses engagement, making jumping guard timing impossible",
         "effectiveness": "Medium",
         "your_response": "Use feint movements and grip fighting to create reaction openings. Employ collar drags or snap downs to break their distance and force a reaction that shifts their weight forward. If opponent consistently avoids engagement, switch to traditional guard pull methods or takedown entries rather than forcing jumping guard from bad distance.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       },
       {
         "counter": "Opponent locks out arms to stiff-arm and prevent you from getting close enough to jump effectively",
         "effectiveness": "Low",
         "your_response": "Attack the extended arms with arm drags, collar drags, or snap downs to break their defensive posture. Extended arms are structurally weak against lateral forces. Once their arm structure is compromised and they retract, the jumping guard entry becomes accessible. Patient grip breaking and arm manipulation will create the timing window.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       }
     ],
     "common_errors": [
@@ -457,21 +457,21 @@
       {
         "action": "Sprawl and hip displacement - drive hips back and down while extending arms on their shoulders to deny hip contact",
         "when_to_use": "As soon as you recognize the jump initiation, ideally before their feet leave the ground or during their upward trajectory",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "Opponent falls short of closed guard, landing in open guard or on the mat without leg control, giving you immediate passing opportunity from standing",
         "risk": "If your sprawl is late and they have already wrapped legs, you may drive them backward and fall into their closed guard with broken posture"
       },
       {
         "action": "Stiff-arm frame - extend both arms with hands on their hips or chest to create distance barrier they cannot jump past",
         "when_to_use": "When you read the setup early and have time to establish a frame before they commit to the jump, particularly effective against opponents who telegraph",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "Opponent cannot close distance for the jump and either aborts the attempt or falls short, remaining at standing distance where you can re-engage on your terms",
         "risk": "Extended arms can be attacked with arm drags or collar drags if opponent adjusts; stiff-arms require strong base to maintain against explosive forward momentum"
       },
       {
         "action": "Lateral step and angle change - step laterally off the line of the jump while maintaining grip contact to redirect their trajectory",
         "when_to_use": "When the jump is already in progress and a direct sprawl is too late, stepping off the angle forces them to land off-center without proper guard alignment",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "Opponent lands asymmetrically and cannot establish closed guard, ending in a scramble position where your standing base gives you advantage for passing or re-engaging",
         "risk": "Requires precise timing and footwork; poor execution may result in you tripping or losing balance during their contact"
       },
@@ -485,7 +485,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Standing Position/Top",
+        "outcome": "Standing Position/Bottom",
         "how": "Deny the jump entirely through early recognition and sprawl defense. When you read the setup cues, immediately sprawl your hips back while posting on their shoulders. Their jump falls short and they land on the mat below you. Immediately pressure forward to establish a passing position before they can recover guard, or disengage to reset standing with initiative. This outcome is most achievable when you maintain active distance management and grip engagement throughout standing exchanges."
       },
       {

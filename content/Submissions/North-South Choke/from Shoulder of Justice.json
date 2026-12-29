@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -233,7 +233,7 @@
         "counter": "Pushing your head away with both hands to create space",
         "effectiveness": "Low",
         "your_response": "Their hands on your head means their arms are extended and vulnerable. Maintain your threading arm position, turn your head off their hands and come forward slowly, so that their arms bend; never drop your weight onto straight arms. Both arms on your head also means zero frame defense against the choke itself.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -504,7 +504,7 @@
       {
         "action": "Hip escape away during the attacker's weight shift toward your head",
         "when_to_use": "When the attacker commits weight toward your head for the north-south transition and their hip pressure on your hip line lightens",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough distance to recover guard position before the choke can be completed",
         "risk": "If timing is off, the hip escape can accelerate the attacker's transition to north-south rather than creating escape distance"
       },
@@ -523,7 +523,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Insert frames during the arm threading phase when the attacker transitions from Shoulder of Justice pressure, then shrimp aggressively to recover closed guard before the gable grip can be established"
       },
       {

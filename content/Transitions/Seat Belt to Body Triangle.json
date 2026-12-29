@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -180,7 +180,7 @@
         "counter": "Defender turns into you during the transition, converting back control into a scramble or guard recovery",
         "effectiveness": "High",
         "your_response": "If the defender successfully turns to face you, abandon the body triangle attempt and immediately secure mount or side control from the turning motion. The turn itself opens transition opportunities to dominant top positions. Prioritize maintaining some form of top control over completing the body triangle.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Defender straightens legs and bridges to prevent the figure-four from closing",
@@ -424,7 +424,7 @@
       {
         "action": "Turn into attacker during hook release",
         "when_to_use": "When the attacker releases a hook and you have sufficient angle and hip mobility to begin turning to face them before the body triangle locks",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Converts back control into a scramble situation, potentially recovering half guard or creating a positional reset where the attacker must re-establish back control",
         "risk": "Turning into a still-connected seat belt can result in mount rather than guard recovery if the timing is poor or the attacker follows your turn"
       },
@@ -442,7 +442,7 @@
         "how": "Exploit the single-hook vulnerability window by executing an immediate hip escape the moment you recognize one hook being withdrawn. The combination of your hip movement and the attacker's reduced leg control frequently forces them to abort the threading and re-insert the hook, returning to standard back control where your hook-clearing escape sequences remain viable."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If you cannot prevent the threading but can turn into the attacker before the lock closes, aggressively turn your shoulders toward them while inserting a knee between your bodies. This converts the back control situation into half guard recovery where you have guard frames and the attacker has lost the back angle. This requires committing to the turn early in the threading process rather than waiting for the lock to close."
       }
     ],

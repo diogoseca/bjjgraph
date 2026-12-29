@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -217,7 +217,7 @@
         "counter": "Opponent turns into you and recovers half guard during the step-over",
         "effectiveness": "Medium",
         "your_response": "Maintain wrist control and continue the rotation even from half guard. If the arm is isolated, the belly down finish can still be completed by sprawling your legs free. Alternatively, abandon and re-establish side control.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent straightens the arm and stiff-arms to prevent you from stepping over the head",
@@ -541,7 +541,7 @@
       {
         "action": "Turn into the attacker and insert knee during the step-over transition",
         "when_to_use": "When the attacker lifts their leg to step over your head, creating a momentary gap in their base and hip control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover closed guard or half guard, completely nullifying the armbar attempt and returning to a guard position",
         "risk": "Medium risk. If you turn too late after the step-over is complete, you may expose your back or accelerate the armbar rotation."
       },
@@ -560,7 +560,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn into the attacker during the step-over transition by bridging and inserting a knee shield, recovering full closed guard and nullifying the armbar attempt completely"
       },
       {

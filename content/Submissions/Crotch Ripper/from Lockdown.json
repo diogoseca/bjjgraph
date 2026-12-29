@@ -78,7 +78,7 @@
       "result": "success"
     },
     {
-      "to": "Lockdown/Top",
+      "to": "Lockdown/Bottom",
       "probability": {
         "gi": 30,
         "nogi": 30
@@ -86,7 +86,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Top",
+      "to": "Half Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -212,31 +212,31 @@
         "counter": "Opponent drives weight forward to flatten you and remove angle",
         "effectiveness": "High",
         "your_response": "Use your lockdown to off-balance them backward while strengthening your underhook. If they flatten you completely, transition to Electric Chair sweep or release and re-establish angle before attempting submission again.",
-        "targets_outcome": "Lockdown/Top"
+        "targets_outcome": "Lockdown/Bottom"
       },
       {
         "counter": "Opponent sprawls their hips back to create distance from knee pressure",
         "effectiveness": "Medium",
         "your_response": "Follow their hips with your knee, slowly and without a thrust. Use lockdown to prevent full hip escape. If they create too much distance, switch to Old School sweep or other lockdown attacks.",
-        "targets_outcome": "Lockdown/Top"
+        "targets_outcome": "Lockdown/Bottom"
       },
       {
         "counter": "Opponent grabs your attacking leg to control the knee position",
         "effectiveness": "Medium",
         "your_response": "Use this grip against them by switching to Electric Chair position - their grip on your leg actually helps you load them onto your hip for the sweep. Alternatively, fight the grip by circling your knee while maintaining underhook control.",
-        "targets_outcome": "Lockdown/Top"
+        "targets_outcome": "Lockdown/Bottom"
       },
       {
         "counter": "Opponent attempts to break lockdown by stepping over or ankle lock counter",
         "effectiveness": "Low",
         "your_response": "Tighten lockdown immediately and use underhook to prevent them from generating the angle needed to attack your lockdown. If they successfully attack lockdown, release submission and defend lockdown break first, then reset position.",
-        "targets_outcome": "Half Guard/Top"
+        "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Opponent turns away from underhook to remove angle",
         "effectiveness": "Medium",
         "your_response": "Follow their turn while maintaining lockdown. If they give you their back, release submission and transition to back take. If they turn but don't expose back, use their movement to enter Electric Chair sweep position.",
-        "targets_outcome": "Half Guard/Top"
+        "targets_outcome": "Half Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -521,28 +521,28 @@
       {
         "action": "Drive forward with heavy crossface and shoulder pressure to flatten attacker onto their back",
         "when_to_use": "As soon as you feel the attacker beginning to rotate onto their side - this is the highest-percentage defense when applied early before the angle is established",
-        "targets_outcome": "Lockdown/Top",
+        "targets_outcome": "Lockdown/Bottom",
         "if_successful": "Attacker is flattened on their back, eliminating the side angle required for knee compression. From here you can work lockdown extraction or maintain top pressure.",
         "risk": "If attacker has strong underhook, your forward drive can be redirected into an Electric Chair sweep entry"
       },
       {
         "action": "Strip the underhook by driving your shoulder into their armpit and swimming your arm over theirs",
         "when_to_use": "When attacker has established underhook but has not yet committed to the side angle rotation - removing the underhook collapses their entire attack structure",
-        "targets_outcome": "Lockdown/Top",
+        "targets_outcome": "Lockdown/Bottom",
         "if_successful": "Without the underhook, attacker cannot maintain the side angle or generate effective compression. You re-establish dominant top control in lockdown.",
         "risk": "Momentarily compromises your base while fighting for underhook position, which could open a window for sweep if timed poorly"
       },
       {
         "action": "Control the attacking knee by grabbing it with your free hand and pushing it away from your groin",
         "when_to_use": "When the attacker's knee is already approaching or on your groin but they have not extended their hips yet - it does not solve the underlying angle problem, so go on at once; if the knee presses and stays, tap",
-        "targets_outcome": "Lockdown/Top",
+        "targets_outcome": "Lockdown/Bottom",
         "if_successful": "Removes the direct compression point and forces attacker to fight for knee repositioning, creating a window to flatten them or work underhook strip.",
         "risk": "Gripping the attacking leg gives the attacker a handle for Electric Chair transition - they may use your grip to load your weight for the sweep"
       },
       {
         "action": "Break the lockdown through systematic leg extraction using circular knee motion and hip pressure",
         "when_to_use": "When you cannot prevent the angle, before the knee presses - breaking the lockdown removes the foundation of the entire attack system. Once the knee presses and one push does not take it off, tap",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "Complete escape from the lockdown system, returning to standard half guard top where you can begin passing without lockdown-specific threats.",
         "risk": "Lockdown extraction requires significant energy and focus, potentially leaving you vulnerable to other attacks if extraction fails midway"
       }
@@ -554,11 +554,11 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Lockdown/Top",
+        "outcome": "Lockdown/Bottom",
         "how": "Flatten the attacker by driving heavy crossface and shoulder pressure, strip their underhook, and re-establish dominant top position in lockdown. From here systematically work to extract your trapped leg and complete the half guard pass."
       },
       {
-        "outcome": "Half Guard/Top",
+        "outcome": "Half Guard/Bottom",
         "how": "Successfully break the lockdown figure-four through circular knee extraction or hip pressure, escaping the lockdown system entirely and returning to standard half guard top where you can apply normal passing sequences without lockdown-specific threats."
       }
     ],

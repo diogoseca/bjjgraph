@@ -91,6 +91,29 @@ class Supersession(unittest.TestCase):
                 with self.assertRaisesRegex(SystemExit, "approved hand drift"):
                     guard.hand(self.path, "bottom")
 
+    def test_a_corrected_side_supersedes_both_older_approvals(self):
+        """v1.436.0. MUTANT: without the overlay of graph_side_corrections.json in _restructure_supersession.py the first two
+        assertions raise "approved hand drift" and "approved technique drift". The older seat must no longer pass."""
+        move = {"transition": "Move", "attempt_probability": {"gi": 100, "nogi": None}, "outcomes": [{"to": "Guard/Top"}]}
+        turned = {**move, "outcomes": [{"to": "Guard/Bottom"}]}
+        technique = json.loads((self.root / self.move_path).read_text())
+        after = {**self.guard.ledger["techniques"][self.move_path]["after"], "outcomes": [{"to": "Guard/Top"}]}
+        self.write("calibration/graph_fixes_b2.json", {"hands": {"Guard/Bottom": {"path": self.path, "after": [move]}}})
+        self.write("calibration/graph_side_corrections.json", {
+            "hands": {"Guard/Bottom": {"path": self.path, "after": [turned]}},
+            "techniques": {self.move_path: {"name": "Move", "after": after}}})
+        self.write(self.path, {"bottom": {"transitions": [turned]}})
+        self.write(self.move_path, {**technique, **after})
+        guard = RestructureSupersession(self.root)
+        self.assertTrue(guard.hand(self.path, "bottom"))
+        self.assertTrue(guard.technique("Move"))
+        self.write(self.path, {"bottom": {"transitions": [move]}})
+        with self.assertRaisesRegex(SystemExit, "approved hand drift"):
+            guard.hand(self.path, "bottom")
+        self.write(self.move_path, technique)
+        with self.assertRaisesRegex(SystemExit, "approved technique drift"):
+            guard.technique("Move")
+
     def test_attempt_or_topology_drift_is_red(self):
         for hand in [[], [{"transition": "Old", "attempt_probability": {"gi": 100, "nogi": None}}],
                      [{"transition": "Move", "attempt_probability": {"gi": 100, "nogi": 0}}]]:

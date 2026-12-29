@@ -232,7 +232,7 @@ test("a card's value is FLOW's gain from standing, at its λ", () => {
   assert.deepEqual(ngPracticeValue({ items, flow: F, mastery: () => 0, game, start: "no-such-place" }).status, "no-start");
 });
 
-test("on the real wire every new thing is priced or counted, and the defending half is not in FLOW's game", () => {
+test("on the real wire every new thing is priced, and a deck the game does not hold is counted", () => {
   for (const frame of ["gi", "nogi"]) {
     const a = app(frame), F = a.flowScore(), game = a._ratingGame(frame);
     const order = ngPracticeOrder({ day: a._epochDay(), goal: 20, srs: players(a).one.srs, stage: {}, decks: a._gameplanDecks(true),
@@ -240,9 +240,12 @@ test("on the real wire every new thing is priced or counted, and the defending h
     assert.equal(order.value.status, "ok", frame);
     const c = order.value.counts;
     assert.ok(c.valued > 1000, `${frame}: ${c.valued} new things priced above 0`);
-    // FLOW prices positions and attacks; your defence of a move is not in its game (its opponent's finishes ignore it: the
-    // owner's open choice, reports/planner.md "BLEND1, revised" item 5). Every unmatched card is a defending card, counted
-    assert.ok(c.unmatched > 0 && c.zero >= c.unmatched, `${frame}: ${c.unmatched} unmatched, ${c.zero} zero`);
+    // Every new card's deck is in FLOW's game. Until v1.436.0 five defending decks were not (20 cards: two escapes from the body
+    // triangle, Hip Escape to Turtle, Rolling Back Take Reversal, Triangle Clear to Side): the opponent never had the turn there,
+    // because a miss of yours stood you on the wrong side of the place. A card in no deck of the game is still counted, never a 0
+    assert.deepEqual([c.unmatched, c.zero], [0, 0], frame);
+    const lost = ngPracticeValue({ items: [{ id: "x", kind: "card", deck: "No Such Move|Defender", seat: "Mount|Top", row: null }], flow: F, mastery: () => 0, game });
+    assert.deepEqual([lost.status, lost.counts.unmatched, lost.counts.zero], ["ok", 1, 1], `${frame}: a deck the game does not hold is counted`);
   }
 });
 

@@ -79,7 +79,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -220,7 +220,7 @@
         "counter": "Closes guard around the attacker's hips to prevent the sprawling finish and limit distance creation",
         "effectiveness": "High",
         "your_response": "If they close their guard, the sprawl finish becomes very difficult. Maintain the collar grip if deep and attempt to open their guard with posture and elbow pressure on the inner thigh. If guard opening fails, transition to closed guard passing sequences while maintaining the collar grip as a potential future attack. The collar grip retains value even inside closed guard.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Dives underneath for deep half guard to remove the angle needed for the collar thread",
@@ -483,7 +483,7 @@
       {
         "action": "Close guard around the attacker's hips to eliminate the sprawl distance needed for the finish",
         "when_to_use": "When the collar is already threaded under your chin but the attacker has not yet begun the sprawl—closing guard traps their hips and prevents the tightening mechanism",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Transitions the fight to closed guard where the sprawl finish is impossible, neutralizing the loop choke and giving you offensive options from guard",
         "risk": "You must free your half guard leg entanglement quickly to close full guard, and the attacker may already have enough angle to finish before guard closes. If both sides of your neck are pressed, tap."
       },
@@ -497,7 +497,7 @@
       {
         "action": "Turn into the attacker and drive near shoulder into their chest to collapse the loop angle after the collar is threaded",
         "when_to_use": "When the collar is threaded and the attacker has head control but has not fully committed to the sprawl—turning in eliminates the angle needed for bilateral compression",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Collapses the choking angle, potentially allowing you to work toward closed guard or create a scramble that disrupts the attacker's control",
         "risk": "Turning into the attacker may allow them to take your back or transition to a darce choke if you expose the back of your neck. If both sides of your neck are pressed, tap."
       }
@@ -513,7 +513,7 @@
         "how": "Strip the deep collar grip early using two-on-one grip breaking on the attacker's wrist, then immediately re-establish defensive frames on the attacker's hips to return to standard half guard battle where you can resume sweep and back take attempts"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Close guard around the attacker's hips when you feel the collar threading, trapping their body close to eliminate sprawl distance and transitioning to closed guard offense where the loop choke is neutralized"
       }
     ],

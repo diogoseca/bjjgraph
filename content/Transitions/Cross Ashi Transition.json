@@ -28,7 +28,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -146,13 +146,13 @@
         "counter": "Opponent retracts leg during transition when control loosens momentarily between configurations",
         "effectiveness": "High",
         "your_response": "Accelerate the transition by maintaining heel grip tension throughout. If leg begins escaping, immediately return to Ushiro configuration and reset before attempting again",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent turns into the transition to enter their own leg entanglement on your exposed leg",
         "effectiveness": "Medium",
         "your_response": "Use your inside hook to block their hip rotation and prevent them from squaring up. If they achieve angle, transition to 50-50 or address their leg attack before continuing",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent sits up aggressively during the switch to establish upper body frames and create distance",
@@ -390,7 +390,7 @@
       {
         "action": "Explosive leg retraction during outside leg switch",
         "when_to_use": "The moment attacker's outside leg disengages from Ushiro configuration and before it crosses into Cross Ashi position",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Trapped leg clears the entanglement entirely, recovering to open guard with both legs free",
         "risk": "If attacker maintains heel grip during retraction, pulling motion can expose heel to finishing position"
       },
@@ -404,7 +404,7 @@
       {
         "action": "Counter-entanglement on attacker's free leg during reconfiguration",
         "when_to_use": "When attacker's legs are between configurations and their own leg defense is compromised by the transition",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Creates mutual leg entanglement exchange that neutralizes attacker's positional advantage and may lead to 50-50",
         "risk": "Engaging in counter-entanglement commits you to leg lock exchange rather than clean escape"
       },
@@ -418,7 +418,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Time your leg extraction to the exact moment the attacker's outside leg disengages from Ushiro. Pull your trapped leg sharply toward your hip while pushing their body away with your free leg. Maintain dorsiflexion throughout to protect heel. The key is explosive movement during the 1-2 second window when their leg control is weakest."
       },
       {

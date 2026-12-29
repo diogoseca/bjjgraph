@@ -126,7 +126,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -231,7 +231,7 @@
         "counter": "Defender bridges explosively and attempts to roll through the Kimura to reverse position",
         "effectiveness": "Low",
         "your_response": "The leg entanglement makes a full roll-through nearly impossible. Post your free leg wide to absorb the bridge force and hold the figure-four grip without turning the arm: their bridge tightens the Kimura by itself. Go on slowly once they lie flat again.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Defender turns into you aggressively to reduce rotational leverage and close distance",
@@ -476,7 +476,7 @@
       {
         "action": "Bridge and hip escape during the grip transition to recover guard",
         "when_to_use": "During the brief window when the attacker releases shoulder pressure to establish wrist control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recover to closed guard or half guard, dramatically improving defensive position and eliminating the Kimura threat",
         "risk": "If the bridge is insufficient or poorly timed, you expend energy without improving position and may worsen the entanglement"
       }
@@ -488,7 +488,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the brief control gap when the attacker transitions from positional pressure to Kimura grip. Bridge forcefully and hip escape during this window to create enough space to recover closed guard or half guard, fully neutralizing the submission threat."
       },
       {

@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -171,7 +171,7 @@
         "counter": "Opponent turns into you and attempts to recover half guard or closed guard",
         "effectiveness": "Medium",
         "your_response": "Follow their rotation while maintaining the Kimura grip. If grip is established, use it as a control handle to take the back. If grip is not yet set, drive crossface pressure to flatten them back and re-isolate the arm",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent straightens their arm to prevent the figure-four grip from closing",
@@ -479,7 +479,7 @@
       {
         "action": "Turn into the attacker by hip escaping toward them and inserting your knee to recover half guard",
         "when_to_use": "When the attacker begins walking knees toward your head and their chest pressure shifts, creating a brief window where your hips have room to move",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard and remove the North-South angle that enables the Kimura, forcing the attacker to deal with your guard before re-attempting the submission",
         "risk": "If the attacker maintains the Kimura grip while you turn, you may expose your back. The attacker can follow your rotation and transition to back control with the grip intact"
       },
@@ -497,7 +497,7 @@
         "how": "Prevent arm isolation by keeping elbows pinched tight to ribs, fighting for inside wrist control, and gripping your own belt or shorts when you feel the attacker reaching for your arm. Bridge during their weight shifts to disrupt base. This returns the position to standard North-South where you can work your escape sequences without the Kimura threat."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a hip escape during the attacker's angle adjustment phase when they walk their knees toward your head and their chest pressure momentarily decreases. Turn into the attacker and insert your knee between your bodies to establish half guard. The knee acts as a frame that prevents them from re-establishing North-South pressure and removes the perpendicular angle needed for the Kimura."
       }
     ],

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -163,7 +163,7 @@
         "counter": "Opponent inserts a knee shield into the gap when the leg is posted too far, recovering half guard",
         "effectiveness": "High",
         "your_response": "Slide the posted foot back toward their hip to close the space, or if the shield is already in, switch to knee-slice mechanics to clear it rather than fighting from a stalled half-mount. Keep cross-face pressure to slow their reguard.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent frames on the near hip and shrimps as the across-body knee lightens during the climb",
@@ -181,7 +181,7 @@
         "counter": "Opponent catches the posting leg with their legs before the post settles, trapping it in half guard",
         "effectiveness": "High",
         "your_response": "Use knee-slice mechanics to free the trapped leg and pass to side control, or withdraw the leg and re-establish standard mount rather than grinding from a compromised half mount.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -372,7 +372,7 @@
       {
         "action": "Insert a knee shield into the posted-leg gap",
         "when_to_use": "The instant the top player posts the leg and any space opens between their hip and your body",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You wedge a knee between your bodies and recover half guard, denying the modified mount and resetting to a position with frames",
         "risk": "If the post is tight and no space exists, forcing the knee in can leave your arm exposed to the armbar the position threatens"
       },
@@ -393,7 +393,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "As the leg posts, frame on the across-body knee with your near forearm and shrimp your hips toward the posted-leg side, then insert your bottom knee into the space the post created. Hook the top player's posted leg with your top leg to stop them re-adjusting, converting the modified-mount attempt into a half guard where you hold frames and distance."
       },
       {

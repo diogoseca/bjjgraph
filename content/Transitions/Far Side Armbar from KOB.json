@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -185,7 +185,7 @@
         "counter": "Opponent hip escapes away and begins recovering guard during the transition phase",
         "effectiveness": "Medium",
         "your_response": "Abort the armbar attempt and immediately transition back to knee on belly or drop to side control to re-establish pressure before attempting another attack from a stable base",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -482,7 +482,7 @@
       {
         "action": "Bridge explosively toward the attacker and turn to your knees as they initiate the leg swing",
         "when_to_use": "During the transition phase when the attacker lifts their far leg to swing over your head, creating a momentary base instability that can be exploited",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts the attacker's balance during their most vulnerable moment, allowing you to come to your knees or recover half guard as they lose their dominant position",
         "risk": "If mistimed, the bridge may accelerate the attacker into armbar position rather than disrupting it, worsening your defensive situation"
       },
@@ -496,14 +496,14 @@
       {
         "action": "Hip escape away from the attacker as they release controlling grips to reach across your body",
         "when_to_use": "In the early phase when the attacker releases their controlling grips to reach for your far arm, before they have established any wrist control whatsoever",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creating distance prevents the far arm capture entirely and may allow you to recover half guard or open guard as the attacker's knee on belly control degrades from the hip escape",
         "risk": "If the hip escape is shallow, the attacker can chase with their knee and still capture the arm from a modified angle while maintaining top pressure"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Bridge and turn into the attacker during their leg swing transition. The weight shift required for the far side armbar creates a window where their base is compromised. A well-timed bridge combined with catching their swinging leg with your legs pulls the attacker off balance and into a half guard scramble where you recover to a more defensible position with the attacker in your half guard."
       },
       {

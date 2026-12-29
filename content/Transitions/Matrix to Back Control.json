@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -176,7 +176,7 @@
         "counter": "Bottom player redirects rotation into guard recovery rather than completing back take",
         "effectiveness": "Medium",
         "your_response": "When they shift from back take to guard recovery, immediately switch from following the rotation to passing. Their guard recovery from a failed Matrix typically leaves them in half guard with compromised frames. Transition to your passing game.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Bottom player uses grips to pull you into an off-balance position during the follow",
@@ -391,7 +391,7 @@
       {
         "action": "Redirect rotation into guard recovery by pulling knees to chest and establishing half guard",
         "when_to_use": "When you sense the follow-through mid-rotation and cannot complete the Matrix but still have rotational momentum to redirect",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You convert the failed Matrix into a guard recovery, arriving in half guard where you have defensive options and sweep opportunities",
         "risk": "Incomplete guard recovery may leave you in a compromised position between back control and guard"
       },
@@ -405,7 +405,7 @@
       {
         "action": "Block hook insertion by keeping elbows pinched tight and knees drawn toward chest during inversion",
         "when_to_use": "When the opponent has followed the rotation successfully and is arriving at your back, but has not yet inserted hooks",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You prevent complete back control establishment, giving you time to turn and establish guard or escape to half guard",
         "risk": "The opponent may use alternative back control methods such as body triangle or direct seatbelt compression without hooks"
       }
@@ -416,7 +416,7 @@
         "how": "Abort the Matrix early upon sensing the follow-through counter, return to starting position, and immediately transition to an alternative attack such as arm drag or conventional rolling back take that the opponent is not prepared for"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Redirect rotational momentum into guard recovery by pulling knees to chest, establishing frames against the approaching opponent, and securing at least half guard before they can complete hook insertion and seatbelt establishment"
       }
     ],

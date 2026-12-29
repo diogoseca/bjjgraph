@@ -15,7 +15,7 @@
     "Leg Weave to Leg Knot",
     "Cross-Leg Entry to Leg Knot"
   ],
-  "from_position": "Outside Ashi-Garami/Top",
+  "from_position": "Outside Ashi-Garami/Bottom",
   "outcomes": [
     {
       "to": "Leg Knot/Top",
@@ -26,7 +26,7 @@
       "result": "success"
     },
     {
-      "to": "Outside Ashi-Garami/Top",
+      "to": "Outside Ashi-Garami/Bottom",
       "probability": {
         "gi": 30,
         "nogi": 30
@@ -34,7 +34,7 @@
       "result": "failure"
     },
     {
-      "to": "Single Leg X-Guard/Bottom",
+      "to": "Single Leg X-Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -145,19 +145,19 @@
         "counter": "Opponent kicks the free leg through and spins out to single leg X before the weave laces",
         "effectiveness": "Medium",
         "your_response": "Abandon the weave and re-pinch the trapped leg to stay in outside ashi, or follow their rotation and re-enter the over-step on the new angle. Spinning out costs you the dominant entry, so prioritize keeping the original leg trapped over forcing the knot.",
-        "targets_outcome": "Single Leg X-Guard/Bottom"
+        "targets_outcome": "Single Leg X-Guard/Top"
       },
       {
         "counter": "Opponent straightens and rips the trapped leg out during the over-step when your pinch loosens",
         "effectiveness": "High",
         "your_response": "Never release the knee pinch to step the free leg; the over-step must happen with the trapped leg still clamped. If they begin extracting, re-clamp immediately and reset to outside ashi rather than chasing the half-formed weave.",
-        "targets_outcome": "Outside Ashi-Garami/Top"
+        "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent frames on your knee with their free leg to block the over-step",
         "effectiveness": "Medium",
         "your_response": "Clear the framing foot with a hand pass or wait for the frame to fatigue, then weave on the next beat. Trying to power through a strong frame stalls the entry and tells the opponent exactly what you are attempting.",
-        "targets_outcome": "Outside Ashi-Garami/Top"
+        "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent hides the heel and turns the knee in to deny the finishing line as the knot sets",
@@ -312,32 +312,32 @@
       {
         "action": "Limp-leg or kick the trapped leg out the instant the opponent's pinch loosens to make room for the over-step",
         "when_to_use": "Early - as soon as you feel the knee clamp ease to allow the free leg to step over",
-        "targets_outcome": "Outside Ashi-Garami/Top",
+        "targets_outcome": "Outside Ashi-Garami/Bottom",
         "if_successful": "You extract the trapped leg before the threads cross, denying the knot and resetting to a neutral or recovered position",
         "risk": "If you misread the loosening and they re-clamp, you may feed slack that helps them complete the weave"
       },
       {
         "action": "Follow the over-step and spin into the opponent to reach single leg X before the foot threads underneath",
         "when_to_use": "As the opponent steps the free leg over your far leg but has not yet laced it back underneath",
-        "targets_outcome": "Single Leg X-Guard/Bottom",
+        "targets_outcome": "Single Leg X-Guard/Top",
         "if_successful": "You reverse the entanglement into your own offensive single leg X, escaping the knot and gaining an attacking position",
         "risk": "Spinning the wrong direction or too late exposes your heel and can accelerate the knot consolidation"
       },
       {
         "action": "Frame on the opponent's knee with your free leg to block the over-step entirely",
         "when_to_use": "When you read the weave coming but still have an active, uncommitted free leg",
-        "targets_outcome": "Outside Ashi-Garami/Top",
+        "targets_outcome": "Outside Ashi-Garami/Bottom",
         "if_successful": "The over-step is stalled and the opponent is held in the looser, more escapable outside ashi",
         "risk": "A strong, patient opponent waits for the frame to fatigue and weaves on the next beat"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Single Leg X-Guard/Bottom",
+        "outcome": "Single Leg X-Guard/Top",
         "how": "As the opponent steps their free leg over to begin the weave, follow the rotation and spin into them, threading your own leg to reach single leg X before they thread underneath. This not only escapes the knot but reverses you into your own offensive entanglement with sweep and leg-attack options."
       },
       {
-        "outcome": "Outside Ashi-Garami/Top",
+        "outcome": "Outside Ashi-Garami/Bottom",
         "how": "Deny the lacing by extracting the trapped leg early with a limp-leg or by framing the over-step with your free leg. Keeping the position in the looser outside ashi - where escape and re-guard are easier - is itself a defensive win compared with letting the knot consolidate."
       }
     ],

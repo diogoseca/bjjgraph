@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Inside Ashi-Garami/Top",
+      "to": "Inside Ashi-Garami/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -185,7 +185,7 @@
         "counter": "Attacker transitions to inside ashi-garami by threading their leg through as you drive forward, using your momentum to enter a more dominant entanglement",
         "effectiveness": "High",
         "your_response": "Monitor the attacker's inside leg position throughout your forward drive. If you feel them threading a leg behind your knee, immediately redirect your hip angle by stepping your free leg laterally rather than straight forward. Deny the inside leg position before it completes.",
-        "targets_outcome": "Inside Ashi-Garami/Top"
+        "targets_outcome": "Inside Ashi-Garami/Bottom"
       },
       {
         "counter": "Attacker re-guards by inserting hooks or framing with legs to prevent the pass after grips are partially stripped",
@@ -429,7 +429,7 @@
       {
         "action": "Thread inside leg behind opponent's knee to enter inside ashi-garami as they drive forward",
         "when_to_use": "When the opponent begins forward stacking pressure and their hip is driving toward you, creating the angle needed for inside leg entry",
-        "targets_outcome": "Inside Ashi-Garami/Top",
+        "targets_outcome": "Inside Ashi-Garami/Bottom",
         "if_successful": "You advance to a more dominant leg entanglement where heel hook threats emerge and the opponent faces a worse defensive problem",
         "risk": "If the opponent reads the transition and redirects their hip angle laterally, you may lose both the ankle lock and the inside ashi entry"
       },
@@ -454,7 +454,7 @@
         "how": "Commit to finishing the ankle lock in the first 2-3 seconds before boot defense completes, or switch to a kneebar attack when the opponent extends their leg during the forward stacking phase. The key is decisiveness: finish before the counter develops or exploit the new angles created by their counter movements."
       },
       {
-        "outcome": "Inside Ashi-Garami/Top",
+        "outcome": "Inside Ashi-Garami/Bottom",
         "how": "Thread your inside leg behind the opponent's knee as they drive forward with stacking pressure. Their forward momentum actually facilitates your transition by bringing their hip toward you. The inside ashi entry converts their counter-attempt into an advancement to a position where heel hooks become available."
       },
       {

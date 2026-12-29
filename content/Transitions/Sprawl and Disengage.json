@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Single Leg X-Guard/Bottom",
+      "to": "Single Leg X-Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -141,7 +141,7 @@
         "counter": "Opponent shoots for single leg as you disengage",
         "effectiveness": "Medium",
         "your_response": "Sprawl deeper and crossface to prevent them from getting underneath your hips. Their transition from inversion to shot creates vulnerability.",
-        "targets_outcome": "Single Leg X-Guard/Bottom"
+        "targets_outcome": "Single Leg X-Guard/Top"
       },
       {
         "counter": "Opponent grabs ankle before you can fully extract",
@@ -414,7 +414,7 @@
       {
         "action": "Shoot for ankle or heel control as their leg retreats to transition into single leg X-guard",
         "when_to_use": "When you detect the sprawl beginning and can redirect one hand to catch their retreating ankle before distance is established",
-        "targets_outcome": "Single Leg X-Guard/Bottom",
+        "targets_outcome": "Single Leg X-Guard/Top",
         "if_successful": "You convert their sprawl attempt into a single leg X-guard entry, maintaining offensive guard position with new attack angles",
         "risk": "Reaching for the ankle with your hand reduces your inverted base stability and may result in being flattened if you miss the grip"
       },
@@ -432,7 +432,7 @@
         "how": "Tighten hooks aggressively at the first sign of the sprawl, before their hips fully extend. Use your inside hook behind their knee as an anchor and pull their weight back over your hips while simultaneously elevating to disrupt their base. The earlier you react, the higher your success rate—once their hips are fully extended, recovery becomes exponentially harder."
       },
       {
-        "outcome": "Single Leg X-Guard/Bottom",
+        "outcome": "Single Leg X-Guard/Top",
         "how": "As their leg retreats during the sprawl, redirect your hook configuration to catch their ankle with your inside leg wrap while your outside foot shoots to their hip. This converts their extraction attempt into a single leg X entry. Time the catch to the moment their leg is mid-extraction—too early and they haven't committed to the sprawl, too late and they're out of range."
       }
     ],

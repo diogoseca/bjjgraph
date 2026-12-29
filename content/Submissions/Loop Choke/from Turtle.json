@@ -84,7 +84,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -226,7 +226,7 @@
         "counter": "Sits out explosively when the attacker commits weight forward for the rolling motion, escaping to guard recovery",
         "effectiveness": "Medium",
         "your_response": "If you feel them beginning to sit out, abort the roll, follow their hips with your weight and bring them back to turtle with it, never by the collar, or transition to a front headlock. If they complete the sit-out, maintain the deep collar grip and look to finish the loop choke from the new angle or convert to a standard collar choke.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Stands up explosively before the rolling motion begins, using their four-point base to drive upward and break the setup",
@@ -238,7 +238,7 @@
         "counter": "Rolls with the attacker's motion but continues rotating to escape the choke and recover guard",
         "effectiveness": "Medium",
         "your_response": "If they roll through with you, keep the grip closed without pulling on the collar and use your legs to prevent their continued rotation. Hook their body with your legs as you complete the roll to anchor them in the choke position. If they do escape through continued rolling, the collar grip often remains intact and you can re-attack from the new position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Strips the collar grip with both hands before the roll begins, committing arms to grip fighting rather than base maintenance",
@@ -544,7 +544,7 @@
       {
         "action": "Sit out explosively toward the opposite side of the attacker's rolling direction as they commit their weight to the roll",
         "when_to_use": "When the attacker has established the collar grip and begins shifting weight to initiate the rolling motion - their forward weight commitment creates a structural weakness that the sit-out exploits",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Sit-out disrupts the rolling mechanics and creates a scramble where you can recover guard or achieve a neutral position away from the choke threat",
         "risk": "If timed too late, the sit-out pulls you directly into the tightening collar loop, making the choke worse"
       },
@@ -570,7 +570,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time an explosive sit-out to the moment the attacker commits weight to the rolling motion, using their forward weight shift to create space for your hips to clear and recover to closed guard before the collar loop can cinch"
       },
       {

@@ -114,7 +114,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 21,
         "nogi": 21
@@ -195,7 +195,7 @@
         "counter": "Arm extraction attempt during head grip transition when knees loosen momentarily",
         "effectiveness": "Medium",
         "your_response": "If one arm comes free, immediately switch to gift wrap control on that arm or transition to armbar on the extracted limb. The arm extraction actually opens new submission opportunities.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Head rotation to align spine with direction of force, neutralizing the crank angle",
@@ -465,7 +465,7 @@
       {
         "action": "Hip escape toward one side to extract the nearer trapped arm while disrupting mount base",
         "when_to_use": "After a bridge disrupts balance, or as the hands leave the mat to reach for your head. Once the head is held, hold still and tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Extracted arm can frame against the neck crank, and continued hip escaping leads to half guard or closed guard recovery",
         "risk": "Partial extraction may expose the arm to armbar if attacker switches targets mid-escape"
       }
@@ -476,7 +476,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully extract at least one arm, frame against the attacker to prevent re-isolation, hip escape repeatedly to pull a leg through into closed guard. The arm extraction is the critical gate—once one arm is free, standard mount escape mechanics apply."
       }
     ],

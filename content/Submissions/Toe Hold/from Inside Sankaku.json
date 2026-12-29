@@ -133,7 +133,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -227,7 +227,7 @@
         "counter": "Hip escape explosively backward to extract the trapped leg from Inside Sankaku entirely and recover to guard",
         "effectiveness": "High",
         "your_response": "Drive hips forward immediately to follow their retreat and maintain hip connection. If they create significant distance or pull hard, let the foot go and rebuild the position: their own pull already twists the ankle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -493,7 +493,7 @@
       {
         "action": "Explosive leg extraction by pushing opponent's hips away with free leg as their hands reach for the toe hold grip",
         "when_to_use": "When opponent reaches for the toe hold and has relaxed their Inside Sankaku leg control; once the figure-four is locked on your foot, do not kick",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Full escape from the leg entanglement into guard recovery where you can establish closed guard",
         "risk": "If the entanglement still holds, the explosive movement may increase toe hold pressure and cause injury"
       }
@@ -505,7 +505,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Strip the toe hold grip and use the scramble window to extract your leg from Inside Sankaku. As your leg clears the entanglement, immediately close your guard around the opponent to prevent re-entry into leg attacks and establish a safer position."
       }
     ],

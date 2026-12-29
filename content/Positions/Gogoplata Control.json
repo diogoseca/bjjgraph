@@ -387,15 +387,15 @@
       {
         "transition": "Head Extraction to Posture",
         "attempt_probability": {
-          "gi": 19,
-          "nogi": 18
+          "gi": 20,
+          "nogi": 19
         }
       },
       {
         "transition": "Shin Removal to Pass",
         "attempt_probability": {
-          "gi": 13,
-          "nogi": 13
+          "gi": 14,
+          "nogi": 14
         }
       },
       {
@@ -415,22 +415,15 @@
       {
         "transition": "Hand Control to Extract",
         "attempt_probability": {
-          "gi": 16,
-          "nogi": 16
+          "gi": 17,
+          "nogi": 17
         }
       },
       {
         "transition": "Posture Recovery",
         "attempt_probability": {
-          "gi": 16,
-          "nogi": 16
-        }
-      },
-      {
-        "transition": "Gogoplata to Armbar",
-        "attempt_probability": {
-          "gi": 4,
-          "nogi": 4
+          "gi": 17,
+          "nogi": 17
         }
       },
       {
@@ -778,29 +771,36 @@
       {
         "transition": "Gogoplata from Gogoplata Control",
         "attempt_probability": {
-          "gi": 42,
-          "nogi": 43
+          "gi": 41,
+          "nogi": 41
         }
       },
       {
         "transition": "Closed Guard to Omoplata",
         "attempt_probability": {
-          "gi": 18,
+          "gi": 17,
           "nogi": 17
         }
       },
       {
         "transition": "Mission Control Recovery",
         "attempt_probability": {
-          "gi": 18,
-          "nogi": 19
+          "gi": 17,
+          "nogi": 18
         }
       },
       {
         "transition": "High Mount Transition",
         "attempt_probability": {
-          "gi": 22,
-          "nogi": 21
+          "gi": 21,
+          "nogi": 20
+        }
+      },
+      {
+        "transition": "Gogoplata to Armbar",
+        "attempt_probability": {
+          "gi": 4,
+          "nogi": 4
         }
       }
     ],

@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -185,7 +185,7 @@
         "counter": "Opponent disengages entirely during the transition, creating distance and breaking all contact to reset the position to neutral open guard engagement",
         "effectiveness": "Medium",
         "your_response": "If you feel the opponent pulling away mid-roll, consider aborting and re-establishing the lockdown if possible. If the roll is already committed, accept the positional reset and immediately work to re-establish a guard configuration rather than chasing them from turtle.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -410,7 +410,7 @@
       {
         "action": "Disengage completely by stripping the underhook and creating distance during the rolling transition to reset to neutral guard engagement",
         "when_to_use": "When you are partially caught in the roll but can extract your arm from their underhook and separate before they complete the transition",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You escape the Vaporizer entirely and re-engage from open guard top with full passing options, having completely neutralized the lockdown system",
         "risk": "You surrender any guard passing progress you had established and must restart the entire passing sequence from neutral"
       }
@@ -421,7 +421,7 @@
         "how": "Recognize the roll setup cues early—the lockdown loosening combined with underhook tightening—and immediately sprawl your weight downward while widening your base. Control their underhook arm with a whizzer or wrist grip to prevent them from generating rotational momentum. The earlier you detect the attempt, the easier it is to prevent and the more compromised their lockdown becomes afterward."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "If the roll is partially successful but you manage to strip their underhook grip and disengage, immediately create distance and establish open guard top stance. Strip any remaining grips, disengage your previously trapped leg from the loosened lockdown, and begin your passing sequence from a neutral position free of lockdown entanglement."
       }
     ],

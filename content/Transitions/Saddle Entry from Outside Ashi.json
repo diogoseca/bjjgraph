@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -190,7 +190,7 @@
         "counter": "Opponent hip escapes and recovers guard during the transition",
         "effectiveness": "Medium",
         "your_response": "If opponent creates distance during your rotation, continue the backstep but redirect to a passing position rather than insisting on saddle. You may land in a top position depending on how far they have escaped. Accept the positional improvement over insisting on the saddle entry.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent straightens legs and bridges to prevent you from threading into saddle",
@@ -412,7 +412,7 @@
       {
         "action": "Hip escape and recover to guard before opponent establishes saddle",
         "when_to_use": "When opponent has partially completed the rotation and your outside ashi control is compromised beyond recovery",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You extract your own leg from the developing saddle and recover to half guard or open guard, forcing a positional reset",
         "risk": "If the hip escape is too slow, opponent catches your leg in saddle and you end up in the worst-case defensive scenario"
       },
@@ -430,7 +430,7 @@
         "how": "Prevent the entry entirely by maintaining tight triangle control and attacking the exposed heel when opponent initiates the backstep. The tighter your triangle and the more active your submission threats, the less likely the opponent will find an opening for counter-entanglement."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If the opponent's entry partially succeeds and your outside ashi is compromised, hip escape immediately to extract your own leg before they can consolidate saddle. Transition to half guard by framing on their hips and threading your legs into half guard configuration, accepting the positional reset over being caught in their saddle."
       }
     ],

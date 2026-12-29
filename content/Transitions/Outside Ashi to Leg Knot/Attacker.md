@@ -16,7 +16,7 @@ description: "Outside Ashi to Leg Knot starts with your hips settled and their l
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "How to Execute Outside Ashi to Leg Knot in BJJ",
-  "description": "Step-by-step guide for executing Outside Ashi to Leg Knot from Outside Ashi-Garami/Top.",
+  "description": "Step-by-step guide for executing Outside Ashi to Leg Knot from Outside Ashi-Garami/Bottom.",
   "step": [
     {
       "@type": "HowToStep",
@@ -176,7 +176,7 @@ As the attacker entering the Leg Knot from outside ashi-garami, your job is to c
 
 The technique is timing-dependent. The best window appears when the opponent is momentarily passive - reaching to defend a grip, settling their base, or pausing between escape attempts - rather than when they are actively kicking or spinning. Rushing the weave against a moving leg surrenders position back to outside ashi or hands the opponent the angle to spin to single leg X. Patience, a relentless leg pinch, and reading the opponent's rhythm are what separate a clean entry from a scramble. Once the knot is set, you own a controlling platform that feeds directly into the heel hook and the saddle crossover.
 
-**From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+**From Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
 **Other side**: [[Transitions/Outside Ashi to Leg Knot/Defender|Outside Ashi to Leg Knot as the defender]] · **Both sides**: [[Transitions/Outside Ashi to Leg Knot|Outside Ashi to Leg Knot]]
 

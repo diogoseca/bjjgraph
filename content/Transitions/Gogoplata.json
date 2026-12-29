@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Mount/Bottom",
+      "to": "Mount/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -163,7 +163,7 @@
         "counter": "Explosive bridge and roll toward the choking leg side to escape bottom position",
         "effectiveness": "Low",
         "your_response": "Maintain hip elevation and follow the roll - you often end up on top in a mounted gogoplata position which is even more effective",
-        "targets_outcome": "Mount/Bottom"
+        "targets_outcome": "Mount/Top"
       }
     ],
     "common_errors": [
@@ -426,7 +426,7 @@
       {
         "action": "Emergency tuck and roll toward turtle position to break the shin angle and foot configuration simultaneously",
         "when_to_use": "When the Gogoplata is fully locked with deep foot position and breathing is severely restricted - there is no time for a systematic escape; if one roll does not relieve the pressure at once, tap",
-        "targets_outcome": "Mount/Bottom",
+        "targets_outcome": "Mount/Top",
         "if_successful": "The explosive rolling movement breaks both the shin angle and foot position, though you will likely concede a positional disadvantage",
         "risk": "The rolling motion exposes your back and may result in opponent following to mount or back control depending on their reaction speed"
       }
@@ -437,7 +437,7 @@
         "how": "Successfully strip the foot from behind your head or recover posture before the choke is fully locked. Focus on early recognition during the foot-threading phase and commit to posture recovery with your hands fighting the opponent's head control. Once the foot is removed or posture is recovered, you return to defending standard Mission Control which has significantly more escape options."
       },
       {
-        "outcome": "Mount/Bottom",
+        "outcome": "Mount/Top",
         "how": "If caught in a fully locked Gogoplata, the emergency tuck and roll can break the submission configuration at the cost of positional concession. Accept the positional loss to mount rather than risking unconsciousness. From mount bottom you have established escape sequences available, whereas inside a locked Gogoplata your options diminish rapidly with every passing second."
       }
     ],

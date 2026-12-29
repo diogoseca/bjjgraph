@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -188,7 +188,7 @@
         "counter": "Opponent explosively extracts their leg during the transition when your inside leg is removed from their hip",
         "effectiveness": "High",
         "your_response": "Immediately pursue with your hips rather than reaching with arms. If they fully extract, follow them to establish half guard top or re-engage from open guard. The vulnerable window is brief - moving decisively through the inside leg removal phase makes this counter much less effective. Maintain outside leg hook pressure throughout.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent counter-rotates in the same direction to maintain facing position and prevent backside angle",
@@ -420,7 +420,7 @@
       {
         "action": "Explosively extract your trapped leg during the moment the attacker's inside leg is removed from your hip, reducing their control to only the outside hook",
         "when_to_use": "The instant you feel the inside leg release from your hip - this is the narrowest but most rewarding defensive window",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Complete leg extraction frees you from the entanglement entirely, allowing you to recover to half guard, stand, or disengage",
         "risk": "Failed extraction attempt may leave your leg in a worse configuration if the attacker accelerates their rotation during your escape attempt"
       },
@@ -434,7 +434,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Extract your trapped leg during the attacker's inside leg removal phase when their control is reduced to a single outside hook. Pull your heel toward your body while posting with your arms to create distance. Follow the extraction by immediately recovering guard position rather than remaining in open space."
       },
       {

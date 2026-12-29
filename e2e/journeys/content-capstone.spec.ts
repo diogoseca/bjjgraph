@@ -70,6 +70,9 @@ async function playToTap(j: any, page: any, maxMoves = 8): Promise<boolean> {
     if (submission) {
       await j.pick(submission); // establish the submission state
       await j.advance(3000);
+      // (a finish further off on the map is reached later: Suloev Stretch from Half Guard after more than these three seconds)
+      const there = () => page.evaluate((t: string) => { const a = (window as any).__neural; return (a.optionIdxs || []).some((i: number) => a.nodes[i].t === t) }, submission);
+      for (let i = 0; i < 40 && !(await there()); i += 1) await j.advance(500);
       await j.pick(submission); // its one Finish action completes the exchange
       await j.advanceUntil("roll_end", 20000);
       return true;

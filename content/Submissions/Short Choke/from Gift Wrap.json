@@ -121,7 +121,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -232,7 +232,7 @@
         "counter": "Defender rolls toward the trapped arm side attempting to turn belly-down and escape to turtle",
         "effectiveness": "Low",
         "your_response": "Follow the roll and maintain chest-to-back connection, with the forearm still and without squeezing while they roll. The belly-down position actually exposes the neck further for the short choke. Transition to a cross body ride or crucifix position while keeping the arm trap, which opens additional choke angles.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -492,7 +492,7 @@
       {
         "action": "Turn toward the attacker and recover to closed guard using explosive hip escape",
         "when_to_use": "When the choke attempt has failed and the attacker is resetting - exploit the momentary grip adjustment",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers guard position and escapes both the Gift Wrap arm trap and the choking threat entirely",
         "risk": "Turning into the attacker can expose the neck further if the choke is still being pursued rather than abandoned. Once the forearm is seated under your chin, tap."
       },
@@ -515,7 +515,7 @@
         "how": "Successfully defend the choke by blocking the forearm from seating under the chin. The position returns to Gift Wrap control where you can focus on arm recovery and positional escape without the immediate submission threat."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Use an explosive hip escape during the attacker's choke reset to turn into them, clear the hooks, and recover to closed guard. This requires timing the escape to the moment between choke attempts when the attacker's grip is loosest."
       }
     ],

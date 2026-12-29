@@ -38,7 +38,7 @@
       "result": "failure"
     },
     {
-      "to": "Ashi Garami/Bottom",
+      "to": "Ashi Garami/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -156,7 +156,7 @@
         "counter": "Bottom player catches the stepping leg mid-transition and enters inside ashi garami by threading their legs around the committed leg before it clears their hips",
         "effectiveness": "High",
         "your_response": "If caught mid-step, immediately retract the leg and back step away rather than forcing the pass. Reset to standing and re-engage with a different passing option such as leg drag or back step pass.",
-        "targets_outcome": "Ashi Garami/Bottom"
+        "targets_outcome": "Ashi Garami/Top"
       },
       {
         "counter": "Bottom player re-inverts and elevates hips to knock you off balance as you attempt to step over, using the remaining hook to generate upward force",
@@ -174,7 +174,7 @@
         "counter": "Bottom player grabs the ankle of the stepping leg and rolls into a kneebar or calf slicer entry by trapping the leg against their body",
         "effectiveness": "High",
         "your_response": "Keep the stepping foot tight against their hip rather than landing wide. If they grab your ankle, sprawl your hips back and strip their grip before re-attempting. Never step over with a loose, extended leg.",
-        "targets_outcome": "Ashi Garami/Bottom"
+        "targets_outcome": "Ashi Garami/Top"
       }
     ],
     "common_errors": [
@@ -414,7 +414,7 @@
       {
         "action": "Thread legs around the stepping leg to enter inside ashi garami before it clears your hips. As the top player lifts their lead leg, shoot your near-side leg between their legs and hook behind the knee of the stepping leg while your far-side leg closes the triangle around their thigh.",
         "when_to_use": "Early in the step-over attempt, when you detect the top player's weight shift and leg lift but before their foot has cleared your hip line. Requires your hips to still be elevated with active leg mobility.",
-        "targets_outcome": "Ashi Garami/Bottom",
+        "targets_outcome": "Ashi Garami/Top",
         "if_successful": "You secure inside ashi garami on the stepping leg with your legs triangled around their thigh, giving you immediate heel hook and kneebar threats while the top player must now defend the leg attack rather than continuing the pass.",
         "risk": "If the top player reads your entanglement attempt and retracts the leg quickly, you may end up with your legs extended and separated, making it easier for them to complete the step over on the second attempt or transition to a leg drag pass."
       },
@@ -450,7 +450,7 @@
         "how": "If the step over progresses past the point of full prevention, immediately insert your top knee across the passer's hip or hook their trailing leg with your inside leg as it crosses your body. The key is timing the knee insertion during the transition between the lead leg landing and the trailing leg clearing - this brief window allows you to establish half guard before mount is consolidated."
       },
       {
-        "outcome": "Ashi Garami/Bottom",
+        "outcome": "Ashi Garami/Top",
         "how": "Read the step-over initiation early and thread your legs around the stepping leg before it clears your hip line. As the top player lifts their lead leg, your inverted position gives you a mechanical advantage to shoot your legs into inside ashi garami. Close the triangle around their thigh immediately and begin attacking with heel hook or kneebar threats. This is the highest-reward defensive outcome because it converts their pass attempt into your submission attack."
       }
     ],

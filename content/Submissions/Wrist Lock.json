@@ -84,7 +84,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -232,7 +232,7 @@
         "counter": "Opponent drives forward, postures, and starts to stack or pass as you reach for the hand",
         "effectiveness": "Medium",
         "your_response": "Abandon the wrist if your guard is compromised, re-frame and recover, rather than chasing the finish into a passed guard.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Opponent splays the fingers and grips your gi to disperse the pressure",
@@ -505,7 +505,7 @@
       {
         "action": "Posture, drive forward, and start to stack or pass to take the angle away",
         "when_to_use": "When your guard-passing position is strong and your palm is not pinned flat yet; never drive your weight onto a pinned hand",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You break the opponent's attacking frame and continue toward passing the guard",
         "risk": "Driving into a deep wrist lock can accelerate the finish if the hand is already sealed"
       },
@@ -524,7 +524,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Recognize the wrist attack early and, before the palm is pinned flat, posture and drive your weight forward to break the opponent's attacking frame, and continue working to open and pass the closed guard."
       },
       {

@@ -111,7 +111,8 @@ test("his case: Body Lock Pass fails and stays; the pulse comes back to his bott
   await j.engage();
   const before = await at(page);
   expect([before.t.replace(/\s+Top$/, ""), before.member, before.role], "premise: the page stages Butterfly Guard, bottom").toEqual(["Butterfly Guard", "bottom", "bottom"]);
-  await rigAll(j, 0.55, 0.34, 0.5);
+  // (Body Lock Pass and X Pass are worth the same to him: the graph's order puts Body Lock Pass first since v1.436.0)
+  await rigAll(j, 0.55, 0, 0.5);
   await j.pick("Arm Drag to Back");
   const { paths, opp, land } = await opponentTurn(page, j);
   expect(opp, "premise: the opponent goes for Body Lock Pass").toContain("Body Lock Pass");

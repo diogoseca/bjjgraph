@@ -94,7 +94,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Top",
+      "to": "Half Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -263,7 +263,7 @@
         "counter": "Stepping free leg over your head to establish a defensive hook behind your shoulder",
         "effectiveness": "Medium",
         "your_response": "Angle your body further away from their free leg during the initial entry to deny the step-over path. If they begin stepping over, tuck your chin and use your free hand to block their leg. If the hook is established, you may need to abandon the kneebar and transition to a different entanglement variant or sweep.",
-        "targets_outcome": "Half Guard/Top"
+        "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Rolling toward the kneebar direction to relieve hyperextension pressure",
@@ -568,7 +568,7 @@
       {
         "action": "Use your free leg to step over the attacker's head and establish a defensive hook behind their shoulder, then rotate your body to face them while extracting your trapped leg",
         "when_to_use": "When the attacker has begun the kneebar transition but has not fully secured upper body control with their free leg. Requires hip mobility and timing.",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "The defensive hook disrupts the attacker's perpendicular angle and creates space to extract your trapped leg and transition to a passing position",
         "risk": "If the attacker angles away from your stepping leg or has strong frame control, the step-over may fail and waste defensive time"
       }
@@ -580,7 +580,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Top",
+        "outcome": "Half Guard/Bottom",
         "how": "Step your free leg over the attacker's head to establish a defensive hook, rotate to face them, and extract your trapped leg into a half guard passing position where you maintain top pressure and escape the leg entanglement entirely"
       },
       {

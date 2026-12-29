@@ -132,7 +132,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -232,7 +232,7 @@
         "counter": "Defender turns into the attacker during the grip transition to recover guard",
         "effectiveness": "High",
         "your_response": "If the defender begins turning during your grip change, abandon the collar attempt and use your hooks and underhook to prevent the turn. Drive your choking-arm-side hook deep and pull with the underhook to flatten them back out. You can also follow their rotation and transition to a mounted position if they complete the turn.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Defender tucks chin and hunches shoulders to block the collar from seating properly across the neck",
@@ -513,7 +513,7 @@
       {
         "action": "Turn into the attacker during the seatbelt-to-collar transition to recover guard",
         "when_to_use": "During the 1-2 second window when the attacker has released the seatbelt to feed the collar, temporarily reducing their positional control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escapes back control entirely and recovers to closed guard or half guard",
         "risk": "If the attacker maintains the underhook and hook, the turn may stall halfway and expose the neck to the partially established collar grip. Once both sides of your neck are pressed, tap."
       },
@@ -539,7 +539,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn into the attacker during the seatbelt-to-collar grip transition when their upper body control is temporarily reduced. Drive your shoulder toward the mat on the underhook side and hip escape to face the attacker. Use the momentary loss of seatbelt control to clear the hooks and recover to closed guard."
       },
       {

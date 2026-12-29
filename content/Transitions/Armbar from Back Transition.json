@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -179,7 +179,7 @@
         "counter": "Opponent drops to turtle during the transition, curling into defensive posture and pulling arm tight",
         "effectiveness": "Medium",
         "your_response": "If arm control is maintained, continue the armbar finish from the new angle. If arm is lost, transition to turtle top attacks including front headlock, back take, or crucifix",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -439,7 +439,7 @@
       {
         "action": "Drop immediately to turtle position, tucking chin and pulling arms tight while curling into a defensive ball as the attacker attempts the rotation",
         "when_to_use": "When the transition is already in progress and arm retraction has failed, but before the attacker completes the descent to the ground",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Changes the angle and dynamics of the transition, making it significantly harder for the attacker to complete the armbar from the new body configuration",
         "risk": "You are now in turtle with the opponent on top, trading the armbar threat for potential back take or front headlock attacks"
       },
@@ -453,7 +453,7 @@
       {
         "action": "Step laterally in the direction of the attacker's rotation during descent, following their movement to prevent them from achieving perpendicular angle for the armbar",
         "when_to_use": "During the rotational descent phase when the attacker is midway between standing and ground position",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Prevents the attacker from establishing proper armbar angle, forcing a scramble where you can recover turtle or half guard",
         "risk": "Stepping with the rotation may accelerate the descent and leave you in a worse ground position if timing is off"
       }
@@ -464,7 +464,7 @@
         "how": "Retract the targeted arm early by pulling your elbow tight to your ribs the instant you feel the attacker shift from choke to wrist control. Simultaneously turn your shoulders toward the attacker to disrupt their angle. The goal is to deny the arm isolation that initiates the entire sequence, forcing the attacker to either reset to choke attacks or abandon the transition attempt."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "When the transition is already in progress and arm retraction has failed, immediately drop to turtle by bending at the knees, tucking your chin, and curling your body into a tight defensive ball. Pull your trapped arm as close to your body as possible during the drop. The change in elevation and body position disrupts the attacker's rotation mechanics and makes completing the armbar significantly harder from the new configuration."
       }
     ],

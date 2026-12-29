@@ -101,6 +101,20 @@ def tech_deck_key(graph: dict, target: str, cat: str) -> str | None:
     return (node["name"] + "|Attacker") if node else None
 
 
+def whole_shares(model):
+    """The attempt shares as the wire ships them (regenerate_neural_data.py): whole percents, each hand a sum of one again."""
+    moved = 0
+    for hand in model.hands + model.opp_hands:
+        t = sum(a.weight for a in hand)
+        if not t > 0:
+            continue
+        whole = [int(round(100 * a.weight / t)) for a in hand]
+        for a, w in zip(hand, whole):
+            moved += abs(w - 100 * a.weight / t) > 1e-9
+            a.weight = t * w / sum(whole)
+    return moved
+
+
 # --------------------------------------------------------------------------- #
 # the kernel, resolved to flat indices once
 # --------------------------------------------------------------------------- #
@@ -110,10 +124,12 @@ class Flow:
     tagged with the two deck keys whose drilling moves its odds.
     """
 
-    def __init__(self, graph, opts=None, frame="nogi", exclude=()):
+    def __init__(self, graph, opts=None, frame="nogi", exclude=(), whole=False):
         self.graph = graph
         self.opts = opts or Opts(frame=frame)
         self.model = Model(graph, self.opts)
+        # `whole`: this same sum on the wire's rounded shares, to say what the rounding alone moves (`write_reference`)
+        self.rounded = whole_shares(self.model) if whole else 0
         self.states = self.model.states
         self.n = len(self.states)
         self.index = self.model.index
@@ -910,10 +926,20 @@ def write_reference(g, lam=2.0, H=FLOW_H):
             if k not in seen:
                 seen.add(k)
                 union.append(k)
+        # THE CUT AT 40, WITH ONLY THE SHARES ROUNDED: the 60 highest decks of either sum, and that sum's 40th figure
+        wf = Flow(g, Opts(frame=frame, rates="frame"), exclude=excl_pos, whole=True)
+        if not wf.rounded or wf.deck_keys != fl.deck_keys:
+            raise SystemExit("[flow] reference %s: the rounded sum is not the same decks with rounded shares" % key)
+        wgrad = adjoint(wf, [0.0] * len(wf.deck_keys), lam, H, d0=d0)[0]
+        order = sorted(range(len(grad)), key=lambda i: -grad[i])
+        worder = sorted(range(len(wgrad)), key=lambda i: -wgrad[i])
+        near = sorted(set(order[:60]) | set(worder[:60]), key=lambda i: -grad[i])
+        whole = {"cut": round(wgrad[worder[39]], 10),
+                 "decks": {fl.deck_keys[i]: round(wgrad[i], 10) for i in near}}
         rows[key] = {"frame": frame, "rates": "frame", "start": start,
                      "states": len(fl.live_idx), "excluded": len(fl.excluded),
                      "startStates": sum(1 for x in d0 if x > 0), "v0": V0,
-                     "nPosDecks": fl.n_pos_decks, "g": dict(zip(fl.deck_keys, grad))}
+                     "nPosDecks": fl.n_pos_decks, "whole": whole, "g": dict(zip(fl.deck_keys, grad))}
         print("  reference %-14s states %d (excluded %d)  decks %d  start %s on %d state(s)  V0 %+.6f"
               % (key, len(fl.live_idx), len(fl.excluded), len(fl.deck_keys), start,
                  rows[key]["startStates"], V0))
@@ -933,7 +959,8 @@ def write_reference(g, lam=2.0, H=FLOW_H):
                      "or standing starts. `grad` is aligned to `decks`; null = not in that frame. "
                      "The JS kernel rebuilds from the WIRE, whose attempt shares are integer "
                      "percents, so magnitudes differ where a share is small; the RANKING is pinned "
-                     "exactly."),
+                     "exactly. `whole` is this same sum with ONLY the shares rounded as the wire "
+                     "rounds them, for the decks around the cut at 40: what rounding moves there."),
             "lam": lam, "horizon": H, "decks": union, "variants": variants,
         }, fh, indent=0)
         fh.write("\n")

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -155,7 +155,7 @@
         "counter": "Sprawling forward to flatten guard player and drive through hooks",
         "effectiveness": "Low",
         "your_response": "Use their forward pressure to transition to Deep Half Guard entry, as sprawl actually assists this transition",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -417,7 +417,7 @@
       {
         "action": "Post hand behind and rotate hips during mid-sweep to convert landing to half guard",
         "when_to_use": "When elevation has already begun and prevention is no longer possible - you are being lifted and swept backward",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You land in half guard rather than full mount, significantly reducing positional damage and maintaining guard recovery options",
         "risk": "If opponent maintains strong grip control, the post may be insufficient and you still land in mount. The posted arm is also temporarily unavailable for defense"
       },
@@ -435,7 +435,7 @@
         "how": "Deny the sweep entirely through early base adjustment, hook removal, or grip stripping. Widen stance and drop hips before elevation begins, then immediately work to address hooks and begin your passing sequence. The key is acting during the setup phase rather than waiting for the sweep to initiate."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When caught mid-sweep and full prevention is impossible, rotate your hips during the fall and aggressively insert your near knee across the opponent's body as you land. This knee insertion converts the landing from full mount to half guard, giving you a significantly better defensive position to work from. Time the knee insertion to coincide with the moment of landing when the sweeper's control transitions from hooks to mount establishment."
       }
     ],

@@ -34,19 +34,20 @@ import { handNumbersIn, journey } from "../dsl"
 
 type W = any
 const SIZES = [{ name: "phone", width: 390, height: 631, touch: true }, { name: "computer", width: 1440, height: 900, touch: false }] as const
-type Frame = { t: number; hand: string; own: string[]; wins: string[]; threats: string[]; risks: string[]; line: string; press: string }
+type Frame = { t: number; hand: string; own: string[]; wins: string[]; dealt: string[]; threats: string[]; risks: string[]; line: string; press: string }
 
 /** Runs before any script of the page: what the hand on the table looks like, one entry for every frame on which that changed. */
 const WATCH = () => {
   const w = window as W, L: Frame[] = (w.__hands = []), t0 = performance.now()
-  let u = 0.37, was = ""
+  let u = 0.58, was = ""   // (Headquarters, top: ten cards, not dealt in order. The start before it, 0.37, dealt only hands in order in v1.436.0)
   Math.random = () => (u = (u * 9301 + 0.49297) % 1)   // the same place and the same draws on every run
   const look = () => {
     const a = w.__neural, el = a?.optionsRef?.current as HTMLElement | undefined, cards = (g: string) => [...(el?.querySelectorAll(`[data-choice-group="${g}"] .ng-choice-card`) || [])] as HTMLElement[]
     const name = (c: HTMLElement) => (c.querySelector(".ngchoice-title")?.textContent || "").trim(), text = (c: HTMLElement, s: string) => (c.querySelector(s)?.textContent || "").trim()
     const own = cards("you"), threats = cards("opponent")
     if (own.length) {
-      const f = { hand: a._choiceHandId, own: own.map(name), wins: own.map((c) => text(c, "[data-choice-win]")), threats: threats.map(name), risks: threats.map((c) => text(c, "[data-threat-win]")),
+      const wins = own.map((c) => text(c, "[data-choice-win]"))
+      const f = { hand: a._choiceHandId, own: own.map(name), wins, dealt: [...(a._choiceDealt?.keys() || [])].map((o: W) => wins[a._optList.indexOf(o)] ?? ""), threats: threats.map(name), risks: threats.map((c) => text(c, "[data-threat-win]")),
         line: (el!.querySelector("[data-choice-value-status]")?.textContent || "").trim(), press: (el!.querySelector(".ng-value-press-word")?.textContent || "").trim() }
       const now = JSON.stringify(f)
       if (now !== was) { was = now; L.push({ t: Math.round(performance.now() - t0), ...f }) }
@@ -133,6 +134,8 @@ for (const s of SIZES) {
       const full = [...seen].filter(([, frames]) => frames[0].wins.length > 1 && !dashes.some(([, f]) => f === frames))
       expect(full.length, "premise: two hands and more came with their numbers").toBeGreaterThan(1)
       for (const [hand, frames] of full) sorted(frames[0], hand)
+      // (hands that are dealt in order prove nothing: an app that sorts none of them passed here on v1.436.0's graph, at the start before this)
+      expect(full.some(([, [f]]) => f.dealt.length === f.wins.length && !falls(f.dealt)), `premise: a hand at least was dealt in another order: ${full.map(([, [f]]) => f.dealt).join(" | ")}`).toBe(true)
       expect(asked.filter((p) => p.endsWith("/app/hand-odds.js")).length, "the file is asked for once").toBe(1)
       expect(asked.filter((p) => /\/game-(values|model|worker|study)|\/choice-values|\/neural\/mdp\//.test(p)), "ALONE").toEqual([])
     })

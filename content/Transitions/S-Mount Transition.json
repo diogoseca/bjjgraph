@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -155,7 +155,7 @@
         "counter": "Opponent turns toward you and attempts to recover guard by shooting hips under your transition",
         "effectiveness": "High",
         "your_response": "Abort S-Mount attempt and transition to technical mount or back control as they expose their back",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent straightens trapped arm and pulls it across their body to escape isolation",
@@ -435,7 +435,7 @@
       {
         "action": "Turn aggressively into the attacker by driving your near-side shoulder toward them while hip escaping toward their legs to collapse the perpendicular angle",
         "when_to_use": "When the attacker has begun the leg swing but has not fully settled their hips perpendicular - the transition is in progress but not complete",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover to half guard by getting underneath the attacker and capturing their leg during the scramble created by disrupting the perpendicular angle",
         "risk": "If you turn too aggressively without controlling the arm situation, you may expose your back for a back take or gift wrap"
       },
@@ -449,7 +449,7 @@
       {
         "action": "Execute a deep hip escape toward the attacker's legs while maintaining elbow-knee connection on the near side to prevent arm isolation and create space for guard recovery",
         "when_to_use": "When S-Mount is partially established but the attacker has not yet pinched knees tightly or settled full hip weight on your shoulder",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough space to insert your legs between you and the attacker, recovering to half guard or open guard before the submission can be initiated",
         "risk": "If the hip escape is not deep enough, the attacker follows with their hips and establishes an even tighter S-Mount with better arm control"
       }
@@ -460,7 +460,7 @@
         "how": "Bridge explosively toward the posted leg side during the early transition phase when the attacker's weight is loaded forward and their base is compromised. Combine with framing on their hip to push them back to the standard Modified Mount configuration. This works best when you react to the first recognition cue before the legs begin moving."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Turn aggressively into the attacker and hip escape toward their legs during the mid-transition phase. As their body angle changes from parallel to perpendicular, drive underneath them and capture a leg between yours. This requires committing to the turn while keeping your near arm protected to avoid giving up the armbar during the scramble."
       }
     ],

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -142,7 +142,7 @@
         "counter": "Granby roll away from stacking pressure to reset guard",
         "effectiveness": "Medium",
         "your_response": "Follow their roll direction and transition to a leg drag or toreando pass as they turn",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Posting on your hips with hands to prevent forward pressure",
@@ -154,7 +154,7 @@
         "counter": "Technical standup using the stacking momentum to come up on top",
         "effectiveness": "Low",
         "your_response": "Drive your weight down and forward if they attempt to post - a fully committed stack prevents standing",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -409,7 +409,7 @@
       {
         "action": "Granby roll in the direction of stacking pressure to reset to closed guard",
         "when_to_use": "Mid-phase when stack is developing and your hips are beginning to compress but you still have shoulder mobility to initiate the roll",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You escape the stack entirely and recover to closed guard where you can re-establish offensive grips and restart your guard game",
         "risk": "If timed too late when fully compressed, you lack the space and mobility to complete the roll and remain stacked with wasted energy"
       },
@@ -427,7 +427,7 @@
         "how": "Prevent the stack entirely by maintaining active, separated legs that deny the passer control. Use constant hip elevation and leg pummeling to keep at least one leg free for threading. Frame against their shoulders to interrupt forward pressure and buy time for leg recovery."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a Granby roll during the mid-phase of the stack when your hips are being compressed but you still have shoulder mobility. Roll in the direction of their pressure, allowing their momentum to carry them over you while your legs naturally retract. As you complete the roll, immediately lock your ankles behind their back to establish closed guard."
       }
     ],

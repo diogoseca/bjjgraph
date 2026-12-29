@@ -438,7 +438,7 @@
         },
         "outcomes": [
           {
-            "to": "Outside Ashi-Garami/Top",
+            "to": "Outside Ashi-Garami/Bottom",
             "probability": {
               "gi": 59,
               "nogi": 59

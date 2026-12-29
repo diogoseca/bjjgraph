@@ -158,7 +158,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -240,7 +240,7 @@
         "counter": "Explosive hip rotation into 50-50 entanglement during the grip transition window",
         "effectiveness": "Medium",
         "your_response": "Maintain hip pressure and tighten leg triangle before switching grips to minimize the transition window, follow their rotation with your hips to maintain perpendicular alignment",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Two-handed grip fighting to strip the heel cup before rotational pressure begins",
@@ -500,7 +500,7 @@
       {
         "action": "Explosive hip rotation into 50-50 during grip transition window",
         "when_to_use": "The instant you recognize the grip switch beginning, before the outside heel cup is established",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Neutralizes the inside position advantage and creates symmetrical entanglement or full guard recovery",
         "risk": "If timing is late, you may expose yourself to a tighter outside heel hook with your rotation adding force to the finish"
       },
@@ -533,7 +533,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the grip transition window by explosively rotating into 50-50, then continuing rotation to extract your leg and pull opponent into your closed guard before they re-establish leg entanglement"
       }
     ],

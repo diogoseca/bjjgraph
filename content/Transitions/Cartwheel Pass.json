@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -154,7 +154,7 @@
         "counter": "Opponent Granby rolls under your landing trajectory, recovering guard as you land",
         "effectiveness": "Low",
         "your_response": "Follow their roll and reestablish top position, using their momentum to settle into north-south or repeat passing sequence",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -393,7 +393,7 @@
       {
         "action": "Catch the passer's hips or legs with your own legs as they land, immediately wrapping closed guard before they can establish crossface and hip control",
         "when_to_use": "When the cartwheel has completed and the passer is landing beside you but has not yet consolidated side control pressure",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover closed guard despite the pass being completed, denying the passer any positional advantage and resetting the engagement",
         "risk": "If the passer lands with heavy pressure and immediate crossface, your legs may be too late to close around their waist"
       }
@@ -404,7 +404,7 @@
         "how": "Track the passer's lateral movement early by rotating your inversion angle to face them continuously. Extend at least one leg toward their circling path to deny the passing lane. If they plant a hand, immediately shoot your near leg into their hip line to intercept the rotation. The key is reacting during their setup phase - once you block the lane, they must disengage and reset, returning you to your original inverted guard position with full offensive capability."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "If the cartwheel is already in motion and cannot be stopped, immediately begin curling your body to face the direction they are landing. As they touch down, shoot both legs around their waist before they can sprawl their hips away or establish crossface. Your arms frame against their shoulder and hip to create enough space for your legs to close. This is damage control rather than prevention, but closed guard is a strong recovery position that denies them the side control advantage they were seeking."
       }
     ],

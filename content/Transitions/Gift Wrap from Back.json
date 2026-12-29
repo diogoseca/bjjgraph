@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -183,7 +183,7 @@
         "counter": "Opponent explosively bridges and rotates during the arm threading moment",
         "effectiveness": "Medium",
         "your_response": "Abandon the gift wrap attempt immediately and prioritize re-securing hooks and seatbelt control. Drive your hips forward and chest down to absorb the bridge energy. If rotation continues, follow their movement and look to re-establish back control or transition to a mounted position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent grabs their own wrist, gi, or shorts to anchor the target arm against their body",
@@ -413,21 +413,21 @@
       {
         "action": "Explosive bridge and hip escape during the seatbelt release moment",
         "when_to_use": "When you feel the attacker's seatbelt grip open as they free the threading arm—this is the moment of weakest upper body control during the transition",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Exploits the momentary control gap to escape hips, remove a hook, and rotate to face the attacker, recovering to half guard or turtle position",
         "risk": "If the bridge is mistimed and the attacker maintains hooks and seatbelt, the explosive movement wastes energy and may actually help the attacker complete the wrap by extending your arm"
       },
       {
         "action": "Turn aggressively toward the attacker during the threading to prevent arm from crossing the centerline",
         "when_to_use": "When the arm threading has begun but has not yet crossed your midline—the arm is partially through but the wrap is not locked",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Your rotation toward the attacker shortens the threading path and may allow you to retract the arm while simultaneously beginning to face the attacker for guard recovery",
         "risk": "Aggressive rotation can accelerate the attacker's transition to technical mount if they follow the rotation while maintaining the partial arm trap"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time your escape to coincide with the attacker's seatbelt release during the arm threading transition. Bridge explosively and rotate your hips toward the attacker, using the momentary loosened upper body control to insert a knee between your bodies and establish half guard. This works best when combined with hook removal on the same side as your hip escape."
       },
       {

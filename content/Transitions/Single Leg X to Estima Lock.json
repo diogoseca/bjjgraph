@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -160,7 +160,7 @@
         "counter": "Opponent posts on your hips with their free leg and drives forward to flatten and pass",
         "effectiveness": "Medium",
         "your_response": "Frame against the free leg with your shin and reset the inside hook; if they clear your legs entirely, follow them up and meet them in a top open-guard scramble rather than getting flattened underneath.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent grips your wrists to peel the figure-four off the foot",
@@ -328,7 +328,7 @@
       {
         "action": "Stay heavy, frame on their legs, and drive forward to pass when they over-commit to the foot",
         "when_to_use": "When the attacker abandons leg isolation to chase the grip and your free leg can post and frame",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You clear the hooks, flatten the entanglement, and arrive in a top open-guard position with passing pressure",
         "risk": "Driving forward without clearing the foot first can deepen the inverted lock and accelerate the submission"
       }
@@ -339,7 +339,7 @@
         "how": "Recognize the heel grip immediately and either boot your foot free or circle your knee to the mat before the calf clamp and figure-four consolidate. Denying the inversion leaves the attacker back in Single Leg X-Guard without the lock, neutralizing the entry."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "When the attacker over-commits to the foot and stops isolating your leg, stay heavy, frame on their legs with your free leg, and drive forward to clear the hooks and pass into a top open-guard position."
       }
     ],

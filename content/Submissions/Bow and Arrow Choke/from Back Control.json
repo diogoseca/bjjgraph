@@ -121,7 +121,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -220,7 +220,7 @@
         "counter": "Opponent turns into you during the leg grab transition to recover guard",
         "effectiveness": "Medium",
         "your_response": "Maintain the collar grip and use your remaining hook to slow their rotation. If they complete the turn, transition to a cross collar choke from the new position using the already-established collar grip.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent tucks chin tightly and bridges to prevent collar from sliding past the jaw",
@@ -497,7 +497,7 @@
       {
         "action": "Turn into the attacker during the hook release transition",
         "when_to_use": "When the attacker releases one hook to grab your far leg, creating a momentary reduction in lower body control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escape back control entirely by turning to face the attacker, recovering closed guard and neutralizing the choke threat",
         "risk": "If the turn is too slow, the attacker may maintain the collar grip and finish a cross collar choke variation from the new angle. If both sides of your neck are pressed while you turn, tap."
       },
@@ -523,7 +523,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn into the attacker during the transition phase when one hook is released, using the grip change window to rotate and face them, establishing closed guard and completely neutralizing the choke threat"
       },
       {

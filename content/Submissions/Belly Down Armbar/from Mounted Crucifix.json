@@ -113,7 +113,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -224,7 +224,7 @@
         "counter": "Grip fighting the wrist to prevent extension",
         "effectiveness": "Low",
         "your_response": "From belly down with full hip pressure, their grip strength cannot overcome your hip extension force. Peel their grip by pulling toward their pinky finger side, or keep a slow, steady pressure until it opens, and stop the moment it does.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -494,7 +494,7 @@
       {
         "action": "Explosive bridge to disrupt the transition",
         "when_to_use": "At the moment the attacker initiates the hip slide—before the rotation begins is the optimal window",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "The bridge destabilizes the attacker's base, potentially toppling them off mount and allowing guard recovery",
         "risk": "A poorly timed bridge after the rotation has started may accelerate the attacker into the belly down position"
       },
@@ -517,7 +517,7 @@
         "how": "Retract the elbow during the rotation phase when the attacker's leg control loosens. Keep the arm tight to your body and re-establish defensive posture in the crucifix. While still a bad position, you have prevented the submission and can work standard crucifix escapes."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time an explosive bridge to the moment the attacker slides their hips and shifts their weight laterally. The off-center weight distribution makes them vulnerable to being toppled. Follow the bridge by immediately closing your guard around their waist to establish closed guard."
       }
     ],

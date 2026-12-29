@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -178,7 +178,7 @@
         "counter": "Opponent strips hooks during vertical transition by straightening legs and pushing feet outward with hands",
         "effectiveness": "High",
         "your_response": "Immediately transition to body lock around waist if hooks are stripped, then retake hooks once standing or execute mat return before losing all lower body control",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent breaks seatbelt grip by stripping the underhook arm during stand-up when torso angle shifts",
@@ -196,7 +196,7 @@
         "counter": "Opponent turns shoulders toward attacker during mid-transition to face them and break back exposure",
         "effectiveness": "Medium",
         "your_response": "Follow the rotation by circling with opponent while tightening seatbelt. If rotation progresses significantly, transition to front headlock or body lock control rather than fighting a losing back position",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -397,7 +397,7 @@
       {
         "action": "Strip hooks during mid-transition by straightening legs and pushing attacker's feet outward",
         "when_to_use": "When the transition reaches approximately forty-five degrees and the attacker's hooks are loosening due to the vertical angle change",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Attacker loses lower body control and you can turn to face them, recover guard, or establish a neutral position",
         "risk": "Releasing hands from neck defense to address hooks exposes you to immediate choking attacks during the transition"
       },
@@ -411,21 +411,21 @@
       {
         "action": "Hip turn and shoulder rotation to face the attacker during the transition",
         "when_to_use": "When the attacker's seatbelt grip loosens during the angle change of the mid-transition phase and their upper body control is compromised",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Breaks back exposure and creates opportunity to establish guard, reach clinch, or achieve neutral position",
         "risk": "If the turn is incomplete, the attacker can use your rotation to tighten their controls from a different angle"
       },
       {
         "action": "Grip strip the seatbelt underhook arm while maintaining neck defense with opposite hand",
         "when_to_use": "When attacker's underhook arm loosens during the positional angle change between ground and standing positions",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Breaking the seatbelt reduces attacker's upper body control significantly, enabling follow-up hip turn and guard recovery",
         "risk": "One-handed neck defense is vulnerable to the attacker's choking arm if the grip strip takes too long to complete"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time hook strips and hip turns to the mid-transition phase when the attacker's controls are weakest. Strip at least one hook during the angle change, then immediately turn your hips and shoulders toward the attacker to break back exposure. Follow with hip escape and leg insertion to establish half guard before the attacker can recapture back control."
       },
       {

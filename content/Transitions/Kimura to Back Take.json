@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -165,7 +165,7 @@
         "counter": "Opponent rolls quickly in opposite direction (away from Kimura)",
         "effectiveness": "Medium",
         "your_response": "This counter-roll can actually work in your favor if anticipated. Follow their momentum and look for armbar opportunities or mount position as they roll away from the lock. Their arm often extends during the counter-roll, creating direct Kimura finish opportunities.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent tucks trapped elbow tight and refuses to move",
@@ -468,7 +468,7 @@
       {
         "action": "Turn into the attacker by rotating your body to face them during the roll, establishing frames on their shoulder and hip",
         "when_to_use": "During the rolling phase when you must move but can choose the direction of your rotation",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You face the attacker and recover half guard or closed guard, completely negating the back take while the Kimura grip becomes less effective from inside guard",
         "risk": "If you turn too slowly or without frames, the attacker can follow your turn and still establish back control or mount"
       },
@@ -493,7 +493,7 @@
         "how": "Strip the Kimura grip through two-on-one fighting or wrist peel before the attacker can apply enough pressure to force your roll. Alternatively, turtle defensively with tight elbows to deny hooks and patiently work to strip the grip from the stalled position. The attacker remains in Kimura Trap Top but without the back take pathway."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "During the rolling phase, direct your rotation toward the attacker rather than away from them. Establish frames on their shoulder and hip as you turn, insert your knee shield or half guard hook on their trapped leg, and recover to a standard half guard position. The Kimura grip becomes significantly less dangerous from inside your guard, and you can work standard grip strips and sweeps."
       }
     ],

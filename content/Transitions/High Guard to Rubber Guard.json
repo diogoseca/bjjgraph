@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -183,13 +183,13 @@
         "counter": "Stripping overhook and pushing hips through to open guard during ankle unlock phase",
         "effectiveness": "Medium",
         "your_response": "Transition immediately to triangle setup as their arm extraction creates the one-arm-in one-arm-out configuration. The arm movement needed to strip the overhook exposes them to the triangle entry.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Standing up explosively to create distance and make high guard position mechanically impossible",
         "effectiveness": "High",
         "your_response": "If caught early, follow with sweeps from high guard such as overhead sweep or transition to conventional closed guard attacks. If they achieve full standing, accept open guard bottom and re-engage with feet on hips.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Stacking pressure by driving forward and folding the bottom player to prevent hip angling and leg threading",
@@ -421,7 +421,7 @@
       {
         "action": "Post one foot on the mat and drive explosively to standing position while maintaining hands on opponent's hips for balance",
         "when_to_use": "When you feel the guard climbing high on your back and cannot recover posture from kneeling position",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Creates distance making rubber guard entry mechanically impossible and may break the guard entirely for passing",
         "risk": "Standing creates opportunity for opponent to attempt overhead sweeps if their grips are well established"
       },
@@ -435,7 +435,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Stand up explosively when you feel the guard climbing high, breaking the ankle lock and creating distance that completely denies rubber guard entry while establishing an advantageous open guard passing position."
       },
       {

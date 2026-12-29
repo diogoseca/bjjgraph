@@ -112,7 +112,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -206,7 +206,7 @@
         "counter": "Opponent bridges explosively and rolls toward the non-choking leg side to escape the back position entirely",
         "effectiveness": "Low",
         "your_response": "Keep the triangle closed without squeezing and ride the bridge by following their movement: their head is between your legs. The figure-four structure survives positional changes. Re-establish chest contact after the movement settles and resume the finishing sequence.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -485,7 +485,7 @@
       {
         "action": "Turn and roll toward the non-choking leg side to disrupt the attacker's angle and create a positional scramble",
         "when_to_use": "As the legs close, before the triangle is sealed and while there is space between their chest and your back: one try. Once it is sealed, tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "The rotation breaks chest-to-back connection and can collapse the triangle, allowing escape to guard or neutral position",
         "risk": "If the rotation is incomplete, it can expose the neck at a worse angle and accelerate the choke. Commit fully to the turn or do not attempt it"
       },
@@ -508,7 +508,7 @@
         "how": "Successfully extract the trapped arm or break the figure-four ankle lock, neutralizing the choke and returning to a standard back control escape scenario"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a committed roll toward the non-choking leg side before the triangle is sealed, collapsing the triangle structure and recovering to a guard position"
       }
     ],

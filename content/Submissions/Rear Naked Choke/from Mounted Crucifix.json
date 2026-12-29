@@ -127,7 +127,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -233,7 +233,7 @@
         "counter": "Arm extraction attempt during the choking arm transition when leg pressure loosens",
         "effectiveness": "Medium",
         "your_response": "Pinch knees tighter to maintain arm trap. If one arm begins escaping, do not speed up the squeeze: hold what you have and trap the arm again. Alternatively, transition to armbar on the escaping arm to punish the extraction.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Turning into the choke side to reduce forearm leverage on the neck",
@@ -517,7 +517,7 @@
       {
         "action": "Explosive bridge timed to opponent's grip transition",
         "when_to_use": "When opponent releases one hand from positional control to begin threading the choke, creating a momentary balance vulnerability",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts opponent's base and may create enough space for arm extraction and guard recovery, potentially reversing to closed guard",
         "risk": "Uses significant energy and if bridge fails you are exhausted with the same positional disadvantage plus opponent may accelerate the choke; when it locks, tap with your voice or a foot"
       },
@@ -543,7 +543,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a well-timed explosive bridge during the attacker's grip transition phase, extract trapped arms during the disruption, catch the attacker as they fall forward or rebalance, and close your guard around their waist to establish closed guard control"
       }
     ],

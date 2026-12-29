@@ -115,7 +115,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -220,7 +220,7 @@
         "counter": "Defender traps one arm and executes a bridge-and-roll escape while you are focused on grip work",
         "effectiveness": "High",
         "your_response": "Maintain awareness of base throughout grip work. If they trap an arm, immediately post your free hand on the mat to prevent the roll and use your posted leg base to stabilize. Release the trapped grip if necessary to preserve position",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -485,7 +485,7 @@
       {
         "action": "Bridge toward posted leg and hip escape to recover half guard during grip transition",
         "when_to_use": "When the attacker commits both hands to collar work and their base control momentarily weakens",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers guard position where the cross collar choke is no longer viable from the attacker's current position",
         "risk": "If the bridge fails, you have used significant energy and may have opened space that the attacker uses to advance to high mount. Once both sides of your neck are pressed, tap."
       },
@@ -504,7 +504,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully bridge and hip escape during the grip-fighting phase when the attacker's hands are occupied with collar insertion rather than base maintenance, recovering full guard where the choke threat is neutralized"
       },
       {

@@ -115,7 +115,7 @@
       "result": "success"
     },
     {
-      "to": "Body Triangle/Bottom",
+      "to": "Body Triangle/Top",
       "probability": {
         "gi": 23,
         "nogi": 23
@@ -216,13 +216,13 @@
         "counter": "Two-on-one wrist control — opponent grabs choking wrist with both hands to stall advancement",
         "effectiveness": "High",
         "your_response": "Pulse body triangle squeeze to force them to release one hand for breathing management, or switch attack angle to opposite side. Use your free hand to peel their grip finger by finger rather than fighting the full two-on-one directly.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Deep chin tuck with shoulder shrug — opponent buries chin to chest and raises shoulders to block forearm entry",
         "effectiveness": "Medium",
         "your_response": "Use forehead frame with non-choking hand to tilt their head and open the chin angle. Alternatively, transition to short choke variation where forearm pressure across the jaw acts as a lever. The body triangle squeeze limits the power they can generate to maintain chin tuck.",
-        "targets_outcome": "Body Triangle/Bottom"
+        "targets_outcome": "Body Triangle/Top"
       },
       {
         "counter": "Triangle clearing attempt — opponent redirects both hands to attack the figure-four leg lock at the ankle",
@@ -448,14 +448,14 @@
       {
         "action": "Two-on-one wrist control on the choking arm to stall advancement",
         "when_to_use": "Early in the sequence when opponent's choking hand begins advancing toward your neck from the seatbelt position",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Stalls the choke and forces opponent to reset their entire hand fighting sequence, buying time for triangle clearing",
         "risk": "Committing both hands to the wrist means if opponent breaks free or switches sides, your neck is momentarily undefended"
       },
       {
         "action": "Deep chin tuck with shoulder shrug to block forearm entry under the chin",
         "when_to_use": "When you feel the choking forearm beginning to slide toward or under your chin from any angle",
-        "targets_outcome": "Body Triangle/Bottom",
+        "targets_outcome": "Body Triangle/Top",
         "if_successful": "Prevents the choking arm from achieving proper position across the carotid arteries, maintaining defensive barrier",
         "risk": "Opponent uses head frame to tilt your chin open or switches to short choke variation that uses jaw pressure as a lever"
       },
@@ -485,7 +485,7 @@
         "how": "Clear the body triangle by attacking the figure-four lock at the ankle, use the space created to turn your hips and face the opponent, recovering to closed guard where neither the choke nor the body triangle can be maintained"
       },
       {
-        "outcome": "Body Triangle/Bottom",
+        "outcome": "Body Triangle/Top",
         "how": "Successfully defend all choke attempts through disciplined chin tuck and hand fighting, forcing the attacker to reset their choking sequence while you maintain defensive position and work incrementally toward clearing the triangle"
       }
     ],

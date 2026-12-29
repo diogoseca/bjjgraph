@@ -28,7 +28,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -149,7 +149,7 @@
         "counter": "Opponent bridges explosively during transition to disrupt your base",
         "effectiveness": "Medium",
         "your_response": "Post with free hand toward their head, drive hips down to absorb bridge, and use their settling movement to complete the arm threading before they can bridge again",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent rotates shoulder forward to slip out of the wrap",
@@ -415,7 +415,7 @@
       {
         "action": "Explosive bridge toward the side of the threading arm, timed to coincide with the attacker's arm reaching under your armpit when their base is most compromised",
         "when_to_use": "Mid-phase - when the attacker is actively threading but has not yet completed the grip transfer to their threading hand",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Bridge disrupts mount base and creates space to insert knee for half guard recovery, escaping the mount entirely",
         "risk": "Mistimed bridge wastes energy and may accelerate the wrap if the attacker absorbs the bridge while completing the thread"
       },
@@ -429,7 +429,7 @@
       {
         "action": "Hip escape and knee insertion on the side opposite the wrap attempt, using the attacker's lateral weight shift as the opening to create space",
         "when_to_use": "When the attacker commits weight to one side during the threading motion, leaving the opposite hip lighter",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Recover half guard by inserting knee before the attacker can re-center their weight, transitioning from mount bottom to half guard bottom",
         "risk": "If the hip escape is incomplete, you may end up in a worse position with the Gift Wrap partially established and your guard not fully recovered"
       }
@@ -440,7 +440,7 @@
         "how": "Prevent the arm isolation by keeping elbows pinned to ribs and fighting wrist control early. If you can deny the initial grip and armpit threading, the attacker remains in High Mount without the Gift Wrap advantage, giving you a chance to work standard mount escapes."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge and hip escape to coincide with the attacker's weight shift during the threading motion. As they commit to one side to thread their arm, bridge toward that side to disrupt their base, then immediately shrimp and insert your knee to recover half guard before they can re-establish mount."
       }
     ],

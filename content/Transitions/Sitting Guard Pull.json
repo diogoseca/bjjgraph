@@ -22,7 +22,7 @@
       "result": "success"
     },
     {
-      "to": "Standing Position/Top",
+      "to": "Standing Position/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -146,13 +146,13 @@
         "counter": "Opponent immediately backs away to break grips and disengage",
         "effectiveness": "Medium",
         "your_response": "Maintain grip tension during your sit and use active foot placement on their hips or aggressive hook insertion to prevent complete disengagement. If they break grips, immediately stand back up using technical standup rather than remaining seated without connection.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       },
       {
         "counter": "Opponent steps back and circles to initiate standing pass or force guard opening",
         "effectiveness": "Medium",
         "your_response": "Use your grips to pull opponent back into engagement range while pivoting on your hips to track their movement. Maintain feet on their hips or knees to control distance. If they create too much distance, consider standing back up to reset.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       },
       {
         "counter": "Opponent immediately drives forward with heavy chest pressure for smash pass",
@@ -404,7 +404,7 @@
       {
         "action": "Strip grips and disengage before the sit completes - break the collar or sleeve grip using two-on-one grip breaks while stepping back to create distance",
         "when_to_use": "As soon as you recognize the guard pull setup, before or during the opponent's initial descent phase",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "Opponent is left sitting on the mat without connection, giving you time to re-engage on your terms or initiate a standing pass",
         "risk": "If grip break is incomplete, opponent may still control one hand and pull you into their guard during the sit"
       },
@@ -425,14 +425,14 @@
       {
         "action": "Maintain distance and refuse to engage, forcing the seated opponent to either stand back up or scoot forward on the mat",
         "when_to_use": "When opponent pulls guard without strong grips or when you have a points lead and do not need to engage their guard game",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "Opponent must expend energy scooting forward or stand back up, resetting the engagement on your terms",
         "risk": "Referee may penalize stalling if you disengage for too long without attempting to pass or engage"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Standing Position/Top",
+        "outcome": "Standing Position/Bottom",
         "how": "Break grips early and disengage before or during the opponent's sit. Strip the primary collar or sleeve grip using a two-on-one break while stepping back out of range. The opponent lands without connection and must either scoot forward or stand back up, giving you positional advantage and the ability to re-engage on your terms."
       },
       {

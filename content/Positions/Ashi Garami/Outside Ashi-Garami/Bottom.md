@@ -21,32 +21,38 @@ description: "Outside Ashi-Garami Bottom controls one leg from your back or side
     {
       "@type": "HowToStep",
       "name": "Execute Outside Heel Hook from Outside Ashi-Garami",
-      "text": "From this position, attempt Outside Heel Hook from Outside Ashi-Garami. This technique is attempted in 38% of exchanges from this position.",
+      "text": "From this position, attempt Outside Heel Hook from Outside Ashi-Garami. This technique is attempted in 31% of exchanges from this position.",
       "position": 1
     },
     {
       "@type": "HowToStep",
       "name": "Execute Inside Ashi Entry",
-      "text": "From this position, attempt Inside Ashi Entry. This technique is attempted in 18% of exchanges from this position.",
+      "text": "From this position, attempt Inside Ashi Entry. This technique is attempted in 15% of exchanges from this position.",
       "position": 2
     },
     {
       "@type": "HowToStep",
       "name": "Execute Straight Ankle Lock Entry",
-      "text": "From this position, attempt Straight Ankle Lock Entry. This technique is attempted in 20% of exchanges from this position.",
+      "text": "From this position, attempt Straight Ankle Lock Entry. This technique is attempted in 17% of exchanges from this position.",
       "position": 3
     },
     {
       "@type": "HowToStep",
       "name": "Execute Kneebar Setup",
-      "text": "From this position, attempt Kneebar Setup. This technique is attempted in 12% of exchanges from this position.",
+      "text": "From this position, attempt Kneebar Setup. This technique is attempted in 10% of exchanges from this position.",
       "position": 4
     },
     {
       "@type": "HowToStep",
       "name": "Execute Counter Sweep from Outside Ashi",
-      "text": "From this position, attempt Counter Sweep from Outside Ashi. This technique is attempted in 12% of exchanges from this position.",
+      "text": "From this position, attempt Counter Sweep from Outside Ashi. This technique is attempted in 10% of exchanges from this position.",
       "position": 5
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Execute Outside to Ushiro Ashi",
+      "text": "From this position, attempt Outside to Ushiro Ashi. This technique is attempted in 8% of exchanges from this position.",
+      "position": 6
     }
   ],
   "totalTime": "PT2M"

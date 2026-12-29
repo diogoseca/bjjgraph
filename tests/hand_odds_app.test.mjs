@@ -92,7 +92,9 @@ test("an answer starts a new sum in short breaths, and the hand reads the new on
 
 test("arrivals are not changes: the sum goes on with the roll, and a place it does not reach gets its own", () => {
   const seat = place("closed-guard", "bottom"); fresh(seat, { maxMoves: 12 }); a._sharp = { [a._posKey]: .1 };
-  const odds = make(), rnd = draws(4); odds.finish(0); let arrived = 0;
+  // (`step` takes any move of the hand, the opponent's too. The opponent of the app takes one of its three best, so the sum holds no other:
+  // 3 of the 36 moves here lead to such a place. The draw is one whose moves the roll can hold.)
+  const odds = make(), rnd = draws(5); odds.finish(0); let arrived = 0;
   for (let on; arrived < 3 && (on = step(a, rnd)) !== null;) if (on) {
     assert.equal(odds.ready(1), true, `arrival ${arrived + 1}, before it is counted`); a.decaySharp(); arrived++;
     assert.equal(odds.ready(0), true, `arrival ${arrived}, after`); assert.equal(odds.busy(), false);

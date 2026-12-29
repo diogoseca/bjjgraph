@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Butterfly Guard/Top",
+      "to": "Butterfly Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -183,7 +183,7 @@
         "counter": "Opponent posts hard and stands to back away from your seated guard",
         "effectiveness": "Low",
         "your_response": "Follow with your hooks and overhook to maintain arm connection; if they fully disengage, you keep guard. If they leave the arm behind as they rise, the shoulder lock often deepens, converting their retreat into your finish.",
-        "targets_outcome": "Butterfly Guard/Top"
+        "targets_outcome": "Butterfly Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -379,7 +379,7 @@
       {
         "action": "Dig a deep free-arm underhook and drive forward to flatten the hooks",
         "when_to_use": "When the shoulder lock is partially set but you still have a free arm and forward base available",
-        "targets_outcome": "Butterfly Guard/Top",
+        "targets_outcome": "Butterfly Guard/Bottom",
         "if_successful": "Your underhook and chest pressure kill the hip angle, stall the isolation, and open a path to pass the now-flattened butterfly guard",
         "risk": "Driving forward into a fully set lock can deepen the shoulder pressure and accelerate an omoplata or back-take"
       }
@@ -390,7 +390,7 @@
         "how": "Defeat the entry at its source by fighting the overhook early and retracting your elbow straight back toward your hip before the figure-four closes. Keeping your posture and refusing to feed a straight arm returns the exchange to a neutral butterfly guard with no shoulder lock established."
       },
       {
-        "outcome": "Butterfly Guard/Top",
+        "outcome": "Butterfly Guard/Bottom",
         "how": "When the entry is only partially set, dig a deep free-arm underhook and drive forward to flatten the bottom player's hooks. Killing the hip angle stalls the shoulder isolation and lets you advance into a butterfly pass before Williams Guard can consolidate."
       }
     ],

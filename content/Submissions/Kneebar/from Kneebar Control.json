@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -221,7 +221,7 @@
         "counter": "Opponent uses explosive hip movement and free leg push to extract their captured leg from grip configuration",
         "effectiveness": "Medium",
         "your_response": "Tighten elbow squeeze immediately upon feeling extraction attempt. If partial extraction occurs, switch to straight ankle lock on the exposed foot before they fully clear the entanglement.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent posts on their free leg and bridges explosively to create separation distance from attacker's hips",
@@ -462,7 +462,7 @@
       {
         "action": "Explosive leg extraction using hip movement and free leg push to pull captured leg from attacker's grip",
         "when_to_use": "While the knee is still bent, when their grip loosens or changes. Once the leg is straight, do not pull: tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Complete escape from kneebar control, returning to closed guard or open guard position",
         "risk": "If extraction attempt fails, you may lose your bent-knee defense and be caught in full extension with depleted energy"
       }
@@ -473,7 +473,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully extract captured leg through combination of hip rotation, free leg push, and grip fighting, then immediately close guard around opponent's torso to prevent re-entry into leg entanglement"
       }
     ],

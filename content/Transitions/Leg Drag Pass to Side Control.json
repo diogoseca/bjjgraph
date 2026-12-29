@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -146,7 +146,7 @@
         "counter": "Hip escape and knee insertion during leg release",
         "effectiveness": "High",
         "your_response": "Never release leg grip until crossface and hip block are established. If knee enters, immediately switch to knee slice finishing mechanics or backstep to leg entanglement.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Underhook and turn into passer",
@@ -431,7 +431,7 @@
       {
         "action": "Frame against shoulder and insert knee during leg clearance",
         "when_to_use": "When the passer releases or adjusts their leg grip to transition to hip blocking. This is the primary defensive window—time your hip escape and knee insertion to their grip change.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with a knee shield or at minimum a leg entanglement, resetting the passing sequence and forcing them to re-pass",
         "risk": "If mistimed, the passer catches your inserting knee and drives through to complete the pass with even more momentum"
       },
@@ -452,14 +452,14 @@
       {
         "action": "Explosive hip escape to seated guard recovery",
         "when_to_use": "When you detect the passer's weight shifting forward during the transition and their base momentarily lifts off the mat. Use the space created by their forward momentum to sit up.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover to a seated position with frames established, forcing the passer to restart their guard passing sequence from a neutral engagement",
         "risk": "If the passer maintains heavy hip pressure, your sit-up attempt fails and you waste energy while potentially exposing your back"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time your knee insertion to the exact moment the passer releases their leg grip to transition to hip blocking. Hip escape explosively while driving your near knee between your bodies, then immediately establish a knee shield to prevent re-passing. This requires sensitivity to the passer's grip changes and pre-loaded hip escape positioning."
       },
       {

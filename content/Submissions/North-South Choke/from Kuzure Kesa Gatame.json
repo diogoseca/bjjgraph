@@ -123,7 +123,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -228,7 +228,7 @@
         "counter": "Roll toward the choking arm side to relieve shoulder pressure and attempt guard recovery",
         "effectiveness": "Low",
         "your_response": "Keep your choking arm in place without squeezing and follow the roll, with your weight on their chest and not on the neck. The roll often exposes the back for a back take transition. If they complete the roll to guard, keep the grip and close it slowly from inside guard once you are both still, or transition to a guillotine variation.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -463,7 +463,7 @@
       {
         "action": "Roll toward the choking arm and immediately recover guard with hip movement and knee insertion",
         "when_to_use": "When the choke is partially set and other defensive options have failed, as a last-resort escape before full lock",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover to closed guard with the attacker between your legs, fully neutralizing the choke threat",
         "risk": "The roll may tighten the choke momentarily before it relieves pressure, and a failed roll leaves you in a worse position with depleted energy. Once both sides of your neck are pressed, do not roll: tap."
       }
@@ -475,7 +475,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Roll toward the choking arm during the transition to relieve shoulder pressure, then use hip movement and knee insertion to recover closed guard before the attacker can re-establish a dominant pin"
       },
       {

@@ -125,7 +125,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -218,7 +218,7 @@
         "counter": "Opponent drives forward aggressively to stack and pass to side control, using pressure to nullify the choke angle",
         "effectiveness": "Medium",
         "your_response": "Hold the grip without adding to it and lock your legs around their waist, so that their weight does not go into the neck, then reattempt the choke from closed guard or transition to high elbow variation",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Opponent circles toward the choking arm side to reduce the angle and create slack in the choke",
@@ -485,7 +485,7 @@
       {
         "action": "Drive forward aggressively to stack the attacker flat on their back, pinning their hips to the mat and eliminating hook elevation",
         "when_to_use": "When the attacker has already begun falling back and you cannot strip the grip cleanly from upright",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Attacker loses hook elevation and finishing leverage; you end up in their closed guard where the choke angle is weaker",
         "risk": "If you drive without clearing the hooks, the attacker can redirect your momentum into a sweep; if both sides of your neck are pressed, tap"
       },
@@ -499,7 +499,7 @@
       {
         "action": "Clear one butterfly hook by pushing the knee to the mat and immediately driving through to pass to side control",
         "when_to_use": "When you recognize the guillotine threat early and can address the hooks before the choke locks",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Eliminating the hook removes the elevation force needed for the finish and gives you a clear passing lane",
         "risk": "Reaching down to clear hooks while your posture is broken can deepen the guillotine grip"
       }
@@ -511,7 +511,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Drive through the guillotine attempt and stack the attacker flat, clearing the hooks and landing in their closed guard on top where the choke angle is significantly weakened and you can work to strip the grip"
       },
       {

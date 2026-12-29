@@ -132,7 +132,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -243,7 +243,7 @@
         "counter": "Full leg extraction — opponent explosively pulls their entire leg free from the entanglement",
         "effectiveness": "Low",
         "your_response": "If the opponent fully extracts, immediately recover guard by inserting butterfly hooks or transitioning to single leg X-guard before they can consolidate a passing position. Use the momentum of their extraction to initiate a sweep.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -481,7 +481,7 @@
       {
         "action": "Full leg extraction — explosively pull your entire leg free from the entanglement while the attacker's grips are transitioning",
         "when_to_use": "When the attacker releases kneebar pressure to reach for the heel and their leg entanglement is momentarily loose — only while no hand holds your heel",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Complete escape from the leg entanglement, recovering to a neutral or dominant position depending on scramble outcome",
         "risk": "If extraction fails halfway, you may end up in a worse entanglement with the attacker now having partial heel hook grip"
       }
@@ -493,7 +493,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Get out of the leg entanglement during the grip transition window, while no hand holds your heel, then consolidate top position before they can re-engage"
       },
       {

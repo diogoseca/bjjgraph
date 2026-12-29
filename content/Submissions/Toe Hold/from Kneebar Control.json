@@ -128,7 +128,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -228,7 +228,7 @@
         "counter": "Rotating hips toward the attacker and sitting up to disentangle legs and recover guard position",
         "effectiveness": "Medium",
         "your_response": "Follow their hip rotation with your own hips, maintaining the toe hold grip throughout the movement. If they fully disentangle, transition to top position before they consolidate guard.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Reaching down with both hands to pry apart the figure-four grip on the foot",
@@ -476,7 +476,7 @@
       {
         "action": "Rotate hips toward the attacker and sit up to relieve ankle pressure while working to disentangle legs and recover guard",
         "when_to_use": "When the figure-four grip is established but the foot does not turn yet - hip rotation creates escape angles; once it turns, tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You escape the leg entanglement entirely and recover to closed guard, neutralizing both the toe hold and kneebar threats",
         "risk": "Sitting up reduces your base and if the disentangle fails, you may be in a worse position with the toe hold still applied"
       }
@@ -488,7 +488,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Rotate hips toward the attacker while they are still changing to the toe hold grip, before your foot turns. Use the rotation to create space to free your leg from their entanglement hooks. Once the leg is free, immediately close your guard to establish a controlled position."
       }
     ],

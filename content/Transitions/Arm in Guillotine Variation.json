@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -187,7 +187,7 @@
         "counter": "Opponent pulls you into closed guard while tucking chin",
         "effectiveness": "High",
         "your_response": "If they pull you into guard, immediately elevate your elbow higher and adjust your wrist angle to attack behind their chin tuck. If the choke does not tighten, release the guillotine and posture up to address the guard position.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -400,7 +400,7 @@
       {
         "action": "Posture up explosively while driving your trapped-arm shoulder into the attacker's chest, using your free arm to post on the mat and your legs to generate upward driving force",
         "when_to_use": "When the attacker has not yet pulled guard and is attempting to finish from standing or sprawled position. Works best when you still have a solid base with your feet underneath you.",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Breaking the grip connection neutralizes the immediate choke threat. The attacker may fall back to guard as their grip fails, leaving you in their closed guard where you can begin systematic guard opening.",
         "risk": "If the attacker jumps to guard during your posture attempt, the momentum change can tighten the choke during the transition. Only attempt when you have solid base and the grip is not fully locked."
       },
@@ -414,14 +414,14 @@
       {
         "action": "Stack and drive forward aggressively while walking to the choking-arm side to break the attacker's body alignment and create guard passing angles",
         "when_to_use": "When the attacker has pulled guard and is attempting to finish from bottom with hip extension. Most effective when you can get your weight above their hips and fold their body.",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Stacking pressure breaks the attacker's hip extension needed for finishing mechanics, forces them to open guard to reposition, and creates passing opportunities as the choke loosens from the compressed angle.",
         "risk": "If you stack without proper head position and chin protection, the attacker can readjust the choke angle while you carry their weight, potentially making the choke tighter during the stacking motion."
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Answer the attempt before the choke is closed, with chin tuck and posture recovery, then either break the grip through explosive posture or apply stacking pressure that forces the attacker to release and revert to closed guard where the immediate choke threat is neutralized."
       },
       {

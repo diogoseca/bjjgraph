@@ -131,7 +131,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -219,7 +219,7 @@
         "counter": "Counter heel hook - opponent releases foot defense to attack your heel while you grip their toes",
         "effectiveness": "Low",
         "your_response": "Your top position gives you superior rotational leverage. Hide your own heel first by curling your foot while maintaining toe hold grip, and never turn faster to win the race. If they reach your heel, let the toe hold go and free your leg.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Hip escape to face attacker - opponent bridges and turns to neutralize backside angle",
@@ -492,7 +492,7 @@
       {
         "action": "Bridge and turn to face attacker - explosive hip escape to rotate from back-exposed to face-to-face position",
         "when_to_use": "When attacker lightens knee-line control to focus on foot grip acquisition, creating a momentary window for hip movement",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Neutralizes the backside angle advantage entirely and transitions to standard 50-50 or closed guard where defensive options multiply significantly",
         "risk": "Failed rotation attempt may end up giving the attacker an even better finishing angle if you get stuck mid-turn"
       },
@@ -511,7 +511,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully bridge and turn to face the attacker during a moment when they lighten knee-line control to work on the grip, pulling them into closed guard and neutralizing the leg entanglement entirely"
       },
       {

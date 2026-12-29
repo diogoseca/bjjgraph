@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -197,7 +197,7 @@
         "counter": "Opponent straightens trapped leg and kicks free during the reduced-control window when outside cross is removed",
         "effectiveness": "High",
         "your_response": "If the leg extracts past the point of recovery, immediately transition to a passing position by driving forward into their hips before they can establish guard. If partial control remains, redirect into single leg X-guard or standard ashi-garami rather than forcing the 50-50 entry.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent counter-entangles by threading their own legs around yours during the repositioning",
@@ -416,7 +416,7 @@
       {
         "action": "Retract knee and pull trapped leg toward your body during the uncrossing window",
         "when_to_use": "The moment you feel the outside cross pressure release from your shin, indicating the attacker has begun uncrossing. This is a time-sensitive response that must begin within one second of feeling the pressure change.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Your leg extracts from the entanglement entirely, and you can establish half guard top or open guard as the attacker loses all lower body control",
         "risk": "If the attacker maintains strong heel grip, your retraction attempt may stall with your leg partially extracted, leaving you in a worse intermediate position with less control structure"
       },
@@ -430,21 +430,21 @@
       {
         "action": "Strip attacker's heel grip using two-on-one hand fighting during the transitional moment",
         "when_to_use": "When the attacker is focused on leg repositioning and their grip maintenance is reduced because they need to use one hand for posting or balance during the hip adjustment phase.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Without heel control, the attacker cannot maintain the entanglement through the transition, and your leg extraction becomes straightforward regardless of their leg positioning",
         "risk": "Committing both hands to grip fighting removes your ability to frame against the attacker's advancing body, potentially allowing them to drive forward and complete the transition through pressure"
       },
       {
         "action": "Bridge and hip escape in the direction opposite to the attacker's repositioning",
         "when_to_use": "When the attacker commits to the lateral hip scoot and their balance is compromised by the movement. Time the bridge to coincide with their weight shift for maximum displacement effect.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts the attacker's balance during an already unstable transitional moment, potentially creating enough separation for complete leg extraction and guard recovery",
         "risk": "A mistimed bridge when the attacker has already completed the 50-50 threading may simply elevate your hips without creating escape, wasting energy and exposing you to immediate submission threats"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Extract your trapped leg during the uncrossing window by retracting your knee forcefully while simultaneously stripping the attacker's heel grip with two-on-one hand fighting. The moment you feel the outside cross release, drive your knee toward your opposite hip while your hands attack the attacker's thumb-side grip. Complete the extraction by establishing knee shield half guard or full guard recovery before the attacker can re-engage the entanglement."
       }
     ],

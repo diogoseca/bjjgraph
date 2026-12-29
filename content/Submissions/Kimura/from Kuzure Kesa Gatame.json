@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -225,7 +225,7 @@
         "counter": "Opponent turns into you and begins recovering closed guard during the submission attempt",
         "effectiveness": "Medium",
         "your_response": "Keep the figure-four grip closed through the guard recovery without turning the arm, and go on slowly from inside their closed guard, or release and posture to pass before reattempting",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -490,7 +490,7 @@
       {
         "action": "Turn into the attacker and work to recover closed guard during the submission attempt",
         "when_to_use": "After the figure-four is established but before the arm turns—use the attacker's grip commitment to create turning space; once it turns and you cannot stop it, tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers guard position where the Kimura is substantially harder to finish due to hip mobility and distance management",
         "risk": "Turning incorrectly or too late can accelerate the shoulder rotation and worsen the submission danger"
       }
@@ -502,7 +502,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn your entire body toward the attacker during their grip transition, thread your far leg over their hip, and lock closed guard. The Kimura becomes significantly harder to finish when you have hip mobility, can control distance, and can threaten sweeps that force the attacker to release the grip."
       }
     ],

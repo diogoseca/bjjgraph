@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Triangle Control/Bottom",
+      "to": "Triangle Control/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -144,7 +144,7 @@
         "counter": "Opponent transitions to triangle as shin slides off throat",
         "effectiveness": "High",
         "your_response": "Keep posture driving forward during extraction and immediately pull your elbow to your knee to prevent triangle lock; posture is your primary defense",
-        "targets_outcome": "Triangle Control/Bottom"
+        "targets_outcome": "Triangle Control/Top"
       },
       {
         "counter": "Opponent switches to omoplata as you turn toward the attacking leg",
@@ -381,7 +381,7 @@
       {
         "action": "Transition to triangle by switching leg configuration as the shin begins sliding off the throat, locking ankles in triangle position",
         "when_to_use": "When the opponent successfully loosens the foot behind the head and begins lateral head extraction, making gogoplata maintenance unlikely",
-        "targets_outcome": "Triangle Control/Bottom",
+        "targets_outcome": "Triangle Control/Top",
         "if_successful": "Establishes triangle control which is a high-percentage submission position with its own submission chain including armbar and omoplata transitions",
         "risk": "If opponent maintains strong forward posture during the transition, they may stack through the triangle attempt and achieve top position"
       },
@@ -413,7 +413,7 @@
         "how": "Maintain hip elevation and pull foot deeper behind their head whenever they create looseness. Control their posture by gripping the back of their head and curling them forward. Squeeze knees together to maintain perpendicular shin alignment. The moment they begin driving forward, elevate hips higher to restore compression angle."
       },
       {
-        "outcome": "Triangle Control/Bottom",
+        "outcome": "Triangle Control/Top",
         "how": "As the shin begins sliding off the throat during their extraction, immediately transition by bringing your opposite leg over their shoulder while the foot that was behind their head assists in locking the triangle. Time this transition to the moment their head begins moving laterally, using their extraction momentum to help set the triangle lock before they can recover posture and leaving them trapped in the defensive triangle."
       }
     ],

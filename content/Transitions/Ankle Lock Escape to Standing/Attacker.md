@@ -16,7 +16,7 @@ description: "The Ankle Lock Escape to Standing takes you out of a leg lock and 
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "How to Execute Ankle Lock Escape to Standing in BJJ",
-  "description": "Step-by-step guide for executing Ankle Lock Escape to Standing from Straight Ankle Lock Control/Bottom.",
+  "description": "Step-by-step guide for executing Ankle Lock Escape to Standing from Straight Ankle Lock Control/Top.",
   "step": [
     {
       "@type": "HowToStep",
@@ -190,7 +190,7 @@ description: "The Ankle Lock Escape to Standing takes you out of a leg lock and 
 
 Executing the ankle lock escape to standing requires systematic coordination of grip breaking, hip rotation, and standing mechanics under the pressure of an active submission threat. The person caught in ankle lock control must address the attacker's grip security, leg positioning, and transition readiness simultaneously rather than sequentially. Prioritizing one control element while ignoring others creates openings the attacker will exploit to deepen control or advance to more dangerous entanglements. The escape follows a clear hierarchy: establish frames, break grip, rotate hip, extract knee, stand. Each step creates the conditions necessary for the next, building momentum toward complete disengagement from the leg attack chain.
 
-**From Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
+**From Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
 **Other side**: [[Transitions/Ankle Lock Escape to Standing/Defender|Ankle Lock Escape to Standing as the defender]] · **Both sides**: [[Transitions/Ankle Lock Escape to Standing|Ankle Lock Escape to Standing]]
 

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -186,7 +186,7 @@
         "counter": "Opponent grabs both ankles during leg extension to strip feet off hips",
         "effectiveness": "Medium",
         "your_response": "Retract legs immediately before full ankle control is established by bending knees sharply, then reset feet on hips or transition to butterfly guard with hooks inside their thighs",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent posts one hand behind them to catch backward fall and prevent full sweep completion",
@@ -416,7 +416,7 @@
       {
         "action": "Grab both ankles during the leg extension phase to strip feet off hips",
         "when_to_use": "When opponent begins extending legs and you can reach their ankles before full extension",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Strip opponent's feet off your hips and advance to open guard top with dominant ankle control for immediate passing",
         "risk": "If grip attempt fails or is too late, you absorb the full push at close range without base adjustment"
       },
@@ -441,7 +441,7 @@
         "how": "Prevent the sweep by immediately widening your base and dropping your hips backward when you feel the initial grip pull. Maintain low center of gravity throughout and avoid committing weight forward. The failed sweep attempt temporarily weakens the opponent's guard structure, creating a brief window for advancing your pass."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Time your ankle grab to coincide with the opponent's leg extension, stripping both feet off your hips before they can generate full pushing force. Use the ankle control to immediately pin their legs to one side and advance to a toreando or leg drag passing position. The opponent's momentum from the failed sweep carries their legs in a direction you can exploit."
       }
     ],

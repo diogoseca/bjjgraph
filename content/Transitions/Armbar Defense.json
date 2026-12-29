@@ -38,7 +38,7 @@
       "result": "failure"
     },
     {
-      "to": "Triangle Control/Bottom",
+      "to": "Triangle Control/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -170,7 +170,7 @@
         "counter": "Opponent switches to triangle choke as you turn toward them",
         "effectiveness": "High",
         "your_response": "Maintain posture by keeping head up and posting free hand on opponent's hip. Stack aggressively to prevent triangle lock and work to extract trapped arm while defending the choke. If necessary, stand up to eliminate both submission angles.",
-        "targets_outcome": "Triangle Control/Bottom"
+        "targets_outcome": "Triangle Control/Top"
       },
       {
         "counter": "Opponent transitions to omoplata when you rotate shoulder forward",
@@ -476,7 +476,7 @@
       {
         "action": "Transition to triangle choke by swinging leg over opponent's head as they rotate toward you and drive forward for the stack",
         "when_to_use": "When opponent has begun rotating and stacking but you still have leg positioning across their head - their forward drive actually facilitates the triangle entry",
-        "targets_outcome": "Triangle Control/Bottom",
+        "targets_outcome": "Triangle Control/Top",
         "if_successful": "Opponent is caught in triangle choke from their own escape attempt, creating a new submission threat from their defensive movement",
         "risk": "If opponent maintains strong posture during the transition, they may stack out of the triangle attempt and pass to side control"
       },
@@ -497,7 +497,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Triangle Control/Bottom",
+        "outcome": "Triangle Control/Top",
         "how": "When opponent drives forward to stack your hips or rotates toward you during the escape, swing your top leg over their head and lock a triangle. Their stacking momentum feeds directly into the triangle entry. Use submission chains to capitalize on their defensive reactions rather than fighting exclusively for a deteriorating armbar position."
       },
       {

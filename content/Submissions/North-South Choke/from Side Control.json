@@ -128,7 +128,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -209,7 +209,7 @@
         "counter": "Opponent bridges explosively while you are mid-transition to create space and recover guard",
         "effectiveness": "Medium",
         "your_response": "Drop your hips immediately and sprawl to absorb the bridge. If you maintain chest contact, the bridge will not generate enough space. If they do create a gap, quickly backstep your leg over to prevent the guard recovery and re-establish side control.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent gets their near-side arm inside the choke to block the throat",
@@ -495,7 +495,7 @@
       {
         "action": "Hip escape aggressively toward the attacker's legs and fight to recover closed guard",
         "when_to_use": "When the attacker lifts their hips during the transition, creating a momentary gap between your bodies",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover full closed guard, completely neutralizing the choke threat and returning to a safer position with offensive options",
         "risk": "Requires precise timing. If the attacker maintains hip pressure, the hip escape will not create enough space and you may end up in a worse position."
       }
@@ -507,7 +507,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time a strong hip escape toward the attacker's legs during the transition phase when their hips lift momentarily. Insert your legs between your bodies and lock closed guard, fully neutralizing the choke threat."
       },
       {

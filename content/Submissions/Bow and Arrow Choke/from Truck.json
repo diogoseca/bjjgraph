@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -235,7 +235,7 @@
         "counter": "Opponent clears boot pressure and begins untangling legs",
         "effectiveness": "High",
         "your_response": "If you have the collar grip established, release the legs yourself and climb to back control at once, without pulling on the collar; the finish comes there, slowly. If the collar grip is not yet deep enough, abandon the bow and arrow and transition to back control by inserting hooks before they fully escape the entanglement.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -455,7 +455,7 @@
       {
         "action": "Granby roll escape during collar establishment phase",
         "when_to_use": "When the opponent commits one hand to the collar grip and their weight shifts slightly during the reach. The grip transition creates a brief window where their control is reduced.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escape the truck entirely and recover to open guard or closed guard. The opponent may retain the collar grip but loses the truck angle needed to finish.",
         "risk": "If the collar grip is already deep, the granby roll can tighten the choke as you rotate. Only attempt when the grip is still shallow or being established."
       },
@@ -469,7 +469,7 @@
       {
         "action": "Boot clearing and hip escape combination",
         "when_to_use": "When you have successfully prevented or stripped the collar grip and need to escape the truck entirely before the next collar attempt.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Full escape from the truck to guard recovery, eliminating all submission threats from the position.",
         "risk": "Requires reducing collar defense to address the boot, potentially opening the collar during the escape attempt."
       }
@@ -481,7 +481,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully execute a granby roll during the collar grip establishment phase when the attacker's control is temporarily reduced, or complete a hip escape after stripping the collar grip and clearing the boot pressure."
       },
       {

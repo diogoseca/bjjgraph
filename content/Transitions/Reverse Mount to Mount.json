@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -173,13 +173,13 @@
         "counter": "Opponent bridges explosively during the rotation when weight is momentarily compromised",
         "effectiveness": "High",
         "your_response": "Pause mid-rotation and ride the bridge by driving your hips down and spreading your base wide. Complete the rotation only after they land from the bridge when they are momentarily flat and exhausted from the effort.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent inserts a knee shield during the rotation gap to recover half guard",
         "effectiveness": "High",
         "your_response": "If you feel the knee entering, abort the spin and immediately apply a knee slice pass through the newly created half guard. Alternatively, reverse direction and re-establish reverse mount before attempting the rotation from the other side.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent shrimps away and turns to their side during the rotation creating distance",
@@ -407,14 +407,14 @@
       {
         "action": "Insert knee shield during the rotation gap",
         "when_to_use": "When you feel the attacker's weight lighten on one side as they begin the spin, immediately drive your knee across their body into the opening gap",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with a knee shield, converting the dominant mount attempt into a neutral guard battle where you have legitimate offensive options",
         "risk": "If mistimed, the attacker may pin your knee against their body and complete the rotation into mount with your leg trapped in an awkward position"
       },
       {
         "action": "Explosive bridge timed to the midpoint of rotation",
         "when_to_use": "When the attacker is perpendicular to your body during the rotation with their narrowest base, bridge explosively toward their posted hand to amplify their instability",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts the rotation completely, potentially reversing the position or at minimum creating enough space to recover half guard or full guard",
         "risk": "If the attacker reads the bridge and pauses their rotation to ride it, you expend significant energy without improving position and are flatter when they resume the spin"
       },
@@ -435,7 +435,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a knee shield insertion to the exact moment the attacker's weight lightens during mid-rotation. Drive your knee across their body into the gap created by their spinning leg. Establish the knee shield deeply across their hip line and immediately fight for the underhook to develop offensive half guard rather than defensive half guard."
       }
     ],

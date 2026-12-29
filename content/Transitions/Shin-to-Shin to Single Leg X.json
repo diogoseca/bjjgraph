@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -178,7 +178,7 @@
         "counter": "Opponent backsteps and changes angle to deny the threading path before the inside leg can wrap the ankle",
         "effectiveness": "High",
         "your_response": "Redirect to alternative entries such as X-Guard or De La Riva if the backstep exposes the far leg, or re-establish shin-to-shin from the new angle they have created",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent drives forward with heavy pressure to flatten your guard structure before the entry sequence can develop",
@@ -413,7 +413,7 @@
       {
         "action": "Clear the shin connection by circling your trapped leg backward while controlling opponent's upper body to prevent re-establishment",
         "when_to_use": "When you recognize increased shin pressure or hip angle adjustment indicating entry preparation before threading begins",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You establish an open guard passing position with the shin connection broken and superior upper body control for immediate passing",
         "risk": "If too aggressive in circling, opponent may use your momentum to enter SLX from the opposite angle or transition to De La Riva"
       },
@@ -434,14 +434,14 @@
       {
         "action": "Backstep away from the threading angle while maintaining upper body connection to prevent opponent from following",
         "when_to_use": "When the inside leg thread has already begun but is not yet secured around your ankle with a deep wrap",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You create distance and angle that prevents the thread from completing, transitioning to an advantageous passing angle",
         "risk": "Opponent may follow your backstep with a collar drag or switch to an alternative guard entry from the new angle"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Clear the shin connection through systematic circling or backstep before the inside leg thread begins, then immediately advance into a passing sequence while the opponent is recovering from the disrupted entry attempt"
       },
       {

@@ -150,7 +150,7 @@ description: "Defending the Ankle Lock Escape to Standing, deepen your grip on t
 
 From the perspective of the ankle lock attacker, preventing the escape to standing requires reading the defender's escape initiation cues and immediately tightening the appropriate control elements before the escape gains momentum. The primary defensive challenge is maintaining grip security on the ankle while simultaneously preventing the hip rotation and framing that precede standing attempts. Effective prevention begins at the earliest indicators, addressing free-hand posting and weight shifting rather than reacting to a fully committed standing attempt. The ankle lock attacker who waits until their opponent is mid-stand has already conceded the positional battle and must shift to counter-transition strategies rather than control retention.
 
-**Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Bottom)
+**Opponent's Starting Position**: [[Positions/Straight Ankle Lock Control]] (Top)
 
 **Other side**: [[Transitions/Ankle Lock Escape to Standing/Attacker|Ankle Lock Escape to Standing as the attacker]] · **Both sides**: [[Transitions/Ankle Lock Escape to Standing|Ankle Lock Escape to Standing]]
 

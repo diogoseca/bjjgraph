@@ -134,7 +134,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -233,7 +233,7 @@
         "counter": "Opponent explosively rotates hips during the grip transition window to enter 50-50",
         "effectiveness": "High",
         "your_response": "Minimize the transition window by reinforcing leg triangle before releasing heel grip. If rotation begins, follow their hips and re-establish perpendicular alignment before they complete the rotation.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent straightens leg and boots free during grip change",
@@ -495,7 +495,7 @@
       {
         "action": "Explosive hip rotation to 50-50 during grip transition",
         "when_to_use": "Immediately when you feel opponent release their heel hook grip, before toe hold grip establishes",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escape the entanglement entirely and recover to closed guard or neutral position",
         "risk": "If rotation is incomplete, opponent can reestablish Honey Hole with tighter control"
       },
@@ -509,7 +509,7 @@
       {
         "action": "Boot the foot free by straightening leg and pushing off opponent's hip",
         "when_to_use": "When opponent's leg triangle loosens during the grip transition between heel hook and toe hold",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Extract trapped leg from entanglement and establish guard to recover position",
         "risk": "Straightening the leg can improve opponent's toe hold mechanics if the triangle remains tight"
       },
@@ -529,7 +529,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Extract your trapped leg during the grip transition window when opponent switches from heel hook to toe hold grip, using the brief opening to clear the entanglement and close your guard around their body"
       }
     ],

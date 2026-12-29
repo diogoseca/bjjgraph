@@ -83,7 +83,7 @@
       "result": "success"
     },
     {
-      "to": "Gogoplata Control/Top",
+      "to": "Gogoplata Control/Bottom",
       "probability": {
         "gi": 35,
         "nogi": 35
@@ -91,7 +91,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -257,19 +257,19 @@
         "counter": "Posture up aggressively to create space and prevent shin placement",
         "effectiveness": "High",
         "your_response": "Anticipate the posture attempt and use your rubber guard leg to bring their head back down, without a jerk. Secure head control with both hands before they can create significant space. If they succeed in posturing, abandon the submission and transition to triangle or omoplata.",
-        "targets_outcome": "Gogoplata Control/Top"
+        "targets_outcome": "Gogoplata Control/Bottom"
       },
       {
         "counter": "Turn head to the side to prevent shin from settling across throat",
         "effectiveness": "Medium",
         "your_response": "Follow the direction of their head turn and adjust your shin angle accordingly. Do not force their head back: that twists the neck with your shin on the throat. If they persist in turning, you can attack the exposed neck with an arm triangle or switch to a different submission.",
-        "targets_outcome": "Gogoplata Control/Top"
+        "targets_outcome": "Gogoplata Control/Bottom"
       },
       {
         "counter": "Push against your hips to create distance and remove choking pressure",
         "effectiveness": "Medium",
         "your_response": "Squeeze your knees together to trap their arms and prevent effective pushing. Your non-choking leg should hook deeper over their back to maintain proximity. Do not pull the head harder: the shin already lies on the throat.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Grab the choking leg and attempt to push it away from throat",
@@ -563,28 +563,28 @@
       {
         "action": "Explosive posture recovery before shin crosses throat",
         "when_to_use": "As soon as you recognize the attacker's leg beginning to thread across your face or neck - this must be executed before the shin settles across the trachea",
-        "targets_outcome": "Gogoplata Control/Top",
+        "targets_outcome": "Gogoplata Control/Bottom",
         "if_successful": "Prevents the submission entirely by creating the distance that makes shin-across-throat positioning impossible, returning to a neutral guard battle",
         "risk": "If the attacker has already secured deep head control, explosive posturing can strain your neck. Also, the upward motion can momentarily feed into triangle setups if timing is poor"
       },
       {
         "action": "Turn head and chin toward attacker's knee to reduce tracheal pressure",
         "when_to_use": "As the shin comes across, before it presses on your throat: one try. Once it presses, tap at once",
-        "targets_outcome": "Gogoplata Control/Top",
+        "targets_outcome": "Gogoplata Control/Bottom",
         "if_successful": "Redirects the shin pressure from the vulnerable trachea to the more resilient side of the neck, preventing the air choke while you work to extract yourself from the position",
         "risk": "Head turning alone does not escape the position and the attacker may follow your chin rotation with grip adjustments. Must be combined with other defensive actions"
       },
       {
         "action": "Drive hips backward and stack attacker to collapse their guard structure",
         "when_to_use": "When you have enough base and arm freedom to generate backward pressure, particularly effective in early stages before head control is fully locked",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Collapses the attacker's high guard structure, removes their hip elevation which is essential for maintaining the gogoplata, and potentially allows you to pass to a dominant position",
         "risk": "If the attacker has deep hooks, driving backward without controlling their legs can result in them following your movement and maintaining the position. Requires coordinated hand fighting and hip movement"
       },
       {
         "action": "Strip head control grips with both hands before addressing the shin",
         "when_to_use": "When the attacker has established strong two-hand head control pulling your face into the shin - one try to break the grips, before any other escape; if that gives no space at once, tap",
-        "targets_outcome": "Gogoplata Control/Top",
+        "targets_outcome": "Gogoplata Control/Bottom",
         "if_successful": "Removes the pulling force that drives your throat into the shin, immediately reducing choking pressure and creating the opportunity to posture up or turn your head",
         "risk": "Committing both hands to grip fighting temporarily removes your ability to post or create frames, making you vulnerable to sweeps if the attacker transitions"
       }
@@ -596,11 +596,11 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Gogoplata Control/Top",
+        "outcome": "Gogoplata Control/Bottom",
         "how": "Recover posture by fighting head control grips and driving hips backward to create distance, preventing the shin from maintaining tracheal contact. Once posture is partially recovered, strip the choking leg from across your throat and work to neutralize the rubber guard position"
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Stack the attacker by driving weight forward while keeping chin tucked to protect the throat. This collapses their hip elevation and guard structure. As their legs unlock and control breaks, establish closed guard top position with strong posture to prevent re-entry into rubber guard"
       }
     ],

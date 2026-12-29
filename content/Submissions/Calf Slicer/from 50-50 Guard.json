@@ -121,7 +121,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -219,7 +219,7 @@
         "counter": "Grip stripping on the controlled foot followed by rapid leg extraction from the entanglement",
         "effectiveness": "Medium",
         "your_response": "Tighten the figure-four lock before the opponent can strip both grips. If one grip breaks, immediately re-grip while using hip pressure to prevent full extraction. If extraction succeeds, pursue the leg to re-establish entanglement.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Rolling through the compression by turning toward the attacking leg to relieve pressure",
@@ -491,7 +491,7 @@
       {
         "action": "Extract legs from the entanglement entirely by pushing off the attacker's hips and pulling your leg free",
         "when_to_use": "Before the figure-four is closed, when straightening the leg alone does not work. Once it is closed and your foot is held, tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Full escape from the leg entanglement, allowing you to re-establish a guard position from a safer configuration",
         "risk": "Extraction requires significant energy and may fail if the figure-four is already consolidated, wasting effort and delaying the tap"
       }
@@ -507,7 +507,7 @@
         "how": "Successfully straighten the trapped leg and strip the attacker's grips to return to neutral 50-50, then fight for inside position advantage to prevent re-attack"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Use the attacker's commitment to the calf slicer setup as an opportunity to fully extract legs from the entanglement and establish closed guard"
       }
     ],

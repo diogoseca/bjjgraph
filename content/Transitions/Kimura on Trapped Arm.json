@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Bottom",
+      "to": "Back Control/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -169,7 +169,7 @@
         "counter": "Opponent explosively bridges and rotates to face attacker, escaping back control",
         "effectiveness": "High",
         "your_response": "Maintain Kimura grip during rotation and transition to mounted Kimura or side control Kimura position",
-        "targets_outcome": "Back Control/Bottom"
+        "targets_outcome": "Back Control/Top"
       }
     ],
     "common_errors": [
@@ -431,7 +431,7 @@
       {
         "action": "Explosively bridge and rotate your entire body toward the attacker, turning to face them while they focus on establishing or finishing the Kimura grip",
         "when_to_use": "When the attacker commits hip movement toward the Kimura side, creating a momentary weight shift that can be exploited for rotation",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Escapes the Gift Wrap arm trap entirely by turning to face the attacker, recovering to a standard back escape or guard recovery position",
         "risk": "If rotation is incomplete, the attacker follows the turn into mounted Kimura position which may be even more dangerous than the original back attack angle"
       }
@@ -442,7 +442,7 @@
         "how": "Straighten the trapped arm during the grip transition window or establish a strong defensive grip on your own clothing to prevent wrist isolation. Either approach forces the attacker to abandon the Kimura attempt and return to standard Gift Wrap attacks, buying you time and resetting the submission threat."
       },
       {
-        "outcome": "Back Control/Bottom",
+        "outcome": "Back Control/Top",
         "how": "Time an explosive bridge and full-body rotation to coincide with the attacker's hip shift toward the Kimura side. Their lateral weight distribution creates an opening to turn your hips and shoulders, breaking the Gift Wrap arm trap and recovering to standard back control bottom where both arms are available for defense."
       }
     ],

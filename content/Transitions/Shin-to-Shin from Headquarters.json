@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -186,7 +186,7 @@
         "counter": "Top player backsteps their posting leg away from the insertion, removing the target shin entirely",
         "effectiveness": "Medium",
         "your_response": "Follow the retreating leg with your hips, using the space created by their backstep to recover full guard or establish De La Riva hook on their remaining lead leg, converting their avoidance into a guard recovery opportunity",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Top player strips grips and applies heavy cross-face pressure to flatten you during insertion",
@@ -198,7 +198,7 @@
         "counter": "Top player grabs your inserting foot or ankle and redirects it away from their shin",
         "effectiveness": "Medium",
         "your_response": "Use the grip on your foot as an anchor to pull your hips closer and attempt a different guard entry — the foot grip commitment opens their upper body for collar drag or arm drag sequences that create scramble opportunities",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -414,7 +414,7 @@
       {
         "action": "Backstep posting leg away from the insertion while maintaining trapped-leg control",
         "when_to_use": "When the insertion is well-timed and you cannot collapse it with forward pressure — removing the target is safer than fighting the connection",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Shin insertion is denied entirely, though you may need to re-establish full headquarters position or settle for open guard top engagement",
         "risk": "Backstepping compromises your headquarters base temporarily and may allow the bottom player to recover guard or create scramble opportunities"
       },
@@ -428,7 +428,7 @@
       {
         "action": "Accelerate pass initiation to advance past guard before insertion completes",
         "when_to_use": "When you recognize the insertion attempt early and have sufficient grip positioning to complete a knee cut or leg drag faster than they can establish shin-to-shin",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You pass the guard entirely, making the shin-to-shin attempt irrelevant as you advance to side control or a dominant passing position",
         "risk": "Rushing the pass without proper setup may result in a sloppy attempt that the bottom player can exploit for sweep or guard recovery"
       }
@@ -439,7 +439,7 @@
         "how": "Stuff the insertion early by driving your knee forward, stripping their preliminary grip, and applying cross-face pressure to flatten their angle. This keeps them in the disadvantageous headquarters bottom position where your systematic passing system remains intact."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "If the insertion is well-timed, backstep your posting leg to deny the target, then immediately re-engage with your passing sequence. While this resets to a less advantageous position than headquarters, it prevents the bottom player from establishing an offensive guard and keeps you in a top passing position."
       }
     ],

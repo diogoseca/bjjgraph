@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -160,13 +160,13 @@
         "counter": "Opponent drops to turtle and immediately tucks elbows tight and flattens hips to the mat, preventing leg hook threading",
         "effectiveness": "Medium",
         "your_response": "Transition to standard turtle top attacks such as Crucifix entry by isolating the near arm, or apply spiral ride pressure to create the hip space needed for a delayed Truck entry. Alternatively, switch to a seatbelt back take by inserting hooks from the top.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent sits through to guard during the descent, turning to face you before you can thread the hook",
         "effectiveness": "Medium",
         "your_response": "Follow the sit-through momentum and use your chest pressure to drive them to their back. Transition to passing position or re-establish clinch control. If they achieve half guard, use your existing upper body control to work a knee slice pass.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent grabs your hooking leg with both hands and strips the hook before you can lock the Truck position",
@@ -432,7 +432,7 @@
       {
         "action": "Execute a controlled drop to turtle with hips squared, elbows immediately tucked, and hips driven flat to the mat to block hook access underneath your body",
         "when_to_use": "When you cannot maintain standing position and need to go to ground, but want to deny the Truck entry by controlling how you land. Execute this before the attacker can angle your descent.",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You land in a consolidated turtle position with elbows and knees forming a defensive shell that prevents hook threading. From turtle, you can work standard escapes: granby roll, sit-through, or technical standup.",
         "risk": "If you drop too slowly or allow the attacker to angle you, they thread the hook during your descent. If your turtle is too flat, you may be vulnerable to other turtle top attacks like crucifix or front headlock."
       },
@@ -446,7 +446,7 @@
       {
         "action": "Sit through explosively toward the hooking side, turning to face the attacker before they can complete the roll to Truck configuration",
         "when_to_use": "When the attacker has begun the hook but has not yet completed the roll. Use the narrow window between hook threading and roll completion to change the angle entirely.",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You face the attacker and recover to a guard position or scramble, completely negating the Truck entry. The sit-through converts the situation from back exposure to a front-facing engagement.",
         "risk": "If the hook is already deep and the attacker has strong harness control, the sit-through may be stopped and you end up in a worse position with partial hook engagement and compromised base."
       }
@@ -457,7 +457,7 @@
         "how": "Deny the descent entirely by maintaining strong standing posture, fighting the attacker's downward pressure, and keeping your base wide enough that they cannot generate the angle needed for the Truck entry. Strip any early hook attempts while maintaining neck defense. Continue working primary standing escapes to eventually remove back exposure completely."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Execute a controlled, deliberate drop to turtle with your hips squared and driven flat to the mat, elbows immediately tucked tight to knees. Drop before the attacker can angle your descent to their preferred side. Land in a compact defensive shell that blocks hook threading. From consolidated turtle, work standard escape sequences: granby roll to guard, technical standup, or sit-through to half guard."
       }
     ],

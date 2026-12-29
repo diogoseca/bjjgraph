@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -173,13 +173,13 @@
         "counter": "Opponent posts on free hand and hip escapes away during leg threading to create extraction distance",
         "effectiveness": "Medium",
         "your_response": "Follow their hip escape by scooting your body with them while accelerating the thread—their movement often creates more space for your leg to clear their thigh if you pursue aggressively",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent strips heel grip with both hands during the transition when your control is temporarily loosened",
         "effectiveness": "High",
         "your_response": "If heel grip is broken during threading, immediately clamp your legs to trap their leg structurally and re-establish heel control before they can fully extract—use your inside leg as a backup hook",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent drives forward and stacks you during the rotational movement to prevent completion",
@@ -417,14 +417,14 @@
       {
         "action": "Strip opponent's heel grip with two-on-one hand fighting during the rotational transition",
         "when_to_use": "When opponent begins hip rotation and their grip loosens slightly due to body repositioning during the thread",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Without heel anchor, opponent cannot control your leg during the thread, allowing full extraction and escape to open guard top position",
         "risk": "Grip stripping requires committing both hands to their grip, temporarily preventing you from framing against the threading leg"
       },
       {
         "action": "Hip escape away from threading direction while driving near knee into opponent's hip to create distance",
         "when_to_use": "When opponent has committed to the rotational movement but their leg has not yet fully cleared your thigh",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Creates sufficient distance that opponent's threading leg cannot reach over your thigh, breaking the transition entirely",
         "risk": "Hip escape may create space that opponent uses to adjust angle and complete the thread from a wider position"
       },
@@ -438,7 +438,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip opponent's heel grip during the threading rotation using two-on-one hand fighting, then immediately straighten your leg and hip escape to extract completely from the entanglement. Create distance and establish top position in opponent's open guard."
       },
       {

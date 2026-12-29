@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -188,7 +188,7 @@
         "counter": "Opponent strips the lapel wrap during the collar drag attempt, removing leg immobilization",
         "effectiveness": "High",
         "your_response": "If the lapel is stripped mid-drag, you lose the primary advantage. Immediately transition to a standard collar drag or arm drag from open guard rather than trying to re-establish worm guard during the scramble.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent posts their hands on your chest or shoulders to frame and prevent you from sitting up",
@@ -410,7 +410,7 @@
       {
         "action": "Strip the lapel wrap to free your leg and immediately step backward out of collar drag range",
         "when_to_use": "When you have enough time to address the lapel before the collar drag is fully committed",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Both the worm guard and the collar drag threat are neutralized simultaneously, leaving you in an advantageous open guard top position",
         "risk": "Stripping the lapel requires time and attention, and if the collar drag fires during the strip, you may be caught mid-transition"
       },
@@ -424,7 +424,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip the lapel wrap during the collar drag defense to simultaneously neutralize both the worm guard and the drag threat. Focus on removing the lapel as your primary defensive objective, as this both prevents the drag from succeeding and eliminates the worm guard entirely, leaving you in an advantageous passing position."
       },
       {

@@ -11,5 +11,5 @@
 // (An inline copy of the picture would be on the screen 0.15 to 0.5 s sooner on a slow phone, and does not fit that line.)
 document.head.insertAdjacentHTML(
   "beforeend",
-  "<style spa-preserve>html[data-variant=neural] body{background:#1a1a2e url(/static/opening/outline.svg)50% calc(50dvh - 50vw)/100% no-repeat}@media(prefers-reduced-motion){body{background-image:none!important}}</style>",
+  "<style spa-preserve>html[data-variant=neural] body{background:#1a1a2e url(/static/opening/outline2.svg)50% calc(50dvh - 50vw)/100% no-repeat}@media(prefers-reduced-motion){body{background-image:none!important}}</style>",
 )

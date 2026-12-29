@@ -33,6 +33,7 @@
 //   A5 the presenter accepts v1 or v2 -> gameplan_study_presenter "an exposure labelled under convention v1 …" (that one test)
 //   A6 the bridge accepts v1 or v2    -> study_native_bridge "exposure labelled under convention v1 …" (that one test)
 // (A2, A5 and A6 are PR #506's reader's mutants, which survived round 1; the tests that kill them were added in round 2.)
+//   E1 (v1.436.0) every proven interval 0.001% lower -> 3 (the exact figures untouched)
 // RUNTIME: among the slowest unit files, mostly test 3: 45 s on a lightly loaded box and 98 s under load (PR #506's reader),
 // 65 s at load average 5 (round 2).
 import { test, after } from "node:test";
@@ -170,7 +171,7 @@ test("2. the labels: each row of his positional move reads the defending deck th
 });
 
 test("3. the exposure the comparison reads: one move before the roll's end, each defending deck is read with at least his chance of trying that move, exactly it where his turn cannot come round again", () => {
-  let checked = 0, exact = 0, starts = 0;
+  let checked = 0, exact = 0, proven = 0, starts = 0;
   for (const frame of ["gi", "nogi"]) {
     const graph = GRAPH[frame], all = seats(graph);
     // every 8th seat where he has a positional move, his turn at the roll's last move (cap 11, 10 moves made)
@@ -198,13 +199,19 @@ test("3. the exposure the comparison reads: one move before the roll's end, each
         assert.ok(rec && rec.status === "ready" && rec.value > 0 && rec.exactZero === false, `${nodeId}/${role} ${deckKey}: read, so not withheld`);
         // an escape of yours can bring the play back to his turn (an arrival is not a cap check), which reads the deck again:
         // so at least his chance here, and exactly it where the model holds no other turn of his
-        const hit = rat(rec.evidence.exact), again = model.states.some((st) => st.id !== r.state.id && JSON.parse(st.id).phase === "opponent");
-        assert.ok(hit[0] * p[1] >= p[0] * hit[1] && hit[0] <= hit[1], `${nodeId}/${role} ${deckKey}: ${rec.evidence.exact} is at least his chance of trying it`);
-        if (!again) { assert.ok(same(hit, p), `${nodeId}/${role} ${deckKey}: ${rec.evidence.exact} is his chance of trying it`); exact++; }
+        // The engine reads a roll exactly while at most 64 of its places are in motion (`maxExactStates`), and above that as an
+        // interval it has proven, no wider than roundings. Those are all seats his turn can come back to (`proven`, v1.436.0).
+        const { exact: text, bounds } = rec.evidence, isExact = typeof text === "string", read = isExact ? text : bounds.join(" to ");
+        assert.ok(isExact || bounds[1] - bounds[0] < 1e-13, `${nodeId}/${role} ${deckKey}: ${read} is as good as one number`);
+        const [low, high] = isExact ? [rat(text), rat(text)] : bounds.map((x) => M.ngMdpRat(x));
+        const again = model.states.some((st) => st.id !== r.state.id && JSON.parse(st.id).phase === "opponent");
+        assert.ok(high[0] * p[1] >= p[0] * high[1] && low[0] <= low[1], `${nodeId}/${role} ${deckKey}: ${read} is at least his chance of trying it`);
+        if (!isExact) proven++;
+        if (!again) { assert.ok(isExact && same(high, p), `${nodeId}/${role} ${deckKey}: ${read} is his chance of trying it`); exact++; }
         checked++;
       }
       starts++;
     }
   }
-  assert.ok(starts > 110 && checked > 310 && exact > 255, `positive coverage: ${starts} starts, ${checked} defending decks, ${exact} of them exact`);
+  assert.ok(starts > 110 && checked > 310 && exact > 255 && proven > 30, `positive coverage: ${starts} starts, ${checked} defending decks, ${exact} of them exact, ${proven} proven to a rounding`);
 });

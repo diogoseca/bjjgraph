@@ -90,7 +90,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -242,7 +242,7 @@
         "counter": "Rolling through or over to escape the triangle and recover guard",
         "effectiveness": "Low",
         "your_response": "Keep the legs closed without squeezing and follow their roll: the roll tightens the triangle by itself. If their weight comes onto their head or neck, open the legs. Be prepared to adjust your grip and angle mid-roll, and ensure you don't post on your head or neck during the rolling motion to avoid injury to yourself.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -547,14 +547,14 @@
       {
         "action": "Bridge explosively and turn your body toward the attacker to disrupt the perpendicular angle, stack their hips, and work to pass over their legs to escape the triangle entirely",
         "when_to_use": "As the legs lock, before the choke is sealed: one try. Once both sides of your neck are pressed, tap. It is particularly effective if the attacker's base is compromised or they are focused on controlling your free arm",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Disrupts the choking angle and may allow you to pass over the attacker's legs, recovering to half guard or a neutral scramble position",
         "risk": "High risk - a failed bridge attempt expends significant energy and can actually tighten the triangle if the attacker maintains their perpendicular position"
       },
       {
         "action": "Frame against the attacker's hip with your free hand and shrimp your hips away to create distance, then work to extract your head from the triangle by pulling it toward the opening",
         "when_to_use": "When the triangle is locked but you have maintained free arm control and the attacker's squeeze is not yet at full compression - requires space to hip escape",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough distance to slip your head out of the triangle configuration, allowing guard recovery to half guard or open guard",
         "risk": "Medium risk - shrimping away can temporarily tighten the choke if you move in the wrong direction; once both sides of your neck are pressed, tap"
       }
@@ -570,7 +570,7 @@
         "how": "Successfully retract the trapped arm before the triangle locks by pulling your elbow tight and turning your shoulder, or insert free hand and work your head out of the triangle to return to standard side control bottom where you can resume normal escape sequences"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Bridge and turn into the attacker to disrupt their perpendicular angle, then use the momentum and space created to insert your knee between bodies and recover half guard, which provides a far more defensible position than remaining in the triangle"
       }
     ],

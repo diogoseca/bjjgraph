@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Top",
+      "to": "Half Guard/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -178,7 +178,7 @@
         "counter": "Opponent drives forward aggressively to smash through the clamp attempt",
         "effectiveness": "Medium",
         "your_response": "Use the forward drive momentum against them. Frame on their shoulder with your free hand and redirect laterally. If the shin is already on the bicep, the forward drive actually helps seat the clamp deeper. Alternatively, abandon the clamp and transition to a butterfly hook sweep using their forward momentum.",
-        "targets_outcome": "Half Guard/Top"
+        "targets_outcome": "Half Guard/Bottom"
       },
       {
         "counter": "Opponent circles their arm outward to avoid the shin threading across the bicep",
@@ -399,7 +399,7 @@
       {
         "action": "Drive forward aggressively with shoulder pressure to close the distance and prevent the opponent from establishing the hip angle needed for the clamp",
         "when_to_use": "When you recognize the hip escape but before the shin has threaded across your bicep. The forward drive eliminates the space needed for clamp mechanics.",
-        "targets_outcome": "Half Guard/Top",
+        "targets_outcome": "Half Guard/Bottom",
         "if_successful": "You smash through the guard and advance to a passing position, potentially reaching half guard or side control.",
         "risk": "If the shin is already on the bicep, the forward drive seats the clamp deeper and may create sweep opportunities for the opponent."
       },
@@ -417,7 +417,7 @@
         "how": "Prevent the clamp from establishing by retracting arms early, maintaining tight elbows, and not reaching inside the guard with extended arms. When you must engage grips, keep elbows pinned to your ribs."
       },
       {
-        "outcome": "Half Guard/Top",
+        "outcome": "Half Guard/Bottom",
         "how": "Drive forward with strong shoulder pressure before the clamp closes, collapsing the space the opponent needs for shin threading. Combine the forward drive with a knee slice or leg weave to advance past their guard entirely."
       }
     ],

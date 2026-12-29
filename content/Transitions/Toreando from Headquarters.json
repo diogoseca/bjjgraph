@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -184,7 +184,7 @@
         "counter": "Opponent hip escapes toward passing direction during lateral movement, creating angle and inserting knee for half guard",
         "effectiveness": "Medium",
         "your_response": "Accelerate the lateral step to beat the hip escape, or if they catch your leg, immediately establish crossface and underhook in half guard top and work a knee slice pass before they consolidate the half guard position",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent posts foot on passer's hip on the passing side, creating a frame that blocks lateral movement and hip clearance",
@@ -412,7 +412,7 @@
       {
         "action": "Hip escape toward the passing direction while inserting your near knee between your bodies, following the passer's lateral movement and recovering half guard or knee shield",
         "when_to_use": "When the passer has already initiated the lateral step and your legs have been partially redirected, making leg retraction no longer viable as a primary defense",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You catch the passer's leg with your knee insertion and establish half guard, converting the speed pass into a grinding positional battle where you have defensive options",
         "risk": "If the hip escape is too slow or the passer has already cleared your hip line, the knee insertion fails and the passer achieves side control"
       },
@@ -426,7 +426,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a hip escape toward the passing direction as the passer commits to the lateral step. Insert your near knee between your bodies during the passer's forward commitment, catching their trailing leg and establishing half guard. The passer's lateral momentum makes it difficult for them to retract their leg once caught, converting their speed pass into a positional exchange where you have sweeping and back-taking options from half guard bottom."
       },
       {

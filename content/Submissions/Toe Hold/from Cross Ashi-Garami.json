@@ -133,7 +133,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -237,7 +237,7 @@
         "counter": "Sit-up and scramble - opponent posts up explosively, strips the leg entanglement, and works to pass or recover guard",
         "effectiveness": "Low",
         "your_response": "Drive your inside hook deeper and pull the foot tighter against your chest. The cross ashi configuration should prevent successful sit-ups if your leg control is maintained. If they do create space, follow with your hips to maintain connection.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -498,7 +498,7 @@
       {
         "action": "Hip escape and leg extraction during the attacker's grip transition from heel to foot",
         "when_to_use": "During the moment the attacker releases heel control to redirect hands toward the toe hold grip, when their leg entanglement control is momentarily reduced",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You extract your leg from the entanglement entirely and recover to closed guard or open guard, eliminating all submission threats",
         "risk": "If the escape fails, you may end up in a worse entanglement position with less defensive options and a partially established toe hold grip"
       },
@@ -517,7 +517,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Strip the toe hold grip during the attacker's transition from heel control to foot grip, then use the momentum to hip escape and pull the attacker into your closed guard as their leg entanglement collapses"
       }
     ],

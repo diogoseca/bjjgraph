@@ -268,14 +268,14 @@ A critical defensive principle is recognizing that the Kimura grip creates a con
 ### 3. Roll through and posture - roll forward over the trapped shoulder in the direction of the submission pressure to relieve rotational stress, then immediately establish top position
 
 - **When to use**: Only while the figure-four is locked but the arm is not turning yet; once it turns and you cannot stop it, tap
-- **Targets**: [[Positions/Side Control]]
+- **Targets**: [[Positions/Open Guard]]
 - **If successful**: Relieve shoulder pressure through the roll and potentially end up in top position; however, opponent may follow the roll to take the back
 - **Risk**: High risk; if opponent follows the roll they achieve back control with Kimura grip intact, and the roll itself may accelerate shoulder damage if timed poorly
 
 ### 4. Stand up in base and create distance - post your free hand, establish base, and stand to break the closed guard and create distance that compromises the Kimura angle
 
 - **When to use**: When opponent's guard is open or partially open during the Kimura setup; standing changes the leverage dynamics and can force grip release
-- **Targets**: [[Positions/Side Control]]
+- **Targets**: [[Positions/Open Guard]]
 - **If successful**: Break free from guard entirely and establish passing position with submission threat neutralized
 - **Risk**: Medium risk; standing with one arm controlled leaves you vulnerable to sweeps and the opponent may transition to alternative attacks during your stand-up
 
@@ -307,7 +307,7 @@ A critical defensive principle is recognizing that the Kimura grip creates a con
 
 Recover posture and strip the Kimura grip early in the attack sequence before the figure-four is fully established, returning to standard closed guard top position with no immediate submission threat
 
-### → [[Positions/Side Control]]
+### → [[Positions/Open Guard]]
 
 Use the forward roll escape before the arm turns and scramble past the guard, or stand and break free from the guard entirely to establish a dominant passing position above the attacker
 

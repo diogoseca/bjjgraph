@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "X-Guard/Top",
+      "to": "X-Guard/Bottom",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -188,7 +188,7 @@
         "counter": "Opponent jumps over your X-Guard attempting to pass to opposite side",
         "effectiveness": "Medium",
         "your_response": "Maintain top hook and follow their jumping motion to take back control or transition to reverse X-Guard, then sweep from the new angle.",
-        "targets_outcome": "X-Guard/Top"
+        "targets_outcome": "X-Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -471,7 +471,7 @@
       {
         "action": "Jump over the X-Guard configuration to the opposite side, clearing both hooks simultaneously",
         "when_to_use": "As a last resort when the sweep is nearly completed and standard defenses have failed, or as a preemptive counter against a predictable sweep",
-        "targets_outcome": "X-Guard/Top",
+        "targets_outcome": "X-Guard/Bottom",
         "if_successful": "Completely bypasses the X-Guard and lands you in a dominant passing position on the opposite side",
         "risk": "Mistiming the jump exposes you to back take or reverse X-Guard entry if the sweeper maintains hook contact during your jump"
       }
@@ -482,7 +482,7 @@
         "how": "Strip the ankle grip and extract your far leg from the X-hook by stepping backward while maintaining your balance through a wide base and low hips. Once the X-hook is cleared, immediately begin passing the now-weakened guard before the sweeper can re-establish hooks."
       },
       {
-        "outcome": "X-Guard/Top",
+        "outcome": "X-Guard/Bottom",
         "how": "Counter the sweep momentum by jumping over the X-Guard configuration to the opposite side or backstep around the guard entirely. This requires precise timing during the sweeper's rotation phase when their hooks are loosest. Immediately consolidate top control and begin passing after landing."
       }
     ],

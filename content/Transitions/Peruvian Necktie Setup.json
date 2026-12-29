@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -167,7 +167,7 @@
         "counter": "Opponent rolls through toward your legs as you invert",
         "effectiveness": "Medium",
         "your_response": "Use their rolling momentum to establish back control or transition to mounted triangle position",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent creates frame with free arm against your hip",
@@ -466,14 +466,14 @@
       {
         "action": "Turn into the attacker and sit through to guard as their leg threads underneath",
         "when_to_use": "During the leg threading phase when opponent's base is most compromised by their inversion movement and their weight shifts off you",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You recover to half guard or scramble position, completely neutralizing the front headlock threat and resetting the positional exchange",
         "risk": "Poor timing on the sit-through while the leg is partially threaded can accelerate the choke setup if opponent maintains head control through your turn"
       },
       {
         "action": "Roll through with opponent's momentum and scramble to top position",
         "when_to_use": "When the leg triangle is partially locked but not yet tight, and opponent is committing their body weight underneath you during the inversion",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You end up in a scramble or top position with the choke loosened, allowing you to disengage and reset",
         "risk": "Rolling with a partially locked triangle can tighten the choke if opponent adjusts during the roll, potentially accelerating the finish"
       }
@@ -484,7 +484,7 @@
         "how": "Posture up explosively during the early setup phase before the overhook is secured, or strip the overhook by pulling your near arm down and across your body while circling laterally away from the choking side. Both actions deny the attacker the structural elements needed for the Peruvian Necktie and force them to reset or chain to a different front headlock attack."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Turn into the attacker and execute a sit-through during the leg threading phase when their base is most compromised. Their inversion movement creates a window where their weight shifts off you, allowing you to rotate and recover to turtle or half guard. Alternatively, roll through their momentum if the triangle is partially locked but not yet tight."
       }
     ],

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -396,7 +396,7 @@
       {
         "action": "Explosively shrimp hips away and insert knee shield before the attacker can step over for the arm trap",
         "when_to_use": "When the attacker has begun the arm capture but has not yet stepped their leg over your body, creating a brief window where distance creation can prevent consolidation",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover to half guard with knee shield, completely negating the crucifix entry and returning to a defensible guard position with sweep opportunities",
         "risk": "If the shrimp is too slow, the attacker catches your arm during the movement and you end up in a worse position with your back further exposed"
       },
@@ -414,7 +414,7 @@
         "how": "Deny the crucifix by keeping elbows tight during turn-in or refusing to turn in entirely. If the attacker commits to the crucifix setup but you retract your arm before capture, they lose their original leg drag pressure and must re-establish control, giving you a window to reset your defensive frames."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a strong hip escape as the attacker releases leg drag control to pursue the crucifix. The moment they release your dragged leg to step over for the arm trap, explosively shrimp and insert your knee to recover half guard. Their commitment to the crucifix entry creates the opening for your leg to escape the drag."
       }
     ],

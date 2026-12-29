@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Triangle Control/Bottom",
+      "to": "Triangle Control/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -154,7 +154,7 @@
         "counter": "Opponent shoots leg over your shoulder for triangle as your arm extracts",
         "effectiveness": "High",
         "your_response": "Drive posture up and stack immediately. The triangle attempt requires your head down - keeping posture defeats the counter and may create passing opportunities.",
-        "targets_outcome": "Triangle Control/Bottom"
+        "targets_outcome": "Triangle Control/Top"
       },
       {
         "counter": "Opponent uses your extraction motion to generate hip bump sweep momentum",
@@ -392,7 +392,7 @@
       {
         "action": "Shoot your leg over opponent's shoulder for triangle as their arm begins to extract, using the extraction motion to create the space needed for leg placement",
         "when_to_use": "When opponent's arm is partially extracted and their posture has momentarily dropped during the corkscrew motion",
-        "targets_outcome": "Triangle Control/Bottom",
+        "targets_outcome": "Triangle Control/Top",
         "if_successful": "You transition from New York control to an even more dominant triangle position with immediate submission threat",
         "risk": "If opponent maintains strong posture during extraction, the triangle attempt fails and you lose New York entirely"
       },
@@ -417,7 +417,7 @@
         "how": "Maintain constant shoulder-to-armpit overhook pressure while actively reinforcing your shin grip. When you feel the elbow angle change, immediately deepen the overhook by pulling their tricep tighter across your chest. Keep cycling through minor attack threats to prevent them from dedicating full attention to extraction mechanics."
       },
       {
-        "outcome": "Triangle Control/Bottom",
+        "outcome": "Triangle Control/Top",
         "how": "Time your triangle entry to the moment their arm is partially extracted and their posture dips. As the corkscrew creates space between their arm and your body, shoot your choking leg over their shoulder while pulling their head down. Their extracted arm is now inside your triangle configuration. This requires precise timing - too early and you lack space, too late and they have posture to defend."
       }
     ],

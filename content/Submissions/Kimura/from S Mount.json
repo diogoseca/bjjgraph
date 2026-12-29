@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -225,7 +225,7 @@
         "counter": "Explosive hip escape toward your legs to create space and recover guard",
         "effectiveness": "Medium",
         "your_response": "Follow their hip movement by scooting your own hips to maintain the hip-to-shoulder connection. If they create significant space, keep the grip without turning the shoulder and take a new position; never turn faster because they are leaving.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Rolling toward the attacker to relieve rotational pressure on the shoulder",
@@ -502,7 +502,7 @@
       {
         "action": "Explosive hip escape toward opponent's legs combined with arm extraction",
         "when_to_use": "During any grip transition when opponent's hip pressure momentarily lightens",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers to closed guard position, escaping both the submission threat and the S Mount entirely",
         "risk": "Poorly timed hip escape may extend the trapped arm and accelerate the submission finish"
       },
@@ -521,7 +521,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time an explosive hip escape during the opponent's figure-four grip transition, pulling your arm free and immediately closing your guard around their waist to establish a defensible position"
       }
     ],

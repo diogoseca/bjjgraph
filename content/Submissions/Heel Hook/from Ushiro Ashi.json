@@ -84,7 +84,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -248,7 +248,7 @@
         "counter": "Opponent completes full inversion rotation to turtle position, escaping the ushiro entanglement entirely",
         "effectiveness": "High",
         "your_response": "Follow their rotation to establish back control rather than forcing the heel hook from a degrading position. The back take is often higher percentage than a desperate finishing attempt against a committed escape.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent counter-entangles your free leg to establish 50-50 guard, creating bilateral threats",
@@ -517,7 +517,7 @@
       {
         "action": "Complete inversion rotation to turtle position, clearing the leg entanglement entirely",
         "when_to_use": "When attacker's leg control is shallow enough to clear through continued rotation and your heel is still hidden; once the heel is held, do not roll against it",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Complete escape from ushiro ashi-garami, arriving in turtle where you can recover to guard or standing",
         "risk": "Medium-high risk as rotation can momentarily expose heel if not combined with dorsiflexion protection"
       },
@@ -543,7 +543,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Complete inversion rotation to turtle, then recover to open guard. Time the rotation for when attacker commits to grip fighting and their leg control loosens during the adjustment phase."
       },
       {

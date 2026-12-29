@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Knee Shield Half Guard/Bottom",
+      "to": "Knee Shield Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -184,7 +184,7 @@
         "counter": "Bottom player inserts knee shield before you can flatten their guard, creating distance and blocking chest pressure",
         "effectiveness": "High",
         "your_response": "Address the knee shield before continuing the underhook entry. Use smash pass mechanics to collapse the knee shield by driving their bottom knee to the mat, or switch to a long step pass to circumvent the shield entirely. Only re-attempt the Pocket Half Guard transition after the knee shield is cleared.",
-        "targets_outcome": "Knee Shield Half Guard/Bottom"
+        "targets_outcome": "Knee Shield Half Guard/Top"
       },
       {
         "counter": "Bottom player hip escapes and scoots underneath for deep half guard entry during your weight shift",
@@ -415,7 +415,7 @@
       {
         "action": "Insert knee shield by driving your inside knee across the top player's chest or hip before they can close the distance for chest-to-chest contact",
         "when_to_use": "When the top player begins driving forward pressure and you feel your ability to win the underhook battle is compromised. The knee shield must be inserted before chest contact is established.",
-        "targets_outcome": "Knee Shield Half Guard/Bottom",
+        "targets_outcome": "Knee Shield Half Guard/Top",
         "if_successful": "You create sufficient distance to prevent the Pocket Half Guard transition and establish a Knee Shield Half Guard position with strong defensive frames and sweep options",
         "risk": "If the top player is already past the knee shield distance, your attempt to insert it may be smashed through, wasting the defensive effort"
       },
@@ -440,7 +440,7 @@
         "how": "Win the underhook battle by establishing your own underhook first, using aggressive arm fighting and hip positioning. Alternatively, strip the top player's underhook attempt through grip fighting and re-establish neutral Half Guard Bottom with frames intact."
       },
       {
-        "outcome": "Knee Shield Half Guard/Bottom",
+        "outcome": "Knee Shield Half Guard/Top",
         "how": "Insert knee shield before the top player can close chest-to-chest distance. Drive your inside knee across their chest while framing with your arms. This creates the distance that prevents the Pocket Half Guard transition and establishes a defensively sound guard position with offensive options."
       }
     ],

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -160,7 +160,7 @@
         "counter": "Opponent turns into you and fights for the underhook to prevent flattening",
         "effectiveness": "Medium",
         "your_response": "Use your head position to block the turn. If they get to their side, squeeze the body lock tighter and use your head as a wedge to walk them back flat. If they successfully turn far enough, consider transitioning to a back take rather than forcing the original passing angle.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent uses whizzer (overhook) on your underhook arm",
@@ -432,7 +432,7 @@
       {
         "action": "Turn into the passer aggressively and fight for the underhook to prevent being flattened",
         "when_to_use": "When the body lock is secured but before the passer has fully flattened you - you still have hip angle and can turn",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Maintaining side angle with an underhook prevents flattening and opens pathways to underhook sweeps, back takes, or guard recovery",
         "risk": "The passer may use your turning momentum to take your back if you turn too far without securing the underhook"
       },
@@ -450,7 +450,7 @@
         "how": "Prevent the body lock from being established through proactive knee shield and frame management, then use the passer's forward commitment to initiate sweeps such as underhook sweep, old school sweep, or butterfly hook elevation"
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If flattened, use hip escape sequences and frame creation to recover to your side with knee shield re-inserted, returning to a neutral half guard position where you retain offensive options"
       }
     ],

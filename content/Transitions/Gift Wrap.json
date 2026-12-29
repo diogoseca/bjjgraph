@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -175,7 +175,7 @@
         "counter": "Opponent hip escapes during threading phase to insert knee and recover half guard",
         "effectiveness": "Medium",
         "your_response": "Drive your knee back across their thigh to re-center your mount before the escape completes, or abandon the wrap and address the positional threat first",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -466,7 +466,7 @@
       {
         "action": "Hip escape toward the trapped arm side while framing with free arm on attacker's hip to create distance for knee insertion",
         "when_to_use": "When the Gift Wrap is partially or fully established and arm recovery is no longer viable—shift priority from arm recovery to positional escape",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with one arm still trapped but have regained leg entanglement that prevents further positional advancement",
         "risk": "The hip escape may expose your back if the attacker follows your hip movement and converts to back control during the escape"
       },
@@ -484,7 +484,7 @@
         "how": "Deny the Gift Wrap entry entirely by retracting the targeted arm during the initial wrist control phase. Keep elbows pinched tight to ribs and immediately grip-fight any wrist control attempt. Time a strong bridge during the attacker's forward lean to disrupt threading. The goal is to return to standard mount bottom defense with both arms available."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When the Gift Wrap is partially or fully established and arm recovery is not immediately possible, shift to positional escape. Frame on the attacker's hip with your free arm, hip escape toward the trapped arm side, and insert your knee to recover half guard. Accept the trapped arm temporarily and focus on regaining leg entanglement that prevents back take or further advancement."
       }
     ],

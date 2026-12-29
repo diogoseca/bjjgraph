@@ -35,7 +35,7 @@
       "result": "success"
     },
     {
-      "to": "Standing Position/Top",
+      "to": "Standing Position/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -43,7 +43,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -176,7 +176,7 @@
         "counter": "Opponent sprawls backward as you drop, preventing foot placement on hip",
         "effectiveness": "High",
         "your_response": "Transition to seated guard or shin-to-shin guard entry using your grips to maintain connection. Pull them into butterfly guard or De La Riva as they posture up after sprawling. Do not remain flat on your back without active leg engagement.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       },
       {
         "counter": "Opponent posts hands on your hips to block the throw and frame against elevation",
@@ -188,7 +188,7 @@
         "counter": "Opponent releases grips and jumps over you to establish side control or knee on belly",
         "effectiveness": "Medium",
         "your_response": "Maintain at least one grip and turn immediately to your side, using your bottom leg to create a knee shield while recovering guard. Frame on their hip with your free hand and hip escape to re-establish open guard before they consolidate top position.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent drives forward into you with heavy pressure before you can extend leg",
@@ -200,7 +200,7 @@
         "counter": "Opponent breaks your grips during the throw attempt while you are on your back",
         "effectiveness": "High",
         "your_response": "Immediately recover grips or establish active open guard with feet on hips and frames extended. Do not remain flat on your back without grip control. Technical stand-up is an option if they disengage completely. Transition to seated guard to reset the standing exchange.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       }
     ],
     "common_errors": [
@@ -451,39 +451,39 @@
       {
         "action": "Sprawl hips backward and widen base as opponent drops, denying foot placement on your hip",
         "when_to_use": "When you recognize the drop early, before their foot contacts your hip or abdomen",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "You remain standing with opponent on their back. Immediately establish passing position by controlling their legs and beginning a guard pass sequence.",
         "risk": "If you sprawl too late after foot is already placed, you may still be elevated. Late sprawl can also leave you off-balance if you lean too far forward."
       },
       {
         "action": "Strip grips and circle laterally to avoid the throwing arc, stepping to the side rather than backward",
         "when_to_use": "When you feel the forward pulling tension increase but before the actual drop begins",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "You maintain standing position with grip advantage. Opponent must recover from failed grip sequence and you can immediately re-engage or attack.",
         "risk": "If grip break is incomplete, opponent may redirect the throw laterally. Circling into their power side can increase throw effectiveness."
       },
       {
         "action": "Drive forward and flatten opponent before they can extend their leg, smashing through the throw attempt",
         "when_to_use": "When the drop has already begun but their leg is still bent and not yet extended, in the brief window between drop and elevation",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "You end up in top position inside their open guard with their throw attempt neutralized. Begin immediate guard passing to capitalize on their compromised position.",
         "risk": "If their foot is already loaded and you drive forward, you add momentum to their throw. Timing must be precise to catch the window before extension."
       },
       {
         "action": "Post hands on their hips to frame and block foot placement while stepping backward to create distance",
         "when_to_use": "When the drop initiates but you cannot sprawl fast enough due to grip tension pulling you forward",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "Your frames prevent the foot from reaching your hip, neutralizing the lever. Step back to break free and re-establish standing distance.",
         "risk": "Posting both hands commits your arms forward and prevents you from maintaining your own grips. If they transition to butterfly guard, your posted arms are vulnerable."
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Standing Position/Top",
+        "outcome": "Standing Position/Bottom",
         "how": "Deny the throw through early recognition and hip withdrawal. Strip the dominant collar grip before the attacker can commit to the drop. Sprawl hips backward when you sense the sacrifice beginning, keeping your weight behind your feet. Once the throw fails, maintain standing position and immediately pressure the downed opponent or disengage to reset grips on your terms."
       },
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "If you cannot prevent the throw entirely, redirect the arc by circling to one side rather than going straight overhead. Tuck your chin and protect your neck during the flight. Land in a controlled position and immediately establish frames and hip escapes to recover guard rather than being pinned. This outcome is salvageable because you maintain mobility and guard recovery options."
       }
     ],

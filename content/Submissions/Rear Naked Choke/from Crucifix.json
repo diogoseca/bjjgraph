@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -223,7 +223,7 @@
         "counter": "Opponent extracts trapped arm from leg triangle during choke transition",
         "effectiveness": "High",
         "your_response": "If the arm is partially out, immediately convert to standard back control hooks and continue the RNC from conventional back position. Do not attempt to re-establish crucifix once the choke sequence has begun—transition is more efficient than recovery.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Aggressive chin tuck and shoulder raise to block forearm entry",
@@ -488,7 +488,7 @@
       {
         "action": "Explosive bridge and turn during transition window to disrupt crucifix structure",
         "when_to_use": "When the attacker releases your far arm and commits to threading the choke—they have voluntarily reduced positional control for the attack",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the crucifix position entirely, may allow you to turn to guard, recover half guard, or reach a scramble position",
         "risk": "If the bridge fails, you may have wasted critical energy and the attacker will tighten control before you can reset defensively; if the lock closes, tap with your voice or a foot"
       },
@@ -514,7 +514,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the transition window when attacker releases far arm to bridge explosively and turn into them, disrupting the crucifix structure and working to close guard before the attacker re-establishes dominant control or completes the choke"
       }
     ],

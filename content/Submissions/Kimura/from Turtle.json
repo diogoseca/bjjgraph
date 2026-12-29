@@ -93,7 +93,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -245,7 +245,7 @@
         "counter": "Rolling forward or to the side with the Kimura direction",
         "effectiveness": "Medium",
         "your_response": "Follow the roll with the figure-four grip closed but without turning the arm, keeping your chest connected to their shoulder. As they roll, use the momentum to establish mount or side control position. The Kimura grip remains intact and can be used to control them in the new position. Some practitioners intentionally use the Kimura to initiate this roll, accepting the positional advancement even if the submission doesn't finish.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Standing up or attempting to posture up from turtle",
@@ -585,14 +585,14 @@
       {
         "action": "Roll toward the trapped arm side, tucking chin and pulling the attacker over you",
         "when_to_use": "When the figure-four is locked but not turning, and the attacker has not yet sealed chest-to-shoulder contact or broken your base; once the arm turns and you cannot stop it, tap",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You end up in guard or half guard with the attacker on top, neutralizing the Kimura angle and recovering a defensive guard position",
         "risk": "If the attacker follows the roll while maintaining the grip, they may finish the Kimura from mount or side control, or use the grip to establish dominant top position"
       },
       {
         "action": "Sit back explosively toward the attacker, turning to face them and inserting guard hooks",
         "when_to_use": "When the attacker is committed to the arm but has poor base control and their legs are not blocking your hip movement",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard or closed guard, where the Kimura from top is much harder to finish and you have established defensive frames",
         "risk": "If timing is poor or the attacker has already broken your base, the sit-back may accelerate their positional advancement rather than recovering guard"
       },
@@ -616,7 +616,7 @@
         "how": "Prevent the figure-four grip from being established by keeping elbows tight and immediately retracting any exposed arm. If grip is established, use defensive grips and standing to force the attacker to abandon the attack and return to basic turtle top control."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Roll toward the trapped arm side or sit back into the attacker to transition from turtle to guard. The guard position neutralizes the Kimura angle and provides frames and hip control that make the shoulder lock extremely difficult to finish from top."
       }
     ],

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -156,7 +156,7 @@
         "counter": "Opponent bridges explosively and creates space between your chest and their back",
         "effectiveness": "Medium",
         "your_response": "Use the space they create to slide your hips lower and re-attach hooks from a lower angle. Follow their bridge by dropping your weight and maintaining connection through your arms until you can re-establish chest contact.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -400,7 +400,7 @@
       {
         "action": "Accelerate the turn by explosively rotating your torso toward the underhook side while framing on their choking arm",
         "when_to_use": "When you have cleared at least one hook and the attacker is attempting chest contact restoration. Your turn must be explosive and committed.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Completes the escape to a guard position where you can re-establish defensive structure",
         "risk": "If the remaining hook is deep, the turn can be redirected into a crucifix or armbar from back"
       },
@@ -421,7 +421,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Complete the turn to face opponent before they restore both hooks. Establish half guard by trapping one of their legs between yours during the transition. The half guard provides a stable recovery position."
       },
       {

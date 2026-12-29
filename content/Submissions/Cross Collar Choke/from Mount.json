@@ -117,7 +117,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -216,7 +216,7 @@
         "counter": "Explosive bridge and roll during the vulnerable grip insertion phase when base is compromised",
         "effectiveness": "Medium",
         "your_response": "Post with the free hand, grapevine legs to absorb the bridge, and re-settle hips before continuing the grip sequence from a stabilized position",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Elbow-knee frame connection to create distance and prevent chest-to-chest pressure",
@@ -504,7 +504,7 @@
       {
         "action": "Explosive bridge timed during the opponent's second grip insertion when their base is compromised by reaching",
         "when_to_use": "When opponent is threading the second hand and has shifted weight forward, weakening their mount base",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the choke setup and may create enough space to recover closed guard or half guard",
         "risk": "If poorly timed, the bridge fails and you are now mounted with both grips partially established and depleted energy. Once both sides of your neck are pressed, tap."
       },
@@ -523,7 +523,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully bridge during the opponent's grip insertion phase when their base is compromised by reaching forward for the collar, trapping their posting arm and rolling to recover full closed guard"
       },
       {

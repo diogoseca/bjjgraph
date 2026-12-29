@@ -125,7 +125,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -236,7 +236,7 @@
         "counter": "Opponent turns into you and recovers guard during the walk-around",
         "effectiveness": "Low",
         "your_response": "Maintain the head-and-arm grip through the guard recovery. Work to pass guard while keeping the arm triangle configuration intact. Alternatively, release the grip and work to re-pass to Kesa Gatame for another attempt.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -493,14 +493,14 @@
       {
         "action": "Bridge toward the trapped arm side and recover closed guard",
         "when_to_use": "When the arm triangle grip is partially locked but the attacker has not fully sealed the position with their hip and head on the mat",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to pull the attacker into your closed guard where the perpendicular arm triangle angle is disrupted and chest compression is eliminated.",
         "risk": "A strong bridge against a well-positioned attacker with a sealed grip may fail and waste critical energy"
       },
       {
         "action": "Walk feet toward attacker's hips and re-guard during the walk-around",
         "when_to_use": "When the attacker has locked the grip but is walking their hips around and has not yet fully settled to the perpendicular angle",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the finishing mechanics by pulling the attacker back into a guard position where they cannot generate the chest compression needed to complete the choke.",
         "risk": "If the choke is already generating pressure, movement may accelerate the submission by driving your shoulder deeper"
       }
@@ -513,7 +513,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge powerfully toward the trapped arm side during the grip transition or walk-around phase, pulling the attacker into your closed guard. The guard position eliminates the perpendicular angle and removes the chest compression needed to complete the choke."
       },
       {

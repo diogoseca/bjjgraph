@@ -89,7 +89,7 @@
       "result": "failure"
     },
     {
-      "to": "Front Headlock/Bottom",
+      "to": "Front Headlock/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -245,7 +245,7 @@
         "counter": "Turning into the lock to relieve shoulder pressure",
         "effectiveness": "High",
         "your_response": "Follow their rotation and transition to back take. The reverse Kimura naturally leads to back exposure when opponents rotate to defend. Keep your grip closed without turning the arm while you establish hooks or body lock.",
-        "targets_outcome": "Front Headlock/Bottom"
+        "targets_outcome": "Front Headlock/Top"
       },
       {
         "counter": "Grabbing their own gi, belt, or body to create a defensive frame",
@@ -263,7 +263,7 @@
         "counter": "Rolling forward or granby rolling to escape",
         "effectiveness": "Low",
         "your_response": "The reverse Kimura grip prevents most rolling escapes if maintained properly. Stay heavy on their upper body and hold the grip without turning the arm: a roll turns the shoulder by itself. If they do manage to roll, you often end up in superior position with back access or mounted position.",
-        "targets_outcome": "Front Headlock/Bottom"
+        "targets_outcome": "Front Headlock/Top"
       }
     ],
     "common_errors": [
@@ -551,7 +551,7 @@
       {
         "action": "Turn into the attacker to relieve shoulder rotation pressure",
         "when_to_use": "As soon as you feel the grip close, before the arm turns; once the arm turns and you cannot stop it, tap",
-        "targets_outcome": "Front Headlock/Bottom",
+        "targets_outcome": "Front Headlock/Top",
         "if_successful": "Relieves shoulder pressure and may create scramble opportunity, though attacker may follow rotation for back take",
         "risk": "If attacker reads the turn, they can follow your rotation to establish back control with hooks"
       },
@@ -588,7 +588,7 @@
         "how": "Strip the reverse grip by attacking the wrist connection with your free hand, straighten your arm steadily, and circle away to neutral standing position before the attacker can re-establish control"
       },
       {
-        "outcome": "Front Headlock/Bottom",
+        "outcome": "Front Headlock/Top",
         "how": "Before the arm turns, turn into the attacker, fight for an underhook on the near side, and use the scramble to recover to a front headlock defensive position where you can work standard front headlock escapes"
       }
     ],

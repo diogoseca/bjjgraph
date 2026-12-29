@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -172,7 +172,7 @@
         "counter": "Opponent explosively hip escapes away during the grip transition window",
         "effectiveness": "Medium",
         "your_response": "When the opponent uses the momentary grip looseness to shrimp and create distance, immediately follow with your hips and attempt to re-establish any form of top control. Chase their hips and try to secure at least one hook or transition to a top position before they fully recover guard.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent posts on far hand and drives into you to prevent the back take",
@@ -447,7 +447,7 @@
       {
         "action": "Explosive hip escape away from attacker during grip transition",
         "when_to_use": "During the brief window when the attacker has released armbar grips but has not yet established seatbelt control, typically as they shift from wrist to shoulder grip",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough distance to disengage from both the armbar and the back take attempt, recovering to half guard with the attacker on top",
         "risk": "If mistimed or too slow, the attacker follows your hip escape and secures back control during your movement"
       },
@@ -461,14 +461,14 @@
       {
         "action": "Catch and control the threading leg before hook is established",
         "when_to_use": "When you feel the attacker's leg beginning to thread around your hip, trap it with your hands before the hook seats deep inside your thigh",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You prevent the first hook from establishing, disrupting the entire back take sequence and creating an opportunity to escape during the attacker's positional confusion",
         "risk": "Reaching for the leg removes your hand from armbar defense, potentially exposing your arm if the attacker reverts to the armbar"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a powerful hip escape during the attacker's grip transition window when they have released armbar grips but have not yet established seatbelt control. Use the momentary gap in control to shrimp away forcefully, create distance, and recover to half guard where you have significantly better defensive and offensive options."
       },
       {

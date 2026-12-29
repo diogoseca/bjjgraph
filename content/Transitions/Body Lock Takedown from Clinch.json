@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -192,7 +192,7 @@
         "counter": "Opponent hooks your lead leg during the drive and pulls guard, entangling your legs in half guard as you descend",
         "effectiveness": "Medium",
         "your_response": "Maintain the body lock through the descent and use the grip to immediately begin pressure passing from half guard top. The body lock grip translates directly to a passing configuration, so do not release it. Drive your crossface shoulder through and begin working a knee slice or smash pass sequence.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -462,7 +462,7 @@
       {
         "action": "Leg hook during descent to establish half guard on landing",
         "when_to_use": "When the takedown is inevitable and you are already being driven to the mat, hook the opponent's near leg with your inside leg during the fall to prevent them from achieving side control",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You land in half guard bottom with a leg entanglement rather than flat under side control, giving you immediate sweep and recovery options from a guard position",
         "risk": "Focusing on the leg hook too early may distract from initial takedown defense and accelerate the fall rather than preventing it"
       }
@@ -473,7 +473,7 @@
         "how": "Prevent the body lock from closing through aggressive hand fighting and underhook maintenance, or break the grip through frame pressure and sprawl defense before the drive develops. The earlier you intervene in the attack sequence, the higher the probability of returning to neutral clinch."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When the takedown cannot be stopped, hook the attacker's near leg with your inside leg during the descent and turn to face them before hitting the mat. Establishing half guard with an underhook gives you immediate offensive options rather than having to survive and escape from side control bottom."
       }
     ],

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -153,7 +153,7 @@
         "counter": "Opponent rolls away from you toward belly-down position",
         "effectiveness": "Low",
         "your_response": "Follow the roll while maintaining collar grip. The belly-down position actually improves your bow and arrow angle. Establish your perpendicular position as they roll and immediately secure the leg control to prevent further escape.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -425,7 +425,7 @@
       {
         "action": "Aggressive hip escape and rotation toward attacker during grip transfer phase",
         "when_to_use": "When you feel the Gift Wrap pressure decrease as the attacker shifts control emphasis to the collar grip, indicating the grip transfer window",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Creates enough rotation and distance to escape to turtle position, breaking the back control configuration and forcing the attacker to re-establish control",
         "risk": "If the attacker maintains sufficient hook control, the rotation may be absorbed and you end up with both Gift Wrap recovered and collar grip partially established in a worse position"
       },
@@ -450,7 +450,7 @@
         "how": "Strip the collar grip before it achieves full depth by using your free hand to peel fingers from the collar material, or recover the trapped arm during the grip transfer window when the attacker's Gift Wrap pressure decreases. Both actions reset the attacker to standard Gift Wrap without the collar grip advantage, buying time and defensive options."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Exploit the grip transfer moment by executing an aggressive hip escape and rotation when the attacker loosens Gift Wrap control to establish the collar grip. Drive your hips away from the attacker while simultaneously turning belly-down. Even though turtle is a disadvantaged position, it breaks the back control configuration and eliminates the immediate bow and arrow threat."
       }
     ],
