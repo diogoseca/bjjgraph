@@ -289,6 +289,10 @@ export async function installReader(app) {
   const on = (target, type, fn, opts) => target.addEventListener(type, fn, { ...(typeof opts === "boolean" ? { capture: opts } : opts), signal: life.signal });
   on(document, "keydown", () => { byKey = true; }, true);
   on(document, "pointerdown", () => { byKey = false; }, true);
+  // THE SECTION AN ADDRESS ASKED FOR (`askedSect`, layoutNow) is held until the player's first own input, wherever it is, and then never again (v1.435.8, `freeSect`): a wheel, a
+  // finger, a key, a press on the map or a card.
+  // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
+  for (const type of ["wheel", "pointerdown", "keydown"]) on(window, type, () => reader.freeSect(), { capture: true, passive: true });
   for (const type of ["pointerdown", "mousedown", "touchstart", "pointerup", "mouseup", "touchend", "click"]) {
     // #372's review (D4): a window touch listener that is not passive holds every touch scroll on the page for the main thread. Only
     // the click and the pointer's own events are cancelled; a touch event is stopped, never cancelled, so it can stay passive.
@@ -420,7 +424,7 @@ class Reader {
     // for good (reading-navigation.spec.ts on CI run 42152251420; 2 of 72 under load on two cores, 0 of 40 without).
     listen(this.root, "scroll", () => {
       const r = this.root, end = r.scrollHeight - r.clientHeight;
-      if (!(r.scrollTop >= end - 1 && this.placeTop > end + 1)) this.placeTop = r.scrollTop;
+      if (!(r.scrollTop >= end - 1 && this.placeTop > end + 1)) { this.placeTop = r.scrollTop; if (r.scrollTop !== this.heldAt) this.freeSect(); }   // (v1.435.8: a scroll that is not the hold's own)
       this.layout();
     }, { passive: true });
     this.resize = new ResizeObserver(() => this.layout());
@@ -477,7 +481,9 @@ class Reader {
     if (!own(path) || !intent && this.path === path) return;
     if (this.path !== path) {
       if (this.app._landFilmEl?.dataset.referenceFilm) this.app._clearLandFilm();
-      this.place(this.mediaHome); this.media = null; this.root.scrollTop = this.placeTop = 0;
+      this.place(this.mediaHome); this.media = null;
+      // (and the section the page before was brought to, here and not later: seating the place lays the reader out, a few lines down, and took its old place back)
+      this.root.scrollTop = this.placeTop = this.askedSect = 0;
     }
     this.path = path;
     this.intent = intent;
@@ -547,7 +553,13 @@ class Reader {
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
       this.layoutNow();
-      if (url.hash) this.anchor(url.hash);
+      if (url.hash) {
+        // v1.435.8: THE SECTION AN ADDRESS ASKED FOR IS HELD WHERE IT WAS BROUGHT (`layoutNow`). The page goes there first; its moves, its question and its video come in
+        // above it a second or three later and took it down by 479 to 876px, by a link to a section of another page and by a step onto one. It is a piece of the
+        // article's own text, never of the game, so nothing still being built can be it. Not under an opening, which goes there again as its board shows (`_boardShown`).
+        const to = this.anchor(url.hash);
+        if (to && !a._camOpen) { this.askedSect = to; this.askedY = rect(to).top; this.heldAt = this.placeTop = this.root.scrollTop; }
+      }
       else if (this.interacting && this._readerMayFocus()) this.heading.focus({ preventScroll: true });   // REFSEARCH
       // MORE2: an index that lands after the article (`lateLinks`); `linksOwed` until then, which the harness waits on (e2e/dsl.ts)
       if (concepts) { this.linksOwed = serial; concepts.then(() => this.lateLinks(serial)); }
@@ -1173,8 +1185,9 @@ class Reader {
     if (section?.dataset.collapsed === "true") {
       this.toggleSection(section.dataset.sectionType, true); this.layoutNow();
     }
-    this.scrollTo(node.classList.contains("ng-section-source-title") ? section.querySelector("[data-section-toggle]") : node);
+    const to = this.scrollTo(node.classList.contains("ng-section-source-title") ? section.querySelector("[data-section-toggle]") : node);
     this.app._writeUrl(this.path + hash, { ngReading: !!this.intent }, true);
+    return to;
   }
   scrollTo(node, focus = node) {
     // U65 leaves no painted game Videos card. Both its disclosure and index navigate to
@@ -1185,7 +1198,10 @@ class Reader {
     }
     this.root.scrollTop += rect(node).top - rect(this.root).top - 6;
     if (focus) focus.focus({ preventScroll: true });
+    return node;
   }
+  // As the line held too: what comes in above moves it from there, and the next change of width would have brought the page back to where it had stood.
+  freeSect() { if (this.askedSect) this.askedSect = this.held = 0; }
   readingInteraction(type, event) {
     // U47 d / APTS-R4: a scroll does not decline a question still asking. Chromium sends a touch or pen press's
     // pointerdown BEFORE touchstart, so that press counts as a scroll too; a link still declines on its click
@@ -1879,6 +1895,10 @@ class Reader {
       const late = now < this.late, q = a._landQ, qa = fold && q && (q.seen || q.answered || root.scrollTop) && !a._landAsk && a._landEl, qy = qa?.offsetWidth && qa.dataset.readerPending !== "" ? rect(qa).top : -1, open = qy >= top && qy < innerHeight - 60;
       keep = (this.gridW - (this.gridW = free.width) || late || open && !this.filmed && a._landFilmEl) && (late || open || rect(art).top < (fold ? innerHeight / 3 : top)) && (this.placeTop === this.heldAt && this.held?.offsetWidth
         ? (was = this.heldY, this.held) : open ? (was = this.heldY = qy, qa) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
+      // v1.435.8, WHO IS HELD, one rule, the first that stands: (1) the section the address asked for, until the player's first own input ends that for good;
+      // then, as before it: (2) what is held already, (3) a question that is out and being read, (4) the line at the top. So over (1) an open question, taken up
+      // earlier in the tab, never wins, and a press on that question ends (1) before the pass that the press asks for.
+      if (this.askedSect?.offsetWidth) { was = this.heldY = this.askedY; keep = this.askedSect; }
       style(art, "--article-width", grid);
       // Owner (2026-11-06, replacing U59 c's rows and U65 b's pairing): two columns, "never a big gap following the
       // previous section". In reading order each open tile goes to the column that is shorter now, and a tie goes left.
@@ -2168,7 +2188,10 @@ class Reader {
         last = el;
       }
       const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;
-      if (filmRow && askRow && fold !== stands(filmRow, askRow)) put(toc, filmRow, askRow, fold);
+      // (v1.435.8: both in the page. After a page of ideas the question's row is out of it still, for which the browser names either order, as it likes; at the wrong one the
+      // move threw, and the opening of the next place broke off. It takes win chances that are there in the very pass that seats the place, as on the tests' clock; by a real one
+      // 0 of 72 presses and steps met it. The index is made again as the article comes.)
+      if (filmRow?.isConnected && askRow?.isConnected && fold !== stands(filmRow, askRow)) put(toc, filmRow, askRow, fold);
       if (a._landNavEl && showCard) {
         // Long answers keep their outside arrows beside the visible face.
         const cardTop = top + cardY - root.scrollTop;

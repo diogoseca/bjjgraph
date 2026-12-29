@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test"
+import { expect, test, type CDPSession } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
@@ -10,7 +10,7 @@ import { journey } from "../dsl"
  * alone to keep a dead app: the reading stylesheet's link (spa-preserve, so it outlives its app; its `onload` kept the app,
  * and every app added another link) and the mount glue's `__ngRefs` (every ref every app made, read by nothing).
  *
- * What is read, by real navigation (Quartz's own router to a page, then Back: each mounts a new app):
+ * What is read, by real navigation (Quartz's own router to a page and back: each mounts a new app):
  *   - every listener on document and window that our own scripts added (`/static/neural/app/`, told by the script's address
  *     through CDP), keyed by where it was added (target, type, capture, the handler's code place): never two at one place,
  *     and the same places at the end as at the start (a page's own listeners and Quartz's are not ours, and not counted);
@@ -34,6 +34,22 @@ import { journey } from "../dsl"
 
 type W = any
 
+/** every listener our own scripts have on document and window now, by the place it was added at */
+async function listenersOf(cdp: CDPSession, urls: Map<string, string>) {
+  const at = new Map<string, number>()
+  for (const target of ["document", "window"]) {
+    const { result } = await cdp.send("Runtime.evaluate", { expression: target })
+    const { listeners } = await cdp.send("DOMDebugger.getEventListeners", { objectId: result.objectId! })
+    for (const l of listeners as W[]) {
+      const u = urls.get(l.scriptId) || ""
+      if (!/\/static\/neural\/app\//.test(u)) continue
+      const k = `${target} ${l.type}${l.useCapture ? " capture" : ""} ${u.replace(/^.*\/app\//, "").replace(/\?.*$/, "")}:${l.lineNumber}:${l.columnNumber}`
+      at.set(k, (at.get(k) || 0) + 1)
+    }
+  }
+  return at
+}
+
 test.describe("1440x900", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
 
@@ -45,20 +61,7 @@ test.describe("1440x900", () => {
     const j = journey(page)
     await j.boot("/Positions/Mount")
     await j.advance(3000)
-    const ours = async () => {
-      const at = new Map<string, number>()
-      for (const target of ["document", "window"]) {
-        const { result } = await cdp.send("Runtime.evaluate", { expression: target })
-        const { listeners } = await cdp.send("DOMDebugger.getEventListeners", { objectId: result.objectId! })
-        for (const l of listeners as W[]) {
-          const u = urls.get(l.scriptId) || ""
-          if (!/\/static\/neural\/app\//.test(u)) continue
-          const k = `${target} ${l.type}${l.useCapture ? " capture" : ""} ${u.replace(/^.*\/app\//, "").replace(/\?.*$/, "")}:${l.lineNumber}:${l.columnNumber}`
-          at.set(k, (at.get(k) || 0) + 1)
-        }
-      }
-      return at
-    }
+    const ours = () => listenersOf(cdp, urls)
     const links = () => page.evaluate(() => document.querySelectorAll('link[href*="/static/neural/app/reading.css"]').length)
     // the places counted on the app as it lands, before any press: the app at the end lands the same way (an app a press has
     // engaged has dropped its once-listeners of the first gesture and armed others; that is its state, not a leak). The
@@ -85,10 +88,11 @@ test.describe("1440x900", () => {
     expect(start.size, "premise: our listeners on document and window are read (a count that ran on nothing would read none)").toBeGreaterThanOrEqual(20)
     expect(await page.evaluate(() => !!(window as W).__neural._reader), "premise: the page's reader is up").toBe(true)
     await page.evaluate(() => { const a = (window as W).__neural; (window as W).__lkApp = new WeakRef(a); (window as W).__lkReader = new WeakRef(a._reader) })
-    for (const step of ["to a page", "Back"] as const) {
+    for (const step of ["to a page", "and back"] as const) {
       await page.evaluate(() => { (window as W).__neural.__lkOld = true })
       if (step === "to a page") await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Side-Control", location.href)))
-      else await page.goBack()
+      // (the browser's Back was the second step until v1.435.8; the app answers that one itself now and mounts nothing, so the router brings it back)
+      else await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Mount", location.href)))
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a && !a.__lkOld && !!a.nodes && !!a.cam }), { message: `premise: ${step} mounted a new app`, timeout: 30_000 }).toBe(true)
       await page.evaluate(() => (window as W).__neural.advance(3000))
       const now = await ours()
@@ -102,4 +106,16 @@ test.describe("1440x900", () => {
     for (let i = 0; i < 3; i++) await cdp.send("HeapProfiler.collectGarbage")
     expect(await page.evaluate(() => [!!(window as W).__lkApp.deref(), !!(window as W).__lkReader.deref()]), "the first app is collected, and its reader (L4, L5, L6, L7)").toEqual([false, false])
   })
+})
+
+// THE SAME APP ANSWERS EVERY STEP (v1.435.8), so what one step adds, twelve would add twelve times.
+test("twelve steps the app answers leave as many listeners as two did, one a place, in the same app", async ({ page }) => {
+  const cdp = await page.context().newCDPSession(page), urls = new Map<string, string>(); cdp.on("Debugger.scriptParsed", (e: W) => urls.set(e.scriptId, e.url)); await cdp.send("Debugger.enable")
+  const j = journey(page), at = (path: string) => expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", path, { timeout: 30_000 }), A = "/Positions/Mount/Top", B = "/Principles/Frames"
+  await j.boot(A); await at(A); await page.evaluate((b) => { const a = (window as W).__neural; a.__first = true; return a._readArticle(b, true, true) }, B); await at(B)
+  const walk = async (n: number) => { for (let i = 0; i < n; i++) { await page.goBack(); await at(A); await page.goForward(); await at(B) } await j.advance(3000); return Object.fromEntries(await listenersOf(cdp, urls)) }
+  const two = await walk(1); expect(Object.keys(two).length, "premise: our listeners are read").toBeGreaterThanOrEqual(20)
+  const more = await walk(5)
+  expect(more, "the same listeners at the same places").toEqual(two); expect(Object.entries(more).filter(([, n]) => n > 1), "never two at one place").toEqual([])
+  expect(await page.evaluate(() => !!(window as W).__neural.__first), "premise: the app answered them all").toBe(true)
 })

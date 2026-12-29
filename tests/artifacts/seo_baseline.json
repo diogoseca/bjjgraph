@@ -1628,8 +1628,8 @@
  },
  "_meta": {
   "content_provenance": {
-   "capture_git_head": "85b83be71e54a52da288c1df7ca91ce943cef9d9",
-   "capture_id": "27d867aa70484b6f82ab40b29bc4c318",
+   "capture_git_head": "4ba76af0a36fe4e2440a0c63ba49432c24a4f8fa",
+   "capture_id": "a90bb7d5b06c4c61a95e30ed92450844",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
@@ -1660,11 +1660,11 @@
    },
    "output_identity": {
     "files": 16350,
-    "sha256": "c30f0a7e22352f85394fe69e54ced368ac45e3ffa466bc9de74c92667725c4ea"
+    "sha256": "f185908ab7356dfe3a7b4555fb1c6a313bd24dd406e96651b51b4d9c3f387879"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-errors/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-errors-85b83be71/pr-errors-85b83be71"
+    "/home/user/bjj-orchestrator/qz/cap-back2/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-back2-4ba76af0a/pr-back2-4ba76af0a"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"

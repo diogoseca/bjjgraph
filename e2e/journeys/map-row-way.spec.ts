@@ -375,11 +375,11 @@ test.describe("1440x900, mouse", () => {
       return n
     }
     expect(await ours(), "a cloze opened: one of each, counted (a count that ran on nothing would read zero here)").toEqual({ tap: 1, fit: 1 })
-    // a new app twice: Quartz's own router to a page, then Back (each mounts a new app, map-press-closes-page.spec.ts)
-    for (const step of ["to a page", "Back"] as const) {
+    // a new app twice: Quartz's own router to a page and to another (the browser's Back was the second until v1.435.8: the app answers it itself now)
+    for (const step of ["to a page", "to another"] as const) {
       await page.evaluate(() => { (window as W).__neural.__s4old = true })
       if (step === "to a page") await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Mount", location.href)))
-      else await page.goBack()
+      else await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Side-Control", location.href)))
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a && !a.__s4old && !!a.nodes && !!a.cam }), { message: `premise: ${step} mounted a new app`, timeout: 30_000 }).toBe(true)
     }
     expect(await ours(), "two remounts on, the old app's listeners went with it (W20, W21)").toEqual({ tap: 0, fit: 0 })
