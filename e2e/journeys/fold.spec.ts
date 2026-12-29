@@ -118,6 +118,56 @@ for (const size of SIZES) test(`a live catch has its question under the map, on 
   expect(all[1][0], "premise: before it, the two pages differ").toBeGreaterThan(all[0][0]); expect(all[0][1].catch, "premise: a live catch").toBe(true); expect(all[1][1], "the catch's own page is the one it always had").toEqual(all[0][1]); expect(all[1][1].top, "its question begins on the first screen").toBeLessThan(size[1] - 100)
 })
 
+// ITS PAGE IS ITS OWN UNTIL IT IS OVER. The question's own X ended the exception, and the page changed to the usual one under the player: the escapes 212 px
+// down at 1440x900, 273 at 390x844, with the clock running and a second X under the pointer, and the message with Undo under the window.
+/** Half Guard's bottom, a move played, and caught by it */
+async function caught(page: Page, size: readonly [number, number], first?: (j: ReturnType<typeof journey>) => Promise<unknown>) {
+  const j = await article(page, size, { path: "/Positions/Half-Guard/Bottom" }); await j.hydrateAll(); await first?.(j)
+  await page.evaluate(() => { const a = (window as W).__neural; a.aiSkill = 0.13; a.maxMoves = 11; for (const [tag, v] of Object.entries({ resolve: [0.999], outcome: [0], "opp-finish": [0], "opp-sub-pick": [0.75], "opp-pick": [0], escape: [0] })) a.rig(tag, v) })
+  await j.pick("Half Guard to Back Take"); await j.advanceUntil("caught", 40_000); await expect(page.locator("[data-tech]").first()).toBeVisible(); await j.readerLayoutSettled(); return j
+}
+const stand = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, top = (e: Element | null) => e?.getClientRects().length ? Math.round(e.getBoundingClientRect().top) : null, note = document.querySelector('[data-hidesec-notice="card"]')
+  return { caught: !!a._defensePressure, asked: !!a._landEl, band: Math.round(a._reader.nodeBand.height), escapes: top(document.querySelector("[data-tech]")), scroll: a._reader.root.scrollTop, note: note && Math.round(note.getBoundingClientRect().bottom) } })
+for (const size of [[390, 631], [390, 844], [1440, 900]] as const) test(`a question put away in a live catch moves no escape, and its Undo is on the screen, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await caught(page, size), was = await stand(page); expect([was.caught, was.asked], "premise: a live catch, with its question").toEqual([true, true])
+  for (let i = 0; i < 2 && await page.evaluate(() => (window as W).__neural.get("landCard", true)); i++) { await j.clickByMouse("[data-land-close]", "the question's X"); await j.advance(50) }   // (an open one folds to its line first)
+  await j.readerLayoutSettled(); const s = await stand(page)
+  expect([s.caught, s.asked], "premise: the question is away, and the catch goes on").toEqual([true, false])
+  expect([s.escapes, s.band, s.scroll], "the escapes, the map's share and the page stand as they did").toEqual([was.escapes, was.band, was.scroll])
+  expect(s.note, "the message with Undo is there").not.toBeNull(); expect(s.note!, "...on the screen").toBeLessThanOrEqual(size[1])
+  await page.mouse.move(2, 2); await page.waitForFunction(() => !document.querySelector("[data-hidesec-notice]"), null, { timeout: 15_000 }); await j.advance(50); await j.readerLayoutSettled()
+  expect((await stand(page)).escapes, "...nor do they move as the message goes").toBe(was.escapes)
+  await page.evaluate(() => (window as W).__neural.setLayer("card", true, "settings")); await j.advance(50); await j.readerLayoutSettled(); const back = await stand(page)
+  expect([back.asked, back.escapes, back.band], "brought back, it has its place and they have theirs").toEqual([true, was.escapes, was.band])
+})
+test("caught with the questions put away before it: there is none to answer, and the page is the one it was", async ({ page }) => {
+  let was: W; const j = await caught(page, [1280, 800], async (j) => { await page.evaluate(() => (window as W).__neural.setLayer("card", false, "settings")); await j.advance(50); await j.readerLayoutSettled(); was = await stand(page) })
+  const s = await stand(page); expect([was.caught, s.caught, s.asked], "premise: caught, and nothing asked").toEqual([false, true, false]); expect(s.band, "the map's share").toBe(was.band)
+  await page.evaluate(() => (window as W).__neural.setLayer("card", true, "settings")); await j.advance(50); await j.readerLayoutSettled(); expect((await stand(page)).band, "a question asked for in the catch comes to the first screen").toBeLessThan(was.band)
+})
+
+// THE ORDER CHANGES WITH THE WINDOW (a zoom to 200 % halves its height), and the question is what is moved in the page for it: taken out and put back it lost
+// the keyboard's focus. `moveBefore` never takes it out; a browser without it gives the focus back.
+for (const own of [true, false]) for (const size of [[1440, 900], [390, 844]] as const) test(`the focus stays in the question as the order changes, ${own ? "" : "in a browser without moveBefore, "}at ${size[0]}x${size[1]}`, async ({ page }) => {
+  if (!own) await page.addInitScript(() => { delete (Element.prototype as W).moveBefore })
+  const j = await article(page, size); expect(await page.evaluate(() => "moveBefore" in Element.prototype), "premise").toBe(own)
+  const film = () => page.evaluate(() => { const a = (window as W).__neural; return !!(a._reader.game.querySelector(".ng-reader-media-home").compareDocumentPosition(a._landEl) & 4) })
+  const turn = async (target: string | null) => {
+    await page.evaluate((target) => { const w = window as W, r = w.__neural._reader.root; r.scrollTop = 0; (document.activeElement as HTMLElement)?.blur(); w.__on = target && document.querySelector(target); w.__on?.focus({ preventScroll: true }); w.__told = []
+      w.__tell ??= (addEventListener("focusin", (e) => w.__told.push("in " + (e.target === w.__on)), true), addEventListener("focusout", (e) => w.__told.push("out " + (e.target === w.__on)), true), 1) }, target)
+    const at: W[] = []
+    for (const height of [480, size[1]]) { await page.setViewportSize({ width: size[0], height }); await j.advance(50); await j.readerLayoutSettled(); at.push([await film(), await page.evaluate(() => { const w = window as W; return [w.__neural._reader.root.scrollTop, w.__on ? document.activeElement === w.__on : null] })].flat()) }
+    return { at, told: await page.evaluate(() => (window as W).__told as string[]) }
+  }
+  const check = async (what: string, target: string, none: W) => { const t = await turn(target)
+    expect(t.at.map((q) => q[2]), what + " has the focus, in the low window and back in the high one").toEqual([true, true]); expect(t.at.map((q) => q[1]), what + ": the page is scrolled no other way than without a focus").toEqual(none.at.map((q: W) => q[1]))
+    expect(t.told, what + ": " + (own ? "told once, as it was given" : "given back at once, each time")).toEqual(own ? [] : ["out true", "in true", "out true", "in true"]) }
+  const asking = await turn(null); expect(asking.at.map((q) => q[0]), "premise: in the low window the question comes before the video, and after it again").toEqual([false, true])
+  await check("Answer for Points", "[data-land-ask-go]", asking); await check("the line's X", "[data-land-close]", asking)
+  await j.openQuestion(); await j.readerLayoutSettled(); const open = await turn(null)
+  await check("an answer", '[data-land-mc-opt="1"]', open); await check("the next question's arrow", "[data-land-next]", open)
+})
+
 /** the question as it stands, and all that a miss would leave behind */
 const state = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, c = a._landEl.getBoundingClientRect(); a._flushSave(); const blob = JSON.parse(localStorage.getItem("bjj-neural-owner:guest:progress")!).blob
   return { path: location.pathname, top: Math.round(c.top), left: a._decision?.remaining ?? null, answered: !!a._landQ.answered, combo: a._combo, reviews: JSON.stringify(blob.srs), told: a.beats.map((b: any) => b.beat).filter((b: string) => /^(expiry_warning|land_q_expired|land_q_declined|combo_break)$/.test(b)) } })

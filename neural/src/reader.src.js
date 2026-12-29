@@ -88,6 +88,14 @@ const TECHNIQUE_ORDER = "videos overview mistakes principles principle-links rec
 const UPRIGHT = /^standing (?!guard)|clinch/i;
 /** `b` comes after `a` in the page */
 const stands = (a, b) => !!(a.compareDocumentPosition(b) & 4);
+// `el` to its place beside `ref`, and the keyboard's focus stays in it: moveBefore never takes it out, so nothing is announced again; in a browser
+// without it, a node taken out and put back has lost the focus, and what had it gets it back, without a scroll.
+const put = (ref, el, after) => {
+  const box = ref.parentElement, had = document.activeElement;
+  if (box.moveBefore) return box.moveBefore(el, after ? ref.nextSibling : ref);
+  after ? ref.after(el) : ref.before(el);
+  if (el.contains(had)) had.focus({ preventScroll: true });
+};
 // D-338 (owner): one close icon, the same on every width, and a closed section becomes a
 // light label (its glyph above its name, no box). Both faces live in the one toggle and CSS
 // shows the face that matches [data-collapsed]: replacing a child between pointerdown and
@@ -2061,6 +2069,8 @@ class Reader {
         const rowLeft = flush ? free.center - grid / 2 - free.left : 0;
         const placeHand = () => {
           if (pin) y = pin.rowTop || (pin.rowTop = y);
+          // A catch's escapes stand where they stood with its question, once that is put away (`_caught`): on a phone it was over them.
+          if (a._caught?.()) { if (showCard) this.caughtY = y - band; else if (!a._layerOn("card")) y = band + (this.caughtY ?? y - band); }
           const rowTop = handoff?.rowTop ?? y;
           if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);
           const line = this.startHere(handHeight > 99 && headHeight < 9, row);   // 3px in, as the row's title is; tools in the page's head stand in its place
@@ -2147,11 +2157,11 @@ class Reader {
       // (D-501: that reloads a player), so what belongs to the question does, and only when the page's order changes.
       let last = home;
       for (const el of [card, this.gameSections[1].card, a._landStackEl, a._landNavEl]) if (el && el.parentElement === game) {
-        if (fold !== stands(fold ? last : home, el)) { if (fold) last.after(el); else home.before(el); }
+        if (fold !== stands(fold ? last : home, el)) put(fold ? last : home, el, fold);
         last = el;
       }
       const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;
-      if (filmRow && askRow && fold !== stands(filmRow, askRow)) { if (fold) filmRow.after(askRow); else filmRow.before(askRow); }
+      if (filmRow && askRow && fold !== stands(filmRow, askRow)) put(filmRow, askRow, fold);
       if (a._landNavEl && showCard) {
         // Long answers keep their outside arrows beside the visible face.
         const cardTop = top + cardY - root.scrollTop;

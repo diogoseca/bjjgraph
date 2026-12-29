@@ -90,7 +90,7 @@ the choices row; narrower it is centred, at most 902px. **U110 a:** under 1,024p
 stacks is one centred box, at most 496px. **U65 b: tiles end at their own
 content.** The only gap is below the shorter column at the article's end, where the map shows and the reader grid owns input. Closing a tile reflows only what follows it. **The map's share** (`NG_SPACE`,
 `_fold`, `fold.spec.ts`): the window but the moves and the video's name; it reads the window alone, so nothing moves when a question
-opens. In a live catch or a story the question stands right under the moves and the map ends at half a desktop's window, or
+opens. In a live catch (to its end, `_caught`) or a story the question stands right under the moves and the map ends at half a desktop's window, or
 `NG_LIVE_ANSWER_ROOM` above its bottom, never under 144px (U90 a, U99 b); under 500px of height too, with 64px of map. **U90 note:** the asking line runs from the "Your moves" label to the grid's end. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
 text is a centred 46ch column, except an article holding a wide table.
 The media slot is outside the prose measure. Reader, legend end above the share cue;

@@ -506,12 +506,14 @@ const mutants = [
   // #346's review (v1.252.1). Finding 2: a tile sortColumns skips keeps neither of its column styles.
   // RETIRED (U131 b2, HIDESEC2): closed-tile-keeps-column-margin. Its journey (#346 finding 2) is retired with the Hidden sections fold it measured.
   // Finding 3: with Moves closed the film starts on the question.
-  // RETIRED (v1.435.0): film-ask-step-without-moves and tease-drop-moves-closed. Both are about the video beside the question, which only a live catch and
-  // a story still have, on a computer: with the moves closed there, nothing holds the video's height at the press. UNGUARDED.
+  // (v1.435.0: this one, tease-drop-lost and tease-drop-moves-closed are about the video beside the question, which a live catch and a story still have)
+  ['film-ask-step-without-moves', 'reading-media-placement.spec.ts', 'finding 3.*the film beside it', s => replace(s, '(showHand && askStep != null ? step + 3 : 0)', '(askStep != null ? step + 3 : 0)')],
   // v1.253.0 (owner, 2026-11-09): the one-line tease spans the choices row, and the film keeps its place under it as the question opens.
   ['tease-column-width', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'asking ? column ? showHand ? grid : column :', 'asking ? column ? column :')],
-  // RETIRED (v1.435.0): tease-drop-lost, tease-drop-asking-only. The film stands over the question now, so no tease line drops it; the drop is left
-  // only where the film is beside the question, in a story and a live catch, whose journeys (fold.spec.ts) hold them to the page they had.
+  // RETIRED (v1.435.0): tease-drop-asking-only. The film stands over the question now, so no tease line drops it; the drop is left only where the film is
+  // beside the question, in a story and a live catch, whose journeys (fold.spec.ts) hold them to the page they had.
+  ['tease-drop-lost', 'tease-width.spec.ts', 'over a submission.s few moves.*1440x900', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = 0;')],
+  ['tease-drop-moves-closed', 'tease-width.spec.ts', 'Moves closed.*the film beside it', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = showCard && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;')],
   // v1.253.0: the article runs to the fold, or to one gap above the win bar where the bar falls under the grid (WINBAR3 retired the
   // bar; the claim that kills this is "the reader runs to the fold").
   // WINBAR1 RETIRED legend-restore-blank and legend-not-docked with their subject: the reader no longer writes the legend's bottom.

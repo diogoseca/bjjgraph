@@ -262,13 +262,15 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
  * the size of the line it becomes. */
 for (const [width, height, touch] of [[1280, 800, false], [390, 631, true], [390, 844, true]] as const) test.describe(`${width}x${height}, every frame`, () => {
   test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch })
-  for (const when of ["in time", "late", "late, with nothing left to ask"] as const) test(`the film comes with the hand and stands still from its first frame: the question ${when}`, async ({ page }) => {
+  // (the last one: the page of a live catch and a story, whose question stands between the moves and the film, on a phone; `_fold`, by the app's own switch)
+  for (const when of ["in time", "late", "late, with nothing left to ask", ...(touch ? ["late, right under the moves"] : [])]) test(`the film comes with the hand and stands still from its first frame: the question ${when}`, async ({ page }) => {
     test.setTimeout(90_000)
     const j = await home(page)
     let open!: () => void, ask!: () => void
     const article = new Promise<void>((r) => (open = r)), questions = new Promise<void>((r) => (ask = r))
     await page.route((u) => /^\/(Positions|Transitions|Submissions)\//.test(u.pathname), async (route) => { await article; await route.fallback() })
     await page.route("**/flashcards/*.json", async (route) => { await questions; await route.fallback() })
+    const under = when.includes("under"); if (under) await page.evaluate(() => { (window as any).__neural._fold = () => false })
     if (when.includes("nothing")) await page.evaluate(() => { const a = (window as any).__neural; a.questionFor = () => null })
     await page.evaluate(() => {
       const w = window as any, a = w.__neural, first = a._landIdx, seen: any[] = (w.__seen = [])
@@ -294,7 +296,7 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true], [390
     } else {
       await until("premise: the hand is there and its question is not", (s) => s.hand && !s.words && !s.known, 50)
       ask()
-      if (when === "late") await until("the question comes into its row", (s) => s.hand && s.words)
+      if (when === "late" || under) await until("the question comes into its row", (s) => s.hand && s.words)
       else await until("premise: its cards are in, and there is nothing to ask", (s) => s.hand && s.known)
     }
     open()
@@ -304,7 +306,7 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true], [390
     expect(film.length, "the film is shown").toBeGreaterThan(0)
     expect([...new Set(film.map((s) => s.film))], "every frame shows it in the same place").toHaveLength(1)
     expect([...new Set(rows.map((s) => s.row))], "and the question's row in its own, in one size").toHaveLength(1)
-    if (when !== "late") return
+    if (when !== "late" && !under) return
     // the words came into a row that already stood, so it is one line on every screen, and its link hangs below its label on every screen
     // (ask-line.spec.ts samples the same edge on a line that was there with the hand, two rows of it on a tall phone)
     const link = await page.evaluate(() => {
@@ -313,12 +315,13 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true], [390
         const c = card.getBoundingClientRect()
         for (let x = c.left + 8; x < c.right - 8; x += 4) for (let y = c.bottom - 12; y < c.bottom; y++) { const at = document.elementFromPoint(x, y); if (at) { looked++; if (go.contains(at)) taken++ } }
       }
-      return { looked, taken, height: b.height, under: b.top - a._landFilmEl.getBoundingClientRect().bottom }
+      const f = a._landFilmEl.getBoundingClientRect(); return { looked, taken, height: b.height, under: b.top - f.bottom, over: b.bottom - f.top }
     })
     expect(link.looked, "premise: the cards' lower edges were looked at").toBeGreaterThan(0)
     expect(link.taken, "Answer for Points takes no press from the choices").toBe(0)
     expect(link.height, "and keeps its 44px").toBeGreaterThanOrEqual(44)
-    expect(link.under, "and starts under the film, whose foot it takes no press from").toBeGreaterThanOrEqual(-0.5)   // WAS, on a phone: "ends above the film"
+    if (under) expect(link.over, "and ends above the film").toBeLessThanOrEqual(0.5)
+    else expect(link.under, "and starts under the film, whose foot it takes no press from").toBeGreaterThanOrEqual(-0.5)
     // PRESSED, nothing of the row stays on the card: its edge below was 7px, the room the line had kept for its link
     await j.openQuestion()
     const card = () => page.evaluate(() => { const e = (window as any).__neural._landEl, s = getComputedStyle(e); return { asking: e.hasAttribute("data-land-ask"), answers: e.querySelectorAll("[data-land-mc-opt]").length > 1, top: s.borderTopWidth, bottom: s.borderBottomWidth } })

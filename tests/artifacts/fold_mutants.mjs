@@ -15,8 +15,10 @@ const M = [
   ["the top of the map is forgotten", 1, APP, "- NG_SPACE.moves - own);", "- NG_SPACE.moves);"],
   ["less map than before in a low window", 2, APP, "height = Math.max(height, H - NG_SPACE", "height = Math.min(1e9, H - NG_SPACE"],
   ["a low window gets it too", 2, APP, "_fold() { return this.H > 500 &&", "_fold() { return this.H > 0 &&"],
-  ["a live catch loses its first screen", 2, APP, 'return this.H > 500 && !(this._defensePressure && this._layerOn("card")); }', "return this.H > 500; }"],
-  ["a catch with its questions put away is taken for one that asks", 2, APP, '!(this._defensePressure && this._layerOn("card")); }', "!this._defensePressure; }"],
+  ["a live catch loses its first screen", 2, APP, 'return this.H > 500 && !this._caught(); }', "return this.H > 500; }"],
+  ["a catch with its questions put away is taken for one that asks", 2, APP, '!!this._defensePressure && (this._caughtQ || this._layerOn("card"))', "!!this._defensePressure"],
+  ["a catch forgets its question as it is put away", 2, APP, '(this._caughtQ || this._layerOn("card"))', '(this._layerOn("card"))'],
+  ["a catch that never ends", 2, APP, '= !!this._defensePressure && (this._caughtQ ||', '= this._caughtQ || !!this._defensePressure && ('],
   ["a story on a large map", 2, "neural/src/intro.src.js", 'this.over("_fold", () => () => false);', ""],
   ["a second copy of the numbers", 3, APP, "const NG_SPACE = { film: 46, moves: 256, bars: 120 };", "const NG_SPACE = { film: 23 * 2, moves: 256, bars: 120 };"],
 ];

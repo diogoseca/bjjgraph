@@ -102,12 +102,13 @@ function node(values = {}) {
     append(el) { this.put(el, () => this.kids.length); }, appendChild(el) { this.append(el); },
     before(el) { const box = this.parentElement; if (box?.kids) box.put(el, () => box.kids.indexOf(this)); else el.parentElement = box; },
     after(el) { const box = this.parentElement; if (box?.kids) box.put(el, () => box.kids.indexOf(this) + 1); else el.parentElement = box; },
+    contains: () => false,
     compareDocumentPosition(el) { const kids = this.parentElement?.kids || [], i = kids.indexOf(this), j = kids.indexOf(el); return i < 0 || j < 0 ? 1 : j > i ? 4 : 2; },
     remove() { this.isConnected = false; },
   };
 }
 function fixture(adopted = true) {
-  globalThis.window = { innerWidth: 390, innerHeight: 844 }; globalThis.innerHeight = 844;
+  globalThis.window = { innerWidth: 390, innerHeight: 844 }; globalThis.innerHeight = 844; globalThis.document = { activeElement: null };
   globalThis.getComputedStyle = el => el.style;
   const a = new Component({}), r = a._reader = Object.create(Reader.prototype);
   // HIDESEC2: noticeMap is a constructor field (a closed part's messages), so a reader built without its constructor names it, as gameHomes.
@@ -123,6 +124,7 @@ function fixture(adopted = true) {
   // v1.253.0 (#354's round-7 review): every layout pass paints a part's label, row and aria from one answer, so each carries its toggle.
   r.gameSections = [{ part: "hand", title: "Moves", card: node(), toggle: node() }, { part: "card", title: "Questions", card: node(), toggle: node() }];
   for (const s of r.gameSections) r.game.append(s.card);
+  r.game.append(r.mediaHome);
   // v1.253.0 (U114 a): the shelf is retired; the reader lays out once installed (`hooked`), and ends where the fixture's
   // retired dock used to end it, at 750 (`_readerReserve` below), so every coordinate here keeps its meaning.
   r.hooked = true;

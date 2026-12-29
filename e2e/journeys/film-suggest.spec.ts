@@ -4,15 +4,16 @@ import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
- * U109 b (owner, 2026-11-09): a move with no video keeps the full film card, and the card asks for one: "maybe even ask the
+ * U109 b (owner, 2026-11-09): a move with no video keeps a film card (a low strip since v1.435.0), and the card asks for one: "maybe even ask the
  * user to add it if he wants, like using the same feedback form we got? so the user can suggest a video?". The card says there
  * is no video of this exact move yet, and its button opens the existing Feedback form about that move, with a placeholder
  * asking for the link and the second it starts. The report keeps the form's own event, `neural_issue_reported`, and says what
  * it is with `kind: "video"`; an ordinary report carries no `kind`.
  *
  * THE CLAIMS, each as a differential against a control:
- *   - the no-video card is the size of a one-clip film card: its media box equals the clip box of the same move with ONE
- *     authored clip, at the same viewport (the control is that authored clip, served through the real dossier fetch);
+ *   - the no-video card is a strip: as wide as the card of the same move with ONE authored clip and at the same place (the control is that authored clip,
+ *     served through the real dossier fetch), at most 150px high, its words and its button whole, and the question right after it. WAS, until v1.435.0: the
+ *     clip's full size, which was an empty box of 968x585 once the video stood between the moves and the question;
  *   - it names the move and its seat, and has no ✕ (a clip card keeps its ✕);
  *   - "Suggest a video", pressed by mouse, opens Feedback about THAT move, ticked, with the video placeholder, and Send emits
  *     one `neural_issue_reported` carrying `kind: "video"` and the move's id;
@@ -48,9 +49,12 @@ async function landMount(page: Page, n: 0 | 1) {
   return j
 }
 
-const box = (page: Page, selector: string) => page.locator(selector).first().evaluate(e => {
-  const r = e.getBoundingClientRect(); return { w: Math.round(r.width), h: Math.round(r.height) }
-})
+const place = (page: Page) => page.evaluate(([film, none]) => {
+  const card = document.querySelector(film)!.getBoundingClientRect(), own = [...document.querySelectorAll(none + " :is(b,button)")].map(e => e.getBoundingClientRect()), n = Math.round, cut: string[] = []
+  own.forEach((r, i) => { if (r.left < card.left + 8 || r.right > card.right - 8 || r.bottom > card.bottom - 40) cut.push(i + " runs out of the card"); if (r.top < innerHeight && r.bottom > innerHeight) cut.push(i + " is cut by the window's edge") })
+  if (own.length > 1 && own[0].right > own[1].left) cut.push("the words run under the button")
+  return { left: n(card.left), width: n(card.width), top: n(card.top), height: n(card.height), question: n((window as any).__neural._landEl.getBoundingClientRect().top), cut }
+}, [FILM, NONE])
 
 for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
   test(`U109 b: a move with no video asks for one at a one-clip card's size, and the ask is Feedback about that move at ${vp.width}`, async ({ page }) => {
@@ -60,7 +64,7 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
       await expect(page.locator(FILM + " .ng-clip"), "control: the authored clip is the card's one clip").toHaveCount(1)
       await expect(page.locator(SUGGEST), "control: a move with a video never asks for one").toHaveCount(0)
       await expect(page.locator(FILM + " [data-film-close]"), "control: a clip card keeps its ✕").toHaveCount(1)
-      return box(page, FILM + " .ng-clip")
+      return place(page)
     })()
 
     const j = await landMount(page, 0)
@@ -76,7 +80,11 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
     await expect(page.locator(FILM + " .ng-current-title"), "the card names the move").toContainText(shown.name)
     await expect(page.locator(FILM + " footer"), "and its seat").toContainText("Top")
     await expect(page.locator(FILM + " [data-film-close]"), "nothing to dismiss: no ✕").toHaveCount(0)
-    expect(await box(page, NONE), "the no-video card is the size of a one-clip card").toEqual(control)
+    const strip = await place(page)
+    expect([strip.left, strip.width, strip.top], "the no-video card is as wide as a clip's, and looks out as far").toEqual([control.left, control.width, control.top])
+    expect(strip.height, "a low strip").toBeLessThanOrEqual(150); expect(control.height, "premise: a clip's card is not").toBeGreaterThan(200)
+    expect(strip.question - strip.top - strip.height, "the question follows at once, as after a clip").toBe(control.question - control.top - control.height)
+    expect(strip.cut, "its words and its button are whole, inside it, beside each other, and neither is cut by the first screen's edge").toEqual([])
 
     await j.scrollTo(SUGGEST, { what: "Suggest a video" })   // v1.435.0: 46px of the film stand on the first screen
     await j.clickByMouse(SUGGEST, "Suggest a video")
@@ -115,4 +123,5 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
 //   (v1.253.0, #354's review finding 2: the three rows above were retargeted after later edits moved their minified targets, and killed
 //   again at their claims against a green baseline.)
 //   video-suggestion-seat-lost .. the report drops its seat (v1.252.1) ........... killed
-// No surviving controls. NOT COVERED: the card's own CSS (its 16:9 box is the shared `.ng-current-card .ng-choice-media` rule).
+//   film-none-full-size ......... the strip a clip's 16:9 again (v1.435.0)
+// No surviving controls.

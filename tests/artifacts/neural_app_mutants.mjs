@@ -116,9 +116,12 @@ export const controls = [
   ['late-row-an-empty-card', 'late-film.spec.ts', '390x631, every frame .* the question late$',
     // (v1.435.0, this row and the next two: the film stands over the question, so what moves for a wrong row is the row itself)
     [['this._landAsk&&!this._landQ&&(o||', '!1&&this._landAsk&&!this._landQ&&(o||']], "and the question's row in its own, in one size"],
-  // RETIRED (v1.435.0): late-row-without-a-decks-step (the row's deck class gave the parts their 16px step, which every page has by itself now) and
-  // late-row-link-over-the-cards (the link's 44px box reached up over the cards' feet from 6px below; the film stands between them now). Both still
-  // matter where the question stands under the moves, in a live catch, and nothing holds them there: UNGUARDED.
+  // (v1.435.0: the next two matter where the question stands right under the moves, in a live catch and a story, and are asked there: elsewhere every page
+  // has the 16px step by itself, and the film stands between the cards and the link)
+  ['late-row-without-a-decks-step', 'late-film.spec.ts', '390x631, every frame .* the question late, right under the moves$',
+    [['"data-land-ask","row"),M.classList.add("ng-land-deck"),(this.__ngRoot||document.body).classList.add("ng-has-land-deck")', '"data-land-ask","row")']], 'every frame shows it in the same place'],
+  ['late-row-link-over-the-cards', 'late-film.spec.ts', '390x844, every frame .* the question late, right under the moves$', [], 'Answer for Points takes no press from the choices',
+    [['[data-land-ask=row] [data-land-ask-go]{position:relative;margin:-5px -6px -23px;padding:5px 6px 23px}', '']]],
   ['late-row-grows-to-two-lines', 'late-film.spec.ts', '390x844, every frame .* the question late$',
     [['&&!t.closest("[data-land-ask=row]")?2:1', '?2:1']], "and the question's row in its own, in one size"],
   ['late-row-gone-with-nothing-to-ask', 'late-film.spec.ts', '390x631, every frame .* with nothing left to ask',
@@ -1056,6 +1059,10 @@ export const controls = [
     [['i.getBoundingClientRect().bottom>a&&(n.scrollTop', '!1&&(n.scrollTop']], "each answer's four corners are on the screen"],
   ['fault2-take-up-after-the-paint', 'card-faults-2.spec.ts', 'G1 390x631, Mount Top',
     [['&&(n.scrollTop+=Math.min(o.bottom-a+8,o.top-r.top-6))', '&&requestAnimationFrame(()=>requestAnimationFrame(()=>{n.scrollTop+=Math.min(o.bottom-a+8,o.top-r.top-6)}))']], 'the answers stand where they were first painted'],
+  // RETIRED (v1.435.0): fault2-take-up-by-the-700-line, fault2-tall-phone-scrolls, fault2-computer-scrolls. They held the window's height at which the pane
+  // went to an opened card (phones under 844 px, no computer). The question is under the first screen in every window now, so the pane goes to it in every
+  // window, and there is no such height left to get wrong. That it goes, and only as far as it must: fold-answers-under-the-window, fault2-take-up-stays-put,
+  // fault2-scrolls-with-all-in-view. A live catch keeps the old height: fold-catch-scrolled-on-a-computer.
   ['fault2-high-card-from-its-end', 'card-faults-2.spec.ts', 'G1 390x430, Guillotine Control Top',
     [['Math.min(o.bottom-a+8,o.top-r.top-6)', 'o.bottom-a+8']], "the card's top is at the pane's top"],
   ['fault2-scrolls-with-all-in-view', 'covered-card.spec.ts', 'U35 D-433 the asking question .*390x631',

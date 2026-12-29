@@ -76,19 +76,22 @@ for (const [width, height] of [[1440, 900], [1920, 1080]] as const) {
     const band = await box(page)
     expect([band.asking, band.card!.top < band.film!.top], "premise: it asks over the film").toEqual([true, true])
     expect(Math.abs(band.card!.left - label), `under the moves the tease starts at their label (${band.card!.left} / ${label})`).toBeLessThanOrEqual(2)
+    expect(band.film!.top, "under the moves the film starts under the tease").toBeGreaterThanOrEqual(band.card!.bottom - 3)
     expect(Math.abs(band.card!.right - band.grid!.right), `under the moves the tease ends on the grid's right edge (${band.card!.right} / ${band.grid!.right})`).toBeLessThanOrEqual(2)
   })
 }
 
 // #354's review (finding 7): the tease's drop applied whenever this card had once asked under an open Moves row, so with Moves closed
 // the same asking state put the film at two heights (22.5px apart at 1440). Now the drop applies only while Moves is open.
-// v1.435.0: the film is over the question, so what must not depend on what Moves did is the question's place under it.
-test("v1.253.0: with Moves closed after the tease, the question keeps its step under the film, whatever Moves did before (1440)", async ({ page }) => {
+// v1.435.0: the film is over the question, so what must not depend on what Moves did is the question's place under it. In a story and a live catch the film
+// is beside it as before (`_fold`, asked for by the app's own switch), and starts on it.
+for (const beside of [false, true]) test(`v1.253.0: with Moves closed after the tease, the question keeps its step under the film, whatever Moves did before (1440${beside ? ", the film beside it" : ""})`, async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   const j = journey(page)
   await j.boot(PATH, { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
   await expect(page.locator("[data-land-ask-go]")).toBeVisible()
+  if (beside) await page.evaluate(() => { const a = (window as any).__neural; a._fold = () => false; a._reader.layoutNow() })
   await j.readerLayoutSettled()
   const spanned = await box(page)
   expect(spanned.card!.right - spanned.card!.left, "premise: the tease spanned the row with Moves open").toBeGreaterThan((spanned.grid!.right - spanned.grid!.left) * 0.9)
@@ -97,6 +100,7 @@ test("v1.253.0: with Moves closed after the tease, the question keeps its step u
   await j.readerLayoutSettled()
   const closed = await box(page)
   expect(closed.asking, "premise: still asking").toBe(true)
+  if (beside) return expect(Math.abs(closed.film!.top - closed.card!.top), `Moves closed: the film starts on the question (${closed.film!.top - closed.card!.top}px)`).toBeLessThanOrEqual(1.5)
   const step = (b: typeof closed) => b.card!.top - b.film!.bottom
   expect(Math.abs(step(closed) - step(spanned)), `Moves closed: the question is as far under the film (${step(spanned)} / ${step(closed)}px)`).toBeLessThanOrEqual(1.5)
 })
@@ -104,4 +108,5 @@ test("v1.253.0: with Moves closed after the tease, the question keeps its step u
 // Red-proof (v1.253.0, tests/artifacts/article_sections_mutants.mjs on the served reader.js, against a green baseline):
 // (v1.430.15's: row `ask-line-whole-grid` of tests/artifacts/neural_app_mutants.mjs, on the built app.)
 //   tease-column-width ...... the tease back to the column's width ............. killed: the tease ends on the grid's right edge (707 / 1204)
-//   (v1.435.0: tease-drop-lost and tease-drop-asking-only are retired: the film stands over the question and is dropped by nothing)
+//   (v1.435.0: tease-drop-asking-only is retired: the film stands over the question and is dropped by nothing. tease-drop-lost and tease-drop-moves-closed
+//   are asked where it is still beside the question, in a live catch and a story)

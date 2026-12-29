@@ -288,18 +288,20 @@ test('same-seat hydration retains the host; a role change retires it', async ({ 
 // phone order): U52 b puts the question straight after Moves, and the current card follows its backs.
 // #346's review, finding 3 (reproduced before the fix: a 19px jump at 1,024, 1,100 and 1,151px). With Moves closed the asking line
 // is not in the Moves band, so the film started on the question, which opens downward. v1.435.0: the film is over the question, so the page scrolls to the
-// opened card and the film keeps its place on the page. (Its control, film-ask-step-without-moves, went with the film beside the question.)
-test('#346 review, finding 3: with Moves closed, taking the question up moves the film nowhere (1100x900)', async ({ page }) => {
+// opened card and the film keeps its place on the page. In a story and a live catch it is beside the question as before (`_fold`, asked for by the
+// app's own switch), and there its control, film-ask-step-without-moves, is red.
+for (const beside of [false, true]) test(`#346 review, finding 3: with Moves closed, taking the question up moves the film nowhere (1100x900${beside ? ", the film beside it" : ""})`, async ({ page }) => {
   await page.setViewportSize({ width: 1100, height: 900 })
   const j = journey(page)
   await j.boot(PATH, { beforeNavigate: async () => { await page.route('**/static/neural/content/*.json', route => route.continue()) } })
   await expect(page.locator('[data-land-film]')).toBeVisible()
+  if (beside) await page.evaluate(() => { const a = (window as any).__neural; a._fold = () => false; a._reader.layoutNow() })
   await j.readerLayoutSettled()
   await page.locator('[data-hand-close]').evaluate(e => e.scrollIntoView({ block: 'center' })); await j.readerLayoutSettled()
   await j.clickByMouse('[data-hand-close]', 'close Moves with its own ✕')
   await j.readerLayoutSettled()
   const film = () => page.evaluate(() => { const a = (window as any).__neural; return a._landFilmEl.getBoundingClientRect().top + a._reader.root.scrollTop })
-  expect(await page.evaluate(() => (window as any).__neural._reader.game.dataset.mediaLayout), 'premise: the film is over the question').toBe('stacked')
+  expect(await page.evaluate(() => (window as any).__neural._reader.game.dataset.mediaLayout), 'premise: where the film is').toBe(beside ? 'side-by-side' : 'stacked')
   const asking = await film()
   await j.openQuestion()
   expect(Math.abs(await film() - asking), 'taking the question up moves the film nowhere, with Moves closed').toBeLessThan(1.5)

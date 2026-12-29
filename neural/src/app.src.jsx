@@ -20832,8 +20832,9 @@ class Component extends DCLogic {
     film._ngVideoNode = shown;
     const seat = referencePath ? null : shown?.ty === "positions" ? this.playedRole(shown) : this._landPerspSide(shown) || "attacker";
     film.innerHTML = (referencePath ? "" : '<header class="ng-current-title">' + this.choiceShape(shown) + '<span>' + this.choiceEscape(shown ? this.graphName(shown) : "Current move") + '</span></header>')
-      // U109 b (owner, 2026-11-09): the full-size card, and "ask the user to add it if he wants, like using the same feedback form".
-      + (this.filmStudyHTML(filmClips, true) || '<div class="ng-choice-media ng-film-none" data-choice-media><b>No video of this move yet</b><span>We only show a video that teaches exactly this move. Know one?</span><button data-film-suggest>Suggest a video</button></div>')
+      // U109 b (owner, 2026-11-09): "ask the user to add it if he wants, like using the same feedback form". A strip since v1.435.0, not a clip's
+      // full size: it stands between the moves and the question now, and was an empty box of 968x585 there.
+      + (this.filmStudyHTML(filmClips, true) || '<div class="ng-choice-media ng-film-none" data-choice-media><b>No video of this move yet</b><button data-film-suggest>Suggest a video</button></div>')
       + (seat ? '<footer><span>' + this.choiceEscape(seat[0].toUpperCase() + seat.slice(1)) + '</span>' + (this._studyRoll ? "" : '<span class="ng-current-stat"><span>Win %</span><strong data-current-film-win>—</strong></span>') + '</footer>' : "");   // OFF1: no Win % in a study
     film.toggleAttribute("data-single-video", filmClips.length === 1);
     film.querySelector("[data-film-suggest]")?.addEventListener("click", (e) => { e.stopPropagation(); this.openFeedback(shown, film._ngMediaRole); });
@@ -24555,7 +24556,11 @@ class Component extends DCLogic {
   /** The map has all the room the moves leave (`NG_SPACE`), the video looks out under them, and the question follows it: every page but these. A low
    *  window has no room for it; a live catch's question has a clock and is answered on the first screen; a story covers it (intro.src.js). There the
    *  question stands right under the moves, beside the video where the article has two columns. */
-  _fold() { return this.H > 500 && !(this._defensePressure && this._layerOn("card")); }
+  _fold() { return this.H > 500 && !this._caught(); }
+  /** A live catch with a question keeps the page it began on until it is over, whatever is put away in it: the question's own ✕ once ended the
+   *  exception, and the escapes went down 135 to 273 px under the pointer while the clock ran, the Undo below the window. (A player whose
+   *  questions were put away before the catch has none to answer, so the page stays as it was; one brought back in it begins the exception.) */
+  _caught() { return this._caughtQ = !!this._defensePressure && (this._caughtQ || this._layerOn("card")); }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;
@@ -24586,7 +24591,7 @@ class Component extends DCLogic {
   // landing keeps 186. The predicate holds through the pick, whose clearLandCard also clears
   // _landMode, and ends in the escape's travel/result; navigation and restaging clear it too.
   _phoneCatch() {
-    return this.isMobile() && !!this._defensePressure && this._layerOn("card");
+    return this.isMobile() && this._caught();
   }
   // ══ THE VISIBLE GRAPH RECT — THE ONE SEAM EVERY COMPOSITION ASKS (v1.219.0) ═══════════════════
   // Owner (2026-10-05): "it should center the Mount node not to the center of the screen but to the

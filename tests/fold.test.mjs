@@ -23,6 +23,10 @@ test("2. a low window, a live catch and a story have the question under the move
   for (const W of [844, 1024, 1280]) for (const H of [390, 490, 500]) assert.deepEqual(share(W, H), share(W, H, LOW), `no room for it at ${W}x${H}`);
   assert.deepEqual(share(1280, 501), share(1280, 501, LOW), "never less map than there");
   for (const [W, H] of [[1280, 800], [390, 631]]) { const c = { _defensePressure: true }; assert.deepEqual(share(W, H, c), share(W, H, { ...c, ...LOW }), "a live catch"); assert.notDeepEqual(share(W, H, { ...c, _layerOn: () => false }), share(W, H, { ...c, ...LOW, _layerOn: () => false }), "...whose questions are put away has none to show"); }
+  // a question put away in the catch keeps the catch's page until the catch is over; brought back in one that began without it, it begins it
+  for (const [W, H] of [[1280, 800], [390, 631]]) { let on = true; const a = Object.assign(Object.create(Component.prototype), { W, H, isMobile: () => W <= 640, _layerOn: () => on, _defensePressure: true }), at = () => [a._fold(), a._phoneCatch()], own = [false, W <= 640];
+    assert.deepEqual(at(), own); on = false; assert.deepEqual(at(), own, "put away in the catch"); a._defensePressure = false; assert.deepEqual(at(), [true, false], "the catch over");
+    a._defensePressure = true; assert.deepEqual(at(), [true, false], "caught without a question"); on = true; assert.deepEqual(at(), own, "one asked for in the catch"); }
   assert.match(rd("intro.src.js"), /this\.over\("_fold", \(\) => \(\) => false\);/, "a story asks for it");
 });
 
