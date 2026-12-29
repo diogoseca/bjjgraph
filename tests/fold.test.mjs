@@ -27,7 +27,8 @@ test("2. a low window, a live catch and a story have the question under the move
   for (const [W, H] of [[1280, 800], [390, 631]]) { let on = true; const a = Object.assign(Object.create(Component.prototype), { W, H, isMobile: () => W <= 640, _layerOn: () => on, _defensePressure: true }), at = () => [a._fold(), a._phoneCatch()], own = [false, W <= 640];
     assert.deepEqual(at(), own); on = false; assert.deepEqual(at(), own, "put away in the catch"); a._defensePressure = false; assert.deepEqual(at(), [true, false], "the catch over");
     a._defensePressure = true; assert.deepEqual(at(), [true, false], "caught without a question"); on = true; assert.deepEqual(at(), own, "one asked for in the catch"); }
-  assert.match(rd("intro.src.js"), /this\.over\("_fold", \(\) => \(\) => false\);/, "a story asks for it");
+  // (until the film gives the page back: laid out as the app's own while its bars are still shut, v1.435.9)
+  const story = rd("intro.src.js"); assert.match(story, /this\.over\("_fold", \(was\) => \(\) => !!this\.own && was\.call\(a\)\);/, "a story asks for it"); assert.deepEqual(story.match(/this\.own = .*?;/g), ["this.own = true;"], "...and one place alone ends that"); assert.match(story, /\n  back\(\) \{ this\.own = true;/);
 });
 
 test("3. one table, one question, and nothing of the draw", () => {

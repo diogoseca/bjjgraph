@@ -23,22 +23,22 @@ const PARTS = {
   hand: "#reader-hand-body,.ng-optionrow,[data-hand-close]",   // (the row itself too: it stands loose until the reader has taken it in)
   land: "#reader-card-body,.ng-landcard,.ng-landstack,[data-land-nav]",
   film: ".ng-landfilm,.ng-reader-media-home",
-  reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part",
+  reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part,.ng-reader-toc",   // (the list of contents hangs beside the reader, not in it: reader.src.js)
   chrome: ".ng-logo,.ng-search,[data-map-you],.ng-seat-star",
   news: ".ng-evtoast",   // the app's own line of what happens: away as long as a story stands, which writes its own (`now`)
 };
 const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;color:#f2f3f7;font-family:var(--bodyFont);-webkit-tap-highlight-color:transparent}
 #ng-intro *{box-sizing:border-box}#ng-intro button{font-family:inherit;cursor:pointer;pointer-events:auto}
 #ng-intro h2{margin:0;color:#f6f7fb;font-weight:700;letter-spacing:-.012em;text-wrap:balance}#ng-intro p{margin:0;color:#ced2de;text-wrap:pretty}
-#ng-intro :focus-visible{outline:2px solid #e2c877;outline-offset:4px;border-radius:6px}
-.ngi-skip{position:absolute;right:8px;top:8px;height:44px;padding:0 14px;border:0;background:radial-gradient(closest-side,rgba(12,13,22,.86) 45%,rgba(12,13,22,0));color:#aeb4c6;font-size:15px;font-weight:600;z-index:9}
+#ng-intro :focus-visible{outline:2px solid #e2c877;outline-offset:4px}
+.ngi-skip{position:absolute;right:10px;top:10px;height:44px;padding:0 20px;border:1.5px solid rgba(242,243,247,.55);border-radius:22px;background:rgba(7,8,12,.8);color:#f2f3f7;font-size:16px;font-weight:700;z-index:9}
 .ngi-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .ngi-ground{position:relative}.ngi-ground:before{content:"";position:absolute;inset:-14px -30px -26px;background:#1a1a2e;filter:blur(12px);border-radius:26px;z-index:-1;animation:ngiCame .5s ease-out both}
 .ngi-in{animation:ngiIn .52s cubic-bezier(.2,.75,.25,1) both}.ngi-in2{animation-delay:.09s}.ngi-in3{animation-delay:.42s}@keyframes ngiIn{from{opacity:0;transform:translateY(14px)}}
 .ngi-out{animation:ngiOut .24s ease-in both!important}@keyframes ngiOut{to{opacity:0;transform:translateY(-10px)}}@keyframes ngiCame{from{opacity:.01}}
 #ng-intro .ngi-now{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center;text-wrap:balance;color:#f2f3f7;font-size:18px;line-height:26px;font-weight:600}.ngi-now span{display:inline-block}
 #ng-intro .ngi-side{min-width:112px;height:46px;margin:16px 12px 0 0;border:1.5px solid #e2c877;border-radius:23px;background:none;color:#f2f3f7;font-size:16px;font-weight:700}
-@media (min-width:700px){#ng-intro .ngi-now{font-size:22px;line-height:32px}}
+@media (min-width:700px){#ng-intro .ngi-now{font-size:22px;line-height:32px}.ngi-skip{right:22px;top:20px}}
 .ngi-calm :is(.ngi-in,.ngi-out,.ngi-ground:before){animation-duration:.01s!important;animation-delay:0s!important}`;
 /** Step 3, in the same words in every telling. */
 const SIDES = ["Every technique has two sides", "Top or bottom, attack or defend. Pick yours."];
@@ -167,12 +167,11 @@ export class Intro {
   /** Steps 4 and 5: one card pressed, the needle, and where it led. */
   async move() {
     const a = this.app, t = this.teller;
-    this.n = 4; this.side = a.playedRole(this.here()); this.show("hand"); this.stand(true); this.queue.length = 0;
-    const cards = (a._optionCards || []).map((c) => [c.opt.idx, a.choiceLabel(c.opt)]), picked = this.beat("commit"); this.hold = true;
+    this.n = 4; this.show("hand"); this.stand(true); this.queue.length = 0;
+    const picked = this.beat("commit"); this.hold = true;
     await this.rest(); const none = () => !a._rowsPlaced() || !/\d/.test(this.works((a._optList || []).find((o) => !o.threat)));
     for (let i = 0; i < 40 && none(); i++) await this.nap(200, true);   // the words speak of a number, and it can come late, or never (`line`); and so can the reader, which places the hand
     this.dumb = none(); this.free = PARTS.hand; await t.say(4); this.dumb = false; await picked;
-    this.taken = (cards.find((c) => c[0] === a._execution?.idx)?.[1] || "").replace(/^Attack /, "");
     this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
     let b = await this.beat("intro_needle", ...ENDS);
     // an attack is entered before it is finished: its own hand is dealt there, and the needle comes with that press
@@ -237,16 +236,16 @@ export class Intro {
     // hand, so in the middle of one: taken off in the wrong order, it would keep the dots it has on the edge there for good. With an `_edge` in
     // its place it stays away, and `stop` asks for it.
     this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });
-    this.over("_fold", () => () => false);   // (a story is told on the page whose question stands under the moves: `_fold`)
+    this.over("_fold", (was) => () => !!this.own && was.call(a));   // (a story is told on the page whose question stands under the moves: `_fold`)
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
     // size of the screen (the story's own, and the red veil over whoever is caught), or a part held back, would put out all of them. Both are
-    // left out, and the words' own boxes put in.
+    // left out, and the words' own boxes put in, and Skip's.
     this.over("_nameBlocks", (was) => () => {
       const r = was.call(a), cv = a.canvas.getBoundingClientRect(), back = [...this.hid].map((k) => PARTS[k]).join(), all = r.blocks;
       r.blocks = all.filter((b) => b.el !== root && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height) && !(back && b.el.closest(back)));
-      for (const e of root.querySelectorAll("[data-words]")) { const q = e.getBoundingClientRect(); if (q.width) r.blocks.push({ l: q.left - cv.left - 6, r: q.right - cv.left + 6, t: q.top - cv.top - 4, b: q.bottom - cv.top + 4, el: e, o: 1, cv, pick: false }); }
+      for (const e of root.querySelectorAll("[data-words],.ngi-skip")) { const q = e.getBoundingClientRect(); if (q.width) r.blocks.push({ l: q.left - cv.left - 6, r: q.right - cv.left + 6, t: q.top - cv.top - 4, b: q.bottom - cv.top + 4, el: e, o: 1, cv, pick: false }); }
       r.v = r.blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";"); return r;
     });
     // where the whole map is seen, the small names are only noise
@@ -326,7 +325,7 @@ export class Intro {
   stop() {
     if (!this.on) return; this.on = false; this.hold = false; this.want = this.go = null;
     for (const id of this.timers) clearTimeout(id);
-    const a = this.app;
+    const a = this.app; if (this.hides) this.show(...this.hid);   // (what was held back comes as any part of it does)
     for (const f of this.undo.reverse()) try { f(); } catch (e) { console.warn("[intro]", e); }
     if (a.__ngDestroyed || a._routed) return;   // (`_routed`: the entry's page is on its way, and the address is that entry's already)
     if (a._camOpen === this.pair) a._camOpen = null;
@@ -334,7 +333,10 @@ export class Intro {
     if (!a._edge && a._beltArtLoad) import(a._appAsset("edge-line.js")).then((m) => m.installEdgeLine(a), () => {});
     if (this.url != null) a._syncUrl(this.url, this.first);   // the first landing takes the front page's own entry; one from an article is a step of its own
     if (this.opened && a.deckShown) a.toggleExplorer();
-    a.releaseCamera(); a.setPaused(false); a.requestFrame("intro");
+    a.releaseCamera(); a.setPaused(false); a.requestFrame("intro"); a._reader?.layoutNow();   // (laid out before it is seen: the hand stood 71 to 212 px too high for a frame, `_fold`)
+    // A ROLL THAT IS WON HAS ITS NEXT ONE AT ONCE (v1.435.9): the app waits seven seconds under its own word for the win, which a story has said
+    // already; without it that was a bare map with no card
+    if (a.endZoom) { a.endZoom = false; a.startRoll(); }
   }
   style(css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); return s; }
   el(tag, cls, html) { return el(tag, cls, html); }
@@ -424,6 +426,9 @@ export class Intro {
   /** Both halves of the place round the point `x`, `y`, one 52 or 64 px over the other: near enough to press either. (6.8 of the map's units, wherever it draws two.) */
   both(x, y) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / (this.phone ? 52 : 64); this.fly({ cx: m.x - (x - a.W / 2) * z, cy: m.y - (y - a.H / 2) * z, vw: a.W * z }); }
   into() { const s = this.teller.spot?.(); if (s) this.onto(this.here(), s.at, s.vw); else this.home(); }
+  /** The page's own layout again, still unseen, and the framing that goes with it: nothing moves once it is given back.
+   *  Framed as for the running game: one that is paused is shown from further off (`rollCamTarget`), and at 1440 the map came 34 px nearer afterwards. */
+  back() { this.own = true; const a = this.app, was = a.paused; a._reader?.layoutNow(); a.paused = false; this.home(); a.paused = was; }
   /** The app's own framing of the place. */
   home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
   here() { return this.app.nodes[this.app.currentPos]; }
