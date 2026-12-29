@@ -69,6 +69,15 @@ test("what it cannot interpret fails closed, by name", () => {
   ok(/cannot replay a step `if:`/.test(r.stdout), "names the construct");
 });
 
+test("a checkout's second try is reported like the first; any other step with an `if:` still fails closed", () => {
+  const wf = (uses) => fixture(`jobs:\n  j:\n    steps:\n      - uses: actions/checkout@v4\n        id: checkout\n      - name: second\n        if: steps.checkout.outcome != 'success'\n        uses: ${uses}\n      - name: work\n        run: "true"\n`);
+  const r = run([], wf("actions/checkout@v4"));
+  ok(r.status === 0, r.stdout + r.stderr);
+  ok(/second: action actions\/checkout/.test(r.stdout) && /1 replayed, 1 passed/.test(r.stdout), "reported, and the step after it is replayed");
+  const other = run([], wf("actions/setup-python@v5"));
+  ok(other.status === 1 && /cannot replay a step `if:`/.test(other.stdout), "a conditional setup is not a checkout");
+});
+
 const scratch = (t) => {
   const dir = mkdtempSync(join(tmpdir(), "ci-actionlint-"));
   t.after(() => rmSync(dir, { recursive: true, force: true }));

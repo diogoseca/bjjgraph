@@ -39,9 +39,30 @@ jobs:
     outputs:
       site: ${{ steps.upload-site.outcome }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      # A HUNG CHECKOUT GETS ONE SECOND TRY (v1.435.5). Twice on 29 Dec 2026 (runs 52446554353 and 52478724071, this job) the action's
+      # `git fetch` went silent and only the job's own limit ended it, 25 minutes later, with nothing built. The action's own retries
+      # never came: they wait for a fetch that fails, and this one neither failed nor finished. So the first try has 5 minutes, and one
+      # that did not succeed is followed by a second, the same step again, with 5 of its own. A second hang is red.
+      # THE LIMIT: 341 healthy checkouts in the last 76 runs took 20 to 31 s (medians), the slowest 57 s. A fetch that is slow but
+      # healthy and passes 5 minutes is ended all the same; its second try starts from nothing. That costs the 5 minutes, and is red
+      # only when the second needs more than 5 as well.
+      # WHAT THE FIRST LEAVES BEHIND: a half-made repository and a `git fetch` that may still be alive (the runner stops the action,
+      # not its children). The action empties the directory and starts again; tried with the old fetch hanging, and with it coming
+      # back to life in the middle of the second. The same two steps stand in ci-validate, deploy-dev and deploy; ONE FORM, held by
+      # tests/checkout_second_try.test.mjs.
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        continue-on-error: true
         with:
           # Publication provenance and its curated oracle require complete history.
+          fetch-depth: 0
+      - name: Checkout repository, second try
+        if: steps.checkout.outcome != 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        with:
           fetch-depth: 0
 
       - name: Setup Node
@@ -282,9 +303,20 @@ jobs:
       matrix:
         shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      # one second try for a hung checkout: the reason and the limit stand at e2e-full.yml's first checkout
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        continue-on-error: true
         with:
           # Publication provenance and its curated oracle require complete history.
+          fetch-depth: 0
+      - name: Checkout repository, second try
+        if: steps.checkout.outcome != 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        with:
           fetch-depth: 0
 
       - name: Setup Node
@@ -415,9 +447,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      # one second try for a hung checkout: the reason and the limit stand at e2e-full.yml's first checkout
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        continue-on-error: true
         with:
           # The curated set's publication journeys read complete history, as in the shards.
+          fetch-depth: 0
+      - name: Checkout repository, second try
+        if: steps.checkout.outcome != 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        with:
           fetch-depth: 0
 
       - name: Setup Node

@@ -61,7 +61,8 @@ def plan():
     for jname, job in jobs.items():
         for i, st in enumerate(job.get("steps") or []):
             name = st.get("name") or st.get("uses") or f"step {i + 1}"
-            if "if" in st:
+            # a checkout's second try (`if:` the first did not succeed) is an action like the first: reported, nothing to replay
+            if "if" in st and not str(st.get("uses", "")).startswith("actions/checkout@"):
                 out.append(dict(job=jname, name=name, kind="unsupported", why="a step `if:`"))
                 continue
             if "uses" in st:
