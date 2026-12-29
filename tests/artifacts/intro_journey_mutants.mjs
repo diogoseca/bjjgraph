@@ -88,7 +88,8 @@ const M = [
   ["goldline", "intro-film", FILM, "the gold line at the foot reaches its end", "await bars(true); far(6);", "await bars(true);"],
   ["endtold", "intro-film", FILM, "its end is told aloud, in one short line", 'return a._reader?.say("The introduction is over. The game is yours.");', "return;"],
   ["nextroll", "intro", FILM, "after a win the next roll is under way", "if (a.endZoom) { a.endZoom = false; a.startRoll(); }", ""],
-  ["framed", "intro-film", LEFT, "from its first frame on the map stands where the app itself frames the place", "T.back(); await clear();", "T.home(); await clear();"],
+  ["framed", "intro-film", LEFT, "the film's last flight goes to where the app itself frames the place", "T.back(); await clear();", "T.home(); await clear();"],
+  ["nearer", "intro", "film" + WIDE, "the film's last flight goes to where the app itself frames the place", "a.paused = false; this.home(); a.paused = was;", "this.home();"],
   ["jumps", "intro", WRONG, "the cards stand still from the first frame", 'a.requestFrame("intro"); a._reader?.layoutNow();', 'a.requestFrame("intro");'],
   // Skip is a button one sees, and the page's list of contents is not in the picture, v1.435.9
   ["index", "intro", "film" + WIDE, "nothing of the page that is not the story's", ",.ng-reader-toc", ""],

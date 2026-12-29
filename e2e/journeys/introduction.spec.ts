@@ -77,7 +77,7 @@ const inspect = () => {
 const SEEN = { word: "Skip", kept: true, tall: true, corner: true, edge: true, round: true, letters: true, lost: [], on: [] }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
-  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, needle: 0, won: 0, dark: 0, black: [] as string[], marks: 0, asked: [] as string[], place: [] as string[], skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], last: null as any, cam: null as any }); let stood: any = null; let left: number | null = null
+  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, needle: 0, won: 0, dark: 0, black: [] as string[], marks: 0, asked: [] as string[], place: [] as string[], skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null
   const small = document.createElement("canvas").getContext("2d", { willReadFrequently: true })!
   const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
   const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " "); w.__title0 = () => { const e = [...document.querySelectorAll("#ng-intro [data-words]:not(.ngi-out) h2")].at(-1); return e ? text(e) : "" }; w.__title = w.__title0
@@ -90,8 +90,8 @@ const watch = () => {
     requestAnimationFrame(look); const root = document.querySelector("#ng-intro"), a = w.__neural
     // the film's last frame: its words, where the player stands and how far its line has come
     const gold = root?.querySelector(".ngf-line")?.getBoundingClientRect(); if (gold && a?.nodes && w.__title0()) log.last = { title: w.__title0(), at: a.currentPos, line: Math.round(gold.width - innerWidth) }
-    // the page given back: the map's own frame at first, and where the hand's upper edge stands, frame by frame
-    if (!root && log.frames && a?.nodes) log.cam ||= { cy: a.cam.cy, at: a.currentPos }
+    // the page given back: where the story's last flight goes (its own hold on the camera, which is gone with it), and where the hand's upper edge stands, frame by frame
+    if (root && a?._camHoldTarget) log.aim = { cy: a._camHoldTarget.cy, vw: a._camHoldTarget.vw, at: a.currentPos }; if (root) log.back = []   // (of the last story, where a test plays two)
     if (!root && log.frames && log.back.length < 400) { const h = document.querySelector("#reader-hand-body")?.getBoundingClientRect(); if (h?.height) log.back.push(Math.round(h.top)) }
     if (!root || !a?.nodes) return; log.frames++
     for (const e of root.querySelectorAll("h2,p:not(.ngi-sr),button,.ngm-tag span")) {
@@ -252,7 +252,7 @@ async function endsInGame(page: Page, { press: away = true, won = false, study =
   await expect(page.getByRole("status").filter({ hasText: "The introduction is over. The game is yours." }), "its end is told aloud, in one short line").toHaveCount(1)
   if (!won) {
     expect(await page.evaluate(() => (window as W).__neural.currentPos), "the player stands where the roll has brought them").toBe(last.at); await still(page)
-    expect(await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], t = a.rollCamTarget(n, false, n.idx), was = (window as W).__watch.cam; return was.at === a.currentPos ? Math.round(Math.abs(t.cy - was.cy) * (a.W / t.vw)) : "another place" }), "from its first frame on the map stands where the app itself frames the place, px off").toBeLessThanOrEqual(4)
+    expect(await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], t = a.rollCamTarget(n, false, n.idx), was = (window as W).__watch.aim, y = (c: any) => ((a._LY(n) - c.cy) * a.W) / c.vw; return { place: was.at === a.currentPos, off: Math.abs(y(t) - y(was)) > 4 ? Math.round(y(t) - y(was)) : 0, nearer: Math.abs(t.vw / was.vw - 1) > 0.03 ? t.vw / was.vw : 1 } }), "the film's last flight goes to where the app itself frames the place").toEqual({ place: true, off: 0, nearer: 1 })
   }
   // (a study's finish is no win: the app keeps its page there, and one press for a new roll in the hand's place)
   if (study) return expect(page.locator("[data-study-new-roll]")).toBeVisible()
