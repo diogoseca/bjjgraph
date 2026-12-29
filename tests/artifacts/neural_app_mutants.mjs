@@ -1408,6 +1408,9 @@ export const controls = [
     [['$?p.center-z/2:', '']], "it begins at the video's edge", null, 'reader.js'],
   ['fold-question-met-before-the-video', 'fold.spec.ts', 'Tab, a screen reader and the index.*390x631',
     [['h._landStackEl,h._landNavEl])m&&m.parentElement===i&&', 'h._landStackEl,h._landNavEl])!1&&m.parentElement===i&&']], 'as they stand', null, 'reader.js'],
+  // (v1.435.6: a row of the index that is out of the page has no order)
+  ['index-row-out-of-the-page', 'index-row.spec.ts', 'from the page of (an idea|a system) a link brings its place',
+    [['if(Nt?.isConnected&&Lt?.isConnected&&R!==ke(Nt,Lt)', 'if(Nt&&Lt&&R!==ke(Nt,Lt)']], 'the place comes', null, 'reader.js'],
   ['fold-index-in-the-old-order', 'fold.spec.ts', 'Tab, a screen reader and the index.*1440x900',
     [['&&ke(n,Pt,Nt,C),h._landNavEl&&', '&&ke(n,Pt,Nt,!1),h._landNavEl&&']], 'as they stand', null, 'reader.js'],
   ['fold-paging-jumps-to-the-question', 'fold.spec.ts', 'the paging keys turn the pages.*390x631',

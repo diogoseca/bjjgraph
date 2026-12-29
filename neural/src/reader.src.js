@@ -2186,7 +2186,10 @@ class Reader {
         last = el;
       }
       const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;
-      if (filmRow && askRow && fold !== stands(filmRow, askRow)) put(toc, filmRow, askRow, fold);
+      // (v1.435.6: both in the page. After a page of ideas the question's row is out of it still, for which the browser names either order, as it likes; at the wrong one the
+      // move threw, and the opening of the next place broke off. It takes win chances that are there in the very pass that seats the place, as on the tests' clock; by a real one
+      // 0 of 72 presses and steps met it. The index is made again as the article comes.)
+      if (filmRow?.isConnected && askRow?.isConnected && fold !== stands(filmRow, askRow)) put(toc, filmRow, askRow, fold);
       if (a._landNavEl && showCard) {
         // Long answers keep their outside arrows beside the visible face.
         const cardTop = top + cardY - root.scrollTop;
