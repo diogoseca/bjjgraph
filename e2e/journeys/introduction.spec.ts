@@ -131,7 +131,7 @@ const watch = () => {
       // FROM THE SIDE TO THE MOVE, every frame: what is there, what the map says of the place, and where the camera has it
       const l = a._lastPairLabel, n = a.nodes[a.currentPos], m = n && a.pairMid(n), z = a.W / a.cam.vw
       if (a._execution && /Your turn/.test(now)) log.going = true   // the move is on its way: from here the map names what it does
-      if (n && /two sides|Your turn/.test(now) && !log.going && log.flow.length < 1500) log.flow.push({ t: Math.round(performance.now()), now, over: !!document.querySelector("[data-tech]:hover"), words: !!w.__title0(), dots: dots.filter(seen).length, cards: cards.length, marks: all("#ng-intro [data-marks]").length, name: l?.focused ? l.main : "", role: l?.focused ? l.sub : "", lit: Math.max(n.lit, a.nodes[n.pi].lit), x: (m.x - a.cam.cx) * z + a.W / 2, y: (m.y - a.cam.cy) * z + a.H / 2, z })
+      if (n && /two sides|Your turn/.test(now) && !log.going && log.flow.length < 1500) log.flow.push({ t: Math.round(performance.now()), now, over: !!document.querySelector("[data-tech]:hover"), words: !!w.__title0(), dots: dots.filter(seen).length, cards: cards.length, marks: all("#ng-intro [data-marks]").length, name: l?.focused ? l.main : "", role: l?.focused ? l.sub : "", lit: a._litT, x: (m.x - a.cam.cx) * z + a.W / 2, y: (m.y - a.cam.cy) * z + a.H / 2, z })
       if (w.__title0()) log.when[w.__title0()] ??= performance.now(); if (a._sweep && !a.paused) log.when.runs ??= performance.now()
     }
     for (const t of [root.textContent!, ...[root, ...root.querySelectorAll("[aria-label]")].map((e) => e.getAttribute("aria-label")!)]) if (/place|needle|swing|\bgreen\b|go on\b|continue/i.test(t)) note(log.never, t.trim().slice(0, 90))
@@ -208,7 +208,7 @@ function flows(s: any, g: string) {
   expect(runs((q) => q.name, names), "the map calls it by one name, in every frame").toEqual(["Side Control"])
   expect(runs((q) => q.role, names), g === "pick" ? "no side is written before it is picked, and then the one picked, once" : "the side one starts on is written from the first").toEqual(g === "pick" ? ["", side] : ["TOP"])
   for (const [what, k] of [["the dots' lights", (q: any) => q.dots > 0], ["the cards", (q: any) => q.cards > 0], ["the arrows", (q: any) => q.marks > 0], ["the words of the move", (q: any) => q.words && /Your turn/.test(q.now)]] as const) expect(runs(k, after).length, what + " come at most once, or go at most once").toBeLessThanOrEqual(2)
-  expect(runs((q) => q.cards > 0, after).at(-1), "premise: the cards are there at last").toBe(true); expect(runs((q) => q.lit, after).length, "no flash over the dot one has picked").toBeLessThanOrEqual(1)
+  expect(runs((q) => q.cards > 0, after).at(-1), "premise: the cards are there at last").toBe(true); expect(runs((q) => q.lit, after).length, "no flash and no lights of an arrival once the side is picked").toBeLessThanOrEqual(1)
   // the camera: one flight, with no way back (a pixel or two of it is the last of the flight before)
   for (const d of ["x", "y", "z"]) { const v = after.map((q) => q[d]), way = v.slice(1).reduce((n, q, i) => n + Math.abs(q - v[i]), 0), net = Math.abs(v.at(-1)! - v[0]); expect(way - net, `the camera goes one way from the side to the move (${d})`).toBeLessThan(d === "z" ? 0.02 * v[0] : 4) }
 }
@@ -290,7 +290,7 @@ async function endsInGame(page: Page, { press: away = true, won = false, study =
     if (out) { const was = await page.evaluate(() => (window as W).__neural._optList.length); expect(was).toBeGreaterThan(0); await press(page, CARD); await expect(page.locator("#ng-intro"), "a way out pressed under the last words ends the story at once").toHaveCount(0, { timeout: 2000 }); expect(await page.evaluate(() => { const a = (window as W).__neural; return { plays: a._execution?.idx != null || a.activeMove?.verb === "Escaping", paused: !!a.paused } }), "...and plays").toEqual({ plays: true, paused: false }); return givenBack(page, [7, 0]) }
     await press(page, "", caught ? [20, 130] : undefined)
   }
-  await expect(page.locator("#ng-intro"), "the film ends in the game, with nothing to press away").toHaveCount(0, { timeout: 20_000 }); await givenBack(page, [caught ? 7 : 0]); await expect(page.locator(".ngf-bar,.ngf-end")).toHaveCount(0)
+  await expect(page.locator("#ng-intro"), "the film ends in the game, with nothing to press away").toHaveCount(0, { timeout: 20_000 }); await givenBack(page, [caught ? 7 : 0]); await expect(page, "the address is the place's own as soon as it is over").toHaveURL(/\/(Positions|Submissions)\//); await expect(page.locator(".ngf-bar,.ngf-end")).toHaveCount(0)
   if (!away) { last = await now(); expect(last.line, "the gold line at the foot reaches its end").toBe(0) }
   expect(await page.evaluate(() => (window as W).__watch.titles.at(-1)), "no words come after the last ones").toBe(last.title)
   expect(await page.evaluate(() => document.activeElement === document.body), "the keys are the page's, as after a Skip").toBe(true)
@@ -467,7 +467,7 @@ test.describe("on a phone", () => {
     ["caught, and a way out pressed at once", "pick", { roll: 0.995, opp: OPP.finish }, { roll: 0.995, out: true }, "They caught you"],
   ] as const) test(`${g}: it ends in the game, after ${how}`, async ({ page }) => {
     await arrive(page, "/", g, opts); if ("move" in run) await placeFirst(page); await play(page, g, run)
-    expect(await page.evaluate(() => (window as W).__watch.titles.at(-1)), "premise: the roll went as the rig says").toBe(last); expect(await sent(page), "the sixth step and the end are counted as ever").toEqual(all()); await expect(page, "the address is the place's own when it is over").toHaveURL(/\/(Positions|Submissions)\//)
+    expect(await page.evaluate(() => (window as W).__watch.titles.at(-1)), "premise: the roll went as the rig says").toBe(last); expect(await sent(page), "the sixth step and the end are counted as ever").toEqual(all())
   })
 
   test("a press on the film's own bar goes on as one anywhere else does", async ({ page }) => {
