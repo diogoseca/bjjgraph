@@ -399,7 +399,7 @@ async function givenBack(page: Page, caught = false) {
     const edge = ["_edge", "draw", "_nameBlocks"].map((k) => Object.hasOwn(a, k)); if (new Set(edge).size > 1 || /data-words|caught/.test(String(a.draw) + a._nameBlocks)) own.push("edge " + edge)
     const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
     return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? a._camHoldSecs : 0 }
-  })).toEqual({ own: [], cut: 0, paused: false, held: caught ? 7 : 0 })
+  }), { message: "nothing of the story is left, and no hold on the camera but a catch's own" }).toEqual({ own: [], cut: 0, paused: false, held: caught ? 7 : 0 })
 }
 /** The quiet line on an article: it moves nothing of the page, nothing one can read or press lies under it, and it is on the screen. */
 const lineAlone = (page: Page) => page.evaluate(() => {
