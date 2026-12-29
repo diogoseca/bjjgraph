@@ -30376,3 +30376,7 @@ Found by playing today's game. Applying a Kimura you had one move, "Finish", and
 **A press on a threat** does what it did: nothing is played and nothing is lost, wherever on the card it lands. Its film's button opens the film, and a card that is face down turns up.
 
 **Tests.** `e2e/journeys/threats-step-back.spec.ts`, on a phone and a computer, reads each card from its own picture; rows `threat-*` and `one-move-*`. `submission-choices` told two threats apart by the colour of their lower edge, and reads it off their Win numbers now. A threat without a film is no stop of the keyboard, as before: it has nothing to press.
+
+## v1.436.5 — The introduction is one film for two groups, and asks only for what there is to choose (29 Dec 2026)
+
+Found by playing today's introduction: it asked for up to eight presses, most of them only to go on. **The test** has three groups now: `today` (none), `watch` and `pick`. Both tell the same film; in `watch` it says which side is yours, in `pick` you press a dot or its button. The other press is the move: a finish follows its attack, the chance runs and the game begins by itself. **The two other tellings left**, their files with them; a device that holds an old name is over, without an event. **Step 4** points at the first card's two numbers; who is caught sees the ways out. Between the side and the move every part comes once (`flows`, looked at in every frame). **Your own move** that is no submission is "Attempting" on the map, not "Attacking".

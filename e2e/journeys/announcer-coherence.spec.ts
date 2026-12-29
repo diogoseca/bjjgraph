@@ -13,7 +13,8 @@ import { journey } from "../dsl";
  *
  * The rule the owner set, and what this pins:
  *   opponent acts -> announcer "Opponent goes for X",  graph verb "Defending"
- *   you act       -> announcer "You go for Y",         graph verb "Attacking"
+ *   you act       -> announcer "You go for Y",         graph verb "Attacking" for a submission, "Attempting" for any
+ *                    other move of yours (v1.436.5: a guard pass or an escape is no attack)
  *
  * The announcer names WHO IS INITIATING. The graph verb names YOUR posture toward that move.
  * They can never contradict, because they are no longer answering the same question.
@@ -35,18 +36,22 @@ const graphVerb = (page: any) =>
     return a.activeMove ? { verb: a.activeMove.verb, idx: a.activeMove.idx } : null;
   });
 
-test("when YOU act: announcer says you go for it, graph says attacking", async ({
+for (const [what, ty, verb] of [
+  ["a submission", "submissions", "Attacking"],
+  ["a move to another place", "transitions", "Attempting"],
+])
+test(`when YOU act: announcer says you go for it, graph says ${verb.toLowerCase()} for ${what}`, async ({
   page,
 }) => {
   const j = journey(page);
   await j.boot("/");
   await j.land("Mount Top");
 
-  const tech = await page.evaluate(() => {
+  const tech = await page.evaluate((ty) => {
     const a: any = (window as any).__neural;
-    const i = (a.optionIdxs || [])[0];
+    const i = (a.optionIdxs || []).find((k: number) => a.nodes[k].ty === ty);
     return i != null ? a.nodes[i].t : null;
-  });
+  }, ty);
   expect(tech, "a hand to pick from").toBeTruthy();
 
   await j.pick(tech!);
@@ -57,7 +62,7 @@ test("when YOU act: announcer says you go for it, graph says attacking", async (
   expect(ev.label, "the announcer names the actor: you").toBe("You go for");
   // the announce block renders splitName(): main, with the `from …` qualifier under it
   expect(tech!.startsWith(ev.detail!.split("from")[0].trim()), "and the move it is about").toBe(true);
-  expect(gv!.verb, "your posture toward your own move").toBe("Attacking");
+  expect(gv!.verb, "your posture toward your own move").toBe(verb);
 });
 
 test("when the OPPONENT acts: announcer says they go for it, graph says defending", async ({
@@ -106,7 +111,7 @@ test("BOTH opponent branches use the same verb — a submission attempt is not y
       expect(gv!.verb, "and leaves YOU defending, on every branch").toBe("Defending");
     }
   }
-  expect(verbs.has("Attacking"), "no opponent branch may claim YOU are attacking").toBe(false);
+  expect(verbs.has("Attacking") || verbs.has("Attempting"), "no opponent branch may claim YOU are attacking").toBe(false);
 });
 
 /**

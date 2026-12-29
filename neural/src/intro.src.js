@@ -1,10 +1,12 @@
 // THE INTRODUCTION (v1.430.0): a newcomer sees the map, finds where they are, picks one of the two sides (v1.430.3; it was a question
-// until then), plays one real move and sees the needle decide. This file is app/intro.js, fetched for a device nobody has played on, for one whose story was left in the middle, or on request
-// (`?onboarding=light|film|map`, Settings): on the front page by the app at its start (intro-ask.src.js, `ngIntroFirst`), on any other by
-// the reader (`installReader`, `ngIntro`). It holds what the three tellings share: when it may begin, the six steps, the camera, what is held back, Skip and giving everything back. Which telling a device gets, and what is
-// counted, is intro-draw.src.js, in the same file. HOW it is told, the look and the words, is one file of its own per telling
-// (`intro-<group>.src.js`, app/intro-<group>.js), fetched only for its group: `tell(T)` there returns the teller, a set of functions
-// this file calls at each step.
+// until then), plays one real move and sees its chance decide. This file is app/intro.js, fetched for a device nobody has played on, for one whose story was left in the middle, or on request
+// (`?onboarding=watch|pick`, Settings): on the front page by the app at its start (intro-ask.src.js, `ngIntroFirst`), on any other by
+// the reader (`installReader`, `ngIntro`). It holds when a story may begin, the six steps, the camera, what is held back, Skip and giving
+// everything back. Which group a device is in, and what is counted, is intro-draw.src.js, in the same file. HOW it is told, the look and the words, is
+// a file of its own (`intro-film.src.js`, app/intro-film.js), fetched only for a device that has a story: `tell(T)` there returns the teller, a set
+// of functions this file calls at each step.
+// TWO GROUPS HAVE A STORY, AND IT IS THE SAME ONE (v1.436.5) but for one thing: in `pick` the player picks the side they stand on, in `watch` the
+// story says it (`asks`). Everything else goes by itself; the one press asked for in both is the move.
 //
 // THE STORY PLAYS ON THE REAL APP. It waits, and opens and holds back what is there; it draws no picture of the app and fakes no result:
 // the app deals the hand of the side picked, draws the needle and keeps what was earned, as for any other roll.
@@ -16,11 +18,12 @@
 // story, and `stop` ends all three.
 import { IntroDevice, NG_INTRO_GROUPS, NG_INTRO_STEPS } from "./intro-draw.src.js";
 
+const TELLING = "intro-film.js";   // how it is told, in both groups that have a story
 const PLACE = "side-control";   // on top: the same place for everybody, where most moves work about half the time or more
 // What the app shows, by part. A part is held back by CLIPPING: the hand's numbers are worked out only while it counts as shown, so
 // neither `opacity` nor `visibility` will do.
 const PARTS = {
-  hand: "#reader-hand-body,.ng-optionrow,[data-hand-close]",   // (the row itself too: it stands loose until the reader has taken it in)
+  hand: "#reader-hand-body,.ng-optionrow",   // (the row itself too: it stands loose until the reader has taken it in)
   land: "#reader-card-body,.ng-landcard,.ng-landstack,[data-land-nav]",
   film: ".ng-landfilm,.ng-reader-media-home",
   reader: ".ng-reader-article,.ng-reader-head,.ng-reader-closed-part,.ng-reader-toc",   // (the list of contents hangs beside the reader, not in it: reader.src.js)
@@ -29,22 +32,22 @@ const PARTS = {
 };
 const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;color:#f2f3f7;font-family:var(--bodyFont);-webkit-tap-highlight-color:transparent}
 #ng-intro *{box-sizing:border-box}#ng-intro button{font-family:inherit;cursor:pointer;pointer-events:auto}
-#ng-intro h2{margin:0;color:#f6f7fb;font-weight:700;letter-spacing:-.012em;text-wrap:balance}#ng-intro p{margin:0;color:#ced2de;text-wrap:pretty}
-#ng-intro :focus-visible{outline:2px solid #e2c877;outline-offset:4px}
+#ng-intro h2{margin:0;color:#f6f7fb;font-weight:700;letter-spacing:-.012em;text-wrap:balance}#ng-intro p{margin:0;color:#ced2de}#ng-intro p>span{display:inline-block;white-space:nowrap}
+#ng-intro :focus-visible{outline:2px solid #e2c877;outline-offset:4px}#ng-intro [data-words]:focus{outline:0}
 .ngi-skip{position:absolute;right:10px;top:10px;height:44px;padding:0 20px;border:1.5px solid rgba(242,243,247,.55);border-radius:22px;background:rgba(7,8,12,.8);color:#f2f3f7;font-size:16px;font-weight:700;z-index:9}
 .ngi-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .ngi-ground{position:relative}.ngi-ground:before{content:"";position:absolute;inset:-14px -30px -26px;background:#1a1a2e;filter:blur(12px);border-radius:26px;z-index:-1;animation:ngiCame .5s ease-out both}
 .ngi-in{animation:ngiIn .52s cubic-bezier(.2,.75,.25,1) both}.ngi-in2{animation-delay:.09s}.ngi-in3{animation-delay:.42s}@keyframes ngiIn{from{opacity:0;transform:translateY(14px)}}
 .ngi-out{animation:ngiOut .24s ease-in both!important}@keyframes ngiOut{to{opacity:0;transform:translateY(-10px)}}@keyframes ngiCame{from{opacity:.01}}
-#ng-intro .ngi-now{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center;text-wrap:balance;color:#f2f3f7;font-size:18px;line-height:26px;font-weight:600}.ngi-now span{display:inline-block}
-#ng-intro .ngi-side{min-width:112px;height:46px;margin:16px 12px 0 0;border:1.5px solid #e2c877;border-radius:23px;background:none;color:#f2f3f7;font-size:16px;font-weight:700}
+#ng-intro .ngi-now{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center;text-wrap:balance;color:#f2f3f7;font-size:18px;line-height:26px;font-weight:600}#ng-intro .ngi-now span{white-space:normal}
+#ng-intro .ngi-side{min-width:112px;height:46px;margin:16px 6px 0;border:1.5px solid #e2c877;border-radius:23px;background:none;color:#f2f3f7;font-size:16px;font-weight:700}
+#ng-intro .ngi-dot{position:absolute;padding:0;border:0;background:none;animation:ngiCame .3s ease-out}#ng-intro span.ngi-dot{pointer-events:none}.ngi-dot :is(b,i){position:absolute;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%)}
+.ngi-dot.ngi-gone{opacity:0;transition:opacity .24s}.ngi-dot i{opacity:0;pointer-events:none;transition:opacity .16s;background:radial-gradient(closest-side,#fff 42%,rgba(255,255,255,.5) 58%,rgba(255,255,255,0))}.ngi-dot.ngi-lit i{opacity:1}.ngi-calm .ngi-dot i{background:none;border:3px solid #fff;transition:none}
 @media (min-width:700px){#ng-intro .ngi-now{font-size:22px;line-height:32px}.ngi-skip{right:22px;top:20px}}
 .ngi-calm :is(.ngi-in,.ngi-out,.ngi-ground:before){animation-duration:.01s!important;animation-delay:0s!important}`;
-/** Step 3, in the same words in every telling. */
-const SIDES = ["Every technique has two sides", "Top or bottom, attack or defend. Pick yours."];
 const AFTER = {
   hit: ["It worked", "You are {now}."], win: ["They tapped. You won", "That was your first roll."],
-  miss: ["Not this time", "You are {now}. Play on."], caught: ["They have you", "Look for the way out."],
+  miss: ["Not this time", "You are {now}. Play on."], caught: ["They caught you", "Pick your way out."],
 };
 /** One of the app's own sentences as one short line, ten words at most: the move without where it is from, and one fact of two. "" for whatever
  *  else the app says there. (Where a move of the opponent's led is the story's own line: `move`.) */
@@ -53,7 +56,7 @@ export const ngIntroLine = (kicker, text, whole) => (whole ? (/^It /.test(text) 
 // how a move ends: at a place, with the roll, or, with the opponent Off, in a study, whose finish is no win (OFF1)
 const ENDS = ["land", "roll_end", "study_finish"];
 // line 2 with less motion: the app then shows still arrowheads on the lines, not running lights
-const CALM2 = "Arrows out are your moves. Arrows in lead here.";
+const CALM2 = "Arrows out: your moves. Arrows in: ways to get here.";
 
 /** ms: how long the front page's opening waits for the story's file once it is ready itself. */
 const LATE = 1500;
@@ -75,7 +78,7 @@ export async function ngIntroFirst(app) {
   if (app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
   const dev = new IntroDevice(app, { look }), left = dev.since(), g = dev.coming(left);
   if (app.introDone || !g) return free();
-  if (g !== "today") { const ahead = el("link", ""); ahead.rel = "modulepreload"; ahead.href = app._appAsset("intro-" + g + ".js"); document.head.append(ahead); }
+  if (g !== "today") { const ahead = el("link", ""); ahead.rel = "modulepreload"; ahead.href = app._appAsset(TELLING); document.head.append(ahead); }
   await new Promise((ready) => { app._introHold = () => { over ||= real(LATE).then(() => { free(); return 0; }); ready(); return true; }; });
   if (busy(app)) return free();
   const got = left || await dev.draw("auto");
@@ -142,8 +145,8 @@ export class Intro {
 
   /** The telling's own file: its maker, or nothing. */
   async load(group) {
-    this.seat = this.app.posNodeForId(PLACE);
-    try { const m = await import(this.app._appAsset("intro-" + group + ".js")); if (this.seat >= 0) return m.tell; } catch (e) { console.warn("[intro] the story could not load", e); }
+    this.group = group; this.seat = this.app.posNodeForId(PLACE);
+    try { const m = await import(this.app._appAsset(TELLING)); if (this.seat >= 0) return m.tell; } catch (e) { console.warn("[intro] the story could not load", e); }
   }
   /** The story from the step after `passed`. A roll is not kept over a reload, so 4 and 5 both begin with a fresh hand. `first`: nothing has
    *  landed on this page yet, and the story's place is the first. */
@@ -156,37 +159,40 @@ export class Intro {
   // ───── the six steps ─────
   async steps(first) {
     const a = this.app, t = this.teller, dev = this.dev;
+    this.asks = this.group === "pick" && first <= 3;   // the side is still to be picked
     await this.open(first);
     if (first === 1) { this.n = 1; await this.rest(); await t.say(1); dev.pass(1); this.into(); }
     if (first <= 2) { this.n = 2; this.awake(); await this.rest(); await t.say(2); dev.pass(2); }
     if (first <= 3) { this.n = 3; await this.rest(); await t.say(3); dev.pass(3, a.playerRole); }
     if (first <= 5) await this.move();
     this.n = 6; this.skip.remove(); await t.say(6);
-    dev.pass(6); dev.done(); this.stop(); this.then?.();
+    dev.pass(6); dev.done(); this.stop();
   }
-  /** Steps 4 and 5: one card pressed, the needle, and where it led. */
+  /** Steps 4 and 5: one card pressed, its chance, and where it led. */
   async move() {
-    const a = this.app, t = this.teller;
-    this.n = 4; this.show("hand"); this.stand(true); this.queue.length = 0;
+    const a = this.app, t = this.teller, number = () => /\d/.test(this.works(this.firstCard()));
+    this.n = 4; this.stand(true); this.queue.length = 0;
     const picked = this.beat("commit"); this.hold = true;
-    await this.rest(); const none = () => !a._rowsPlaced() || !/\d/.test(this.works((a._optList || []).find((o) => !o.threat)));
-    for (let i = 0; i < 40 && none(); i++) await this.nap(200, true);   // the words speak of a number, and it can come late, or never (`line`); and so can the reader, which places the hand
-    this.dumb = none(); this.free = PARTS.hand; await t.say(4); this.dumb = false; await picked;
-    this.free = ""; this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
+    for (let i = 0; i < 40 && !a._rowsPlaced(); i++) await this.nap(200, true);   // (the reader places the hand, and can be late: the picture goes to where the place stands over it)
+    // the words speak of a number, and it can come late, or never (`line`): the cards come with the words, for until then they could not be pressed
+    await this.rest(); await t.hand(async () => { for (let i = 0; i < 40 && !number(); i++) await this.nap(200, true); });
+    this.dumb = !number(); this.ask(true); await t.say(4); this.dumb = false; await picked;
+    this.ask(false); this.dev.pass(4); a.releaseCamera(); this.stand(false); this.hush("hand"); this.run = this.mute = true;
+    await t.picked(); this.mute = false; this.now(this.last);   // (the words of the hand are gone before the line of the move begins)
     let b = await this.beat("intro_needle", ...ENDS);
-    // an attack is entered before it is finished: its own hand is dealt there, and the needle comes with that press
+    // AN ATTACK IS ENTERED BEFORE IT IS FINISHED: a hand of its own is dealt there, with the one card of the finish. The story plays it, unseen, once
+    // the light has come to rest (v1.436.5; until then it was a second press)
     if (b.beat === "land" && a.nodes[a.currentPos]?.ty === "submissions") {
-      const again = this.beat("intro_needle", ...ENDS); this.unsay(); this.show("hand"); await this.nap(700); this.stand(true); this.free = PARTS.hand; await t.again();
-      b = await again; this.free = ""; t.picked(); this.hush("hand");
+      const next = this.beat("intro_needle", ...ENDS), end = () => a._optPick && a._optList?.find((o) => o.action === "finish"); await this.nap(900, true);
+      while (!end()) await this.nap(100, true); a._optPick(end()); b = await next;
     }
     this.hold = false;
     if (b.beat === "intro_needle") {
       this.n = 5; const n = a.nodes[a._sweep.idx];
-      if (!t.ownNeedle) this.onto(n, [innerWidth / 2, innerHeight * (this.phone ? 0.41 : 0.45)], a.W * 22 / (this.phone ? 92 : 118));   // its ring is 22 of the map's own units round the move
+      this.onto(n, [innerWidth / 2, innerHeight * (this.phone ? 0.41 : 0.45)], a.W * 22 / (this.phone ? 92 : 118));   // its ring is 22 of the map's own units round the move
       await this.rest(); await t.say(5); this.queue.length = 0;
       const name = a.splitName(n.t).main, swung = this.beat("sweep_land"); this.now("You go for " + name); this.stand(false); this.hit = !!(await swung).inBand;
       if (!this.hit || n.ty !== "submissions") a.releaseCamera();   // the camera stood on the needle: from here it goes with the move again, wherever that leads. A finish that works ends right here
-      t.landed?.();
       if (this.hit) this.now(`Your ${name} works`); b = await this.beat(...ENDS, "caught");
     }
     const at = this.here(), to = at ? a.posFamily(at.t) : "";
@@ -194,7 +200,11 @@ export class Intro {
     // (caught: the app lands the player in the opponent's attack first, and says so a moment later)
     const sub = a.submissionNode(at), caught = b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole;
     this.caught = caught;
-    if (caught) this.now("You are caught in " + a.splitName(sub.t).main); else if (b.beat === "land") {
+    if (caught) {
+      this.now("You are caught in " + a.splitName(sub.t).main);
+      // (the ways out are dealt before the roll stands still: the last words speak of them, and show them)
+      while (!(a._optPick && a._optList?.some((o) => o.action === "escape") && a._rowsPlaced())) await this.nap(100, true);
+    } else if (b.beat === "land") {
       if (this.hit) await this.nap(1500, true);   // the place comes with the verdict (v1.433.0): what worked is read first, while its light travels
       this.now("You are " + this.end);
     }
@@ -216,28 +226,36 @@ export class Intro {
     a._life?.signal.addEventListener("abort", () => this.stop(), { once: true });   // the app goes (a sign-in mounts a new one): its story with it
     // the app's beats, from a queue: a win and the next roll can fall into one frame, and none may be missed
     this.over("fx", (was) => (beat, props) => { const r = was.call(a, beat, props); this.heard(beat, props); return r; });
-    // the needle stands at twelve, its green arc drawn, until the player lets it go (a roll without one, `_studyRoll`, has nothing to hold)
+    // who is caught may press a way out while the last words stand: the story is over with that press, and the press is the game's
+    this.over("startExecution", (was) => (...x) => { if (this.caught) { this.out = true; this.go?.(); } return was.apply(a, x); });
+    // ...and no flash and no lights of an arrival where the other side is dealt in the place one stands in already (`pick`)
+    for (const name of ["flare", "startLandRipple"]) this.over(name, (was) => (...x) => this.quiet ? undefined : was.apply(a, x));
+    // WHERE THE SIDE IS TO BE PICKED THE MAP SAYS NO SIDE BEFORE IT IS: no word at the place, and none of the light that rests on the dot stood on
+    this.over("seatWord", (was) => (...x) => (this.asks ? "" : was.apply(a, x)));
     // NO QUESTION'S CLOCK RUNS IN A STORY, and that clock runs through a pause: the question of every place lies unseen under the words.
     this.over("_tickDecision", () => () => {});
     // THE ADDRESS STAYS WHERE THE STORY BEGAN until it is over (`stop`): a page loaded again in the middle is then the front page, where the
     // story is the first thing to land, and not a place's own page, whose landing would be taken away for it.
     this.over("_syncUrl", () => (idx) => { this.url = idx; });
     this.over("setEvent", (was) => (kicker, text, tone, owner, whole) => { was.call(a, kicker, text, tone, owner, whole); const s = ngIntroLine(kicker, text, whole); if (s) this.now(this.last = s); });
-    // ...and the app frames a move and the opponent's answer over that line, and between the film's bars
+    // ...and the app frames a move and the opponent's answer over that line, and between the film's bars: in all of that, the cards are away
+    // (measured down to them, a short phone left the light 82 px, and it ran behind the upper bar for more than a second)
     this.over("_viewRect", (was) => (o) => {
       const r = was.call(a, o); if (!this.run) return r;
-      const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, Math.min(r.bottom, this.low - 14 - y)); return { ...r, top, bottom, height: bottom - top };
+      const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, this.low - 14 - y); return { ...r, top, bottom, height: bottom - top };
     });
     // whoever is caught has the move that did it still under way in the app's books, and the map then writes the small name of a move, or none.
     // And while a roll's result stands it writes none at all (`endZoom`), for the app's own words lie there; in a story they are away
     // (`showCenter`), and the name of where the roll ended is what its words speak of.
-    this.over("draw", (was) => (...x) => { const p = a.pulse, at = this.caught && p?.done, end = a.endZoom; if (at) a.pulse = null; a.endZoom = false; const r = was.apply(a, x); if (at) a.pulse = p; a.endZoom = end; return r; });
+    this.over("draw", (was) => (...x) => { const p = a.pulse, at = this.caught && p?.done, end = a.endZoom, glow = a.REST_GLOW; if (at) a.pulse = null; a.endZoom = false; if (this.asks) a.REST_GLOW = 0; const r = was.apply(a, x); if (at) a.pulse = p; a.endZoom = end; a.REST_GLOW = glow; return r; });
     // THE MARKS ALONG THE MAP'S EDGES REST (edge-line.src.js). Their file lays itself over the app as the story does, and comes after the first
     // hand, so in the middle of one: taken off in the wrong order, it would keep the dots it has on the edge there for good. With an `_edge` in
     // its place it stays away, and `stop` asks for it.
     this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });
     this.over("_fold", (was) => () => !!this.own && was.call(a));   // (a story is told on the page whose question stands under the moves: `_fold`)
+    this.over("_updateHover", () => () => { a._hover = null; });   // a mouse that rests on the map writes no name of its own there: on the lower dot that was BOTTOM, over "You start on top"
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
+    // the needle stands at twelve, its green arc drawn, until the words of it are over (a roll without one, `_studyRoll`, has nothing to hold)
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
     // size of the screen (the story's own, and the red veil over whoever is caught), or a part held back, would put out all of them. Both are
@@ -245,19 +263,22 @@ export class Intro {
     this.over("_nameBlocks", (was) => () => {
       const r = was.call(a), cv = a.canvas.getBoundingClientRect(), back = [...this.hid].map((k) => PARTS[k]).join(), all = r.blocks;
       r.blocks = all.filter((b) => b.el !== root && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height) && !(back && b.el.closest(back)));
-      for (const e of root.querySelectorAll("[data-words],.ngi-skip")) { const q = e.getBoundingClientRect(); if (q.width) r.blocks.push({ l: q.left - cv.left - 6, r: q.right - cv.left + 6, t: q.top - cv.top - 4, b: q.bottom - cv.top + 4, el: e, o: 1, cv, pick: false }); }
+      for (const e of root.querySelectorAll("[data-words],.ngi-skip,[data-marks] p")) { const q = e.getBoundingClientRect(); if (q.width) r.blocks.push({ l: q.left - cv.left - 6, r: q.right - cv.left + 6, t: q.top - cv.top - 4, b: q.bottom - cv.top + 4, el: e, o: 1, cv, pick: false }); }
       r.v = r.blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";"); return r;
     });
     // where the whole map is seen, the small names are only noise
-    this.over("_planNames", (was) => (pass, ctx, cands, claims, orbs, sig, ...more) => { const no = this.n < 2 || this.bare; return was.call(a, pass, ctx, no ? [] : cands, claims, orbs, sig + (no ? "|intro" : ""), ...more); });
+    this.over("_planNames", (was) => (pass, ctx, cands, claims, orbs, sig, ...more) => { const no = this.n < 2; return was.call(a, pass, ctx, no ? [] : cands, claims, orbs, sig + (no ? "|intro" : ""), ...more); });
     const listen = (type, fn) => { addEventListener(type, fn, { capture: true, passive: false }); this.undo.push(() => removeEventListener(type, fn, { capture: true })); };
     // ONLY WHAT THE STEP ASKS FOR TAKES A PRESS: a tap on the map in the middle would seat the player somewhere else. `free` names the
     // part whose turn it is; the browser's own scrolling is left alone.
     // A film opened from a card's button is the app's, over the story: its presses and its keys are its own, and Escape closes it first.
-    for (const type of ["pointerdown", "mousedown", "touchstart", "click", "dblclick", "wheel"]) listen(type, (e) => {
-      if (root.contains(e.target) || a._filmTheater || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-hand-close],[data-land-close]")) return;
+    // ...from its first touch to its last: the app took the END of a press for a hand on the map, and its camera then stood still for four
+    // seconds, while the light of the move ran out of the picture
+    const lift = () => a._cancelGraphInput?.(); lift(); this.undo.push(lift);   // (no finger that came before a story, or left within it, is still down for the app)
+    for (const type of ["pointerdown", "pointerup", "pointercancel", "mousedown", "touchstart", "click", "dblclick", "wheel"]) listen(type, (e) => {
+      if (root.contains(e.target) && e.target.closest("button") || a._filmTheater || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-land-close]")) return;
       e.stopImmediatePropagation(); if (type === "click" || type === "wheel" && this.free === "") e.preventDefault();
-      if (type === "click" && this.anywhere) this.go?.();
+      if (type === "click") this.go?.();
     });
     listen("keydown", (e) => {
       if (a._filmTheater) return;
@@ -302,24 +323,40 @@ export class Intro {
   }
   /** The place's two halves, the upper first. */
   halves() { const a = this.app, n = this.here(); return [n, a.nodes[n.pi]].sort((p, q) => p.y - q.y); }
-  /** STEP 3, THE SIDE: a press for each half, the buttons in the words `e` and what else of the teller's stands for them (`more`), in the same order;
-   *  `gone` takes the words away. THE CHOICE IS REAL: the other side is a roll of its own there, with that side's hand; who keeps theirs goes on. */
-  async pick(e, more, gone) {
-    const two = this.halves(), own = two.indexOf(this.here()), btns = e.querySelectorAll(".ngi-side"); this.touch || btns[own].focus({ preventScroll: true });
-    const i = await new Promise((ok) => { for (const l of [btns, more]) l.forEach((b, i) => { b.onclick = () => ok(i); }); });
-    for (const b of more) b.remove();
-    await Promise.all([gone(), i !== own && this.deal(two[i].role, () => this.home())]);
+  /** STEP 3, THE TWO DOTS OF THE PLACE, each under a light of the story's own, the upper first; with less motion the light is a ring. A light is wide
+   *  enough to lie over the other dot, unseen as well: it takes no press, or the upper dot would pick the lower side. Where the side
+   *  is to be picked they are presses, each as large as the two stand apart, and drawn alike: the map draws the one stood on larger, with a rim. */
+  dots() {
+    const a = this.app, at = this.halves().map((n) => this.xy(n)), w = at[1][1] - at[0][1], css = ({ r, g, b }, k = 0) => `rgb(${[r, g, b].map((c) => Math.round(c + (255 - c) * k))})`;
+    return this.pads = this.halves().map((n, i) => {
+      const [x, y, r] = at[i], e = el(this.asks ? "button" : "span", "ngi-dot", (this.asks ? "<b></b>" : "") + "<i></i>"), d = 2.56 * r, of = (q, d) => { q.style.width = q.style.height = d + "px"; };
+      e.style.cssText = `left:${x - w / 2}px;top:${y - w / 2}px;width:${w}px;height:${w}px`; e.setAttribute("aria-hidden", "true"); of(e.lastChild, d * (this.calm ? 1.5 : 1.8));
+      if (this.asks) { e.type = "button"; e.tabIndex = -1; of(e.firstChild, d + 4); e.firstChild.style.cssText += `;background:${css(a._mapColor(n))};border:2px solid ${css(a._mapColor(n), 0.55)}`; }
+      this.root.append(e); return e;
+    });
+  }
+  lit(...on) { this.pads?.forEach((e, i) => e.classList.toggle("ngi-lit", on.includes(i))); }
+  /** The dots go: no light of theirs is left on the picture. */
+  async undot() { const two = this.pads || []; this.pads = null; for (const e of two) e.classList.add("ngi-gone"); if (two.length) await this.nap(240); for (const e of two) e.remove(); }
+  /** `watch`: the upper dot blinks with the first half of the line, the lower with the second, and then the upper, theirs, stays lit. */
+  async blink() {
+    this.dots(); await this.nap(600, true);
+    for (const i of [0, 1]) if (this.calm) { this.lit(i); await this.nap(1500, true); } else for (let k = 0; k < 2; k++) { this.lit(i); await this.nap(480, true); this.lit(); await this.nap(270, true); }
+    this.lit(0); await this.nap(2450, true);
+  }
+  /** `pick`: both dots blink, in turn, until one of them or its button (in the words `e`) is pressed. NOTHING LOOKS CHOSEN BEFOREHAND: the keys are on the
+   *  words, from where Tab reaches the upper button first. THE CHOICE IS REAL: the other side is a roll of its own there, with that side's hand; who
+   *  takes the side they stand on goes on. AFTER THE PRESS NOTHING COMES TWICE: the other hand is dealt behind a still picture, without the flash and the lights of an arrival. */
+  async pick(e, gone) {
+    const a = this.app, two = this.halves(), own = two.indexOf(this.here()), btns = e.querySelectorAll(".ngi-side"); e.tabIndex = -1; e.focus({ preventScroll: true });
+    const all = this.dots(); let i = -1; const pressed = new Promise((ok) => { for (const l of [btns, all]) l.forEach((b, k) => { b.onclick = () => ok(k); }); }).then((k) => { i = k; });
+    (async () => { await this.nap(600, true); if (this.calm) this.lit(0, 1); else for (let k = 0; i < 0; k++) { this.lit(k % 2); await this.nap(520, true); if (i < 0) this.lit(); await this.nap(230, true); } })();
+    await pressed; this.lit(); const { cx, cy, vw } = a.cam; this.quiet = true;
+    await Promise.all([gone(), i !== own && this.deal(two[i].role, () => { this.asks = false; this.fly({ cx, cy, vw }); })]);
+    this.asks = this.quiet = false; a._settleT = null; await this.undot();
   }
   /** The buttons for it, in the app's own words for the two sides. */
-  sides() { return this.row(this.halves().map((n) => this.app.playedRole(n)), "ngi-side"); }
-  row(names, cls = "") { return `<div class="ngi-in ngi-in3">${names.map((n) => `<button type="button" class="${cls}">${n}</button>`).join("")}</div>`; }
-  /** The two orbs as presses, each as large as they stand apart. (What is read out is the buttons.) */
-  orbs(cls) {
-    const at = this.halves().map((n) => this.xy(n)), w = at[1][1] - at[0][1];
-    return at.map(([x, y]) => { const b = this.pad(cls, "", x - w / 2, y - w / 2, w, w); b.tabIndex = -1; b.setAttribute("aria-hidden", "true"); return b; });
-  }
-  /** A press of the story's own over something of the app's, `name` what it does. */
-  pad(cls, name, x, y, w, h) { const b = el("button", cls, "<i></i>"); b.type = "button"; b.setAttribute("aria-label", name); b.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px`; this.root.append(b); return b; }
+  sides() { return `<div class="ngi-in ngi-in3">${this.halves().map((n) => `<button type="button" class="ngi-side">${this.app.playedRole(n)}</button>`).join("")}</div>`; }
   leave(why) { if (!this.on) return; this.dev.leave(why); this.stop(); }
   /** The end, whoever calls it: everything as it was, at the place the player stands in now. */
   stop() {
@@ -332,16 +369,14 @@ export class Intro {
     if (this.first && a.currentPos == null) a.introDone = false;   // broken before its place landed: the page has the app's own opening after all
     if (!a._edge && a._beltArtLoad) import(a._appAsset("edge-line.js")).then((m) => m.installEdgeLine(a), () => {});
     if (this.url != null) a._syncUrl(this.url, this.first);   // the first landing takes the front page's own entry; one from an article is a step of its own
-    if (this.opened && a.deckShown) a.toggleExplorer();
     a.releaseCamera(); a.setPaused(false); a.requestFrame("intro"); a._reader?.layoutNow();   // (laid out before it is seen: the hand stood 71 to 212 px too high for a frame, `_fold`)
+    if (this.caught && a._dangerSet) a.frameNodes([...a._dangerSet]);   // the app's own picture of a catch, which the story's hold took from it: followed as an ordinary place, its dot went under the line that says who is locked in
     // A ROLL THAT IS WON HAS ITS NEXT ONE AT ONCE (v1.435.9): the app waits seven seconds under its own word for the win, which a story has said
     // already; without it that was a bare map with no card
     if (a.endZoom) { a.endZoom = false; a.startRoll(); }
   }
   style(css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); return s; }
   el(tag, cls, html) { return el(tag, cls, html); }
-  /** "Create account" at the end: the story is over first (`go`, its last button, is pressed), then the app's own form comes. */
-  join(go) { this.then = () => this.app.openAuth("create"); go.click(); }
   /** Lay `make(the app's own)` over one of its methods for as long as the story stands. */
   over(name, make) {
     const a = this.app, own = Object.hasOwn(a, name), was = a[name]; a[name] = make(was);
@@ -358,14 +393,8 @@ export class Intro {
     const w = this.want, i = w ? this.queue.findIndex((q) => w.names.includes(q.beat)) : -1; if (i < 0) return;
     this.want = null; w.ok(this.queue.splice(0, i + 1)[i]);
   }
-  /** Going on: a press on `on` (nothing: anywhere), Enter or Space, or by itself once `soon` is over. */
-  press(on, soon) {
-    return new Promise((ok) => {
-      const go = this.go = () => { if (this.go === go) { this.go = null; this.anywhere = false; ok(); } };
-      if (on) on.addEventListener("click", () => go()); else this.anywhere = true;
-      soon?.then(go);
-    });
-  }
+  /** Going on: by itself once `soon` is over, or sooner by a press anywhere, Enter or Space. */
+  press(soon) { return new Promise((ok) => { const go = this.go = () => { if (this.go === go) { this.go = null; ok(); } }; soon.then(go); }); }
 
   // ───── what is shown ─────
   /** The number a move's own card prints, "" while it is worked out. */
@@ -377,6 +406,8 @@ export class Intro {
     this.paint();
   }
   paint() { this.hides.textContent = this.hid.size ? [...this.hid].map((k) => PARTS[k]).join() + "{clip-path:inset(0 0 100% 0)!important}" : ""; this.app.requestFrame("intro"); }
+  /** Whether the cards take a press now, and the app's keys for them (the two listeners of `mount`). */
+  ask(now) { this.free = now ? PARTS.hand : ""; }
   /** The roll and its clocks stand still while words do. */
   stand(still) { this.app.setPaused(still); }
   /** The app's lights rest 45 s after the last touch: not while the words speak of them. */
@@ -393,25 +424,23 @@ export class Intro {
   }
 
   // ───── the words ─────
-  /** `[title, line, press line]` as said: places read from the app, "Tap" for a finger and "Click" for a mouse, and announced. */
-  line([t, b = "", go = ""] = SIDES) {
-    const say = (s) => { s = s.replace("{now}", this.end); return this.touch ? s : s.replace(/\bTap\b/g, "Click").replace(/\btap\b/g, "click"); };
+  /** `[title, line]` as said: places read from the app, "Tap" for a finger and "Click" for a mouse. */
+  line([t, b]) {
     if (this.n === 2 && this.calm) b = CALM2;
     if (this.dumb) b = "";   // the app has given its numbers up (a slow device): nothing is said of a number that is not there
-    // two short sentences break between them, never inside the second
-    return { t: say(t), b: say(b).replace(/\. (\S.*\.)$/, (m, q) => ". " + q.replace(/ /g, "\u00a0")), go: say(go) };
+    return { t, b: (this.touch ? b : b.replace("Tap", "Click")).replace("{now}", this.end) };
   }
   /** WHAT THE MOVE DOES, WHILE IT DOES IT: one short line where the words stand, from the pressed card to where it led, until the next words come.
    *  The app's own line of it is at the top, where the film's bar cuts it, the dark swallows it, and the name of the place lies under it. */
   now(s) {
-    if (!this.run || !s || s === this.said?.textContent) return; this.unsay();
+    if (!this.run || this.mute || !s || s === this.said?.textContent) return; this.unsay();
     const e = this.said = el("p", "ngi-now ngi-ground", `<span class="ngi-in">${this.app.escHTML(s)}</span>`); e.setAttribute("data-words", ""); e.style.top = this.low + "px"; this.root.append(e); this.live.textContent = s;
   }
   unsay() { this.said?.remove(); this.said = null; }
-  get low() { return this.teller.low || innerHeight * 0.76; }
-  tellAloud(w) { this.unsay(); this.live.textContent = [w.t, w.b, w.go].filter(Boolean).join(". ").replace(/\.\./g, "."); }
-  /** The first move of the hand, by its card's own name. */
-  firstMove() { const a = this.app, o = (a._optList || []).find((q) => !q.threat); return o ? a.choiceLabel(o) : "a card"; }
+  get low() { return this.teller.low; }
+  tellAloud(w) { this.unsay(); this.live.textContent = [w.t, w.b].filter(Boolean).join(". "); }
+  /** The first move of the hand. */
+  firstCard() { return (this.app._optList || []).find((o) => !o.threat); }
 
   // ───── the camera, by the app's own means ─────
   fly(c) {
@@ -426,19 +455,16 @@ export class Intro {
   /** Both halves of the place round the point `x`, `y`, one 52 or 64 px over the other: near enough to press either. (6.8 of the map's units, wherever it draws two.) */
   both(x, y) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / (this.phone ? 52 : 64); this.fly({ cx: m.x - (x - a.W / 2) * z, cy: m.y - (y - a.H / 2) * z, vw: a.W * z }); }
   into() { const s = this.teller.spot?.(); if (s) this.onto(this.here(), s.at, s.vw); else this.home(); }
-  /** The page's own layout again, still unseen, and the framing that goes with it: nothing moves once it is given back.
-   *  Framed as for the running game: one that is paused is shown from further off (`rollCamTarget`), and at 1440 the map came 34 px nearer afterwards. */
-  back() { this.own = true; const a = this.app, was = a.paused; a._reader?.layoutNow(); a.paused = false; this.home(); a.paused = was; }
+  /** The page's own layout again, still unseen, and the framing that goes with it, for who is caught the app's picture of a catch: nothing moves once it is given back. */
+  back() { this.own = true; const a = this.app; a._reader?.layoutNow(); const c = this.caught && a._dangerSet && a._fitView([...a._dangerSet]); if (c) this.fly(c); else this.home(); }
   /** The app's own framing of the place. */
   home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
   here() { return this.app.nodes[this.app.currentPos]; }
-  /** The whole map in the teller's frame, its few outliers left out. */
+  /** The whole map in the teller's frame, its few outliers left out. The place it begins at lies in it by itself, on every screen from 320 x 568 to 2560 x 1080. */
   wide() {
     const a = this.app, k = this.teller.frame, of = (d) => { const q = a.nodes.map((n) => n[d]).sort((x, y) => x - y); return [q[q.length * 0.01 | 0], q[q.length * 0.99 | 0]]; }, [x0, x1] = of("x"), [y0, y1] = of("y");
     const vw = Math.max((x1 - x0) * a.W / (k.r - k.l), (y1 - y0) * a.H / (k.b - k.t) * a.W / a.H) * 1.1 * (this.phone ? 0.58 : 0.8), z = vw / a.W;
-    // ...moved only as far as the place stood on needs to be seen, its name beside it
-    const n = this.here(), keep = (c, at, lo, hi, mid) => { const s = (at - c) / z + mid; return c + (s - Math.min(hi, Math.max(lo, s))) * z; };
-    this.fly({ cx: keep((x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, n.x, k.l + 30, k.r - Math.min(a.W * 0.6, a._labelWidthPx(n) + 40), a.W / 2), cy: keep((y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, a._LY ? a._LY(n) : n.y, k.t + 70, k.b - 50, a.H / 2), vw });
+    this.fly({ cx: (x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, cy: (y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, vw });
   }
   /** Words that point at something wait until the camera is at rest. */
   async rest() {
@@ -447,10 +473,4 @@ export class Intro {
   }
   /** Where a node stands on the screen: [x, y, its radius, px per unit of the map]. */
   xy(n) { const a = this.app, s = a.W / a.cam.vw, o = a.canvas.getBoundingClientRect(), y = a._LY ? a._LY(n) : n.y; return [(n.x - a.cam.cx) * s + a.W / 2 + o.left, (y - a.cam.cy) * s + a.H / 2 + o.top, n.r * (a._nodeK || 1) * s, s]; }
-  /** Where the name the map writes at the player's place ends on the screen; 0 where it writes none. */
-  nameEnd() {
-    const a = this.app, l = a._lastPairLabel?.focused ? a._lastPairLabel : a._lastRichLabel?.big ? a._lastRichLabel : null; if (!l) return 0;
-    const g = document.createElement("canvas").getContext("2d"); g.font = `700 ${l.namePx}px ${a._displayFam || "'Space Grotesk'"}, sans-serif`;
-    return a.canvas.getBoundingClientRect().left + l.ox + g.measureText(l.main || l.name).width;
-  }
 }

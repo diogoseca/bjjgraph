@@ -1451,7 +1451,7 @@ export const controls = [
     [['&&!i._defensePressure&&!i._studyRoll&&!document', '&&!i._studyRoll&&!document']], 'a live catch has no line', null, 'reader.js'],
   ['first-line-in-a-study', 'first-line.spec.ts', 'not in a study',
     [['&&!i._studyRoll&&!document', '&&!document']], 'a study has no line', null, 'reader.js'],
-  ['first-line-in-a-story', 'first-line.spec.ts', 'not in a story: light',
+  ['first-line-in-a-story', 'first-line.spec.ts', 'not in a story: watch',
     [['&&!document.getElementById("ng-intro")', '']], 'neither the line nor its badge', null, 'reader.js'],
   ['first-line-old-badge', 'first-line.spec.ts', '1440x900 a new device reads one line',
     [['this._startHere?"Start here":"Suggested"', '"Suggested"']], 'one badge, its new word'],

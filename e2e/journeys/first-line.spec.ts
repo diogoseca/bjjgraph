@@ -130,7 +130,7 @@ test.describe("who does not get it", () => {
     expect((await look(page)).line, "a study has no line").toBeNull()
   })
 
-  for (const group of ["light", "film", "map"]) test(`not in a story: ${group}`, async ({ page }) => {
+  for (const group of ["watch", "pick"]) test(`not in a story: ${group}`, async ({ page }) => {
     await open(page, { path: `${PLACE}?onboarding=${group}`, ready: false }); await page.evaluate(() => { setInterval(() => { const a = (window as W).__neural; if (a?.nodes?.length && !a.__ngDestroyed) a.advance(50) }, 50) })
     const offer = page.locator("[data-intro-offer] button"); await expect(offer, "premise: the story is offered").toBeVisible({ timeout: 30_000 }); await expect(page.locator(LINE), "the page itself has the line").toHaveCount(1); await offer.click()
     await expect(page.locator("#ng-intro")).toBeVisible({ timeout: 30_000 })

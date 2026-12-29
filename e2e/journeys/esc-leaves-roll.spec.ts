@@ -313,7 +313,7 @@ const ROLL: Moment[] = [
   } },
   { name: "between turns (your move travelling)", files: "Last rolls", go: async (page, j) => {
     await myMove(page, j); await j.advance(250)
-    expect(await page.evaluate(() => { const a = (window as W).__neural; return a.activeMove?.verb === "Attacking" && !!a.pulse && !a.pulse.done }), "premise: your move in flight").toBe(true)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return /^Att(ack|empt)ing$/.test(a.activeMove?.verb) && !!a.pulse && !a.pulse.done }), "premise: your move in flight").toBe(true)
   } },
   { name: "his turn", files: "Last rolls", go: async (page, j) => {
     await myMove(page, j)
