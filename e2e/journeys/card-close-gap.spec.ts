@@ -35,6 +35,11 @@ import { journey } from "../dsl"
  * (and after a reload, and on the next landing) the film takes the place, one step under Moves: never a film's height. The same holds
  * for Moves' message and the video's (which stands in the film's place). The mutant above is now a row of
  * tests/artifacts/article_sections_mutants.mjs (cardgap-film-first-line).
+ *
+ * v1.435.0: THE FILM COMES RIGHT AFTER MOVES, the question after the film. The closed question's place is therefore under the FILM: its message
+ * stands there one step under the film and one step over the article, and once it has gone the article takes the place. The film itself never
+ * moves for it: it stays one step under Moves. A film's height of bare map is the same fault wherever it would open, so the claim keeps its words
+ * and its limits; only "what is above it" is the film now. The ✕ lies below the first screen: it is scrolled to by wheel or finger.
  */
 
 const CLIPS = [{ id: "ddddddddddd", title: "Authored clip one", duration: 600 }, { id: "eeeeeeeeeee", title: "Authored clip two", duration: 20 }]
@@ -67,7 +72,8 @@ const stack = (page: Page) => page.evaluate(() => {
   return {
     hand: box(a.optionsRef.current, "hand"), moves: box(document.getElementById("reader-hand"), "moves label"),
     label: box(document.getElementById("reader-card"), "questions label"), film: box(r.mediaHome, "film"), painted,
-    message: !!document.querySelector('[data-hidesec-notice="card"]'), columns: r.game.dataset.mediaLayout === "side-by-side",
+    article: tiles.map((e) => box(e, "article")).filter(Boolean).sort((p, q) => p!.top - q!.top)[0] || null,
+    message: !!document.querySelector('[data-hidesec-notice="card"]'),
     card: !!a._landEl, landCard: a.get("landCard", true), indexed: r.root.hasAttribute("data-indexed"),
   }
 })
@@ -77,22 +83,20 @@ const stack = (page: Page) => page.evaluate(() => {
 const expectNoGap = async (page: Page, when: string, { film = true }: { film?: boolean } = {}) => {
   const s = await stack(page)
   expect(s.card, when + ": the card is closed").toBe(false)
-  const above = s.hand || s.moves
-  expect(above, when + ": Moves, or its closed place, is painted").not.toBeNull()
+  const moves = s.hand || s.moves, above = s.film || moves
+  expect(moves, when + ": Moves, or its closed place, is painted").not.toBeNull()
+  if (film) expect(Math.abs(s.film!.top - moves!.bottom - 12), `${when}: the film stays under Moves, no further than a step (${(s.film!.top - moves!.bottom).toFixed(1)})`).toBeLessThanOrEqual(8)
   if (film) expect(s.film?.height ?? 0, when + ": the film is painted (the gap the claim is about is its height)").toBeGreaterThan(100)
-  // U131 b2: while the question's message stands, its place is the closed card's slot; once it has gone, the film's top is the place.
-  const place = s.message ? s.label : s.film
-  expect(place, when + (s.message ? ": the question's message stands in its place" : ": the film takes the question's place")).not.toBeNull()
-  // In columns (1440) the film is a cell under the message's row, flush, as it was under the label at 1,024 to 1,349px: the step below
-  // is the stacked stage's claim only.
-  const stacked = film && s.message && !s.columns
-  const gapAbove = place!.top - above!.bottom, gapBelow = stacked ? s.film!.top - s.label!.bottom : NaN
-  if (stacked) expect(Math.abs(gapAbove - gapBelow), `${when}: the message sits one step under Moves (above ${gapAbove.toFixed(1)}, under it ${gapBelow.toFixed(1)})`).toBeLessThan(1)
-  expect(gapAbove, when + ": it never overlaps Moves").toBeGreaterThanOrEqual(-0.5)
-  expect(gapAbove, when + ": it is one step under Moves, never a film's height").toBeLessThan(20)
+  // U131 b2: while the question's message stands, its place is the closed card's slot; once it has gone, the article's first part takes it.
+  const place = s.message ? s.label : s.article
+  expect(place, when + (s.message ? ": the question's message stands in its place" : ": the article takes the question's place")).not.toBeNull()
+  const gapAbove = place!.top - above!.bottom, gapBelow = s.message && s.article ? s.article.top - s.label!.bottom : NaN
+  if (s.message && s.article) expect(gapBelow, `${when}: and the article is one step under the message (above ${gapAbove.toFixed(1)}, under it ${gapBelow.toFixed(1)})`).toBeLessThan(20)
+  expect(gapAbove, when + ": it never overlaps what is above it").toBeGreaterThanOrEqual(-0.5)
+  expect(gapAbove, when + ": it is one step under it, never a film's height").toBeLessThan(20)
   const between = s.painted.filter(b => b.name !== above!.name && b.name !== "game:reader-card" && b.name !== "game:reader-hand" && b.bottom > above!.bottom + 0.5 && b.top < place!.top - 0.5)
-  expect(between.map(b => b.name), when + ": nothing painted lies between Moves and it").toEqual([])
-  return { gap: gapAbove, step: stacked ? gapBelow : null }
+  expect(between.map(b => b.name), when + ": nothing painted lies between").toEqual([])
+  return { gap: gapAbove, step: gapBelow }
 }
 /** The question's message has gone (a mouse is moved off first: a mouse over a message holds it). */
 const messageGone = async (page: Page, j: ReturnType<typeof journey>, key = "card") => {
@@ -144,19 +148,21 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 390, height: 631 }
       const open = await stack(page)
       expect(open.card, "the landing shows its question card").toBe(true)
       expect(open.film?.height ?? 0, "the authored film is painted with the card open").toBeGreaterThan(100)
+      await j.scrollTo("[data-land-close]", { touch: input === "touch", what: "the card's ✕" })
       if (input === "touch") await tapByTouch(page, "[data-land-close]", "the card's ✕")
       else await j.clickByMouse("[data-land-close]", "the card's ✕")
       await j.readerLayoutSettled()
       const first = await expectNoGap(page, "after the ✕ (its message)")
       await messageGone(page, j)
       const gone = await expectNoGap(page, "once its message has gone (the film)")
-      expect(gone.gap, "the film takes the place at the same step").toBeCloseTo(first.gap, 0)
+      expect(first.gap, "its message at the parts' step under the film").toBeCloseTo(16, 0)
+      expect(gone.gap, "then the article at its own sections' 6px step").toBeCloseTo(6, 0)
       await j.advance(1200) // > the 400ms save debounce: the ✕ is a setting
       expect((await stack(page)).landCard, "the ✕ is saved").toBe(false)
 
       await arrive(page, j, true)
       const reloaded = await expectNoGap(page, "after a reload")
-      expect(reloaded.gap, "the same step after a reload").toBeCloseTo(first.gap, 0)
+      expect(reloaded.gap, "the same step after a reload").toBeCloseTo(gone.gap, 0)
 
       await hop(page, j)
       // HIDESEC2: the next landing's hand can still be inside D-351's hold (published pending, hidden) when the layout settles; measured
@@ -164,7 +170,7 @@ for (const viewport of [{ width: 390, height: 844 }, { width: 390, height: 631 }
       await expect.poll(() => page.evaluate(() => { const r = (window as any).__neural.optionsRef.current; return !!r && !r.hasAttribute("data-reader-pending") }), { message: "the next hand is published" }).toBe(true)
       await j.readerLayoutSettled()
       const next = await expectNoGap(page, "after the next landing")
-      expect(next.gap, "the same step after the next landing").toBeCloseTo(first.gap, 0)
+      expect(next.gap, "the same step after the next landing").toBeCloseTo(gone.gap, 0)
     })
   })
 }
@@ -174,14 +180,15 @@ test.describe("390x844, Moves closed and reopened, a resize, then the film close
   test("CARDGAP1 the Questions label keeps one step under Moves with Moves or the film closed, and across a resize", async ({ page }) => {
     const j = journey(page)
     await arrive(page, j)
-    await j.clickByMouse("[data-land-close]", "the card's ✕")
+    await j.scrollTo("[data-land-close]"); await j.clickByMouse("[data-land-close]", "the card's ✕")
     await j.readerLayoutSettled()
     const { gap } = await expectNoGap(page, "after the ✕")
+    await page.mouse.move(195, 300); await page.mouse.wheel(0, -2000); await j.readerLayoutSettled()   // back up to Moves, as a player scrolls
 
     await j.clickByMouse("[data-hand-close]", "Moves' ✕")
     await j.readerLayoutSettled()
     expect((await stack(page)).hand, "Moves closed").toBeNull()
-    expect((await expectNoGap(page, "Moves closed")).gap, "what stands in the question's place is one step under Moves' message").toBeCloseTo(gap, 0)
+    expect((await expectNoGap(page, "Moves closed")).gap, "what stands in the question's place is one step under the film").toBeCloseTo(gap, 0)
     // WAS: reopened from Moves' label. NOW (U131 b2): from its message's Undo.
     await j.clickByMouse('[data-hidesec-notice="hand"] [data-hidesec-undo]', "reopen Moves from its message's Undo")
     await j.readerLayoutSettled()
@@ -195,7 +202,7 @@ test.describe("390x844, Moves closed and reopened, a resize, then the film close
     // Last: the film's ✕. WAS: the Questions label kept its step with the film closed. NOW (U131 b2): the video's message stands in the
     // film's place, and whatever stands in the question's place is still one step under Moves.
     await messageGone(page, j)
-    await page.locator("[data-film-close]").scrollIntoViewIfNeeded(); await j.readerLayoutSettled()
+    await j.scrollTo("[data-film-close]")
     await j.clickByMouse("[data-film-close]", "the film's ✕")
     await j.readerLayoutSettled()
     await page.locator('[data-reader-ready="true"]').evaluate(e => { e.scrollTop = 0 }); await j.readerLayoutSettled()
@@ -213,7 +220,7 @@ test.describe("1440x900 control", () => {
   test("CARDGAP1 control: at 1440 the index carries the closed card and the film follows Moves at one step", async ({ page }) => {
     const j = journey(page)
     await arrive(page, j)
-    await j.clickByMouse("[data-land-close]", "the card's ✕")
+    await j.scrollTo("[data-land-close]"); await j.clickByMouse("[data-land-close]", "the card's ✕")
     await j.readerLayoutSettled()
     // U131 b2: the question's message stands in its place for five seconds; the control is read once it has gone.
     await messageGone(page, j)
@@ -244,7 +251,7 @@ test.describe("1440x900 pinned", () => {
     await expect(page.locator('[data-reader-ready="true"]')).toBeVisible()
     await j.readerLayoutSettled()
     await expect.poll(() => page.evaluate(() => !!(window as any).__neural._readerPin), { message: "premise: the landing published pinned" }).toBe(true)
-    await j.clickByMouse("[data-land-close]", "the card's ✕")
+    await j.scrollTo("[data-land-close]"); await j.clickByMouse("[data-land-close]", "the card's ✕")
     await j.readerLayoutSettled()
     expect(await page.evaluate(() => !!(window as any).__neural._readerPin), "the card's ✕ settles the pin").toBe(false)
     await expectNoGap(page, "after the ✕ (its message)")

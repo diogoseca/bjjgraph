@@ -117,6 +117,8 @@ async function answer(page: Page, which: "wrong" | "trap" | "correct") {
   // A real mouse at the measured centre (D-338): with the deck now low in the article view,
   // locator.click()'s own scroll-into-view retry moved the reader 672px and took the hand (the
   // cause's anchor) off screen, which no visitor's click does. Reachability is asserted instead.
+  // (v1.435.0: the question is under the video, and a new landing's is scrolled to as a player does)
+  await journey(page).scrollTo(`[data-land-q] [data-land-mc-opt="${pick}"]`, { what: "the answer" });
   const b = page.locator("[data-land-q] [data-land-mc-opt]").nth(pick), r = (await b.boundingBox())!;
   const at = { x: r.x + r.width / 2, y: r.y + r.height / 2 };
   expect(await b.evaluate((el, p) => el.contains(document.elementFromPoint(p.x, p.y)), at), "the answer is reachable by mouse where it sits").toBe(true);

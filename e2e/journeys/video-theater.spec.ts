@@ -63,9 +63,8 @@ async function boot(page: Page, vertical = false, enforceCsp = false, opts: { ke
 
 const layout = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural, ask = document.querySelector("[data-land-ask-text]")!, film = a._landFilmEl
-  const cards = [...a.optionsRef.current.querySelectorAll("[data-tech]")].map((c: Element) => c.getBoundingClientRect())
   const text = ask.getBoundingClientRect(), media = film.getBoundingClientRect()
-  return { gap: text.top - Math.max(...cards.map((r: DOMRect) => r.bottom)), film: media.toJSON(), askBottom: text.bottom,
+  return { rowBottom: a.optionsRef.current.getBoundingClientRect().bottom, film: media.toJSON(), askTop: text.top,
     padding: getComputedStyle(a._landEl).padding, free: a._paneLayout().width, layout: a._reader.game.dataset.mediaLayout, cardWidth: a._landEl.getBoundingClientRect().width, gridWidth: (document.querySelector("[data-reader-body]") as HTMLElement).getBoundingClientRect().width,
     nested: !!film.closest(".ng-landcard,[data-land-q]"), token: parseFloat(getComputedStyle(ask).getPropertyValue("--section-gap")),
     row: (() => { const r = a.optionsRef.current as HTMLElement, b = r.getBoundingClientRect(), s = getComputedStyle(r); return { l: b.left + parseFloat(s.paddingLeft), r: b.right - parseFloat(s.paddingRight) } })() }
@@ -75,29 +74,16 @@ for (const [width, height] of [[390, 631], [390, 844], [768, 1024], [1024, 768],
   test(`VIDEO1 gap and card width ${width}x${height}`, async ({ page }) => {
     await page.setViewportSize({ width, height }); await boot(page)
     const g = await layout(page)
-    // U104 and U110 a (owner, 2026-11-09): under 1,024px free everything stacks in one box of at most 496px; from 1,024px the
-    // question and the film are the article grid's two columns (replacing VIDEO1's 680px column and the 400px desktop film).
-    if (width < 1024) {
-      expect(g.gap, "VIDEO1 ask gap is 5–6px below the visible Moves cards").toBeGreaterThanOrEqual(5)
-      expect(g.gap, "VIDEO1 ask gap is 5–6px below the visible Moves cards").toBeLessThanOrEqual(6.1)
-      expect(g.gap, "VIDEO1 gap uses the existing section spacing token").toBeCloseTo(g.token, 1)
-      if (g.free < 600) {
-        // The owner's U154 e (13 Nov 2026): on a phone (under 600px free) the film takes the Moves row's own box, as the question card
-        // and the article's sections do: at 390 the row's content box, 12..378, so 366px. WAS (U110 a, to v1.264.5): min(496, free - 32),
-        // 358px at 390, 4px inside the row on each side. Controls: width5-theater-film-lost-631 and -844 (article_sections_mutants.mjs), killed here.
-        expect([g.film.left - g.row.l, g.film.right - g.row.r].map(Math.round), `on a phone the film shares the Moves row's two edges (${g.film.left}..${g.film.right} / ${g.row.l}..${g.row.r})`).toEqual([0, 0])
-      } else {
-        // From 600px free, unchanged (U110 a): the film fills the stacked column, min(496, free - 32).
-        expect(g.film.width, "VIDEO1 mobile/tablet film fills the column").toBeCloseTo(Math.min(496, g.free - 32), 1)
-      }
-      expect(g.film.top, "VIDEO1 own film follows the ask").toBeGreaterThan(g.askBottom)
-      expect(g.layout).toBe("stacked")
-    } else {
-      expect(g.layout, "U104: from 1,024px the film is the right column").toBe("side-by-side")
-      // v1.253.0 (owner, 2026-11-09): the asking question spans the choices row (the grid); the film is one of its two columns.
-      expect(g.film.width, "U104: a column wide").toBeCloseTo((g.gridWidth - 24) / 2, 0)
-      expect(g.cardWidth, "v1.253.0: the asking question as wide as the choices row").toBeCloseTo(g.gridWidth, 0)
-    }
+    // v1.435.0: THE FILM STANDS RIGHT UNDER THE MOVES, AND THE QUESTION AFTER IT, at every width; it is as wide as the moves' own box (the page's grid from
+    // 600px free, the row's content box on a phone, U154 e). Until then the question's line stood 6px under the cards and the film under it, or,
+    // from 1,024px (U104, v1.253.0), in the second of two columns: the film was at most 496px wide stacked, and half the grid in columns.
+    expect(g.film.top - g.rowBottom, "VIDEO1 own film follows the Moves row at the parts' step").toBeCloseTo(16, 0)
+    expect(g.askTop - g.film.bottom, "VIDEO1 the ask follows the film: the parts' step, or the 6px token over it").toBeGreaterThanOrEqual(15)
+    expect(g.askTop - g.film.bottom, "VIDEO1 the ask follows the film: the parts' step, or the 6px token over it").toBeLessThanOrEqual(16 + g.token + 1)
+    expect(g.layout, "the question and the film are stacked at every width").toBe("stacked")
+    if (g.free < 600) expect([g.film.left - g.row.l, g.film.right - g.row.r].map(Math.round), `on a phone the film shares the Moves row's two edges (${g.film.left}..${g.film.right} / ${g.row.l}..${g.row.r})`).toEqual([0, 0])
+    else expect(g.film.width, "the film spans the page's grid, as the moves do").toBeCloseTo(g.gridWidth, 0)
+    expect(g.cardWidth, "v1.253.0: the asking question as wide as the page's grid").toBeCloseTo(g.free < 600 ? g.gridWidth - 8 : g.gridWidth, 0)
     expect(g.padding).toBe("0px 0px 0px 3px")
     expect(g.nested, "VIDEO1 own film never enters a question card").toBe(false)
     await expect(page.locator(FILM)).toHaveCount(1)
@@ -108,7 +94,7 @@ for (const [width, height] of [[390, 631], [390, 844], [768, 1024], [1024, 768],
 for (const [width, height, vertical] of [[390, 631, false], [390, 844, false], [768, 1024, false], [1440, 900, false], [1440, 900, true]] as const) {
   test(`VIDEO1 width-first 95% fit and rectangle zoom ${width}x${height}${vertical ? " portrait" : ""}`, async ({ page }) => {
     await page.setViewportSize({ width, height }); const j = await boot(page, vertical)
-    await page.locator(PLAY).first().scrollIntoViewIfNeeded(); await j.readerLayoutSettled()
+    await j.scrollTo(FILM + " .ng-clip")
     const before = await page.locator(FILM + " .ng-clip").first().boundingBox()
     const card = await page.locator(FILM).boundingBox()
     // Capture in the same task as creation so a slow CI frame cannot miss the zoom.
@@ -136,7 +122,9 @@ for (const [width, height, vertical] of [[390, 631, false], [390, 844, false], [
     expect(frames[0].y).toBeCloseTo(before!.y, 0)
     expect(frames[0].width).toBeCloseTo(before!.width, 0)
     expect(frames[0].height).toBeCloseTo(before!.height, 0)
-    expect(frames[1].width).toBeGreaterThan(before!.width)
+    // it grows on its way: a tall video in height alone (v1.435.0: on a computer its picture lies in a frame as wide as the page, 966px, and opened
+    // it is as high as the window lets it, 481 by 855; before, the frame was half as wide and both sides grew)
+    expect(vertical ? frames[1].height > before!.height : frames[1].width > before!.width, `VIDEO1 the video grows as it opens (${JSON.stringify([before, frames[1]])})`).toBe(true)
     const ratio = vertical ? 9 / 16 : 16 / 9, w = Math.min(.95 * width, .95 * height * ratio), h = w / ratio
     expect(frames[2].width, "VIDEO1 95% fit uses width first and caps height").toBeCloseTo(w, 0)
     expect(frames[2].height, "VIDEO1 95% fit preserves the video ratio").toBeCloseTo(h, 0)
@@ -152,7 +140,7 @@ for (const [width, height, vertical] of [[390, 631, false], [390, 844, false], [
 test("VIDEO1 click loads autoplay and dims everything by 60 percent", async ({ page }) => {
   const j = await boot(page, false, true)
   expect(await page.locator('#yt-iframe-api').count(), "VIDEO1 API does not load before Play").toBe(0)
-  await j.clickByMouse(PLAY)
+  await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
   await expect(page.locator('#yt-iframe-api')).toHaveCount(1)
   await expect.poll(() => page.evaluate(() => (window as any).__players?.[0]?.play)).toBe(1)
   expect(await page.evaluate(() => (window as any).__players[0].vars), "VIDEO1 user click requests autoplay").toMatchObject({ autoplay: 1, controls: 1, playsinline: 1 })
@@ -169,7 +157,7 @@ test("VIDEO1 click loads autoplay and dims everything by 60 percent", async ({ p
 
 for (const exit of ["Escape", "dim", "close"] as const) {
   test(`VIDEO1 ${exit} exits and restores play focus`, async ({ page }) => {
-    const j = await boot(page); await j.clickByMouse(PLAY)
+    const j = await boot(page); await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
     const close = page.locator(THEATER + " .ngClipX")
     await expect(close, "VIDEO1 focus enters the theater").toBeFocused()
     await expect(page.locator(THEATER + " iframe")).toBeVisible()
@@ -189,7 +177,7 @@ for (const exit of ["Escape", "dim", "close"] as const) {
 }
 
 test("VIDEO1 map gets no pointer wheel or keyboard input during playback", async ({ page }) => {
-  const j = await boot(page); await j.clickByMouse(PLAY)
+  const j = await boot(page); await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
   await expect(page.locator(THEATER + " iframe")).toBeVisible()
   const state = () => page.evaluate(() => {
     const a = (window as any).__neural
@@ -229,7 +217,7 @@ test("VIDEO1 a reward waits for the theater to close", async ({ page }) => {
   expect(await heldReward(page), "premise: and it will not leave by itself").not.toBeNull()
   const minted = await page.evaluate(() => (window as any).__neural._challengeRewardActive)
   expect(minted, "premise: the notice is a real queued reward").toMatchObject({ kind: "coin" })
-  await j.clickByMouse(PLAY)
+  await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
   await expect(page.locator(THEATER + " iframe")).toBeVisible()
   // Read once, never polled: the notice times itself out at 4.8s, so a 5s retry passes without the hold.
   expect(await reward.count(), "VIDEO1 an open theater holds the notice already showing").toBe(0)
@@ -237,7 +225,7 @@ test("VIDEO1 a reward waits for the theater to close", async ({ page }) => {
   await expect(reward, "VIDEO1 a held notice shows once the theater closes").toBeVisible()
   expect(await j.dismissReward("dismiss the released notice"), "premise: it is dismissed by its ✕").toBe(true)
   await expect(reward).toHaveCount(0)
-  await j.clickByMouse(PLAY)
+  await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
   await expect(page.locator(THEATER + " iframe")).toBeVisible()
   await page.evaluate(r => { (window as any).__neural.queueChallengeReward(r.kind, r.id) }, minted)
   await page.waitForTimeout(150)
@@ -254,7 +242,7 @@ test("VIDEO1 a reward waits for the theater to close", async ({ page }) => {
 test("VIDEO1 a blocked provider says so, and a later Play retries it", async ({ page }) => {
   let blocked = true
   const j = await boot(page, false, false, { blockApi: () => blocked })
-  await j.clickByMouse(PLAY)
+  await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
   const link = page.locator(THEATER + " .ngPlayerHost a")
   await expect(link, "VIDEO1 a blocked provider offers the video on YouTube").toBeVisible()
   await expect(link).toHaveAttribute("href", /youtube\.com\/watch\?v=/)
@@ -262,7 +250,7 @@ test("VIDEO1 a blocked provider says so, and a later Play retries it", async ({ 
   await page.keyboard.press("Escape")
   await expect(page.locator(THEATER)).toHaveCount(0)
   blocked = false
-  await j.clickByMouse(PLAY)
+  await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
   await expect(page.locator(THEATER + " iframe"), "VIDEO1 a later Play retries the provider").toBeVisible()
   await expect.poll(() => page.evaluate(() => (window as any).__players?.[0]?.play), { message: "VIDEO1 the retried player plays" }).toBe(1)
 })
@@ -278,7 +266,7 @@ test("VIDEO1 reduced motion opens instantly without a zoom", async ({ page }) =>
       return animate.apply(this, args)
     }
   })
-  await j.clickByMouse(PLAY)
+  await j.scrollTo(PLAY); await j.clickByMouse(PLAY)
   expect(await page.evaluate(() => (window as any).__theaterAnimations), "VIDEO1 reduced motion creates no zoom animation").toBe(0)
   const r = await page.locator(THEATER).boundingBox()
   expect(r!.width).toBeCloseTo(1368, 1); expect(r!.height).toBeCloseTo(769.5, 1)

@@ -138,7 +138,7 @@ test.describe("a page on arrival, 1440 by mouse", () => {
     await frame(j)
     const first = await legend(page)
     expect(first.now, "premise: inside the legend's 3 s").toBeLessThan(2.5)
-    expect(first.article, "premise: the article is on screen").toBe(true)
+    expect([first.film, first.roam], "premise: a page is up, its videos' edge on the screen (its article too until v1.435.0)").toEqual([true, false])
     await expect(page.locator(".ng-legendkey"), "a node revealed: the key is away").toBeHidden()
     const toc = await page.evaluate(() => { const t = (window as W).__neural._readerTocEl, r = t && !t.hidden ? t.getBoundingClientRect() : null, b = document.querySelector(".ng-legend")!.getBoundingClientRect(); return r && { meets: b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top } })
     expect(toc, "the legend never meets the index").toEqual({ meets: false })

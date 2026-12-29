@@ -66,6 +66,8 @@ test("submission win at ×2: victory spine clean of combo_break, next auto-roll 
     })
     if (!mc) return false // a landing that asks nothing carries the streak
     await journey(page).openQuestion() // U47 d: the question asks first; Answer for Points shows its answers
+    // v1.435.0: once one was taken up a landing's card comes open, under the video and off the screen, where no key answers it: scrolled to first
+    await journey(page).scrollTo("[data-landcard]"); await journey(page).advance(50)
     await page.keyboard.press("abcd"[mc.correct])
     const pending = await page.evaluate(() => !!(window as any).__neural._landPending)
     expect(pending, "answer registered — nothing left for the next commit to ignore").toBe(false)

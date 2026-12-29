@@ -55,6 +55,10 @@ const box = (page: Page, sel: string) => page.evaluate(s => {
 }, sel)
 /** A player's press at a control's measured centre: the point must resolve to the control, then a tap (390) or a mouse click (1440). */
 async function press(page: Page, j: any, sel: string, touch: boolean, what: string) {
+  // v1.435.0: the parts are not all on one screen: scrolled to by a finger or the wheel, only where the target is off it
+  if (await page.evaluate(s => { const e = document.querySelector(s), r = e?.getBoundingClientRect(); return !!r && r.height > 0 && !!(window as any).__neural._reader.root.contains(e) && (r.top < 90 || r.bottom > innerHeight - 8) }, sel)) {
+    await j.scrollTo(sel, { touch, what }); await j.advance(40)
+  }
   if (!touch) return j.clickByMouse(sel, what)
   const b = await box(page, sel)
   expect(b, `${what}: on screen`).not.toBeNull()
@@ -362,8 +366,9 @@ test.describe("1440 review", () => {
   // leaving for good (invisible, taking presses). Control: hidesec2-d1-stuck-leaving.
   test("D1: a message that went quiet first still closes when the one it waited for is undone (1440, by mouse)", async ({ page }) => {
     const j = await boot(page)
-    await j.clickByMouse("[data-land-close]", "Questions' close")
-    await page.mouse.move(1432, 8); await page.waitForTimeout(1500)
+    await press(page, j, "[data-land-close]", false, "Questions' close")
+    await page.mouse.wheel(0, -1000); await page.waitForTimeout(200); await j.advance(40)   // back up to the moves (v1.435.0: one screen does not hold both)
+    await page.mouse.move(1432, 8); await page.waitForTimeout(1300)
     await j.clickByMouse("[data-hand-close]", "Moves' close")   // the mouse now rests on Moves' message: it holds
     await page.waitForFunction(() => (document.querySelector('[data-hidesec-notice="card"]') as HTMLElement)?.dataset.phase === "leaving", null, { timeout: 10000 })
     await page.waitForTimeout(1200)   // past its fade and quiet: it asked to close, and Moves (held) said no

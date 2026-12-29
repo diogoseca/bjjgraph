@@ -81,7 +81,7 @@ import { journey } from '../dsl'
 // u55-width-unused retired with U55 b's run to the right edge; width-right-edge in article-order.spec.ts replaced it.
 //   u59-phone-pairs        the phone keeps its stacked flow (the desktop's half width applied at 390px)
 // DASH-R4 (the independent review of R3, scratch/review-323): each control below breaks one claim added for it.
-//   u59r4-anchor-arrival   the stage holds still when Explore opens or the window turns at the arrival (no gate)
+//   u59r4-anchor-resize, -rotation   the reader stays at its top when the page grows at the arrival (no gate); -arrival RETIRED in v1.435.0
 //   u59r4-reopen-ungated   RETIRED in v1.253.0 with its journey, putting the article away and back (U114 a)
 //   u59r4-table-measured   a wide table shows every column at 1920 (its article kept the 46ch column)
 //   u59r4-table-margin     a tablet table fits inside the padded tile (the static table margin restored)
@@ -332,17 +332,17 @@ const stage = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural
   return { scrollTop: Math.round(a._reader.root.scrollTop), moves: Math.round(a.optionsRef.current.getBoundingClientRect().top), question: Math.round(a._landEl.getBoundingClientRect().top) }
 })
+// v1.435.0: the video stands between the choices and the question, at every width, so the gap this keeps is the parts' step on both sides of the video.
+// WAS (VIDEO1): the question 6px under the choices' cards, by the section token.
 async function expectAskGap(page: Page) {
   const g = await page.evaluate(() => {
-    const a = (window as any).__neural, ask = a._landEl.querySelector('[data-land-ask-text]')
-    const cards = [...a.optionsRef.current.querySelectorAll('[data-tech]')].map((c: Element) => c.getBoundingClientRect()).filter((b: DOMRect) => b.width && b.height)
-    if (!cards.length) throw Error('No painted Moves cards')
-    const css = getComputedStyle(a._landEl)
-    return { gap: ask.getBoundingClientRect().top - Math.max(...cards.map((b: DOMRect) => b.bottom)), token: parseFloat(css.getPropertyValue('--section-gap')), padding: css.padding }
+    const a = (window as any).__neural, box = (e: Element) => e.getBoundingClientRect()
+    if (![...a.optionsRef.current.querySelectorAll('[data-tech]')].some((c: Element) => box(c).height)) throw Error('No painted Moves cards')
+    const film = box(a._landFilmEl)
+    return { over: film.top - box(a.optionsRef.current).bottom, under: box(a._landEl).top - film.bottom, padding: getComputedStyle(a._landEl).padding }
   })
-  expect(g.gap, 'VIDEO1 painted ask gap follows the section token').toBeCloseTo(g.token, 1)
-  expect(g.gap).toBeGreaterThanOrEqual(5)
-  expect(g.gap).toBeLessThanOrEqual(6.1)
+  expect(g.over, 'the video follows the choices at the parts\' step').toBeCloseTo(16, 0)
+  expect(g.under, 'and the question the video, at the same').toBeCloseTo(16, 0)
   expect(g.padding).toBe('0px 0px 0px 3px')
 }
 
@@ -391,8 +391,9 @@ for (const [width, height] of [[1440, 900], [1152, 900]] as const) for (const de
 // passing without the moment it exists for.
 // v1.252.0: which page flips moves with every content and spacing edit (the reader tables' top padding stopped Mount Bottom's flip),
 // so the journey takes the first of a few real pages where a tile does change column, and still fails loudly if none does.
-// A sweep of 80 position seats at v1.252.0 found 15 that flip; these are five of them, after Mount Bottom.
-const SLIDE_PAGES = ['/Positions/Mount/Bottom', '/Positions/Clinch/Bottom', '/Positions/Crab-Ride/Top', '/Positions/Darce-Control/Top', '/Positions/Demi-Guard/Bottom', '/Positions/K-Guard/Top']
+// v1.435.0: none of the six before flips any more (the asking question spans both columns, so they start level). A sweep of 90 position seats
+// found 12 that flip as the pane opens or closes; these are six of them.
+const SLIDE_PAGES = ['/Positions/Open-Guard/Top', '/Positions/Kneebar-Control/Top', '/Positions/Matrix/Bottom', '/Positions/Overhook-Guard/Bottom', '/Positions/Piranha-Guard/Bottom', '/Positions/Front-Headlock/Bottom']
 for (const depth of [0.3, 0.6]) {
   test(`at 1440x900 the line holds on every step of a pane slide that moves a tile to the other column (${depth * 100}% down)`, async ({ page }) => {
     const slide = async (path: string) => {
@@ -476,8 +477,8 @@ for (const [width, label, offset] of [[720, 'just under', 2], [720, 'clipped by'
 
 // DASH-R4 (review finding 1): at the arrival the stage (node band, Moves, the question) owns the reader's top. Opening
 // Explore at 1152 flips the film from beside the question to above it and shortens the stage; on R3 the place anchor
-// then scrolled the reader 53px and pulled the Moves row over the current node. VIDEO1 intentionally moves the
-// question to a 6px painted gap as the free pane narrows; the reader and Moves must still hold their place.
+// then scrolled the reader 53px and pulled the Moves row over the current node. Since v1.435.0
+// the film is over the question at every width, one step from both; the reader and Moves must still hold their place.
 // responsive-ask-gap-doubled kills the replacement gap assertions here and in article-sections.spec.ts.
 test('U59 c: at 1152x900 opening Explore at the arrival keeps the reader and Moves anchored', async ({ page }) => {
   const j = await boot(page, 1152, 900)
@@ -501,6 +502,19 @@ test('U59 c: a desktop window narrowed at the arrival (1440 to 900) leaves the r
   const after = await stage(page)
   expect({ scrollTop: after.scrollTop, moves: after.moves }, 'the reader stays at its top and Moves stays in place').toEqual({ scrollTop: before.scrollTop, moves: before.moves })
   await expectAskGap(page)
+})
+
+// v1.435.0: since the first screen is the map and the moves, a page only gets shorter in the test above, the one before it and the one after it,
+// and a page at its top cannot be scrolled up: the hold's gate shows where it grows, by a taller video, over an article nobody has begun
+for (const [from, to] of [[[900, 900], [1440, 900]], [[844, 390], [390, 844]]]) test(`U59 c: a page that grows at the arrival (${from.join('x')} to ${to.join('x')}) leaves the reader at its top`, async ({ page }) => {
+  const j = await boot(page, from[0], from[1]), line = () => page.evaluate(() => { const r = (window as any).__neural._reader; return Math.round(r.articleEl.getBoundingClientRect().top + r.root.scrollTop) })
+  const before = await line()
+  expect((await stage(page)).scrollTop, 'premise: the reader is at its top').toBe(0)
+  await page.setViewportSize({ width: to[0], height: to[1] })
+  for (let i = 0; i < 6; i++) await j.advance(100)
+  await j.readerLayoutSettled()
+  expect(await line(), 'premise: the article stands further down the page').toBeGreaterThan(before + 40)
+  expect((await stage(page)).scrollTop, 'the reader stays at its top').toBe(0)
 })
 
 test('U59 c: a phone turned to landscape and back (390x844, 844x390, 390x844) leaves the reader at its top', async ({ page }) => {
@@ -596,9 +610,12 @@ test('closing a tile moves nothing before it, reflows what follows, and reopenin
 // change, the page did: over 32 sampled technique pages the columns end closer than on dev (median gap 177 -> 121px, mean 250 -> 192;
 // 8 pages better by over 200px, 4 worse). Toreando Pass keeps the claim's shape (six phases in both columns, 9px apart), and both of
 // this journey's mutants, columns-end-apart and training-one-tile-columns, were re-run red on it.
-const KNEE = '/Transitions/Knee-Slice-Pass/Attacker', TOREANDO = '/Transitions/Toreando-Pass/Attacker'
+// NOW (v1.435.0): Inside Ashi Entry, six phases in both columns again, 68px apart. The question asks across both columns, so they start level, and which
+// page packs well is another matter of chance: Toreando Pass ends 269px apart. NAMED COST: over 36 sampled technique pages at 1440 the columns end
+// further apart than before (median 119 -> 217px, mean 155 -> 266), all of it at the page's very foot.
+const KNEE = '/Transitions/Knee-Slice-Pass/Attacker', TOREANDO = '/Transitions/Toreando-Pass/Attacker', ASHI = '/Transitions/Inside-Ashi-Entry/Attacker'
 test('U100 a at 1440x900 the phases fill both columns and the columns end together', async ({ page }) => {
-  await boot(page, 1440, 900, TOREANDO)
+  await boot(page, 1440, 900, ASHI)
   const d = await dashboard(page), left = (t: Dash['tiles'][number]) => Math.round(t.box.left)
   columns(d)
   const lanes = [...new Set(d.tiles.map(left))]
@@ -937,6 +954,7 @@ for (const [width, height] of [[768, 1024], [844, 390]] as const) {
 // arrives under a held press keeps two lanes, unsorted, until release. Its width is CSS, so no script stands behind it.
 test('at 1920x1080 an article that arrives under a held press still shows two lanes', async ({ page }) => {
   const j = await boot(page, 1920, 1080)
+  await j.scrollTo('[data-landcard]')   // v1.435.0: the question lies under the first screen
   const at = await page.evaluate(() => { const q = (window as any).__neural._landEl.getBoundingClientRect(); return { x: q.left + 30, y: q.top + q.height / 2 } })
   await page.mouse.move(at.x, at.y); await page.mouse.down()
   expect(await page.evaluate(() => !!(window as any).__neural._readerPress), 'premise: the press is held').toBe(true)

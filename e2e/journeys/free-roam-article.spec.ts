@@ -176,7 +176,7 @@ for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440
         await press(page, j, touch, "[data-reward-close]", "the reward notice's close"); await j.advance(600); await settle(j)
       }
       // The reading place, deep in the article, and a mark on the rendered article: a second render would not carry it.
-      await page.evaluate(() => { const r = (window as W).__neural._reader; r.root.scrollTop = 600; document.querySelector("[data-reader-body]")!.setAttribute("data-free-roam-mark", "") })
+      await page.evaluate(() => { const r = (window as W).__neural._reader; r.root.scrollTop += r.articleEl.getBoundingClientRect().top - innerHeight / 4; document.querySelector("[data-reader-body]")!.setAttribute("data-free-roam-mark", "") })
       await settle(j)
       const landed = await screenOf(page)
       expect(landed.articleVisibility === "visible" && !!landed.article && landed.marked, `premise: the node's article is on screen ${JSON.stringify(landed)}`).toBe(true)
@@ -203,8 +203,10 @@ for (const [width, height, touch] of [[390, 844, false], [390, 844, true], [1440
       // the card scrolled out of view, and a player scrolls up to reach its ✕ (state, not the claim).
       await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 0 })
       await settle(j)
+      await j.scrollTo("[data-land-close]", { touch, what: "the card's ✕" })
       await press(page, j, touch, "[data-land-close]", "the card's ✕")
       await settle(j)
+      await j.toArticle({ touch }); await settle(j)   // v1.435.0: the article begins under the first screen; its last box is what is asked for
       const closed = await screenOf(page)
       expect({ roam: closed.roam, article: closed.articleVisibility }, "premise: the ✕ closes the card, and the article stays").toEqual({ roam: false, article: "visible" })
       at = await bareMap(page); expect(at, "premise: bare map with the card closed").not.toBeNull()

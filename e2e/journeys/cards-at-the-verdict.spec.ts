@@ -180,19 +180,21 @@ const real = (page: Page) => async () => { await page.route("**/static/neural/co
 const clock = (page: Page) => page.evaluate(() => { const a = (window as any).__neural, d = a._decision; return { left: d?.remaining ?? null, whole: d?.total ?? null, top: a._landEl.getBoundingClientRect().top } })
 
 test("a question that comes with the cards: its clock starts as it stands there, at the verdict, with its whole time", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 631 })
+  // a low window (`_fold`): there the question still stands right under the moves, on the first screen. WAS 390x631, where it stood so until v1.435.0;
+  // the page with its question under the video is the next test's
+  await page.setViewportSize({ width: 1152, height: 500 })
   const j = await seat(page, "Closed Guard", "bottom", { beforeNavigate: real(page) }); await j.pick(MOVE)
   const { verdict, s } = await landed(j, page); let q = s, c = await clock(page)
-  expect(c.top, "premise: the question stands on the first screen").toBeLessThan(560)
+  expect(c.top, "premise: the question stands on the first screen").toBeLessThan(470)
   while (c.left == null && q.now - verdict < 5) { q = await step(j, page, 40); c = await clock(page) }
   expect(q.now - verdict, "s from the verdict to the question's running clock").toBeLessThan(0.25)
   expect(c.whole! - c.left!, "ms of its time gone by then").toBeLessThan(100)
   expect(q.still, "premise: the light is still on its way").toBe(true)
 })
 
-test("the page with its question under the video (`moves`): what stands at the verdict stands still, and the clock waits until the question is scrolled to", async ({ page }) => {
+test("the page with its question under the video: what stands at the verdict stands still, and the clock waits until the question is scrolled to", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 631 })
-  const j = await seat(page, "Closed Guard", "bottom", { path: "/?fold=moves", beforeNavigate: real(page) }); await j.pick(MOVE)
+  const j = await seat(page, "Closed Guard", "bottom", { beforeNavigate: real(page) }); await j.pick(MOVE)
   const { verdict, s } = await landed(j, page)
   expect(s.now - verdict, "s from the verdict to a card that takes a press").toBeLessThan(0.2)
   expect((await clock(page)).top, "premise: the question lies under the window's edge").toBeGreaterThan(631)
