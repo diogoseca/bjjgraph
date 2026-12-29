@@ -297,6 +297,12 @@ async function endsInGame(page: Page, { press: away = true, won = false, study =
   if (!won) {
     expect(await page.evaluate(() => (window as W).__neural.currentPos), "the player stands where the roll has brought them").toBe(last.at); await still(page)
     expect(await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], t = a.rollCamTarget(n, false, n.idx), was = (window as W).__watch.aim, y = (c: any) => ((a._LY(n) - c.cy) * a.W) / c.vw; return { place: was.at === a.currentPos, off: Math.abs(y(t) - y(was)) > 4 ? Math.round(y(t) - y(was)) : 0, nearer: Math.abs(t.vw / was.vw - 1) > 0.03 ? t.vw / was.vw : 1 } }), "the film's last flight goes to where the app itself frames the place").toEqual({ place: true, off: 0, nearer: 1 })
+    // WHO IS CAUGHT SEES THE CATCH AS IN ANY ROLL: the place, once the picture stands still, is not under the line that says what holds them
+    if (caught && !out) {
+      const at = () => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], c = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, r = document.querySelector(".ng-evtoast")!, q = r.getBoundingClientRect(), x = Math.round((n.x - a.cam.cx) * s + a.W / 2 + c.left), y = Math.round((a._LY(n) - a.cam.cy) * s + a.H / 2 + c.top); return { x, y, said: / locked in$/.test(r.textContent!.trim()), under: x > q.left - 12 && x < q.right + 12 && y > q.top - 12 && y < q.bottom + 12 } })
+      await page.waitForTimeout(1000); let was = await at(); for (let i = 0; i < 20; i++) { await page.waitForTimeout(250); const now = await at(), rest = now.x === was.x && now.y === was.y; was = now; if (rest) break }
+      expect({ said: was.said, under: was.under }, `the place one is caught in lies clear of the line that says so (${was.x}, ${was.y})`).toEqual({ said: true, under: false })
+    }
   }
   // (a study's finish is no win: the app keeps its page there, and one press for a new roll in the hand's place)
   if (study) return expect(page.locator("[data-study-new-roll]")).toBeVisible()

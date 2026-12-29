@@ -366,6 +366,7 @@ export class Intro {
     if (!a._edge && a._beltArtLoad) import(a._appAsset("edge-line.js")).then((m) => m.installEdgeLine(a), () => {});
     if (this.url != null) a._syncUrl(this.url, this.first);   // the first landing takes the front page's own entry; one from an article is a step of its own
     a.releaseCamera(); a.setPaused(false); a.requestFrame("intro"); a._reader?.layoutNow();   // (laid out before it is seen: the hand stood 71 to 212 px too high for a frame, `_fold`)
+    if (this.caught && a._dangerSet) a.frameNodes([...a._dangerSet]);   // the app's own picture of a catch, which the story's hold took from it: followed as an ordinary place, its dot went under the line that says who is locked in
     // A ROLL THAT IS WON HAS ITS NEXT ONE AT ONCE (v1.435.9): the app waits seven seconds under its own word for the win, which a story has said
     // already; without it that was a bare map with no card
     if (a.endZoom) { a.endZoom = false; a.startRoll(); }

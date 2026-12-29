@@ -27,7 +27,7 @@ const KEYS = "the keyboard alone", CALM = "with less motion the story", SET = "S
 const M = [
   // what the move does is told, and the picture goes with it
   ["clock", "intro", SIDE, "keeps all its time", 'this.over("_tickDecision", () => () => {});', ""],
-  ["news", "intro", WATCH, "the app's own line of it is away", "this.run = true; this.now(this.last);", 'this.run = true; this.now(this.last); this.show("news");'],
+  ["news", "intro", WATCH, "the app's own line of it is away", "this.mute = false; this.now(this.last);", 'this.mute = false; this.now(this.last); this.show("news");'],
   ["told", "intro", WATCH, "premise: the map wrote names while a line", "this.root.append(e); this.live", "this.live"],
   ["works", "intro", WATCH, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
   ["works-overwritten", "intro", PLACE, "what the move does is told", "if (this.hit) await this.nap(1500, true);", ""],   // (the place comes with the verdict, v1.433.0)
@@ -90,6 +90,7 @@ const M = [
   ["flash", "intro", TWO, "no flash over the dot one has picked", "this.quiet = true;", ""],
   ["twoflights", "intro", TWO, "the camera goes one way from the side to the move", "this.fly({ cx, cy, vw }); })", "this.wide(); })"],
   ["handsoon", "intro", TWO, "come at most once", "await this.rest(); await t.hand(", 'this.show("hand"); await this.nap(300, true); this.hush("hand"); await this.rest(); await t.hand('],
+  ["catchframe", "intro", CAUGHT, "the place one is caught in lies clear of the line that says so", "if (this.caught && a._dangerSet) a.frameNodes([...a._dangerSet]);", ""],
   ["twowords", "intro", WATCH, "the old words are gone before the new ones begin", "await t.picked(); this.mute = false;", "t.picked(); this.mute = false;"],
   ["twocaptions", "intro-film", ONE, "the old words are gone before the new ones begin", "{ await clear(); return put(", "{ clear(); return put("],
   ["handearly", "intro-film", SIDE, "cards are shown while they are asked for", 'await ready(); T.show("hand");', 'T.show("hand"); await ready();'],
