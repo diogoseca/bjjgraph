@@ -352,7 +352,7 @@ export const controls = [
     [["_mcAnswer(e,t,s,i,n,r,o){", "_mcAnswer(e,t,s,i,n,r,o){if(this._reader?.root.scrollTop>0&&this._mc?.surface===\"panic\")return;"]], 'the scrolled escape answer receives its real mouse click'],
   ['u16-band-restoration-lost', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
     // (v1.435.0: the page's usual band is `_fold`'s, so that is what must end with the catch; the 186 px are a story's alone)
-    [['this._caughtQ=!!this._defensePressure&&(this._caughtQ||', 'this._caughtQ=this._caughtQ||!!this._defensePressure&&(']], 'the result transition restores the usual band'],
+    [['return this.H>500&&!this._caught()}', 'return this.H>500&&!(this._c0||=this._caught())}']], 'the result transition restores the usual band'],
   ['u16-band-ends-at-pick', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
     [['_phoneCatch(){return this.isMobile()&&this._caught()}', '_phoneCatch(){return this.isMobile()&&this._landMode==="defense"&&this._caught()}']],
     'at the pick the small band holds'],
@@ -1238,11 +1238,11 @@ export const controls = [
     [['return this.H>500&&!this._caught()}', 'return this.H>500}']], 'the catch\'s own page is the one it always had'],
   // THE CATCH'S PAGE IS ITS OWN TO ITS END: its question put away, on a computer and on a phone; and no exception where nothing was asked
   ['fold-catch-ends-with-its-question', 'fold.spec.ts', 'a question put away in a live catch.*1440x900',
-    [['(this._caughtQ||this._layerOn("card"))', 'this._layerOn("card")']], 'the escapes, the map.s share and the page stand as they did'],
+    [['(this._caughtQ||this._layerOn("card"))', 'this._layerOn("card")']], "the escapes, the map's share and the page stand as they did"],
   ['fold-catch-ends-with-its-question-phone', 'fold.spec.ts', 'a question put away in a live catch.*390x844',
-    [['(this._caughtQ||this._layerOn("card"))', 'this._layerOn("card")']], 'the escapes, the map.s share and the page stand as they did'],
+    [['(this._caughtQ||this._layerOn("card"))', 'this._layerOn("card")']], "the escapes, the map's share and the page stand as they did"],
   ['fold-escapes-take-the-questions-room', 'fold.spec.ts', 'a question put away in a live catch.*390x631',
-    [['h._layerOn("card")||(k=H+(this.caughtY??k-H))', '0']], 'the escapes, the map.s share and the page stand as they did', null, 'reader.js'],
+    [['h._layerOn("card")||(k=H+(this.caughtY??k-H))', '0']], "the escapes, the map's share and the page stand as they did", null, 'reader.js'],
   ['fold-catch-without-a-question', 'fold.spec.ts', 'caught with the questions put away before it',
     [['(this._caughtQ||this._layerOn("card"))', '!0']], "the map's share"],
   // THE FOCUS STAYS IN THE QUESTION AS THE ORDER CHANGES: moved without moveBefore; not given back where there is none; the pane left where Chrome's took it
