@@ -1,26 +1,15 @@
 {
  "_meta": {
-  "app_provenance": {
-   "command": "npm run regenerate:neural",
-   "esbuild": "0.27.0",
-   "git_head": "6479e74bdcd755361cb0c8761414c3dd2e108006",
-   "inputs": {
-    "tree": "bf26b0f6aec3ca84fb1390a3e40816bdeb7d5ca5"
-   },
-   "package_version": "1.436.0",
-   "rows_from": "neural/dist",
-   "schema": "app-assets-rebuild-v2"
-  },
-  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-back2-4ba76af0a/pr-back2-4ba76af0a",
+  "capture_tree": "/home/user/bjj-orchestrator/golden/pr-sides2-ab7183674/pr-sides2-ab7183674",
   "content_provenance": {
-   "capture_git_head": "4ba76af0a36fe4e2440a0c63ba49432c24a4f8fa",
-   "capture_id": "a90bb7d5b06c4c61a95e30ed92450844",
+   "capture_git_head": "ab71836745836ad253e6f690eb4f973a0f256161",
+   "capture_id": "e3fd572d29f64ba28ea1df3cda31cbd5",
    "content_clean_at_end": true,
    "content_clean_at_start": true,
    "content_files": 6321,
    "content_md": 4539,
    "content_scope": "content-excluding-obsidian-v1",
-   "content_tree": "6af898749f3ce3c939c7f1777309d98c7bb8ae90",
+   "content_tree": "0ee5f2aa34d95b686ff1a4500405712f2b56f2bb",
    "dirty_paths_end": [],
    "dirty_paths_start": [],
    "environment_assertions": {
@@ -44,19 +33,19 @@
     }
    },
    "output_identity": {
-    "files": 16350,
-    "sha256": "f185908ab7356dfe3a7b4555fb1c6a313bd24dd406e96651b51b4d9c3f387879"
+    "files": 16351,
+    "sha256": "d98758e0f4d073be51a74630463c3d4c8f8d941e4fc0d119bd2ea09fd278d75a"
    },
    "output_roots": [
-    "/home/user/bjj-orchestrator/qz/cap-back2/source/public",
-    "/home/user/bjj-orchestrator/golden/pr-back2-4ba76af0a/pr-back2-4ba76af0a"
+    "/home/user/bjj-orchestrator/qz/cap-sides2/source/public",
+    "/home/user/bjj-orchestrator/golden/pr-sides2-ab7183674/pr-sides2-ab7183674"
    ],
    "schema": "quartz-content-provenance-v1",
    "state": "complete"
   },
   "format": 5,
   "outside_app": {
-   "by_class.binary": 18,
+   "by_class.binary": 19,
    "by_class.css": 2,
    "by_class.gzip": 1,
    "by_class.html": 6121,
@@ -66,9 +55,9 @@
    "by_class.text_opaque": 4604,
    "by_class.text_semantic": 7,
    "by_class.xml": 13,
-   "by_dir.static": 5075,
-   "census.files": 15765,
-   "census.static_files": 5075
+   "by_dir.static": 5076,
+   "census.files": 15766,
+   "census.static_files": 5076
   }
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved (its rows, and the counts a file moves by being there: _meta.outside_app plus the rows), and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
@@ -177,12 +166,12 @@
    "version_token": "normalised"
   },
   "prescript.js": {
-   "bytes": 3047,
-   "sha256": "b32f73a24e1580f185cc8616432ceb231bb929c79e12b0d79cf067cd2ab42f92"
+   "bytes": 3048,
+   "sha256": "21fe7157f97f92c79b1bbaa27cadca318f0919169d5092cf1d23de37af136b2f"
   }
  },
  "by_class": {
-  "binary": 18,
+  "binary": 19,
   "css": 5,
   "gzip": 1,
   "html": 6121,
@@ -203,13 +192,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5095,
+  "static": 5096,
   "tags": 73
  },
  "census": {
   "article_headings": 89823,
   "article_links": 198973,
-  "files": 15785,
+  "files": 15786,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
@@ -225,7 +214,7 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5095
+  "static_files": 5096
  },
  "distinct_values": {
   "name=description": 4542,
