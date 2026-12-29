@@ -1285,6 +1285,13 @@ export const controls = [
     [['(ht||at||S(e).top<', '(ht||S(e).top<']], 'card keeps its vertical dock', null, 'reader.js'],
   ['fold-late-video-over-an-open-question', 'coldstart-backfill.spec.ts', 'a late dossier preserves both the unanswered question',
     [['||at&&!this.Lt&&h._landFilmEl)', ')']], 'the question stands where it was', null, 'reader.js'],
+  // v1.435.1: only a question that has stood on this screen is held (the press that takes it up says so at once, before a frame has drawn it)
+  ['fold-new-page-goes-after-its-question', 'fold.spec.ts', 'after a question was taken up, a page not seen',
+    [['._landQ?.seen&&', '._landQ&&']], 'the page stands at its top', null, 'reader.js'],
+  ['fold-known-page-goes-after-its-question', 'fold.spec.ts', 'after a question was taken up, a page seen before',
+    [['._landQ?.seen&&', '._landQ&&']], 'the page stands at its top', null, 'reader.js'],
+  ['fold-taken-up-question-seen-a-frame-late', 'fold.spec.ts', 'stands still under a video that comes in the same moment',
+    [['._landAsk=!1,e.seen=!0,', '._landAsk=!1,']], 'the question stands where it was pressed', null],
   // a question taken up scrolls into view, and the article's text can then lie under a second click
   ['fold-article-link-under-a-double-click', 'card-faults-2.spec.ts', 'G2, 1440x900, mouse a double click with the article beside the card',
     [['t._landTapGuard("land")&&(i.preventDefault(),i.stopPropagation())', '0&&(i.preventDefault(),i.stopPropagation())']], 'the question is still open, the page and the address as they were', null, 'reader.js'],
@@ -1292,8 +1299,8 @@ export const controls = [
   ['fold-catch-scrolled-on-a-computer', 'covered-card.spec.ts', 'U35 D-433.*1440x900',
     [['if(n&&(!this._defensePressure||this.isMobile()&&innerHeight<844))', 'if(n)']], 'no automatic scroll writer through Answer for Points'],
   // the question's edge looks out at the foot until a landing's video is in: held there, the new place came scrolled down by the video's height
-  ['fold-edge-held-for-a-late-video', 'fold.spec.ts', 'a question below the window.*390x631',
-    [['<innerHeight-60', '<innerHeight']], 'premise: under the window', null, 'reader.js'],
+  ['fold-edge-held-for-a-late-video', 'fold.spec.ts', 'scrolled back from lets the video in',
+    [['<innerHeight-60', '<innerHeight']], 'the page stays at its top', null, 'reader.js'],
   // a page without a video shows 46px of its question's card at arrival, its text cut off: at 44 the clock ran for a question nobody could read
   ['fold-clock-at-the-46-px', 'fold.spec.ts', 'a question below the window.*1280x800',
     [['up:i.top<a-60', 'up:i.top<a-44']], 'nor do 50 px of it'],

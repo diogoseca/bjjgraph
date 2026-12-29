@@ -215,6 +215,62 @@ for (const size of SIZES) test(`a question below the window has no clock until i
   await j.advance(2000); expect(Math.round((s.left! - (await now()).left!) / 100), "...and runs").toBe(20); for (let i = 0; i < 6; i++) await j.advance(2000); expect((await now()).told, "...to its end, before a player who has seen it").toEqual(["expiry_warning", "expiry_warning", "expiry_warning", "land_q_expired", "combo_break"])
 })
 
+// A PAGE COMES AT ITS TOP, WHATEVER WAS PRESSED ON THE ONE BEFORE. Once a question was taken up in a tab, every later page puts its own up open. Its card is built at a
+// spot of its own, hidden, 188px down the pane, before it is laid out, and a page whose video was there by then took that spot for the place where the question was being
+// read and went after it: scrolled by 425 to 1,019px, the map gone. Found by pressing the preview. On the tests' clock the win chances are finished at once, and the
+// question was laid out before the video came: they take 0.9 s here, as they do for a player.
+const slow = (page: Page, ms = 900) => page.evaluate((ms) => { const a = (window as W).__neural, o = a._odds, { ready, finish } = o, wait = a._waitForOdds; o.ready = o.finish = () => false
+  a._waitForOdds = (...x: any[]) => { const r = wait.apply(a, x); if (r) setTimeout(() => { Object.assign(o, { ready, finish }); delete a._waitForOdds; a._oddsLanding?.() }, ms); return r } }, ms)
+/** a press on the article's link to `to`, one that stands on one line: the middle of its box is then on it */
+const link = async (page: Page, j: ReturnType<typeof journey>, to: string) => {
+  await page.evaluate((to) => { const all = [...document.querySelectorAll<HTMLAnchorElement>("[data-reader-body] a[href]")]; all.forEach((e) => e.removeAttribute("data-go")); const it = all.find((e) => new URL(e.href).pathname === to && e.getClientRects().length === 1); it?.setAttribute("data-go", ""); it?.scrollIntoView({ block: "center" }) }, to)
+  await j.readerLayoutSettled(); await slow(page); await j.clickByMouse("[data-go]", "a link to " + to); return to
+}
+const SIDE = "/Positions/Side-Control", KNEE = "/Positions/Knee-on-Belly"   // each has a link to the other
+const WAYS: Record<string, (page: Page, j: ReturnType<typeof journey>) => Promise<string>> = {
+  // (its question and its video come between two frames, as on a busy phone: laid out one after the other, the video is in its place before the question is)
+  "a page not seen, by a link,": async (page, j) => {
+    await page.evaluate(() => { const a = (window as W).__neural, r = a._reader, lay = r.layoutNow, q = a._landEl, film = a._landFilmEl, is = (now: unknown, was: unknown) => !!now && now !== was; r.layoutNow = function (...x: any[]) { const both = +is(a._landEl, q) + +is(a._landFilmEl, film); if (both === 1) return; if (both) r.layoutNow = lay; return lay.apply(r, x) } })
+    return link(page, j, KNEE)
+  },
+  "a page seen before, by a link,": async (page, j) => { await came(page, j, await link(page, j, KNEE)); return link(page, j, SIDE) },
+  "a page seen before, by the search,": async (page, j) => {
+    await came(page, j, await link(page, j, KNEE)); await slow(page); await j.clickByMouse(".ng-search", "the search icon"); await page.keyboard.type("Side Control", { delay: 20 })
+    await expect(page.locator("[data-search-row]").first()).toBeVisible(); await page.keyboard.press("Enter"); return SIDE
+  },
+  "a place seen before, by a move played,": async (page, j) => {
+    await came(page, j, await link(page, j, KNEE)); await came(page, j, await link(page, j, SIDE))
+    await page.evaluate(() => { const a = (window as W).__neural; a._reader.root.scrollTop = 0; a.rig("resolve", [0.001]); a.rig("outcome", [0.01]) }); await j.readerLayoutSettled(); await slow(page); await j.pick("Knee on Belly"); return KNEE
+  },
+}
+/** the page at `to` is there, its question and its video with it */
+async function came(page: Page, j: ReturnType<typeof journey>, to: string) {
+  const there = () => page.evaluate((to) => { const a = (window as W).__neural, r = a._reader; return r.root.dataset.readerReady === "true" && r.path.startsWith(to) && location.pathname.startsWith(to) && !!a._landEl && !a._landEl.hasAttribute("data-reader-pending") && !!document.querySelector("#reader-hand-body [data-tech]") && !!a._landFilmEl?.getClientRects().length }, to)
+  for (let i = 0; i < 400 && !await there(); i++) { await j.advance(40); await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r)))) }
+  expect(await there(), "premise: the page at " + to + " is there, with its question and its video").toBe(true); await j.readerLayoutSettled()
+}
+for (const size of [[390, 691], [1440, 900]] as const) for (const [way, go] of Object.entries(WAYS)) test(`after a question was taken up, ${way} comes at its top, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await article(page, size); await j.openQuestion(); await j.tapGuardSettled(); await came(page, j, await go(page, j))
+  const s = await look(page); expect(s.asking, "premise: its question lies open").toBe(false)
+  expect([s.scroll, Math.abs(s.film!.t - (size[1] - PEEK)) <= 1], "the page stands at its top, the moves at the bottom of the first screen").toEqual([0, true])
+})
+
+// What that hold is for stays, from the press on: no frame has drawn the open question yet, and the video comes in over it. Scrolled back up, where 46 px of the same
+// question look out at the foot of the first screen, nobody is reading it: held there, the page would go down by the video's height.
+for (const size of [[390, 691], [1440, 900]] as const) for (const back of [false, true]) test(`a question taken up ${back ? "and scrolled back from lets the video in under the moves" : "stands still under a video that comes in the same moment"}, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  await page.setViewportSize({ width: size[0], height: size[1] }); await page.emulateMedia({ reducedMotion: "reduce" }); const j = journey(page); await j.boot(PLACE); await j.readerLayoutSettled()
+  await page.route("**/static/neural/content/*.json", (r) => r.continue())   // (from here on: the harness's own answer to the page was that there are none)
+  const s = await page.evaluate(async (back) => {
+    const a = (window as W).__neural, r = a._reader, key = a.deckKeyFor(a.nodes[a._landIdx]).key, decks = await (await fetch(a._dataBase() + "content/" + a.qhash(key) + ".json")).json()
+    const top = () => Math.round(a._landEl.getBoundingClientRect().top), film = () => Math.round(a._landFilmEl?.getClientRects()[0]?.height || 0), was = { film: film(), ask: !!a._landAsk, seen: !!a._landQ.seen }
+    r.root.scrollTop += top() - Math.round(innerHeight * .4); r.layoutNow(); a._landEl.querySelector("[data-land-ask-text]").click(); r.layoutNow(); if (back) { r.root.scrollTop = 0; r.layoutNow() } const at = top()
+    window.NG_CONTENT = { decks } as W; a.onContentReady(); r.layoutNow(); return { was, open: !a._landAsk, at, film: film(), now: top(), scroll: r.root.scrollTop }
+  }, back)
+  expect(s.was, "premise: a page without its video, the question not taken up").toEqual({ film: 0, ask: true, seen: false }); expect([s.open, s.film > 200], "premise: taken up, and the video is there").toEqual([true, true])
+  if (back) { expect(size[1] - s.at, "premise: its edge looks out").toBe(PEEK); expect([s.scroll, s.now > size[1]], "the page stays at its top, the question goes under the window").toEqual([0, true]); return }
+  expect(s.at > 100 && s.at < size[1] - 100, "premise: on the screen").toBe(true); expect(Math.abs(s.now - s.at), "the question stands where it was pressed").toBeLessThanOrEqual(1)
+})
+
 // A LETTER ANSWERS WHAT STANDS OR HAS STOOD ON THE SCREEN. The same place as above: a letter pressed there answered a question nobody had seen, and wrote it.
 for (const size of SIZES) test(`a letter answers no question that has not stood on the screen, at ${size[0]}x${size[1]}`, async ({ page }) => {
   const press = async (right: boolean) => { const [c, n] = await page.evaluate(() => { const m = (window as W).__neural._mc; return [m.correct, m.n] }); await page.keyboard.press("abc"[right ? c : (c + 1) % n]); await j.advance(200) }
