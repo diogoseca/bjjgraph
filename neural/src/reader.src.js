@@ -481,7 +481,9 @@ class Reader {
     if (!own(path) || !intent && this.path === path) return;
     if (this.path !== path) {
       if (this.app._landFilmEl?.dataset.referenceFilm) this.app._clearLandFilm();
-      this.place(this.mediaHome); this.media = null; this.root.scrollTop = this.placeTop = 0;
+      this.place(this.mediaHome); this.media = null;
+      // (and the section the page before was brought to, here and not later: seating the place lays the reader out, a few lines down, and took its old place back)
+      this.root.scrollTop = this.placeTop = this.askedSect = 0;
     }
     this.path = path;
     this.intent = intent;
@@ -514,7 +516,7 @@ class Reader {
     if (this.contents) this.contents.hidden = true;
     this.place(this.mediaHome);
     // the page's first article: its room is there and empty, and the words are said (role=status) but not shown (v1.422.0)
-    this.sections = []; this.mediaSlot = null; this.askedSect = this.leadCells = this.evened = 0; this.wallAt = null;
+    this.sections = []; this.mediaSlot = null; this.leadCells = this.evened = 0; this.wallAt = null;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status", style: serial > 1 ? "" : "opacity:0" }, "Loading the complete article…"));
     this.turn(this.openedFor = this.app._readerQueued);
     this.sync();

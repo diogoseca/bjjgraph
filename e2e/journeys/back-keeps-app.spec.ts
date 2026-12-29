@@ -220,6 +220,16 @@ for (const [width, height] of [[390, 631], [390, 691], [1440, 900]] as const) te
     }
   })
 
+  // (the section is let go as its page goes: with the win chances known already, as on a page just seen, seating the next place lays the reader out, and that took it down again)
+  for (const known of [true, false]) test(`the page a step brings after a section nobody touched stands at its top, its win chances ${known ? "known already" : "0.9 s late"}`, async ({ page }) => {
+    const j = await start(page), id = (await ids(page))[2]; await open(page, SIDE); await brought(page, j, SIDE); await go(page, "a link", MOUNT, id); await brought(page, j, MOUNT)
+    expect((await stands(page)).scroll, "premise: the section's place is some way down").toBeGreaterThan(100)
+    for (const [dir, path] of [["goBack", SIDE], ["goForward", MOUNT], ["goBack", SIDE]] as const) {
+      await passes(page, SIDE); if (!known) await slow(page); await page[dir](); await brought(page, j, path); const s = await stands(page)
+      if (path === SIDE) expect([s.scroll, s.most], `${dir}: the next page stands at its top, in every pass`).toEqual([0, 0]); else expect(s.scroll, `${dir}: and the section's own at its section`).toBeGreaterThan(100)
+    }
+  })
+
   test("an address whose section the page does not have leaves the page at its top", async ({ page }) => {
     const j = await start(page), was = await stands(page); await sectioned(page, j, MOUNT, (await ids(page))[2])
     for (const way of ["a link", "Back"]) {
@@ -260,12 +270,13 @@ for (const [what, [touch, moves, press]] of Object.entries(INPUTS)) test.describ
   test(`${what} ends a section's hold for good`, async ({ page }) => {
     const j = journey(page); await j.boot(MOUNT, { beforeNavigate: () => FILMS(page) }); await up(page, MOUNT); await j.readerLayoutSettled(); const id = (await ids(page))[2], first = await sectioned(page, j, MOUNT, id)
     await hold(page); await page.goBack(); await expect(page.locator(READY)).toHaveAttribute("data-reader-path", MOUNT); await expect.poll(async () => Math.abs(await below(page, id) - first), "premise: the section is at its place, nothing above it yet").toBeLessThanOrEqual(2); await frame(page); const was = await scrolled(page)
-    await press(page); if (moves) await expect.poll(async () => { const y = await scrolled(page) - was; return y > moves / 2 && y < moves * 1.5 }, "premise: the page has scrolled").toBe(true);   // (a finger's first pixels are the browser's own)
+    await press(page); if (moves) await expect.poll(async () => { const y = await scrolled(page) - was; return y > moves / 2 && y < moves * 1.5 }, "the player's own scroll stands").toBe(true);   // (a finger's first pixels are the browser's own)
     await page.waitForTimeout(200); const at = await scrolled(page)
     await page.evaluate(() => (window as W).__deal()); await brought(page, j, MOUNT); await j.readerLayoutSettled(); expect(await scrolled(page), "nothing scrolls the page after it").toBe(at)
     if (touch) return
     // nor when the page changes its width later: held as the reading line, the section would have come back to where it had stood
-    const y = await below(page, id); expect(y - first, "premise: what came in above has moved it").toBeGreaterThan(300); await page.evaluate(() => (window as W).__neural.setDeckOpen(true)); await page.waitForTimeout(700); await j.readerLayoutSettled()
+    const y = await below(page, id); expect(y - first, "premise: what came in above has moved it").toBeGreaterThan(300); const room = () => page.evaluate(() => Math.round((window as W).__neural._reader.body.getBoundingClientRect().left)), was2 = await room()
+    await page.evaluate(() => (window as W).__neural.setDeckOpen(true)); for (let i = 0; i < 24; i++) await j.advance(60); await j.readerLayoutSettled(); expect(await room(), "premise: the pane has taken its room from the page").toBeGreaterThan(was2 + 100)
     expect(Math.abs(await below(page, id) - first), "nor as the pane opens").toBeGreaterThan(150)
   })
 })
@@ -465,11 +476,12 @@ test("a practice card open in the drawer: Back leaves it, and the drawer opened 
 
 const over = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return { dialog: a.modalRef.current.style.display === "flex", menu: !!document.querySelector("[data-list-picker]"), drawer: !!a.deckShown, sheet: !!document.querySelector(".ng-cf-yes"), theatre: !!document.querySelector(".ng-video-theater") } })
 const NONE = { dialog: false, menu: false, drawer: false, sheet: false, theatre: false }
+const FILM_PLAY = "[data-land-film]:not([data-reference-film]) [data-film-play]"   // (its first video; on a computer the video stands below the question, under the window, since v1.435.0)
 const put = (page: Page, j: ReturnType<typeof journey>): [keyof typeof NONE, () => Promise<unknown>][] => [
   // (the drawer before the dialog and the menu, which both open it: each is then told by its own name)
   ["drawer", () => page.evaluate(() => (window as W).__neural.setDeckOpen(true))], ["dialog", () => j.openSettings()], ["menu", () => j.openListMenu()],
   ["sheet", () => page.evaluate(() => { const a = (window as W).__neural; a.confirmPlayFrom(a.nodes[a.currentPos]) })],   // (what Roll from here asks)
-  ["theatre", async () => { await page.evaluate(() => (window as W).__neural.advance(3000)); await j.readerLayoutSettled(); await j.clickByMouse("[data-land-film]:not([data-reference-film]) [data-film-play]", "a film's play") }],
+  ["theatre", async () => { await page.evaluate(() => (window as W).__neural.advance(3000)); await page.locator(FILM_PLAY).first().scrollIntoViewIfNeeded(); await j.readerLayoutSettled(); await j.clickByMouse(FILM_PLAY, "a film's play") }],
 ]
 const FILMS = async (page: Page) => { await page.route("**/static/neural/content/*.json", (r) => r.continue()) }
 
