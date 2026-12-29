@@ -106,7 +106,7 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
       for (const a of [start.prev, start.next]) { expect(a.tag).toBe("BUTTON"); expect(a.label).toBeTruthy(); expect(a.cls).toContain("ng-chev") }
 
       // RIGHT ARROW, by the MOUSE (attachInput's capture would kill a locator.click()-only control)
-      await j.clickByMouse("[data-film-next]", "the videos row's right arrow")
+      await j.scrollTo("[data-land-film]"); await j.clickByMouse("[data-film-next]", "the videos row's right arrow")
       const mid = await settled(page)
       expect(mid.x, "the right arrow scrolled the row").toBeGreaterThan(start.x)
       expect(mid.prev.visibility, "...and revealed the left arrow").toBe("visible")
@@ -158,7 +158,7 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
       await j.land("Mount Top")
       await seedFilm(page, 6)
       const before = await settled(page)
-      await j.clickByMouse("[data-film-next]", "the videos row's right arrow")
+      await j.scrollTo("[data-land-film]"); await j.clickByMouse("[data-film-next]", "the videos row's right arrow")
       // one frame later the row is already where it is going: nothing animates
       const x1 = await page.evaluate(() => new Promise<number>((r) => requestAnimationFrame(() => r((document.querySelector("[data-land-film] .ng-cliprow") as HTMLElement).scrollLeft))))
       const after = await settled(page)

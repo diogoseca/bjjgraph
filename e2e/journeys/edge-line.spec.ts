@@ -30,6 +30,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  */
 type W = Window & { __neural: any; [k: string]: any }
 const SIDE = "/Positions/Side-Control/Top", GUARD = "/Positions/Closed-Guard/Bottom"
+const BACK = "/Positions/Back-Control/Top"   // v1.435.0: the map is taller by 212 px on a phone, and of twenty places this one has a number of several right over the hand's switch
 const SIZES = { "390x631": { width: 390, height: 631 }, "390x691": { width: 390, height: 691 }, "1280x800": { width: 1280, height: 800 },
   // (from 1350 px of free width on the article's index stands beside the cards: as tall as a card, and none)
   "1440x900": { width: 1440, height: 900 }, "1920x950": { width: 1920, height: 950 } } as const
@@ -188,7 +189,7 @@ for (const which of ["first", "last"] as const) test(`390x691: a second quick ta
 for (const where of ["on", "just beside"] as const) test(`390x691: a finger ${where} the number beside the hand's switch shows more map and leaves the switch alone, a second quick tap too`, async ({ browser }) => {
   // the browser gives a finger of 18 px there to "Shown", and its click with it, whoever holds the pointer: the number's press hid the moves as well.
   // A press up to 28 px from a number is the number's too, so its click is as well: a few px outside its box the switch still got it
-  const page = await open(browser, "390x691", GUARD), cdp = await page.context().newCDPSession(page), from = await focus(page)
+  const page = await open(browser, "390x691", BACK), cdp = await page.context().newCDPSession(page), from = await focus(page)
   await page.evaluate(() => { const w = window as unknown as W; w.__to = []; for (const n of ["pointerdown", "click"]) document.addEventListener(n, (e) => w.__to.push(n + " " + !!(e.target as HTMLElement).closest?.("[data-hide-switch]")), true) })
   const at = await page.evaluate(() => { const r = document.querySelector("[data-hide-switch]")!.getBoundingClientRect(); return (r.left + r.right) / 2 })
   const m = (await now(page)).marks.filter((q) => q.id === 3 && q.n > 1).sort((p, q) => Math.abs(p.x - at) - Math.abs(q.x - at))[0]; expect(m, "premise: a number over the hand").toBeTruthy()
@@ -219,7 +220,7 @@ for (const where of ["on", "just beside"] as const) test(`390x691: a finger ${wh
 })
 
 test("390x691, reduced motion: a mark never slides", async ({ browser }) => {
-  const page = await open(browser, "390x691", SIDE, "reduce"), p = await bare(page), first = await now(page)
+  const page = await open(browser, "390x691", GUARD, "reduce"), p = await bare(page), first = await now(page)
   expect(first.n, "premise: marks").toBeGreaterThan(3)
   // the same camera, drawn again a second later (a mark that slides has moved on by then): every mark where the first of the two frames had it, at each step of a drag
   await page.mouse.move(p!.x, p!.y); await page.mouse.down(); const moved: number[] = []
@@ -257,7 +258,7 @@ test("1280x800: a number pressed beside the open drawer leaves it open; the bare
 })
 
 for (const size of ["390x631", "390x691", "1280x800"] as const) test(`${size}, a newcomer: no mark stands on the line over the cards, and none touches it`, async ({ browser }) => {
-  const page = await open(browser, size, SIDE, "no-preference", true, true), line = (await page.locator(".ng-start-line").boundingBox())!
+  const page = await open(browser, size, GUARD, "no-preference", true, true), line = (await page.locator(".ng-start-line").boundingBox())!
   const over = (ms: Frame["marks"]) => ms.filter((m) => m.r > line.x && m.l < line.x + line.width && m.b > line.y && m.t < line.y + line.height), f = await now(page)
   expect(f.marks.length, "premise: the map's edges carry marks").toBeGreaterThan(0); expect(over(f.marks), "no mark on the line, and none touches it").toEqual([]); clean(f.bad, "and every edge is one line")
   // the control: with the line gone the marks may stand where it stood, and on this phone they do

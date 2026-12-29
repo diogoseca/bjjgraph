@@ -824,14 +824,14 @@ test.describe("the position's own name (POSNAME, 1440x900)", () => {
     test.setTimeout(240_000)
     const j = await seat(page, "Standing Position Top", "top")
     // the orchestrator's live repro on v1.278.1 (a fresh guest, Standing top): wheel back three steps over the map, then drag
-    // the map by the mouse +480,0, then -960,0, then +480,225; each drag starts on the map
+    // the map by the mouse +480,0, then -960,0, then +480,330; each drag starts on the map (225 until v1.435.0: the row stands 212 px lower now)
     const onMap = (p: { x: number; y: number }) => page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, p)
     const c = { x: 720, y: 300 }
     expect(await onMap(c), "the wheel turns over the map").toBe(true)
     await page.mouse.move(c.x, c.y)
     for (let k = 0; k < 3; k++) { await page.mouse.wheel(0, 100); await j.advance(34) }
-    let at = { ...c }
-    for (const [dx, dy] of [[480, 0], [-960, 0], [480, 225]]) {
+    let at = { ...c, y: 220 }   // (WAS at the wheel's own point: with v1.435.0's taller map the seat's star lies there once pulled back)
+    for (const [dx, dy] of [[480, 0], [-960, 0], [480, 330]]) {
       expect(await onMap(at), `the drag by ${dx},${dy} starts on the map`).toBe(true)
       await page.mouse.move(at.x, at.y); await page.mouse.down()
       for (let k = 1; k <= 24; k++) { await page.mouse.move(at.x + dx * k / 24, at.y + dy * k / 24); await j.advance(17) }

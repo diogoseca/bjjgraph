@@ -4,7 +4,7 @@ import { journey } from "../dsl"
 // THE LINE ABOVE THE CARDS (v1.434.0): startHere in neural/src/reader.src.js says for whom and where, `paintChoiceValues` the badge's word.
 //   1. a new device on a page: the words, the badge, one line that moves nothing, and gone for good with the first press   2. a place's side, and
 //   a page without one   3. whoever has played, here or in an account on this device, has the page as it was   4. not in a roll, a live catch or a
-//   story   5. both pages of the space test alike
+//   story   5. a low window, whose question stands under the moves, has it too
 // `keepTutorial` is a device that has played nothing: every other journey boots one that has.
 // Mutants: the rows `first-line-*` of tests/artifacts/neural_app_mutants.mjs.
 type W = any
@@ -69,13 +69,6 @@ for (const { size, touch, verb } of [PHONE, PC]) test.describe(`${size.width}x${
       const r = await page.locator(LINE).boundingBox(); expect(r!.height, path + ": one line").toBeLessThan(30); expect(r!.x + r!.width).toBeLessThanOrEqual(size.width - 8)
     }
   })
-
-  test("both pages of the space test have it, over the same row", async ({ page }) => {
-    for (const fold of ["today", "moves"]) {
-      await open(page, { path: PLACE, store: { bjj_fold: fold } }); const s = await look(page); expect(await page.evaluate(() => (window as W).__neural._foldG), "premise").toBe(fold)
-      const r = (await page.locator(LINE).boundingBox())!; expect(s.badges).toEqual(["Start here"]); expect(r.y, fold).toBeGreaterThanOrEqual(s.band - 1); expect(s.title[1] - r.y - r.height, fold).toBeGreaterThanOrEqual(0); expect(s.cards[0]![3], fold + ": the cards stay on the screen").toBeLessThanOrEqual(size.height)
-    }
-  })
 })
 
 for (const [width, height] of [[360, 640], [320, 568]]) test.describe(`${width}x${height}`, () => {
@@ -86,6 +79,14 @@ for (const [width, height] of [[360, 640], [320, 568]]) test.describe(`${width}x
     const name = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], y = (a._LY(n) - a.cam.cy) * a.W / a.cam.vw + a.H / 2; return a.canvas.getBoundingClientRect().top + y })
     expect(r.y - name, "under the place itself, and its name's two rows").toBeGreaterThan(30); expect(s.cards[0]![3], "the cards are on the first screen").toBeLessThanOrEqual(height)
     console.log("NARROW", JSON.stringify({ width, line: r, title: s.title, node: name, cards: s.cards[0] }))
+  })
+})
+
+for (const [width, height] of [[844, 390], [1280, 480]]) test.describe(`${width}x${height}`, () => {
+  test.use({ viewport: { width, height } })
+  test("a low window has it over the same row", async ({ page }) => {
+    await open(page); const s = await look(page), r = (await page.locator(LINE).boundingBox())!; expect(s.badges).toEqual(["Start here"]); expect(r.height, "one line").toBeLessThan(30)
+    expect(r.y, "under the map's share").toBeGreaterThanOrEqual(s.band - 1); expect(s.title[1] - r.y - r.height, "over the row's title").toBeGreaterThanOrEqual(0)
   })
 })
 

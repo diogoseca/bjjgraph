@@ -170,6 +170,7 @@ test("cold start: the deck payload landing mid-turn gives the CURRENT state its 
   // canvas hit-tests above it, and a keyboard-driven assertion masks that entirely).
   await cardSettled(page);
   // U47 d: the backfilled question asks first; Answer for Points, where it sits, shows its answers.
+  await j.scrollTo("[data-land-ask-go]"); // v1.435.0: it asks under the film, below the first screen
   await j.clickByMouse("[data-land-ask-go]", "the backfilled question's Answer for Points");
   await j.tapGuardSettled(); // the double-tap guard: a deliberate answer comes after it
   await cardSettled(page);
@@ -324,6 +325,9 @@ test("cold start: a late dossier preserves both the unanswered question and the 
   const article = page.locator('[data-reader-ready="true"] [data-reader-body]');
   await expect(article).toContainText("Mount");
   const published = await article.textContent();
+  const stands = () => page.evaluate(() => { const a = (window as any).__neural; return { top: a._landEl.getBoundingClientRect().top, film: !!a._landFilmEl?.getClientRects().length } });
+  const stood = await stands();
+  expect(stood.film, "premise: the video is not there yet").toBe(false);
   const before = await page.evaluate(() => ({
     q: document.querySelector("[data-land-q]")!.textContent,
     opts: Array.from(document.querySelectorAll("[data-land-mc-opt]")).map(
@@ -362,6 +366,8 @@ test("cold start: a late dossier preserves both the unanswered question and the 
   expect(after.shown, "so it was never re-asked").toBe(before.shown);
   // still answerable BY MOUSE, where it sits, after the in-place completion
   await cardSettled(page);
+  // (the video stands over the question since v1.435.0: it came in 600px high and took the question out of the window)
+  expect(Math.abs((await stands()).top - stood.top), "the question stands where it was when its video comes in over it").toBeLessThanOrEqual(1);
   await j.clickByMouse(
     "[data-land-mc-opt]",
     "the carried-over question's first MC option",

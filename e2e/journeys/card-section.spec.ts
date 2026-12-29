@@ -36,10 +36,11 @@ import { journey } from "../dsl"
  *      face's; Next pages by mouse at its centre, and Previous pages back pressed in its outer part (by mouse; by touch at 390x844 and
  *      390x631);
  *   5. no deck (questions off): the face alone spans the section.
- * THE SECTION, measured: stacked, the Moves row's box less its computed padding; in columns, the grid's left edge to the film's width
- * past it (the two columns are one width, `mediaWidth` is `column`).
- * HARNESS: the real dossier chunks are served (`route.continue()`), so the film stands where it does in play: under the question
- * stacked, beside it in columns, where its width is what the section is read from. The DSL stubs Google Fonts, so a face's HEIGHT is
+ * THE SECTION, measured: in one column, the Moves row's box less its computed padding; in two, the left half of the grid (24px between them).
+ * v1.435.0: the film stands over the question at every width, as wide as the grid, so the section is no longer read from the film's width; and the
+ * question lies under the first screen: taken up it is in view with the Moves scrolled out, so "the moves keep their first card" is asked after a
+ * player's scroll back up to them.
+ * HARNESS: the real dossier chunks are served (`route.continue()`), so the film stands where it does in play, between the moves and the question. The DSL stubs Google Fonts, so a face's HEIGHT is
  * the harness's; no claim here rests on a height.
  * Red-proof is recorded at the foot of this file.
  */
@@ -73,9 +74,9 @@ const geometry = (page: Page) => page.evaluate(() => {
   }
   const layout = reader.game.dataset.mediaLayout as string
   const rb = row.getBoundingClientRect(), cs = getComputedStyle(row)
-  const grid = reader.body.getBoundingClientRect(), film = a._landFilmEl?.getBoundingClientRect()
+  const grid = reader.body.getBoundingClientRect()
   // stacked, the section is the grid's box (WIDTH4: on a phone the Moves row's own width, up to the cap); in columns, the left column
-  const section = layout === "side-by-side" ? { l: grid.left, r: grid.left + film.width } : { l: grid.left, r: grid.right }
+  const section = innerWidth >= 1024 ? { l: grid.left, r: grid.left + (grid.width - 24) / 2 } : { l: grid.left, r: grid.right }
   const nav = a._landNavEl as HTMLElement | null
   const prev = nav?.querySelector("[data-land-prev]") as HTMLElement | null, next = nav?.querySelector("[data-land-next]") as HTMLElement | null
   const tile = row.querySelector("[data-tech]")
@@ -105,8 +106,8 @@ async function opened(page: Page) {
   await j.boot("/", { beforeNavigate: realChunks })
   await j.land("Mount Top")
   await j.openQuestion()
-  await page.locator("[data-landcard]").evaluate(e => e.scrollIntoView({ block: "nearest" }))
   await j.readerLayoutSettled()
+  await j.advance(60)   // the map's next frame: the Moves' own ✕ goes with its row (on a phone's page it does so with every scroll)
   return j
 }
 
@@ -119,7 +120,7 @@ for (const size of SIZES) {
     test(`CARDWIDTH: the card's section spans the Moves row's box, its arrows tight ${TITLE[size.mode]} (${size.width}x${size.height})`, async ({ page }) => {
       const j = await opened(page)
       const g = await geometry(page)
-      expect(g.layout, "premise: the film is served and placed").toBe(size.width >= 1024 ? "side-by-side" : "stacked")
+      expect(g.layout, "premise: the film is served and placed").toBe("stacked")
       expect(g.deck && !g.asking, "premise: the question is taken up and has a deck").toBe(true)
       const { section: s, face: f, prev: p, next: n } = g
       expect(f && p && n && g.prevGlyph && g.nextGlyph, "premise: the face, both arrows and both glyphs are painted").toBeTruthy()
@@ -193,7 +194,6 @@ for (const size of SIZES) {
         const y = (p!.t + p!.b) / 2
         expect(await owners(page, "[data-landcard]", [[f!.l + 1, y], [f!.r - 1, y]]), "1px inside the face's edges is the face's").toEqual([])
       }
-      if (g.tile) expect(await owners(page, "[data-tech]", [[g.tile.l + 1, (g.tile.t + g.tile.b) / 2]]), "the first move keeps its own edge").toEqual([])
       const total = g.count.split("/")[1]
       await j.clickByMouse("[data-land-next]", "Next, by mouse where it sits")
       await expect(page.locator("[data-land-count]"), "Next pages the deck").toHaveText(`2/${total}`)
@@ -202,6 +202,9 @@ for (const size of SIZES) {
       expect(await owners(page, "[data-land-prev]", [reach]), "Previous owns its outer part (its reach past the edge)").toEqual([])
       if (size.touch) await page.touchscreen.tap(...reach); else await page.mouse.click(...reach)
       await expect(page.locator("[data-land-count]"), `Previous pages back, ${size.touch ? "tapped" : "clicked"} in its outer part`).toHaveText(`1/${total}`)
+      await j.scrollTo("[data-tech]", { touch: size.touch, what: "the first move" }); await j.advance(60)
+      const tile = (await geometry(page)).tile!
+      expect(await owners(page, "[data-tech]", [[tile.l + 1, (tile.t + tile.b) / 2]]), "the first move keeps its own edge").toEqual([])
     })
 
     test(`CARDWIDTH: with no deck the face alone spans the section (${size.width}x${size.height})`, async ({ page }) => {
@@ -213,7 +216,7 @@ for (const size of SIZES) {
       const g = await geometry(page)
       expect(g.face && !g.deck && !g.asking, "premise: a card with no question, so no deck and no arrows").toBe(true)
       expect(g.prev, "premise: no arrows").toBeNull()
-      expect(g.layout, "premise: the film is served and placed").toBe(size.width >= 1024 ? "side-by-side" : "stacked")
+      expect(g.layout, "premise: the film is served and placed").toBe("stacked")
       expect(Math.abs(g.face!.l - g.section.l), `the face starts on the section's edge (${g.face!.l} / ${g.section.l})`).toBeLessThanOrEqual(0.5)
       expect(Math.abs(g.face!.r - g.section.r), `the face ends on the section's edge (${g.face!.r} / ${g.section.r})`).toBeLessThanOrEqual(0.5)
     })

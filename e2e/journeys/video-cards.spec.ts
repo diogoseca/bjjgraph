@@ -140,7 +140,7 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
     await expect(frame.locator("[data-choice-shape]")).toHaveAttribute("data-choice-shape", "circle")
     await expect(frame.locator("[data-choice-number]")).toHaveCount(0)
     await expect(frame.locator(".ng-current-title")).toHaveText("Mount")
-    await j.clickByMouse("[data-film-next]", "Next current-node video")
+    await j.scrollTo("[data-land-film]"); await j.clickByMouse("[data-film-next]", "Next current-node video")
     await expect.poll(() => frame.locator(".ng-cliprow").evaluate(el => el.scrollLeft)).toBeGreaterThan(20)
     await expect(frame.locator(".ng-current-title")).toHaveText(before.title)
     await expect(frame.locator("[data-current-film-win]")).toHaveText(before.win)
@@ -159,24 +159,23 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
       const a = (window as any).__neural, media = a._landFilmEl.getBoundingClientRect(), face = a._landEl.getBoundingClientRect(), grid = a._reader.body.getBoundingClientRect()
       return { mediaWidth: media.width, mediaHeight: media.height, reportedHeight: a.currentFilmHeight(), faceWidth: face.width,
         faceLeft: face.left, mediaRight: media.right, gridLeft: grid.left, gridRight: grid.right,
-        // U52 b (superseding D-368's stacked order): stacked, the current card follows the question and its backs
-        // at the parts' step
-        followGap: media.top - face.bottom - 3 * (a._landStackEl?.childElementCount || 0),
-        step: a._landEl.classList.contains("ng-land-deck") ? 16 : a.isMobile() ? 8 : 12,
+        // v1.435.0 (superseding U52 b's stacked order): the question follows the current card, at the parts' step
+        followGap: face.top - media.bottom, step: 16,
         layout: a._reader.game.dataset.mediaLayout, hosts: document.querySelectorAll("[data-land-film]").length }
     })
-    await expect.poll(async () => (await geometry()).layout).toBe(width > 640 ? "side-by-side" : "stacked")
+    await expect.poll(async () => (await geometry()).layout).toBe("stacked")
     const g = await geometry()
     expect(g.hosts).toBe(1)
     expect(g.reportedHeight, "the reader is told the film's measured height").toBe(g.mediaHeight)
     if (width > 640) {
-      // U104, U108 a (owner, 2026-11-09, replacing the film-left stage and its 400px film): the question left and the video right,
-      // each in a column of the article's grid, and the two span the grid. CARDWIDTH (owner, 2026-11-12, v1.263.1): the question's
+      // v1.435.0: the video spans the grid, right under the moves, and the question's column begins under it (U104, U108 a had the two side by
+      // side in the grid's columns). CARDWIDTH (owner, 2026-11-12, v1.263.1): the question's
       // column is its section, the face with one 32px lane per deck arrow inside it, so the film is the face and its two lanes.
       // WAS: the face started on the grid's edge and kept one 52px lane on its right (card-section.spec.ts pins the lanes).
       expect(Math.abs(g.faceLeft - 32 - g.gridLeft), "the face starts one arrow's lane in from the grid's left edge").toBeLessThanOrEqual(1)
       expect(Math.abs(g.mediaRight - g.gridRight), "the film ends on the grid's right edge").toBeLessThanOrEqual(1)
-      expect(g.mediaWidth, "equal columns: the film is the face and its arrows' two lanes").toBeCloseTo(g.faceWidth + 64, 0)
+      expect(g.mediaWidth, "the film spans the grid").toBeCloseTo(g.gridRight - g.gridLeft, 0)
+      expect((g.gridRight - g.gridLeft - 24) / 2, "one of its two equal columns is the face and its arrows' two lanes").toBeCloseTo(g.faceWidth + 64, 0)
     } else {
       // The owner's U154 e (13 Nov 2026, WIDTH4's p5): on a phone the film and the face are the Moves row's 366px at 390.
       // WAS (to v1.264.5): the film 358px (min(496, free - 32)) and the face 302 (the row less two 32px arrow lanes; 286 before CARDWIDTH).
@@ -185,8 +184,8 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
       expect(g.faceWidth, "U154 e: on a phone the face is the Moves row's 366px").toBe(366)
       // The film 8px wider keeps its 16:9 poster, so it is about 4px taller. WAS 219.94 at 358px.
       expect(g.mediaHeight, "U154 e: the 366px film keeps its 16:9 poster").toBeCloseTo(224.0, 0)
-      expect(g.followGap, "stacked: the current card follows the question at the parts' step").toBeCloseTo(g.step, 0)
     }
+    expect(g.followGap, "the question follows the current card at the parts' step").toBeCloseTo(g.step, 0)
     // The unchanged landcard-deck journeys pin the 44px arrow hit targets.
     // Flush observer/layout frames to catch a host resize feedback loop.
     await page.evaluate(async () => { for (let i = 0; i < 6; i++) await new Promise(requestAnimationFrame) })

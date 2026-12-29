@@ -1,3 +1,4 @@
+import { journey } from "../dsl"
 import { test, expect, type Page } from "@playwright/test"
 
 /**
@@ -19,7 +20,7 @@ import { test, expect, type Page } from "@playwright/test"
  *   LIMIT   no wait is without an end (v1.422.0): choices that do not come leave the article and the line that says so on the screen
  *   FOCUS   a section named in the address takes the keyboard's focus with the board, unless the player has pressed something by then
  *   UNSEEN  an answer key does nothing while the board is out of sight: nothing is graded, nothing stored, and the question's clock starts
- *           with the board
+ *           once it is on the screen (with the board, until v1.435.0 put the question under the video, below the first screen)
  *   SAID    ...and the loading line, not painted, is said to a screen reader while the board is hidden
  *   LINE    the line under "Your moves" calls the win chances unavailable only once their file has failed, and then offers Retry beside it
  *   SOON    it is named with more than half of the zoom still to come (read on the last frame that does not name it yet)
@@ -191,10 +192,13 @@ test("a place's own page: a hand dealt before the app's first frame is out of si
     const w = window as any, real = w.requestAnimationFrame.bind(w), kept: FrameRequestCallback[] = []; let go = false
     w.requestAnimationFrame = (cb: FrameRequestCallback) => (go ? real(cb) : (kept.push(cb), 0))
     w.__letGo = () => { go = true; kept.splice(0).forEach((cb) => real(cb)) }
+    // read as the hand is put in, not by a look every 50 ms: with no frame drawn the board's last resort shows it a second after it was hidden
+    // (NG_CAM_OPEN_STALL_MS), 50 to 420 ms after the hand is dealt, and a look that came after it called that "seen too early" (2 of 8 runs)
+    new MutationObserver((_, o) => { const h = w.__neural?.optionsRef?.current; if (h?.querySelector("[data-tech]")) { o.disconnect(); w.__dealt = getComputedStyle(h).visibility } }).observe(document, { childList: true, subtree: true })
   })
   await page.goto(PLACE, { waitUntil: "commit" })
-  await page.waitForFunction(() => (window as W).__neural?.optionsRef?.current?.querySelector("[data-tech]"), undefined, { timeout: 30_000, polling: 50 })
-  expect(await page.evaluate(() => getComputedStyle((window as W).__neural.optionsRef.current).visibility), "the hand is not to be seen yet").toBe("hidden")
+  await page.waitForFunction(() => (window as W).__dealt, undefined, { timeout: 30_000, polling: 50 })
+  expect(await page.evaluate(() => (window as W).__dealt), "the hand is not to be seen yet").toBe("hidden")
   await page.evaluate(() => (window as W).__letGo())
   await expect.poll(() => page.evaluate(() => getComputedStyle((window as W).__neural.optionsRef.current).visibility), { message: "...and comes with its board", timeout: 20_000 }).toBe("visible")
 })
@@ -212,7 +216,7 @@ test("an address with a section: its heading takes the keyboard's focus when the
 // AN ANSWER TO A QUESTION NOBODY HAS SEEN. In a tab where one question was taken up the next comes open with its hand, so on a reload it lay
 // ready behind a board still out of sight, and an A pressed there graded it and stored the miss (this change's own: v1.417.0 held the card back until it showed)
 for (const [name, path, clocked] of [["the front page", "/", true], ["a place's own page", PLACE, false]] as const)
-  test(`${name}: UNSEEN: an answer key does nothing while the board is out of sight, and counts on the board${clocked ? "; the question's clock starts with it" : ""}`, async ({ page }) => {
+  test(`${name}: UNSEEN: an answer key does nothing while the board is out of sight, and counts once the question is on the screen${clocked ? "; the question's clock starts with it" : ""}`, async ({ page }) => {
     // the article late, so that the board waits its 0.8 s for it
     await page.route(/\/Positions\/[^.]*$/, async (r) => { if (r.request().resourceType() !== "document") await new Promise((d) => setTimeout(d, 2500)); await r.continue().catch(() => {}) })
     await page.addInitScript(() => {
@@ -234,14 +238,17 @@ for (const [name, path, clocked] of [["the front page", "/", true], ["a place's 
     expect(await look(), "UNSEEN: nothing is graded and nothing is stored").toEqual({ ...before, answered: false, graded: 0 })
     await page.waitForFunction(() => { const a = (window as W).__neural; return !a._camOpen && !a.wrapRef.current.dataset.ngOpen }, undefined, { timeout: 30_000 })
     const shown = await look(); expect([shown.answered, shown.graded], "...nor once the board has come").toEqual([false, 0])
+    // the board shows the map, the moves and the video's edge; the question comes on the screen by the player's scroll
+    expect((await page.evaluate(() => (window as W).__clock)).filter((c: W) => c.left != null).length, "CLOCK: none before the question is seen").toBe(0)
+    await journey(page).scrollTo("[data-land-mc-opt]", { what: "the question" }); await page.waitForTimeout(100)
     const clock = await page.evaluate(() => (window as W).__clock), on = clock.filter((c: W) => c.left != null)
     expect(clock.filter((c: W) => c.board === "faint").length, "premise: frames with the board out of sight").toBeGreaterThan(5)
     expect(on.filter((c: W) => c.board === "faint").length, "CLOCK: frames on which it ran unseen").toBe(0)
     // (the key was the player's first act, which is what the clock waits for beside the board; on a place's own page, read before it is
     // played, no question has a clock: `_engage`)
-    if (clocked) expect(on.length && on[0].left > on[0].total - 200, `...and it starts with the board, whole (${JSON.stringify(on[0])})`).toBeTruthy()
+    if (clocked) expect(on.length && on[0].left > on[0].total - 200, `...and it starts as the question comes on the screen, whole (${JSON.stringify(on[0])})`).toBeTruthy()
     else expect(on.length, "...nor at all on a page that is read").toBe(0)
-    await page.keyboard.press("a"); await expect.poll(async () => { const r = await look(); return [r.answered, r.graded, r.stored !== shown.stored] }, { message: "on the board the same key counts, and is stored" }).toEqual([true, 1, true])
+    await page.keyboard.press("a"); await expect.poll(async () => { const r = await look(); return [r.answered, r.graded, r.stored !== shown.stored] }, { message: "in sight the same key counts, and is stored" }).toEqual([true, 1, true])
   })
 
 // (the test above holds the article back, so the board is out before it and the heading can be focused as it is read in, asked again or not: green
@@ -311,6 +318,8 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
   })
   test("READ: choices that come while the article is being read move no line of it", async ({ page }) => {   // (v1.428.0)
     let release!: () => void; const held = new Promise<void>((r) => { release = r })
+    // on a computer by somebody who has taken a question up: theirs comes open, at the head of one column (v1.435.0: the film, which did it, is over both now)
+    if (size.name === "computer") await page.addInitScript(() => sessionStorage.setItem("ng-land-opted-in", "1"))
     await page.route("**/submission-details/*.json*", async (r) => { await held; await r.continue() })
     await page.goto(at + "Attacker", { waitUntil: "commit" })
     await expect(page.getByText("Loading submission choices"), "premise: the board is there without them").toBeVisible({ timeout: 30_000 })
@@ -318,20 +327,21 @@ for (const size of SIZES) test.describe(`a submission's own page, ${size.name}`,
     // scrolled as a reader scrolls; then every line on the screen, in both columns on a computer, watched on every frame
     const line = await page.evaluate(async () => {
       const w = window as W, root = w.__neural._reader.root, two = () => new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
-      root.scrollTop = 300; for (let i = 0; i < 5; i++) await two()
+      // v1.435.0: read is an article whose head has come into the upper third of the window (it begins further down the page now)
+      root.scrollTop = Math.round(w.__neural._reader.articleEl.getBoundingClientRect().top - (innerWidth < 700 ? -150 : innerHeight / 4)); for (let i = 0; i < 5; i++) await two()
       const at = (e: Element) => { const r = e.getBoundingClientRect(); return [r.top, r.left] }, from = root.getBoundingClientRect().top
       const lines = [...document.querySelectorAll(".ng-reader-article :is(p,li)")].filter((e) => (e as HTMLElement).offsetHeight && at(e)[0] >= from && at(e)[0] < innerHeight).map((e) => [e, at(e)] as const)
       w.__moved = []; const look = () => { w.__moved.push(lines.map(([e, was]) => at(e).map((v, k) => Math.round(v - was[k]))).reduce((a, b) => Math.hypot(...b) > Math.hypot(...a) ? b : a).join()); requestAnimationFrame(look) }; look()
       return { count: lines.length, columns: new Set(lines.map(([, was]) => Math.round(was[1] / 200))).size, was: root.scrollTop }
     })
-    expect(line.was, "premise: the article was scrolled").toBe(300)
+    expect(line.was, "premise: the article was scrolled").toBeGreaterThan(200)
     expect(line.count, "premise: lines of it are on the screen").toBeGreaterThan(size.name === "computer" ? 5 : 1)
     if (size.name === "computer") expect(line.columns, "premise: in both columns").toBeGreaterThan(1)
     release()
     await expect(page.locator("[data-tech]").first(), "premise: the choices came").toBeAttached({ timeout: 20_000 })
     await page.waitForFunction(() => { const w = window as W, l = w.__moved; return w.__neural._reader.game.querySelector("[data-tech]") && l.length > 40 && new Set(l.slice(-30)).size === 1 }, undefined, { timeout: 20_000 })
     expect(await page.evaluate(() => [...new Set((window as W).__moved as string[])].filter((d) => d.split(",").some((v) => Math.abs(+v) > 1))), "READ: px down and across that a line stood off its place, on any frame").toEqual([])
-    expect(await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), "premise: they took room above it").toBeGreaterThan(330)
+    expect(await page.evaluate(() => (window as W).__neural._reader.root.scrollTop), "premise: they took room above it").toBeGreaterThan(line.was + 30)
   })
   // ...and who has hardly scrolled is still at the board, waiting for the hand: held there too, the line under it threw the page down by the
   // hand's own height, and the hand came in above the screen (390x691, 20 px: at -186)

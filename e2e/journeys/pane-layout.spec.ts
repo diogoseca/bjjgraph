@@ -92,7 +92,7 @@ for (const width of [1440, 1024]) {
   test(`${width}px pane moves film, card, article and the projected current node together`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 })
     const j = await setup(page)
-    await j.clickByMouse("[data-land-next]", "next flashcard before opening the pane")
+    await j.scrollTo("[data-landcard]"); await j.clickByMouse("[data-land-next]", "next flashcard before opening the pane")
     await settle(page, j)
     const before = await geometry(page)
     const question = await page.locator("[data-land-q]").innerText()
@@ -105,9 +105,11 @@ for (const width of [1440, 1024]) {
     // it. So the A-era claims return (the film's 400px and the stacked reflow), with Moves above the stage.
     // STALE CONTRACT (D-368's stacked order): U52 b puts the question straight after Moves, so a stacked
     // reflow keeps the question under Moves and the current card follows the question's backs.
-    const shift = open.card.x - before.card.x, reflow = open.layout !== before.layout
+    // v1.435.0: the film comes right after Moves at every width, as wide as the page's grid, and the question after it: "stacked" is the only stage.
+    // From 1,024px free the open question takes the left of the article's two columns under the film; under that, the one column.
+    const free = width - open.pane.width, reflow = width >= 1024 && free < 1024, shift = open.card.x - before.card.x
     // U104 and U110 a (owner, 2026-11-09): the columns begin at 1,024px free, and under that everything stacks in one 496px box.
-    expect(before.layout, 'VIDEO1 the available width selects the desktop or stacked stage').toBe(width >= 1024 ? 'side-by-side' : 'stacked')
+    expect(before.layout, 'VIDEO1 the available width selects the desktop or stacked stage').toBe('stacked'); expect(open.layout).toBe('stacked')
     if (!reflow) expect(shift).toBeGreaterThan(80)
     for (const surface of ["card", "film"] as const) {
       expect(open[surface].visible, `${surface} remains visible`).toBe(true)
@@ -119,21 +121,22 @@ for (const width of [1440, 1024]) {
         // side for the deck's arrows (CARDWIDTH, v1.263.1; WAS one 52px lane), the film stays right of it, and each keeps its
         // vertical dock.
         if (surface === "card") {
-          expect(open.film.width - open.card.width, "equal columns: the film is the face and its arrows' two lanes").toBeCloseTo(64, 0)
-          expect(open.film.x, 'the film stays right of the question').toBeGreaterThan(open.card.right)
+          expect(open.film.width, "the film spans two equal columns, one of them the face and its arrows' two lanes").toBeCloseTo(2 * (open.card.width + 64) + 24, 0)
         }
-        expect(open[surface].y, `${surface} keeps its vertical dock`).toBeCloseTo(before[surface].y, 0)
+        // v1.435.0: the question being read stands still, and the film over it, narrower now and so lower, keeps its foot there
+        const edge = surface === "card" ? "y" : "bottom"
+        expect(open[surface][edge], `${surface} keeps its vertical dock`).toBeCloseTo(before[surface][edge], 0)
       }
     }
-    if (open.layout === 'stacked') {
+    expect(open.film.y - open.hand.bottom, 'the current card follows Moves at the deck gap').toBeCloseTo(16, 0)
+    expect(open.card.y - open.film.bottom, 'the question follows the current card at the deck gap').toBeCloseTo(16, 0)
+    if (free < 1024) {
       // U110 a: stacked, the film and the card's section share one box of at most 496px, the grid. CARDWIDTH (v1.263.1) and WIDTH2
       // (U152 b): where both margins beside the grid hold a 44px arrow the face is the grid, its arrows outside; where they do not,
       // the face is the grid less a 32px lane per arrow (WAS the free width less 104, its arrows outside).
-      const free = width - open.pane.width, grid = Math.min(496, free - 64)
+      const grid = Math.min(496, free - 64)
       expect(open.film.width).toBe(Math.min(496, free - 32))
       expect(open.card.width).toBe(free - grid >= 88 ? grid : grid - 64)
-      expect(open.card.y - open.hand.bottom, 'the question follows Moves at the deck gap').toBeCloseTo(16, 0)
-      expect(open.film.y - (open.card.bottom + 3 * open.backs), "the current card follows the question's backs at the deck gap").toBeCloseTo(16, 0)
     }
     expect(open.more.center - before.more.center).toBeCloseTo(open.pane.width / 2, -1)
     expect(open.more.right).toBeLessThanOrEqual(width)
@@ -404,7 +407,7 @@ test("exposed cards, videos and reading take real mouse input while the pane is 
 test("resizing an open pane preserves the card through the stacked landscape flow", async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   const j = await setup(page)
-  await j.clickByMouse("[data-land-next]")
+  await j.scrollTo("[data-landcard]"); await j.clickByMouse("[data-land-next]")
   await openPane(page, j)
   const desktop = await geometry(page)
   await page.setViewportSize({ width: 844, height: 390 })
