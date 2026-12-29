@@ -6834,7 +6834,7 @@ class Component extends DCLogic {
     ta.setAttribute("data-feedback-text", "1");
     ta.setAttribute("aria-label", "Feedback");
     ta.maxLength = 500;
-    ta.placeholder = video ? "Paste the video's link, and the second the move starts if you know it." : "What’s wrong, missing or confusing? Where were you when you noticed?";
+    ta.placeholder = video ? "We only show a video that teaches exactly this move. Paste its link, and the second the move starts if you know it." : "What’s wrong, missing or confusing? Where were you when you noticed?";
     ta.style.cssText = "width:100%;min-height:110px;resize:vertical;font-family:inherit;font-size:14px;line-height:1.5;color:#eef1f6;background:rgba(255,255,255,.04);border:1px solid rgba(150,170,210,.25);border-radius:11px;padding:12px 14px;box-sizing:border-box;outline:none;";
     body.appendChild(ta);
     const tech = document.createElement("label");

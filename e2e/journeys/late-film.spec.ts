@@ -222,9 +222,10 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     expect(await held(page), "and its article finds it there").toMatchObject({ article: "its own", filmOf: "its own", film: true })
   })
 
-  test("a question's line just built is cut to its row before the film is placed under it", async ({ page }) => {
+  // (under the video, and right under the moves as in a live catch and a story: there the film is placed by the line's height)
+  for (const under of [false, true]) test(`a question's line just built is cut to its row before the film is placed ${under ? "under it, right under the moves" : "over it"}`, async ({ page }) => {
     test.setTimeout(90_000)
-    await home(page)
+    await home(page); if (under) await page.evaluate(() => { const a = (window as any).__neural; a._fold = () => false; a._reader.layoutNow() })
     const at = await page.evaluate(() => {
       const a = (window as any).__neural, r = a._reader, tx = a._landEl.querySelector("[data-land-ask-text]"), line = tx.parentNode
       const film = () => Math.round(a._landFilmEl.getBoundingClientRect().top), rows = () => Math.round(line.getBoundingClientRect().height / parseFloat(getComputedStyle(line).lineHeight))

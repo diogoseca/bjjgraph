@@ -111,7 +111,7 @@ export const controls = [
     [['_askOnTheWay(t,e){', '_askOnTheWay(t,e){return;']], 'asked for before the landing'],
   ['late-film-before-the-hand', 'late-film.spec.ts', '390x631, every frame .* the question in time',
     [['this._handCloseEl,t.mediaHome])', 'this._handCloseEl])']], 'no frame shows the film before the hand'],
-  ['late-line-fitted-after-the-film', 'late-film.spec.ts', '390x631 a question.s line just built',
+  ['late-line-fitted-after-the-film', 'late-film.spec.ts', '390x631 a question.s line just built .*right under the moves',
     [['_.clientWidth!==_._fitW&&h._fitAskLine(_,_._fitW=_.clientWidth)}return', '!h.isMobile()&&_.clientWidth!==_._fitW&&h._fitAskLine(_,_._fitW=_.clientWidth)}return']], 'the pass that places the film has the line at its one row', null, 'reader.js'],
   ['late-row-an-empty-card', 'late-film.spec.ts', '390x631, every frame .* the question late$',
     // (v1.435.0, this row and the next two: the film stands over the question, so what moves for a wrong row is the row itself)
@@ -144,8 +144,8 @@ export const controls = [
     [['t.still=this._boardWhole(t)?', 't.still=t.mounted?']], 'ONCE'],
   ['open-rows-shown-unplaced', 'opening-rows-wait.spec.ts', 'W1 the reader arrives 4.2 s in.*390',
     [['t.still=this._boardWhole(t)?', 't.still=t.mounted?']], 'no part of the board shows'],
-  ['open-question-not-waited', 'opening-once.spec.ts', 'place.s own page, phone a slow question',
-    [['readerReady==="true"&&!r||', 'readerReady==="true"||']], 'ONCE'],
+  // RETIRED (v1.435.0): open-question-not-waited. The board waits up to 0.8 s for a slow question, whose coming moved the film and the article under it.
+  // The question stands under the film now, below the first screen, and nothing a player sees at the opening moves for it. UNGUARDED: the wait itself.
   ['open-glide-as-long-as-the-zoom', 'opening-once.spec.ts', 'the front page, phone the hand, the film and the article come once',
     [['let T=r((i-t.pick)/qi),O=n+T*(g.l-n),N=Math.exp(o+(O-o)*Tr((i-t.pick)/us,', 'let T=r((i-t.pick)/us),O=n+T*(g.l-n),N=Math.exp(o+(O-o)*Tr((i-t.pick)/us,']], 'TURN'],
   ['open-named-at-the-end', 'opening-once.spec.ts', 'place.s own page, phone the hand, the film and the article come once',
@@ -352,19 +352,19 @@ export const controls = [
     [["_mcAnswer(e,t,s,i,n,r,o){", "_mcAnswer(e,t,s,i,n,r,o){if(this._reader?.root.scrollTop>0&&this._mc?.surface===\"panic\")return;"]], 'the scrolled escape answer receives its real mouse click'],
   ['u16-band-restoration-lost', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
     // (v1.435.0: the page's usual band is `_fold`'s, so that is what must end with the catch; the 186 px are a story's alone)
-    [['this.H>500&&!(this._defensePressure&&', 'this.H>500&&!((this._caught||=!!this._defensePressure)&&']], 'the result transition restores the usual band'],
+    [['this._caughtQ=!!this._defensePressure&&(this._caughtQ||', 'this._caughtQ=this._caughtQ||!!this._defensePressure&&(']], 'the result transition restores the usual band'],
   ['u16-band-ends-at-pick', 'defending-landing.spec.ts', 'D-433: at 390x631 the smaller live band',
-    [['this.isMobile()&&!!this._defensePressure&&this._layerOn("card")', 'this.isMobile()&&!!this._defensePressure&&this._landMode==="defense"&&this._layerOn("card")']],
+    [['_phoneCatch(){return this.isMobile()&&this._caught()}', '_phoneCatch(){return this.isMobile()&&this._landMode==="defense"&&this._caught()}']],
     'at the pick the small band holds'],
   ['d370-calm-landing-concedes', 'defending-landing.spec.ts', 'U16 b: a calm phone defender',
-    [['this.isMobile()&&!!this._defensePressure&&this._layerOn("card")', 'this.isMobile()&&this._landMode==="defense"&&this._layerOn("card")']],
+    [['_phoneCatch(){return this.isMobile()&&this._caught()}', '_phoneCatch(){return this.isMobile()&&this._landMode==="defense"&&this._layerOn("card")}']],
     'a calm phone defender keeps the usual band'],
   // D-370 (2), D-325: a published question never moves for its film; the hold waits for the node's content chunk.
-  // v1.253.0: retargeted, and they name the assertion they turn red; the test checks the late film stays unmounted before it checks the answers.
+  // v1.253.0: retargeted, and they name the assertion they turn red. (v1.435.0: a late film comes in over the question, so the answers are what moves.)
   ['d370-late-film-unheld-390', 'reading-media-placement.spec.ts', '390px a film chunk landing after 2.6s',
-    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
+    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'the published answers never move'],
   ['d370-late-film-unheld-1440', 'reading-media-placement.spec.ts', '1440px a film chunk landing after 2.6s',
-    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'past the ceiling the late film does not mount while the question is live'],
+    [['o&&!o.done&&a<=0&&!this._readerPin&&this._filmPending()', '!1']], 'the published answers never move'],
   // U47 d (owner, 2026-10-27): a landing asks with its question alone; "Answer for Points", or a tap on the
   // question, shows today's card for the rest of the landing. Each control dies at one covered-card claim.
   ['u47-arrives-shown', 'covered-card.spec.ts', 'U47 d a landing asks with its question alone.*\\(390\\)',
@@ -529,6 +529,10 @@ export const controls = [
     [['_readerReserve(e){let t=0', '_readerReserve(e){let t=12']], 'the reader runs to the fold'],
   // U104 (owner, 2026-11-06): a card with no video has nothing to dismiss.
   // U104 (v1.252.0): an asking card is fitted inside the pass that measures it, or a pane slide reads a wrapped line.
+  ['film-suggest-which-lost', 'film-suggest.spec.ts', 'about that move at 390',
+    [['We only show a video that teaches exactly this move. Paste its link', "Paste the video's link"]], 'the form says which video is shown'],
+  ['film-none-full-size', 'film-suggest.spec.ts', 'about that move at 1440', [], 'a low strip',
+    [['.ng-film-none{aspect-ratio:auto;', '.ng-film-none{']]],
   ['film-none-close-back', 'film-suggest.spec.ts', 'about that move at 1440',
     [['if(e.length){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")', 'if(1){let m=document.createElement("button");m.type="button",m.setAttribute("data-film-close","1")']],
     'nothing to dismiss: no ✕'],
@@ -879,6 +883,7 @@ export const controls = [
     [['return t!==!!this._progressStorageError&&this._paintBadge(),e}', 'return e}']],
     'the write refused: the card says so at once'],
   // the PR's e2e-full (the foot 36 px up): the crowd check blind to the card's arrows, which hang outside their nav's box
+  // (RECORDED NON-KILL since v1.435.0: a question taken up is brought up clear of the foot at 1024x768, so no control of the foot comes near its arrows)
   ['crowd-arrows', 'card-section.spec.ts', 'its arrows tight in their lanes .1024x768.',
     [['...this._landSurfaces(),...this._landNavEl?.children||[],this._replayEl', '...this._landSurfaces(),this._replayEl']],
     "every point of Previous's target is Previous's"],
@@ -1003,8 +1008,7 @@ export const controls = [
   ['fault2-old-box-kept-touch', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch the landing waits, and the window has changed its size',
     [[':this._cardsComing()&&s&&i?.at===window.innerWidth+"x"+window.innerHeight?[i]:[])', ':this._cardsComing()&&s&&i?[i]:[])']], 'after a resize the old box takes no press away from the map'],
   // ...AND ITS QUESTION'S, WHILE THEY ARE HELD; AND ONLY A WAIT THAT LAYS CARDS BY ITSELF HAS SUCH A PLACE
-  ['fault2-only-the-row-asked', 'card-faults-2.spec.ts', 'G0, while the cards come, 1280x800, mouse the question is held with the hand',
-    [['[...document.querySelectorAll("[data-reader-pending]")].filter(', '[this.optionsRef.current].filter(']], "a press on the held question's place: the roll is still on, at its place and address"],
+  // (RETIRED in v1.435.0: fault2-only-the-row-asked, the next one at 1280x800. The question lies under the first screen there, so no press meets its place)
   ['fault2-only-the-row-asked-touch', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch the question is held with the hand',
     [['[...document.querySelectorAll("[data-reader-pending]")].filter(', '[this.optionsRef.current].filter(']], "a press on the held question's place: the roll is still on, at its place and address"],
   ['fault2-hand-put-away-still-asked', 'card-faults-2.spec.ts', 'G0, while the cards come, 1280x800, mouse the hand put away with its cross',
@@ -1231,7 +1235,23 @@ export const controls = [
   // THE SPACE ABOVE THE MOVES (v1.432.0, v1.435.0): fold.spec.ts; the map's share, which needs no browser, in fold_mutants.mjs. The rows of the draw,
   // its event and the picks nobody was shown went with them
   ['fold-catch-under-a-large-map', 'fold.spec.ts', 'a live catch has its question under the map.*1280x800',
-    [['return this.H>500&&!(this._defensePressure&&this._layerOn("card"))}', 'return this.H>500}']], 'the catch\'s own page is the one it always had'],
+    [['return this.H>500&&!this._caught()}', 'return this.H>500}']], 'the catch\'s own page is the one it always had'],
+  // THE CATCH'S PAGE IS ITS OWN TO ITS END: its question put away, on a computer and on a phone; and no exception where nothing was asked
+  ['fold-catch-ends-with-its-question', 'fold.spec.ts', 'a question put away in a live catch.*1440x900',
+    [['(this._caughtQ||this._layerOn("card"))', 'this._layerOn("card")']], 'the escapes, the map.s share and the page stand as they did'],
+  ['fold-catch-ends-with-its-question-phone', 'fold.spec.ts', 'a question put away in a live catch.*390x844',
+    [['(this._caughtQ||this._layerOn("card"))', 'this._layerOn("card")']], 'the escapes, the map.s share and the page stand as they did'],
+  ['fold-escapes-take-the-questions-room', 'fold.spec.ts', 'a question put away in a live catch.*390x631',
+    [['h._layerOn("card")||(k=H+(this.caughtY??k-H))', '0']], 'the escapes, the map.s share and the page stand as they did', null, 'reader.js'],
+  ['fold-catch-without-a-question', 'fold.spec.ts', 'caught with the questions put away before it',
+    [['(this._caughtQ||this._layerOn("card"))', '!0']], "the map's share"],
+  // THE FOCUS STAYS IN THE QUESTION AS THE ORDER CHANGES: moved without moveBefore; not given back where there is none; the pane left where Chrome's took it
+  ['fold-question-taken-out-to-move', 'fold.spec.ts', 'the focus stays in the question as the order changes, at 1440x900',
+    [['a=s.moveBefore;a?', 'a=0;a?']], 'told once, as it was given', null, 'reader.js'],
+  ['fold-focus-not-given-back', 'fold.spec.ts', 'in a browser without moveBefore, at 390x844',
+    [['a?r.scrollTop=o:n.focus({preventScroll:!0})', 'a&&(r.scrollTop=o)']], 'has the focus, in the low window and back in the high one', null, 'reader.js'],
+  ['fold-pane-follows-the-focus', 'fold.spec.ts', 'the focus stays in the question as the order changes, at 390x844',
+    [['a?r.scrollTop=o:n.focus(', 'a?0:n.focus(']], 'the page is scrolled no other way than without a focus', null, 'reader.js'],
   ['fold-story-on-a-large-map', 'fold.spec.ts', 'a story keeps the question under the moves',
     [['this.over("_fold",()=>()=>!1)', '0']], 'the map\'s share under a story', null, 'intro.js'],
   ['fold-move-film-unmarked', 'fold.spec.ts', 'whatever opens a film carries data-film-play',
@@ -1296,7 +1316,7 @@ export const controls = [
   ['fold-question-met-before-the-video', 'fold.spec.ts', 'Tab, a screen reader and the index.*390x631',
     [['h._landStackEl,h._landNavEl])m&&m.parentElement===i&&', 'h._landStackEl,h._landNavEl])!1&&m.parentElement===i&&']], 'as they stand', null, 'reader.js'],
   ['fold-index-in-the-old-order', 'fold.spec.ts', 'Tab, a screen reader and the index.*1440x900',
-    [['&&(K?_t.after(bt):_t.before(bt))', '&&_t.before(bt)']], 'as they stand', null, 'reader.js'],
+    [['&&ke(n,Pt,Nt,C),h._landNavEl&&', '&&ke(n,Pt,Nt,!1),h._landNavEl&&']], 'as they stand', null, 'reader.js'],
   ['fold-paging-jumps-to-the-question', 'fold.spec.ts', 'the paging keys turn the pages.*390x631',
     [['?Math.min(o,n+c):Math.max(o,Math.min(a,n+c))', '?o:Math.max(o,Math.min(a,n+c))']], 'a page at a time', null, 'reader.js'],
   ['fold-paging-stuck-at-the-question', 'fold.spec.ts', 'the paging keys turn the pages.*1280x800',

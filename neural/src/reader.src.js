@@ -89,12 +89,12 @@ const UPRIGHT = /^standing (?!guard)|clinch/i;
 /** `b` comes after `a` in the page */
 const stands = (a, b) => !!(a.compareDocumentPosition(b) & 4);
 // `el` to its place beside `ref`, and the keyboard's focus stays in it: moveBefore never takes it out, so nothing is announced again; in a browser
-// without it, a node taken out and put back has lost the focus, and what had it gets it back, without a scroll.
-const put = (ref, el, after) => {
-  const box = ref.parentElement, had = document.activeElement;
-  if (box.moveBefore) return box.moveBefore(el, after ? ref.nextSibling : ref);
-  after ? ref.after(el) : ref.before(el);
-  if (el.contains(had)) had.focus({ preventScroll: true });
+// without it, a node taken out and put back has lost the focus, and what had it gets it back. `pane` stays where it is scrolled to: Chrome's
+// moveBefore brings what has the focus into view at the next layout (987px at 1440x900), which the write asks for before it sets the place.
+const put = (pane, ref, el, after) => {
+  const box = ref.parentElement, had = document.activeElement, top = pane.scrollTop, own = box.moveBefore;
+  if (own) box.moveBefore(el, after ? ref.nextSibling : ref); else after ? ref.after(el) : ref.before(el);
+  if (el.contains(had)) { if (own) pane.scrollTop = top; else had.focus({ preventScroll: true }); }
 };
 // D-338 (owner): one close icon, the same on every width, and a closed section becomes a
 // light label (its glyph above its name, no box). Both faces live in the one toggle and CSS
@@ -2157,11 +2157,11 @@ class Reader {
       // (D-501: that reloads a player), so what belongs to the question does, and only when the page's order changes.
       let last = home;
       for (const el of [card, this.gameSections[1].card, a._landStackEl, a._landNavEl]) if (el && el.parentElement === game) {
-        if (fold !== stands(fold ? last : home, el)) put(fold ? last : home, el, fold);
+        if (fold !== stands(fold ? last : home, el)) put(root, fold ? last : home, el, fold);
         last = el;
       }
       const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;
-      if (filmRow && askRow && fold !== stands(filmRow, askRow)) put(filmRow, askRow, fold);
+      if (filmRow && askRow && fold !== stands(filmRow, askRow)) put(toc, filmRow, askRow, fold);
       if (a._landNavEl && showCard) {
         // Long answers keep their outside arrows beside the visible face.
         const cardTop = top + cardY - root.scrollTop;

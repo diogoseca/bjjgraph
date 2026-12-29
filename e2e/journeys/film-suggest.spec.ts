@@ -24,7 +24,8 @@ import { journey } from "../dsl"
  * Red-proof is recorded at the foot of this file.
  */
 
-const VIDEO_PLACEHOLDER = "Paste the video's link, and the second the move starts if you know it."
+// (its first sentence stood on the card until v1.435.0; here it is read before the link is fetched)
+const VIDEO_PLACEHOLDER = "We only show a video that teaches exactly this move. Paste its link, and the second the move starts if you know it."
 const ISSUE_PLACEHOLDER = "What’s wrong, missing or confusing? Where were you when you noticed?"
 const FILM = "[data-land-film]", NONE = FILM + " .ng-film-none", SUGGEST = NONE + " [data-film-suggest]"
 
@@ -75,7 +76,6 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
       return { id: n.id, name: a.graphName(n) }
     })
     await expect(page.locator(NONE + " b")).toHaveText("No video of this move yet")
-    await expect(page.locator(NONE + " span")).toHaveText("We only show a video that teaches exactly this move. Know one?")
     await expect(page.locator(SUGGEST)).toHaveText("Suggest a video")
     await expect(page.locator(FILM + " .ng-current-title"), "the card names the move").toContainText(shown.name)
     await expect(page.locator(FILM + " footer"), "and its seat").toContainText("Top")
@@ -92,7 +92,7 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
     const ctx = page.locator("[data-feedback-ctx]")
     await expect(ctx, "the move rides along by default").toBeChecked()
     await expect(ctx.locator("..")).toHaveText("about: " + shown.name)
-    await expect(page.locator("[data-feedback-text]"), "the form asks for the link and the second").toHaveAttribute("placeholder", VIDEO_PLACEHOLDER)
+    await expect(page.locator("[data-feedback-text]"), "the form says which video is shown, and asks for the link and the second").toHaveAttribute("placeholder", VIDEO_PLACEHOLDER)
     await j.clickByMouse("[data-feedback-text]", "the Feedback text box")
     await page.keyboard.type("  https://youtu.be/ddddddddddd?t=42  ")
     await j.clickByMouse("[data-feedback-send]", "send the suggestion")
@@ -123,5 +123,6 @@ for (const vp of [{ width: 1440, height: 900 }, { width: 390, height: 844 }]) {
 //   (v1.253.0, #354's review finding 2: the three rows above were retargeted after later edits moved their minified targets, and killed
 //   again at their claims against a green baseline.)
 //   video-suggestion-seat-lost .. the report drops its seat (v1.252.1) ........... killed
-//   film-none-full-size ......... the strip a clip's 16:9 again (v1.435.0)
+//   film-none-full-size ......... the strip a clip's 16:9 again (v1.435.0) ....... killed
+//   film-suggest-which-lost ..... the form asks for any video (v1.435.0) ......... killed
 // No surviving controls.
