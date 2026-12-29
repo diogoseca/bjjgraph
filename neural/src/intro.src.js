@@ -213,6 +213,7 @@ export class Intro {
     this.undo.push(() => { root.remove(); style.remove(); this.hides.remove(); a._reader?.layout(); });
     a._reader?.layoutNow();   // asked for on an article, whose newcomer has a line above the cards: not under a story (reader.src.js)
     this.dev.stand(true); this.undo.push(() => this.dev.stand(false));
+    a._endStory = () => this.stop();   // a step that is the router's (`_step`, app.src.jsx): over at once, not when the router's page has come
     a._life?.signal.addEventListener("abort", () => this.stop(), { once: true });   // the app goes (a sign-in mounts a new one): its story with it
     // the app's beats, from a queue: a win and the next roll can fall into one frame, and none may be missed
     this.over("fx", (was) => (beat, props) => { const r = was.call(a, beat, props); this.heard(beat, props); return r; });
@@ -327,7 +328,7 @@ export class Intro {
     for (const id of this.timers) clearTimeout(id);
     const a = this.app;
     for (const f of this.undo.reverse()) try { f(); } catch (e) { console.warn("[intro]", e); }
-    if (a.__ngDestroyed) return;
+    if (a.__ngDestroyed || a._routed) return;   // (`_routed`: the entry's page is on its way, and the address is that entry's already)
     if (a._camOpen === this.pair) a._camOpen = null;
     if (this.first && a.currentPos == null) a.introDone = false;   // broken before its place landed: the page has the app's own opening after all
     if (!a._edge && a._beltArtLoad) import(a._appAsset("edge-line.js")).then((m) => m.installEdgeLine(a), () => {});

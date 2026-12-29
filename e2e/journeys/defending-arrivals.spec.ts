@@ -270,7 +270,7 @@ test('a shared list link opens its defending item without a catch', async ({ pag
 // naturally empty event stream before the landing card arrives. Reverting the
 // nullish empty-stream read reproduces beats.filter on unchanged base 45cf.
 // A new journey and cleared pressure are required BEFORE releasing the payload.
-// (v1.435.6: Back was that step; the app answers Back itself now, with its cards at hand, so the router's own navigation is it.)
+// (v1.435.8: Back was that step; the app answers Back itself now, with its cards at hand, so the router's own navigation is it.)
 test('article links, Back and Forward start fresh journeys after a catch', async ({ page }) => {
   const { j, previous } = await caught(page)
   await expect(page.locator(READY)).toHaveAttribute('data-reader-path', '/' + ID + '/Defender')

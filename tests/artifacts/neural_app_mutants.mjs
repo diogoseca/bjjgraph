@@ -42,19 +42,33 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
-  // BACK AND FORWARD KEEP THE APP (v1.435.6, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
+  // BACK AND FORWARD KEEP THE APP (v1.435.8, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
   ['back-both-answer', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
-    [['this._ownHead(this._reader?.cache.get(this._reader.path))})),!0}', 'this._ownHead(this._reader?.cache.get(this._reader.path))})),!1}']], 'nothing goes away, no second answer'],
+    [['p(this._reader?.cache.get(this._reader.path)))),!0}', 'p(this._reader?.cache.get(this._reader.path)))),!1}']], 'nothing goes away, no second answer'],
   ['back-router-late-page', 'back-keeps-app.spec.ts', 'a step the router is still fetching',
-    [['if(this._routed||(this._routed=', 'if(0||(this._routed=']], "the last entry's page, with its own head"],
+    [['h=this._routed||(this._routed=', 'h=0||(this._routed=']], "the last entry's page, with its own head"],
   ['back-story', 'introduction.spec.ts', 'Back while a story stands',
     [['.test(location.pathname)||!!document.getElementById("ng-intro")', '.test(location.pathname)']], 'a new app answers a step out of a story'],
+  ['back-story-stays', 'introduction.spec.ts', 'Back while a story stands, onto a page that is slow',
+    [['&&this._endStory?.()', '&&0']], "the story is over, the entry's address stands"],
+  ['back-story-writes', 'introduction.spec.ts', 'Back while a story stands, onto a page that is slow',
+    [['t.__ngDestroyed||t._routed||(', 't.__ngDestroyed||(']], "the entry's address stands", null, 'intro.js'],
   ['back-map-mark-unread', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
-    [['let l=history.state?.ngMap;if(this._routed', 'let l=0;if(this._routed']], 'Forward'],
+    [['let l=history.state?.ngMap,h=this._routed', 'let l=0,h=this._routed']], 'Forward'],
   ['back-map-stays-lit', 'back-keeps-app.spec.ts', 'from a page of ideas Back',
-    [['this._leaveRollForReference(),this.clearFocus(),this._roam=!1', 'this._leaveRollForReference(),this._roam=!1']], 'the map alone, nothing lit'],
+    [['(l||h)&&(this._leaveRollForReference(),this.clearFocus())', '(l||h)&&this._leaveRollForReference()']], 'the map alone, nothing lit'],
   ['back-session-kept', 'back-keeps-app.spec.ts', 'a practice card open in the drawer',
-    [['this._leaveRollForReference(),this.clearFocus(),this._roam=!1', 'this.clearFocus(),this._roam=!1']], "the drawer opened again leaves the address the map's"],
+    [['(l||h)&&(this._leaveRollForReference(),this.clearFocus())', '(l||h)&&this.clearFocus()']], "the drawer opened again leaves the address the map's"],
+  // (a step handed to the router: what the player left is over then, not when the router's page has come)
+  ['back-left-game-runs-on', 'back-keeps-app.spec.ts', 'the game that was left, phone (caught|a move under way)',
+    [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the game that was left does nothing more'],
+  ['back-left-load-goes-on', 'back-keeps-app.spec.ts', 'the game that was left, computer a page still loading',
+    [['h){this._dropReading();return}', 'h)return;']], 'the entry gone back to is still it'],
+  ['back-left-opening', 'back-keeps-app.spec.ts', 'the front page left in the middle of its opening',
+    [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'no game begins on the page that was left'],
+  // (two ends stop the walk, the drawer's close and the roll's: without both, as when the hand-over came before them)
+  ['back-left-walk', 'back-keeps-app.spec.ts', 'practice, and Back onto',
+    [['this.setDeckOpen(!1),this._legalPushNext', 'this._routed||this.setDeckOpen(!1),this._legalPushNext'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
   ['back-dialog-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
     [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closePlayConfirm(),this.setDeckOpen(!1),this._legalPushNext']], 'the dialog goes with the step'],
   ['back-question-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
@@ -68,7 +82,7 @@ export const controls = [
   ['back-older-router-unheard', 'back-keeps-app.spec.ts', 'a router that asks nobody',
     [['"popstate",()=>{o||this._step(),o=!1}', '"popstate",()=>{o=!1}']], 'one answer, and the roll filed'],
   ['back-router-files', 'map-press-closes-page.spec.ts', '390x631.*a roll played, then Back onto a category',
-    [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl();let l=history.state']], "the new app's Last rolls holds the roll, once"],
+    [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl();let l=history.state'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], "the new app's Last rolls holds the roll, once"],   // (the second: the end of what was left files it too)
   ['back-shelf', 'map-press-closes-page.spec.ts', '390x631.*a roll played, then Back onto a category',
     [['=this._pastRolls&&this._pastRolls.length?{owner:this._progressOwner', '=0&&this._pastRolls.length?{owner:this._progressOwner']], "the new app's Last rolls holds the roll, once"],
   // (what a step leaves lit, begun, scrolled and in the head, and what it adds)
@@ -77,13 +91,17 @@ export const controls = [
   ['back-settings-roll', 'ruleset-switch.spec.ts', 'Back with Settings still open',
     [['this._giMoved=!1,this.closePlayConfirm()', 'this.closePlayConfirm()']], 'no roll begun on the way out'],
   ['back-place-kept', 'back-keeps-app.spec.ts', 'a page comes back at its top',
-    [['(h&&(h.path=null),this._readArticle(', '(this._readArticle(']], 'from the closed map'],
+    [['(d&&(d.path=null),this._readArticle(', '(this._readArticle(']], 'from the closed map'],
   ['back-head-stale', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
-    [['d===location.pathname&&this._ownHead(this._reader?.cache.get(this._reader.path))', '0']], "the head is the entry's own"],
+    [['p(this._reader?.cache.get(this._reader.path))', 'p()']], "the head is the entry's own"],
+  ['back-map-head', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
+    [['this._ownHead(),d?.page(f).then(p,()=>{}))', 'this._ownHead(),d?.page(f).then(()=>p(),()=>{}))']], 'its description, its shared address and its data'],
+  ['back-not-said', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
+    [['this._ownHead(m),this._reader?.say(document.title)', 'this._ownHead(m)']], 'its title is said aloud'],
   ['back-head-arrival', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
     [['r.cache.forEach(l=>{l.head=o(document)}),', '']], "the arrival's own again"],
   ['back-head-map', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
-    [['this._closePage(),this._ownHead())', 'this._closePage())']], "the canonical link is the site's root"],
+    [['this._closePage(),this._ownHead(),d?.page(f).then(p,()=>{}))', 'this._closePage(),d?.page(f))']], "the canonical link is the site's root"],
   // (a question taken up earlier in the tab: the page a step brings, and a video that comes late over it; the hold is the reader's, v1.435.1)
   ['back-goes-after-its-question', 'back-keeps-app.spec.ts', 'after a question was taken up, Back and Forward',
     [['R&&et&&(et.seen||et.answered||t.scrollTop)&&', 'R&&et&&'], ['&&it.dataset.readerPending!==""?', '?']], 'the page stands at its top', null, 'reader.js'],
@@ -737,6 +755,9 @@ export const controls = [
   // with that wait gone, at the label's own deadline.
   ['winbar3-m10-no-deadline-timer', 'map-sleeps.spec.ts', "due: the pointer's label goes half a second",
     [['this._zzTo=setTimeout(', 'this._zzTo=(()=>0)(']], 'the name goes'],
+  // a dealt move's name that had to go waits half a second with no deadline of its own: nothing wakes the sleeping map to write it again
+  ['map-sleeps-names-no-return', 'map-sleeps.spec.ts', 'due: a name that had to go comes back half a second later',
+    [['for(let p of d.values())this._before(p+.5);', '']], 'the names are back'],
   // the hover's pulse and the roll's, held to the browser's own frames (`browserFrames`): one that skips frames, one that stops short,
   // one that begins 0.3 s late with the map awake (so in its right place from then on: only its first frame tells).
   ...[['hover', 'hoverpulse: a resting mouse sends a pulse'], ['roll', 'rollpulse: over a roll']].flatMap(([k, title]) => [
@@ -1410,7 +1431,7 @@ export const controls = [
     [['$?p.center-z/2:', '']], "it begins at the video's edge", null, 'reader.js'],
   ['fold-question-met-before-the-video', 'fold.spec.ts', 'Tab, a screen reader and the index.*390x631',
     [['h._landStackEl,h._landNavEl])m&&m.parentElement===i&&', 'h._landStackEl,h._landNavEl])!1&&m.parentElement===i&&']], 'as they stand', null, 'reader.js'],
-  // (v1.435.6: a row of the index that is out of the page has no order)
+  // (v1.435.8: a row of the index that is out of the page has no order)
   ['index-row-out-of-the-page', 'index-row.spec.ts', 'from the page of (an idea|a system) a link brings its place',
     [['if(Nt?.isConnected&&Lt?.isConnected&&R!==ke(Nt,Lt)', 'if(Nt&&Lt&&R!==ke(Nt,Lt)']], 'the place comes', null, 'reader.js'],
   ['fold-index-in-the-old-order', 'fold.spec.ts', 'Tab, a screen reader and the index.*1440x900',

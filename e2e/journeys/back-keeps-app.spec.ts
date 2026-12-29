@@ -4,7 +4,7 @@ import { resolve } from "node:path"
 import { journey } from "../dsl"
 
 /**
- * BACK AND FORWARD ARE ANSWERED ONCE, BY THE APP THAT IS UP (v1.435.6)
+ * BACK AND FORWARD ARE ANSWERED ONCE, BY THE APP THAT IS UP (v1.435.8)
  *
  * Found by pressing today's app: Mount, a link to Reverse Mount, Back. The page of Mount stood after 3 to 22 ms; at 190 to 250 ms the
  * article, the hand and the map were all gone, the map built itself up as on a first visit, and the article was back at 1.3 to 1.5 s.
@@ -56,6 +56,8 @@ async function step(page: Page, dir: "goBack" | "goForward", want: string | null
 }
 const KEPT = { frames: ["the same app, article, map"], asked: [], nav: 0 }
 const head = (page: Page) => page.evaluate(() => ({ title: document.title, canonical: document.querySelector<HTMLLinkElement>("head link[rel=canonical]")?.href, description: document.querySelector<HTMLMetaElement>("head meta[name=description]")?.content, shared: document.querySelector<HTMLMetaElement>('head meta[property="og:url"]')?.content, data: [...document.querySelectorAll('head script[type="application/ld+json"]')].map((e) => e.textContent!.length) }))
+/** a step's page is named aloud, as the router names it */
+const said = (page: Page) => expect.poll(() => page.evaluate(() => [...document.querySelectorAll("[role=status].ng-sr-only")].some((e) => e.textContent === document.title)), { message: "its title is said aloud" }).toBe(true)
 /** the same, read from the page's own HTML as it is served: what a step must leave in the head */
 const own = (page: Page, path: string) => page.evaluate(async (path) => {
   const d = new DOMParser().parseFromString(await (await fetch(path)).text(), "text/html").head, at = (q: string, a: string) => d.querySelector(q)?.getAttribute(a)
@@ -63,7 +65,8 @@ const own = (page: Page, path: string) => page.evaluate(async (path) => {
 }, path)
 /** the address of one of the open page's own sections, some way down */
 const section = (page: Page) => page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] [data-source-id]")].filter((e) => /^H[23]$/.test(e.tagName) && e.getClientRects().length)[2]?.dataset.sourceId)
-const up = async (page: Page, path: string) => { await expect(page.locator(READY)).toHaveAttribute("data-reader-path", path, { timeout: 30_000 }); await page.evaluate(() => (window as W).__neural.advance(3000)) }
+/** (an app that has just come has its map before its camera, and cannot be run yet: 10 of 80 runs broke off there where two apps answer one step) */
+const up = async (page: Page, path: string) => { await expect(page.locator(READY)).toHaveAttribute("data-reader-path", path, { timeout: 30_000 }); await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; if (!a?.nodes || !a.cam) return false; a.advance(3000); return true }), "the app of the page can run").toBe(true) }
 const frame = (page: Page) => page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r))))
 /** the question, the video and the place of the page that is up */
 const stands = (page: Page) => page.evaluate(() => {
@@ -71,11 +74,12 @@ const stands = (page: Page) => page.evaluate(() => {
   return { up: r.root.dataset.readerReady === "true" && r.path === location.pathname && !!q && !q.hasAttribute("data-reader-pending"), path: r.path, open: !!q && !a._landAsk, answered: !!a._landQ?.answered, q: q ? Math.round(q.getBoundingClientRect().top) : 0,
     film: (a._landFilmEl?.getClientRects()[0]?.height || 0) > 200, made: !!a._landFilmEl, hand: Math.round(document.querySelector("#reader-hand-body [data-tech]")?.getBoundingClientRect().top ?? 0), scroll: Math.round(r.root.scrollTop), most: w.__most ?? 0, same: !!w.__one }
 })
-/** the page at `path` is there and at rest, its question with it, and its video too (or its video's file alone, or neither) */
+/** the page at `path` is there and at rest, its question with it, and its video too (or its video's file alone, or neither). Seen once is there: asked
+ *  a second time it was gone again in 3 of 300 runs, for with the moves put away a card file that comes late draws the question anew, held for its video as at first */
 async function brought(page: Page, j: ReturnType<typeof journey>, path: string, film: "film" | "made" | "none" = "film") {
   const there = async () => { const s = await stands(page); return s.up && s.path === path && (film === "none" || s[film]) }
-  for (let i = 0; i < 400 && !await there(); i++) { await j.advance(40); await frame(page) }
-  expect(await there(), `premise: ${path} is there, with its question (video: ${film})`).toBe(true); if (film !== "none") await j.readerLayoutSettled()
+  let is = await there(); for (let i = 0; i < 400 && !is; i++) { await j.advance(40); await frame(page); is = await there() }
+  expect(is, `premise: ${path} is there, with its question (video: ${film})`).toBe(true); if (film !== "none") await j.readerLayoutSettled()
 }
 /** The next page's win chances take 0.9 s, as they do for a player: on the tests' clock they are finished at once, and its question was laid out before its video came. */
 const slow = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, o = a._odds, { ready, finish } = o, wait = a._waitForOdds; o.ready = o.finish = () => false
@@ -117,7 +121,7 @@ for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { n
       await arm(page); await page.evaluate(() => { const w = window as W; w.__cam = []; addEventListener("popstate", () => queueMicrotask(() => { const c = w.__neural.cam; w.__cam.push(c && [c.cx, c.cy, c.vw]) }), { capture: true, once: true }) })
       const did = await step(page, dir, want)
       expect(did, `${dir}: nothing goes away, no second answer`).toEqual(KEPT)
-      expect(await head(page), `${dir}: the head is the entry's own (title, canonical link, description, shared address, data)`).toEqual(was)
+      expect(await head(page), `${dir}: the head is the entry's own (title, canonical link, description, shared address, data)`).toEqual(was); await said(page)
       const began = await page.evaluate(() => (window as W).__cam[0])
       expect(began.map((v: number) => +v.toFixed(3)), `${dir}: the camera sets out from where it stood`).toEqual([from.x, from.y, from.vw].map((v) => +v.toFixed(3)))
       await page.evaluate(() => (window as W).__neural.advance(6000)); const rest = await cam()
@@ -134,9 +138,10 @@ for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { n
     const entries = await page.evaluate(() => history.length)
     expect(await step(page, "goBack", MOUNT), "Back").toEqual({ ...KEPT, frames: expect.not.arrayContaining([expect.stringMatching(/another app|no app|no map/)]) })
     const did = await step(page, "goForward", null, "/")
-    expect(did.frames.filter((f: string) => /another app|no app|no map/.test(f)), "Forward").toEqual([]); expect(did.asked).toEqual([])
+    expect(did.frames.filter((f: string) => /another app|no app|no map/.test(f)), "Forward").toEqual([]); expect([did.asked, did.nav], "the root is read once, by the app, for its head: the router does not walk").toEqual([["/"], 0])
     expect(await alone(page), "Forward: the map alone, with the site's own title").toEqual({ article: false, hand: 0, question: false, lit: 0, stands: null, title: SITE_TITLE })
     expect((await head(page)).canonical, "...and the canonical link is the site's root").toBe("https://bjjgraph.org/")
+    const { title: _, ...root } = await own(page, "/"); await expect.poll(() => head(page), { message: "...and so are its description, its shared address and its data" }).toMatchObject(root); await said(page)
     expect(await page.evaluate(() => history.length)).toBe(entries)
   })
 
@@ -292,13 +297,13 @@ test("from a page of ideas Back onto the closed map leaves the map alone: its li
   await page.keyboard.press("Escape"); await shut(page)
   await open(page, "/Principles/Frames"); await up(page, "/Principles/Frames")
   await expect.poll(() => page.evaluate(() => (window as W).__neural._focusIdxSet?.size || 0), "premise: a page of ideas lights its techniques").toBeGreaterThan(3)
-  const did = await step(page, "goBack", null, "/"); expect(did.frames.filter((f: string) => /another app|no app|no map/.test(f))).toEqual([]); expect(did.asked).toEqual([])
+  const did = await step(page, "goBack", null, "/"); expect(did.frames.filter((f: string) => /another app|no app|no map/.test(f))).toEqual([]); expect([did.asked, did.nav], "the root is read once, for its head").toEqual([["/"], 0])
   expect(await alone(page), "the map alone, nothing lit").toEqual({ article: false, hand: 0, question: false, lit: 0, stands: null, title: SITE_TITLE })
   expect(await step(page, "goForward", "/Principles/Frames"), "...and Forward is the page again").toMatchObject({ asked: [], nav: 0 })
 })
 
 // A PAGE OF IDEAS LIGHTS ITS TECHNIQUES AND DIMS THE REST OF THE MAP, and the page after it is another page: whichever way it comes, by Back or
-// by a link of the article's own (whose lights stayed before v1.435.6 too), the lights go with the page that lit them.
+// by a link of the article's own (whose lights stayed before v1.435.8 too), the lights go with the page that lit them.
 for (const [kind, path] of [["an idea", "/Principles/Frames"], ["a system", "/Systems/10th-Planet-Half-Guard-Bottom-System"]] as const) for (const way of ["Back", "a link"] as const)
   test(`from the page of ${kind}, ${way} onto a place: its lights go with it`, async ({ page }) => {
     const j = journey(page); await j.boot(MOUNT); await up(page, MOUNT); await open(page, path); await up(page, path)
@@ -448,6 +453,103 @@ test("a step the router is still fetching, and a quick one after it: the last on
   await page.evaluate(() => { (window as W).__neural.__first = true; history.back(); setTimeout(() => history.forward(), 150) })
   await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a?.nodes && !a.__first }), { message: "premise: the router's own answer came", timeout: 30_000 }).toBe(true); await page.waitForTimeout(2500)
   await up(page, MOUNT); const h = await head(page); expect([new URL(page.url()).pathname, new URL(h.canonical!).pathname, h.title === await page.evaluate((p) => (window as W).__neural._pageTitle(p), MOUNT)], "the last entry's page, with its own head").toEqual([MOUNT, MOUNT, true])
+})
+
+// THE GAME THAT WAS LEFT IS OVER AS A STEP IS HANDED TO THE ROUTER, NOT WHEN THE ROUTER'S PAGE HAS COME. Found by pressing the app: until that page was there, the game
+// and the reader ran on under the new address. A question's clock ran out after the player had gone, and the miss they never gave was STORED; a move under way landed
+// and wrote its place over the entry they had gone back to; a page still loading at one of its sections did the same. The router's page is held back here, and the
+// app that is still up gets 20 s of its own clock meanwhile. (Pausing it is not enough: a question's clock never pauses.)
+const HALF = "/Positions/Half-Guard/Bottom", CAUGHT = "Loop Choke from Half Guard|Defender"
+/** everything this browser keeps, every entry whole; apart from it the day's rolls, for a roll that was played is filed by the step, and without the time of the last write (`updatedAt`, `savedAt`) */
+const kept = (page: Page) => page.evaluate(() => {
+  let rolls = 0; const all: W = {}, bare = (o: W): W => o && typeof o === "object" ? (Array.isArray(o) ? o.map(bare) : Object.fromEntries(Object.entries(o).flatMap(([k, v]: W) => k === "updatedAt" || k === "savedAt" ? [] : k === "rollDays" ? (rolls += Object.values(v as Record<string, number>).reduce((x, y) => x + y, 0), []) : [[k, bare(v)]]))) : o
+  for (const k of Object.keys(localStorage).sort()) { const v = localStorage.getItem(k)!; try { all[k] = bare(JSON.parse(v)) } catch { all[k] = v } } return { all, rolls }
+})
+/** the page at `path` answers when `let_` is called, not before */
+async function heldBack(page: Page, path: string) { let let_ = () => {}; const gate = new Promise<void>((ok) => (let_ = ok)); await page.route((u) => u.pathname === path, async (r) => { await gate; await r.fallback() }); return let_ }
+/** From the router's entry `to` to a place, a move chosen there; `caught`: the opponent has answered it with a finish, and its question is taken up, its clock running. */
+async function played(page: Page, j: ReturnType<typeof journey>, how: "a move under way" | "caught") {
+  await open(page, HALF); await up(page, HALF); await j.hydrateAll()
+  await page.evaluate(() => {
+    const a = (window as W).__neural; a.aiSkill = .13; a.maxMoves = 11
+    for (const [k, v] of Object.entries({ resolve: [.999], outcome: [0], "opp-finish": [0], "opp-sub-pick": [.75], "opp-pick": [0], escape: [0] })) a.rig(k, v)
+    a._optionCards.find((c: W) => c.opt.node.t === "Half Guard to Back Take" && !c.opt.threat).card.setAttribute("data-back-commit", "")
+  })
+  await page.locator("[data-back-commit] .ng-choice-title-button").scrollIntoViewIfNeeded(); await j.readerLayoutSettled(); await j.clickByMouse("[data-back-commit] .ng-choice-title-button", "the move")
+  if (how === "caught") {
+    await j.advanceUntil("caught", 20000, 100); await j.openQuestion()
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return [a._landQ?.key, a._decision?.remaining > 0, a._landQ?.answered] }), "premise: caught, the question taken up, its clock running").toEqual([CAUGHT, true, false])
+  } else { await j.advance(300); expect(await page.evaluate(() => !!(window as W).__neural._execution), "premise: the move is under way").toBe(true) }
+  await page.evaluate(() => { const w = window as W; w.__left = w.__neural; w.__left.__was = true; w.__left._flushSave() })
+}
+/** 20 s of the left app's clock, and what it did with them */
+const ranOn = (page: Page) => page.evaluate(async () => { const a = (window as W).__left, n = a.beats.length; for (let i = 0; i < 40; i++) { a.advance(500); await new Promise((ok) => setTimeout(ok, 25)) } return { address: location.pathname, entries: history.length, still: (window as W).__neural === a, clock: a._decision?.remaining ?? null, hand: document.querySelectorAll("[data-tech]").length, question: !!a._landEl, beats: a.beats.slice(n).map((b: W) => b.beat).filter((b: string) => /land|caught|expired|outcome|commit/.test(b)) } })
+const arrived = (page: Page, to: string) => expect.poll(() => page.evaluate(() => location.pathname), { message: "the address is the entry's at once" }).toBe(to)
+const nextApp = (page: Page) => expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a?.nodes && !!a.cam && !a.__was }), { message: "the router's page has come, with its app", timeout: 30_000 }).toBe(true)
+for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { name: "computer", width: 1440, height: 900, touch: false }]) test.describe(`the game that was left, ${size.name}`, () => {
+  test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
+  const start = { initialState: { v: 2, settings: { dangerAnimation: false }, settingsAt: {} } }
+
+  for (const how of ["caught", "a move under way"] as const) test(`${how}, and Back onto a category's page that is slow: no clock, no landing, nothing stored that was not given`, async ({ page }) => {
+    const j = journey(page), to = "/Positions"; await j.boot(to, start); await played(page, j, how); const before = await kept(page), let_ = await heldBack(page, to), entries = await page.evaluate(() => history.length)
+    await page.goBack(); await arrived(page, to)
+    expect(await ranOn(page), "the game that was left does nothing more").toEqual({ address: to, entries, still: true, clock: null, hand: 0, question: false, beats: [] })
+    let_(); await nextApp(page); await page.waitForTimeout(800)
+    const after = await kept(page); expect(after.all, "what is stored is what was").toEqual(before.all); expect(after.rolls - before.rolls, "the roll is filed, once").toBe(1)
+    expect(await page.evaluate(() => [location.pathname, (window as W).__neural._pastRolls?.length, (window as W).__neural.deckShown])).toEqual([to, 1, true])
+  })
+
+  test("a page still loading at one of its sections, and Back: it does not write its address over the entry", async ({ page }) => {
+    const j = journey(page), to = "/Positions", path = "/Principles/Frames"; await j.boot(to); const id = await page.evaluate(async (path) => new DOMParser().parseFromString(await (await fetch(path)).text(), "text/html").querySelector("article h2[id]")!.id, path)
+    const page_ = await heldBack(page, path); await page.evaluate((to) => { void (window as W).__neural._readArticle(to, true, true) }, path + "#" + id); await expect(page).toHaveURL(new RegExp(path + "#")); const let_ = await heldBack(page, to), entries = await page.evaluate(() => { const w = window as W; w.__left = w.__neural; w.__left.__was = true; return history.length })
+    await page.goBack(); await arrived(page, to); page_(); await page.waitForTimeout(1000); await page.evaluate(() => (window as W).__left.advance(3000))
+    expect(await page.evaluate(() => [location.pathname, history.length, (window as W).__neural === (window as W).__left]), "the entry gone back to is still it").toEqual([to, entries, true])
+    let_(); await nextApp(page); await page.goForward(); await expect(page.locator(READY), "and Forward is that page").toHaveAttribute("data-reader-path", path, { timeout: 30_000 }); expect(await page.evaluate(() => location.hash)).toBe("#" + id)
+  })
+})
+
+// The other entries that are the router's. The front page deals a roll as it comes, so what the place there is called is that roll's own business; the entry gone back to is asked for while the page is held back.
+for (const to of ["/", "/privacy", "a shared list"]) test(`the game that was left, with ${to} as the entry gone back to: no clock, nothing stored that was not given`, async ({ page }) => {
+  const j = journey(page), start = { initialState: { v: 2, settings: { dangerAnimation: false }, settingsAt: {} } }; await j.boot(to[0] === "/" ? to : MOUNT, start); let path = to
+  if (to[0] !== "/") {
+    const shell = readFileSync(resolve(__dirname, "../../source/public/l.html")); await page.route("**/l/*", (r) => r.fulfill({ status: 200, contentType: "text/html; charset=utf-8", body: shell }))
+    path = "/l/" + await page.evaluate(() => { const a = (window as W).__neural, id = a.nodes.find((n: W) => n.ty === "submissions").id, l = a.newList("Spec"); a.addToList(id, l); a.__was = true; return a.listShareCode(l) })
+    await page.evaluate((path) => { (window as W).spaNavigate(new URL(path, location.href)) }, path); await nextApp(page)
+  }
+  if (to === "/privacy") { await page.keyboard.press("Escape"); await expect(page.getByRole("dialog")).toHaveCount(0) }   // (its box stands over the map)
+  await played(page, j, "caught"); const before = await kept(page), let_ = await heldBack(page, path); const back = await page.evaluate((path) => { const n = (window as W).navigation; return n.currentEntry.index - n.entries().findLastIndex((e: W) => new URL(e.url).pathname === path) }, path)
+  expect(back, `premise: ${path} is an entry behind this one`).toBeGreaterThan(0); await page.evaluate((n) => history.go(-n), back); await arrived(page, path)
+  expect(await ranOn(page), "the game that was left does nothing more").toMatchObject({ address: path, still: true, clock: null, hand: 0, question: false, beats: [] })
+  let_(); await nextApp(page); await page.waitForTimeout(800); const after = await kept(page); expect(after.all, "what is stored is what was").toEqual(before.all); expect(after.rolls - before.rolls, "the roll is filed, once").toBe(1)
+})
+
+// Pages left before their own game has begun: a legal page's box holds the opening back until it is shut, and the step shuts it; the front page is still on its way in.
+for (const from of ["/privacy", "/"]) test(`${from === "/" ? "the front page left in the middle of its opening" : "a legal page left with its box open"}, and Back onto a category's page that is slow: no game begins there`, async ({ page }) => {
+  const j = journey(page), to = "/Positions"; await j.boot(to); await page.evaluate((from) => { const w = window as W; w.__neural.__was = true; w.spaNavigate(new URL(from, location.href)) }, from); await nextApp(page)
+  if (from !== "/") await expect.poll(() => page.evaluate(() => (window as W).__neural.modalRef.current.style.display), "premise: the box is up").toBe("flex")
+  await expect.poll(() => page.evaluate(() => Object.keys((window as W).__neural.badges || {}).length), "premise: what a start reads off the stored challenges is in").toBeGreaterThan(0)
+  expect(await page.evaluate(() => { const w = window as W, a = (w.__left = w.__neural), was = a.fx; a.__was = true; a.beats = []; a.fx = function (b: string, ...x: W[]) { a.beats.push(b); return was.call(this, b, ...x) }; return [a.currentPos ?? null, location.pathname] }), "premise: no game yet").toEqual([null, from])
+  const before = await kept(page), let_ = await heldBack(page, to); await page.goBack(); await arrived(page, to)
+  expect(await ranOn(page), "no game begins on the page that was left").toMatchObject({ address: to, still: true, clock: null, hand: 0, question: false, beats: [] }); expect(await kept(page), "what is stored is what was").toEqual(before); let_(); await nextApp(page)
+})
+
+test("practice, and Back onto a category's page as the walk to the next card is still to come: no card comes any more, nor its address", async ({ page }) => {
+  const j = journey(page, { answerMode: "mc" }), to = "/Positions"; await j.boot(to); await open(page, MOUNT); await up(page, MOUNT); await j.openCorridor({ allBelts: false }); await j.startMaster(); await expect(page.locator("[data-master-dock]"), "premise: a practice card is open").toBeVisible()
+  // what the 520 ms timer of a place's last answer calls (`_sessionAdvance`), with the session and the place it was set for
+  const walk = () => page.evaluate(() => { const w = window as W, a = w.__left ||= w.__neural, s = w.__s ||= a._session; a.__was = true; return a._walk(s, s.keys[s.idx]) }), at = () => page.evaluate(() => location.pathname), first = await at()
+  await expect.poll(walk, "premise: the walk opens the next place's card").toBe(true); await expect.poll(at, "premise: with its own address").not.toBe(first)
+  const let_ = await heldBack(page, to); await page.goBack(); await arrived(page, to); expect(await walk(), "the walk has nothing to go to").toBe(false); await page.waitForTimeout(400)
+  expect([await at(), await page.evaluate(() => (window as W).__left.deckShown)], "no card, no drawer, the entry's own address").toEqual([to, false]); let_(); await nextApp(page)
+})
+
+// FORWARD AGAIN, THE ROUTER'S PAGE STILL ON ITS WAY. The router answers it too (`_routed`). Until its page is there the article the player had stands, without its game; then the
+// page is whole and can be played, whatever becomes of the page asked for first.
+test("Back onto a slow page and Forward again before it has come: the page of the place is there again and can be played, and stays so when the slow page comes after all", async ({ page }) => {
+  const j = journey(page), to = "/Positions"; await j.boot(to); await open(page, MOUNT); await up(page, MOUNT); await page.evaluate(() => { const w = window as W; w.__left = w.__neural; w.__left.__was = true })
+  const let_ = await heldBack(page, to), place = await heldBack(page, MOUNT); await page.goBack(); await arrived(page, to); await page.waitForTimeout(300); await page.goForward(); await arrived(page, MOUNT)
+  await page.waitForTimeout(1500); expect(await page.evaluate(() => [(window as W).__neural === (window as W).__left, document.querySelector("[data-reader-body]")!.textContent!.length > 400]), "while it loads: the article stands").toEqual([true, true])
+  const plays = async () => { await up(page, MOUNT); await j.readerLayoutSettled(); await j.clickByMouse("[data-tech] .ng-choice-title-button", "the first move"); await j.advance(300); expect(await page.evaluate(() => { const a = (window as W).__neural; return [!!a._execution, a.paused, location.pathname] }), "a move can be played").toEqual([true, false, MOUNT]) }
+  place(); await nextApp(page); await plays(); await page.evaluate(() => { (window as W).__neural.__was = true }); let_(); await nextApp(page); await plays()
 })
 
 test("a step is no visit: what a first arrival counts is not counted again", async ({ page }) => {

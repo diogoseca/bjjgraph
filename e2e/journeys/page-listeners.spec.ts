@@ -91,7 +91,7 @@ test.describe("1440x900", () => {
     for (const step of ["to a page", "and back"] as const) {
       await page.evaluate(() => { (window as W).__neural.__lkOld = true })
       if (step === "to a page") await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Side-Control", location.href)))
-      // (the browser's Back was the second step until v1.435.6; the app answers that one itself now and mounts nothing, so the router brings it back)
+      // (the browser's Back was the second step until v1.435.8; the app answers that one itself now and mounts nothing, so the router brings it back)
       else await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Mount", location.href)))
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a && !a.__lkOld && !!a.nodes && !!a.cam }), { message: `premise: ${step} mounted a new app`, timeout: 30_000 }).toBe(true)
       await page.evaluate(() => (window as W).__neural.advance(3000))
@@ -108,7 +108,7 @@ test.describe("1440x900", () => {
   })
 })
 
-// THE SAME APP ANSWERS EVERY STEP (v1.435.6), so what one step adds, twelve would add twelve times.
+// THE SAME APP ANSWERS EVERY STEP (v1.435.8), so what one step adds, twelve would add twelve times.
 test("twelve steps the app answers leave as many listeners as two did, one a place, in the same app", async ({ page }) => {
   const cdp = await page.context().newCDPSession(page), urls = new Map<string, string>(); cdp.on("Debugger.scriptParsed", (e: W) => urls.set(e.scriptId, e.url)); await cdp.send("Debugger.enable")
   const j = journey(page), at = (path: string) => expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", path, { timeout: 30_000 }), A = "/Positions/Mount/Top", B = "/Principles/Frames"
