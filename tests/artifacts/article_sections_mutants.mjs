@@ -460,9 +460,10 @@ const mutants = [
   // u55-width-unused retired with U55 b's run to the right edge: width-right-edge is the owner's rule that replaced it.
   // DASH-R4 (the independent review of R3): one control per claim added for its findings.
   // Finding 1, "the stage holds still at the arrival": the anchor without its gate (the article above the reader's top).
-  ['u59r4-anchor-arrival', 'article-dashboard.spec.ts', 'opening Explore at the arrival', s => replace(s, ' && (late || open || rect(art).top < (fold ? innerHeight / 3 : top))', '')],
-  ['u59r4-anchor-resize', 'article-dashboard.spec.ts', 'window narrowed at the arrival', s => replace(s, ' && (late || open || rect(art).top < (fold ? innerHeight / 3 : top))', '')],
-  ['u59r4-anchor-rotation', 'article-dashboard.spec.ts', 'phone turned to landscape', s => replace(s, ' && (late || open || rect(art).top < (fold ? innerHeight / 3 : top))', '')],
+  // u59r4-anchor-arrival is retired and the two others are at tests of their own since v1.435.0: with the question under the video, opening Explore,
+  // narrowing a window or turning a phone to landscape only makes the page shorter, and a page at its top cannot be scrolled up. It shows where it grows.
+  ['u59r4-anchor-resize', 'article-dashboard.spec.ts', 'grows at the arrival \\(900x900 to 1440x900\\)', s => replace(s, ' && (late || open || rect(art).top < (fold ? innerHeight / 3 : top))', '')],
+  ['u59r4-anchor-rotation', 'article-dashboard.spec.ts', 'grows at the arrival \\(844x390 to 390x844\\)', s => replace(s, ' && (late || open || rect(art).top < (fold ? innerHeight / 3 : top))', '')],
   // v1.251.0: keyed on the GRID, as R3 was: the free width does not change when the article is put away, so a control keyed on it
   // reopens nothing and survives with the claim unbroken (measured). The grid does change, because the hidden article has no index.
   // Finding 2, "putting the article away and back returns the same line": restore R3's ungated anchor and

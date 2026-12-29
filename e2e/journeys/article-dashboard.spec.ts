@@ -81,7 +81,7 @@ import { journey } from '../dsl'
 // u55-width-unused retired with U55 b's run to the right edge; width-right-edge in article-order.spec.ts replaced it.
 //   u59-phone-pairs        the phone keeps its stacked flow (the desktop's half width applied at 390px)
 // DASH-R4 (the independent review of R3, scratch/review-323): each control below breaks one claim added for it.
-//   u59r4-anchor-arrival   the stage holds still when Explore opens or the window turns at the arrival (no gate)
+//   u59r4-anchor-resize, -rotation   the reader stays at its top when the page grows at the arrival (no gate); -arrival RETIRED in v1.435.0
 //   u59r4-reopen-ungated   RETIRED in v1.253.0 with its journey, putting the article away and back (U114 a)
 //   u59r4-table-measured   a wide table shows every column at 1920 (its article kept the 46ch column)
 //   u59r4-table-margin     a tablet table fits inside the padded tile (the static table margin restored)
@@ -502,6 +502,19 @@ test('U59 c: a desktop window narrowed at the arrival (1440 to 900) leaves the r
   const after = await stage(page)
   expect({ scrollTop: after.scrollTop, moves: after.moves }, 'the reader stays at its top and Moves stays in place').toEqual({ scrollTop: before.scrollTop, moves: before.moves })
   await expectAskGap(page)
+})
+
+// v1.435.0: since the first screen is the map and the moves, a page only gets shorter in the test above, the one before it and the one after it,
+// and a page at its top cannot be scrolled up: the hold's gate shows where it grows, by a taller video, over an article nobody has begun
+for (const [from, to] of [[[900, 900], [1440, 900]], [[844, 390], [390, 844]]]) test(`U59 c: a page that grows at the arrival (${from.join('x')} to ${to.join('x')}) leaves the reader at its top`, async ({ page }) => {
+  const j = await boot(page, from[0], from[1]), line = () => page.evaluate(() => { const r = (window as any).__neural._reader; return Math.round(r.articleEl.getBoundingClientRect().top + r.root.scrollTop) })
+  const before = await line()
+  expect((await stage(page)).scrollTop, 'premise: the reader is at its top').toBe(0)
+  await page.setViewportSize({ width: to[0], height: to[1] })
+  for (let i = 0; i < 6; i++) await j.advance(100)
+  await j.readerLayoutSettled()
+  expect(await line(), 'premise: the article stands further down the page').toBeGreaterThan(before + 40)
+  expect((await stage(page)).scrollTop, 'the reader stays at its top').toBe(0)
 })
 
 test('U59 c: a phone turned to landscape and back (390x844, 844x390, 390x844) leaves the reader at its top', async ({ page }) => {

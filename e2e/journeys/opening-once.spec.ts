@@ -192,10 +192,13 @@ test("a place's own page: a hand dealt before the app's first frame is out of si
     const w = window as any, real = w.requestAnimationFrame.bind(w), kept: FrameRequestCallback[] = []; let go = false
     w.requestAnimationFrame = (cb: FrameRequestCallback) => (go ? real(cb) : (kept.push(cb), 0))
     w.__letGo = () => { go = true; kept.splice(0).forEach((cb) => real(cb)) }
+    // read as the hand is put in, not by a look every 50 ms: with no frame drawn the board's last resort shows it a second after it was hidden
+    // (NG_CAM_OPEN_STALL_MS), 50 to 420 ms after the hand is dealt, and a look that came after it called that "seen too early" (2 of 8 runs)
+    new MutationObserver((_, o) => { const h = w.__neural?.optionsRef?.current; if (h?.querySelector("[data-tech]")) { o.disconnect(); w.__dealt = getComputedStyle(h).visibility } }).observe(document, { childList: true, subtree: true })
   })
   await page.goto(PLACE, { waitUntil: "commit" })
-  await page.waitForFunction(() => (window as W).__neural?.optionsRef?.current?.querySelector("[data-tech]"), undefined, { timeout: 30_000, polling: 50 })
-  expect(await page.evaluate(() => getComputedStyle((window as W).__neural.optionsRef.current).visibility), "the hand is not to be seen yet").toBe("hidden")
+  await page.waitForFunction(() => (window as W).__dealt, undefined, { timeout: 30_000, polling: 50 })
+  expect(await page.evaluate(() => (window as W).__dealt), "the hand is not to be seen yet").toBe("hidden")
   await page.evaluate(() => (window as W).__letGo())
   await expect.poll(() => page.evaluate(() => getComputedStyle((window as W).__neural.optionsRef.current).visibility), { message: "...and comes with its board", timeout: 20_000 }).toBe("visible")
 })
