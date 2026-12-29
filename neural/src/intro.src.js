@@ -238,10 +238,11 @@ export class Intro {
     // story is the first thing to land, and not a place's own page, whose landing would be taken away for it.
     this.over("_syncUrl", () => (idx) => { this.url = idx; });
     this.over("setEvent", (was) => (kicker, text, tone, owner, whole) => { was.call(a, kicker, text, tone, owner, whole); const s = ngIntroLine(kicker, text, whole); if (s) this.now(this.last = s); });
-    // ...and the app frames a move and the opponent's answer over that line, and between the film's bars
+    // ...and the app frames a move and the opponent's answer over that line, and between the film's bars: in all of that, the cards are away
+    // (measured down to them, a short phone left the light 82 px, and it ran behind the upper bar for more than a second)
     this.over("_viewRect", (was) => (o) => {
       const r = was.call(a, o); if (!this.run) return r;
-      const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, Math.min(r.bottom, this.low - 14 - y)); return { ...r, top, bottom, height: bottom - top };
+      const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, this.low - 14 - y); return { ...r, top, bottom, height: bottom - top };
     });
     // whoever is caught has the move that did it still under way in the app's books, and the map then writes the small name of a move, or none.
     // And while a roll's result stands it writes none at all (`endZoom`), for the app's own words lie there; in a story they are away
@@ -271,7 +272,10 @@ export class Intro {
     // ONLY WHAT THE STEP ASKS FOR TAKES A PRESS: a tap on the map in the middle would seat the player somewhere else. `free` names the
     // part whose turn it is; the browser's own scrolling is left alone.
     // A film opened from a card's button is the app's, over the story: its presses and its keys are its own, and Escape closes it first.
-    for (const type of ["pointerdown", "mousedown", "touchstart", "click", "dblclick", "wheel"]) listen(type, (e) => {
+    // ...from its first touch to its last: the app took the END of a press for a hand on the map, and its camera then stood still for four
+    // seconds, while the light of the move ran out of the picture
+    const lift = () => a._cancelGraphInput?.(); lift(); this.undo.push(lift);   // (no finger that came before a story, or left within it, is still down for the app)
+    for (const type of ["pointerdown", "pointerup", "pointercancel", "mousedown", "touchstart", "click", "dblclick", "wheel"]) listen(type, (e) => {
       if (root.contains(e.target) && e.target.closest("button") || a._filmTheater || this.free && e.target.closest?.(this.free) && !e.target.closest("[data-land-close]")) return;
       e.stopImmediatePropagation(); if (type === "click" || type === "wheel" && this.free === "") e.preventDefault();
       if (type === "click") this.go?.();

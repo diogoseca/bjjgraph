@@ -90,6 +90,8 @@ const M = [
   ["flash", "intro", TWO, "no flash over the dot one has picked", "this.quiet = true;", ""],
   ["twoflights", "intro", TWO, "the camera goes one way from the side to the move", "this.fly({ cx, cy, vw }); })", "this.wide(); })"],
   ["handsoon", "intro", TWO, "come at most once", "await this.rest(); await t.hand(", 'this.show("hand"); await this.nap(300, true); this.hush("hand"); await this.rest(); await t.hand('],
+  ["pressend", "intro", MISS, "the picture goes with the move", '"pointerup", "pointercancel", ', ""],
+  ["band", "intro", PLACE, "the picture goes with the move", "bottom = Math.max(top + 48, this.low - 14 - y);", "bottom = Math.max(top + 48, Math.min(r.bottom, this.low - 14 - y));"],
   ["catchframe", "intro", CAUGHT, "the place one is caught in lies clear of the line that says so", "if (this.caught && a._dangerSet) a.frameNodes([...a._dangerSet]);", ""],
   ["twowords", "intro", WATCH, "the old words are gone before the new ones begin", "await t.picked(); this.mute = false;", "t.picked(); this.mute = false;"],
   ["twocaptions", "intro-film", ONE, "the old words are gone before the new ones begin", "{ await clear(); return put(", "{ clear(); return put("],
