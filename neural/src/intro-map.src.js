@@ -60,7 +60,7 @@ export function tell(T) {
     const on = (b, B) => B.some((k) => b.l < k.r + 8 && k.l < b.r + 8 && b.t < k.b + 7 && k.t < b.b + 7); let best = [], vw = near, sum = 0;
     const spots = [0, 0.55, -0.55, 1.1, -1.1].flatMap((kx) => [...Array(11)].map((_, i) => [kx, 52 * (i - 5)]));
     for (let f = 1; f < 12 && sum < most; f *= 1.12) {
-      let w = 0; const s = a.W / (near * f), P = [], B = [{ l: 0, r: phone ? W : 470, t: 0, b: phone ? 212 : 420 }, ...(phone ? [] : [{ l: 0, r: 630, t: 0, b: 215 }, { l: W - 90, r: W, t: 0, b: 60 }]), { l: at[0] - 30, r: at[0] + (phone ? 150 : 190), t: at[1] - 30, b: at[1] + 34 }];
+      let w = 0; const s = a.W / (near * f), P = [], B = [{ l: 0, r: phone ? W : 470, t: 0, b: phone ? 212 : 420 }, ...(phone ? [] : [{ l: 0, r: 630, t: 0, b: 215 }, { l: T.skip.getBoundingClientRect().left, r: W, t: 0, b: 64 }]), { l: at[0] - 30, r: at[0] + (phone ? 150 : 190), t: at[1] - 30, b: at[1] + 34 }];
       for (const q of all) {
         const x = at[0] + (q.n.x - c.x) * s, y = at[1] + (ly(q.n) - ly(c)) * s, w0 = broad(q.o); if (P.length >= want || y > H - 20 || y < (phone ? 190 : 20) || x < 8 || x > W - 8) continue;
         let to = null;

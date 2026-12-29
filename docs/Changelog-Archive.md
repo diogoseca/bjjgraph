@@ -30358,3 +30358,7 @@ Found by pressing today's app. From Mount to Reverse Mount and Back, the page of
 **Tests.** `e2e/journeys/back-keeps-app.spec.ts` looks in every frame after a step, at a section in three windows, and reads all that is stored before and after a step the router takes. Rows `back-`, `section-`, `index-`. On the tests' clock the win chances are finished at once, so the first section test was green on the broken app; they take 0.9 s there. **Not covered:** the browser's own back-forward cache.
 
 **Payload.** The first download: 402,992 to 403,398 B gzipped (+406). The later files: 627,669 to 628,060 B (+391): `reader.js` 352, `intro.js` 39.
+
+## v1.435.9 — The film of the introduction ends in the game, and Skip is a button one sees (29 Dec 2026)
+
+Found by pressing today's app. **The film** had a last screen of credits to press away: now its bars open on the cards. Step 6 and "done" count as before. A roll that was won has its next one at once. **The page** is laid out before a story gives it back (`back`, `_fold`): the hand stood 71 px too high for a frame on a phone, 212 at 1440. **Skip** has a light edge, 44 px, and the map's names keep clear of it. **The list of contents** hangs beside the reader, so `PARTS` had missed it; no test was wider than 1280 px. `introduction.spec.ts` now looks at every step (`inspect`): 11 of 14 tests red on the version before. First download as it was, later files smaller.
