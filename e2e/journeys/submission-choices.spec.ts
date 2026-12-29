@@ -34,8 +34,8 @@ test('submission choices distinguish switching attacks, finishing, and opponent 
   await expect.poll(()=>threats.locator('[data-threat-win]').allTextContents(),{timeout:45_000}).toEqual([expect.stringMatching(/^\d+$/),expect.stringMatching(/^\d+$/)])
   for (const title of await threats.locator('[data-threat-win]').evaluateAll(es=>es.map(e=>e.getAttribute('title')))) expect(title).toMatch(/you win \d+%/)
   // STALE SPEC (v1.230.0, feat/video-cards, U8): a threat card carries no EDGE points (.ngedge); the two threats are told
-  // apart by their Win value and their bar's colour.
-  const marks=await threats.evaluateAll(cards=>cards.map(card=>({points:card.querySelector('[data-threat-win]')?.textContent,color:(card.querySelector('.ngbar') as HTMLElement).style.background,odds:card.querySelector('.ngodds')?.textContent})))
+  // apart by their Win value and that number's own colour (until v1.436.4 their lower edge's too: it is one red now, threats-step-back.spec.ts).
+  const marks=await threats.evaluateAll(cards=>cards.map(card=>({points:card.querySelector('[data-threat-win]')?.textContent,color:(card.querySelector('[data-threat-win]') as HTMLElement).style.color,odds:card.querySelector('.ngodds')?.textContent})))
   expect(await page.evaluate(()=>{const a=(window as any).__neural;return [a.maxMoves,Math.round(a.aiSkill*1000)]}),'premise: the held roll is the one that is read').toEqual([12,130])
   expect(marks[0].points).not.toBe(marks[1].points)
   expect(marks[0].color).not.toBe(marks[1].color)

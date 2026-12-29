@@ -1474,6 +1474,20 @@ export const controls = [
   // the reader asked for something of its own before it is there (opening-rows-wait.spec.ts, W4)
   ['reader-asked-before-it-is-there', 'opening-rows-wait.spec.ts', 'W4 the reader is refused.*1440, /\\)',
     [['if(this._reader?.interacting){this._declineLandQ', 'if(this._reader.interacting){this._declineLandQ']], 'the page stands without its reader'],
+  // the opponent's threats do not look like your moves (threats-step-back.spec.ts); the stylesheet's rows first
+  ['threat-no-veil', 'threats-step-back.spec.ts', 'computer one move of yours', [], 'its strongest text stands back', [['background:#12141f73;pointer-events:none', 'pointer-events:none']]],
+  ['threat-veil-too-thick', 'threats-step-back.spec.ts', 'phone one move of yours', [], 'its weakest text', [['#12141f73', '#12141f99']]],
+  ['threat-numbers-keep-their-colour', 'threats-step-back.spec.ts', 'computer one move of yours', [], 'its weakest text', [[':is(span:not(.ng-choice-shape),strong){color:#eef1f6!important}', ':is(span:not(.ng-choice-shape)){color:#eef1f6!important}']]],
+  ['threat-back-too-loud', 'threats-step-back.spec.ts', 'computer moves put away', [], "the shape on a card's back is as faint as it was", [[':is(span:not(.ng-choice-shape),strong)', ':is(span,strong)']]],
+  ['threat-edge-of-yours', 'threats-step-back.spec.ts', 'phone one move of yours', [], 'its lower edge is red', [['.ng-choice-card[data-opponent-threat] .ngbar{background:#ef8585}', '']]],
+  ['threat-veil-on-yours', 'threats-step-back.spec.ts', 'computer caught', [], 'yours,: at its full strength', [['.ng-choice-card[data-opponent-threat]:not(:hover,:focus-within,[data-revealed]):after', '.ng-choice-card:not(:hover,:focus-within,[data-revealed]):after']]],
+  ['threat-never-clear', 'threats-step-back.spec.ts', 'phone one move of yours', [], 'CLEAR: the threat under the pointer', [['[data-opponent-threat]:not(:hover,:focus-within,[data-revealed]):after', '[data-opponent-threat]:not(:focus-within,[data-revealed]):after']]],
+  ['threat-veil-deaf-to-the-keyboard', 'threats-step-back.spec.ts', 'computer one move of yours', [], "CLEAR: the threat with the keyboard's focus", [['[data-opponent-threat]:not(:hover,:focus-within,[data-revealed]):after', '[data-opponent-threat]:not(:hover,[data-revealed]):after']]],
+  ['threat-press-plays', 'threats-step-back.spec.ts', 'computer one move of yours', [['!t||t.threat||this._filmTheater', '!t||this._filmTheater'], ['s||r.threat||this._againGo', 's||this._againGo']], 'NOTHING: a press on a threat'],
+  ['one-move-says-sorted', 'threats-step-back.spec.ts', 'phone one move of yours', [['r[1]?"Sorted by win chance":""', '"Sorted by win chance"']], 'ONE: the line above your one move'],
+  ['one-move-says-shown', 'threats-step-back.spec.ts', 'phone one move of yours', [['this._choiceDealt.size>1?"":"none"', 'this._choiceDealt.size>0?"":"none"']], 'ONE: the line above your one move'],
+  ['one-move-in-the-plural', 'threats-step-back.spec.ts', 'phone one move of yours', [['e[1]?"Your moves":"Your move"', '"Your moves"']], 'ONE: the line above your one move'],
+  ['one-move-no-way-back', 'threats-step-back.spec.ts', 'computer moves put away', [['this._hideMoves()||this._choiceDealt.size>1', 'this._choiceDealt.size>1']], 'ONE: with moves put away'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
