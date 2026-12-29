@@ -33,7 +33,7 @@ export function tell(T) {
   /** One caption, by its words; `cls` is where it stands. The words come one after the other, buttons last. A LINE BREAKS BETWEEN ITS SENTENCES AND
    *  NOWHERE ELSE: each is a box of its own, and where a place's long name makes one wider than the screen the line is written smaller. */
   const put = (w, cls, two = "") => {
-    cap = make(cls, `<h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b.split(/(?<=[.?!]) /).map((s) => `<span>${s}</span>`).join(" ")}</p>`}${two}`);
+    cap = make(cls, `<h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b.replace(/([.?!]) /g, "$1\n").split("\n").map((s) => `<span>${s}</span>`).join(" ")}</p>`}${two}`);
     cap.setAttribute("data-words", ""); root.append(cap); T.tellAloud(w);
     const p = cap.querySelector("p"), k = p && cap.clientWidth / Math.max(...[...p.children].map((s) => s.offsetWidth)); if (k < 1) p.style.fontSize = parseFloat(getComputedStyle(p).fontSize) * k * 0.99 + "px";
     return cap;
