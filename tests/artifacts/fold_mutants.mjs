@@ -19,7 +19,8 @@ const M = [
   ["a catch with its questions put away is taken for one that asks", 2, APP, '!!this._defensePressure && (this._caughtQ || this._layerOn("card"))', "!!this._defensePressure"],
   ["a catch forgets its question as it is put away", 2, APP, '(this._caughtQ || this._layerOn("card"))', '(this._layerOn("card"))'],
   ["a catch that never ends", 2, APP, '= !!this._defensePressure && (this._caughtQ ||', '= this._caughtQ || !!this._defensePressure && ('],
-  ["a story on a large map", 2, "neural/src/intro.src.js", 'this.over("_fold", () => () => false);', ""],
+  ["a story on a large map", 2, "neural/src/intro.src.js", 'this.over("_fold", (was) => () => !!this.own && was.call(a));', ""],
+  ["the film gives back a story's page", 2, "neural/src/intro.src.js", "back() { this.own = true; ", "back() { "],
   ["a second copy of the numbers", 3, APP, "const NG_SPACE = { film: 46, moves: 256, bars: 120 };", "const NG_SPACE = { film: 23 * 2, moves: 256, bars: 120 };"],
 ];
 const base = mkdtempSync(join(process.env.TMPDIR || tmpdir(), "fold-"));

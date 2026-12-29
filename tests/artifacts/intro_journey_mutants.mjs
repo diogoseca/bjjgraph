@@ -12,7 +12,7 @@
 // story leaves the reading by itself); "It ..." said twice (the core list has it, test 6); a digit let through before a side is picked (the
 // app plays no card of a hand that is held back).
 // NOT COVERED by a journey, so no row: the wait for the reader to place the hand before its words come (`_rowsPlaced` in `move`), a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
-// last map's right edge (the names there stand far from it), and the loose row of moves before the reader has taken it in (too short to be seen).
+// last map's right edge (the names there stand far from it), the room for Skip where the map's name tags are laid (at 1440 x 900 none comes near it), and the loose row of moves before the reader has taken it in (too short to be seen).
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -29,7 +29,7 @@ const M = [
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
   ["works-overwritten", "intro", MOST, "what the move does is told", "if (this.hit) await this.nap(1500, true);", ""],   // (the place comes with the verdict, v1.433.0)
   ["where", "intro", WRONG, "what the move does is told", 'this.now("You are " + this.end);', ""],
-  ["away", "intro", WRONG, "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
+  ["away", "intro", "film: it ends in the game, after caught", "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
   ["nameless", "intro", "light: a missed needle", "the place one is in now has its name", "    this.caught = caught;\n", ""],
   ["veiled", "intro", "light: a missed needle", "the place one is in now has its name", " && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height)", ""],
   ["black", "intro-light", "light: a newcomer", "is under", "S.rad = rad; return dark(1);", "S.rad = rad; S.w = S.h = 0; return dark(1);"],
@@ -88,16 +88,16 @@ const M = [
   ["goldline", "intro-film", FILM, "the gold line at the foot reaches its end", "await bars(true); far(6);", "await bars(true);"],
   ["endtold", "intro-film", FILM, "its end is told aloud, in one short line", 'return a._reader?.say("The introduction is over. The game is yours.");', "return;"],
   ["nextroll", "intro", FILM, "after a win the next roll is under way", "if (a.endZoom) { a.endZoom = false; a.startRoll(); }", ""],
-  ["framed", "intro-film", LEFT, "the map stands where the app itself frames the place", "T.back(); await clear();", "T.home(); await clear();"],
+  ["framed", "intro-film", LEFT, "the film's last flight goes to where the app itself frames the place", "T.back(); await clear();", "T.home(); await clear();"],
+  ["nearer", "intro", "film" + WIDE, "the film's last flight goes to where the app itself frames the place", "a.paused = false; this.home(); a.paused = was;", "this.home();"],
   ["jumps", "intro", WRONG, "the cards stand still from the first frame", 'a.requestFrame("intro"); a._reader?.layoutNow();', 'a.requestFrame("intro");'],
   // Skip is a button one sees, and the page's list of contents is not in the picture, v1.435.9
   ["index", "intro", "film" + WIDE, "nothing of the page that is not the story's", ",.ng-reader-toc", ""],
   ["indexlight", "intro", "light" + WIDE, "nothing of the page that is not the story's", ",.ng-reader-toc", ""],
   ["edgeless", "intro", FILM, "Skip is a button one sees", "border:1.5px solid rgba(242,243,247,.55);border-radius:22px", "border:0;border-radius:22px"],
   ["skiplow", "intro", FILM, "Skip is a button one sees", "top:10px;height:44px", "top:10px;height:36px"],
-  ["skipunder", "intro", FILM, "Skip", "font-weight:700;z-index:9}", "font-weight:700}"],
+  ["skipunder", "intro", FILM, "Skip", "font-weight:700;z-index:9}", "font-weight:700;z-index:-1}"],
   ["skipname", "intro", "map" + WIDE, "Skip is a button one sees", '"[data-words],.ngi-skip"', '"[data-words]"'],
-  ["skiptag", "intro-map", "map" + WIDE, "Skip is a button one sees", "{ l: T.skip.getBoundingClientRect().left, r: W, t: 0, b: 64 }", ""],
   ["skiptwice", "intro", "map" + MOVING, "", 'skip.onclick = () => this.leave("skip");', 'let k = 0; skip.onclick = () => k++ && this.leave("skip");'],
   ["notreal", "intro", MAP, "stands on the side they picked", "i !== own && this.deal(", "0 && this.deal("],
   ["redeal", "intro", FILM, "who keeps their side keeps their roll", "i !== own && this.deal(", "this.deal("],

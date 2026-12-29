@@ -426,8 +426,9 @@ export class Intro {
   /** Both halves of the place round the point `x`, `y`, one 52 or 64 px over the other: near enough to press either. (6.8 of the map's units, wherever it draws two.) */
   both(x, y) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / (this.phone ? 52 : 64); this.fly({ cx: m.x - (x - a.W / 2) * z, cy: m.y - (y - a.H / 2) * z, vw: a.W * z }); }
   into() { const s = this.teller.spot?.(); if (s) this.onto(this.here(), s.at, s.vw); else this.home(); }
-  /** The page's own layout again, still unseen, and the framing that goes with it: nothing moves once it is given back. */
-  back() { this.own = true; this.app._reader?.layoutNow(); this.home(); }
+  /** The page's own layout again, still unseen, and the framing that goes with it: nothing moves once it is given back.
+   *  Framed as for the running game: one that is paused is shown from further off (`rollCamTarget`), and at 1440 the map came 34 px nearer afterwards. */
+  back() { this.own = true; const a = this.app, was = a.paused; a._reader?.layoutNow(); a.paused = false; this.home(); a.paused = was; }
   /** The app's own framing of the place. */
   home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
   here() { return this.app.nodes[this.app.currentPos]; }

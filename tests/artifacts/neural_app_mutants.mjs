@@ -1346,7 +1346,7 @@ export const controls = [
   ['fold-pane-follows-the-focus', 'fold.spec.ts', 'the focus stays in the question as the order changes, at 390x844',
     [['a?r.scrollTop=o:n.focus(', 'a?0:n.focus(']], 'the page is scrolled no other way than without a focus', null, 'reader.js'],
   ['fold-story-on-a-large-map', 'fold.spec.ts', 'a story keeps the question under the moves',
-    [['this.over("_fold",()=>()=>!1)', '0']], 'the map\'s share under a story', null, 'intro.js'],
+    [['this.over("_fold",o=>()=>!!this.own&&o.call(t))', '0']], 'the map\'s share under a story', null, 'intro.js'],
   ['fold-move-film-unmarked', 'fold.spec.ts', 'whatever opens a film carries data-film-play',
     [['r.dataset.choiceWatch=r.dataset.filmPlay=""', 'r.dataset.choiceWatch=""']], 'whatever opens a film is marked, and nothing else'],
   ['fold-close-marked-as-opening', 'fold.spec.ts', 'whatever opens a film carries data-film-play',
