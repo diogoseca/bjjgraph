@@ -2018,6 +2018,7 @@ class Component extends DCLogic {
         // opened as a press opens it, without an entry, and at its top (the reader keeps its place on the page it holds, one that was
         // closed or left for one of its own sections: so it forgets which one that is)
         const r = this._reader, at = location.pathname;
+        if (left) this._endStory?.();   // an introduction that stands: its overlay, and the address of the place its own roll reached (intro.src.js)
         if (map || left) { this._leaveRollForReference(); this.clearFocus(); }
         // A STEP THAT IS THE ROUTER'S: WHAT THE PLAYER HAS LEFT IS OVER NOW, not when the router's page has come (its load, 0.2 s to many). Until
         // then this app is still up under the entry's address, and it ran on: a question's clock came to its end and stored a miss nobody

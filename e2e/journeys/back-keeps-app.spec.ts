@@ -521,6 +521,16 @@ for (const to of ["/", "/privacy", "a shared list"]) test(`the game that was lef
   let_(); await nextApp(page); await page.waitForTimeout(800); const after = await kept(page); expect(after.all, "what is stored is what was").toEqual(before.all); expect(after.rolls - before.rolls, "the roll is filed, once").toBe(1)
 })
 
+// Pages left before their own game has begun: a legal page's box holds the opening back until it is shut, and the step shuts it; the front page is still on its way in.
+for (const from of ["/privacy", "/"]) test(`${from === "/" ? "the front page left in the middle of its opening" : "a legal page left with its box open"}, and Back onto a category's page that is slow: no game begins there`, async ({ page }) => {
+  const j = journey(page), to = "/Positions"; await j.boot(to); await page.evaluate((from) => { const w = window as W; w.__neural.__was = true; w.spaNavigate(new URL(from, location.href)) }, from); await nextApp(page)
+  if (from !== "/") await expect.poll(() => page.evaluate(() => (window as W).__neural.modalRef.current.style.display), "premise: the box is up").toBe("flex")
+  await expect.poll(() => page.evaluate(() => Object.keys((window as W).__neural.badges || {}).length), "premise: what a start reads off the stored challenges is in").toBeGreaterThan(0)
+  expect(await page.evaluate(() => { const w = window as W, a = (w.__left = w.__neural), was = a.fx; a.__was = true; a.beats = []; a.fx = function (b: string, ...x: W[]) { a.beats.push(b); return was.call(this, b, ...x) }; return [a.currentPos ?? null, location.pathname] }), "premise: no game yet").toEqual([null, from])
+  const before = await kept(page), let_ = await heldBack(page, to); await page.goBack(); await arrived(page, to)
+  expect(await ranOn(page), "no game begins on the page that was left").toMatchObject({ address: to, still: true, clock: null, hand: 0, question: false, beats: [] }); expect(await kept(page), "what is stored is what was").toEqual(before); let_(); await nextApp(page)
+})
+
 test("practice, and Back onto a category's page as the walk to the next card is still to come: no card comes any more, nor its address", async ({ page }) => {
   const j = journey(page, { answerMode: "mc" }), to = "/Positions"; await j.boot(to); await open(page, MOUNT); await up(page, MOUNT); await j.openCorridor({ allBelts: false }); await j.startMaster(); await expect(page.locator("[data-master-dock]"), "premise: a practice card is open").toBeVisible()
   // what the 520 ms timer of a place's last answer calls (`_sessionAdvance`), with the session and the place it was set for

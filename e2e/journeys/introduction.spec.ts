@@ -426,6 +426,17 @@ test.describe("on a phone", () => {
     await expect(page.locator('[data-reader][data-reader-ready="true"]')).toHaveAttribute("data-reader-path", "/Principles/Frames", { timeout: 30_000 })
     expect(await page.evaluate(() => { const a = (window as W).__neural; return { hand: a.optionsRef.current.querySelectorAll("[data-tech]").length, title: document.title === a._pageTitle(location.href), own: Object.prototype.hasOwnProperty.call(a, "_syncUrl") } }), "the app is its own again, on the page").toEqual({ hand: 0, title: true, own: false })
   })
+
+  test("Back while a story stands, onto a page that is slow: the story is over at once, writes no address and keeps what it had", async ({ page }) => {
+    await arrive(page, "/Positions/Mount/Top", "film")
+    await page.evaluate(() => { const at = location.href; history.replaceState({}, "", "/Principles/Frames"); history.pushState({}, "", at) })
+    await expect(page.locator("[data-intro-offer] button")).toBeVisible({ timeout: 60_000 }); await page.locator("[data-intro-offer] button").scrollIntoViewIfNeeded(); await press(page, "[data-intro-offer] button"); await title(page, TITLES.film[0])
+    const before = await key(page); let let_ = () => {}; const held = new Promise<void>((ok) => (let_ = ok)); await page.route("**/Principles/Frames", async (r) => { await held; await r.continue().catch(() => {}) })
+    await page.evaluate(() => { (window as W).__neural.__first = true }); await page.goBack(); await expect(page).toHaveURL(/\/Principles\/Frames$/); await page.waitForTimeout(1500)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return { address: location.pathname, story: !!document.querySelector("#ng-intro"), app: !!a.__first, hand: a.optionsRef.current.querySelectorAll("[data-tech]").length } }), "the story is over, the entry's address stands").toEqual({ address: "/Principles/Frames", story: false, app: true, hand: 0 })
+    expect(await key(page), "what it had stored is as it was").toEqual(before); let_()
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a?.nodes && !a.__first }), { message: "the router's page comes, with its own app", timeout: 30_000 }).toBe(true); await expect(page.locator("#ng-intro")).toHaveCount(0)
+  })
 })
 
 test.describe("at a desk", () => {
