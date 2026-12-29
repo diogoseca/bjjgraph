@@ -22,7 +22,10 @@ const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointe
 [data-choice-group]>div:first-child,[data-hand-close]{visibility:hidden!important}
 @media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}.ngf-pick{top:calc(76% + 14px)}}
 .ngf-tight{max-width:calc(100vw - 24px)}.ngf-turn.ngf-tight h2{font-size:26px;line-height:30px}.ngf-turn.ngf-tight p{margin-top:4px!important;font-size:15.5px;line-height:22px}
-@media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}`;
+@media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}
+@media (max-height:539px){.ngf-cap h2{font-size:min(25px,5.8vw,5.4vh);line-height:1.2}.ngf-cap p{margin-top:.6vh!important;font-size:min(17px,4.4vh);line-height:1.25}.ngf-pick{top:69%}#ng-intro .ngf-pick .ngi-side{margin-top:1.4vh}}
+@media (min-width:560px) and (max-height:539px){.ngf-cap{top:calc(69% + 18px)}.ngf-cap h2{font-size:min(28px,3.2vw)}.ngf-cap p{margin-top:4px!important;font-size:min(17px,2.6vw);line-height:1.4}.ngf-pick{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:16px;left:12px;right:12px}.ngf-pick div{grid-area:1/2/3}#ng-intro .ngf-pick .ngi-side{margin-top:0}}
+.ngf-over{left:14px;right:auto;margin:0;text-align:left;max-width:calc(100vw - 118px)}.ngf-over:before{inset:-8px -20px -6px}`;
 
 export function tell(T) {
   const { root, app: a, phone } = T, style = T.style(CSS), make = (cls, html) => T.el("div", cls, html);
@@ -46,7 +49,12 @@ export function tell(T) {
   const turn = (w, pointed = false) => {
     const e = put(w, "ngf-turn ngi-ground"), foot = Math.max(innerHeight * 0.2, ...cards().map((r) => r.bottom)), last = (m) => innerHeight - e.offsetHeight - m;
     const tight = pointed && foot + 74 > last(24); e.classList.toggle("ngf-tight", tight); if (pointed) point(foot, last(tight ? 12 : 24)); if (tight && !marks) e.classList.remove("ngf-tight");
-    e.style.top = Math.min(last(tight && marks ? 12 : 24), foot + (marks ? marks.foot + (tight ? 10 : 22) : phone ? 30 : 40)) + "px";
+    let y = Math.min(last(tight && marks ? 12 : 24), foot + (marks ? marks.foot + (tight ? 10 : 22) : phone ? 30 : 40));
+    // A LOW WINDOW: the words lie on no card, for its numbers are what they speak of. Smaller first, then the title alone; and where not even that has room under the cards (a phone
+    // held sideways), over them, beside Skip, where the page's own head is away: the cards stay where they are in every case, for they are the game's too
+    const p = e.querySelector("p"), under = () => (y = (foot + innerHeight - e.offsetHeight) / 2) >= foot + 12;
+    if (y < foot + 14) { e.classList.add("ngf-tight"); if (!under()) { p?.remove(); if (!under()) { e.classList.add("ngf-over"); if (p) e.append(p); if (p?.offsetHeight > 30) p.remove(); y = 10; } } }
+    e.style.top = y + "px";
   };
   /** TWO THIN ARROWS AT THE FIRST CARD'S NUMBERS, their words under it. They go with the row when it is moved. None at a number the card has not (a study has
    *  no Win %), and none where the window has no room for them between the cards and the words (`last`). */

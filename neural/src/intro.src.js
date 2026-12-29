@@ -196,7 +196,7 @@ export class Intro {
       if (this.hit) this.now(`Your ${name} works`); b = await this.beat(...ENDS, "caught");
     }
     const at = this.here(), to = at ? a.posFamily(at.t) : "";
-    this.end = at?.posId === PLACE ? "still in " + to : "in " + to + " now";
+    this.end = [at?.idx, at?.pi].includes(this.seat) ? "still in " + to : "in " + to + " now";   // (the place itself, either half: a submission from there has the same `posId`)
     // (caught: the app lands the player in the opponent's attack first, and says so a moment later)
     const sub = a.submissionNode(at), caught = b.beat === "caught" || b.beat === "land" && !!sub && a.playerRole !== sub.fromRole;
     this.caught = caught;
@@ -224,6 +224,9 @@ export class Intro {
     this.dev.stand(true); this.undo.push(() => this.dev.stand(false));
     a._endStory = () => this.stop();   // a step that is the router's (`_step`, app.src.jsx): over at once, not when the router's page has come
     a._life?.signal.addEventListener("abort", () => this.stop(), { once: true });   // the app goes (a sign-in mounts a new one): its story with it
+    // WHO HAS PUT THEIR MOVES AWAY sees them for as long as a story stands, which asks for one of them: it answers for the setting, which is never
+    // written, and at its end the hand is laid out by the player's own again
+    if (!a._handShown()) { this.undo.push(() => a._applyLayers()); this.over("get", (was) => (k, d) => (k === "landHand" ? true : was.call(a, k, d))); a._applyLayers(); }
     // the app's beats, from a queue: a win and the next roll can fall into one frame, and none may be missed
     this.over("fx", (was) => (beat, props) => { const r = was.call(a, beat, props); this.heard(beat, props); return r; });
     // who is caught may press a way out while the last words stand: the story is over with that press, and the press is the game's
