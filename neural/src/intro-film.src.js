@@ -1,24 +1,20 @@
 // "THE FILM", one of the introduction's three tellings (v1.430.0): app/intro-film.js, fetched only for its group. The first two steps play
 // by themselves between two dark bars, with captions; then the bars open and the controls are the player's; the needle swings in the
-// middle of the picture; the end has credits, with what the player really did. Everything the three share is intro.src.js, handed in as `T`.
+// middle of the picture; and with the last words, what came of it, the film is over: the bars open and the player stands in the game, where the roll
+// has brought them (v1.435.9; until then a screen of credits stood there, to be pressed away). Everything the three share is intro.src.js, handed in as `T`.
 const WORDS = {
   1: ["This is jiu-jitsu", "Dots are positions and moves. Lines connect them."],
   2: ["You start here, on top", "Pulses out are your moves. Pulses in lead here."],
   4: ["Your turn", "The left number says how often it works."],
   5: ["Stop in the green, and it works", "", "Let it swing"],
-  6: ["Your first roll", "", "Keep playing"],
 };
 const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointer-events:auto;transform:scaleY(0);transition:transform .7s cubic-bezier(.3,.85,.35,1)}.ngf-shut .ngf-bar{transform:none}.ngi-calm .ngf-bar{transition:none}
 .ngf-top{top:0;height:13%;transform-origin:50% 0}.ngf-low{bottom:0;height:31%;transform-origin:50% 100%}.ngf-line{position:absolute;left:0;bottom:0;height:2px;width:100%;background:#e2c877;transform-origin:0 50%}
 .ngf-cap{position:absolute;left:28px;right:28px;top:calc(69% + 26px);text-align:center}.ngf-cap h2{font-size:25px;line-height:31px}.ngf-cap p{margin-top:8px!important;font-size:17.5px;line-height:26px}
 .ngf-go{margin-top:16px;height:46px;padding:0 24px;border:1.5px solid rgba(242,243,247,.55);border-radius:23px;background:none;color:#f2f3f7;font-size:16px;font-weight:700}
 .ngf-turn{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center}.ngf-turn h2{font-size:32px;line-height:38px}.ngf-turn p{margin-top:6px!important;font-size:17px;line-height:25px;color:#e6e8f0!important}
-.ngf-end{position:absolute;inset:0;background:#07080c;pointer-events:auto;overflow:auto;text-align:center;padding:15vh 24px 24px}.ngf-end h2{font-size:31px;line-height:38px}
-.ngf-end dl{margin:30px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:13px 18px;font-size:16.5px;line-height:23px}.ngf-end dt{text-align:right;color:#a4aabc}.ngf-end dd{margin:0;text-align:left;font-weight:700}
-.ngf-end button{display:block;margin:6px auto 0;height:48px;padding:0 24px;border:0;border-radius:24px;background:none;color:#d6dae6;font-size:16px;font-weight:700}.ngf-end .ngf-play{margin-top:38px;background:#f2f3f7;color:#0c0d12}
 .ngf-pick{top:calc(69% + 8px)}.ngf-pick p{font-size:16px}.ngf-pick button+button{margin-right:0!important}
-@media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-cap .ngf-go{margin-top:14px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}
-.ngf-end h2{font-size:44px;line-height:52px}.ngf-end dl{font-size:20px;line-height:28px;gap:14px 26px}}
+@media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-cap .ngf-go{margin-top:14px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}}
 @media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}`;
 
 export function tell(T) {
@@ -44,6 +40,8 @@ export function tell(T) {
     frame: { l: 0, r: innerWidth, t: innerHeight * 0.13, b: edge }, low: edge + 26,
     spot: () => ({ at: [innerWidth * 0.5, innerHeight * (phone ? 0.4 : 0.44)], vw: a.graphW * (phone ? 0.13 : 0.3) }),
     async say(n) {
+      // the end is the game: no screen, and nothing to press away. (Told aloud by the reader's own line, which outlives the story's)
+      if (n === 6) { far(6); if (!a.endZoom) T.back(); await clear(); await bars(false); return a._reader?.say("The introduction is over. The game is yours."); }
       const w = T.line(WORDS[n]); far(n);
       // a caption stays as long as it takes to read it twice, and a press anywhere goes on at once
       if (n === 1) { await bars(true); await caption(w); await T.press(null, T.nap(4200, true)); }
@@ -51,21 +49,10 @@ export function tell(T) {
       if (n === 3) { T.both(innerWidth * 0.5, innerHeight * (phone ? 0.4 : 0.44)); await bars(true); await T.pick(await caption(w, T.sides()), [], clear); T.home(); await bars(false); T.show("hand"); await T.nap(350); }
       if (n === 4) { T.home(); await bars(false); turn(w); }
       if (n === 5) { await bars(true); await caption(w); await T.press(cap.querySelector("button")); await clear(); }
-      if (n === 6) await credits(w);
     },
     // between the player's turns the film runs on: the bars are shut, and what happens is told on the lower one
     picked() { clear(); bars(true); },
     async again() { await bars(false); turn(T.line(["Finish it", "Tap " + T.firstMove() + ", and the needle comes."])); },
-    async after(w) { T.into(); await bars(true); await caption(w); await T.press(null, T.nap(3200, true)); },
+    async after(w) { T.into(); await bars(true); far(6); await caption(w); await T.press(null, T.nap(3200, true)); },
   };
-  async function credits(w) {
-    await clear(); await bars(false);
-    const rows = [["You started in", a.posFamily(a.nodes[T.seat].t)], ["Your side", T.side], ["Your move", T.taken],
-      ["The needle", T.hit == null ? "" : T.hit ? "in the green" : "past the green"], ["Your belt", a.beltWorn().id]].filter((r) => r[1]);
-    const e = make("ngf-end ngi-in", `<h2 class="ngi-in">${w.t}</h2><dl>${rows.map((r, i) => r.map((x, j) => `<d${j ? "d" : "t"} class="ngi-in" style="animation-delay:${0.2 + i * 0.16}s">${a.escHTML(x)}</d${j ? "d" : "t"}>`).join("")).join("")}</dl><button type="button" class="ngf-play ngi-in ngi-in3">${w.go}</button><button type="button" class="ngi-in ngi-in3">Create account</button>`);
-    e.setAttribute("data-words", ""); root.append(e); T.tellAloud({ t: w.t, b: rows.map((r) => r.join(": ")).join(". ") });
-    const [play, join] = e.querySelectorAll("button"); play.focus({ preventScroll: true });
-    join.onclick = () => T.join(play);
-    await T.press(play);
-  }
 }

@@ -666,7 +666,7 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 `tests/camera_opening.test.mjs`.
 
 **The introduction** (v1.430.0, `intro*.src.js`) is the first landing on three in four new devices:
-six steps, a side, a move. The opening waits 1.5 s for it, then has none. The roll stands while words do;
+six steps, a side, a move; the film's sixth is the game itself. The opening waits 1.5 s for it, then has none. The roll stands while words do;
 Skip or Esc ends it; left halfway, it resumes. On an article: one line. Pinned by `introduction.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
