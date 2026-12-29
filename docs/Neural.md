@@ -372,7 +372,9 @@ never as 0). A grade moves the numbers, never the order of a tray in reach. A ru
 deals the hand again; a place it lacks: a new roll on close.
 
 Choice cards show a direct title, approved video, immediate chance and Win chance; the shortcut
-sits inside the same category shape used on the map. A threat card's colour is your win chance.
+sits inside the same category shape used on the map. A threat card stands back: a veil over it, one grey for its
+texts (4.5:1 or better), a red lower edge; pointer, finger or focus lifts it, and its Win number has its colour.
+One move of your own is headed "Your move": no "Sorted…", no "Shown" ("Hidden" stays).
 
 U47 d + U52 b: a landing, attempt or catch arrives **asking** — no card at all, only its question as a
 quiet line **immediately after the Your moves row** (`_landAsk`, `[data-land-ask]`; on a stacked

@@ -40,6 +40,15 @@
 .ng-choice-badge { position:absolute; left:6px; top:48px; color:#eef3ff; background:#202e4a; border-radius:3px; font-size:9px; padding:3px 5px; pointer-events:none; }
 .ng-choice-badge:empty { display:none; }
 .ng-choice-card .ngbar { position:absolute; left:0; bottom:0; height:3px; width:100%; background:#b3c6ea; transform-origin:left; transform:scaleX(1); pointer-events:none; }
+/* THE OPPONENT'S THREATS STAND BACK (v1.436.4): beside one move of yours, four of theirs looked the same. A veil lies over the whole card,
+   its film too, so nothing of the map shows through; under it every text is one light tone, or the small labels and the red and blue of
+   the numbers fall to 3:1 (as it is: 4.5:1 or better, measured on the card's own pixels, threats-step-back.spec.ts). The lower edge, light
+   blue on a card of yours, is the red of "Opponent threats": an edge and no outline, for an outline in this row is the card you point at or
+   are asked. The pointer, a finger (a tap leaves :hover behind it), the keyboard's focus and a look at a hidden card lift the veil, at once:
+   nothing moves, so less motion has nothing to take away. */
+.ng-choice-card[data-opponent-threat] .ngbar { background:#ef8585; }
+.ng-choice-card[data-opponent-threat]:not(:hover,:focus-within,[data-revealed])::after { content:""; position:absolute; inset:0; z-index:2; background:rgba(18,20,31,.45); pointer-events:none; }
+.ng-choice-card[data-opponent-threat]:not(:hover,:focus-within,[data-revealed]) :is(span:not(.ng-choice-shape),strong) { color:#eef1f6!important; }
 .ng-choice-card button:hover { background-color:rgba(150,180,255,.08); }
 .ng-choice-card .ng-choice-watch:hover { background:none; }
 .ng-choice-watch:hover > svg { background:#293b5a; }
