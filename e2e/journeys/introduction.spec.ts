@@ -124,7 +124,7 @@ const watch = () => {
       const dots = [...root.querySelectorAll(".ngi-dot")], lit = dots.map((e, i) => (+getComputedStyle(e.querySelector("i")!).opacity > 0.5 ? ["top", "bottom"][i] : "")).filter(Boolean).join("+"); if (dots.length && log.dots.at(-1) !== lit) log.dots.push(lit)
       // FROM THE SIDE TO THE MOVE, every frame: what is there, what the map says of the place, and where the camera has it
       const l = a._lastPairLabel, n = a.nodes[a.currentPos], m = n && a.pairMid(n), z = a.W / a.cam.vw
-      if (n && /two sides|Your turn/.test(now) && !a._execution && log.flow.length < 1500) log.flow.push({ t: Math.round(performance.now()), now, words: !!w.__title0(), dots: dots.filter(seen).length, cards: cards.length, marks: all("#ng-intro [data-marks]").length, name: l?.focused ? l.main : "", role: l?.focused ? l.sub : "", lit: Math.max(n.lit, a.nodes[n.pi].lit), x: (m.x - a.cam.cx) * z + a.W / 2, y: (m.y - a.cam.cy) * z + a.H / 2, z })
+      if (n && /two sides|Your turn/.test(now) && !a._execution && log.flow.length < 1500) log.flow.push({ t: Math.round(performance.now()), now, over: !!document.querySelector("[data-tech]:hover"), words: !!w.__title0(), dots: dots.filter(seen).length, cards: cards.length, marks: all("#ng-intro [data-marks]").length, name: l?.focused ? l.main : "", role: l?.focused ? l.sub : "", lit: Math.max(n.lit, a.nodes[n.pi].lit), x: (m.x - a.cam.cx) * z + a.W / 2, y: (m.y - a.cam.cy) * z + a.H / 2, z })
       if (w.__title0()) log.when[w.__title0()] ??= performance.now(); if (a._sweep && !a.paused) log.when.runs ??= performance.now()
     }
     for (const t of [root.textContent!, ...[root, ...root.querySelectorAll("[aria-label]")].map((e) => e.getAttribute("aria-label")!)]) if (/place|needle|swing|\bgreen\b|go on\b|continue/i.test(t)) note(log.never, t.trim().slice(0, 90))
@@ -195,8 +195,9 @@ function flows(s: any, g: string) {
   if (g === "watch") expect(s.dots.join(" ").trim().replace(/\s+/g, " "), "the upper dot blinks with the first half of the line, the lower with the second, and then the upper stays lit").toMatch(/^top( top)* bottom( bottom)* top$/)
   else expect([...new Set(lights)].sort(), "both dots blink").toEqual(["bottom", "top"])
   const side = f.at(-1).role, after = f.slice(f.findLastIndex((q) => q.words && /two sides/.test(q.now)) + 1); expect(after.length, "premise: ...and after its words").toBeGreaterThan(5)
-  expect(runs((q) => q.name), "the map calls it by one name, in every frame").toEqual(["Side Control"])
-  expect(runs((q) => q.role), g === "pick" ? "no side is written before it is picked, and then the one picked, once" : "the side one starts on is written from the first").toEqual(g === "pick" ? ["", side] : ["TOP"])
+  const names = f.filter((q) => !q.over)   // (a card under the mouse has its own move named on the map: the app's)
+  expect(runs((q) => q.name, names), "the map calls it by one name, in every frame").toEqual(["Side Control"])
+  expect(runs((q) => q.role, names), g === "pick" ? "no side is written before it is picked, and then the one picked, once" : "the side one starts on is written from the first").toEqual(g === "pick" ? ["", side] : ["TOP"])
   for (const [what, k] of [["the dots' lights", (q: any) => q.dots > 0], ["the cards", (q: any) => q.cards > 0], ["the arrows", (q: any) => q.marks > 0], ["the words of the move", (q: any) => q.words && /Your turn/.test(q.now)]] as const) expect(runs(k, after).length, what + " come at most once, or go at most once").toBeLessThanOrEqual(2)
   expect(runs((q) => q.cards > 0, after).at(-1), "premise: the cards are there at last").toBe(true); expect(runs((q) => q.lit, after).length, "no flash over the dot one has picked").toBeLessThanOrEqual(1)
   // the camera: one flight, with no way back (a pixel or two of it is the last of the flight before)
@@ -493,10 +494,12 @@ test.describe("on a phone", () => {
   test("a device that holds `light`, `film` or `map` is over: the app opens as always, nothing is told, and an old link shows nothing", async ({ page }) => {
     await arrive(page, "/", "today"); await expect.poll(() => key(page), { timeout: 60_000 }).toMatchObject({ g: "today" }); const p = (await key(page)).p, G = "bjj-neural-owner:guest:progress"
     const visit = async (path: string, put: string | null) => { await page.evaluate((put) => { const w = window as W; clearInterval(w.__pump); if (put) localStorage.setItem("bjj_onboarding", put); sessionStorage.setItem("__ng_keep", "1") }, put); await page.goto(path); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump) }
+    // (what the app itself writes as it opens is left out: the place it has seen, and its two first hints)
+    const played = () => page.evaluate((G) => { const { tut, challenges, explored, updatedAt, ...rest } = JSON.parse(localStorage.getItem(G)!).blob; return rest }, G)
     for (const [g, state] of [["light", { s: 0, r: 0 }], ["film", { s: 3, r: 1, b: 2 }], ["map", { s: 6, r: 1 }]] as const) {
-      const was = { g, how: "auto", s: 0, b: 1, r: 1, c: 2, l: 0, d: 0, p, ...state }; await visit("/", JSON.stringify(was)); const saved = await page.evaluate((G) => localStorage.getItem(G), G)
+      const was = { g, how: "auto", s: 0, b: 1, r: 1, c: 2, l: 0, d: 0, p, ...state }; await visit("/", JSON.stringify(was)); const saved = await played()
       await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return a.currentPos != null && a._optList?.length > 0 && !!a._camOpen?.boardDone }), { timeout: 60_000, message: g + ": the app opens as it always does, with cards to play" }).toBe(true); await page.waitForTimeout(800)
-      await expect(page.locator("#ng-intro"), g + ": no story").toHaveCount(0); expect(await sent(page), g + ": nothing is told, no `left` and no `done`").toEqual([]); expect(await key(page), g + ": its key says it is over, and is else as it was").toEqual({ ...was, d: 1 }); expect(await page.evaluate((G) => localStorage.getItem(G), G), g + ": what they have played is as it was").toBe(saved)
+      await expect(page.locator("#ng-intro"), g + ": no story").toHaveCount(0); expect(await sent(page), g + ": nothing is told, no `left` and no `done`").toEqual([]); expect(await key(page), g + ": its key says it is over, and is else as it was").toEqual({ ...was, d: 1 }); expect(await played(), g + ": what they have played is as it was").toEqual(saved)
       expect((await files(page)).filter((f: any) => f !== "intro"), g + ": no telling is fetched").toEqual([]); expect(await page.evaluate(() => (window as W).__first.word), g + ": and the opening waited for none").toBe("")
       await visit("/", null); await page.waitForTimeout(1200); expect(await files(page), g + ": the next visit fetches nothing for it").toEqual([])
       await visit("/?onboarding=" + g, null); await expect.poll(() => page.evaluate(() => (window as W).__neural.currentPos != null), { timeout: 60_000 }).toBe(true); await page.waitForTimeout(800); await expect(page.locator("#ng-intro"), g + ": an old link shows no story").toHaveCount(0); expect(await sent(page)).toEqual([])
@@ -659,8 +662,8 @@ test.describe("at a desk", () => {
     for (const g of STORIES) {
       await arrive(page, "/", g); await title(page, TITLES[0]); await press(page, "")
       await title(page, TITLES[1]); await expect(page.locator("#ng-intro")).toContainText("Arrows out: your moves. Arrows in: ways to get here."); await press(page, ""); await title(page, TITLES[2]); await onScreen(page, "3")
-      if (g === "pick") { expect(await ring(), "a still ring at both").toEqual(["true,0,true", "true,0,true"]); await press(page, ".ngi-dot ~ .ngi-dot") }
-      else { await expect.poll(() => page.evaluate(() => (window as W).__watch.dots.filter(Boolean)), { message: "the ring goes from the upper to the lower and back, with the words", timeout: 15_000 }).toEqual(["top", "bottom", "top"]); expect(await ring()).toEqual(["true,0,true", "true,0,false"]); await press(page, "") }
+      if (g === "pick") { await expect.poll(ring, { message: "a still ring at both" }).toEqual(["true,0,true", "true,0,true"]); await press(page, ".ngi-dot ~ .ngi-dot") }
+      else { await expect.poll(() => page.evaluate(() => (window as W).__watch.dots.filter(Boolean)), { message: "the ring goes from the upper to the lower and back, with the words", timeout: 15_000 }).toEqual(["top", "bottom", "top"]); await expect.poll(ring).toEqual(["true,0,true", "true,0,false"]); await press(page, "") }
       await title(page, TITLES[3]); expect(await seat(page)).toEqual(seated(g === "pick" ? "bottom" : "top"))
       const first = await page.evaluate(() => (window as W).__neural._optList.find((o: any) => !o.threat).idx); await page.keyboard.press("1"); await expect.poll(() => page.evaluate(() => (window as W).__neural._execution?.idx), { message: "a card keeps its digit while the cards are asked for" }).toBe(first)
       await page.keyboard.press("Escape"); await givenBack(page); await page.evaluate(() => { localStorage.clear(); clearInterval((window as W).__pump) })

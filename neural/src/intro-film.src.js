@@ -21,6 +21,7 @@ const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointe
 .ngf-marks{position:absolute;left:0;top:0}.ngf-marks p{position:absolute;color:#f2f3f7!important;font-size:14px;line-height:18px;font-weight:600;text-wrap:balance}.ngf-marks svg{position:absolute;overflow:visible;fill:none;stroke:#e2c877;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 [data-choice-group]>div:first-child,[data-hand-close]{visibility:hidden!important}
 @media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}.ngf-pick{top:calc(76% + 14px)}}
+.ngf-tight{max-width:calc(100vw - 24px)}.ngf-turn.ngf-tight h2{font-size:26px;line-height:30px}.ngf-turn.ngf-tight p{margin-top:4px!important;font-size:15.5px;line-height:22px}
 @media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}`;
 
 export function tell(T) {
@@ -35,15 +36,17 @@ export function tell(T) {
   const put = (w, cls, two = "") => {
     cap = make(cls, `<h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b.replace(/([.?!]) /g, "$1\n").split("\n").map((s) => `<span>${s}</span>`).join(" ")}</p>`}${two}`);
     cap.setAttribute("data-words", ""); root.append(cap); T.tellAloud(w);
-    const p = cap.querySelector("p"), k = p && cap.clientWidth / Math.max(...[...p.children].map((s) => s.offsetWidth)); if (k < 1) p.style.fontSize = parseFloat(getComputedStyle(p).fontSize) * k * 0.99 + "px";
+    const p = cap.querySelector("p"), k = p && cap.clientWidth / Math.max(...[...p.children].map((s) => s.offsetWidth)); if (p && k < 1) p.style.fontSize = parseFloat(getComputedStyle(p).fontSize) * k * 0.99 + "px";
     return cap;
   };
   const caption = async (w, two) => { await clear(); return put(w, two ? "ngf-cap ngf-pick" : "ngf-cap", two); };
   const cards = () => T.parts("hand").flatMap((p) => [...p.querySelectorAll("[data-tech]")]).map((c) => c.getBoundingClientRect()).filter((r) => r.width && r.left < innerWidth && r.right > 0);
-  /** Under the hand's cards, on the map's own ground, so that no symbol stands behind a letter. `pointed`: the arrows stand between the two. */
-  const turn = (w, pointed) => {
-    const e = put(w, "ngf-turn ngi-ground"), h = e.offsetHeight, foot = Math.max(innerHeight * 0.2, ...cards().map((r) => r.bottom)); if (pointed) point(foot, innerHeight - h - 24);
-    e.style.top = Math.min(innerHeight - h - 24, foot + (marks ? marks.foot + 22 : phone ? 30 : 40)) + "px";
+  /** Under the hand's cards, on the map's own ground, so that no symbol stands behind a letter. `pointed`: the arrows stand between the two, and
+   *  where a short phone (390 x 631) has no room for both, the words are smaller. */
+  const turn = (w, pointed = false) => {
+    const e = put(w, "ngf-turn ngi-ground"), foot = Math.max(innerHeight * 0.2, ...cards().map((r) => r.bottom)), last = (m) => innerHeight - e.offsetHeight - m;
+    const tight = pointed && foot + 74 > last(24); e.classList.toggle("ngf-tight", tight); if (pointed) point(foot, last(tight ? 12 : 24)); if (tight && !marks) e.classList.remove("ngf-tight");
+    e.style.top = Math.min(last(tight && marks ? 12 : 24), foot + (marks ? marks.foot + (tight ? 10 : 22) : phone ? 30 : 40)) + "px";
   };
   /** TWO THIN ARROWS AT THE FIRST CARD'S NUMBERS, their words under it. They go with the row when it is moved. None at a number the card has not (a study has
    *  no Win %), and none where the window has no room for them between the cards and the words (`last`). */

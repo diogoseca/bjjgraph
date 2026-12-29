@@ -251,6 +251,7 @@ export class Intro {
     // its place it stays away, and `stop` asks for it.
     this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });
     this.over("_fold", (was) => () => !!this.own && was.call(a));   // (a story is told on the page whose question stands under the moves: `_fold`)
+    this.over("_updateHover", () => () => { a._hover = null; });   // a mouse that rests on the map writes no name of its own there: on the lower dot that was BOTTOM, over "You start on top"
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     // the needle stands at twelve, its green arc drawn, until the words of it are over (a roll without one, `_studyRoll`, has nothing to hold)
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
