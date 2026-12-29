@@ -42,7 +42,7 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
-  // BACK AND FORWARD KEEP THE APP (v1.435.1, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
+  // BACK AND FORWARD KEEP THE APP (v1.435.2, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
   ['back-both-answer', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
     [['this._ownHead(this._reader?.cache.get(this._reader.path))})),!0}', 'this._ownHead(this._reader?.cache.get(this._reader.path))})),!1}']], 'nothing goes away, no second answer'],
   ['back-router-late-page', 'back-keeps-app.spec.ts', 'a step the router is still fetching',
@@ -84,6 +84,30 @@ export const controls = [
     [['r.cache.forEach(l=>{l.head=o(document)}),', '']], "the arrival's own again"],
   ['back-head-map', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
     [['this._closePage(),this._ownHead())', 'this._closePage())']], "the canonical link is the site's root"],
+  // (a question taken up earlier in the tab: the page a step brings, and a video that comes late over it; the hold is the reader's, v1.435.1)
+  ['back-goes-after-its-question', 'back-keeps-app.spec.ts', 'after a question was taken up, Back and Forward',
+    [['R&&et&&(et.seen||et.answered||t.scrollTop)&&', 'R&&et&&'], ['&&it.dataset.readerPending!==""?', '?']], 'the page stands at its top', null, 'reader.js'],
+  ['back-untouched-page-held', 'back-keeps-app.spec.ts', 'its video 1.5 s late: nothing touched, the moves put away',
+    [['R&&et&&(et.seen||et.answered||t.scrollTop)&&', 'R&&et&&']], 'the page keeps its top', null, 'reader.js'],
+  ['back-pressed-question-not-held', 'back-keeps-app.spec.ts', 'its video 1.5 s late: a question',
+    [['R&&et&&(et.seen||et.answered||t.scrollTop)&&', '0&&R&&et&&t.scrollTop&&']], 'the question stands where it was pressed', null, 'reader.js'],
+  // (the section an address asks for: held at all; over an open question; while a card is still being built; let go by each kind of input, and for good)
+  ['section-not-held', 'back-keeps-app.spec.ts', 'a section.s address at .*(a step or a link to a section|a section stands)',
+    [['let v=this.anchor(s.hash);v&&', 'let v=this.anchor(s.hash);0&&v&&']], 'the section stands', null, 'reader.js'],
+  ['section-gives-way-to-a-question', 'back-keeps-app.spec.ts', "a section.s address at .*, (the moves, an open question|an open question) and the video",
+    [['?.offsetWidth&&(d=this.', '?.offsetWidth&&(!this.app._landQ||this.app._landAsk)&&(d=this.']], 'the section stands where its link brought it', null, 'reader.js'],
+  ['section-let-go-while-a-card-is-built', 'back-keeps-app.spec.ts', 'a section.s address at .*the moves and the video come in',
+    [['?.offsetWidth&&(d=this.', '?.offsetWidth&&this.app._landEl?.dataset.readerPending!==""&&(d=this.']], 'no pass took it from there', null, 'reader.js'],
+  ['section-held-against-a-wheel', 'back-keeps-app.spec.ts', 'a wheel whose scroll a pass of the layout comes before',
+    [['["wheel","pointerdown","keydown"]', '["pointerdown","keydown"]']], 'nothing scrolls the page after it', null, 'reader.js'],
+  ['section-held-against-a-press', 'back-keeps-app.spec.ts', 'a press on the (article.s card|map) ends',
+    [['["wheel","pointerdown","keydown"]', '["wheel","keydown"]']], 'nothing scrolls the page after it', null, 'reader.js'],
+  ['section-held-against-a-key', 'back-keeps-app.spec.ts', 'a key ends a section',
+    [['["wheel","pointerdown","keydown"]', '["wheel","pointerdown"]']], 'nothing scrolls the page after it', null, 'reader.js'],
+  ['section-held-against-the-bar', 'back-keeps-app.spec.ts', 'the bar ends a section',
+    [['.scrollTop!==this.', '.scrollTop===!this.']], 'nothing scrolls the page after it', null, 'reader.js'],
+  ['section-comes-back-with-the-pane', 'back-keeps-app.spec.ts', 'a key ends a section',
+    [['{this.M&&(this.M=this.B=0)}', '{this.M=0}']], 'nor as the pane opens', null, 'reader.js'],
   ['back-listener-a-step', 'page-listeners.spec.ts', 'twelve steps the app answers',
     [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl(),this._on(document,"click",()=>{}),this._closeRoll();let l=history.state']], 'the same listeners at the same places'],
   // THE VERDICT ENDS THE EXCHANGE (v1.433.0): the cards of the place you land in come as the needle stops, and the light travels on over them.
@@ -1328,7 +1352,7 @@ export const controls = [
   ['fold-open-question-not-held', 'pane-layout.spec.ts', '1440px pane moves film, card, article',
     [['(ht||at||S(e).top<', '(ht||S(e).top<']], 'card keeps its vertical dock', null, 'reader.js'],
   ['fold-late-video-over-an-open-question', 'coldstart-backfill.spec.ts', 'a late dossier preserves both the unanswered question',
-    [['||at&&!this.Lt&&h._landFilmEl)', ')']], 'the question stands where it was', null, 'reader.js'],
+    [['&&h._landFilmEl)&&(ht||at||', '&&0)&&(ht||at||']], 'the question stands where it was', null, 'reader.js'],
   // v1.435.1: only a card that is out is held, and one somebody has had before them: taken up (the press says so at once), answered, or on a page that was scrolled
   ['fold-new-page-goes-after-its-question', 'fold.spec.ts', 'after a question was taken up, a page not seen',
     [['R&&et&&(et.seen||et.answered||t.scrollTop)&&', 'R&&et&&'], ['&&it.dataset.readerPending!==""?', '?']], 'the page stands at its top', null, 'reader.js'],
