@@ -8,7 +8,8 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../..", import.meta.url)), src = readFileSync(join(ROOT, "neural/src/app.src.jsx"), "utf8");
-const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle", L = "a landing's lights", W = "the arrowheads that show direction", Q = "reduced motion: nothing travels", Y = "his failed arrow", O = "each of the opponent's arrows", R = "reduced motion: the whole path", Z = "a turn that stands still", G = "a turn that is left";
+const N = "the needle is drawn back", F = "the ring is 22 map units", V = "the verdict stays", C = "reduced motion: the needle", L = "a landing's lights", W = "the arrowheads that show direction", K = "a landing whose place lies under a card", B = "the place you leave goes out", Q = "reduced motion: nothing travels", Y = "his failed arrow", O = "each of the opponent's arrows", R = "reduced motion: the whole path", Z = "a turn that stands still", G = "a turn that is left";
+const H = "the opponent's move that lands elsewhere", E = "a roll that ends on its last move", E2 = "a finish: the submission", S = "a move that misses and leaves you";
 const M = {
   control: [null, "ngSpring(u, 0.42, 0.22)", "ngSpring(u, 0.42, 0.220)"],
   "needle-not-drawn-back": [N, "back = 14 / 360", "back = 0"],
@@ -24,14 +25,27 @@ const M = {
   "calm-needle-thrown": [C, "calm ? sw.roll :", "false ? sw.roll :"],
   "calm-map-shakes": [C, "if (!this._reducedMotion()) this._shake", "this._shake"],
   "lights-one-by-one": [L, "i * Math.min(0.04, 0.2 / (to.length - 1))", "i * 0.04"],
-  "lights-slow": [L, "dur: 0.5, done", "dur: 0.95, done"],
-  "arrowheads-at-once": [W, "up = still ? 1 : wait", "up = true ? 1 : wait"],
+  "lights-slow": [L, "dur: 0.5 }", "dur: 0.95 }"],
+  "lights-of-the-last-landing-stay": [L, "(this.ripples || []).filter((r) => r.k)", "(this.ripples || [])"],
+  "arrowheads-at-once": [W, "up = wait ? 0 :", "up = true ? 1 : wait ? 0 :"],
+  "arrowheads-at-once-under-a-card": [K, "up = wait ? 0 :", "up = still ? 1 : wait ? 0 :"],
+  "glow-back-while-it-is-decided": [B, "pu && !this._replay && this._exchangeAt() !== fi) dep = 0", "false) dep = 0"],
+  "glow-back-after-a-drag": [B, "fi === drawFocus && pu && !this._replay", "fi === drawFocus && this._execution?.camera !== false && pu && !this._replay"],
+  "glow-back-while-the-landing-loads": [B, "fi === drawFocus && pu && !this._replay", "fi === drawFocus && this._execution && !this._replay"],
+  "glow-back-for-a-frame": [B, "(!p.done || p.onArrive)", "!p.done"],
+  "glow-back-at-the-opponents-landing": [H, "(!p.done || p.onArrive)", "(!p.done || ex && p.onArrive)"],
+  "a-light-that-never-has-led": [S, "p.onArrive = null; cb();", "cb();"],
+  "glow-back-at-the-rounds-end": [E, "this.focusIdx = this._lastFinish?.idx ?? this.currentPos;", ""],
+  "finish-leaves-the-old-place-lit": [E2, "this.focusIdx = this._lastFinish?.idx ?? this.currentPos;", "this.focusIdx = this.currentPos;"],
+  "staged-miss-lights-nothing": [S, "    this.focusIdx = this.currentPos;   // (a staged", "    // (a staged"],
+  "staged-miss-lights-nothing-in-its-own-table": [S, "{ this.focusIdx = dest; this.after(1.25", "{ this.after(1.25"],
+  "glow-gone-after-a-miss": [B, "pu && !this._replay && this._exchangeAt() !== fi) dep = 0", "pu && !this._replay) dep = 0"],
   "arrowheads-beside-a-light": [W, "=== n.idx ? q.t0 + 0.5 : t, 0)", "=== n.idx ? 0 : t, 0)"],
   "arrowheads-after-a-second": [W, "this._wayT = this.now + 0.6", "this._wayT = this.now + 0.8"],
   "arrowheads-before-the-camera-lands": [W, "wait = op?.rip && !op.landed && !op.cancelled", "wait = false"],
   "arrowheads-gone-for-ever": [W, "wait = op?.rip && !op.landed && !op.cancelled", "wait = op?.rip && !op.landed"],
   "calm-lights-travel": [Q, "to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion()", "to = neighborIdxs.filter((i) => this.nodes[i]), still = false"],
-  "calm-arrowheads-wait": [Q, "else this._wayT = this.now", "this._wayT = this.now", "up = still ? 1 : wait", "up = wait"],
+  "calm-arrowheads-wait": [Q, "if (still) for (const i of to) this.flare(i, 0, 1);", "if (still) { for (const i of to) this.flare(i, 0, 1); this._wayT = this.now + 0.6; }"],
   "own-arrow-at-once": [Y, "Math.min(1, (this.now - ch.t0) / 0.3)", "1"],
   "own-travel-taken-for-the-arrow": [Y, "const i = p && !p.done ? ", "const i = p ? "],
   "cross-before-its-arrow": [Y, "if (you && L.res && g === 1)", "if (you && L.res)"],

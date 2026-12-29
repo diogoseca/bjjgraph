@@ -96,13 +96,19 @@ function node(values = {}) {
     toggleAttribute(key, on) { if (on) attrs.add(key); else attrs.delete(key); },
     // U59 c: a grid-width change looks for the first text block at the reader's top; these fixtures hold none.
     querySelectorAll: () => [],
-    append(el) { el.parentElement = this; }, appendChild(el) { this.append(el); },
-    before(el) { el.parentElement = this.parentElement; },
+    // v1.435.0: the reader puts the page's parts in the order they stand in, so these know theirs: a box keeps its list, and one of them asks it.
+    kids: [],
+    put(el, at) { const from = el.parentElement?.kids; if (from?.includes(el)) from.splice(from.indexOf(el), 1); el.parentElement = this; this.kids.splice(at(), 0, el); },
+    append(el) { this.put(el, () => this.kids.length); }, appendChild(el) { this.append(el); },
+    before(el) { const box = this.parentElement; if (box?.kids) box.put(el, () => box.kids.indexOf(this)); else el.parentElement = box; },
+    after(el) { const box = this.parentElement; if (box?.kids) box.put(el, () => box.kids.indexOf(this) + 1); else el.parentElement = box; },
+    contains: () => false,
+    compareDocumentPosition(el) { const kids = this.parentElement?.kids || [], i = kids.indexOf(this), j = kids.indexOf(el); return i < 0 || j < 0 ? 1 : j > i ? 4 : 2; },
     remove() { this.isConnected = false; },
   };
 }
 function fixture(adopted = true) {
-  globalThis.window = { innerWidth: 390, innerHeight: 844 };
+  globalThis.window = { innerWidth: 390, innerHeight: 844 }; globalThis.innerHeight = 844; globalThis.document = { activeElement: null };
   globalThis.getComputedStyle = el => el.style;
   const a = new Component({}), r = a._reader = Object.create(Reader.prototype);
   // HIDESEC2: noticeMap is a constructor field (a closed part's messages), so a reader built without its constructor names it, as gameHomes.
@@ -118,6 +124,7 @@ function fixture(adopted = true) {
   // v1.253.0 (#354's round-7 review): every layout pass paints a part's label, row and aria from one answer, so each carries its toggle.
   r.gameSections = [{ part: "hand", title: "Moves", card: node(), toggle: node() }, { part: "card", title: "Questions", card: node(), toggle: node() }];
   for (const s of r.gameSections) r.game.append(s.card);
+  r.game.append(r.mediaHome);
   // v1.253.0 (U114 a): the shelf is retired; the reader lays out once installed (`hooked`), and ends where the fixture's
   // retired dock used to end it, at 750 (`_readerReserve` below), so every coordinate here keeps its meaning.
   r.hooked = true;
@@ -162,8 +169,8 @@ test("teardown and result display keep the same native row and article reservati
     f.r.layoutNow();
     assert.equal(f.row.style.top, "430.5px");
     // v1.253.0: the fixture lays out the article's flow, its only layout now (U114 a), which ends one 8px phone step under the
-    // hand: the reservation never shrinks below the snapshot (626.75), and the flow adds its step.
-    assert.equal(f.r.game.style.height, "634.75px");
+    // hand: the reservation never shrinks below the snapshot (626.75), and the flow adds its step (16px since v1.435.0, 634.75 before).
+    assert.equal(f.r.game.style.height, "642.75px");
     assert.equal(f.row.getBoundingClientRect().top, 448.5);
   }
 });
@@ -184,14 +191,16 @@ test("native layout leaves Inspect's horizontal animation to its own writer", ()
 // STALE CONTRACT (D-368, 2abde91be): layout C removed the lifted Videos section and gives Moves
 // the parts' 8px phone step below the band. Keep the exact band, hidden-label, end-gap and snapshot
 // claims; only the two zero-gap coordinates migrate (186 -> 194, 390.25 -> 398.25).
+// v1.435.0: the map has all but the moves and the video's edge (`NG_SPACE`: 844 - 302 = 542, from the reader's top at 68: 474, WAS 186), and the
+// parts' step is 16px at every width (WAS 8 on a phone): 474 + 16 = 490, and 490 + the row's 196.25 + 16 = 702.25.
 test("Book reserves its node band, with no part header, without changing an execution snapshot", () => {
   const f = fixture();
   f.r.on = () => true;
   f.r.layoutNow();
-  assert.deepEqual(f.r.nodeBand, { top: 68, bottom: 254, height: 186 }, "D-349: a phone band holds a move's execution box");
+  assert.deepEqual(f.r.nodeBand, { top: 68, bottom: 542, height: 474 }, "D-349: a phone band holds a move's execution box");
   assert.deepEqual(f.r.gameSections.map(s => s.card.hidden), [true, true], "an open part shows no label");
-  assert.equal(f.row.style.top, "194px", "Moves follows the node band at the 8px phone step");
-  assert.equal(f.r.game.style.height, "398.25px", "the flow ends one gap below the hand");
+  assert.equal(f.row.style.top, "490px", "Moves follows the node band at the parts' step");
+  assert.equal(f.r.game.style.height, "702.25px", "the flow ends one gap below the hand");
   choose(f);
   const snapshot = f.a._execution.card._ngDock.reader;
   f.r.gameTop = 6;
@@ -221,7 +230,7 @@ for (const height of [844, 631]) test(`a live phone catch at ${height} puts its 
   assert.equal(r.nodeBand.height, band, "the pick retains the small band");
   a._defensePressure = false;
   r.layoutNow();
-  assert.equal(r.nodeBand.height, 186, "the result restores the usual band");
+  assert.equal(r.nodeBand.height, height - 302 - 68, "the result restores the usual band");
   assert.equal(a.wrapRef.current.hasAttribute("data-phone-catch"), false, "the live-catch marker ends with the result");
 });
 
@@ -234,8 +243,8 @@ for (const release of ["resize", "reading", "arrival"]) {
     assert.equal(f.a._executionDock(), null);
     f.r.layoutNow();
     // v1.253.0: released into the article's flow (its only layout, U114 a): Moves under the node band, as "Book reserves its node band".
-    assert.equal(f.row.style.top, "194px");
-    assert.equal(f.r.game.style.height, "398.25px");
+    assert.equal(f.row.style.top, "490px");
+    assert.equal(f.r.game.style.height, "702.25px");
   });
 }
 
@@ -296,3 +305,16 @@ test("the article has one frame writer while fixed replay keeps its own writer",
 });
 
 console.log("reader handoff: layout, band and reservation cases; real browser geometry is pinned separately");
+
+// v1.434.0: _landFilmMoved came here from the app's file. Since v1.282.0 a film plays in the theater, so no journey has one playing in the box that
+// moves; where a browser has no moveBefore, the move still has to stop the old document and forget its player (row fallback-stale-player).
+test("a film's box moved without moveBefore stops what plays in it, and marks it to be bound anew", () => {
+  const calls = [], frame = { src: "https://player.example/embed", removeAttribute: (name) => calls.push("no " + name) };
+  const playing = { _expanded: true, _player: {}, _loop: setInterval(() => {}, 1e6).unref(), _mediaGeneration: 3, querySelector: () => frame }, idle = { _expanded: false, _player: null, querySelector: () => { throw Error("a clip that is not open is left alone"); } };
+  const target = { isConnected: true, appendChild: () => calls.push("moved") }, host = { isConnected: true, parentElement: {}, toggleAttribute() {}, querySelectorAll: () => [playing, idle] };
+  const reader = Object.create(Reader.prototype); Object.assign(reader, { media: host, app: { _landFilmEl: host, pauseLandFilm: () => calls.push("paused"), _dockLandFilm: () => calls.push("docked") } });
+  reader.place(target);
+  assert.deepEqual(calls, ["paused", "moved", "no srcdoc", "docked"]);
+  assert.deepEqual([playing._mediaPaused, playing._mediaStale, playing._mediaGeneration, playing._player, playing._loop, frame.src], [true, true, 4, null, null, "about:blank"]);
+  assert.equal(idle._mediaStale, undefined);
+});

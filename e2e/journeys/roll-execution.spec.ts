@@ -132,12 +132,12 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
     await expect(status).toHaveAttribute("data-execution-status", "executing")
     await j.advanceUntil("sweep_start", 20000, 40)
     await j.advance(1081)
-    await expect(status).toHaveAttribute("data-execution-status", "landed")
-    await expect(status.locator("[data-cat]")).toHaveText("Landed")
-    await expect(status.locator(".ngchoice-title")).toHaveText(title!)
-    await expect(page.locator(".ng-evtoast")).toContainText("Transition lands")
-    await j.nextHand()
+    // THE VERDICT BRINGS THE NEXT HAND (v1.433.0): the played card gives way to it, and the line says what the move did. (Until then the card
+    // said "Landed" for the 3.3 s in which its light went on; it still does for the round's last move: cards-at-the-verdict.spec.ts.)
     await expect(status).toHaveCount(0)
+    await expect(page.locator(".ng-evtoast")).toContainText("Transition lands")
+    await expect(page.locator(".ng-evtoast")).toContainText(opt.name)
+    await j.nextHand()
     const next = await page.evaluate(() => (window as any).__neural._optionCards.find((c: any) => c.card.querySelector("[data-choice-media]"))?.opt.node.t)
     expect(next, "premise: the next hand has a card with a media area").toBeTruthy()
     const media = `[data-tech="${next}"] [data-choice-media]`
@@ -449,6 +449,7 @@ for (const height of [844, 631]) {
       }, opt.name)
       expect(press.visible, `premise: the card is visible at ${y}px`).toBeGreaterThanOrEqual(12)
       expect(press, `premise: a press at ${y}px lands on the card, not its play circle`).toMatchObject({ ok: true })
+      await j.handTakesPress()   // the step before may have landed less than 0.4 s ago: this loop outruns the page's clock
       await page.mouse.click(press.x, press.y)
       for (let spent = 0; !(await sweeping()); spent += 40) {
         expect(spent, "the pick reaches its sweep").toBeLessThan(20000)

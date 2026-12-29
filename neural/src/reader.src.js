@@ -84,6 +84,18 @@ const POSITION_ORDER = "videos aka confused definition principles options safety
 // the rest as before. A submission's guide still goes last (S1 a, `rank`). Positions and reference pages keep their orders above.
 // Pinned by e2e/journeys/related-principles.spec.ts.
 const TECHNIQUE_ORDER = "videos overview mistakes principles principle-links recognition setup prerequisites options safety".split(" ");
+// Where both stand nobody is on top. The data has a top and a bottom for every place and no mark for these, so they are told by name.
+const UPRIGHT = /^standing (?!guard)|clinch/i;
+/** `b` comes after `a` in the page */
+const stands = (a, b) => !!(a.compareDocumentPosition(b) & 4);
+// `el` to its place beside `ref`, and the keyboard's focus stays in it: moveBefore never takes it out, so nothing is announced again; in a browser
+// without it, a node taken out and put back has lost the focus, and what had it gets it back. `pane` stays where it is scrolled to: Chrome's
+// moveBefore brings what has the focus into view at the next layout (987px at 1440x900), which the write asks for before it sets the place.
+const put = (pane, ref, el, after) => {
+  const box = ref.parentElement, had = document.activeElement, top = pane.scrollTop, own = box.moveBefore;
+  if (own) box.moveBefore(el, after ? ref.nextSibling : ref); else after ? ref.after(el) : ref.before(el);
+  if (el.contains(had)) { if (own) pane.scrollTop = top; else had.focus({ preventScroll: true }); }
+};
 // D-338 (owner): one close icon, the same on every width, and a closed section becomes a
 // light label (its glyph above its name, no box). Both faces live in the one toggle and CSS
 // shows the face that matches [data-collapsed]: replacing a child between pointerdown and
@@ -361,7 +373,7 @@ class Reader {
       toggle.append(faces(part, title)[1]); card.append(toggle); this.game.append(card);
       return { part, type: part, title, id, card, toggle };
     });
-    // Last, so Tab goes Moves, question, film: the left cell, then the right. It never moves after this (D-501: that reloads a player).
+    // It never moves after this (D-501: that reloads a player): the question goes before it or after it (`layoutNow`).
     this.game.append(this.mediaHome);
     this.gameHomes = new Map();
     this.sections = [];
@@ -394,6 +406,9 @@ class Reader {
       // the search's keys go on to the app from the article too (REFSEARCH: a late "/" was dead here)
       if (event.key !== "Escape" && !this.app._isSearchKey(event) && !this.gameInput(event)) { this.readingInteraction(); event.stopPropagation(); }
     });
+    // G2 for the article (v1.435.0): a question taken up scrolls into view, the article with it, so the second click of a double click on "Answer for
+    // Points" lies on the text beside or under the card, and a link there took the player away from the question just opened. It waits as the map does.
+    listen(this.articleEl, "click", (event) => { if (app._landTapGuard("land")) { event.preventDefault(); event.stopPropagation(); } }, true);
     listen(this.root, "click", (event) => this.link(event));
     // The reader's place survives the browser's clamp. When the scrollport grows for a moment (the
     // pane opening moves the bottom reservation) the shorter maximum clamps scrollTop to the new end;
@@ -417,7 +432,7 @@ class Reader {
   // METER1 (the review of PR #479, F1): the wall's action is the game's, not reading. As reading, its press and its focus declined
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
-  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAction && path.includes(this.meterAction); }
+  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAct && path.includes(this.meterAct); }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -439,6 +454,18 @@ class Reader {
   }
   // The close of a page ends a request in flight (BGCLOSE-R1, F7: `_closePage`): no late render, no late address. A page
   // still loading leaves no path behind, so the next open of it loads it (`open`'s same-path return would keep the loading line).
+  /** AN ARTICLE STANDS UNDER ITS OWN PLACE'S NAME OR NOT AT ALL (v1.430.13). A landing names its place at once and asks for its article a
+   *  frame and a timer later (`_queueReader`: a hand must be up). Until then the reader holds the last place's page, and laid out for the
+   *  new place its first lines came up under the new name: 0.15 to 0.3 s on a phone with a slow processor, one recorded picture of them on
+   *  a slow line, fifteen once the film's file was there on arrival. Page and index step out of sight in the landing's own call, and come back
+   *  as ANY page opens (`openedFor`, the request that stood then) or the landing asks for none (`skip`). Out of sight only: nothing is measured
+   *  differently, and the loading line is never put away (`body`: an article stands there). Asked at the landing (with the card put away nothing
+   *  else lays the reader out in that call: one frame), as a page opens, and by every layout. `openedFor` is for a page that is not a
+   *  landing's: the practice card's "Show article" opens one while the last landing's request still stands. */
+  turn() {
+    const q = this.app._readerQueued, late = q && !q.skip && q !== this.openedFor && this.body?.parentNode && cleanPath(q.path) !== this.path;
+    for (const el of [this.articleEl, this.contents]) if (el) el.style.visibility = late ? "hidden" : "";
+  }
   cancel() { this.abort?.abort(); this.renderSerial++; if (this.root.dataset.readerReady !== "true") this.path = null; }
   async open({ path, intent, push }) {
     const url = new URL(path, location.href);
@@ -474,7 +501,7 @@ class Reader {
     const controller = this.abort = new AbortController(), serial = ++this.renderSerial;
     this.reference = null;
     if (intent && /^\/(Principles|Learning|Systems)\//i.test(path)) {
-      this.app._referenceArrives();   // the map's focus cleared, and the query too, but not an open panel's (REFSEARCH, app.src.jsx)
+      this._referenceArrives();   // the map's focus cleared, and the query too, but not an open panel's (REFSEARCH)
       this.highlightReference(path, serial);
     }
     push = push && !this.app._writeUrl(url, { ngReading: true });
@@ -485,6 +512,7 @@ class Reader {
     // the page's first article: its room is there and empty, and the words are said (role=status) but not shown (v1.422.0)
     this.sections = []; this.mediaSlot = null; this.leadCells = this.evened = 0; this.wallAt = null;
     this.articleEl.replaceChildren(...(this.head.parentElement === this.articleEl ? [this.head] : []), element("p", { role: "status", style: serial > 1 ? "" : "opacity:0" }, "Loading the complete article…"));
+    this.turn(this.openedFor = this.app._readerQueued);
     this.sync();
     // MORE2: with the page, never after it. A failed index is not the session's answer (the review's L2, Cobbler's ruling): the app
     // keeps a failed fetch, which empties Explore's Principles and Learning lists for good, so the reader forgets the one it asked for,
@@ -520,7 +548,7 @@ class Reader {
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
       this.layoutNow();
       if (url.hash) this.anchor(url.hash);
-      else if (this.interacting && this.app._readerMayFocus()) this.heading.focus({ preventScroll: true });   // REFSEARCH
+      else if (this.interacting && this._readerMayFocus()) this.heading.focus({ preventScroll: true });   // REFSEARCH
       // MORE2: an index that lands after the article (`lateLinks`); `linksOwed` until then, which the harness waits on (e2e/dsl.ts)
       if (concepts) { this.linksOwed = serial; concepts.then(() => this.lateLinks(serial)); }
     } catch (error) {
@@ -620,7 +648,7 @@ class Reader {
       element("p", {}, "New pages open again on " + day(1, { day: "numeric", month: "long" }) + ". Pages you've opened this month stay open, and so does every page whose questions are answered."));
     if (cards) panel.append(element("p", { class: "ng-meter-own", "data-meter-cards": cards.join("/") }, ngMeterCardsLine(cards)));
     // the game's input (`gameInput`): its press, its focus and its keys are play, never reading, and its keys stay its own
-    const act = this.meterAction = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
+    const act = this.meterAct = button(slot[0], () => { this.wallPress(wall, NG_WALL_ACTIONS[NG_METER.action]); slot[1](); }, { "data-meter-action": NG_METER.action });
     // its activation keys stay its own (the app reads Enter and Space as play); every other key, an answer's included, goes on
     listen(act, "keydown", event => { if (event.key === "Enter" || event.key === " ") event.stopPropagation(); });
     panel.append(act);
@@ -731,8 +759,30 @@ class Reader {
     else { await a._ensureConcepts(); record = a._conceptsById?.[id]; }
     if (!record || serial !== this.renderSerial || a.__ngDestroyed || !this.intent) return;
     this.reference = { record, system };
-    // the id, the map lit (`lightReference`, a reader-only name, so handed over), and an open drawer turned to the entry
-    a._referenceLanded(system, id, () => this.lightReference());   // EARLY1-R2, app.src.jsx
+    // the id, the map lit, and an open drawer turned to the entry
+    this._referenceLanded(system, id);   // EARLY1-R2
+  }
+  // THE READER'S REFERENCE PAGE HAS ITS RECORD (reader.src.js, its reference highlight, after the concepts or the system record
+  // are fetched): its id is set and the map lit, as before. AND AN OPEN DRAWER ON EXPLORE'S ROOT TURNS TO THE PAGE'S OWN
+  // ENTRY (EARLY1-R2; the reader of #432, its re-read: on a principle, a system and a learning page the early press ended
+  // on the root list where a late press ends on the entry, 6 of 6, the state contradicting itself with the id set under
+  // the list). A drawer opened before the id landed (an early press honoured at the end of boot, or a press in the first
+  // moments after the data: a race dev has too) had built the root list and stayed on it. So when the drawer shows that
+  // list, with no query typed and no entry the player opened, it is drawn again with the id. A query typed by then is
+  // kept, results and all, whenever it was typed: since REFSEARCH the reader no longer empties the query of an open
+  // panel (`_referenceArrives`; until then one typed before the reader's file landed was wiped, and this took its
+  // results for the root list). It stood in app.src.jsx until v1.434.0,
+  // when the first download had less room left than the reader's file.
+  _referenceLanded(system, id) {
+    const a = this.app, light = () => this.lightReference();   // handed to the app: the method's own name is shortened in this file
+    a._refEntry = { system, id, light };   // the page's own entry, for a query emptied later (`_referenceEntryBack`)
+    const list = a.explorerListRef.current;
+    const onRoot = !!(a.deckShown && a._viewMode === "explore" && !a._paneStudyActive() && !(a._exQ || "").trim() &&
+      list && !list.querySelector("[data-concept-detail], [data-system-detail]"));
+    if (system) { a._systemId = id; a._systemRecordStatus = "ready"; }
+    else a._conceptId = id;
+    light();
+    if (onRoot) a.renderExplorer();
   }
   lightReference() {
     if (!this.reference) return;
@@ -1160,6 +1210,23 @@ class Reader {
     }
     this.sync();
   }
+  // WHAT THE PLAYER TYPED, AND WHERE THEY PUT THE FOCUS, ARE NOT TAKEN BY A READER THAT LANDS LATER (REFSEARCH;
+  // the third read of #432, finding 1: after an early search press on a principle, system or learning page, "arm" typed
+  // before the reader's own file landed was emptied when it landed, and the focus jumped to the article's heading, 4 of
+  // 4). The reader asks these two when a reference page arrives in it (they stood in app.src.jsx until v1.434.0). `_readArticle` shuts the panel when a page is
+  // ASKED for, so a panel that is open when the page LANDS was opened by the player since: its query is theirs and
+  // stays. And the article's heading takes the focus only while they have not put it somewhere themselves: the panel
+  // shut, and no text field focused. A plain arrival (no press) still ends on the heading, for a screen-reader user.
+  _referenceArrives() {
+    const a = this.app;
+    a.clearFocus();
+    if (a.deckShown) return;
+    a._exQ = ""; if (a.explorerSearchRef.current) a.explorerSearchRef.current.value = "";
+  }
+  _readerMayFocus() {
+    const a = this.app, at = document.activeElement;
+    return !a.deckShown && !(at && at.closest && at.closest("input,textarea,select,[contenteditable]"));
+  }
   leaveReading() {
     document.removeEventListener("pointerup", this.selectionEnd);
     this.selecting = false;
@@ -1170,6 +1237,7 @@ class Reader {
   beginPlay() {
     if (!this.intent && !this.interacting) return;
     const a = this.app;
+    this.startLine?.remove();   // with the cards it stands over, not a frame after them (the next layout says the same)
     this.leaveReading();
     // A finish can clear the hand before the next tick. Record the deliberate
     // start here so that a one-action roll is still eligible for its history.
@@ -1206,6 +1274,11 @@ class Reader {
     if (key === "videos" && !this.ownsMedia()) return this.mediaHome;
     return tile || this.sections.find(s => s.type === key)?.card;
   }
+  // Said aloud and shown nowhere: emptied first, so that the same words are heard again.
+  say(words) {
+    const live = this.live; live.textContent = "";
+    requestAnimationFrame(() => live.textContent = words);
+  }
   notice(key, tile) {
     const a = this.app, home = this.noticeHome(key, tile), part = this.gameSections.find(s => s.part === key);
     const title = part ? part.title : key === "videos" ? "Video" : this.sections.find(s => s.card === home)?.title;
@@ -1213,8 +1286,7 @@ class Reader {
     if (!home || !title) return;
     // A screen reader hears the plain sentence once, from one live region that is always in the tree; the painted copy is not live.
     const said = title + " hidden. You can show it again in Settings.";
-    this.live.textContent = "";
-    requestAnimationFrame(() => { if (this.live) this.live.textContent = said; });
+    this.say(said);
     const box = element("div", { class: "ng-hidesec-notice", "data-hidesec-notice": key, "data-phase": "on" });
     const line = element("span", { class: "ng-hidesec-line" });
     // SET1: Settings opens on the group that holds this part's switch: the moves and the question card are the roll's, every
@@ -1371,13 +1443,30 @@ class Reader {
     }, { class: "ng-film-resume", "data-film-resume": "", "aria-label": "Resume video" });
     card.append(play);
   }
+  // (Here since v1.434.0, from app.src.jsx: only the reader calls it, and the first download has no room for what comes after it.)
+  // appendChild reloads an embed. Its old API object is no longer a live player;
+  // callbacks carry a generation, and only an explicit normal play can bind anew.
+  _landFilmMoved() {
+    const a = this.app;
+    for (const card of a._landFilmEl?.querySelectorAll(".ng-clip") || []) {
+      if (!card._expanded) continue;
+      card._mediaPaused = true; card._mediaStale = true;
+      card._mediaGeneration = (card._mediaGeneration || 0) + 1;
+      if (card._loop) { clearInterval(card._loop); card._loop = null; }
+      card._player = null;
+      // A reloaded autoplay URL can start without an API callback. Keep the
+      // same iframe stopped; only the normal Play path binds a new player.
+      const frame = card.querySelector("iframe");
+      if (frame) { frame.removeAttribute("srcdoc"); frame.src = "about:blank"; }
+    }
+  }
   // The ONLY placement writer. Both parents remain connected. Native moveBefore
   // keeps an active iframe alive; the LibreWolf-compatible fallback pauses first.
   place(target) {
     const host = this.media;
     if (!host || !target?.isConnected || !host.isConnected || host.parentElement === target) return;
     if (typeof target.moveBefore === "function") target.moveBefore(host, target === this.mediaOrigin && this.mediaNext?.parentElement === target ? this.mediaNext : null);
-    else { this.app.pauseLandFilm(); target.appendChild(host); this.app._landFilmMoved(); }
+    else { this.app.pauseLandFilm(); target.appendChild(host); this._landFilmMoved(); }
     host.toggleAttribute("data-reader-media", target === this.mediaSlot);
     host.toggleAttribute("data-reader-game-media", target === this.mediaHome);
     this.app._dockLandFilm();
@@ -1405,7 +1494,11 @@ class Reader {
       this.place(this.mediaHome);
       this.media = host; this.mediaOrigin = host.parentElement; this.mediaNext = host.nextSibling;
     }
-    const correct = host && hit && (referencePath ? host.dataset.referenceFilm === referencePath : host._ngMediaIdx === hit.idx && host._ngMediaRole === mediaRole);
+    // Once a landing's parts are out (`pub`), its film is told by the LANDING, not by the article on show: that one can still be the last
+    // place's, where the landing's own opens after the 0.8 s, and its film passed for another place's as the hold began. Only until a page
+    // opens (`openedFor`): over another one, opened beside the board, the film of this landing is folded away.
+    const q = a._readerQueued, own = q?.pub && q !== this.openedFor;
+    const correct = host && hit && (referencePath ? host.dataset.referenceFilm === referencePath : host._ngMediaIdx === (own ? q : hit).idx && (own || host._ngMediaRole === mediaRole));
     if (referencePath && !wants) a.pauseLandFilm();
     // D-368 (layout C, the video cards' approved A geometry): a game node's current card keeps the game's
     // media home, beside the question on a desktop and above it on a phone, under the Videos section's own
@@ -1439,9 +1532,11 @@ class Reader {
         !/^(Home|End|PageUp|PageDown)$/.test(event.key)) return false;
     // The question's own span: since D-338 Videos and Moves sit above it, so Home is its top edge.
     // Home and PageUp never move the view down (D5-S2: at arrival the reader sits above the card).
-    const top = this.root.scrollTop, start = Math.max(0, card.offsetTop - 6), end = Math.max(start, card.offsetTop + card.offsetHeight + 12 - this.root.clientHeight);
-    const to = event.key === "Home" ? start : event.key === "End" ? end : Math.max(start, Math.min(end, top + this.root.clientHeight * .85 * (event.key === "PageUp" ? -1 : 1)));
-    this.root.scrollTop = /Home|Up/.test(event.key) ? Math.min(top, to) : to;
+    // Under the window's edge (it comes after the video, v1.435.0) PageDown turns one page and stops at it: it went there at once, past what nobody
+    // had seen. And from its top edge PageUp and Home go on up: the moves and the video stand there.
+    const { root } = this, top = root.scrollTop, page = root.clientHeight, step = page * .85, at = card.offsetTop, start = Math.max(0, at - 6), end = Math.max(start, at + card.offsetHeight + 12 - page), up = top > start ? start : 0;
+    root.scrollTop = event.key === "Home" ? up : event.key === "End" ? end : event.key === "PageUp" ? Math.max(up, top - step)
+      : at > top + page - 44 ? Math.min(start, top + step) : Math.max(start, Math.min(end, top + step));
     event.preventDefault();
     return true;
   }
@@ -1574,6 +1669,69 @@ class Reader {
     // already-published controls stay coalesced, and a press still defers both.
     if (card?.hasAttribute("data-reader-pending")) this.layoutNow(); else this.layout();
   }
+  // THE LINE ABOVE THE CARDS (v1.434.0): "You are on top. Tap a move to play it.", and "Start here" where the first card's badge says
+  // "Suggested". A press plays the move at once, and nothing on the page said so.
+  // FOR WHOM: a device nobody has played a move on. The saved progress tells it, `tut.done`: `commit` (its twin is the challenge
+  // `white.commit`, "Execute a move") is written by the press itself, from a place or a submission, and `escape` by an escape; neither is ever
+  // trimmed. The exchange ledger (`flow`) would not do: it knows no move played from a submission's page and forgets after 180 days.
+  // Somebody who has signed out has played in the account's copy, so a device that holds one is nobody new. No key of its own.
+  // WHERE: on a page opened on purpose (`_readerIntent`), as its hand stands. Not in a roll: any play ends that
+  // (`beginPlay`), and the one the front page begins never had it. Nor in a live catch, a study (its moves are counted nowhere, so it would never
+  // end) or a story, which opens over the page it was asked for on. With the first press it is gone.
+  // IT MOVES NOTHING: it stands in the room between the map's share and the row's title, which every page has, its foot 10px into the row's
+  // box. It is the reader's and not the row's, because the row's box clips what stands over it and carries what it holds along sideways.
+  // Not a live region: a screen reader meets it once, on its way to the cards. e2e/journeys/first-line.spec.ts.
+  startHere(hand, row) {
+    const a = this.app, done = a.tut?.done || {};
+    const on = !!(hand && a._readerIntent && !done.commit && !done.escape && !a._defensePressure && !a._studyRoll
+      && !document.getElementById("ng-intro") && !this.accountHere());
+    if (on !== !!a._startHere) { a._startHere = on; a.paintChoiceValues(); }
+    if (!on) { this.startLine?.remove(); return; }
+    const line = this.startLine ||= element("p", { class: "ng-start-line" }), n = a.nodes[a.currentPos];
+    const say = (n.ty !== "positions" || UPRIGHT.test(n.t) ? "" : a.playerRole === "bottom" ? "You are on the bottom. " : "You are on top. ")
+      + (matchMedia("(hover: none)").matches ? "Tap" : "Click") + " a move to play it.";
+    if (line.textContent !== say) line.textContent = say;
+    if (line.nextSibling !== row) row.before(line);
+    return line;
+  }
+  accountHere() { try { return /owner:account:/.test(Object.keys(localStorage)); } catch (e) { return false; } }
+  // (Here since v1.434.0, from app.src.jsx: only the reader calls it, and the first download has no room for what comes after it.)
+  // The media owner supplies width and spacing; Sections measures its natural height.
+  // Below 1152px of free pane, the film fills the 680px reading column (16px phone
+  // gutters). Above it, 400px leaves room for the deck, arrows and Contents lane.
+  filmLayout(width, height, paired, card, row, column, tease = column) {
+    const a = this.app;
+    const wide = width >= 1152, ask = row && card?.hasAttribute("data-land-ask");
+    const css = ask && getComputedStyle(card);
+    const gap = ask && parseFloat(css.getPropertyValue("--section-gap"));
+    const hint = ask && width >= 1024 && a._handShown() && !!a._reader;
+    // U104: in columns an asking card is the column's width (v1.253.0: the grid's, `tease`, under an open Moves row), and its height feeds
+    // the Moves band and the article's columns. The line
+    // is fitted to one line by its ResizeObserver, a frame after its width changes, so a pane slide read a wrapped line, 17px taller:
+    // the columns flipped between passes and the reader's line jumped 11.8px on Mount Bottom at 1440. Size and fit it here first.
+    // On a phone too (it was the columns' alone): the film stands right under the line, and moved up a row of text a frame after it came.
+    // It starts at the moves' label (`moves`, reader.src.js), and a submission's few moves stand in the middle: from there a line of the
+    // grid's whole width ended past the grid, 30px at 1440 (its ✕ under the index's links) and 270px at 1920 (off the screen). It ends
+    // where the grid does (v1.430.15). By offsets: a card on its way in is moved by a transform. The reader leaves this width alone.
+    if (ask) {
+      const first = a._handShown() && row.firstElementChild, last = row.lastElementChild;
+      if (first) tease = Math.min(tease, (tease + last.offsetLeft + last.offsetWidth - first.offsetLeft) / 2);
+      if (card.style.width !== tease + "px") card.style.setProperty("width", tease + "px", "important");
+      const qt = card.querySelector("[data-land-ask-text]").parentNode;
+      if (qt.clientWidth !== qt._fitW) a._fitAskLine(qt, qt._fitW = qt.clientWidth);
+    }
+    // VIDEO3: the hint occupies the choices row's bottom band. The existing askStep
+    // then places its text one token below the cards, inside that band, without a
+    // separate stage row. Restore the original inline padding on reveal/hide/resize;
+    // deleting the declaration would lose the template's eight-pixel baseline.
+    if (row) {
+      row._askPadding ??= row.style.paddingBottom;
+      row.style.paddingBottom = hint ? card.getBoundingClientRect().height + gap + "px" : row._askPadding;
+    }
+    return [paired && (column || wide && !hint) && height > 500, column || Math.min(wide ? 400 : 680, width - 32),
+      ask && (!wide || hint) ? gap - parseFloat(getComputedStyle(row).paddingBottom)
+        - (card.querySelector("[data-land-ask-text]").getBoundingClientRect().top - card.getBoundingClientRect().top) : null];
+  }
   layoutNow() {
     if (!this.hooked || this.app.__ngDestroyed || this.app._readerPress || this.laying) return;
     this.laying = true;
@@ -1590,7 +1748,7 @@ class Reader {
       if (!same || el.style.getPropertyPriority(key) !== priority) el.style.setProperty(key, value, priority);
     };
     try {
-      const a = this.app, H = window.innerHeight, W = window.innerWidth, free = a._paneLayout();
+      const a = this.app, { innerHeight: H, innerWidth: W } = window, free = a._paneLayout();
       const width = Math.max(240, Math.min(680, free.width - 24));
       const head = this.head;
       const reference = REFERENCE.test(this.path);
@@ -1705,10 +1863,22 @@ class Reader {
       // the first). And a film comes with them, at the head of the right column: until the next article both columns start under it
       // (`evened`), or the right one goes down alone (303px) and the tiles after it change sides. Asked once, here: a player who
       // starts to scroll a second later has seen the board as it is.
+      // v1.435.0: with a tall video over the question the article is being read before its head has reached the top, and the pane, opening, shrank
+      // the video and took the text up with it (207px at 1152): there its upper third is where the hold begins. And A QUESTION TAKEN UP IS BEING
+      // READ AS SOON AS ITS HEAD STANDS IN THE PANE (`open`): the same shrinking video took it up by 34px at 1440, and a video that came late, over
+      // it, took it 600px down, out of the window. It is the line then: it is the first thing in the pane that is read.
+      // (its text, 60px of it, as `_landView` has it: held at the 46px that look out before a landing's video is in, the place came scrolled by 240px)
+      // v1.435.1: ONLY A CARD THAT IS OUT, AND ONE SOMEBODY HAS HAD BEFORE THEM. A card is built hidden (`data-reader-pending`), 188px down the pane, and laid
+      // out by the pass that publishes it: once a question was taken up in a tab every later card is built open, and this took the building spot for
+      // the reading line. A page whose video was there by then came scrolled by 425 to 1,019px, the map gone; so did a scrolled page whose own place
+      // was pressed on the map. And a page nobody has touched keeps its top: with the moves put away its question is in the window at 0, and a video
+      // over 0.8s late took the page down after it. A scroll says that somebody reads; at 0 the press does, a question taken up (`seen`) or
+      // answered. `seen` alone does not do: no frame sets it while a page is being read (`_landView` answers null under `_readerIntent`).
+      const fold = !!a._fold?.();
       const now = performance.now(); if (this.late === 1) this.late = (this.evened = rect(art).top < innerHeight / 3) && now + 1500;
-      const late = now < this.late;
-      keep = (this.gridW - (this.gridW = free.width) || late) && (late || rect(art).top < top) && (this.placeTop === this.heldAt && this.held?.offsetWidth
-        ? (was = this.heldY, this.held) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
+      const late = now < this.late, q = a._landQ, qa = fold && q && (q.seen || q.answered || root.scrollTop) && !a._landAsk && a._landEl, qy = qa?.offsetWidth && qa.dataset.readerPending !== "" ? rect(qa).top : -1, open = qy >= top && qy < innerHeight - 60;
+      keep = (this.gridW - (this.gridW = free.width) || late || open && !this.filmed && a._landFilmEl) && (late || open || rect(art).top < (fold ? innerHeight / 3 : top)) && (this.placeTop === this.heldAt && this.held?.offsetWidth
+        ? (was = this.heldY, this.held) : open ? (was = this.heldY = qy, qa) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
       style(art, "--article-width", grid);
       // Owner (2026-11-06, replacing U59 c's rows and U65 b's pairing): two columns, "never a big gap following the
       // previous section". In reading order each open tile goes to the column that is shorter now, and a tie goes left.
@@ -1766,6 +1936,9 @@ class Reader {
       // Videos lift and the film's move wait until they settle: a late article used to move live
       // answers under the pointer.
       const hold = a._readerHold(this, W, H), pin = a._readerPin;
+      this.turn();
+      // A pin that begins (-1: `_readerHold`) asks once more whose film stands there (`syncMedia`), before it remembers it.
+      if (hold < 0) this.syncMedia();
       const moved = (el, key) => {
         if (!el) return;
         if (!this.gameHomes.has(el)) {
@@ -1778,8 +1951,8 @@ class Reader {
             const box = rect(el), top = rect(game).top;
             dock.reader = { rowTop: box.top - top, height: box.bottom - top, rowHeight: box.height };
           }
-          // The hand goes before the closed Questions label: Tab order follows Moves, then Questions.
-          if (key === "hand") this.gameSections[1].card.before(el); else home.before(el);
+          // The hand goes to its own closed label: first of the parts. (Where the question goes, the pass itself says, below.)
+          if (key === "hand") this.gameSections[0].card.after(el); else home.before(el);
           el.setAttribute("data-reader-game-part", key);
           // A late question can replace its body after syncSections. Publish
           // the named eye's target with the actual adopted surface, once.
@@ -1802,14 +1975,14 @@ class Reader {
       // HIDESEC2: the video's message holds the film's place while it stands: the film's home, width and column, at its own height.
       const note = this.noticeMap.get("videos")?.home === home ? this.noticeMap.get("videos").box : null;
       const filmHeight = () => note && !film ? rect(note).height : a.currentFilmHeight?.() ?? rect(this.media).height;
+      // Its height is taken below (`mediaHeight`), once the home is unfolded and has its width: here, in the film's first layout, the
+      // home may still be folded from a landing without one, and a pin that remembered 0px took its own film away in the next pass.
       if (pin) {
-        const h = homeMedia ? filmHeight() : 0;
-        if (!("film" in pin)) { pin.film = homeMedia && this.media; pin.mh = h; }
-        // Sticky: a hidden home measures 0, so re-testing the height would show the film again.
-        homeMedia = homeMedia && !pin.hid && this.media === pin.film && h <= pin.mh;
+        // Sticky: a hidden home measures 0, so re-testing the height would show the film again. The first pass that has a film names it.
+        homeMedia = homeMedia && !pin.hid && this.media === (pin.film ??= this.media) && !(filmHeight() > pin.mh);
         if (!homeMedia) pin.hid = true;
       }
-      film = homeMedia;
+      this.filmed = film = homeMedia;
       if (note) homeMedia = true;
       let start = Math.max(6, showCard || showHand || homeMedia ? this.gameTop ?? 64 : 0);
       if (chrome) start += chrome.offset;
@@ -1837,8 +2010,13 @@ class Reader {
       const column = grid > 800 && H > 500 ? (grid - 24) / 2 : 0;
       // v1.253.0 (owner, 2026-11-09): "when it's just a one liner tease it should appear under the choices row" and take "as much width as
       // the choices row does": in columns, under an open Moves row, the asking line is the grid's width; opened, it takes the left column.
-      const tease = column && asking && showHand ? grid : column;
-      let [beside, mediaWidth, askStep] = a.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, row, column, tease);
+      // Outside the columns it hands the line's own width over too: the film stands right under it, so it is fitted before anything is placed.
+      const tease = asking ? column ? showHand ? grid : column : Math.min(cap || 520, free.width - 32) : column;
+      // THE SPACE ABOVE THE MOVES (v1.432.0; `_fold` says where not): the video by itself under the moves, as wide as they are, and the question
+      // after it, in a place of its own. Else the question stands in the moves' band, with the video beside or under it.
+      let [beside, mediaWidth, askStep] = this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, fold ? null : row, column, tease);
+      if (fold && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
+      if (fold && column && homeMedia) { beside = false; mediaWidth = grid; }
       const mediaLayout = homeMedia ? beside ? "side-by-side" : "stacked" : "none";
       if (game.dataset.mediaLayout !== mediaLayout) game.dataset.mediaLayout = mediaLayout;
       // WIDTH4: on a phone the film takes the grid's box too (WAS the viewport less 32, 4px inside the moves on each side at 390).
@@ -1861,7 +2039,12 @@ class Reader {
       // Unchanged: an asking line keeps its own width (U52 b). Gone: the 390px face beside its film outside the columns, which no
       // window reaches: the film goes beside the question only from 1,152px free on a window over 500px tall, and there the grid
       // (902px, or 878px and more beside the 200px index) always takes columns.
-      if (card) style(card, "width", column ? asking ? tease : column - arrowLanes : asking ? Math.min(cap || 520, free.width - 32) : grid - arrowLanes, "important");
+      if (card && !asking) style(card, "width", (column || grid) - arrowLanes, "important");   // an asking line's is `filmLayout`'s
+      // ...but after the video the line stands in a place of its own, and `filmLayout` was handed no row to fit it to: its width, and its one line
+      if (fold && asking) {
+        style(card, "width", tease, "important"); const line = card.querySelector("[data-land-ask-text]").parentNode;
+        if (line.clientWidth !== line._fitW) a._fitAskLine(line, line._fitW = line.clientWidth);
+      }
       const cardWidth = rect(card)?.width || 0;
       style(home, "width", mediaWidth, "important");
       // Videos supplies its natural content height (A: ~241px desktop, ~220px
@@ -1873,6 +2056,7 @@ class Reader {
       // re-read here, after the home's width changes, or a stale data-off leaves Next dead to the mouse.
       if (film) a._syncFilmEdges?.();
       const mediaHeight = homeMedia ? filmHeight() : 0;
+      if (pin) pin.mh ??= mediaHeight;
       const cardHeight = showCard ? rect(card).height : 0, handHeight = showHand ? rect(row).height : 0;
       const handoff = a._executionDock()?.reader;
       // Centred on the free area. (Its 10px/16px floor went with CARDWIDTH: every width above is at most the free width less 24.)
@@ -1881,7 +2065,7 @@ class Reader {
         // D-338 (owner): Video, Moves, Questions, then the article, under the node band.
         // No header names a part; a closed one keeps its place as its label. An escape's
         // handoff keeps the hand's clicked rectangle, and the card below it stays put too.
-        const left = free.center - width / 2, step = deck ? 16 : a.isMobile() ? 8 : 12;
+        const left = free.center - width / 2, step = deck || fold ? 16 : a.isMobile() ? 8 : 12;
         const label = part => this.gameSections.find(s => s.part === part).card;
         // D-368: Moves follow the node band at the parts' own step (it used to sit under the lifted Videos
         // card): a zoomed roll-start pair reaches the band's edge, so 6px left camera-continuity no 2px clearance.
@@ -1891,8 +2075,13 @@ class Reader {
         const rowLeft = flush ? free.center - grid / 2 - free.left : 0;
         const placeHand = () => {
           if (pin) y = pin.rowTop || (pin.rowTop = y);
+          // A catch's escapes stand where they stood under its question's one line, once that is put away (`_caught`): on a phone it is over them.
+          // Never where an open card had pushed them: a missed one goes with a single X, and they stayed 303px down, under bare map, with Undo under the window.
+          if (a._caught?.()) { if (asking) this.caughtY = y - band; else if (!a._layerOn("card")) y = band + (this.caughtY ?? y - band); }
           const rowTop = handoff?.rowTop ?? y;
           if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);
+          const line = this.startHere(handHeight > 99 && headHeight < 9, row);   // 3px in, as the row's title is; tools in the page's head stand in its place
+          if (line) position(line, free.center - grid / 2 + 3, rowTop + 10 - rect(line).height);
           // Variant b: a label (a landing's take-away, or b2's message) takes the grid's edges, as the tiles do.
           if (!label("hand").hidden) { position(label("hand"), free.center - grid / 2, y, grid); y += rect(label("hand")).height + step; }
           else y = rowTop + (handoff?.rowHeight ?? handHeight) + (askStep ?? step);
@@ -1911,10 +2100,13 @@ class Reader {
         // landing (it already did in a catch, so the answers stay on screen).
         // CARDGAP1 (owner, 2026-11-11, v1.256.3): "this big ass space between sections where the landcard used to be". A film-first
         // line stood here, `homeMedia && !beside && !follows`: placed the film, then `y += mediaHeight + 12`. Since U52 b (v1.241.0)
-        // dropped the catch from `follows`, that test IS the closed-card film line's below (`!showCard`), so the two always fired
+        // dropped the catch from `follows`, that test was the closed-card film line's below (`!showCard`), so the two always fired
         // together; the later one moved the film under the label and the first left its height behind, above the label: 240px at
         // 390x844, 311px at 574x760, the film's height plus 20. It was the only thing the line did. Pinned by card-close-gap.spec.ts.
-        const follows = homeMedia && !beside && showCard;
+        let reach = 0;
+        const placeFilm = () => { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; };
+        // the video under the moves, and the question's place under it
+        if (fold && homeMedia) { placeFilm(); if (cardHeight || rect(label("card")).height) y += step; }
         if (pin) y = pin.cardY || (pin.cardY = y);
         cardY = y;
         if (column) cardX = free.center - grid / 2 + arrowLanes / 2;
@@ -1922,24 +2114,31 @@ class Reader {
         // Your choices/moves label". The label is its group's first line, 3px inside it, and the line's text sits 4px inside
         // the card. offsetLeft, because a scrolled tray or Inspect's slide moves the label and must not take the line along.
         const moves = showHand && asking && row.firstElementChild;
-        if (moves) cardX = rowLeft + moves.offsetLeft - 1;
+        // Under the video (`fold`) it is the video's edge: a hand of few moves is centred, and its label's place carried the line out of the page.
+        if (moves) cardX = (fold ? free.center - grid / 2 : rowLeft + moves.offsetLeft) - 1;
         if (card) position(card, cardX, cardY);
         // The deck's backs peek 3px per remaining card below the face; the article clears them.
         if (showCard) y += cardHeight + 3 * (a._landStackEl?.childElementCount || 0);
         else if (!label("card").hidden) { position(label("card"), free.center - grid / 2, y, grid); y += rect(label("card")).height; }
         if (questionFirst) { y += step; placeHand(); y -= step; }
-        if (follows) { y += step; position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; }
-        else if (homeMedia && !showCard && !beside) {
-          // The step after Moves is already in y; a painted label adds its own. None painted (the index carries it, or no card yet
+        if (fold) {
+          // An open question is as wide as one column, and the article goes on beside it from where it stood while it asked.
+          if (column && cardHeight) {
+            if (asking) this.teaseDrop = [card, y - cardY];
+            const from = cardY + (this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0);
+            reach = from - y; y = from;
+          }
+        }
+        else if (homeMedia && !beside) {
+          // The step after Moves is already in y; a shown question, or a painted label, adds its own. None painted (the index carries it, or no card yet
           // on this landing), the film takes the place the label would: one step under Moves, never two.
-          const lead = rect(label("card")).height ? step : 0;
-          position(home, free.center - mediaWidth / 2, y + lead, mediaWidth); y += lead + mediaHeight;
+          if (showCard || rect(label("card")).height) y += step;
+          placeFilm();
         }
         // U104: the film's cell. An asking question is a line in the Moves band, whose padding the row gives back as it opens, so
         // the film starts where the open card will, and taking the question up moves it nowhere. `reach` is how far the taller
         // cell runs past the shorter one, and each column carries on under its own.
-        let reach = 0;
-        if (column) {
+        if (column && !fold) {
           // A closed question leaves its label, a row across the grid, so both cells start under it; from cardY the right column
           // ran up over the label and took its reopening press (D-338, at 1,024 to 1,349px, where no index sits beside it).
           // #346's review (finding 3): the asking line sits in the Moves band only while Moves is open (placeHand), so only then does
@@ -1961,6 +2160,15 @@ class Reader {
       for (const [el, key] of [[a._landStackEl, "stack"], [a._landNavEl, "nav"]]) {
         if (el && card) { moved(el, key); position(el, cardX, cardY, cardWidth); style(el, "height", cardHeight); }
       }
+      // Tab, a screen reader and the index meet the parts as they stand: the video before the question, or after it. The video never moves
+      // (D-501: that reloads a player), so what belongs to the question does, and only when the page's order changes.
+      let last = home;
+      for (const el of [card, this.gameSections[1].card, a._landStackEl, a._landNavEl]) if (el && el.parentElement === game) {
+        if (fold !== stands(fold ? last : home, el)) put(root, fold ? last : home, el, fold);
+        last = el;
+      }
+      const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;
+      if (filmRow && askRow && fold !== stands(filmRow, askRow)) put(toc, filmRow, askRow, fold);
       if (a._landNavEl && showCard) {
         // Long answers keep their outside arrows beside the visible face.
         const cardTop = top + cardY - root.scrollTop;

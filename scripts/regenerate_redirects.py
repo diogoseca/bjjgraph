@@ -16,6 +16,14 @@ lists every static rule first, and every category rule also goes to
 static/redirect-fallback.json, which functions/_middleware.js bundles and answers from
 before any page lookup.
 
+A PAGE THAT WENT (v1.430.4). This script walks TODAY'S content tree, so a page that is renamed, merged or
+deleted takes its case rule with it and nothing here can know it ever was: for months a rename left no redirect
+unless a person wrote one. An `aliases[]` entry does not help either: its rule has a lowercase source
+only, and the address the page was published at has capitals. So the old addresses are recorded in
+page_addresses.json, `moved` names the page each one leads to now, and collect_moved_rules() emits one exact 301
+per row. scripts/check_page_sources.py fails in ci-validate when a published address has neither a page, nor a
+rule, nor a written reason.
+
 Runs automatically after `npm run build` via the `postbuild` hook.
 
 TARGETS ARE QUARTZ'S PAGE PATHS (v1.212.7, OCREDIR1). Both the canonical target and its lowercase
@@ -39,6 +47,8 @@ OUTPUT = PUBLIC_DIR / "_redirects"
 # which Cloudflare NEVER reads (it only reads the deploy root) — so this script must
 # fold it into OUTPUT or the rules ship dead. See collect_authored_rules().
 AUTHORED_REDIRECTS = PROJECT_ROOT / "source" / "quartz" / "static" / "_redirects"
+# Every address a page of ours was ever published at, and where the ones without a page lead (v1.430.4).
+PAGE_ADDRESSES = PROJECT_ROOT / "page_addresses.json"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from _slug import quartz_page_path, slugify  # page paths (targets) · alias 301 source slugs
@@ -87,9 +97,9 @@ def collect_alias_rules(seen: set[str]) -> list[str]:
     (/submissions/inside-heel-hook/<alias>) instead of collapsing to the
     category root where it could 301-hijack an unrelated top-level slug.
 
-    One LOWERCASE source per alias (H5) — Cloudflare path matching plus the
-    existing lowercase case-correction rules cover the cased form, so the
-    cased+lowercase doubling was wasteful. True HTTP 301s are the strongest
+    One LOWERCASE source per alias (H5). Path matching is case-sensitive, so the
+    cased form /Transitions/Knee-Cut-Pass is NOT covered by it: where that was a
+    published page, its row in page_addresses.json is. True HTTP 301s are the strongest
     dedup signal per Google's canonical guidance, and `_redirects` is the single
     owner of alias redirects (frontmatter `aliases:` emission was dropped).
 
@@ -155,13 +165,30 @@ def collect_authored_rules(seen: set[str]) -> list[str]:
     return rules
 
 
+def moved_addresses() -> dict[str, str]:
+    """{old address: the page it leads to now}, from page_addresses.json (v1.430.4)."""
+    return json.loads(PAGE_ADDRESSES.read_text(encoding="utf-8"))["moved"]
+
+
+def collect_moved_rules(seen: set[str]) -> list[str]:
+    """One exact 301 per recorded move, in the record's order. A person's own rule for the address wins."""
+    rules = []
+    for old, new in moved_addresses().items():
+        if old not in seen:
+            seen.add(old)
+            rules.append(f"{old} {new} 301")
+    return rules
+
+
 def collect_rules() -> tuple[list[str], list[str], list[str]]:
-    """(authored, alias, case) rules in first-match order: the file as one unlimited list."""
+    """(authored + moved, alias, case) rules in first-match order: the file as one unlimited list."""
     seen: set[str] = set()
 
     # Hand-authored rules FIRST — they are the ones a human decided mattered, and
     # first-match wins in Cloudflare's static rule evaluation.
     authored_rules = collect_authored_rules(seen)
+    # The recorded moves next (v1.430.4): somebody named their pages too.
+    authored_rules += collect_moved_rules(seen)
 
     # Alias 301s next (H5). `seen` is shared so the classes never collide.
     alias_rules = collect_alias_rules(seen)
@@ -198,12 +225,15 @@ def split_rules(rules: list[str]) -> tuple[list[str], list[list]]:
         then the wildcards, each in its original order, goes to the category table. The Pages
         middleware bundles it and answers from it BEFORE any page lookup, the order Cloudflare's
         own redirects had (site/redirect-fallback.mjs). Its exact rules stay in `_redirects`
-        too, for a deploy whose Function is absent.
+        too, for a deploy whose Function is absent, EXCEPT the recorded moves (v1.430.4): hundreds of
+        old addresses would fill Cloudflare's 2,000 static rules, which the pages of today need, so
+        a move under a category stands in the table alone.
     Statics-first keeps first-match only while no wildcard shadows an exact rule that follows
     it; check_redirect_limits.py diffs every source's destination to prove it, and fails if any
     rule in the table matches a built page.
     """
     static, edge_dynamic, table_exact, table_wild = [], [], [], []
+    moved = moved_addresses()
     for rule in rules:
         source, to, *rest = rule.split()
         status = int(rest[0]) if rest else 302
@@ -211,7 +241,8 @@ def split_rules(rules: list[str]) -> tuple[list[str], list[list]]:
                        or check_redirect_limits.PLACEHOLDER_REGEX.search(source))
         category = source.startswith(FALLBACK_PREFIXES) and status in FALLBACK_STATUSES
         if not dynamic:
-            static.append(rule)
+            if not (category and moved.get(source) == to):
+                static.append(rule)
             if category:
                 table_exact.append([source, to, status])
         elif category:
@@ -231,7 +262,11 @@ def fallback_json(fallback: list[list]) -> str:
 def main() -> None:
     authored_rules, alias_rules, case_rules = collect_rules()
     if authored_rules:
-        print(f"[regenerate_redirects] {len(authored_rules)} authored rule(s) carried over")
+        moves = moved_addresses().items() & {tuple(rule.split()[:2]) for rule in authored_rules}
+        if len(authored_rules) > len(moves):
+            print(f"[regenerate_redirects] {len(authored_rules) - len(moves)} authored rule(s) carried over")
+        if moves:
+            print(f"[regenerate_redirects] {len(moves)} recorded move(s) of {PAGE_ADDRESSES.name}")
     if alias_rules:
         print(f"[regenerate_redirects] {len(alias_rules)} alias 301 rule(s)")
     rules = authored_rules + alias_rules + case_rules

@@ -83,7 +83,7 @@ description: "Defend against the North-South Choke from Shoulder of Justice. Rec
       "name": "Why is panicking and making explosive movements particularly dangerous when defending this choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Explosive uncontrolled movements burn energy rapidly while creating openings that actually help the attacker settle into a tighter finishing position. The North-South Choke mechanically tightens on movement because thrashing creates gaps that the attacker fills with deeper arm positioning and heavier sprawl pressure. Calm, technical defense focused on frame insertion and timed hip escape is far more effective than explosive bursts that accelerate your fatigue and improve the attacker's finishing position."
+        "text": "Explosive uncontrolled movements burn energy rapidly while creating openings that actually help the attacker settle into a tighter finishing position. The North-South Choke mechanically tightens on movement because thrashing creates gaps that the attacker fills with deeper arm positioning and heavier sprawl pressure. Calm, technical defense focused on frame insertion and timed hip escape is far more effective than explosive bursts that accelerate your fatigue and improve the attacker's finishing position. Once the grip is locked, tap."
       }
     },
     {
@@ -258,7 +258,7 @@ Defending the North-South Choke from Shoulder of Justice requires recognizing th
 - **When to use**: When the arm has begun threading but the gable grip is not yet locked—turning your chin blocks the arm path
 - **Targets**: [[Positions/Shoulder of Justice]]
 - **If successful**: Prevents the arm from deepening around the neck and stalls the choke attempt at an incomplete stage
-- **Risk**: Turning toward the attacker can expose your back if they abandon the choke and transition to back control
+- **Risk**: Turning toward the attacker can expose your back if they abandon the choke and transition to back control. Once the grip is locked, tap.
 
 ### 3. Hip escape away during the attacker's weight shift toward your head
 
@@ -272,7 +272,7 @@ Defending the North-South Choke from Shoulder of Justice requires recognizing th
 - **When to use**: When the attacker has begun the hip walk but grip is not yet locked—use as a scramble initiator
 - **Targets**: [[Positions/Shoulder of Justice]]
 - **If successful**: Disrupts the attacker's base and positioning, forcing a reset to side control or creating a scramble
-- **Risk**: If the bridge fails, you have expended significant energy and the attacker can re-establish position with better control
+- **Risk**: If the bridge fails, you have expended significant energy and the attacker can re-establish position with better control. Once the grip is locked, do not roll: tap.
 
 
 
@@ -328,7 +328,7 @@ Block the choke attempt early with forearm frames or chin positioning, forcing t
 ### 3. Panicking and making explosive random movements when the choke begins to tighten
 
 - **Consequence**: Burns energy rapidly while creating openings that help the attacker settle into a tighter finishing position—the choke tightens on uncontrolled movement
-- **Correction**: Stay calm and focus on systematic frame insertion and hip escape rather than explosive bursts that accelerate your fatigue and improve the attacker's position
+- **Correction**: Stay calm and focus on systematic frame insertion and hip escape rather than explosive bursts that accelerate your fatigue and improve the attacker's position. Once the grip is locked, tap.
 
 ### 4. Trapping your own arm inside the choke by reaching across your body to fight the grip
 
@@ -352,7 +352,7 @@ Partner transitions slowly from Shoulder of Justice to North-South Choke at quar
 Partner performs the arm threading at half speed. Practice inserting compact forearm frames against the threading arm at the correct timing—after the arm begins sliding but before it passes under the neck. Focus on frame placement precision and structural integrity rather than strength.
 
 **Phase 3: Integrated Defense with Hip Escape** - Combining recognition, framing, and hip escape into a complete defensive sequence
-Partner performs the full Shoulder of Justice to North-South Choke transition at 50-75% speed and resistance. Practice the complete defensive chain: recognize the cue, insert the frame, then hip escape to recover guard. Reset when defense succeeds or choke locks. Increase partner speed progressively.
+Partner performs the full Shoulder of Justice to North-South Choke transition at 50-75% speed and resistance. Practice the complete defensive chain: recognize the cue, insert the frame, then hip escape to recover guard. Reset when defense succeeds or choke locks. Increase partner speed progressively. Only the entry gets faster: your partner does not squeeze, and you tap once the grip is locked.
 
 **Phase 4: Live Defense Under Pressure** - Defensive composure and decision-making under realistic conditions
 Full resistance positional sparring starting from Shoulder of Justice. Partner attempts the North-South Choke at realistic speed and pressure. Practice maintaining composure, recognizing the setup under duress, and choosing the appropriate defensive response. Tap early when the grip locks to build safe training habits.

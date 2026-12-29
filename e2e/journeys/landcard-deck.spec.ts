@@ -138,10 +138,10 @@ for (const width of [1440, 390]) {
 // might not be using: the foot against the card's own side gutter, and the height against the
 // box model, so a floor that pads the face out again cannot hide inside a plausible number.
 for (const width of [1440, 390]) {
-  // STALE CONTRACT (D-338): Questions follows Moves in the article view, so the deck sits tight
-  // UNDER the tray (the one 16px deck gap) and its backs, which peek 3px per remaining card below
+  // STALE CONTRACT (v1.435.0; D-338 had it tight under the tray): Questions follow the video, so the deck sits tight
+  // UNDER the film (the one 16px deck gap) and its backs, which peek 3px per remaining card below
   // the face, stay clear of the article that follows. The face's own claims are unchanged.
-  test(`${width}px: the deck face keeps its 1.5x foot and sits tight under the choices`, async ({ page }) => {
+  test(`${width}px: the deck face keeps its 1.5x foot and sits tight under the video, the video under the choices`, async ({ page }) => {
     await page.setViewportSize({ width, height: width === 390 ? 844 : 900 })
     await setup(page)
     const m = await page.evaluate(() => {
@@ -153,15 +153,15 @@ for (const width of [1440, 390]) {
       // the DEEPEST back is the first child: `_updateLandDeck` appends --back-index descending
       const deepest = document.querySelector(".ng-landstack")!.firstElementChild!.getBoundingClientRect()
       const article = a._reader.articleEl.getBoundingClientRect(), film = a._landFilmEl?.getClientRects().length ? a._landFilmEl.getBoundingClientRect() : null
-      // U52 b (superseding D-368's stacked order): on a stacked stage the current card follows the face's backs
-      const stacked = !!film && a._reader.game.dataset.mediaLayout === "stacked" && film.top >= r.bottom
+      const tiles = [...a._reader.articleEl.querySelectorAll(".ng-section-card")].map((e: any) => e.getBoundingClientRect()).filter((q: DOMRect) => q.height > 0)
       return {
-        stacked, backTipToFilm: film ? film.top - deepest.bottom : null, filmToArticle: film ? article.top - film.bottom : null,
+        trayToFilm: film ? film.top - rr.bottom : null, filmToFace: film ? r.top - film.bottom : null,
+        tiles: tiles.length, tilesOnBacks: tiles.filter((q: DOMRect) => q.left < deepest.right && q.right > deepest.left && q.top < deepest.bottom && q.bottom > r.top).length,
         side: parseFloat(cs.paddingLeft), foot: parseFloat(cs.paddingBottom),
         padTop: parseFloat(cs.paddingTop), border: parseFloat(cs.borderBottomWidth),
         height: r.height, face: qr.height, sizing: cs.boxSizing,
         underLastAnswer: r.bottom - qr.bottom,
-        trayToFace: r.top - rr.bottom, backTipToArticle: article.top - deepest.bottom, backTipBelowFace: deepest.bottom - r.bottom,
+        backTipToArticle: article.top - deepest.bottom, backTipBelowFace: deepest.bottom - r.bottom,
         overflow: card.scrollHeight - card.clientHeight,
       }
     })
@@ -182,23 +182,20 @@ for (const width of [1440, 390]) {
     expect(m.underLastAnswer, "and nothing else is reserved under the last answer")
       .toBeLessThanOrEqual(Math.max(m.foot + m.border, 236 - m.padTop - m.face - m.border))
     expect(m.overflow, "the whole face still fits without scrolling").toBeLessThanOrEqual(1)
-    // Tight under the hand: the one 16px deck gap at both widths, with the same 18 ceiling, so
-    // the deck can never go back to paying the gap twice while staying green. STALE CONTRACT (D-368, layout C:
-    // stacked, the current card sat between Moves and the face): U52 b puts the question straight after Moves
-    // everywhere, so the face is tight under the Moves tray on a stacked stage too.
-    expect(m.trayToFace, "the face sits tight under the Moves tray").toBeLessThanOrEqual(18)
-    expect(m.trayToFace, "…and never under it").toBeGreaterThanOrEqual(0)
+    // Tight under the video: the one 16px gap at both widths, with the same 18 ceiling, so the deck can never go back to paying
+    // the gap twice while staying green; and the video as tight under the Moves tray (v1.435.0: Moves, Video, Questions).
+    expect(m.trayToFilm, "premise: the page has its video").not.toBeNull()
+    for (const [gap, what] of [[m.trayToFilm!, "the video sits tight under the Moves tray"], [m.filmToFace!, "the face sits tight under the video"]] as const) {
+      expect(gap, what).toBeLessThanOrEqual(18)
+      expect(gap, "…and never under it").toBeGreaterThanOrEqual(0)
+    }
     expect(m.backTipBelowFace, "premise: the deepest back peeks below the face").toBeGreaterThan(0)
     // U47 d review: article-sections measures the asking face (no backs), so what follows a SHOWN deck's
-    // backs is pinned here: the reader pays 3px per back first. Stacked (U52 b), the current card follows
-    // them at the parts' 16px step and the article follows it at the 6px section token; with nothing after
-    // the deck the article follows the backs at that token. Beside the Videos card (1440) the taller of the
-    // two sets the article, so there it stays a clearance.
-    if (m.stacked) {
-      expect(m.backTipToFilm, "stacked: the current card follows the deck's backs at the parts' step").toBeCloseTo(16, 0)
-      expect(m.filmToArticle, "…and the article follows it at the six-pixel token").toBeCloseTo(6, 0)
-    } else if (width === 390) expect(m.backTipToArticle, "the article follows the deck's backs at the six-pixel token").toBeCloseTo(6, 0)
-    else expect(m.backTipToArticle, "the deepest back stays clear of the article").toBeGreaterThanOrEqual(0)
+    // backs is pinned here: the reader pays 3px per back first, and the article follows them at the 6px section token. On a
+    // computer the open question is the left column and the article's tiles stand beside it as well: none lies on the backs.
+    if (width === 390) expect(m.backTipToArticle, "the article follows the deck's backs at the six-pixel token").toBeCloseTo(6, 0)
+    expect(m.tiles, "premise: the article is there").toBeGreaterThan(2)
+    expect(m.tilesOnBacks, "the deepest back stays clear of the article").toBe(0)
   })
 }
 
@@ -262,7 +259,7 @@ test("responsive deck stays readable in the shared scrollport and rotates back",
   for (const viewport of [
     { width: 320, height: 568 }, { width: 390, height: 844 },
     { width: 768, height: 1024 }, { width: 1440, height: 900 },
-    { width: 844, height: 390 }, { width: 390, height: 844 },
+    { width: 1280, height: 480 }, { width: 844, height: 390 }, { width: 390, height: 844 },
   ]) {
     await page.setViewportSize(viewport)
     // Measure the flow from its top: the deck journeys' setup scrolls the face into view (D-338).
@@ -297,23 +294,14 @@ test("responsive deck stays readable in the shared scrollport and rotates back",
     expect(layout.overflow).toBeLessThanOrEqual(1)
     expect(layout.page).toBe(1)
     expect(layout.sameScrollport).toBe(true)
-    // STALE CONTRACT (D-368, layout C, reversing D-338's Videos, Moves, Questions): Moves lead, and the stage
-    // follows them at the parts' 16px step. The current card sits beside the question where the width holds
-    // 400 + 60 + 390 (tops aligned). STALE CONTRACT (D-368: stacked, it sat 12px above the question): U52 b puts
-    // the question straight after Moves, so stacked, the current card follows the question's backs at that step.
-    const stageTop = Math.min(layout.film.top, layout.card.top)
-    expect(stageTop - layout.hand.bottom, 'the stage follows Moves at the parts\' step').toBeCloseTo(16, 0)
-    if (layout.beside) {
-      // U104, U108 a (owner, 2026-11-09, replacing the film 60px left of the face): the question left and the video right, each a
-      // column of the article grid, so the film starts past the open face's arrow lane and is as wide as that face and its lanes.
-      // CARDWIDTH (v1.263.1): one 32px lane each side of the face, inside its column (WAS one 52px lane on its right).
-      expect(layout.film.left - layout.card.right, 'beside: the film is right of the face, past its arrows\' lane').toBeGreaterThanOrEqual(52)
-      expect(layout.film.width - layout.card.width, 'beside: equal columns, the face and its arrows\' two lanes').toBeCloseTo(64, 0)
-      // v1.253.0 (owner, 2026-11-09): the one-line tease spans the row and the film starts under it, where it stays as the question
-      // opens (tease-width.spec.ts pins that it does not move): beside the opened face it starts one tease line lower, never above it.
-      expect(layout.film.top - layout.card.top, 'beside: the film starts within one tease line under the question\'s top').toBeGreaterThanOrEqual(0)
-      expect(layout.film.top - layout.card.top, 'beside: the film starts within one tease line under the question\'s top').toBeLessThanOrEqual(30)
-    } else expect(layout.film.top - (layout.card.bottom + 3 * layout.backs), 'stacked: the current card follows the question\'s backs at the parts\' step').toBeCloseTo(16, 0)
+    // v1.435.0: Moves, Video, Questions, each at the parts' 16px step under the one before, nothing beside another. In a low window (500px
+    // and less) the question still stands right under the moves and the video under its backs. (Gone with the old order: the video beside
+    // the question from 1,152px, D-368, U104, U108 a, which stands only in a story and a live catch now.)
+    expect(layout.beside, 'the video is as wide as the moves, nothing beside it').toBe(false)
+    const steps = viewport.height > 500
+      ? [[layout.film.top - layout.hand.bottom, 'the video follows Moves'], [layout.card.top - layout.film.bottom, 'the question follows the video']] as const
+      : [[layout.card.top - layout.hand.bottom, 'the question follows Moves'], [layout.film.top - (layout.card.bottom + 3 * layout.backs), 'the video follows the question\'s backs']] as const
+    for (const [gap, what] of steps) expect(gap, `${viewport.width}x${viewport.height}: ${what} at the parts' step`).toBeCloseTo(16, 0)
   }
 })
 

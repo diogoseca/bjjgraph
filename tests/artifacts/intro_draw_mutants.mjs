@@ -7,7 +7,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "../.."), FILE = "neural/src/intro-draw.src.js", TEST = "tests/intro_draw.test.mjs";
 const src = readFileSync(join(ROOT, FILE), "utf8");
-const TESTS = 28;
+const TESTS = 29;
 // [name, the test that must be red, old, new, the file if it is not the draw itself]
 const ASK = "neural/src/intro-ask.src.js";
 const M = [
@@ -66,9 +66,17 @@ const M = [
   ["nonsense steps are taken", 12, "Number.isInteger(v.s) && v.s >= 0 && v.s <= NG_INTRO_STEPS", "true"],
   ["a player who never asked meets it later", 13, "(v.b ? ngIntroAccount(this.app, this.store, search) || v.p !== played(this.app) : !ngIntroNewcomer(this.app, this.store, search))", "ngIntroAccount(this.app, this.store, search)"],
   ["asked begins at once", 13, 'b: how === "auto" ? 1 : 0', "b: 1"],
-  ["begin is not kept", 13, "v.b = 1; v.r = (v.r || 0) + 1; v.p = played(this.app); this.write(v);", "v.b = 1; v.r = (v.r || 0) + 1;"],
-  ["`drawn` always says loaded", 15, "loaded: v.c === 2 }", "loaded: true }"],
-  ["the library's state is not told", 15, ", loaded: v.c === 2 }", " }"],
+  ["begin is not kept", 13, "v.b ||= 1; v.r = (v.r || 0) + 1; v.p = played(this.app); this.write(v);", "v.b ||= 1; v.r = (v.r || 0) + 1;"],
+  ["`drawn` always says loaded", 15, "loaded: v.c === 2, ", "loaded: true, "],
+  ["the library's state is not told", 15, ", loaded: v.c === 2, ", ", "],
+  ["the exposure is not marked", 4, " && how === \"auto\" && { \"$feature/onboarding\": g }", " && {}"],
+  ["a line on an article is an exposure too", 4, "v.c === 2 && how === \"auto\" && {", "v.c === 2 && {"],
+  ["a draw that may be lost is an exposure too", 15, "v.c === 2 && how === \"auto\" && {", "how === \"auto\" && {"],
+  ["the side picked is not told", 29, "...(side && { side })", ""],
+  ["the side picked is not kept", 29, "if (side === \"bottom\") v.b = 2; ", ""],
+  ["...only until the story begins again", 29, "v.b ||= 1; v.r", "v.b = 1; v.r"],
+  ["the side kept is not read", 29, "if (v.b === 2) this.side = \"bottom\";", ""],
+  ["everybody is taken for the bottom", 29, "if (v.b === 2) this.side", "if (v.b) this.side"],
   ["a device through with it has no label", 16, "if (this.counts(v)) this.carry(v);\n      if (v.d || this.page.over) return null;", "if (v.d || this.page.over) return null;\n      if (this.counts(v)) this.carry(v);"],
   ["a story that kills its page comes back for ever", 17, 'if (v.r >= NG_INTRO_TRIES) { this.leave("failed"); return null; }', ""],
   ["one try fewer", 17, "NG_INTRO_TRIES = 3", "NG_INTRO_TRIES = 2"],

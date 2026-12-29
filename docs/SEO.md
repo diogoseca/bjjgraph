@@ -155,6 +155,29 @@ guarded reads above short-circuit. The second direction is the one that costs yo
 build that stops injecting stops collecting, and nothing errors. `tests/analytics_surface_gate.test.mjs`
 pins the gate's own discrimination on every PR.
 
+### Page views
+
+The library sends one `$pageview` on a full load. The app sends one for each page opened inside it (v1.430.16), from its one
+writer of addresses (`_writeUrl`), after the new address and title stand: a new history entry at another address that somebody
+opened. That is an article, a principle, a system, a legal page, or a place chosen through `_trackExplore`. None for the
+addresses a roll writes itself, for the page opened again where it stands, for the closed map, or for Back and Forward.
+None while the library is still loading: its own first page view is of the page open when it lands. The library ends the page
+before with each one (`$prev_pageview_*`, its time included); `$pageleave` stays one a visit. Pinned by
+`tests/page_views.test.mjs` and `e2e/journeys/page-views.spec.ts`.
+
+### Failures on a visitor's device
+
+| Event | Trigger |
+|-------|---------|
+| `neural_error_raised` | An uncaught error or a refused promise in one of the app's own files, or a start that broke (v1.431.0). Each place once, five a page load at most |
+
+It carries `kind` (the error's name) and `at` (function, file with its version, line and column, as the browser writes them). The
+message is never sent: a failed `JSON.parse` quotes the text it could not read. Only from bjjgraph.org and its preview, never from a
+browser under remote control, and not for a file or an answer that did not arrive. Two listeners in `neural/build/build.mjs` fetch
+`errors.js` (`neural/src/errors.src.js`) once something has failed. Pinned by `tests/errors.test.mjs` and `e2e/journeys/errors.spec.ts`.
+To find the place: check out the commit whose `package.json` has that version, run `npm run dev:neural:app`, and open the file of
+that name in `neural/dist/` at the line and column. Method names survive the build. No source map is built or served.
+
 ### Deliberate exploration
 
 `_trackExplore()` observes explicit navigation inputs, before focus changes. Each accepted
@@ -225,7 +248,7 @@ and not `today` with the weeks before the test.
 | Event | When |
 |-------|------|
 | `neural_onboarding_drawn` | Once per device, when the group is drawn: on the front page when the app is ready to choose its first place, before anything of a story shows; on an article with the line. `loaded`: the library was there already; false means the event waited in the page's queue |
-| `neural_onboarding_step` | Once per step passed, with `step` (1 to 6) |
+| `neural_onboarding_step` | Once per step passed, with `step` (1 to 6). **From v1.430.3 on step 3 is the choice of a side** and carries `side` (`top` or `bottom`); until v1.430.2 it was a question answered. Compare groups within one of the two, by `app_version` |
 | `neural_onboarding_left` | Once per device at most, with `step` (where) and `why`: `skip`, `closed` (the page was left, and the next one may go on with it), `failed` (its file did not load, or the introduction broke), `late` (its file missed the opening, so this visit had no introduction), `busy` (its file came when the visitor had begun something of their own: they saw no introduction) or `resized` (a phone was turned or a window made small in the middle, and it ended). A device that is `failed`, `late` or `busy` stays in its group when groups are compared. `closed` can be followed by more steps and by `done`, and a later `skip` is then not told: let `done` win |
 | `neural_onboarding_done` | The sixth step was passed |
 
@@ -234,8 +257,14 @@ two are never to be added up. After `drawn` every other event of that page carri
 sent while the introduction stands carries `in_story: true`, none after it. **Which device is in which group is read from its `drawn`,
 and only from draws with `loaded: true`:** an event waiting in a page's queue is lost with the page, and how often that happens depends on
 the group. The label `onboarding` is a convenience, not a measure: a device through with its introduction names it only while the
-library keeps its copy. An introduction shown on request (Settings, or `?onboarding=` in the address) draws, keeps and sends none of the
+library keeps its copy. **In PostHog's Experiments** the exposure event is `neural_onboarding_drawn` with the filters `how` = `auto` and `loaded` = true:
+from v1.430.3 on those draws, and no others, carry `$feature/onboarding: <group>` (baseline `today`). An introduction shown on request (Settings, or `?onboarding=` in the address) draws, keeps and sends none of the
 four. No name, address or answer is in any of them. Pinned by `tests/intro_draw.test.mjs` and `e2e/journeys/introduction.spec.ts`.
+
+### A film opened
+
+Opening a film has no event of its own: it is a click the library captures by itself, on `[data-film-play]`. Whatever opens a film carries that
+attribute, on a move card too, and nothing else may (closing one is a click in the same card). Pinned by `e2e/journeys/fold.spec.ts`.
 
 ### The allowance's wall (v1.404.0, WALLEV1)
 

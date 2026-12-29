@@ -117,6 +117,8 @@ async function answer(page: Page, which: "wrong" | "trap" | "correct") {
   // A real mouse at the measured centre (D-338): with the deck now low in the article view,
   // locator.click()'s own scroll-into-view retry moved the reader 672px and took the hand (the
   // cause's anchor) off screen, which no visitor's click does. Reachability is asserted instead.
+  // (v1.435.0: the question is under the video, and a new landing's is scrolled to as a player does)
+  await journey(page).scrollTo(`[data-land-q] [data-land-mc-opt="${pick}"]`, { what: "the answer" });
   const b = page.locator("[data-land-q] [data-land-mc-opt]").nth(pick), r = (await b.boundingBox())!;
   const at = { x: r.x + r.width / 2, y: r.y + r.height / 2 };
   expect(await b.evaluate((el, p) => el.contains(document.elementFromPoint(p.x, p.y)), at), "the answer is reachable by mouse where it sits").toBe(true);
@@ -428,13 +430,14 @@ const panicSetup = async (page: Page) => {
   await j.land("Mount Top");
   await j.openQuestion() // U47 d: this journey deliberately answers/times the question.
   await enterDefence(page);
-  await page.waitForTimeout(400);
-  const mc = await page.evaluate(() => {
+  // the landing's parts are held for its article, 800 ms at most (`_readerHold`): the drill is asked when it stands, not after a fixed wait
+  const asked = () => page.evaluate(() => {
     const a: any = (window as any).__neural;
     const card = document.querySelector("[data-landcard=defense]");
     return card && card.querySelector("[data-panic-mc-opt]") && a._mc && a._mc.surface === "panic" ? { correct: a._mc.correct, n: a._mc.n } : null;
   });
-  expect(mc, "the drill asks multiple choice (its pool is warm)").not.toBeNull();
+  await expect.poll(asked, { message: "the drill asks multiple choice (its pool is warm)", timeout: 10_000 }).not.toBeNull();
+  const mc = await asked();
   await j.openQuestion(); // U47 d: the catch's question asks first; these journeys answer it or time it out
   return { j, mc: mc! };
 };

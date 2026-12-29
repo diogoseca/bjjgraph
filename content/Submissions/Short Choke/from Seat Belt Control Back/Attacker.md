@@ -39,7 +39,7 @@ description: "The Short Choke from Seat Belt Control Back frees your over arm fo
     {
       "@type": "HowToStep",
       "name": "Feed the lapel across the front of the throat",
-      "text": "Pull the gripped lapel material across the front of the opponent's throat, ensuring it passes below the chin and sits directly against the carotid arteries on both sides of the neck. The lapel should create a band of pressure across the front of the throat, not ride up onto the jaw or chin.",
+      "text": "Pull the gripped lapel material across the front of the opponent's throat, ensuring it passes below the chin and sits directly against the carotid arteries on both sides of the neck. The lapel should lie under the chin and press on the two sides of the neck, not on the front of the throat, and not ride up onto the jaw or chin.",
       "position": 4
     },
     {
@@ -85,7 +85,7 @@ description: "The Short Choke from Seat Belt Control Back frees your over arm fo
       "name": "How do you confirm the Short Choke is on the carotids and not crushing the windpipe?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A correctly positioned blood choke produces a distinct change in the opponent's complexion (reddening of the face) and pressure on both sides of the neck, without coughing. Do not wait until they feel dizzy: that comes just before they pass out. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat."
+        "text": "A correctly positioned blood choke gives pressure on both sides of the neck, without coughing. Do not wait for a red face or for dizziness: they come just before somebody passes out. If the opponent is coughing, gagging, or making raspy breathing sounds, the pressure is on the trachea rather than the carotids. Adjust by pulling the lapel slightly lower and ensuring the forearm pressure is directed laterally against the sides of the neck, not centrally against the throat."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "The Short Choke from Seat Belt Control Back frees your over arm fo
       "name": "They jam fingers inside the collar against their neck: how do you finish the Short Choke?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Apply progressive finishing pressure through chest expansion and elbow retraction rather than trying to out-muscle their defensive fingers. Their fingers actually transmit pressure to the neck as the collar tightens, making their defense counterproductive once sufficient force is applied. Drive your hips forward while expanding your chest to generate compressive force that overwhelms the finger defense. If their fingers create enough space to delay the finish, consider switching to an armbar attack on the arm they extended to defend."
+        "text": "Apply progressive finishing pressure through chest expansion and elbow retraction rather than trying to out-muscle their defensive fingers. Their fingers actually transmit pressure to the neck as the collar tightens, making their defense counterproductive once sufficient force is applied. Drive your hips slowly forward while expanding your chest, and stop once both sides of the neck are closed. If their fingers create enough space to delay the finish, consider switching to an armbar attack on the arm they extended to defend."
       }
     },
     {
@@ -275,9 +275,9 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 1. **Consolidate seat belt back control**: Ensure both hooks are deep inside opponent's thighs with feet positioned on the inner thigh muscles. Tighten chest-to-back connection and verify hand connection in the seat belt grip is secure. Settle your weight and establish a stable base before committing to the choke entry. (Timing: 5-10 seconds to verify complete positional control)
 2. **Threaten the RNC to commit opponent's hands high**: Walk your over-arm hand toward the opponent's chin line as if initiating a Rear Naked Choke attempt. This forces the opponent to bring both hands up to defend their throat, committing their grip fighting to the neck area and leaving their collar exposed and unguarded on the far side. (Timing: 3-5 seconds of RNC pressure to draw defensive hands upward)
 3. **Release over-arm and grip the far-side collar**: While maintaining under-arm control and hook pressure, release the over-arm from the seat belt configuration. Reach across the opponent's neck and grip the far-side lapel or collar material as close to the throat as possible. Use a deep four-finger grip inside the collar with thumb on the outside for maximum leverage. (Timing: 1-2 seconds for a decisive grip transition without hesitation)
-4. **Feed the lapel across the front of the throat**: Pull the gripped lapel material across the front of the opponent's throat, ensuring it passes below the chin and sits directly against the carotid arteries on both sides of the neck. The lapel should create a band of pressure across the front of the throat, not ride up onto the jaw or chin. (Timing: 1-2 seconds to position the lapel correctly across the arteries)
+4. **Feed the lapel across the front of the throat**: Pull the gripped lapel material across the front of the opponent's throat, ensuring it passes below the chin and sits directly against the carotid arteries on both sides of the neck. The lapel should lie under the chin and press on the two sides of the neck, not on the front of the throat, and not ride up onto the jaw or chin. (Timing: 1-2 seconds to position the lapel correctly across the arteries)
 5. **Secure the choking grip with the under-arm**: Bring the under-arm hand to grip the fed lapel on the near side of the neck, or grab your own wrist to create a reinforced choking structure. The goal is a compact cross-collar configuration where both hands are close to the neck with the lapel material trapped between your forearms and the opponent's throat. (Timing: 1-2 seconds to lock the secondary grip before opponent reacts)
-6. **Apply finishing pressure through body mechanics**: Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet. (Timing: 2-4 seconds of steady squeeze until the tap; if limp, let go)
+6. **Apply finishing pressure through body mechanics**: Expand your chest while pulling your elbows back toward your own ribs, creating a scissoring action with your forearms against the carotid arteries. Drive your hips forward into the opponent's lower back to prevent them from creating space. Maintain deep hook pressure throughout to prevent hip escape or turning. Once both sides of the neck are closed, hold and add nothing. Let go at once at the tap, or if they go limp or quiet. (Timing: 3-5 seconds of slow squeeze, then hold for the tap; if limp, let go)
 7. **Maintain alignment through the finish**: Keep your chest tight against the opponent's back throughout the finishing sequence. Resist the temptation to roll or shift position as this compromises choking angle. If the opponent bridges or twists, follow their movement with your hips and hooks, and add no pressure with the arms: their own movement can already tighten the choke. (Timing: Hold until the tap; if limp, let go)
 
 
@@ -303,9 +303,9 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 <p class="section-subtitle">How might your opponent defend against Short Choke from Seat Belt Control Back?</p>
 
 - **Two-on-one grip strip on the choking hand before lapel crosses throat** (Effectiveness: High) - Your Response: Immediately revert to seat belt grip and re-threaten the RNC to reset the defensive dilemma. Alternatively, switch to the other side collar if the far-side grip is stripped. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
-- **Chin tuck combined with shoulder shrug to block lapel feed across the throat** (Effectiveness: Medium) - Your Response: Use the over-arm to pry the chin up by cupping under the jaw or pulling the forehead back, then redirect the lapel under the chin while their posture is momentarily disrupted. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
+- **Chin tuck combined with shoulder shrug to block lapel feed across the throat** (Effectiveness: Medium) - Your Response: Use the over-arm to lift the chin a little by cupping under the jaw, never by pulling the forehead back, then redirect the lapel under the chin while their posture is momentarily disrupted. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
 - **Explosive turning escape exploiting the moment the seat belt grip is released for collar access** (Effectiveness: Medium) - Your Response: Maintain deep hooks and under-arm control to prevent the turn. If they begin rotating, follow with your hips and re-establish seat belt before they complete the escape. → Leads to [[Positions/Closed Guard]]
-- **Hands inside the lapel to create a frame preventing the collar from tightening against the neck** (Effectiveness: Low) - Your Response: Use chest pressure and the finishing squeeze to compress their defensive frame. Their fingers inside the collar actually help transmit pressure to the neck once you apply body mechanics. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
+- **Hands inside the lapel to create a frame preventing the collar from tightening against the neck** (Effectiveness: Low) - Your Response: Use chest pressure and the finishing squeeze to compress their defensive frame. Their fingers inside the collar actually help transmit pressure to the neck once you apply body mechanics. Press slowly, and stop once both sides of the neck are closed. → Leads to [[Positions/Back Control/Seat Belt Control Back]]
 
 
 </section>
@@ -324,7 +324,7 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 ### 2. Feeding the lapel above the chin onto the jaw instead of across the throat at carotid level
 
 - **Consequence**: Creates a jaw crank rather than a blood choke, which is painful but does not produce unconsciousness and gives the opponent time to mount a grip-fighting defense
-- **Correction**: Aim the lapel feed at the Adam's apple level. Pull the collar material downward as you feed it across to ensure it slides under the chin and sits against the carotid arteries.
+- **Correction**: Feed the lapel under the chin. Pull the collar material downward as you feed it across, so that it lies below the jaw and presses on the two sides of the neck, not on the Adam's apple.
 
 ### 3. Gripping the collar too far from the neck with extended arms rather than a compact grip
 
@@ -339,7 +339,7 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 ### 5. Attempting to finish with arm strength by squeezing biceps rather than using body mechanics
 
 - **Consequence**: Grip fatigues within seconds, the choke loosens as forearms tire, and the opponent gains time to mount a defensive response while you exhaust your arms
-- **Correction**: Finish by expanding your chest, pulling elbows back toward your ribs, and driving hips forward. The choking pressure should come from your torso expanding against the trapped collar, not from arm muscle contraction.
+- **Correction**: Finish by expanding your chest, pulling elbows back toward your ribs, and driving hips forward. The choking pressure should come from your torso expanding against the trapped collar, not from arm muscle contraction. Do it slowly, and stop once both sides of the neck are closed.
 
 ### 6. Telegraphing the collar grip by visibly reaching for the lapel with an extended arm
 
@@ -360,13 +360,13 @@ The Short Choke from Seat Belt Control Back attacks the carotid arteries using t
 Partner sits passively with back exposed while you practice the collar grip entry, lapel feed across the throat, and secondary grip placement. No resistance. Focus on hand positioning, lapel path across the neck, and finishing grip configuration. Repeat 20 times per side.
 
 **Phase 2 - Positional Integration** - Combining back control maintenance with choke entry
-From established seat belt back control with hooks, practice the full sequence of threatening RNC, transitioning to collar grip, and finishing the choke. Partner provides light defensive reactions but does not actively escape. Focus on maintaining hooks and chest pressure throughout the grip transition.
+From established seat belt back control with hooks, practice the full sequence of threatening RNC, transitioning to collar grip, and finishing the choke. Partner provides light defensive reactions but does not actively escape. Focus on maintaining hooks and chest pressure throughout the grip transition. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 **Phase 3 - Defensive Resistance** - Executing against active grip fighting and chin defense
-Partner actively defends with two-on-one grip fighting, chin tucking, and shoulder shrugging. Practice overcoming each defensive response with the appropriate counter. Work at 50-70% speed with increasing intensity. Include chain attacks where blocked Short Choke flows back to RNC attempts.
+Partner actively defends with two-on-one grip fighting, chin tucking, and shoulder shrugging. Practice overcoming each defensive response with the appropriate counter. Work at 50-70% speed with increasing intensity. Include chain attacks where blocked Short Choke flows back to RNC attempts. Close the choke slowly, hold once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
-**Phase 4 - Live Positional Sparring** - Full-speed application from back control
-Begin in seat belt back control with full resistance from partner. Work the complete attack system including RNC threats, Short Choke entries, and transitions between the two. Reset when position is lost or submission is achieved. Track success rate and identify patterns in defensive responses.
+**Phase 4 - Live Positional Sparring** - Live application from back control
+Begin in seat belt back control with full resistance from partner. Work the complete attack system including RNC threats, Short Choke entries, and transitions between the two. Reset when position is lost or submission is achieved. Track success rate and identify patterns in defensive responses. In live rounds too: close it slowly, add nothing once both sides of the neck are closed, and let go at the tap, or if they go limp or quiet.
 
 
 

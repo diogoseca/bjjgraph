@@ -81,6 +81,12 @@ const NG_SEARCH_PAGE = 40;
 // the median, 570 at p90 and 589 at worst. The reader ends 20px above the window and an answer keeps 8px above that: 486 + 28.
 // The floor that replaces D-368 on a desktop: every answer of every card can be reached by a real scroll (article-order.spec.ts).
 const NG_LIVE_ANSWER_ROOM = 514;
+// THE SPACE ABOVE THE MOVES (a test of two pages in v1.432.0, the page for everybody since v1.435.0): the map takes what the row of moves leaves,
+// the current video looks out under it with its name, and the question comes after the video. All its numbers, in px:
+//   film   how much of the video looks out over the window's bottom: its name
+//   moves  the row of moves, 224, and the 16 over and under it
+//   bars   a phone's own bars come and go by less than this, and then the map keeps its share (`_readerBand`)
+const NG_SPACE = { film: 46, moves: 256, bars: 120 };
 // v1.230.0: equal choice score columns are styled in choice-value.css.
 // feedback_owner_rules_reverse_shipped_contracts: v1.220.0's 0.6 ratio retired.
 // The chosen card's lift (`_placeOnTable`): a twelfth of its own height (12px on the 144px card),
@@ -475,10 +481,13 @@ const NG_RESIDENCY_MAX_HOLD_MS = 2000;
 const NG_READER_FIRST_LAYOUT_MS = 3000;
 // How long a landing waits for its hand's win chances (`_waitForOdds`), wall clock. A sum takes about 0.3 s on a computer and up to
 // 1.5 s on a phone four times slower, most of it spent while the exchange plays out; a hand that is not ready by then comes without.
+// Where a move of yours has landed the hand comes at the verdict, and this begins after the time its light used to take (`_moveLands`, 1.5 s
+// at least): 3 s from the verdict or more, as before, on an empty table; a hand that is ready waits for nothing (v1.433.0).
 const NG_ODDS_WAIT_MS = 1500;
 // ...and the page's FIRST hand, which the opening brings: its sum runs beside the whole start of the page (v1.430.1).
 const NG_ODDS_FIRST_WAIT_MS = 2500;
-// Cards dealt again under the player's hand take no press for this long (`_dealAgain`), as anything that has just come up under one (`_held`).
+// Cards dealt again under the player's hand take no press for this long (`_dealAgain`), as anything that has just come up under one (`_held`);
+// a landing's hand no press of a finger or a mouse that began before (`_handNew`).
 const NG_FRESH_HAND_MS = 400;
 // THE PANE'S VIEWS — `setViewMode` validates against this set. Since v1.242.0 (owner A5/E1) they are no
 // longer tabs: "explore" is the drawer's home list, and Last rolls (`history`) opens from its row, the brand leading
@@ -759,8 +768,13 @@ class Component extends DCLogic {
     this._chainEnd(false);   // OPP1: every way elsewhere ends the opponent's chain (its lifters, `_chainOn`)
     this._chainBackTo = null;
     if (this._rewardAfter != null) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
+    // A LANDING'S LIGHTS THAT ARE STILL ON THEIR WAY (`ripples`; the light of the move that landed can take seconds, `_moveLands`) HURRY HOME
+    // from where they are, in 0.3 s: at a press the last one is there as the next sets out from that place (0.38 s, the hold in
+    // `updateTravel`). One light after the other, none cut off, none left lying (v1.433.0)
+    for (const r of this.ripples || []) { const f = (r.t0 + r.dur - this.now) / 0.3; if (f > 1) { r.t0 = this.now - (this.now - r.t0) / f; r.dur /= f; } }
     (this._timers || []).forEach((t) => { if (t.id) clearTimeout(t.id); }); this._timers = []; this._retireCamOpen(); this._camOpenManual = this._ownSeat() && this._camOpenManual;
-    if (this.endZoom) { this.endZoom = false; this.hideCenter(); if (this.evRef.current) this.evRef.current.style.opacity = "0"; }
+    if (this.endZoom) { this.endZoom = false; this.hideCenter(); this._hideLine(); }
+    this._lineGoes();   // the line of a move that has landed goes with the timer that would have ended it (`_moveLands`)
   }
   /** Cancel ONE timer handed back by `after()` — the replay steps its own film and must be able to
    *  stop it without `clearTimers()`, which would also disarm the paused roll waiting underneath. */
@@ -1659,7 +1673,10 @@ class Component extends DCLogic {
         else if (e.key === " " && !this.deckShown && this._recallLive()) { this._recall.toggle(); }
         // v1.134.0: the pause toggle is retired with the transport — the game is turn-based and
         // the question clock is deliberately un-pausable ("that's our test to the user", owner)
-      } else if (!typing && /^[a-cA-C]$/.test(e.key) && this._mc && this._mc.answer && !((this._mc.surface === "land" || this._mc.surface === "panic") && (this.deckShown || this._landHidden())) && "abc".indexOf(e.key.toLowerCase()) < (this._mc.n || 0)) {
+        // A LETTER ANSWERS WHAT A PLAYER HAS SEEN (v1.432.0), as the clock does (`_clockGate`): under the window's edge a question open since its
+        // place was reached was answered by it, and written. On a page come to by its address the player reads (`_readerIntent`), so no frame
+        // marks the question as seen: there the card's own place is asked, and its letter still begins the play.
+      } else if (!typing && /^[a-cA-C]$/.test(e.key) && this._mc && this._mc.answer && !((this._mc.surface === "land" || this._mc.surface === "panic") && (this.deckShown || this._landHidden() || this._landQ && !this._landQ.seen && !this._landView(0, 1)?.up)) && "abc".indexOf(e.key.toLowerCase()) < (this._mc.n || 0)) {
         e.preventDefault(); // A/B/C answer whichever MC block is live — digits select a roll option
         this._mc.answer("abc".indexOf(e.key.toLowerCase()));
       } else if (!typing && this.optionKeyIndex(e) >= 0 && this.optionKeyIndex(e) < 4 && this._mc && this._mc.surface === "deck" && this.deckShown) {
@@ -2746,6 +2763,11 @@ class Component extends DCLogic {
     const ay = ly(a), by = ly(b);
     return { x: a.x + (b.x - a.x) * tt, y: ay + (by - ay) * tt, col: this.lerpCol(this._mapColor(a), this._mapColor(b), tt) };
   }
+  /** How long the light takes from one node to another, in seconds: 175 of the map's units a second, 0.6 s at least, `cap` at most. */
+  _legTime(i, k, cap) {
+    const a = this.nodes[i], b = this.nodes[k];
+    return Math.max(0.6, Math.min(cap || 99, Math.hypot(b.x - a.x, b.y - a.y) / 175)) / this.cfg().signalSpeed;
+  }
   updateTravel(dt) {
     const p = this.pulse; if (!p || p.done) return;
     // edge anticipation: hold the pulse for a beat while the chosen edge tenses
@@ -2753,14 +2775,9 @@ class Component extends DCLogic {
       const h = this.headPos(); this.camFocus = { x: h.x, y: h.y }; this._live("travel"); return;   // the edge tenses on the wall clock, paused or not
     }
     if (dt > 0) this._live("travel");   // a pulse that runs (a held one stands where it is)
-    const speedMul = this.cfg().signalSpeed;
-    const speed = 175 * speedMul;
-    const minSegTime = 0.6 / speedMul;
     let advance = dt, guard = 0;
     while (advance > 0 && p.seg < p.path.length - 1 && guard++ < 40) {
-      const a = this.nodes[p.path[p.seg]], b = this.nodes[p.path[p.seg + 1]];
-      const segLen = Math.hypot(b.x - a.x, b.y - a.y) || 1;
-      const segTime = Math.max(minSegTime, p.cap ? Math.min(p.cap / speedMul, segLen / speed) : segLen / speed);
+      const segTime = this._legTime(p.path[p.seg], p.path[p.seg + 1], p.cap);
       const left = (1 - p.t) * segTime;
       if (advance >= left) {
         advance -= left; p.t = 0;
@@ -2775,7 +2792,7 @@ class Component extends DCLogic {
       } else { p.t += advance / segTime; advance = 0; }
     }
     const h = this.headPos(); this.camFocus = { x: h.x, y: h.y };
-    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, cb); }
+    if (p.seg >= p.path.length - 1 && !p.done) { p.done = true; const cb = p.onArrive; if (cb) this.after(0, () => { p.onArrive = null; cb(); }); }   // (null: it has led where it leads, `_exchangeAt`)
   }
 
   // ---------- narrative helpers ----------
@@ -3198,14 +3215,14 @@ class Component extends DCLogic {
   // and dim the rest, and start it immediately, and have a discrete x on the corner, and people can either click the
   // suroundings or the x or press esc to close it ... use the same mechanism the video card for the current node uses,
   // it's perfect"). Every caller gets the theater: the current node's card, a reference page's film in the reader, a
-  // Principle's film in the drawer, a move's play circle (through `_openChoiceWatch`) and the reader's Resume.
+  // Principle's film in the drawer, a move card's film button (through `_openChoiceWatch`) and the reader's Resume.
   // `_openFilmTheater` portals the player into a modal <dialog>; the card stays exactly where it was.
   // WAS, to v1.280.0: only the current node's card zoomed and asked YouTube to play (`autoplay: theater ? 1 : 0`). A
   // reference or Principle clip grew inside its card (and closed on a press outside it), and a move opened a 620px
   // modal whose title row carried Quartz's 32px header margins above and below (CLAUDE.md §6.1) and a second ✕, the
   // player's own, which closed the PLAYER and left the modal open on a poster. Each of those waited for YouTube's Play.
   // `own` is a move's: { node, source, poster, label, onClose }. `card` is then the move's media region (the zoom
-  // starts from its poster), `source` its play circle (focus returns there), `node` the move a playback credits.
+  // starts from its poster), `source` its button (focus returns there), `node` the move a playback credits.
   // Pinned by video-viewer.spec.ts (every surface, by mouse and by touch) and video-theater.spec.ts.
   expandClip(card, clip, own = null) {
     if (!card || !clip || card._expanded) return;
@@ -5828,11 +5845,11 @@ class Component extends DCLogic {
   }
   // The page owns SDK initialization/consent; callers own their property schema.
   // Keyless builds install no SDK. Never initialize it or opt a visitor in here.
-  track(event, props) {
+  track(event, props, options) {
     try {
       const ph = window.posthog;
       if (!ph || typeof ph.capture !== "function" || ph.has_opted_out_capturing?.() === true) return;
-      ph.capture(event, Object.assign({ variant: "neural", app_version: window.NG_APP_VERSION }, props || {}));
+      ph.capture(event, Object.assign({ variant: "neural", app_version: window.NG_APP_VERSION }, props || {}), options);
     } catch (e) { /* analytics must never break the app */ }
   }
   /** Deliberate browsing only: call at an input boundary, BEFORE navigation changes focus.
@@ -5870,6 +5887,7 @@ class Component extends DCLogic {
         (this.adj?.[i] || []).some(j => this.nodes[j] && this.siteIdOf(this.nodes[j].id) === this.siteIdOf(node.id)));
       const connected = !same && (surface === "article_link" || surface === "graph" && adjacent);
       const event = crossed ? "neural_side_crossed" : connected ? "neural_connection_followed" : "neural_node_opened";
+      this._chosen = true; queueMicrotask(() => { this._chosen = false; });   // `_writeUrl`: the address written in this same step is the player's own
       this.track(event, {
         surface, node_type: node.ty, role: targetRole,
         from_type: from && types.includes(from.ty) ? from.ty : null, from_role: sourceRole,
@@ -6816,7 +6834,7 @@ class Component extends DCLogic {
     ta.setAttribute("data-feedback-text", "1");
     ta.setAttribute("aria-label", "Feedback");
     ta.maxLength = 500;
-    ta.placeholder = video ? "Paste the video's link, and the second the move starts if you know it." : "What’s wrong, missing or confusing? Where were you when you noticed?";
+    ta.placeholder = video ? "We only show a video that teaches exactly this move. Paste its link, and the second the move starts if you know it." : "What’s wrong, missing or confusing? Where were you when you noticed?";
     ta.style.cssText = "width:100%;min-height:110px;resize:vertical;font-family:inherit;font-size:14px;line-height:1.5;color:#eef1f6;background:rgba(255,255,255,.04);border:1px solid rgba(150,170,210,.25);border-radius:11px;padding:12px 14px;box-sizing:border-box;outline:none;";
     body.appendChild(ta);
     const tech = document.createElement("label");
@@ -11245,31 +11263,11 @@ class Component extends DCLogic {
     else if (p.call === "logo") this.toggleExplorer();
     else this.openPane(p.view);
   }
-  // THE READER'S REFERENCE PAGE HAS ITS RECORD (reader.src.js, its reference highlight, after the concepts or the system record
-  // are fetched): its id is set and the map lit, as before. AND AN OPEN DRAWER ON EXPLORE'S ROOT TURNS TO THE PAGE'S OWN
-  // ENTRY (EARLY1-R2; the reader of #432, its re-read: on a principle, a system and a learning page the early press ended
-  // on the root list where a late press ends on the entry, 6 of 6, the state contradicting itself with the id set under
-  // the list). A drawer opened before the id landed (an early press honoured at the end of boot, or a press in the first
-  // moments after the data: a race dev has too) had built the root list and stayed on it. So when the drawer shows that
-  // list, with no query typed and no entry the player opened, it is drawn again with the id. A query typed by then is
-  // kept, results and all, whenever it was typed: since REFSEARCH the reader no longer empties the query of an open
-  // panel (`_referenceArrives`; until then one typed before the reader's file landed was wiped, and this took its
-  // results for the root list). Here and not in the reader, whose file is a deferred payload at its ceiling.
-  _referenceLanded(system, id, light) {
-    this._refEntry = { system, id, light };   // the page's own entry, for a query emptied later (`_referenceEntryBack`)
-    const list = this.explorerListRef.current;
-    const onRoot = !!(this.deckShown && this._viewMode === "explore" && !this._paneStudyActive() && !(this._exQ || "").trim() &&
-      list && !list.querySelector("[data-concept-detail], [data-system-detail]"));
-    if (system) { this._systemId = id; this._systemRecordStatus = "ready"; }
-    else this._conceptId = id;
-    light();   // the reader's own map light (a reader-only method, its name mangled in that bundle: handed over)
-    if (onRoot) this.renderExplorer();
-  }
   // AN EMPTY QUERY ON A REFERENCE PAGE SHOWS THAT PAGE'S ENTRY, HOWEVER IT BECAME EMPTY (REFSEARCH-R1, the orchestrator's
   // ruling 5: the state follows the page and the query, not the history). Any render with a query clears the page's
   // ids (`clearFocus`), so a query typed and deleted again fell back to the ROOT list (30 of 30 in the reader's runs).
   // Now the search field's own listener calls this when its query empties: while the reader stands on a reference page
-  // whose record has landed (`_refEntry`, from `_referenceLanded`), the ids and the map's light are that page's again,
+  // whose record has landed (`_refEntry`, from the reader), the ids and the map's light are that page's again,
   // and the render that follows draws its entry under the search row. Only there: an entry opened in the panel on any
   // other page (`openConcept`, `openSystem`) is not the reader's page, and its case is unchanged. The entry's own back
   // row still leads to the root list: that is the player leaving the entry, not a query becoming empty.
@@ -11279,24 +11277,6 @@ class Component extends DCLogic {
     if (r.system) { this._systemId = r.id; this._systemRecordStatus = "ready"; }
     else this._conceptId = r.id;
     r.light();
-  }
-  // WHAT THE PLAYER TYPED, AND WHERE THEY PUT THE FOCUS, ARE NOT TAKEN BY A READER THAT LANDS LATER (REFSEARCH;
-  // the third read of #432, finding 1: after an early search press on a principle, system or learning page, "arm" typed
-  // before the reader's own file landed was emptied when it landed, and the focus jumped to the article's heading, 4 of
-  // 4). The reader asks these two when a reference page arrives in it. `_readArticle` shuts the panel when a page is
-  // ASKED for, so a panel that is open when the page LANDS was opened by the player since: its query is theirs and
-  // stays. And the article's heading takes the focus only while they have not put it somewhere themselves: the panel
-  // shut, and no text field focused. A plain arrival (no press) still ends on the heading, for a screen-reader user.
-  // (`clearFocus` rides in the same call since REFSEARCH-R1: the reader's file is a deferred payload at its ceiling, and
-  // one call there is 21 B less than two.)
-  _referenceArrives() {
-    this.clearFocus();
-    if (this.deckShown) return;
-    this._exQ = ""; if (this.explorerSearchRef.current) this.explorerSearchRef.current.value = "";
-  }
-  _readerMayFocus() {
-    const at = document.activeElement;
-    return !this.deckShown && !(at && at.closest && at.closest("input,textarea,select,[contenteditable]"));
   }
   // the remembered press, and the pressed look of the control that took it (`aria-busy`) until it is honoured or taken
   // back: a press that seems dead invites the second press that takes it back (the reader of #432, its note)
@@ -15574,7 +15554,7 @@ class Component extends DCLogic {
     this._endArrival();
     this.hideCenter(); this.endZoom = false;
     this._evCountdown = null;
-    if (this.evRef.current) this.evRef.current.style.opacity = "0";
+    this._hideLine();
     for (const n of this.nodes || []) n.lit = -99;   // as ingest leaves a node no light has touched
     this.ripples = []; this.trail = []; this.pulse = null; this.activeMove = null; this._settleT = null;
     this._chain = null;   // already ended by `clearTimers` (`_chainEnd`); only its fade is left, and none is
@@ -16009,8 +15989,18 @@ class Component extends DCLogic {
       // KEPT ON A REPLACE OF THE SAME ADDRESS (BGCLOSE-R1, F2; the reader of PR #446): Practice's way back puts its origin back
       // with a replace (`_exitStudyTo`), and on the closed map that replace stripped the mark, so Back onto that entry later
       // booted the root's own roll and pushed its address over the forward history. Dropped only on a new entry or a new path.
-      const kept = replace && new URL(path, location.href).pathname === location.pathname;
+      const same = new URL(path, location.href).pathname === location.pathname, kept = replace && same;
       if (state) history[replace ? "replaceState" : "pushState"]({ ...history.state, ...(kept ? {} : { ngMap: undefined }), ...state }, "", path);
+      // A PAGE OPENED IN HERE IS A PAGE VIEW (v1.430.16). The statistics library sends one on a full load and does not watch the
+      // history (the site's init leaves `capture_pageview` at its default), so the next article opened in the app was none.
+      // Said here, once the new address and title stand: posthog-js 1.447.12 reads both off the document as it captures, and ends
+      // the page before with it (`$prev_pageview_duration` on this event; its one `$pageleave` stays the visit's last).
+      // WHICH ENTRIES: a new one, at another address, that somebody opened. An article (`ngReading`), a principle or a system
+      // (`ngPage`) and a legal page (`ngLegal`) are pushed by a press alone; a place (`ngNode`) is pushed by a roll that begins
+      // as well, so there the press says it (`_chosen`, set by `_trackExplore` for this one step). The closed map (`ngMap`) is no page.
+      // Back and Forward push nothing and are not counted. A LIBRARY STILL ON ITS WAY (`__loaded`) gets none: its own first
+      // page view, when it lands, is of the page open then, and a queued one of ours would say that page twice.
+      if (state && !replace && !same && !state.ngMap && (this._chosen || !state.ngNode) && window.posthog?.__loaded) this.track("$pageview");
       return true;
     } catch (e) { document.title = before; this._urlFault("push", path, e); }
   }
@@ -17544,7 +17534,7 @@ class Component extends DCLogic {
   _dropCountdownEvent() {
     if (!this._evCountdown) return;
     this._evCountdown = null;
-    if (this.evRef.current) this.evRef.current.style.opacity = "0";
+    this._hideLine();
   }
   tweenScroll(el, delta) {
     this._trayStop();                 // one owner of scrollLeft at a time
@@ -17699,6 +17689,7 @@ class Component extends DCLogic {
     // PANE LAW: a round ending does NOT hide the pane (deckReady stays a data-readiness flag).
     this.applyDeckVisibility();
     this.pulse = null; this.optionIdxs = [];
+    this.focusIdx = this._lastFinish?.idx ?? this.currentPos;   // the lit place is where the roll ended (the last move's landing has no `enterLand`), not the one it left
     const map = {
       // round(hold x 1.5), owner (v1.168.0): "it's too fast in between game end and new roll".
       // The dead time is also LABELLED now — the announcer counts the last three seconds down,
@@ -17710,7 +17701,7 @@ class Component extends DCLogic {
       reset: { k: "No submission", big: "Roll complete", tone: "muted", hold: 4.2 },
     };
     const m = map[kind] || map.reset;
-    if (this.evRef.current) this.evRef.current.style.opacity = "0";
+    this._hideLine();
     this.endZoom = true;   // before the verdict is written: `showCenter` lifts the round's end's notice over everything ambient
     this.showCenter(m.k, m.big, name || "", m.tone);
     this.endCenter = { x: this.nodes[this.currentPos].x, y: this.nodes[this.currentPos].y };
@@ -17816,8 +17807,10 @@ class Component extends DCLogic {
     this.loadSubmissionChoices(sub).then(() => {
       if (!current()) return;
       // choices later than the opening waits (2.4 s) come in above an article that may be read by now, 458 px of them on a phone: the
-      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here to hold it now too (v1.428.0)
-      if (this._reader) this._reader.late = 1;
+      // reader holds the line being read when its width changes (`keep`, reader.src.js), and is told here to hold it now too (v1.428.0).
+      // Only for who has scrolled (v1.430.15): it knows a reader by how high the article stands, and until its first pass every article
+      // stands at the top. Choices that came in that moment opened the page 348 to 545 px down, its hand and question out of sight
+      if (this._reader?.root.scrollTop) this._reader.late = 1;
       this._waitingSubmission = null; ready();
     }).catch(() => { if (current()) message(true); });
     return true;
@@ -18035,7 +18028,8 @@ class Component extends DCLogic {
    * or 1.5 s after the tab shows.
    */
   _waitForOdds(later, go) {
-    const wait = this._choiceHandId ? NG_ODDS_WAIT_MS : NG_ODDS_FIRST_WAIT_MS;   // the page has shown no hand yet
+    // (the page has shown no hand yet; or a move of yours has just landed, whose light no longer comes first: the wait has that time too)
+    const wait = this._choiceHandId ? NG_ODDS_WAIT_MS + (this._evExecution?.ms || 0) : NG_ODDS_FIRST_WAIT_MS;
     // a pumped clock (tests) has no time to wait in: the same sum, in one go
     const ready = () => this._oddsLate || !this._odds && this._oddsMissed || !!this._odds && (this._odds.ready(later) || this.isTest() && this._odds.finish(later));
     if (this._studyRoll || this._oddsGo || !this._oddsLoad || ready()) return false;
@@ -18090,12 +18084,14 @@ class Component extends DCLogic {
    * THE HAND ON THE TABLE TAKES ITS NUMBERS AGAIN: an answer, a deck that came in, the momentum. The numbers change, the cards keep
    * their places; the slot then offers "Sort by win chance" if that is no longer the order they lie in.
    */
-  refreshChoiceValues() {
+  refreshChoiceValues(dealt) {
     if (this.__ngDestroyed || this._execution || !(this._optionCards || []).some(c => !c.opt.threat)) return;
     if (this._handOld()) return;
     // INSIDE A HYDRATION BURST (FGHYD1) the decks that are loaded keep changing: hold this for the burst's trailing restart.
-    // Explicit changes come through `_gameValueChanged` and are never held.
-    if (this._residencyHold && !this._valueRefreshForced) { this._residencyHold.dirty = true; return; }
+    // Explicit changes come through `_gameValueChanged` and are never held, and neither is a hand's own deal (`dealt`): its numbers are read
+    // already and stand on the cards, but "Suggested" is written by the paint alone, and a hand dealt just after a deck had come in went
+    // without it until the burst was over, a quarter of a second or more (winbar-retired.spec.ts, "while a deck comes in").
+    if (this._residencyHold && !this._valueRefreshForced && !dealt) { this._residencyHold.dirty = true; return; }
     // Grade transactions call several odds refreshers. One microtask reads the completed transaction, never a half-updated record.
     if (this._choiceValueQueued) return;
     const queued = this._choiceValueQueued = {};
@@ -18119,6 +18115,7 @@ class Component extends DCLogic {
   paintChoiceValues() {
     this._gameStudyPriorityChanged();
     if (this.__ngDestroyed || this._execution) return;
+    const word = this._startHere ? "Start here" : "Suggested";   // the first hand of somebody who has never played a move: the reader says whose (reader.src.js)
     for (const oc of (this._optionCards || [])) {
       if (oc.opt.threat) { this._paintThreatValue(oc); continue; }
       const view = this.choiceValueView(oc.opt), value = oc.card.querySelector("[data-choice-value]"), text = this.choiceNumber(view.immediate);
@@ -18131,11 +18128,11 @@ class Component extends DCLogic {
       }
       const execute = oc.card.querySelector("[data-choice-execute]");
       if (execute) {
-        execute._ngFull = this.choiceLabel(oc.opt) + ". " + (view.recommended ? "Suggested. " : "") + (this._studyRoll ? "" : "Win chance " + view.value + ", " + view.state + ". ") + view.immediateText + ".";
+        execute._ngFull = this.choiceLabel(oc.opt) + ". " + (view.recommended ? word + ". " : "") + (this._studyRoll ? "" : "Win chance " + view.value + ", " + view.state + ". ") + view.immediateText + ".";
         this._cardAria(oc.card);
       }
       const best = oc.card.querySelector("[data-choice-recommended]");
-      if (best) best.textContent = view.recommended ? "Suggested" : "";
+      if (best) best.textContent = view.recommended ? word : "";
     }
     const title = this.optionsRef.current?.querySelector('[data-choice-group="you"] > div');
     if (title) this._paintValueSlot(title);
@@ -18258,7 +18255,7 @@ class Component extends DCLogic {
     this.fitChoiceTitles();
     this._observeChoiceMedia();
     this._syncEdgeFade(el);
-    this.refreshChoiceValues();
+    this.refreshChoiceValues(1);
     return own;
   }
   /**
@@ -18464,15 +18461,15 @@ class Component extends DCLogic {
         card.dataset.choiceFront = clip ? "approved" : "suppressed";
         if (!clip || !media) return;
         const watch = document.createElement("button");
-        watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = "";
+        watch.type = "button"; watch.className = "ng-choice-watch"; watch.dataset.choiceWatch = watch.dataset.filmPlay = "";   // `data-film-play`: on whatever opens a film, and on nothing else (docs/SEO.md)
         watch.setAttribute("aria-label", "Play video: " + this.choiceLabel(job.card._choiceOpt));
-        watch.innerHTML = '<span aria-hidden="true">▶</span>';
-        media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" referrerpolicy="no-referrer">';
+        watch.innerHTML = '<svg viewBox="0 0 28 23" aria-hidden="true"><rect x="6" y="5.5" width="16" height="12" rx="2.5"/><path d="M12.2 8.8v5.4l4.6-2.7z" fill="currentColor" stroke="none"/></svg>';   // a screen, in the picture's corner (choice-value.css)
+        media.innerHTML = '<img alt="" width="174" height="86" loading="lazy" decoding="async" draggable="false" referrerpolicy="no-referrer">';   // not draggable: a drag of the row begins on a picture too
         media.firstChild.onerror = e => { e.currentTarget.style.visibility = "hidden"; };
         media.firstChild.src = "https://i.ytimg.com/vi/" + clip.id + "/hqdefault.jpg";
         watch.addEventListener("click", e => { e.stopPropagation(); this._openChoiceWatch(clip, target, watch); });
-        // Sibling native buttons: the face executes, only the 44px play circle
-        // opens playback. No nested button, and no video-wide move dead zone.
+        // Sibling native buttons: the face executes, its middle too; only the 44px in the
+        // picture's corner open playback. No nested button, and no video-wide move dead zone.
         card.querySelector("[data-choice-watch]")?.remove();
         card.appendChild(watch);
       }).finally(() => { this._choiceMediaActive--; this._drainChoiceMedia(); });
@@ -18490,9 +18487,9 @@ class Component extends DCLogic {
     }, { root: this.optionsRef.current, threshold: .01 });
     cards.forEach(card => this._choiceMediaObserver.observe(card));
   }
-  // A MOVE'S PLAY CIRCLE OPENS THE CURRENT NODE'S THEATER (VID1, owner 15 Nov: "use the same mechanism the video card
+  // A MOVE'S FILM BUTTON OPENS THE CURRENT NODE'S THEATER (VID1, owner 15 Nov: "use the same mechanism the video card
   // for the current node uses, it's perfect"). The zoom starts from the move's own poster, the one ✕, the dim and Esc
-  // close it, and focus comes back to this circle. What stays here is the move's own work: the hand is touched, its
+  // close it, and focus comes back to this button. What stays here is the move's own work: the hand is touched, its
   // question declined as reading and the game paused (`_choiceLearn`), the evidence beat, and on close the pause it
   // found is given back. WAS, v1.231.0 to v1.280.0: a 620px `<dialog class="ng-choice-viewer">` with a title row and a
   // one-clip strip whose player waited for YouTube's Play (Part A of VID1 in docs/Changelog-Archive.md).
@@ -19184,6 +19181,18 @@ class Component extends DCLogic {
     const done = Math.min((this.prep && this.prep[key]) || 0, total);
     return { total: total, done: done, full: total > 0 && done >= total };
   }
+  /** THE LANDING'S OWN FILE (its article's parts, its film) IS ASKED FOR ON THE WAY THERE. It used to be asked for at the landing, and a
+   *  film whose file comes more than 0.8 s after the card's first layout is left out until the player acts (D-352 S2): on a phone with a
+   *  slow line and a slow processor that was most landings after a move. The journey is 1.5 s or more, and its end is already drawn.
+   *  ONE FILE, OF THE ONE PLACE THAT IS KNOWN, NOTHING GUESSED: each caller stands after the draw that names the place, and a journey
+   *  that ends in no landing (the round's last move) does not call. An escape is drawn on arrival, so it asks at its verdict.
+   *  The side is the node's own: a destination is already the player's orb of its pair (`_seatMember`), so the key is the landing's.
+   *  Pinned by tests/landing_file_ahead.test.mjs, over every dealt move, against the file the landing reads. */
+  _askOnTheWay(idx, caught) {
+    const i = this.canonicalState(idx), n = this.nodes[i], card = this._layerOn("card");
+    if (n && card) caught ? this._prefetchDefendDeck(i) : this._prefetchLandDeck(i);   // its questions, of the half its card will show
+    if (n && (card || this._layerOn("film"))) this.ngContentFor(n);
+  }
   ngContentFor(node) {
     return this._ngc(node.ty === "positions" ? this.deckKeyFor(node).key : node.t);
   }
@@ -19270,21 +19279,6 @@ class Component extends DCLogic {
       card._mediaPaused = true;
       try { card._player?.pauseVideo(); } catch (e) {}
       this._reader?.resumeFilm(card);
-    }
-  }
-  // appendChild reloads an embed. Its old API object is no longer a live player;
-  // callbacks carry a generation, and only an explicit normal play can bind anew.
-  _landFilmMoved() {
-    for (const card of this._landFilmEl?.querySelectorAll(".ng-clip") || []) {
-      if (!card._expanded) continue;
-      card._mediaPaused = true; card._mediaStale = true;
-      card._mediaGeneration = (card._mediaGeneration || 0) + 1;
-      if (card._loop) { clearInterval(card._loop); card._loop = null; }
-      card._player = null;
-      // A reloaded autoplay URL can start without an API callback. Keep the
-      // same iframe stopped; only the normal Play path binds a new player.
-      const frame = card.querySelector("iframe");
-      if (frame) { frame.removeAttribute("srcdoc"); frame.src = "about:blank"; }
     }
   }
   _clearLandFilm() {
@@ -19537,15 +19531,14 @@ class Component extends DCLogic {
     // before the click that takes the question up.
     this._reader?.layoutNow();
     this._dockLandCard(el);
-    // G1 (v1.416.3): ON A SHORT PHONE THE PANE GOES TO THE CARD, IN THIS SAME PRESS. The card opens at y 514 on every phone and its
-    // answers end at 716 to 895 (48 landings), so at 390x631 one answer of three was on the screen, and nothing said there were
-    // more. Where an answer would open off the pane, the pane scrolls until the whole card shows, or until its top is at the pane's
-    // top where the pane is too short for it (6 px, as a new page of the deck, reader.src.js). One write, before the first paint: no
-    // motion, and nothing moves under a finger once the guard on the answers lifts. UNDER 844 px ONLY, by the ruling: a phone of 844
-    // and a computer keep the screen they had, where 2 of those 48 cards (the highest) still end below the fold. The app's own
-    // short-phone line (700, `_fitAskLine`) is too low for this: at 700 to 715 px all 48 ended off the pane, at 740 four.
+    // G1 (v1.416.3; every window since v1.435.0): THE PANE GOES TO THE CARD, IN THIS SAME PRESS. The line stands under the video, wherever the
+    // player has scrolled it, mostly low, and its answers opened under the window's edge with nothing to say so. Where one would open off the
+    // pane, the pane scrolls until the whole card shows, or until its top is at the pane's top where the pane is too short for it (6 px, as a new
+    // page of the deck, reader.src.js). One write, before the first paint: no motion, and nothing moves under a finger once the guard on the
+    // answers lifts. WAS: phones under 844 px only, while the line stood right under the moves, on the first screen; a live catch, whose page is
+    // as it was, keeps that rule.
     const root = this._reader?.root;
-    if (root && this.isMobile() && innerHeight < 844) {
+    if (root && (!this._defensePressure || this.isMobile() && innerHeight < 844)) {
       const v = root.getBoundingClientRect(), c = el.getBoundingClientRect(), end = Math.min(innerHeight, v.bottom);
       if (block.getBoundingClientRect().bottom > end) root.scrollTop += Math.min(c.bottom - end + 8, c.top - v.top - 6);
     }
@@ -19561,7 +19554,7 @@ class Component extends DCLogic {
     if (!tx) return;
     const full = tx.dataset.full || (tx.dataset.full = tx.textContent);
     tx.textContent = full;
-    const max = (this.isMobile() && innerHeight >= 700 ? 2 : 1) * parseFloat(getComputedStyle(qt).lineHeight) + 1;
+    const max = (this.isMobile() && innerHeight >= 700 && !qt.closest("[data-land-ask=row]") ? 2 : 1) * parseFloat(getComputedStyle(qt).lineHeight) + 1;
     if (qt.getBoundingClientRect().height <= max) return;
     let lo = 0, hi = full.length;
     while (lo < hi) {
@@ -19819,6 +19812,7 @@ class Component extends DCLogic {
       if (old) old.replaceWith(qw);
       else el.appendChild(qw);
       this._landPage = next;
+      this._offTick();   // is the new question on the screen? asked now, not a frame later, so its clock begins with the press (`_clockGate`)
       this._armPagedLandClock();
       this._readStop(); this._readS = 0;
       this._landPaged = true; // the anti-reshuffle guard now answers for THIS cursor
@@ -19899,6 +19893,8 @@ class Component extends DCLogic {
     }
     // A late film/question backfill preserves the current landing's reader.
     const sameLanding = this._landIdx === node.idx;
+    // Its row has been seen without words ("row"), so it stays the row it is (below).
+    const old = sameLanding && this._landEl, waited = old && !old.hasAttribute("data-reader-pending") && old.getAttribute("data-land-ask");
     // APTS-R4: keyboard focus on the old card or its arrows is not dropped when the next landing asks (below).
     const kept = this._landSurfaces().some((s) => s.contains(document.activeElement));
     if (sameLanding) this.clearLandCard(true, this._landFilmEl?._ngMediaRole === (this._landPerspSide(node) || this.playerRole));
@@ -20078,11 +20074,21 @@ class Component extends DCLogic {
     }
 
     el.toggleAttribute("data-land-ask", !!this._landAsk && !!this._landQ);
+    // A ROW THAT WAITS FOR ITS QUESTION STANDS IN THE LINE'S OWN SIZE, without words (v1.430.13). It was an ordinary empty card, and the
+    // film under it went 11px down as the words came, 0.3 s after the hand. One row; a question that comes once the row has been seen is
+    // cut to that row (`_fitAskLine`), also on a phone tall enough for two, and one that never comes (a deck all proven) leaves it standing.
+    // ONE MARK, TWO STATES: "row" (it stood without words, and still does or they came into it), "" (any other quiet line). A press takes it off whole
+    // (`_landReveal`), so nothing of the row stays on the opened card: a mark of its own had left the card a bottom edge of 7px.
+    if (this._landAsk && !this._landQ && (waited || wantQ && (!this.flashcards || warmKind === "pool" || /ding$/.test(this.deckStatus(key))))) {
+      el.setAttribute("data-land-ask", "row");
+      el.classList.add("ng-land-deck"); (this.__ngRoot || document.body).classList.add("ng-has-land-deck");   // the step above it is a deck's (reader.src.js), as every line's
+      const w = document.createElement("div"); w.setAttribute("data-land-wait", ""); w.innerHTML = '<div style="cursor:auto"><span data-land-ask-text>&nbsp;</span></div>'; el.appendChild(w);
+    } else if (waited && this._landAsk) el.setAttribute("data-land-ask", "row");
     // Ordinary landings and panic drills share question chrome. The article, film and
     // hand retain their own lifetimes and preferences.
     this._landCardChrome(el, node, key, this._landPerspSide(node));
     this._updateLandDeck();
-    if (kept && el.hasAttribute("data-land-ask")) {
+    if (kept && this._landQ && el.hasAttribute("data-land-ask")) {
       // A held landing (D-351) is hidden until its article publishes it and cannot take focus yet: retry per frame,
       // only while focus is still on the page (never taking it back from anything the player chose), ~2s at most.
       const go = el.querySelector("[data-land-ask-go]");
@@ -20230,8 +20236,14 @@ class Component extends DCLogic {
     // D-351: the request names its landing, and the reader holds that landing's card and hand
     // until this article renders. One request per landing (a rebuilt card, a backfill, keeps it),
     // and every way of opening no article marks it skipped, which releases the hold at once.
-    const p = this._readerInitialPath || path, prev = this._readerQueued;
-    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now() };
+    // A LANDING BEGINS WITHOUT ONE (`enterLand`, `enterDefense` clear it). Until they did, two landings running in the same place shared a
+    // request, so a pin the first had taken (`_readerHold`: `pin.q !== q` lifts it) held the second one's film back, its file long there.
+    // BUT ITS WAIT GOES ON from the last landing's, in the same place (`_readerWas`; `at`, where `_readerHold` starts to count): an article
+    // that is slow or never comes had its 0.8 s there, and the next hand comes at once, with a pin of its own. It was held again each time.
+    // From where the wait BEGAN there (`at`), not from the last request (`t0`): a third landing within 0.8 s of the second waited for the rest (v1.430.15).
+    const p = this._readerInitialPath || path, prev = this._readerQueued, was = this._readerWas;
+    const request = this._readerQueued = prev?.idx === node.idx && prev.path === p ? prev : { path: p, idx: node.idx, t0: performance.now(), at: was?.path === p && (was.at || was.t0) };
+    this._reader?.turn();   // the last place's article never stands under this one's name (reader.src.js)
     requestAnimationFrame(() => setTimeout(() => {
       if (this.__ngDestroyed || this._readerIntent || this._reader?.interacting || request !== this._readerQueued || !request.path ||
         !this.optionsRef.current?.querySelector("[data-tech]") && !this._urlSeeded) { request.skip = true; this._reader?.layout(); return; }
@@ -20317,7 +20329,9 @@ class Component extends DCLogic {
     }
     if (F && hold <= 0) F.done = true;
     const held = !!this.optionsRef.current?.hasAttribute("data-reader-pending");
-    for (const el of [this.optionsRef.current, this._landStackEl, this._landNavEl, this._handCloseEl]) el?.toggleAttribute("data-reader-pending", hold > 0);
+    // The film's place waits with them: on a phone it stands under the hand and the question, and moved with each of their heights while
+    // they were still hidden. What a landing shows stands still from its first frame.
+    for (const el of [this.optionsRef.current, this._landStackEl, this._landNavEl, this._handCloseEl, r.mediaHome]) el?.toggleAttribute("data-reader-pending", hold > 0);
     // D-354: the game-value activation refuses a hidden hand (_gameValuePlayable), and a pending hand is
     // hidden, so an activation that came while the hold kept it pending went idle with nothing to retry it:
     // the Win chance never started. Publication starts it (idempotent once loading, loaded or failed).
@@ -20783,35 +20797,6 @@ class Component extends DCLogic {
     if (perspSide === "defender") return perspBlk && perspBlk.authored && perspBlk.clips && perspBlk.clips.length ? perspBlk.clips : info ? [] : null;
     return (info && info.clips && info.clips.length ? info.clips : null) || (perspBlk && perspBlk.clips && perspBlk.clips.length ? perspBlk.clips : null) || (info ? [] : null);
   }
-  // The media owner supplies width and spacing; Sections measures its natural height.
-  // Below 1152px of free pane, the film fills the 680px reading column (16px phone
-  // gutters). Above it, 400px leaves room for the deck, arrows and Contents lane.
-  filmLayout(width, height, paired, card, row, column, tease = column) {
-    const wide = width >= 1152, ask = row && card?.hasAttribute("data-land-ask");
-    const css = ask && getComputedStyle(card);
-    const gap = ask && parseFloat(css.getPropertyValue("--section-gap"));
-    const hint = ask && width >= 1024 && this._handShown() && !!this._reader;
-    // U104: in columns an asking card is the column's width (v1.253.0: the grid's, `tease`, under an open Moves row), and its height feeds
-    // the Moves band and the article's columns. The line
-    // is fitted to one line by its ResizeObserver, a frame after its width changes, so a pane slide read a wrapped line, 17px taller:
-    // the columns flipped between passes and the reader's line jumped 11.8px on Mount Bottom at 1440. Size and fit it here first.
-    if (ask && column) {
-      if (card.style.width !== tease + "px") card.style.setProperty("width", tease + "px", "important");
-      const qt = card.querySelector("[data-land-ask-text]").parentNode;
-      if (qt.clientWidth !== qt._fitW) this._fitAskLine(qt, qt._fitW = qt.clientWidth);
-    }
-    // VIDEO3: the hint occupies the choices row's bottom band. The existing askStep
-    // then places its text one token below the cards, inside that band, without a
-    // separate stage row. Restore the original inline padding on reveal/hide/resize;
-    // deleting the declaration would lose the template's eight-pixel baseline.
-    if (row) {
-      row._askPadding ??= row.style.paddingBottom;
-      row.style.paddingBottom = hint ? card.getBoundingClientRect().height + gap + "px" : row._askPadding;
-    }
-    return [paired && (column || wide && !hint) && height > 500, column || Math.min(wide ? 400 : 680, width - 32),
-      ask && (!wide || hint) ? gap - parseFloat(getComputedStyle(row).paddingBottom)
-        - (card.querySelector("[data-land-ask-text]").getBoundingClientRect().top - card.getBoundingClientRect().top) : null];
-  }
   currentFilmHeight() { return this._landFilmEl?.getBoundingClientRect().height || 0; }
   _paintCurrentFilmWin() {
     const footer = this._landFilmEl?.querySelector("[data-current-film-win]"); if (!footer) return;
@@ -20847,8 +20832,9 @@ class Component extends DCLogic {
     film._ngVideoNode = shown;
     const seat = referencePath ? null : shown?.ty === "positions" ? this.playedRole(shown) : this._landPerspSide(shown) || "attacker";
     film.innerHTML = (referencePath ? "" : '<header class="ng-current-title">' + this.choiceShape(shown) + '<span>' + this.choiceEscape(shown ? this.graphName(shown) : "Current move") + '</span></header>')
-      // U109 b (owner, 2026-11-09): the full-size card, and "ask the user to add it if he wants, like using the same feedback form".
-      + (this.filmStudyHTML(filmClips, true) || '<div class="ng-choice-media ng-film-none" data-choice-media><b>No video of this move yet</b><span>We only show a video that teaches exactly this move. Know one?</span><button data-film-suggest>Suggest a video</button></div>')
+      // U109 b (owner, 2026-11-09): "ask the user to add it if he wants, like using the same feedback form". A strip since v1.435.0, not a clip's
+      // full size: it stands between the moves and the question now, and was an empty box of 968x585 there.
+      + (this.filmStudyHTML(filmClips, true) || '<div class="ng-choice-media ng-film-none" data-choice-media><b>No video of this move yet</b><button data-film-suggest>Suggest a video</button></div>')
       + (seat ? '<footer><span>' + this.choiceEscape(seat[0].toUpperCase() + seat.slice(1)) + '</span>' + (this._studyRoll ? "" : '<span class="ng-current-stat"><span>Win %</span><strong data-current-film-win>—</strong></span>') + '</footer>' : "");   // OFF1: no Win % in a study
     film.toggleAttribute("data-single-video", filmClips.length === 1);
     film.querySelector("[data-film-suggest]")?.addEventListener("click", (e) => { e.stopPropagation(); this.openFeedback(shown, film._ngMediaRole); });
@@ -22493,8 +22479,7 @@ class Component extends DCLogic {
    * this owns the archived RECORD and nothing else.
    */
   _closeRoll() {
-    const log = this.rollLog || [];
-    const acted = log.length > 1 || !!this._rollActed || !!this._lastOutcome;
+    const log = this.rollLog || [], acted = this._rollMoved();
     // OFF1: a study is not a roll, so it is never filed under Previous rolls nor counted in today's rolls (U218 b, point 4)
     if (log.length && this._played && acted && !this._studyRoll) {
       this._pastRolls = this._pastRolls || [];
@@ -22516,6 +22501,9 @@ class Component extends DCLogic {
     this._rollFocus = null;
     this._refreshHistoryRows();
   }
+  /** Something was played in this roll: a second place, a committed move, or a verdict. Not `_played`, which says only that the clock ran
+   *  over a dealt hand. What files a roll (`_closeRoll`) and what a press on the pair's other side asks (`_otherSide`). */
+  _rollMoved() { return (this.rollLog || []).length > 1 || !!this._rollActed || !!this._lastOutcome; }
 
   _drawMoves() { return 9 + ((this.rng("max-moves") * 4) | 0); }
   _drawSkill() { return 0.06 + this.rng("ai-skill") * 0.14; }
@@ -22654,7 +22642,7 @@ class Component extends DCLogic {
     //   3. the centre hands off to the canvas label as the flight settles.
     // The announcer's countdown ends the moment this begins.
     this._rollsBegun = (this._rollsBegun || 0) + 1;
-    if (this.evRef.current) this.evRef.current.style.opacity = "0";
+    this._hideLine();
     // A weak-spots opening names the CRACK it is about (v1.166.0) — that kicker survives the
     // staged cut and rides beat 1 alone. Otherwise the session's FIRST roll is not a restart —
     // "Restarting" on a first visit was the owner's original complaint, and no earlier roll
@@ -22733,17 +22721,18 @@ class Component extends DCLogic {
   startLandRipple(centerIdx, neighborIdxs) {
     if (!this.nodes[centerIdx]) return;
     const to = neighborIdxs.filter((i) => this.nodes[i]), still = this._reducedMotion();
-    this.ripples = still ? [] : to.map((b, i) => ({ a: centerIdx, b, t0: this.now + i * Math.min(0.04, 0.2 / (to.length - 1)), dur: 0.5, done: false }));
     if (still) for (const i of to) this.flare(i, 0, 1);
-    else this._wayT = this.now + 0.6;
+    else {   // (beside the light that is still on its way here from the move that landed: `_moveLands`)
+      this.ripples = (this.ripples || []).filter((r) => r.k).concat(to.map((b, i) => ({ a: centerIdx, b, t0: this.now + i * Math.min(0.04, 0.2 / (to.length - 1)), dur: 0.5 })));
+      this._wayT = this.now + 0.6;
+    }
   }
   updateRipples() {
-    if (!this.ripples || !this.ripples.length) return;
+    if (!this.ripples?.length) return;
     for (const r of this.ripples) {
-      if (!r.done && this.now >= r.t0 + r.dur) { r.done = true; this.flare(r.b, 0, 1); }
+      if (!r.done && this.now >= r.t0 + r.dur) { r.done = true; this.flare(r.b, r.k, 1); }
     }
-    const last = this.ripples[this.ripples.length - 1];
-    if (this.now - (last.t0 + last.dur) > 1.9) this.ripples = []; else this._live("ripple");
+    if (this.ripples.every((r) => this.now - r.t0 - r.dur > 1.9)) this.ripples = []; else this._live("ripple");
   }
   enterLand(first, arriving = false, catchArrival = null) {
     if (catchArrival && catchArrival.journey !== this._journeyId) return;
@@ -22795,11 +22784,13 @@ class Component extends DCLogic {
     this._flushLandSkipDebt(); // a new arrival settles the previous landing's deferred verdict
     // the hand comes sorted, with its numbers (`_waitForOdds`); a staged defence deals none yet
     if (this._stagedDefense == null && this._waitForOdds(first ? 0 : 1, () => this.enterLand(first, arriving, catchArrival))) return;
+    this._readerWas = this._readerQueued; this._readerQueued = null; // the last landing's article request goes with it, and the pin that hangs on it (`_queueReader`)
     this._prefetchLandDeck(this.currentPos); // idempotent; covers outcome landings' render window
     this._qMod = 0; // a new arrival forgives the last exchange's wrong answer
     this.fx("land", { position: pos ? pos.t : null, first: !!first });
     if (!first) this.decaySharp(); // sharpness fades as the roll moves on
-    if (this._beltTest) this.setEvent("Content capstone", Math.max(0, (this.maxMoves || 0) - (this.moveCount || 0)) + " moves left", "info");
+    // (not over the line of the move that landed, `_moveLands`)
+    if (this._beltTest && !this._evExecution) this.setEvent("Content capstone", Math.max(0, (this.maxMoves || 0) - (this.moveCount || 0)) + " moves left", "info");
     // a staged EXCHANGE keeps the CHOSEN node as the focus: the graph names the technique the
     // card is about, and the camera holds it (v1.132.0) — everything else is the seat's landing
     this._chainEnd();   // OPP1: the landing is a moment he can act
@@ -22823,9 +22814,8 @@ class Component extends DCLogic {
       // press"): "It fails: you stay in Butterfly Guard, bottom" was written just before this landing (`_chainLine`, on his
       // arrival) and stays until the player's own next line replaces it; hidden here, it would only ever have shown for
       // the 0.6 s before the hand.
-      const kept = this._chainSaidAt != null && this.now - this._chainSaidAt <= 1;
-      this._chainSaidAt = null;
-      if (this.evRef.current && !kept) this.evRef.current.style.opacity = "0";
+      // Nor the line of your own move that landed (`_moveLands`), which has its own time.
+      if (!this._evExecution && !(this.now - this._chainSaidAt <= 1)) this._hideLine();
     }
     const hkey = this.deckKeyFor(pos).key;
     (this.exploredSet = this.exploredSet || new Set()).add(this.posFamily(pos.t)); // in-memory, this roll only
@@ -22950,6 +22940,7 @@ class Component extends DCLogic {
     const stTech = this._stagedTech && this.nodes[this._stagedTech.idx];
     if (stTech && first) this.renderLandCard(stTech, "attempt", null);
     else this.renderLandCard(pos, "land", null); // identity → film → ONE question, above the hand
+    if (!first) this._handNew = performance.now() + NG_FRESH_HAND_MS;   // (last, for all this can take long on a slow phone)
     this._sayArrivalIfPending(); // the shared-link sentence, now that there is a screen to read it on
   }
 
@@ -22984,13 +22975,17 @@ class Component extends DCLogic {
   // question card is actually visible (`_landHidden()` asks the holders). An arm requested
   // before that parks in `_cwArm` and fires from `_engage`/`_tickDecision` the moment both
   // are true. The pressure itself is untouched — once engaged, the full window runs.
+  // AND IT BEGINS WHEN THE QUESTION FIRST STANDS ON THE SCREEN (v1.432.0): `q.seen`, which `_offTick` sets in the first frame that finds
+  // 44 px of the card there, its text. Where the question comes after the video (`_fold`) it lies under the window's edge as a place is
+  // reached: its 9 seconds ran out down there, and a card nobody saw was written as missed. Unseen, it has no clock, so no warning and no
+  // miss, and a move played past it is a free skip as ever; scrolled to, its whole time runs from there.
   _engage() {
     if (this._readerIntent) return;
     if (!this._engaged) { this._engaged = true; this.fx("engaged", {}); }
     this._tryArmClock();
   }
   _clockGate() {
-    return !this._landAsk && !this._readerIntent && (this._landMode !== "defense" || this._defensePressure) && !!this._engaged && !this.deckShown && !!this._landEl && !this._landHidden();
+    return !this._landAsk && !this._readerIntent && (this._landMode !== "defense" || this._defensePressure) && !!this._engaged && !this.deckShown && !!this._landEl && !this._landHidden() && (!this._landQ || !!this._landQ.seen);
   }
   _tryArmClock() {
     if (!this._cwArm || !this._clockGate()) return;
@@ -23075,9 +23070,10 @@ class Component extends DCLogic {
   // drill build their answers as the last child of `[data-land-q]`. No height = not laid out: SKIP, never a verdict.
   // SHORT4: `answers` asks for `all` too; the per-frame check (`_offTick`) needs only `on`, two rects. `on` is any overlap
   // beyond half a pixel (a sub-pixel sliver is not something a player can see).
-  _landView(answers) {
+  // `reading`: asked also while the player reads (a letter key, `onKey`).
+  _landView(answers, reading) {
     const q = this._landQ, el = this._landEl;
-    if (!q || q.answered || this._landAsk || this._readerIntent || !el || !el.isConnected || this._landHidden()) return null;
+    if (!q || q.answered || this._landAsk || this._readerIntent && !reading || !el || !el.isConnected || this._landHidden()) return null;
     const r = el.getBoundingClientRect();
     // SHORT5 (review of #389): no height = not laid out, and that frame judges nothing. `skip` lets `_offTick` tell it from a
     // card it saw; `on: true` keeps the reach's old reading (a card it cannot see is not a reason to decline at touch-down).
@@ -23085,7 +23081,7 @@ class Component extends DCLogic {
     const v = this._reader ? this._reader.root.getBoundingClientRect() : null;
     const top = Math.max(0, v ? v.top : 0), bot = Math.min(innerHeight, v ? v.bottom : innerHeight);
     const on = r.bottom > top + 0.5 && r.top < bot - 0.5;
-    if (!answers) return { on, all: false };
+    if (!answers) return { on, all: false, up: r.top < bot - 60 && r.bottom > top + 60 };   // up: its text, not only an edge (`q.seen`; the text ends 48 to 56 px down, and on a page without a video 46 px of the card look out at arrival, v1.435.0)
     const ans = [...(el.querySelector("[data-land-q]")?.lastElementChild?.querySelectorAll("button") || [])].filter((b) => b.getClientRects().length);
     return { on, all: ans.every((b) => { const a = b.getBoundingClientRect(); return a.top >= top - 0.5 && a.bottom <= bot + 0.5; }) };
   }
@@ -23112,7 +23108,7 @@ class Component extends DCLogic {
   _offTick() {
     const q = this._landQ, v = this._landView();
     if (!v || q.gone || v.skip) return; // SHORT5: a frame that cannot see the card never counts it as seen, nor as gone
-    if (v.on) { q.seen = true; return; }
+    if (v.on) { if (v.up) q.seen = true; return; }   // v1.432.0: an edge over the window's bottom is not a question a player has seen
     if (!q.seen) return;
     q.gone = true;
     this._declineLandQ("off_screen");
@@ -23199,7 +23195,7 @@ class Component extends DCLogic {
     // reading gesture declined it as it happened (reader.src.js readingInteraction).
     if (this._reader?.interacting) { this._declineLandQ("reading", true); return; }
     if (this._cwArm) this._tryArmClock(); // the card can become visible after engagement
-    // (SLEEP1) its gate (`_clockGate`) opens only by an engagement, the drawer shut, a card mounted or shown: a waker each, so an
+    // (SLEEP1) its gate (`_clockGate`) opens only by an engagement, the drawer shut, a card mounted, shown or scrolled to: a waker each, so an
     // arm still waiting keeps no frame going (with the drawer open it would keep the map awake as long as the drawer)
     const d = this._decision;
     if (!d || d.remaining == null || this._checkpoint) return; // Q002 lives on: the checkpoint quiz is untimed — and so is every HAND now (v1.133.0); this window times the QUESTION only
@@ -23437,16 +23433,24 @@ class Component extends DCLogic {
     this._sweep = null;
     this._bandBot = null;
     if (ex.card) ex.card.remove();
-    if (this._evExecution === ex) {
-      this._evExecution = null;
-      if (this.evRef.current) this.evRef.current.style.opacity = "0";
-    }
+    if (this._evExecution === ex) this._lineGoes();
+  }
+  /** The line of an exchange goes, if no other line has been written over it (`setEvent`). A MOVE THAT HAS LANDED keeps its own for its
+   *  light's way (`_moveLands`), whatever its landing still waits for: a landing may run twice (`_waitForOdds`, `waitForSubmissionChoices`),
+   *  so none of its steps ends the line. Its lifters: its own timer, and whoever clears that (`clearTimers`: a press, any way elsewhere). */
+  _lineGoes() {
+    if (this._evExecution) this._hideLine();
+  }
+  _hideLine() { this._evExecution = null; const line = this.evRef.current; if (line) line.style.opacity = "0"; }
+  /** THE PLACE AN EXCHANGE IS AT: the move while it is played, then where it leads (after a miss that leaves you where you stood: that place).
+   *  Asked by the camera, which frames it, and by the resting glow, which no other place has meanwhile (`draw`). A light, yours or the
+   *  opponent's, is there a frame before `currentPos` is: until its callback has run, its own way says where. */
+  _exchangeAt() {
+    const ex = this._execution, p = this.pulse;
+    return ex && !ex.result ? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
   }
   executionCameraTarget() {
-    const ex = this._execution;
-    const p = this.pulse;
-    const idx = !ex.result ? ex.idx : p && !p.done ? p.path[p.path.length - 1] : this.currentPos;
-    const n = this.nodes[idx];
+    const idx = this._exchangeAt(), n = this.nodes[idx];
     const target = this.rollCamTarget(this.pairMid(n), false, idx, true);
     return this._reader ? this._reader.frameExecution(target, n) : target;
   }
@@ -23501,7 +23505,7 @@ class Component extends DCLogic {
     if (opt.node.ty === "submissions" && opt.action !== "finish") {
       const sub = this.submissionNode(opt.node);
       this._pendingIntent = { actor: "you", idx: sub.idx, via: sub.idx, kind: "entry" };
-      this._prefetchLandDeck(sub.idx);
+      this._prefetchLandDeck(sub.idx); this._askOnTheWay(sub.idx);
       this.executionEvent("You go for", sub.t, "info", "entering");
       this.activeMove = { idx: sub.idx, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
       this.startTravel([this.currentPos, sub.idx], () => {
@@ -23519,6 +23523,7 @@ class Component extends DCLogic {
     //   you act       -> "You go for Y"         + graph "ATTACKING Y"
     this.executionEvent("You go for", act.t, "info", "executing");
     this.activeMove = { idx: opt.idx, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
+    if (this._studyRoll) this._askLanding(opt);   // it will land (`_studyLand`)
     // v1.134.0 (owner): committing the technique you are already STANDING ON must not rewind the
     // camera to its origin and travel back — the execution happens here, in place.
     this.startTravel(opt.idx === this.focusIdx ? [opt.idx, opt.idx] : [this.currentPos, opt.idx], () => {
@@ -23775,6 +23780,14 @@ class Component extends DCLogic {
   // ── P3 impact contrast: commit → 0.38s hold → 0.7s needle sweep vs a band sized to
   // moveChance → detonation (in band) or 90ms hit-stop + recoil (out). The resolve draw
   // happens at sweep start, so the needle's landing IS the verdict — no second dice roll. ──
+  /** THE PLACE A MOVE LANDS IN IS ASKED FOR AS SOON AS IT IS KNOWN TO LAND (v1.433.0): as the needle sets off, 1.08 s before the verdict its
+   *  cards come with (they used to have the second light's whole way for it, `_moveLands`); for a study, which always lands, at the press.
+   *  WHERE is drawn at the verdict only, so this asks for the first landing of its table: the only one for 961 of the 1,110 moves dealt, and
+   *  96 of 100 landings. Any other is asked for as it lands. A finish, and the round's last move, land nowhere. */
+  _askLanding(opt) {
+    const act = this._actOf(opt);
+    if (act.ty !== "submissions" && (this._studyRoll || this.moveCount + 1 < this.maxMoves)) this._askOnTheWay(this._tableLanding(act, this.playerRole, opt.idx, this.currentPos));
+  }
   tensionSweep(opt) {
     if (this._studyRoll) { this._studyLand(opt); return; }   // OFF1: a study rolls no dice (no needle, no `resolve` draw)
     const act = this._actOf(opt);
@@ -23783,6 +23796,7 @@ class Component extends DCLogic {
     if (odds) { const pct = Math.round(chance * 100); odds.textContent = pct + "%"; odds.style.color = this.choiceOddsColor(pct, false); }
     const roll = this.rng("resolve");
     const success = roll < chance;
+    if (success) this._askLanding(opt);
     this.fx("sweep_start", { technique: act.t, band: Math.round(chance * 100) });
     const sweep = this._sweep = { idx: opt.idx, t0: this.now, hold: 0.38, dur: 0.7, band: chance, roll: roll };
     sweep.timer = this.after(1.08, () => {
@@ -23808,7 +23822,7 @@ class Component extends DCLogic {
     this.flare(opt.idx);
     const rows = ((act.cal && act.cal.outcomes) || []).filter((o) => o.result === "success");
     const out = rows.find((o) => o.to !== "game-over") || rows[0] || null;
-    return out ? this.enterSuccessCal(opt, out) : this.enterSuccess(opt);
+    return this.enterSuccessCal(opt, out);
   }
   // ── A STUDY ENDS QUIETLY ON A FINISH (OFF1; U218 b, point 2: "lands, shows its page and cards, and ends the roll quietly:
   // 'You finish with X'. Not a win"). None of `endRound`: no verdict, no ladder, no victory cascade or slow motion, no
@@ -23870,29 +23884,38 @@ class Component extends DCLogic {
     // has already moved, skips consecutive duplicates, and is not reached at all on a
     // stay-put miss. See _noteFlow.
     this._noteFlow(act, success);
-    if (!out) { return success ? this.enterSuccess(opt) : this.enterFail(opt); }  // no cal -> legacy path
-    return success ? this.enterSuccessCal(opt, out) : this.enterFailCal(opt, out);
+    return success ? this.enterSuccessCal(opt, out) : out ? this.enterFailCal(opt, out) : this.enterFail(opt);   // (no cal -> no outcome)
   }
 
-  enterSuccess(opt) {
+  /** THE VERDICT ENDS THE EXCHANGE (v1.433.0): your move landed, so the place is yours and its hand comes as the needle stops: a key plays
+   *  from it at once, a finger or a mouse 0.4 s later (`_handNew`). Until then a second light travelled on from the move to the place,
+   *  rested, and only then the cards came: 1.5 s after the verdict at least, 2.5 s for the median move and over 5 s for one in ten (the
+   *  light goes 175 of the map's units a second), and longer still where a device draws under 20 pictures a second, for the light then
+   *  crawls. Found by pressing today's app.
+   *  THE LIGHT STILL TRAVELS, over a map that is already the landing's, and nobody waits for it: it is one of the landing's own lights
+   *  (`ripples`), so the map has its names, its mark and its camera from the first frame. The next press brings it home
+   *  (`clearTimers`). Reduced motion: none. The line "Transition lands" stays for as long as it stood before.
+   *  THE ROUND'S LAST MOVE has no hand to bring: its light travels and the round ends, as ever. */
+  _moveLands(opt, dest, role) {
     const act = this.nodes[opt.idx];
-    this.fx("impact_success", { technique: act.t });
-    const dest = opt.res >= 0 ? opt.res : this.currentPos;
-    if (act.ty === "submissions") {
-      this.flare(opt.idx);
-      if (this._studyRoll) { this._studyFinish(act.t, opt.idx); return; }   // OFF1: a study's finish is quiet
-      this.endRound("win", act.t, opt.idx);   // the finishing node, for the film (see endRound)
-      return;
-    }
     this.executionEvent("Transition lands", act.t, "good", "landed");
-    this.startTravel([opt.idx, dest], () => {
+    const there = () => {
       const before = this.myVal(this.nodes[this.currentPos]);
-      this.applyRoleByAction(act.t, act.ty, true);
+      if (role) this.playerRole = role; else this.applyRoleByAction(act.t, act.ty, true);
       this.flashFx(this.myVal(this.nodes[dest]) - before);
       this.currentPos = dest; this.moveCount++; this._lastActor = "you";
-      if (!this._studyRoll && this.moveCount >= this.maxMoves) this.after(0.8, () => this.endRound("reset"));   // OFF1: a study has no budget
-      else this.after(0.5, () => this.enterLand(false));
-    });
+    };
+    if (!this._studyRoll && this.moveCount + 1 >= this.maxMoves) {   // OFF1: a study has no budget
+      this.startTravel([opt.idx, dest], () => { there(); this.after(0.8, () => this.endRound("reset")); });
+      return;
+    }
+    there();
+    const dur = this._legTime(opt.idx, dest), stands = dur + 0.88;
+    if (!this._reducedMotion()) this.ripples = [{ a: opt.idx, b: dest, t0: this.now, dur, k: this.ARRIVE_BLOOM }];
+    this._reader?.say(act.t + " landed");   // the played card said it (role=status); it leaves in this same moment, unheard
+    this._evExecution = { ms: stands * 1e3 };   // the line is the landed move's from here on (`_lineGoes`), and says how long (`_waitForOdds`)
+    this.after(stands, () => this._lineGoes());
+    this.enterLand(false);
   }
 
   enterFail(opt) {
@@ -23901,29 +23924,21 @@ class Component extends DCLogic {
     this.executionEvent("Failed", act.t + " stuffed", "bad", "failed");
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: "failure" }]);   // OPP1: the chain begins at the miss
     this._chainLine("You go for " + act.t, "Your " + act.t + " failed", "bad");
+    this.focusIdx = this.currentPos;   // (a staged move was the lit one: you stand where you stood)
     this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend());
   }
 
-  // calibrated success: travel to the outcome's real target position (fallback to legacy resultPos)
+  // calibrated success: to the outcome's real target position. A move with no table (`out` null; the corpus deals none) does what its name
+  // says: a submission finishes, any other leads where its card says (legacy `resultPos`)
   enterSuccessCal(opt, out) {
     const act = this.nodes[opt.idx];
     this.fx("impact_success", { technique: act.t, to: out && out.to });
-    const r = this.resolveOutcomeTo(out.to);
+    const r = out ? this.resolveOutcomeTo(out.to) : { idx: -1, terminal: act.ty === "submissions" };
     // a finish is the roll's LAST node — the one arrival that never produces a landing, so it
     // takes the arrival bloom here or nowhere (v1.114.0).
     if (r.terminal) { this.flare(opt.idx, this.ARRIVE_BLOOM); if (this._studyRoll) this._studyFinish(act.t, opt.idx); else this.endRound("win", act.t, opt.idx); return; }
     const dest = r.idx >= 0 ? this.canonicalState(r.idx, r.role || this.playerRole) : (opt.res >= 0 ? opt.res : this.currentPos);
-    this.executionEvent("Transition lands", act.t, "good", "landed");
-    this.startTravel([opt.idx, dest], () => {
-      const before = this.myVal(this.nodes[this.currentPos]);
-      if (r.role) this.playerRole = r.role;
-      else if (this.nodes[dest].ty === "submissions") this.playerRole = this.submissionNode(this.nodes[dest]).fromRole;
-      else this.applyRoleByAction(act.t, act.ty, true);
-      this.flashFx(this.myVal(this.nodes[dest]) - before);
-      this.currentPos = dest; this.moveCount++; this._lastActor = "you";
-      if (!this._studyRoll && this.moveCount >= this.maxMoves) this.after(0.8, () => this.endRound("reset"));   // OFF1: a study has no budget
-      else this.after(0.5, () => this.enterLand(false));
-    });
+    this._moveLands(opt, dest, r.role || this.submissionNode(this.nodes[dest])?.fromRole);
   }
   // calibrated failure/counter: travel to the regress target first (so a counter visibly puts you
   // in a worse spot), then hand initiative to the opponent; stay-put failures go straight to defense.
@@ -23938,7 +23953,9 @@ class Component extends DCLogic {
     // OPP1: the chain begins at the miss: where he stood, his move, and where the miss leaves him if it moves him
     this._chainOn([{ a: this.currentPos, b: opt.idx, who: "you", res: out.result }].concat(dest !== this.currentPos ? [{ a: opt.idx, b: dest, who: "you", res: out.result }] : []));
     this._chainLine("You go for " + act.t, "Your " + act.t + (counter ? " was countered" : " failed") + (dest !== this.currentPos && this.nodes[dest] ? ": you go to " + this.graphName(this.nodes[dest]) : ""), "bad");
-    if (dest === this.currentPos) { this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
+    if (dest === this.currentPos) { this.focusIdx = dest; this.after(1.25 / this.cfg().signalSpeed, () => this.opponentDefend()); return; }
+    const held = this.submissionNode(this.nodes[dest]);
+    if (held && r.role !== held.fromRole) this._askOnTheWay(dest, true);   // caught by the miss itself: the defence is the landing
     this.startTravel([opt.idx, dest], () => {
       if (arrival.journey !== this._journeyId) return;
       const before = this.myVal(this.nodes[this.currentPos]);
@@ -24147,6 +24164,7 @@ class Component extends DCLogic {
     const again = () => this.enterDefense(sub.idx, catchArrival);
     if (this.waitForSubmissionChoices(sub, again) || this._waitForOdds(0, again)) return;
     this._chainEnd();   // OPP1: the drill starts here (after any wait for its choices, above): a moment he can act
+    this._readerWas = this._readerQueued; this._readerQueued = null;   // a landing of its own (`_queueReader`)
     this._declineLandQ("defense"); // the rush owns the screen — the landing question stands down, free
     this.clearLandCard();
     const live = this._isLiveCatch(sub, catchArrival);
@@ -24230,6 +24248,7 @@ class Component extends DCLogic {
         if (this._studyRoll || this.rng("escape") < chance) {   // OFF1: a study's escape lands, with no draw and no tap-out
           const landed = this.canonicalState(opt.res, opt.destinationRole);
           const stillCaught = !!this.submissionNode(this.nodes[landed]);
+          this._askOnTheWay(landed);
           this.fx(stillCaught ? "defense_survived" : "escape", { via: this.choiceLabel(opt) });
           const before = this.myVal(this.nodes[this.currentPos]);
           this.playerRole = opt.destinationRole; // authored destination is already defender-relative
@@ -24345,6 +24364,7 @@ class Component extends DCLogic {
       this._chainOn([{ a: state.idx, b: idx, who: "opp" }]);   // OPP1
       if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + this.choiceLabel(response), "bad");
       this._chainFrame();   // after the sentence: its height is the visible map's top (`_viewRect`)
+      this._askOnTheWay(idx);
       this.startTravel([state.idx, idx], () => {
         if (arrival.journey !== this._journeyId) return;
         this.playerRole = role; this.currentPos = idx; this.moveCount++; this._lastActor = "opp";
@@ -24364,7 +24384,7 @@ class Component extends DCLogic {
       // "Defending", not "Attacking": the verb is YOURS, and the opponent is the one attacking.
       // This branch and the positional one below disagreed with each other.
       this.activeMove = { idx: def, verb: "Defending", col: { r: 255, g: 110, b: 110 } };
-      this._prefetchDefendDeck(def);   // travel + 0.3s is the window; the drill must not wait on it
+      this._prefetchDefendDeck(def); this._askOnTheWay(def, true);   // travel + 0.3s is the window; the drill must not wait on it
       const arrival = this._catchProvenance();
       this._chainOn([{ a: this.currentPos, b: def, who: "opp" }]);   // OPP1
       if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + this.nodes[def].t, "bad");
@@ -24414,6 +24434,7 @@ class Component extends DCLogic {
     if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + defNode.t, "bad");
     this._chainFrame();   // after the sentence: its height is the visible map's top (`_viewRect`)
     const arrival = this._catchProvenance();
+    if (this.moveCount + 1 < this.maxMoves) this._askOnTheWay(actualDest);
     this.startTravel(path, () => {
       if (arrival.journey !== this._journeyId) return;
       const nd = actualDest;
@@ -24532,6 +24553,14 @@ class Component extends DCLogic {
   }
   // Reading reserves its node before the deferred reader or a deck has arrived.
   // Layout and the camera share this datum; article scroll never changes it.
+  /** The map has all the room the moves leave (`NG_SPACE`), the video looks out under them, and the question follows it: every page but these. A low
+   *  window has no room for it; a live catch's question has a clock and is answered on the first screen; a story covers it (intro.src.js). There the
+   *  question stands right under the moves, beside the video where the article has two columns. */
+  _fold() { return this.H > 500 && !this._caught(); }
+  /** A live catch with a question keeps the page it began on until it is over, whatever is put away in it: the question's own ✕ once ended the
+   *  exception, and the escapes went down 135 to 273 px under the pointer while the clock ran, the Undo below the window. (A player whose
+   *  questions were put away before the catch has none to answer, so the page stays as it was; one brought back in it begins the exception.) */
+  _caught() { return this._caughtQ = !!this._defensePressure && (this._caughtQ || this._layerOn("card")); }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;
@@ -24547,15 +24576,22 @@ class Component extends DCLogic {
     // the window's bottom if that is higher, and never below the old 144. It reads the window alone, never a card, so nothing moves
     // when a question opens. D-433 stands on a phone; on a desktop a long card's last answer is a scroll away, by his ruling.
     // From the app's own top, not a chrome frame's: D-318 keeps the reservation's height when chrome moves the head.
-    const height = this.H > 500 ? this.W <= 640 ? this._phoneCatch() ? this.H < 700 ? 80 : 144 : 186
-      : Math.max(144, Math.min(Math.round(this.H / 2), this.H - NG_LIVE_ANSWER_ROOM) - own) : 64;
+    // It keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
+    // line being read moved with them, 60 px): a new width composes it anew, and so does a height changed by more than any bar. A wider window
+    // has no such bars, so every height does: kept, a window made 110 px lower cut 40 px off the cards.
+    const f = this._fold(); if (f && (this.W > 640 || this._foldW !== this.W || Math.abs(this.H - this._foldH) > NG_SPACE.bars)) { this._foldW = this.W; this._foldH = this.H; }
+    const H = f ? this._foldH : this.H;
+    let height = H > 500 ? this.W <= 640 ? this._phoneCatch() ? H < 700 ? 80 : 144 : 186
+      : Math.max(144, Math.min(Math.round(H / 2), H - NG_LIVE_ANSWER_ROOM) - own) : 64;
+    // ...and takes all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
+    if (f) height = Math.max(height, H - NG_SPACE.film - NG_SPACE.moves - own);
     return { top, bottom: top + height, height };
   }
   // U16 b, extended by D-433: only a LIVE phone catch uses the smaller band. A calm defender
   // landing keeps 186. The predicate holds through the pick, whose clearLandCard also clears
   // _landMode, and ends in the escape's travel/result; navigation and restaging clear it too.
   _phoneCatch() {
-    return this.isMobile() && !!this._defensePressure && this._layerOn("card");
+    return this.isMobile() && this._caught();
   }
   // ══ THE VISIBLE GRAPH RECT — THE ONE SEAM EVERY COMPOSITION ASKS (v1.219.0) ═══════════════════
   // Owner (2026-10-05): "it should center the Mount node not to the center of the screen but to the
@@ -25971,10 +26007,17 @@ class Component extends DCLogic {
   }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
   // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
-  // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused). Anywhere else a press
+  // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused); in a roll nothing was
+  // played in yet, the pair's other side (`_otherSide`). Anywhere else a press
   // leaves the roll, or, the drawer open, only closes the drawer. The tap router and the hover's light both ask it (HOVER2):
   // so the drawer open over a live roll, or a drawer that keeps, lights nothing, as a press there selects nothing.
-  _pressSelects(i) { const sh = this._shownNode(); return !(this.deckShown && this._keepDrawer()) && (this._roam || !!sh && this._shown.by !== 2 && (i === sh.idx || i === sh.pi) || this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played); }
+  _pressSelects(i) { const sh = this._shownNode(); return !(this.deckShown && this._keepDrawer()) && (this._roam || !!sh && this._shown.by !== 2 && (i === sh.idx || i === sh.pi) || this.paused && !(this._paneAutoPaused && this.currentPos != null) && !this._played || this._otherSide(i)); }
+  // THE OTHER SIDE OF THE PLACE A ROLL BEGINS AT (v1.430.2). The front page deals a first place, and a press on the pair's other orb left
+  // the roll for the bare map, where on a page opened by its address the same press reads the other side. A dealt hand counts as `_played` as
+  // soon as the clock runs, and nobody had played anything. So until something is played (`_rollMoved`) that one orb is pressed as on such a
+  // page; the orb you stand on, any other place and the bare map leave as ever, and with the drawer open the press only closes it.
+  // Where the map draws the pair as ONE orb (`pairGroup`'s threshold) there is no other side to press.
+  _otherSide(i) { return !this.deckShown && !(this._lodK < 0.5) && !this._rollMoved() && i === this.nodes[this.currentPos]?.pi; }
   // THE HOVER'S LIGHT (HOVER2; the owner, 5 Dec 2026: "i was referring to the highlight of the current node, like the bloom
   // around it and edges that light up"). A MOUSE resting on a node lights it as the selected node is lit: its edges (the same
   // pass, the same weights) and its bloom (the same resting glow), and nothing else. NOT the selected node's mark and rim:
@@ -25982,7 +26025,8 @@ class Component extends DCLogic {
   // It is drawn, never stored: read each frame from `_hover`, and only while the orb is still under the pointer where it
   // rested (the pick's 28 px, against the frame's own camera and lift), so it goes when the pointer leaves the orb, the map
   // (`_updateHover`, `pointerleave`) or the camera carries the orb away; no lifter to forget (§6.5). Only where a press on it
-  // selects it (`_pressSelects`): never over a roll (ESC2: a press there leaves it, and the roll's own lights stay readable);
+  // selects it (`_pressSelects`): never over a roll (ESC2: a press there leaves it, and the roll's own lights stay readable), but
+  // for the pair's other side before anything is played (`_otherSide`);
   // never by touch (a tap's pointerup writes `_hover` too); never the node in focus, already lit; and only a rest that came
   // where a press selects (`s`): a press or an Esc that leaves a roll shows the bare map unlit (ESC2), and the mouse's next
   // move lights it. It never selects, stages, opens the article, moves the camera or the address, and sends nothing.
@@ -26064,13 +26108,18 @@ class Component extends DCLogic {
       // goes to what is under it at the LIFT, so a hand that came under a resting finger was played by a press on a card nobody
       // could see (measured at 390x631: one move committed). `detail` is 0 for a key's click, which has no press.
       // A button of theirs that was on the screen when the press began is pressed as ever (Retry, beside choices that could not load).
-      let waited = false;
+      // ...and THE CLICK OF A PRESS THAT BEGAN BEFORE A LANDING'S HAND HAD LAIN FOR NG_FRESH_HAND_MS (`_handNew`, `enterLand`): the hand
+      // comes as the needle stops, so a second tap on the played card, or a finger still down on it, played a card nobody had seen: finger
+      // down 105 ms before the verdict, up 387 ms after it, "Americana from Mount" (v1.433.0). The press's own time counts, not the lift's.
+      // `began`: the time of the press under way, or -1, before everything, for one on a held hand. ITS CLICK ENDS IT: assistive software presses
+      // with a `mousedown` and a `click` and no `pointerdown` (Firefox), and a time left from an earlier press refused every card and question
+      // for the rest of the hand.
+      let began;
       const ours = (t) => [this._landEl, this.optionsRef.current].some((x) => x?.contains(t)), late = (e) => {
-        if (e.type === "pointerdown") waited = (this._handHeld() || this._cardsComing()) && !(ours(e.target) && e.target.closest("button,a"));
-        if (waited && e.detail && ours(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); return; }
-        if (!this._rowsLate) return;
-        if (this._rowsPlaced() || !this._rowsComing()) { this._rowsLate = false; return; }
-        if (this._landTarget(e.target) || this.optionsRef.current?.contains(e.target)) { e.preventDefault(); e.stopImmediatePropagation(); }
+        const early = began < (this._handNew || 0) && e.detail && ours(e.target);
+        began = e.type === "pointerdown" ? (this._handHeld() || this._cardsComing()) && !(ours(e.target) && e.target.closest("button,a")) ? -1 : e.timeStamp : undefined;
+        if (this._rowsLate && (this._rowsPlaced() || !this._rowsComing())) this._rowsLate = false;
+        if (early || this._rowsLate && (this._landTarget(e.target) || ours(e.target))) { e.preventDefault(); e.stopImmediatePropagation(); }
       };
       for (const ev of ["pointerdown", "click"]) this._on(document, ev, late, { capture: true });
     }
@@ -26300,6 +26349,7 @@ class Component extends DCLogic {
             //    search or a list row): that is reading a place, and a press there is how the map is browsed (another place,
             //    one press) and the ONLY way to read the other seat of the place you read (D-318 U6a: the pair's other half,
             //    `readingOtherHalf` in e2e/dsl.ts). Neither was among the paths the ruling took; Esc and the bare map close it;
+            //  · the pair's other half in a roll nothing was played in yet (`_otherSide`, v1.430.2): that place is only read too;
             //  · the place the drawer showed (`_shownNode`, pressed as named, L3: that place, either half, and no other: during its
             //    camera lease a press on ANOTHER place leaves as anywhere in a roll, ESC2-R2, the reader's F3); a press that has
             //    already closed something of its own (`spent`: a film ended, a menu shut), as on the bare map.
@@ -26805,7 +26855,7 @@ class Component extends DCLogic {
     ctx.beginPath();
     for (const [a, b] of this._edge?.(LY, scale, drawFocus) || this.links) { if (!rsOk[a] || !rsOk[b]) continue; const na = this.nodes[a], nb = this.nodes[b]; ctx.moveTo(na.x, LY(na)); ctx.lineTo(nb.x, LY(nb)); }
     ctx.stroke();
-    // (EDGE1: from here to the frame's end a linked dot out of sight stands on the edge of the map, `n.pin`; edge-line.src.js, `_marks` its boxes)
+    // (EDGE1: from here to the frame's end a move whose dot is out of sight stands on the edge of the map, `n.pin`; edge-line.src.js, `_marks` its boxes)
     const marks = this._marks || [];
     const hv = this._lastHoverLit = this._hoverLit(drawFocus, LY, scale);   // the node a resting mouse lights (HOVER2), published
 
@@ -26839,7 +26889,7 @@ class Component extends DCLogic {
     // success% for a position's moves; outcome% for a technique's landings) relative to the
     // node's strongest edge — the probable paths read instantly, the unlikely ones stay whisper-faint.
     // A place lights the moves its hand deals (`_plays`, v1.427.1); its other lines are drawn at the faintest.
-    const ways = this._ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
+    let ways = [];   // the ways out of the place you stand on and into it, for the lights (the end of this pass)
     if (this.adj && this.alpha > 0.05) {
       const lit = [];
       for (const fi of [drawFocus, hv]) if (fi >= 0) lit.push(fi);   // ...and a resting mouse's node, the same pass (HOVER2)
@@ -26848,7 +26898,7 @@ class Component extends DCLogic {
         const mw = (cn.ty === "positions" ? this._plays(li).top : this._maxW && this._maxW[li]) || 0, cy = LY(cn);   // both ends at the frame's lift, as the orbs are (§6.2, its sixth instance)
         for (const k2 of this.adj[li]) {
           const p = this.nodes[k2], o = li !== drawFocus && p?.was || p; if (!o || !rsOk[k2] || o.pin > 2) continue;   // (a number has one line, to its strongest dot; `was`: where a held dot truly is, for the hovered place's own lines)
-          const w = this._way(li, k2), m = o.pin > 1 && this._pins.get(k2);   // (`m`: a number, whose line stands for all its ways: how strong, which way and how busy is its own word, edge-line.src.js)
+          const w = this._way(li, k2), m = o.pin > 1 && this._pins.get(k2);   // (`m`: a number, whose line is as strong as all its moves together: `ink`, edge-line.src.js)
           const rel = m ? m.ink : mw > 0 ? w / mw : 0, oy = LY(o);
           // THE WAYS OUT AND THE WAYS IN (MAPL1, v1.417.0): read off the edges' own direction in the graph's data for the member
           // stood on, never off the drawing, among the lines drawn this frame (so what the ruleset hides has none). A line that is
@@ -26859,7 +26909,7 @@ class Component extends DCLogic {
           // strength); a way in by how often the move that leads here does lead here, a ninth of it, because a place can have over
           // two hundred of them (Side Control Top: 24 out, 211 in)
           const q = this._way(k2, li), out = w > 0 && (cn.ty === "positions" || !q);
-          if (li === this.focusIdx && !this.activeMove && (m ? m.way : w + q > 0)) ways.push({ n: o, x: o.x, y: oy, k: m ? m.way : out ? 1 : -1, r: m ? m.busy : out ? Math.sqrt(rel) : q / 9 });
+          if (li === this.focusIdx && !this.activeMove && w + q > 0) ways.push({ n: o, x: o.x, y: oy, k: out ? 1 : -1, r: out ? Math.sqrt(rel) : q / 9 });
           ctx.lineWidth = (0.8 + 1.4 * rel) / scale;
           const g2 = ctx.createLinearGradient(cn.x, cy, o.x, oy);
           g2.addColorStop(0, this.rgba(this._mapColor(p), (0.04 + 0.06 * rel) * A * dim));
@@ -26867,8 +26917,18 @@ class Component extends DCLogic {
           ctx.strokeStyle = g2;
           ctx.beginPath(); ctx.moveTo(cn.x, cy); ctx.lineTo(o.x, oy); ctx.stroke();
         }
+        // ONE LIGHT IN FROM EACH DIRECTION (v1.434.1): of more than twelve ways in, only the busiest from each 15 degrees carries lights (`got`: that
+        // direction has its own), and the one under a resting mouse; every line stays. Side Control Top has 211 of them: a light on each was a
+        // storm in which your own ways out were lost. (At about 20 of 242 places; in none of their 344 directions does the busiest show under 40 px
+        // where another shows more.) By the graph's own places and shares, never the camera's nor the lift's: no drag, no zoom and no frame can
+        // pass a light from a line to its neighbour
+        if (li === this.focusIdx && ways.filter((w) => w.k < 0)[12]) {
+          const got = {};
+          ways = ways.sort((p, q) => q.r - p.r).filter(({ n, k }) => k > 0 || !got[k = Math.floor(Math.atan2(n.y - cn.y, n.x - cn.x) * 12 / Math.PI)] && (got[k] = 1) || n.idx === hv);
+        }
       }
     }
+    this._ways = ways;
     // THE HOVER'S PULSE (HOVER3; the owner, 7 Dec 2026: "a pulse of signals from the main position to this position ... every
     // few seconds ... like this dashed line that moves from the inbound to the outbound node"). While a resting mouse lights a
     // node (`hv`) and the main node is lit (`drawFocus`: the selected node, or where you stand), a dashed stretch travels the
@@ -26939,7 +26999,7 @@ class Component extends DCLogic {
     ctx.globalCompositeOperation = "source-over";
 
     // landing ripple: a slow pulse travels each connecting edge to the option nodes
-    if (this.ripples && this.ripples.length) {
+    if (this.ripples?.length) {
       ctx.globalCompositeOperation = "lighter";
       for (const r of this.ripples) {
         const a = this.nodes[r.a], b = this.nodes[r.b];
@@ -27235,7 +27295,11 @@ class Component extends DCLogic {
         dep = pu.path && pu.path[0] === fi
           ? Math.max(0, 1 - (pu.seg + (pu.t || 0)) * 1.4)   // leg 1: stream it into the light
           : 0;                                              // later legs: the light has left
-      }
+      // ...AND IT DOES NOT COME BACK WITH THE LIGHT'S ARRIVAL: the place you left shone again for as long as the move was decided, and
+      // until the landing, though the light and the camera were elsewhere (under the cards, for a move that lies above it on the map).
+      // Asked while a light that has arrived stands in `pulse`, which the landing clears: the exchange is over before it, for as long as
+      // the landing's own choices take to load
+      } else if (fi === drawFocus && pu && !this._replay && this._exchangeAt() !== fi) dep = 0;
       if (dep > 0.01) {
         const kR = this.REST_GLOW * (0.86 + 0.14 * Math.sin(this._amb() * 1.6)) * dep * dim;
         const col2 = this._mapFocusColor(cur);
@@ -27925,7 +27989,9 @@ class Component extends DCLogic {
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
                 return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
-            const up = still ? 1 : wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
+            // (never `still ? 1`: a move's card may lie over the place in the frame it lands, and every arrowhead came at once, for one to
+            // three frames, under lights that had just left. At rest, and under reduced motion, the clock is long past and gives 1 by itself)
+            const up = wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
             g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up);   // (a lit page fades them with the rest of the map)
             g.beginPath();

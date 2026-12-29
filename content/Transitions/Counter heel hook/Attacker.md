@@ -21,7 +21,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
     {
       "@type": "HowToStep",
       "name": "Defend your heel",
-      "text": "Immediately rotate your knee inward toward your opposite hip to remove tension from any heel hook grip opponent has established. This creates the time window needed to mount your counter-attack.",
+      "text": "Immediately rotate your knee inward toward your opposite hip, so that they cannot close a heel hook grip on you. The hidden heel creates the time window needed for your counter-attack. If their grip is closed already and your heel begins to turn, tap.",
       "position": 1
     },
     {
@@ -45,7 +45,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
     {
       "@type": "HowToStep",
       "name": "Create breaking angle",
-      "text": "Rotate your hips and torso to angle opponent's toes toward the ceiling while their heel points toward your opposite hip. This creates the rotational force necessary for the heel hook finish.",
+      "text": "Rotate your hips and torso slowly to angle opponent's toes toward the ceiling while their heel points toward your opposite hip. This takes the slack out and no more: the finish is the next step.",
       "position": 5
     },
     {
@@ -57,7 +57,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
     {
       "@type": "HowToStep",
       "name": "Monitor and adjust",
-      "text": "If opponent defends by extracting their heel or rotating their knee, immediately assess whether to pursue the finish, transition to alternative attack, or disengage to safer position.",
+      "text": "If opponent defends by extracting their heel or rotating their knee, immediately assess whether to pursue the finish, transition to alternative attack, or disengage to safer position. Never turn the heel while they move: hold it loosely or let it go until they lie still. If they take hold of your heel, let theirs go and free your own first.",
       "position": 7
     }
   ],
@@ -77,7 +77,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
       "name": "What is the primary goal of Counter heel hook?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The primary goal is to transform a defensive situation into an offensive submission opportunity by attacking opponent's exposed heel while they commit to their own heel hook attack. Rather than simply escaping, you race the opponent to a submission finish, targeting Inside Ashi-Garami or Honey Hole as your control position."
+        "text": "The primary goal is to transform a defensive situation into an offensive submission opportunity by attacking opponent's exposed heel while they commit to their own heel hook attack. You hide your own heel first and then take theirs, with Inside Ashi-Garami or Honey Hole as your control position. It is not a race: if they hold your heel, free it before anything else."
       }
     },
     {
@@ -85,7 +85,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
       "name": "What must you do before attempting to attack opponent's heel?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You must first establish defensive knee rotation to protect your own heel from opponent's attack. This defensive position must be maintained throughout your counter-attack. Attacking without first defending leads to getting submitted before your counter can take effect. The knee rotation removes tension from their heel hook grip and buys the time window you need."
+        "text": "You must first establish defensive knee rotation to protect your own heel from opponent's attack. This defensive position must be maintained throughout your counter-attack. Attacking without first defending leads to getting submitted before your counter can take effect. The turned knee hides your heel before their grip closes. If it is closed already and your heel begins to turn, tap."
       }
     },
     {
@@ -109,7 +109,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
       "name": "Your opponent posts their hand and begins extracting their heel - how do you adjust?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Immediately transition to kneebar attack on their now-straightened leg, targeting the knee joint as they extend to escape. Their leg straightening to extract the heel is precisely the mechanical requirement for a kneebar. Alternatively, use the space they create to disengage and escape to standing position. Do not stubbornly chase an inaccessible heel."
+        "text": "Immediately transition to kneebar attack on their now-straightened leg, targeting the knee joint as they extend to escape. Their leg straightening to extract the heel is precisely the mechanical requirement for a kneebar. Go slowly: a straight leg has hardly any way left. Alternatively, use the space they create to disengage and escape to standing position. Do not stubbornly chase an inaccessible heel."
       }
     },
     {
@@ -117,7 +117,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
       "name": "How do you create the proper breaking angle for the heel hook finish?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rotate your hips and torso to angle opponent's toes toward the ceiling while their heel points toward your opposite hip. Drive your wrist blade into the Achilles while pulling the heel toward your hip. The rotation should come from your entire body turning as a unit, not just arm strength. Hip involvement generates the mechanical advantage needed against a resisting opponent."
+        "text": "Rotate your hips and torso to angle opponent's toes toward the ceiling while their heel points toward your opposite hip. Drive your wrist blade into the Achilles while pulling the heel toward your hip. The rotation should come from your entire body turning as a unit, not just arm strength. Turn very slowly and stop when the slack is gone: hold, and wait for the tap."
       }
     }
   ]
@@ -184,7 +184,7 @@ description: "Counter heel hook is used from the bottom of 50-50 Guard: turn you
 
 The Counter Heel Hook is a defensive leg attack executed from 50-50 Guard Bottom that capitalizes on an opponent's overcommitment to their own heel hook attempt. Rather than simply defending the incoming attack, this technique transforms a defensive situation into an offensive opportunity by attacking the opponent's exposed heel while they focus on finishing their submission.
 
-This counter relies on the fundamental principle that when an attacker commits fully to a heel hook, they often sacrifice their own heel defense to maximize breaking pressure. The bottom player exploits this momentary vulnerability by simultaneously defending their own heel through knee rotation while securing offensive grips on the opponent's heel. The technique requires precise timing, excellent grip fighting, and the ability to race the opponent to a finish.
+This counter relies on the fundamental principle that when an attacker commits fully to a heel hook, they often sacrifice their own heel defense to maximize breaking pressure. The bottom player exploits this momentary vulnerability by first hiding their own heel through knee rotation and then securing offensive grips on the opponent's heel. The technique requires precise timing, excellent grip fighting, and the discipline to stop: it works only while your own heel is hidden. Once they hold your heel, do not race them: free it first, and tap if it turns.
 
 Strategically, the Counter Heel Hook represents the highest-level defensive option from 50-50 Bottom because it maintains engagement in the leg lock exchange rather than conceding position through escape. This approach is favored by elite leg lock specialists who have confidence in their submission finishing ability. However, it carries significant risk since both practitioners are simultaneously attacking and defending, making tap recognition and injury prevention critical considerations.
 
@@ -202,10 +202,10 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 
 <p class="section-subtitle">What are the key principles for executing Counter heel hook?</p>
 
-- Defend while attacking: Simultaneously hide your heel through knee rotation while securing offensive grips on opponent's heel - never focus solely on defense
+- Defend first, then attack: hide your heel through knee rotation, keep it hidden, and only then secure the grip on the opponent's heel
 - Exploit overcommitment: Attack specifically when opponent leans forward or rotates to maximize their heel hook pressure, exposing their own heel
-- Race mentality with control: Recognize you are racing to the finish but maintain controlled breaking mechanics rather than panicking into sloppy technique
-- Grip hierarchy awareness: Secure the controlling grip on opponent's heel before attempting to strip their grip on yours - grip parity enables the counter
+- No race: never turn their heel faster to finish first. If they hold yours, free it before you go on, and tap if it turns
+- Grip order: free your own heel first, then take theirs. A grip on their heel does not protect yours
 - Hip positioning for defense: Keep your hips mobile and angled to prevent opponent from fully exposing your heel while creating angles for your attack
 - Immediate transition readiness: If counter attempt fails, be prepared to immediately shift to escape or alternative defensive options
 
@@ -234,13 +234,13 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 
 <p class="section-subtitle">How do you execute Counter heel hook step by step?</p>
 
-1. **Defend your heel**: Immediately rotate your knee inward toward your opposite hip to remove tension from any heel hook grip opponent has established. This creates the time window needed to mount your counter-attack.
+1. **Defend your heel**: Immediately rotate your knee inward toward your opposite hip, so that they cannot close a heel hook grip on you. The hidden heel creates the time window needed for your counter-attack. If their grip is closed already and your heel begins to turn, tap.
 2. **Identify opponent's heel**: While maintaining your defensive knee position, visually locate opponent's heel position. Their aggressive attacking posture often exposes their heel as they focus on finishing their attack.
 3. **Secure heel grip**: Reach with your outside hand to cup opponent's heel, placing your palm on the back of their heel with fingers wrapping around the Achilles tendon area. This is your primary controlling grip.
 4. **Establish second grip**: Bring your inside arm under opponent's leg to create a figure-four or gable grip configuration, clasping your hands together with opponent's heel trapped between your wrist and forearm.
-5. **Create breaking angle**: Rotate your hips and torso to angle opponent's toes toward the ceiling while their heel points toward your opposite hip. This creates the rotational force necessary for the heel hook finish.
+5. **Create breaking angle**: Rotate your hips and torso slowly to angle opponent's toes toward the ceiling while their heel points toward your opposite hip. This takes the slack out and no more: the finish is the next step.
 6. **Apply slow finishing pressure**: Drive your wrist blade into the Achilles while pulling the heel toward your hip and rotating opponent's toes outward. Turn very slowly and stop when the slack is gone: hold, wait for the tap, and let go at once.
-7. **Monitor and adjust**: If opponent defends by extracting their heel or rotating their knee, immediately assess whether to pursue the finish, transition to alternative attack, or disengage to safer position.
+7. **Monitor and adjust**: If opponent defends by extracting their heel or rotating their knee, immediately assess whether to pursue the finish, transition to alternative attack, or disengage to safer position. Never turn the heel while they move: hold it loosely or let it go until they lie still. If they take hold of your heel, let theirs go and free your own first.
 
 
 </section>
@@ -265,7 +265,7 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 
 <p class="section-subtitle">How might your opponent counter Counter heel hook?</p>
 
-- **Opponent extracts their heel before you secure controlling grips by straightening their leg and pulling back** (Effectiveness: High) - Your Response: Immediately transition to kneebar attack on their straightened leg, or disengage to recover guard position → Leads to [[Positions/Ashi Garami/50-50 Guard]]
+- **Opponent extracts their heel before you secure controlling grips by straightening their leg and pulling back** (Effectiveness: High) - Your Response: Let the heel go and change to the kneebar, slowly, because a straight leg has hardly any way left, or disengage to recover guard position → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Opponent abandons their attack to focus on defending their own heel through knee rotation** (Effectiveness: Medium) - Your Response: Use the defensive window they've created to either escape to standing or continue pursuing their heel with adjusted grips → Leads to [[Positions/Ashi Garami/50-50 Guard]]
 - **Opponent releases your heel to strip your grips on their heel using two-on-one grip fighting** (Effectiveness: Medium) - Your Response: If they release your heel, immediately re-establish your attack while your heel remains protected through continued knee rotation → Leads to [[Positions/Ashi Garami/Inside Ashi-Garami]]
 - **Opponent transitions to outside ashi or saddle position to change the angle of engagement** (Effectiveness: High) - Your Response: Follow their transition with your own position adjustment, looking to re-establish 50-50 parity or escape to standing → Leads to [[Positions/Ashi Garami]]
@@ -297,7 +297,7 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 ### 4. Panicking and rushing the counter without controlled technique
 
 - **Consequence**: Sloppy execution fails to finish submission and may result in losing position entirely or injuring training partner
-- **Correction**: Despite the race dynamic, maintain technical precision in grip placement and breaking mechanics. Controlled aggression beats panicked speed
+- **Correction**: Take the grips in order and turn the heel slowly. If you feel that you have to hurry, your own heel is in danger: let theirs go and free yours first
 
 ### 5. Failing to recognize when counter is not available and continuing to chase it
 
@@ -318,13 +318,13 @@ Strategically, the Counter Heel Hook represents the highest-level defensive opti
 Practice the heel cupping grip and figure-four configuration in isolation. Drill defensive knee rotation repeatedly. Partner holds static position while you establish grips without resistance.
 
 **Week 3-4** - Timing recognition
-Partner slowly attacks your heel hook while you practice recognizing the window for counter-attack. Focus on the moment opponent commits forward that exposes their heel. Execute counter at 50% speed.
+Partner slowly attacks your heel hook while you practice recognizing the window for counter-attack. Focus on the moment opponent commits forward that exposes their heel. Take the grips at 50% speed and stop there, without turning the heel.
 
 **Week 5-6** - Grip fighting integration
-Partner actively defends their heel while attacking yours. Practice maintaining your heel defense while fighting for offensive grips. Introduce the race dynamic at controlled pace.
+Partner actively defends their heel while attacking yours. Practice maintaining your heel defense while fighting for offensive grips. Whoever closes a grip on a heel stops there: nobody turns it.
 
 **Week 7+** - Live application and decision making
-Full speed 50-50 exchanges where you must decide whether to pursue counter, escape, or alternative defense based on real-time positioning. Include tap recognition and partner safety protocols.
+Live 50-50 exchanges where you must decide whether to pursue counter, escape, or alternative defense based on real-time positioning. The grips may be fast, the turn of a heel never is: a closed grip on a heel ends the exchange. Include tap recognition and partner safety protocols.
 
 
 
@@ -338,7 +338,7 @@ Full speed 50-50 exchanges where you must decide whether to pursue counter, esca
 
 <p class="section-subtitle">What are the safety concerns for Counter heel hook?</p>
 
-Counter heel hook exchanges carry significant knee ligament injury risk for both practitioners. The racing dynamic between two simultaneous heel hooks can lead to delayed tap recognition as both people focus on finishing rather than defending. Always practice with controlled pressure and immediate release upon tap. Beginners should drill grip mechanics without applying breaking pressure. Never apply rotational force to your own knee while attempting the counter. If opponent has dominant grips on your heel, tap early rather than risking ACL or MCL damage. Training partners should establish clear tap protocols before drilling. This technique should only be practiced by intermediate or advanced practitioners with established leg lock defense fundamentals.
+Counter heel hook exchanges carry significant knee ligament injury risk for both practitioners. The racing dynamic between two simultaneous heel hooks can lead to delayed tap recognition as both people focus on finishing rather than defending. Never race: turn the heel slowly, in competition too, and release immediately upon tap. Beginners should drill grip mechanics without applying breaking pressure. Never apply rotational force to your own knee while attempting the counter. If opponent has dominant grips on your heel, tap early rather than risking ACL or MCL damage. Training partners should establish clear tap protocols before drilling. This technique should only be practiced by intermediate or advanced practitioners with established leg lock defense fundamentals.
 
 </section>
 

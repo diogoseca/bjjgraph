@@ -272,6 +272,8 @@ export const heldReward = (page: Page) => page.evaluate((): [number, number] | n
 });
 
 export class Journey {
+  /** the press whose next hand `nextHand` has given out, by its time on the app's clock */
+  private handOf: number | null = null;
   /** `opts.answerMode`: the answer mode a FILE of journeys was written under (v1.282.0, see `answerMode` below), written
    *  after every boot that reaches a ready app, the way the Settings row writes it. */
   constructor(private page: Page, private opts: { answerMode?: "auto" | "classic" | "mc" } = {}) {}
@@ -866,6 +868,14 @@ export class Journey {
     });
   }
 
+  /** A LANDING'S HAND, and the question that comes with it, take no click whose press began in their first 0.4 s (`_handNew`, v1.433.0).
+   * That is the page's real clock, which a pumped journey outruns: whoever presses by mouse waits here (`clickByMouse`, `nextHand`). A
+   * spec that presses by itself calls it first. Keys never wait. */
+  async handTakesPress() {
+    const ms = await this.page.evaluate(() => (window as W).__neural?._handNew - performance.now());
+    if (ms > 0) await this.page.waitForTimeout(Math.min(ms, 400) + 5);
+  }
+
   /** Observe native reader layout and finite entry/resize animations settling.
    * No elapsed-time readiness guess, camera pumping, or geometry assertion here, with one exception: a first opening's board is
    * waited for (`openingBoardIn`), so a spec that looks at the opening itself must not call this in the middle of it.
@@ -1436,10 +1446,60 @@ export class Journey {
     return this.clickByMouse(selector, what)
   }
 
+  /** BRING ONE THING OF THE PAGE ONTO THE SCREEN THE WAY A PLAYER DOES (v1.435.0: the film and the question lie under the moves, so on most
+   *  windows both start below the first screen). By mouse the wheel, by touch a finger that drags the page up, both from a point of the reading
+   *  column that is on the screen (its cards, its question, its text; over the bare map a wheel zooms). Never `scrollIntoView`, which moves the page
+   *  without the page hearing of it. It stops as soon as the target stands whole on the screen, or its head does where it is taller, and does not wait
+   *  for anything to slide back: a press after it lands on what a player would press. Fails when the page cannot be scrolled that far. */
+  async scrollTo(selector: string, { touch = false, what = selector, air = 12 } = {}) {
+    const where = () => this.page.evaluate(([sel, air]) => {
+      const a = (window as W).__neural, el = document.querySelector(sel as string) as HTMLElement | null, r = el?.getBoundingClientRect()
+      if (!r || r.width < 1 || r.height < 1) return null
+      const low = innerHeight - (air as number), room = innerHeight * .6, down = Math.ceil(Math.min(r.bottom, r.top + room) - low)
+      // below the screen, or over it (scrolled past): then it stands clear of the search button at the map's top left, where the page can go back so far
+      const by = down > 0 ? down : Math.max(-(a._reader?.root?.scrollTop ?? 0), Math.min(0, Math.floor(r.top - 124)))
+      // from where: the lowest point of the column that the reader owns, so the finger has the way up before it
+      const hosts = [a.optionsRef?.current, a._landEl, a._landFilmEl, a._reader?.articleEl].filter((e: Element | null) => e?.isConnected)
+      let from: { x: number; y: number } | null = null
+      for (let i = 0, y = 0; (y = by < 0 ? 60 + 14 * i : innerHeight - 24 - 14 * i) > 50 && y < innerHeight - 20 && !from; i++) for (const fx of [.5, .4, .6, .25, .75]) {
+        const e = document.elementFromPoint(innerWidth * fx, y)
+        if (e && hosts.some((h: Element) => h.contains(e)) && !e.closest("iframe")) { from = { x: innerWidth * fx, y }; break }
+      }
+      return { by, from, high: innerHeight, top: a._reader?.root?.scrollTop ?? 0 }
+    }, [selector, air] as const)
+    for (let i = 0, last = -1; ; i++) {
+      const at = await where()
+      expect(at, `${what}: on the page`).not.toBeNull()
+      if (!at!.by) return this
+      expect(at!.from, `${what}: a point of the reading column to scroll from`).not.toBeNull()
+      expect(i < 14 && at!.top !== last, `${what}: the page scrolls until it stands on the screen (${at!.by} px to go)`).toBe(true); last = at!.top
+      const { x, y } = at!.from!
+      if (touch) {
+        const c = await this.page.context().newCDPSession(this.page), up = at!.by > 0 ? Math.min(at!.by + 16, y - 60) : Math.max(at!.by - 16, y - at!.high + 30), n = 8   // the first px are the browser's to tell a drag from a press
+        await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }] })
+        for (let k = 1; k <= n; k++) await c.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x, y: y - up * k / n }] })
+        await this.page.waitForTimeout(120)   // held still: no throw
+        await c.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ x, y: y - up }] })
+        await c.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] }); await c.detach()
+      } else { await this.page.mouse.move(x, y); await this.page.mouse.wheel(0, Math.max(-480, Math.min(at!.by, 480))) }
+      // the browser scrolls a frame or more after the event: the page is read again once it has moved (or half a second on: then it cannot)
+      await this.page.waitForFunction((top) => (window as W).__neural._reader.root.scrollTop !== top, at!.top, { timeout: 500 }).catch(() => {})
+      await this.readerLayoutSettled()
+    }
+  }
+
+  /** Down to the article's first open tile, by the wheel or a finger (v1.435.0: the article begins under the first screen). */
+  async toArticle({ touch = false } = {}) {
+    await expect(this.page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+    const type = await this.page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] > .ng-section-card")].find((e) => e.getBoundingClientRect().height > 48)?.dataset.sectionType)
+    return this.scrollTo(`[data-reader-body] > [data-section-type="${type}"]`, { touch, air: 90, what: "the article" })
+  }
+
   async clickByMouse(selector: string, what?: string) {
     const label = what || selector;
     if (/data-master-bar|data-mini-|data-cz-/.test(selector)) await barTakes(this.page);
     await this.openingBoardIn();
+    await this.handTakesPress();
     const hit = await this.page.evaluate((sel) => {
       const out = { ok: false, x: 0, y: 0, why: "" };
       const el = document.querySelector(sel) as HTMLElement | null;
@@ -1601,9 +1661,15 @@ export class Journey {
   }
 
   /** After a resolve, pump until the NEXT hand of options is dealt (a fresh options_dealt
-   *  beat + a live tray) — travel legs and opponent turns make fixed advances flaky. */
+   *  beat + a live tray) — travel legs and opponent turns make fixed advances flaky.
+   *  THE NEXT HAND IS THE ONE AFTER THE LAST PRESS (v1.433.0): a move that lands deals it with its verdict, so a journey that waited for
+   *  the verdict first finds it there already. Each press's hand is given out once; without a new press this waits for a new deal, as ever. */
   async nextHand(capMs = 20000) {
-    const dealt0 = (await this.beats()).filter(
+    const beats = (await this.beats()) as Array<{ beat: string; t: number }>;
+    const press = beats.map((b) => b.beat).lastIndexOf("commit");
+    const fresh = press >= 0 && beats[press].t !== this.handOf;
+    if (fresh) this.handOf = beats[press].t;
+    const dealt0 = (fresh ? beats.slice(0, press) : beats).filter(
       (b) => b.beat === "options_dealt",
     ).length;
     let spent = 0;
@@ -1616,7 +1682,11 @@ export class Journey {
       const n = await this.page.evaluate(
         () => (((window as W).__neural || {}).optionIdxs || []).length,
       );
-      if (dealt > dealt0 && n > 0) return this.landQuestion();
+      if (dealt > dealt0 && n > 0) {
+        const q = await this.landQuestion();
+        await this.handTakesPress();
+        return q;
+      }
     }
     throw new Error(`next hand not dealt within ${capMs}ms of sim time`);
   }

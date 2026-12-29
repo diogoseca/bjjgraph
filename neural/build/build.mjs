@@ -378,7 +378,8 @@ function mountNeural(boot) {
     }
     ;(window).__neural = inst
     const mounting = inst.componentDidMount ? inst.componentDidMount() : null
-    if (mounting && typeof mounting.catch === "function") mounting.catch(() => boot.host.mountFailed(inst))
+    // a start that breaks is caught here, so no listener hears it: it is handed on (v1.431.0)
+    if (mounting && typeof mounting.catch === "function") mounting.catch((error) => { __ngFailed({ error }); boot.host.mountFailed(inst) })
     return inst
   } catch (e) {
     console.error("[neural] mount failed:", e)
@@ -433,6 +434,15 @@ const __progressHost = ngProgressCreateHost({
     }
   }
 })
+// A FAILURE ON A VISITOR'S DEVICE IS TOLD (v1.431.0): from here on, before the app is mounted. What is told of it, and what never, is
+// errors.src.js, which nobody downloads until something has failed. It is asked for ONCE: what fails before it is here waits on the
+// same promise and is told then, and when it cannot be fetched (offline) nothing happens and nothing is asked again.
+let __ngErrors
+function __ngFailed(what) {
+  (__ngErrors ||= import(Component.prototype._appAsset("errors.js"))).then((m) => m.ngTellError(what, Component.prototype.track), () => {})
+}
+window.addEventListener("error", __ngFailed)
+window.addEventListener("unhandledrejection", __ngFailed)
 ;(window).__mountNeural = __mountNeuralOnce
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", __mountNeuralOnce, { once: true })
 else __mountNeuralOnce()
@@ -480,6 +490,12 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/edge-line.js"), logLevel: "info",
 });
 
+// A failure on a visitor's device (v1.431.0): asked for by the entry's two listeners once something has failed, by nobody else.
+await build({
+  entryPoints: [R("src/errors.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
+  minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/errors.js"), logLevel: "info",
+});
+
 // THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a
 // newcomer's device (intro-ask.src.js), and one file per telling, of which a device fetches its own group's. No static import between them: the story's
 // file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
@@ -509,7 +525,9 @@ await build({
 // a method by that name was overwritten by it (measured: a message never left, "this.a is not a function").
 // MORE2 (v1.393.0): moveIds, relatedPrinciples and principleWhy, the related principles' three methods, pay part of their own cost.
 // Its review's fixes add principleLinks, lateLinks, linkSource and tocRow (the late section's); never `linksOwed`, which e2e/dsl.ts reads.
-const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|extract|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow)$/;
+// v1.434.0: filmLayout to _readerMayFocus came from app.src.jsx, where only the reader called them; the last three are the line above the cards.
+// v1.430.13: the names from wallAt on pay for `turn` (an article stands under its own place's name).
+const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|extract|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|filmed|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow|wallAt|unwalling|paintPart|partClosed|openedFor|metered|meterAct|filmLayout|_landFilmMoved|_referenceLanded|_referenceArrives|_readerMayFocus|startHere|startLine|accountHere)$/;
 await build({
   entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", charset: "utf8", outfile: R("dist/reader.js"), logLevel: "info",

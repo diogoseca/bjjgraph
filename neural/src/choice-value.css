@@ -26,8 +26,12 @@
    the choice poster beyond its frame. Keep the source crop centered. */
 .ng-clip img, .ng-choice-media img { margin:0; border-radius:0; object-position:center; }
 .ngPlayerHost iframe { display:block; width:100%; height:100%; border:0; margin:0; }
-.ng-choice-card .ng-choice-watch { position:absolute; left:calc(50% - 22px); top:65px; width:44px; height:44px; padding:0; border:1px solid #b3c6ea; border-radius:50%; background:rgba(8,10,16,.85); }
-.ng-choice-watch > span { display:block; padding-left:2px; font-size:17px; }
+/* THE FILM'S BUTTON STANDS IN THE PICTURE'S LOWER CORNER (v1.432.0): the middle of a card plays the move. It is pressed on 44 by 44px, the
+   corner itself (the picture ends at 130), and drawn smaller inside them, as a screen: a bare triangle on a move's card reads as "play this
+   move". WAS a 44px circle with a triangle in the middle of the picture. While a card asks "Did you get it?" the answer needs the
+   corner, and the button stands in the middle as before (`data-asking`, below). */
+.ng-choice-card .ng-choice-watch { position:absolute; right:0; top:86px; width:44px; height:44px; padding:0; border:0; background:none; }
+.ng-choice-watch > svg { display:block; width:30px; height:25px; margin:auto; box-sizing:border-box; border:1px solid rgba(179,198,234,.4); border-radius:6px; background:rgba(8,10,16,.85); fill:none; stroke:currentColor; stroke-width:1.5; }
 .ng-choice-card .ngcv-card { display:flex; flex:none; width:100%; height:44px; margin:0; padding:4px 9px; box-sizing:border-box; text-align:left; border-bottom:1px solid rgba(150,170,210,.12); }
 .ng-choice-stat { display:flex; flex:1; flex-direction:column; gap:2px; line-height:1.1; }
 .ng-choice-stat + .ng-choice-stat { border-left:1px solid rgba(150,170,210,.16); padding-left:12px; text-align:right; }
@@ -37,7 +41,8 @@
 .ng-choice-badge:empty { display:none; }
 .ng-choice-card .ngbar { position:absolute; left:0; bottom:0; height:3px; width:100%; background:#b3c6ea; transform-origin:left; transform:scaleX(1); pointer-events:none; }
 .ng-choice-card button:hover { background-color:rgba(150,180,255,.08); }
-.ng-choice-card .ng-choice-watch:hover { background:#293b5a; }
+.ng-choice-card .ng-choice-watch:hover { background:none; }
+.ng-choice-watch:hover > svg { background:#293b5a; }
 .ng-choice-card button:focus-visible { outline:2px solid #c5d6ff; outline-offset:-3px; }
 /* The top-layer player keeps the card's header, footer and layout at home. Every video a press opens plays here
    (VID1, owner 15 Nov): the move's 620px modal and its rules (.ng-choice-viewer) are retired. */
@@ -56,11 +61,11 @@
 .ng-landfilm.ng-current-card .ng-cliprow .ng-clip { flex:0 0 calc(90.9090909% - 7.272727px); width:calc(90.9090909% - 7.272727px)!important; height:auto!important; aspect-ratio:16/9; border:0!important; border-radius:0; transition:none; }
 .ng-landfilm.ng-current-card[data-single-video] .ng-clip { flex-basis:100%; width:100%!important; }
 .ng-current-card .ng-choice-media { height:auto; aspect-ratio:16/9; }
-/* U109 b (owner, 2026-11-09): the no-video card says so and asks for one, in a clip's 16:9, below the card's title. Colours and radius
-   are the card's own. */
-.ng-film-none { grid-template:none; align-content:center; gap:8px; padding:48px 24px 16px; text-align:center; font-size:13px; }
+/* U109 b (owner, 2026-11-09): the no-video card says so and asks for one, below the card's title. Colours and radius are the card's own. Since
+   v1.435.0 it is a strip, not a clip's 16:9: it stands over the question. 48px: neither shows in the 46px that look out on the first screen. */
+.ng-current-card .ng-film-none { aspect-ratio:auto; display:flex; gap:16px; padding:48px 12px 12px; font-size:13px; }
 .ng-film-none b { color:#eef1f6; font-size:14px; }
-.ng-film-none button { justify-self:center; padding:8px 16px; border:1px solid #4a6cff; border-radius:11px; background:none; color:#eef1f6; font:inherit; font-weight:600; cursor:pointer; }
+.ng-film-none button { flex:none; padding:8px 16px; border:1px solid #4a6cff; border-radius:11px; background:none; color:#eef1f6; font:inherit; font-weight:600; cursor:pointer; }
 .ng-current-card footer { margin:0; opacity:1; display:flex; align-items:center; justify-content:space-between; height:40px; padding:0 12px; box-sizing:border-box; font-size:11px; color:#aab9d3; }
 .ng-current-stat { display:flex; flex-direction:column; min-width:64px; gap:1px; font-size:10px; text-align:right; }
 .ng-current-stat strong { font-size:18px; line-height:1.1; color:#edf3ff; font-variant-numeric:tabular-nums; }
@@ -92,14 +97,15 @@
    with a strong outline". No scale (a tapped card does not stand out from under a finger). */
 .ng-choice-card[data-asking] { border-color:rgba(197,214,255,.55); box-shadow:0 0 7px rgba(150,185,255,.3); }
 /* the film button's OWN animation: it lifts and rings, the card does not; hovering the card leaves it still */
-.ng-choice-card[data-hide] .ng-choice-watch { transition:transform .14s ease-out, box-shadow .14s ease-out; }
-.ng-choice-card[data-hide] .ng-choice-watch:hover { transform:scale(1.14); box-shadow:0 0 0 4px rgba(179,198,234,.22); }
+.ng-choice-card[data-hide] .ng-choice-watch { transition:transform .14s ease-out; }
+.ng-choice-card[data-hide] .ng-choice-watch:hover { transform:scale(1.14); }
+.ng-choice-card[data-hide] .ng-choice-watch:hover > svg { box-shadow:0 0 0 4px rgba(179,198,234,.22); }
 .ng-choice-card[data-hide] .ng-choice-watch:active { transform:scale(.94); }
 /* THE SEAL (v1.272.0, the owner's pick a: "A small filled seal: you answered Yes here. A hollow one: its flashcards are
    learned"; `_sealCard`; its kinds since v1.280.0 below). It replaces the thin/thick gold outline (U116, U122 a), which read as the selected card: the
    card keeps its ordinary border. Sized and placed in the card's own unit, its 9px side padding (the title's and the
    numbers'): 2 units across, 1 unit in from the right edge, 1 unit below the 44px title band, so it sits in the film's
-   top corner, clear of the title (0-44), the play circle (65-109 across), the grade strip (86/96 down) and the numbers
+   top corner, clear of the title (0-44), the film's button (86-130 down), the grade strip (86/96 down) and the numbers
    (130 down) at every width (the card is 174 x 176 everywhere). A dark rim keeps it legible on a light poster frame.
    Filled = a gold disc (a struck coin: a lit face, a fine engraved grain) with a dark tick; hollow = a gold ring and
    tick on dark. The shape differs, not only the colour. pointer-events: its words show on hover (`title`). */
@@ -122,7 +128,7 @@
 .ng-choice-card .ng-choice-grade button { pointer-events:auto; flex:none; height:26px; padding:0 11px; border-radius:6px; font-size:11px; font-weight:700; }
 .ng-choice-grade [data-grade=yes] { background:rgba(126,224,168,.16); color:#a6efc4; }
 .ng-choice-grade [data-grade=no] { background:rgba(239,133,133,.16); color:#f4b0b0; }
-.ng-choice-card[data-asking] .ng-choice-watch { top:46px; }
+.ng-choice-card[data-asking] .ng-choice-watch { top:46px; right:calc(50% - 22px); }
 /* touch: the strip grows to a 44px target and the film button steps up out of its way */
 @media (pointer:coarse) { .ng-choice-grade { top:86px; height:44px; gap:4px; padding:0 4px 0 7px; font-size:10px; } .ng-choice-grade > span { min-width:0; overflow:hidden; text-overflow:ellipsis; } .ng-choice-card .ng-choice-grade button { height:44px; min-width:44px; padding:7px 4px; background-clip:content-box; } .ng-choice-card[data-asking] .ng-choice-watch { top:40px; } }
 /* THE SWITCH beside "Your moves" (v1.258.0, the owner's pick d; U121's eye before it): one word, "· Hidden" / "· Shown",

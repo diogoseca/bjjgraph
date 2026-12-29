@@ -6,13 +6,20 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  * a still arrowhead stands on each of the same lines at once. They have a canvas of their own over the map, so the map keeps
  * sleeping (SLEEP1). IN PRODUCTION MODE, as map-sleeps.spec.ts: no DSL boot, a real loop, the network hermetic.
  *
- * THE CLAIM ON EVERY LINE: within any one second a light is seen to run the right way for 6 px or more, on every way out and in
- * that shows 14 px of its line, at Rubber Guard Bottom (9 ways) and Side Control Top (235), at 390x691 and 1280x800. Read twice
+ * ONE LIGHT IN FROM EACH DIRECTION (v1.434.1): from every direction that has a way in, one light runs in, and no light ever runs the wrong way.
+ * Of more than twelve ways in only the busiest from each 15 degrees carries lights (Side Control Top: 19 of 211); every line stays.
+ *
+ * THE CLAIM ON EVERY LINE THAT CARRIES LIGHTS: within any one second one is seen to run the right way for 6 px or more, on each
+ * that shows 14 px of its line, at Rubber Guard Bottom (12 ways) and Open Guard Bottom (39), at 390x691 and 1280x800. Read twice
  * from each picture: `u`, where the app sets a light down, counted only if the layer is painted there and nothing of the page or
- * no name lies over it; `own`, from the pixels alone. So that a pixel says which line its light is on (235 lines leave one point),
+ * no name lies over it; `own`, from the pixels alone. So that a pixel says which line its light is on (all lines leave one point),
  * `paintByWay` gives every way a colour of its own through the map's one colour seam (`_mapColor`); the painter, its places, sizes
  * and strengths are the app's. WHICH lines are ways out and in is judged against the wire in tests/map_lights.test.mjs, with the
  * rest of what needs no browser (25 mutants of it, listed there).
+ * OPEN GUARD BOTTOM, NOT SIDE CONTROL TOP (28 Dec 2026): since the ways to dots out of sight share the screen's edge (v1.426.0) the map draws
+ * 19 to 31 ways at Side Control, not 235, and neither fault of a missing light showed there any more: `lights-whole-line` and
+ * `lights-too-few` were both green. Looked for at 14 places and both sizes, on two maps: only Open Guard Bottom shows both, the whole
+ * line on the computer (4 ways without a light for a second), too few on the phone (1 to 3). The app as it is keeps 9 px or more there.
  * Eight seconds are read here; a scan of 120 s at the four screens (22 Dec 2026, 236,600 seconds of a way) found none under 11 px.
  *
  * MUTANTS (tests/artifacts/neural_app_mutants.mjs, `lights-*`), each RED at the claim named:
@@ -20,15 +27,17 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  *   lights-layer-takes-press the layer without pointer-events none   → "what a press at the place meets"
  *   lights-wake-the-map      the lights' loop asks the map to draw   → "the map falls asleep, lights or not"
  *   lights-no-loop           painted with the map's frames only      → "pictures in 2 s"
- *   lights-whole-line        spread over the whole line              → "ways on which no light was seen to run"
- *   lights-too-few           one light or none on a rare way         → the same
+ *   lights-whole-line        spread over the whole line              → "ways on which no light was seen to run" (1280x800)
+ *   lights-too-few           one light or none on a rare way         → the same (390x691)
  *   lights-touch-unheard     a touch does not count                  → "a key: they run again"
  *   lights-focus-unheard     the window in front again, nothing runs → "the window in front again: they run"
+ *   lights-on-every-way-in   a light on each of 211 ways in           → "lights in at once"
+ *   lights-in-nowhere        none on any way in                      → "directions with a way in and no light from there"
  *   lights-over-names        a name's box is no hindrance            → "pixels of a light on a name"
  *   lights-while-travelling  lit while a move travels                → "a light or an arrowhead while the move travels"
  */
 type W = Window & { __neural: any; [k: string]: any }
-const RUBBER = "/Positions/Rubber-Guard/Bottom", SIDE = "/Positions/Side-Control/Top"
+const RUBBER = "/Positions/Rubber-Guard/Bottom", SIDE = "/Positions/Side-Control/Top", OPEN = "/Positions/Open-Guard/Bottom"
 const PHONE = { width: 390, height: 691 }, DESK = { width: 1280, height: 800 }
 
 async function open(browser: Browser, viewport: { width: number; height: number }, path: string, reducedMotion: "reduce" | "no-preference" = "no-preference") {
@@ -82,7 +91,7 @@ async function read(page: Page, at: number[], still = false) {
     a._zz = null; const raf = window.requestAnimationFrame; let loop: any = null, tick = performance.now()
     window.requestAnimationFrame = (fn: any) => { loop = fn; return 0 }
     // where the app sets each shape down, one path a way in the order of `_ways`: on the bare map, and painted (it may lie under
-    // another way's: 235 lines leave Side Control within a phone's width)
+    // another way's: all lines leave one point)
     const g = a._wayG, begin = g.beginPath, move = g.moveTo, to = g.lineTo; let line = -1, set: { l: number; u: number; v: number }[] = []   // (`u`, `v`: the middle of its three corners)
     g.beginPath = function () { line++; return begin.call(this) }
     const corner = (c: any, u: number, v: number) => { const q = c.getTransform().transformPoint({ x: u, y: v }), e = set[set.length - 1]; e.u += q.x / 3; e.v += q.y / 3 }
@@ -107,7 +116,7 @@ async function read(page: Page, at: number[], still = false) {
       own.forEach((us, i) => { us.sort((p, q) => p - q); const runs: number[][] = []; for (const u of us) { const r = runs[runs.length - 1]; if (r && u - r[r.length - 1] < 1.6) r.push(u); else runs.push([u]) } ways[i].seq.push({ t, u: put[i], own: runs.filter((r) => r.length > 1).map((r) => (r[0] + r[r.length - 1]) / 2) }) })
     }
     delete g.beginPath; delete g.moveTo; delete g.lineTo; window.requestAnimationFrame = raf; a._zz = zz; a._touchT = still ? touch : a.now; a.requestFrame("probe")
-    return ways as { id: string; out: boolean; r: number; L: number; seen: number; lift: number; seq: { t: number; u: number[]; own: number[] }[] }[]
+    return ways as { id: string; out: boolean; r: number; L: number; ux: number; uy: number; seen: number; lift: number; seq: { t: number; u: number[]; own: number[] }[] }[]
   }, { at, still })
 }
 type Way = Awaited<ReturnType<typeof read>>[number]
@@ -131,7 +140,7 @@ function followed(w: Way, by: "u" | "own") {
 }
 
 const SEES = 14   // px of its line a player can see: under it (a stub behind a name or a control) there is no room for a light
-for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const) for (const path of [RUBBER, SIDE])
+for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const) for (const path of [RUBBER, OPEN])
   test(`${name} ${path}: within any one second, on every way drawn, a light is seen to run the right way`, async ({ browser }) => {
     const page = await open(browser, viewport, path), ways = await read(page, Array.from({ length: 161 }, (_, i) => i / 20)), judged = ways.filter((w) => w.seen >= SEES), all: number[] = [], own: number[] = [], bad: string[] = []
     for (const w of judged) {
@@ -145,6 +154,24 @@ for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const
     expect(bad, "ways on which no light was seen to run the right way for 6 px within some second").toEqual([])
     expect(own.filter((m) => m >= 6).length / own.length, "the same by the colour of its pixels alone (a light under another's is lost there)").toBeGreaterThan(0.98)
     expect(lift[0], "the faintest way's light stands out from the map under it").toBeGreaterThan(30)
+  })
+
+for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const)
+  test(`${name} ${SIDE}: from every direction that has a way in one light runs in, and none runs the wrong way`, async ({ browser }) => {
+    const page = await open(browser, viewport, SIDE), lit = await read(page, Array.from({ length: 41 }, (_, i) => i / 20)), ins = lit.filter((w) => !w.out)
+    // every way in there is, lit or not: read off the graph, where its line runs on the page
+    const all = await page.evaluate(() => {
+      const a = (window as unknown as W).__neural, f = a.focusIdx, c = a.nodes[f], k = a.W / a.cam.vw, on = a._rulesetMask()
+      return a.adj[f].filter((i: number) => on[i] && a._way(i, f) > 0 && !(a._way(f, i) > 0)).map((i: number) => { const n = a.nodes[i]; return { id: n.id as string, x: (n.x - c.x) * k, y: (a._LY(n) - a._LY(c)) * k } }) as { id: string; x: number; y: number }[]
+    })
+    expect(all.length, "premise: far more ways in than directions").toBeGreaterThan(100); expect(all.map((w) => w.id)).toEqual(expect.arrayContaining(ins.map((w) => w.id)))
+    expect(ins.length, "lights in at once: lines that carry them").toBeLessThanOrEqual(24)
+    const turn = (x: number, y: number) => (Math.atan2(y, x) * 180) / Math.PI, near = (p: number, q: number) => Math.abs(((p - q + 540) % 360) - 180)
+    const dark = all.filter((w) => !ins.some((q) => near(turn(q.ux, q.uy), turn(w.x, w.y)) < 16))   // (15, and what the lift moves a dot on the page)
+    expect(dark.map((w) => w.id), "directions with a way in and no light from there").toEqual([])
+    const judged = lit.filter((w) => w.seen >= SEES), wrong = judged.filter((w) => Math.min(...followed(w, "u")) < 6); expect(judged.filter((w) => !w.out).length, "premise: ways in to judge").toBeGreaterThan(5)
+    console.log(`[map-lights] ${name} ${SIDE}: ${ins.length} of ${all.length} ways in carry lights, ${judged.length} ways judged`)
+    expect(wrong.map((w) => w.id), "ways on which no light ran the right way for 6 px within some second").toEqual([])
   })
 
 /** what the layer holds now: its painted pixels, and the pictures the lights' own loop paints within `ms` (the map's own frames paint the layer too: those are `map`) */
@@ -202,10 +229,13 @@ for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const
 test("390x691: a page over the map: no light runs, and they run again when it is gone; the drawer over it: the layer is empty", async ({ browser }) => {
   const page = await open(browser, PHONE, RUBBER), covered = () => page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw; return document.elementFromPoint((n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2) !== a.canvas })
   expect(await covered(), "premise: the place is in view").toBe(false)
-  await page.mouse.move(195, 640); await page.mouse.wheel(0, 400); await page.waitForTimeout(700); await quiet(page)
+  // (v1.435.0: a taller map, its place further from the page's edge: scrolled until the page lies over it, 400 px then)
+  let far = 0
+  await page.mouse.move(195, 640); while (far < 1200 && !(await covered())) { await page.mouse.wheel(0, 200); far += 200; await page.waitForTimeout(350) }
+  await page.waitForTimeout(350); await quiet(page)
   expect(await covered(), "premise: the page lies over the place").toBe(true)
   expect((await layer(page, 1000)).pics, "a page over the place: nothing is painted").toBe(0)
-  await page.mouse.wheel(0, -400); await page.waitForTimeout(700)
+  await page.mouse.wheel(0, -far); await page.waitForTimeout(700)
   expect(await covered()).toBe(false); await runs(page, "the page gone: they run")
   await page.evaluate(() => (window as unknown as W).__neural.setDeckOpen(true)); await page.waitForTimeout(1200); await quiet(page)
   expect(await layer(page, 1000), "the drawer takes a phone's screen").toMatchObject({ first: 0, last: 0, pics: 0 })

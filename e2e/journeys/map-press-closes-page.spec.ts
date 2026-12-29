@@ -142,7 +142,7 @@ const NOTHING = { sections: 0, question: false, videos: false, hand: 0, index: f
 const partsOf = (s: Awaited<ReturnType<typeof seen>>) => ({ sections: s.sections, question: s.question, videos: s.videos, hand: s.hand, index: s.index })
 
 /** a point of bare map: the canvas owns it and the four points 14 px around it, and the app's own picker finds no node at
- *  any of them (so it stands 14 px clear of every control and of every node's reach). Right of `rightOf` if given. */
+ *  any of them, nor a number of the edge line, whose press shows more map (so it stands 14 px clear of every control and of every node's reach). Right of `rightOf` if given. */
 const bare = (page: Page, rightOf = 0) => page.evaluate((rightOf) => {
   const a = (window as W).__neural, was = a._hover, ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14], [10, 10], [-10, 10], [10, -10], [-10, -10]]
   // beside an open drawer (`rightOf`) the strip is narrow (46 px at 390): searched point by point, the ring still 14 px clear of it
@@ -150,7 +150,7 @@ const bare = (page: Page, rightOf = 0) => page.evaluate((rightOf) => {
   try {
     for (let y = 46; y < innerHeight - 30; y += rightOf ? 7 : 17) for (let x = x0; x >= x1; x -= step) {
       if (!ring.every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas)) continue
-      if (ring.every(([dx, dy]) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return !a._hover || a._hover.idx < 0 })) return { x, y }
+      if (ring.every(([dx, dy]) => { a._hover = null; if (a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy })) return false; return !a._hover || a._hover.idx < 0 })) return { x, y }
     }
     return null
   } finally { a._hover = was }
@@ -233,6 +233,13 @@ for (const size of SIZES) {
     test.use(size.touch ? { viewport: { width: size.width, height: size.height }, hasTouch: true, isMobile: true } : { viewport: { width: size.width, height: size.height } })
     const press = async (page: Page, at: { x: number; y: number }) => { if (size.touch) await page.touchscreen.tap(at.x, at.y); else await page.mouse.click(at.x, at.y) }
     const pressOn = async (page: Page, selector: string, what: string) => {
+      // a part of the page is scrolled to as a player does (v1.435.0: the question, the videos and the article's tiles are not all on one screen)
+      if (await page.evaluate((sel) => {
+        const e = [...document.querySelectorAll(sel)].find((x) => (x as HTMLElement).getClientRects().length > 0) ?? null
+        document.querySelector("[data-press-on]")?.removeAttribute("data-press-on"); e?.setAttribute("data-press-on", "")
+        return !!(window as W).__neural._reader?.root?.contains(e)
+      }, selector)) await journey(page).scrollTo("[data-press-on]", { touch: size.touch, what })
+      await frames(page, 50)   // the hand's ✕ is placed by the app's own frame
       const at = await page.evaluate((sel) => {
         const e = [...document.querySelectorAll(sel)].find((x) => (x as HTMLElement).getClientRects().length > 0) as HTMLElement | undefined
         if (!e) return null
@@ -727,6 +734,13 @@ for (const size of SIZES) {
       const noFilm = await seen(page)
       expect([noFilm.videos, noFilm.question, noFilm.hand, noFilm.sections > 3, noFilm.address, noFilm.roam], "the videos' ✕ closes the videos and nothing else").toEqual([false, true, was.hand, true, PAGE, false])
       // the hand's ✕
+      // (scrolled back up to it: its ✕ stands while the hand's top edge is on the screen, and the videos lie under it since v1.435.0)
+      await j.scrollTo('[data-choice-group="you"] [data-tech]', { touch: size.touch, what: "the hand" })
+      if (!size.touch) {   // all the way, the wheel turned over the hand: near the window's top a reward's message can lie over it
+        const b = (await page.locator('[data-choice-group="you"] [data-tech]').first().boundingBox())!; await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await page.mouse.wheel(0, -2000)
+        await expect.poll(() => page.evaluate(() => (window as any).__neural._reader.root.scrollTop), { message: "premise: the page is back at its top" }).toBe(0)
+      }
+      await page.waitForTimeout(300); await frames(page, 50)
       await pressOn(page, "[data-hand-close]", "the hand's ✕")
       await j.advance(400); await j.readerLayoutSettled()
       const noHand = await seen(page)

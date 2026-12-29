@@ -178,7 +178,7 @@ description: "Defending the Loop Choke from Mount begins before their hand slide
 
 <section id="overview" class="content-section">
 
-Defending the Loop Choke from Mount requires immediate recognition and proactive collar defense, because once both grips are established and the diagonal vectors are applied, escape becomes extremely difficult. The defender faces a dual challenge: they must prevent the attacker from establishing deep collar penetration while simultaneously managing the fundamental threat of being mounted. Every defensive action against the collar exposes the arms to alternative attacks, creating a dilemma that skilled attackers exploit systematically. The key to survival lies in early intervention during the grip-setting phase rather than attempting to escape once the choke is locked. Defenders must prioritize collar protection with their near-side hand, maintain their chin tucked to block grip insertion, and use frames on the attacker's hips to prevent them from settling into the optimal finishing posture. When prevention fails, the escape window narrows rapidly, and defenders must choose between bridging to disrupt the attacker's base, stripping the lapel grip before the loop closes, or turning into the attacker to create scramble opportunities that trade mount for less dangerous positions.
+Defending the Loop Choke from Mount requires immediate recognition and proactive collar defense, because once both grips are established and the diagonal vectors are applied, escape becomes extremely difficult. The defender faces a dual challenge: they must prevent the attacker from establishing deep collar penetration while simultaneously managing the fundamental threat of being mounted. Every defensive action against the collar exposes the arms to alternative attacks, creating a dilemma that skilled attackers exploit systematically. The key to survival lies in early intervention during the grip-setting phase rather than attempting to escape once the choke is locked. Defenders must prioritize collar protection with their near-side hand, maintain their chin tucked to block grip insertion, and use frames on the attacker's hips to prevent them from settling into the optimal finishing posture. When prevention fails, the escape window narrows rapidly, and defenders must choose between bridging to disrupt the attacker's base, stripping the lapel grip before the loop closes, or turning into the attacker to create scramble opportunities that trade mount for less dangerous positions. Once both sides of your neck are pressed, tap.
 
 **Opponent's Starting Position**: [[Positions/Mount]] (Top)
 
@@ -234,7 +234,7 @@ Defending the Loop Choke from Mount requires immediate recognition and proactive
 - Use frames on attacker's hips to prevent them from settling their weight and establishing the finishing posture
 - Time bridge escapes to the moment when the attacker shifts weight to establish grips, exploiting their compromised base
 - Never panic or waste energy on unfocused defensive movements - channel effort into specific grip stripping or bridge timing
-- Accept that turning into the attacker may concede back exposure, but a scramble is preferable to a locked-in choke
+- Accept that turning into the attacker may concede back exposure, but a scramble is preferable to a locked-in choke; once both sides of your neck are pressed, tap
 
 
 </section>
@@ -259,21 +259,21 @@ Defending the Loop Choke from Mount requires immediate recognition and proactive
 - **When to use**: When the attacker releases one hand from base to grab the lapel - their posting hand is occupied, creating a structural weakness in their mount
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Bridge disrupts mount, potentially reversing to closed guard or creating enough space for guard recovery
-- **Risk**: If bridge fails, you've expended significant energy and the attacker may use the bridging motion to tighten the collar grip deeper
+- **Risk**: If bridge fails, you've expended significant energy and the attacker may use the bridging motion to tighten the collar grip deeper. If both sides of your neck are pressed, tap.
 
 ### 3. Turn into the attacker and drive your near shoulder into their chest to collapse the space needed for diagonal pulling vectors
 
 - **When to use**: When both grips are established but before full finishing pressure is applied - turning eliminates the angle required for the X-pattern finish
 - **Targets**: [[Positions/Mount]]
 - **If successful**: Collapses the choke angle, forcing attacker to readjust or abandon the loop configuration, returning to neutral mount battle
-- **Risk**: Turning exposes your back and the attacker may transition to back control or technical mount with the collar grip still intact
+- **Risk**: Turning exposes your back and the attacker may transition to back control or technical mount with the collar grip still intact. If both sides of your neck are pressed, tap.
 
 ### 4. Create maximum hip escape distance while simultaneously pulling the near-side lapel grip off with your free hand
 
 - **When to use**: When you feel the loop beginning to tighten but the attacker has not yet committed their full weight forward for the finish
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Breaking the lapel grip prevents the loop mechanism while hip escape creates distance to recover guard
-- **Risk**: Hip escape from mount is always risky and may not create enough distance before the choke tightens fully
+- **Risk**: Hip escape from mount is always risky and may not create enough distance before the choke tightens fully. If both sides of your neck are pressed, tap.
 
 
 
@@ -287,7 +287,7 @@ Defending the Loop Choke from Mount requires immediate recognition and proactive
 
 - Strip the secondary lapel grip and use the opening to execute a standard elbow escape, inserting your knee shield to recover half guard before the attacker can re-establish the loop configuration
 - Bridge explosively when the attacker reaches for grips, timing the upa to the moment their posting hand leaves the mat, and follow through to closed guard or scramble to turtle
-- Turn into the attacker to collapse the choke angle, then use the body-to-body contact to work toward turtle position and reset from a neutral scramble
+- Before the loop closes, turn into the attacker to collapse the choke angle, then use the body-to-body contact to work toward turtle position and reset from a neutral scramble
 
 
 </section>
@@ -361,7 +361,7 @@ Partner establishes the deep collar grip but does not apply the choke. Practice 
 Partner performs the complete loop choke setup at controlled speed. Practice timing explosive bridges to the moment they reach for the secondary grip. Alternate between bridge escapes and grip-stripping escapes based on the attacker's positioning. Partner applies light finishing pressure and lets go at once at the tap. Build the ability to choose the correct defensive response based on where the attacker is in their setup sequence.
 
 **Phase 4: Live Defensive Sparring** - Defending the loop choke against full resistance within mount escape scenarios
-Start in mount bottom against a partner who is specifically hunting the loop choke along with other mount attacks. Defend using all trained responses: collar prevention, grip stripping, bridge timing, and turning escapes. Partner uses full resistance and chains the loop choke with cross collar chokes and arm attacks. Track how often you prevent the choke from being established versus how often you must escape a partially locked choke.
+Start in mount bottom against a partner who is specifically hunting the loop choke along with other mount attacks. Defend using all trained responses: collar prevention, grip stripping, bridge timing, and turning escapes. Partner uses full resistance and chains the loop choke with cross collar chokes and arm attacks. Track how often you prevent the choke from being established versus how often you must escape a partially locked choke. Tap as soon as both sides of your neck are pressed.
 
 
 

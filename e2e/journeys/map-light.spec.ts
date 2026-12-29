@@ -171,6 +171,8 @@ const emptyMapPoint = (page: Page) => page.evaluate(() => {
   for (let y = c.top + 70; y < c.bottom - 40; y += 23) for (let x = c.left + 30; x < c.right - 30; x += 31) {
     const el = document.elementFromPoint(x, y)
     if (el !== a.canvas && el !== a.wrapRef.current) continue
+    // a finger's width clear of every control: a tap closer than that is the control's (the browser gives it the search button at 70 px down, v1.435.0)
+    if ([[-18, 0], [18, 0], [0, -18], [0, 18], [-13, -13], [13, -13], [-13, 13], [13, 13]].some(([dx, dy]) => { const o = document.elementFromPoint(x + dx, y + dy); return o !== a.canvas && o !== a.wrapRef.current })) continue
     a._updateHover({ clientX: x, clientY: y })
     const free = !a._hover || a._hover.idx < 0
     a._hover = null

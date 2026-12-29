@@ -94,7 +94,7 @@ description: "The Omoplata from Armbar Control answers a bent arm. Keep the wris
 
 The omoplata from armbar control is one of the highest-percentage chain submissions in Brazilian Jiu-Jitsu, exploiting the most common armbar defense: bending the trapped arm. When an attacker has established armbar control and the defender successfully flexes their elbow to prevent hyperextension, the resulting bent-arm configuration creates an ideal entry angle for the omoplata transition. Rather than fighting against the defender's strongest defensive structure, this technique redirects the attack to the shoulder joint, transforming a successful defense into a new submission threat.
 
-The transition hinges on timing and leg dexterity. The attacker must recognize the arm bend, maintain wrist control with one hand, and swing their far leg over the opponent's head to establish the omoplata position. The critical phase occurs during the sit-up, where the attacker must rotate smoothly, without a jerk, from a supine armbar position to a seated omoplata position while maintaining shoulder entanglement. Once seated with far hip control established, the finishing mechanics involve progressive forward pressure that internally rotates the shoulder to the end of its range of motion.
+The transition hinges on timing and leg dexterity. The attacker must recognize the arm bend, maintain wrist control with one hand, and swing their far leg over the opponent's head to establish the omoplata position. The critical phase occurs during the sit-up, where the attacker must rotate smoothly, without a jerk, from a supine armbar position to a seated omoplata position while maintaining shoulder entanglement. Once seated with far hip control established, the finishing mechanics involve progressive forward pressure that rotates the shoulder inward slowly until it resists firmly, and you hold there for the tap.
 
 What makes this chain particularly dangerous in competition is the binary dilemma it creates. Keeping the arm straight invites the armbar finish; bending the arm opens the omoplata. Skilled practitioners who master both attacks from armbar control force opponents into a lose-lose decision matrix, dramatically increasing overall finishing rates from this position. The technique rewards practitioners who develop sensitivity to their opponent's defensive reactions and can fluidly shift between attack vectors.
 
@@ -162,7 +162,7 @@ What makes this chain particularly dangerous in competition is the binary dilemm
 
 - Execute the leg swing with speed and commitment — hesitation allows the opponent to posture up and defend both the armbar and omoplata
 
-- Hip rotation from supine to seated must be explosive and fully committed, as half-measures leave you in an indefensible position between two attacks
+- Hip rotation from supine to seated must be smooth and fully committed, without a jerk, because the shoulder is already between your legs; half-measures leave you in an indefensible position between two attacks
 
 - Far hip control is the critical finishing detail — without it, the forward roll escape is available and high percentage against even well-applied omoplatas
 
@@ -182,7 +182,7 @@ What makes this chain particularly dangerous in competition is the binary dilemm
 
 - **Swing far leg over head and shoulder**: Drive your far leg in a committed arc over the opponent's head, threading your knee past their ear a...
 
-- **Sit up and establish omoplata angle**: Explosively sit up by posting your free hand on the mat and driving your torso upright, rotating you...
+- **Sit up and establish omoplata angle**: Sit up smoothly, without a jerk, by posting your free hand on the mat and bringing your torso uprigh...
 
 - **Control far hip to block forward roll**: Grip the opponent's far hip or belt with both hands, pulling them toward you to prevent the forward ...
 
@@ -198,7 +198,7 @@ What makes this chain particularly dangerous in competition is the binary dilemm
 
 - **Failing to sit up after completing the leg swing**
   - Consequence: Remaining supine leaves you unable to control the opponent's hip or apply forward finishing pressure, allowing an easy forward roll escape or posture recovery
-  - Correction: Commit to an explosive sit-up immediately after your leg crosses their shoulder, posting your free hand on the mat and driving your torso upright in one committed motion
+  - Correction: Sit up right after your leg crosses their shoulder, posting your free hand on the mat and bringing your torso upright in one committed, smooth motion, without a jerk
 
 - **Neglecting far hip control before applying finishing pressure**
   - Consequence: Opponent forward rolls out of the omoplata with high success rate, ending up in your closed guard or escaping to a standing position
@@ -222,11 +222,11 @@ What makes this chain particularly dangerous in competition is the binary dilemm
 
 - Maintain an upright posture with your free hand posted on the mat to resist being flattened face-down by the attacker's forward pressure
 
-- The forward roll is your highest-percentage escape but only works before the attacker establishes far hip control — timing is everything
+- The forward roll is your highest-percentage escape but only before the attacker establishes far hip control and before your shoulder is under pressure; after that, tap
 
 - Never attempt to explosively muscle out of a locked omoplata, as this spikes rotational force on the shoulder and risks acute injury
 
-- If escape options have closed and the shoulder is loaded under pressure, tap early and decisively to protect long-term shoulder health
+- As soon as the shoulder is loaded under pressure and you cannot stop it, tap early and decisively to protect long-term shoulder health
 
 
 ### Recognition Cues
@@ -246,11 +246,11 @@ What makes this chain particularly dangerous in competition is the binary dilemm
 ### Escape Paths
 
 
-- Forward roll before hip control is established, using momentum to clear the shoulder entanglement and recover posture in the attacker's guard
+- Forward roll before hip control is established and before your shoulder is under pressure, using momentum to clear the shoulder entanglement and recover posture in the attacker's guard
 
 - Posture up and extract arm during the transition phase when the attacker is moving from armbar to omoplata and their leg control is loose
 
-- Turn into attacker and stack their legs to compress the omoplata structure and create space for shoulder extraction
+- Before they lean forward, turn into attacker and stack their legs to compress the omoplata structure and create space for shoulder extraction
 
 
 </section>
@@ -267,7 +267,7 @@ What makes this chain particularly dangerous in competition is the binary dilemm
 **Hip Switch Entry**: Alternative entry where you rotate your hips first and thread your leg behind the opponent's neck rather than swinging over their head, using a scooping motion to establish the omoplata angle from a tighter starting position. (When to use: When the opponent's head position blocks the standard leg swing or when they are actively tucking their chin against your thigh)
 
 
-**No-Grip Transition**: Advanced variation where you release both hands simultaneously and use the momentum of your explosive leg swing to establish omoplata position before the opponent can retract their arm, relying on speed rather than grip retention. (When to use: Against opponents who grip-fight aggressively and prevent you from maintaining a reliable wrist grip during the transition)
+**No-Grip Transition**: Advanced variation where you release both hands simultaneously and swing your leg over quickly, clear of their face, before the opponent can retract their arm. The speed ends once the leg lies over the shoulder: sit up and press slowly. (When to use: Against opponents who grip-fight aggressively and prevent you from maintaining a reliable wrist grip during the transition)
 
 
 

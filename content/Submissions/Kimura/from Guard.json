@@ -61,7 +61,7 @@
     ],
     "training_restrictions": [
       "Never spike or jerk the submission - smooth, progressive pressure only",
-      "Never use competition speed or intensity during drilling",
+      "Never turn the arm fast, neither in drilling nor in live rounds nor in competition",
       "Never continue applying pressure after feeling resistance pop or crack",
       "Always allow clear tap access with the free hand",
       "Never apply Kimura during warm-up or cooldown periods",
@@ -215,7 +215,7 @@
       {
         "step_number": 6,
         "action": "Apply controlled rotational pressure",
-        "description": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. The shoulder will reach its limit as the wrist passes behind the plane of their back.",
+        "description": "Keeping the elbow fixed to your chest, slowly rotate opponent's wrist toward their lower back and feet, driving their hand behind their back (internal shoulder rotation). Your hands should move in a circular arc while the elbow stays stationary. Apply pressure slowly over 3-5 seconds, and at firm resistance hold there and wait for the tap. In a stiff shoulder that comes long before the wrist is behind the plane of their back.",
         "timing": "10-15 seconds - Submission application"
       }
     ],
@@ -223,7 +223,7 @@
       {
         "counter": "Grabbing their own belt, gi, or pants to prevent figure-four completion",
         "effectiveness": "High",
-        "your_response": "Hold the lock still and peel their defensive grip open, or transition to triangle choke, omoplata, or hip bump sweep while maintaining wrist control. The grip itself weakens their base for sweeping.",
+        "your_response": "Hold the lock still, peel their defensive grip open and stop the moment it opens, or transition to triangle choke, omoplata, or hip bump sweep while maintaining wrist control. The grip itself weakens their base for sweeping.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
@@ -241,13 +241,13 @@
       {
         "counter": "Turning their thumb up and pointing the hand toward the ceiling (resisting internal rotation) to reduce shoulder pressure",
         "effectiveness": "Medium",
-        "your_response": "Increase your grip control on their wrist and use your body position to keep driving the forearm toward their lower back. If they rigidly resist the internal rotation, transition to straight armbar or adjust your angle to reestablish the internal-rotation leverage behind their back.",
+        "your_response": "Keep the lock closed and do not drive harder against the resistance: when it gives way, the whole turn lands on the shoulder. If they rigidly resist the internal rotation, transition to straight armbar or adjust your angle to reestablish the internal-rotation leverage behind their back.",
         "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Stacking forward and driving their shoulder toward the mat",
         "effectiveness": "Low",
-        "your_response": "Use the stack momentum to sweep them over to side control or mount while maintaining the Kimura grip. The forward stack actually helps you execute a reversal if you follow their momentum.",
+        "your_response": "Use the stack momentum to sweep them over to side control or mount while keeping the Kimura grip closed without turning the arm. The forward stack actually helps you execute a reversal if you follow their momentum.",
         "targets_outcome": "Side Control/Top"
       }
     ],
@@ -297,7 +297,7 @@
       {
         "phase": "Phase 2: Controlled Finishing Mechanics",
         "focus": "Progressive pressure application and tap recognition",
-        "description": "With figure-four secured and angle established, practice the finishing rotation at 30-50% speed against a compliant partner. Focus on maintaining elbow connection to centerline while applying smooth rotational pressure. Partner taps at various stages to train immediate release response. Develop sensitivity to the difference between muscular resistance and structural limit. Minimum 20 repetitions emphasizing safety protocol."
+        "description": "With figure-four secured and angle established, practice the finishing rotation at 30-50% speed against a compliant partner. Focus on maintaining elbow connection to centerline while applying smooth rotational pressure. Partner taps at various stages to train immediate release response. Stop every turn at the first firm resistance, whether it is muscle or joint. Minimum 20 repetitions emphasizing safety protocol."
       },
       {
         "phase": "Phase 3: Entry Integration and Counter Response",
@@ -307,12 +307,12 @@
       {
         "phase": "Phase 4: Live Positional Sparring",
         "focus": "Full application under realistic conditions",
-        "description": "Positional sparring starting from closed guard with both practitioners at 80-100% intensity. Attacker scores for submission finish, successful sweep using Kimura grip, or back take from Kimura. Defender scores for escaping to neutral or passing guard. 3-minute rounds with reset after each score. Develops timing, grip fighting under pressure, and real-time decision-making between finishing and transitioning."
+        "description": "Positional sparring starting from closed guard with both practitioners at 80-100% intensity. Attacker scores for submission finish, successful sweep using Kimura grip, or back take from Kimura. Defender scores for escaping to neutral or passing guard. 3-minute rounds with reset after each score. Develops timing, grip fighting under pressure, and real-time decision-making between finishing and transitioning. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       },
       {
         "phase": "Phase 5: System Integration",
         "focus": "Kimura trap chains and competition application",
-        "description": "Chain the Kimura from guard with the complete offensive guard system: hip bump sweep fails, opponent posts, capture Kimura; Kimura defended, transition to triangle; triangle defended, return to Kimura. Practice reading which transition is available based on opponent's defensive reaction. Add competition timing pressure with 5-minute rounds where you must find and finish the Kimura or its transitions."
+        "description": "Chain the Kimura from guard with the complete offensive guard system: hip bump sweep fails, opponent posts, capture Kimura; Kimura defended, transition to triangle; triangle defended, return to Kimura. Practice reading which transition is available based on opponent's defensive reaction. Add competition timing pressure with 5-minute rounds where you must find and finish the Kimura or its transitions. The turn of the arm is no faster under the clock."
       }
     ],
     "flashcards": [
@@ -462,7 +462,7 @@
       },
       {
         "question": "Kimura: what three things show it is locked with no escape?",
-        "answer": "The Kimura locks once the elbow is pinned to centerline, hips are perpendicular, and internal rotation passes roughly 45-60 degrees. The point of no escape requires: elbow pinned to centerline with no space for straightening, perpendicular hip angle established preventing roll-through, figure-four grip secured with no gaps, and rotation begun past 45 degrees driving the wrist toward their lower back. Physical indicators of a locked submission include feeling significant resistance increase in the shoulder joint, opponent's body beginning to rotate involuntarily following their arm, visible tension in their shoulder and neck muscles, and their free hand frantically searching for tap or escape rather than defending the grip. Once past approximately 60 degrees of internal rotation with proper elbow position, escape becomes extremely difficult without accepting significant shoulder damage.",
+        "answer": "The Kimura locks once the elbow is pinned to centerline, hips are perpendicular, and internal rotation passes roughly 45-60 degrees. The point of no escape requires: elbow pinned to centerline with no space for straightening, perpendicular hip angle established preventing roll-through, figure-four grip secured with no gaps, and rotation begun past 45 degrees driving the wrist toward their lower back. Physical indicators of a locked submission include feeling significant resistance increase in the shoulder joint, opponent's body beginning to rotate involuntarily following their arm, visible tension in their shoulder and neck muscles, and their free hand frantically searching for tap or escape rather than defending the grip. You do not have to turn that far: at the first firm resistance hold and wait for the tap, because a stiff shoulder ends much earlier.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
@@ -478,7 +478,7 @@
       },
       {
         "question": "Kimura: how do you tell normal resistance from a joint about to fail?",
-        "answer": "Productive resistance is steady muscular tension that fades gradually; pops, clicks, grinding, or sudden give signal structural failure. Productive resistance feels like consistent muscular tension opposing your rotation — the shoulder progressively gives way under sustained pressure as muscles fatigue. Dangerous structural failure presents as sudden changes: unexpected pops, clicks, or cracking sounds; sudden reduction in resistance where there was significant resistance before; opponent's body language shifting from active defense to passive acceptance or panic; any grinding sensations transmitted through the grip. If you experience any sudden changes in resistance quality, immediately stop all pressure and check with your partner. Progressive muscle fatigue is normal; sudden mechanical changes indicate potential injury in progress.",
+        "answer": "You need not tell them apart by pressing on: at the first firm resistance stop and hold, whether it is muscle or joint. Muscle feels like a steady tension against your turn. Never press until it tires, because it can give way all at once and the whole turn lands on the shoulder. Pops, clicks, grinding, a sudden loss of resistance, or a partner who goes passive or panics mean that you are too far already: take all pressure off at once and check with your partner.",
         "safety_critical": true,
         "distractors": {
           "plausible": [
@@ -489,17 +489,17 @@
             "Crank harder past the pop"
           ]
         },
-        "answer_line": "Steady tension safe; pops = stop",
+        "answer_line": "Firm: hold still. A pop: let go",
         "id": "28090431"
       },
       {
         "question": "Kimura: how does competition timing and pressure differ from training?",
-        "answer": "In competition, grips and angles are established faster (2-3 seconds), but final rotational pressure remains progressive and controlled. You may apply faster initial control and positioning to prevent defensive reactions, but the final rotation should still allow your opponent opportunity to tap. Key differences include: accepting that opponent will fight harder requiring stronger grip control, being prepared to transition immediately if they defend rather than forcing, and understanding that referees will stop the match if tap is not given but injury appears imminent. Even in competition, sudden jerking application is unnecessary and dangerous — controlled pressure with committed intent achieves the finish while maintaining safety standards.",
+        "answer": "In competition, grips and angles are established faster (2-3 seconds), but final rotational pressure remains progressive and controlled. You may apply faster initial control and positioning to prevent defensive reactions, but the final rotation should still allow your opponent opportunity to tap. Key differences include: accepting that opponent will fight harder requiring stronger grip control, being prepared to transition immediately if they defend rather than forcing, and understanding that referees will stop the match if tap is not given but injury appears imminent. The turn itself takes its 3-5 seconds there too and stops at the first firm resistance. Even in competition, sudden jerking application is unnecessary and dangerous — controlled pressure with committed intent achieves the finish while maintaining safety standards.",
         "safety_critical": false,
         "distractors": {
           "plausible": [
             "Skip grips, rely on raw power",
-            "Same slow pace as drilling"
+            "Slower grips, faster rotation"
           ],
           "trap": [
             "Snap the rotation to beat time"
@@ -523,16 +523,16 @@
   },
   "defender": {
     "name": "from Guard Defender",
-    "description": "Caught in a Kimura from Guard, posture up and pull your arm free early. If the grip is on, clasp your hands and stack, or roll over that shoulder.",
-    "overview": "Defending the Kimura from guard requires understanding that the attack progresses through distinct phases, each offering different defensive windows with decreasing probability of success. The defender (top player in closed guard) must recognize early warning signs before the figure-four grip is secured, as defense becomes exponentially more difficult once the attacker establishes the full mechanical lock with a perpendicular hip angle. Early recognition and immediate posture recovery represent the highest-percentage defensive strategy.\n\nThe Kimura defense hierarchy follows a clear priority sequence: first, prevent the grip from being established through posture maintenance and arm positioning; second, if the grip is partially secured, break it before the attacker can create the perpendicular angle; third, if the full position is locked, address the elbow pin and rotational pressure through specific escape mechanics. Each phase requires different technical responses, and attempting late-phase defenses when early-phase options are available wastes energy and increases injury risk.\n\nA critical defensive principle is recognizing that the Kimura grip creates a control position beyond just the submission threat. Even if you successfully defend the shoulder lock finish, the attacker can use the grip to sweep you, take your back, or transition to other submissions. Effective defense therefore requires not just surviving the immediate submission but actively working to break the grip entirely and recover your posture and base. The defender must balance urgency in escaping with the awareness that panicked, explosive movements can accelerate shoulder damage if the submission is partially locked.",
+    "description": "Caught in a Kimura from Guard, posture up and pull your arm free early. If the grip is on, clasp your hands and stack. If the arm turns, tap.",
+    "overview": "Defending the Kimura from guard requires understanding that the attack progresses through distinct phases, each offering different defensive windows with decreasing probability of success. The defender (top player in closed guard) must recognize early warning signs before the figure-four grip is secured, as defense becomes exponentially more difficult once the attacker establishes the full mechanical lock with a perpendicular hip angle. Early recognition and immediate posture recovery represent the highest-percentage defensive strategy.\n\nThe Kimura defense hierarchy follows a clear priority sequence: first, prevent the grip from being established through posture maintenance and arm positioning; second, if the grip is partially secured, break it before the attacker can create the perpendicular angle; third, if the full position is locked, one try before the arm turns, and then the tap. Each phase requires different technical responses, and attempting late-phase defenses when early-phase options are available wastes energy and increases injury risk.\n\nA critical defensive principle is recognizing that the Kimura grip creates a control position beyond just the submission threat. Even if you successfully defend the shoulder lock finish, the attacker can use the grip to sweep you, take your back, or transition to other submissions. Effective defense therefore requires not just surviving the immediate submission but actively working to break the grip entirely and recover your posture and base. The defender must balance urgency in escaping with the awareness that panicked, explosive movements can accelerate shoulder damage if the submission is partially locked.",
     "key_principles": [
       "**Posture First**: Maintaining strong upright posture with hands on opponent's hips prevents the initial wrist control and arm isolation that begins the Kimura sequence; posture is your primary defensive layer",
       "**Elbow Discipline**: Keep elbows tight to your body and never allow your arm to extend away from your centerline; an isolated arm with space between elbow and ribs is the primary entry point for Kimura attacks",
       "**Immediate Grip Prevention**: The moment you feel your wrist being controlled or an overhook being threaded, aggressively strip the grip before the figure-four is completed; seconds of delay make defense exponentially harder",
       "**Stack and Compress**: When the Kimura grip is secured, drive your weight forward and stack the attacker to compress their hip escape angle; without the perpendicular angle, the submission loses most of its mechanical power",
-      "**Arm Straightening Priority**: If caught in the figure-four, your immediate priority is straightening your trapped arm by driving it toward the mat; a straight arm cannot be rotated effectively at the shoulder",
+      "**Arm Straightening Priority**: If caught in the figure-four, your immediate priority is straightening your trapped arm by driving it toward the mat, before it turns; a straight arm cannot be rotated effectively at the shoulder. Once it turns and you cannot stop it, tap",
       "**Grip the Attacker's Body**: Grab your own thigh, belt, or the attacker's body to create a defensive anchor that prevents the figure-four from generating rotational leverage; use your entire body as a counterweight",
-      "**Tap Early When Caught**: If the perpendicular angle is established, your elbow is pinned, and rotation has begun past 45 degrees, the submission is mechanically locked; tap immediately rather than risk catastrophic shoulder injury"
+      "**Tap Early When Caught**: If the perpendicular angle is established, your elbow is pinned, and the arm begins to turn and you cannot stop it at once, tap immediately rather than risk catastrophic shoulder injury"
     ],
     "recognition_cues": [
       "Opponent grabs your wrist with one hand while simultaneously pulling it across their body toward their opposite hip - this is the initial arm isolation that precedes the figure-four grip",
@@ -572,10 +572,10 @@
       }
     ],
     "escape_paths": [
-      "Strip the figure-four grip by driving your trapped hand toward the mat while using your free hand to peel opponent's top gripping hand off your wrist, then immediately recover posture with both hands on their hips",
-      "Grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure",
+      "Before the arm turns, strip the figure-four grip by driving your trapped hand toward the mat while using your free hand to peel opponent's top gripping hand off your wrist, then immediately recover posture with both hands on their hips",
+      "Before the arm turns, grab your own thigh or belt with the trapped hand to create a defensive anchor, then drive your weight forward stacking the opponent flat while working to peel their grip using your free hand and body pressure",
       "Before the arm turns, execute a forward roll over the trapped shoulder to relieve rotational pressure, then immediately scramble to establish top position before opponent can secure back control",
-      "Stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking"
+      "Before the arm turns, stand up in base while maintaining defensive grip on your own body, using the elevation change to disrupt the angle and create conditions for grip breaking"
     ],
     "favorable_outcomes": [
       {
@@ -584,7 +584,7 @@
       },
       {
         "outcome": "Side Control/Top",
-        "how": "Use the forward roll escape to relieve shoulder pressure and scramble past the guard, or stand and break free from the guard entirely to establish a dominant passing position above the attacker"
+        "how": "Use the forward roll escape before the arm turns and scramble past the guard, or stand and break free from the guard entirely to establish a dominant passing position above the attacker"
       }
     ],
     "common_errors": [
@@ -606,7 +606,7 @@
       {
         "error": "Panicking and explosively jerking the arm when caught in a deep Kimura rather than tapping",
         "consequence": "Explosive movement against a locked figure-four with established angle can cause immediate catastrophic shoulder injury including dislocation, rotator cuff tear, or spiral humerus fracture",
-        "correction": "If the attacker has established the full position (elbow pinned, angle created, rotation past 45 degrees), tap immediately. No position or competition result is worth a 6-12 month shoulder recovery. Recognize when defense is no longer viable."
+        "correction": "If the attacker has established the full position (elbow pinned, angle created) and the arm begins to turn, tap immediately. No position or competition result is worth a 6-12 month shoulder recovery. Recognize when defense is no longer viable."
       },
       {
         "error": "Focusing solely on defending the submission without addressing the Kimura grip as a control position that enables sweeps and back takes",
@@ -705,7 +705,7 @@
       {
         "phase": "Phase 2: Grip Breaking and Stack Defense",
         "focus": "Breaking the figure-four grip and neutralizing the angle through stacking",
-        "description": "Partner establishes the figure-four grip at 50% resistance. Practice two primary escapes: grip stripping by driving the arm to the mat and peeling the top hand, and stacking defense by driving weight forward to compress the hip escape angle. Partner provides moderate resistance during grip breaks. 15 repetitions of each escape method, alternating sides."
+        "description": "Partner establishes the figure-four grip at 50% resistance and holds it without turning the arm. Practice two primary escapes: grip stripping by driving the arm to the mat and peeling the top hand, and stacking defense by driving weight forward to compress the hip escape angle. Partner provides moderate resistance during grip breaks. 15 repetitions of each escape method, alternating sides."
       },
       {
         "phase": "Phase 3: Emergency Escapes Under Pressure",
@@ -715,7 +715,7 @@
       {
         "phase": "Phase 4: Live Defensive Sparring",
         "focus": "Full-speed defense against complete Kimura attack system",
-        "description": "Positional sparring from closed guard top against partner hunting Kimura and all its transitions (sweep, back take, triangle). 3-minute rounds at full intensity. Develop the ability to defend the complete Kimura trap system rather than individual techniques. Score for grip breaks and posture recovery. Reset after submission, sweep, or back take."
+        "description": "Positional sparring from closed guard top against partner hunting Kimura and all its transitions (sweep, back take, triangle). 3-minute rounds at full intensity. Develop the ability to defend the complete Kimura trap system rather than individual techniques. Score for grip breaks and posture recovery. Reset after submission, sweep, or back take. The attacker turns the arm slowly, and you tap as soon as you cannot stop it."
       }
     ],
     "clips": [
@@ -756,7 +756,7 @@
     },
     {
       "variation_name": "Butterfly Guard Kimura",
-      "description": "From butterfly guard with underhook control, transition to Kimura grip when opponent attempts to defend the underhook. Use butterfly hooks to elevate and off-balance while applying the shoulder lock. This variation maintains more dynamic control than closed guard version.",
+      "description": "From butterfly guard with underhook control, transition to Kimura grip when opponent attempts to defend the underhook. Use butterfly hooks to elevate and off-balance with the lock closed, and turn the arm only once they have landed, slowly. This variation maintains more dynamic control than closed guard version.",
       "when_to_use": "In open guard situations where closed guard is not available, or when transitioning from butterfly sweeps that have been defended."
     },
     {
@@ -771,7 +771,7 @@
     },
     {
       "variation_name": "Reverse Kimura (Americana Mechanics from Guard)",
-      "description": "Apply the figure-four grip but rotate opponent's wrist toward their head instead of their lower back, creating external rotation pressure (the Americana arc). Less common from guard but effective when the standard Kimura internal-rotation angle is unavailable.",
+      "description": "Apply the figure-four grip but rotate opponent's wrist toward their head instead of their lower back, creating external rotation pressure (the Americana arc). Less common from guard but effective when the standard Kimura internal-rotation angle is unavailable. Turn slowly here too and stop at the first firm resistance.",
       "when_to_use": "When opponent successfully defends the Kimura's internal rotation by pointing the hand toward the ceiling, or when the angle prevents standard Kimura application and the head-side arc is open."
     }
   ]

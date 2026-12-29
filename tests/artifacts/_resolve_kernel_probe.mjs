@@ -27,11 +27,10 @@ const R = await page.evaluate((GRID) => {
   const a = window.__neural;
   // freeze every input resolve() reads apart from the rigged draw
   a._combo = 0;                       // momentumSkew() === 0 -> authored weights are live weights
-  const saved = ["enterSuccessCal", "enterFailCal", "enterSuccess", "enterFail"].map((k) => [k, a[k]]);
+  const saved = ["enterSuccessCal", "enterFailCal", "enterFail"].map((k) => [k, a[k]]);
   let got = null;
   a.enterSuccessCal = (opt, out) => { got = { branch: "s", out: out }; };
   a.enterFailCal = (opt, out) => { got = { branch: "f", out: out }; };
-  a.enterSuccess = () => { got = { branch: "s", out: null }; };
   a.enterFail = () => { got = { branch: "f", out: null }; };
 
   const tvs = [], counterShip = [], counterAuth = [];

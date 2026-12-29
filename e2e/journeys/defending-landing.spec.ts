@@ -711,7 +711,8 @@ test('D-352: past the ceiling, a film arriving while the answers are pinned neve
       requestAnimationFrame(tick)
     })
   })
-  await expect.poll(() => page.evaluate(() => { const a = (window as any).__neural; return !!a._readerPin && !!a._landFilmEl }), { timeout: 10_000, message: 'premise: the film arrived while the answers were pinned' }).toBe(true)
+  // counted in the trace itself: a look that finds the film just come, and then stops the trace, has one frame of it (1 of 3 needed, on GitHub)
+  await expect.poll(() => page.evaluate(() => (window as any).__d352.filter((x: any) => x.pinned && x.film && x.row).length), { timeout: 10_000, message: 'premise: the film arrived while the answers were pinned, and stood there for some frames' }).toBeGreaterThan(3)
   await j.advance(200)
   const S = await page.evaluate(() => { (window as any).__d352stop = true; return (window as any).__d352 as any[] })
   expect(late.held.length, 'premise: the defender article fetch was held 1.5s').toBeGreaterThan(0)
@@ -920,15 +921,21 @@ for (const [width, height] of [[1440, 900], [390, 844], [390, 631]] as const) {
   })
 }
 
-test('D-368: at 1440x900 the question card\'s top is above the fold', async ({ page }) => {
+// v1.435.0: WAS "the question card's top is above the fold". On a calm page the first screen is the map, the moves and the video's edge now; the question
+// follows the video, one scroll away.
+test('D-368: at 1440x900 the moves stand whole on the first screen, the video looks out under them, and the question follows it', async ({ page }) => {
   const j = journey(page)
   await j.boot('/Positions/Half-Guard/Bottom', { beforeNavigate: realContent })
   await expect(page.locator(READY)).toBeVisible()
   await j.hydrateAll()
   await j.readerLayoutSettled()
-  const r = await page.evaluate(() => ({ film: (window as any).__d368film(), top: Math.round((window as any).__neural._landEl.getBoundingClientRect().top) }))
+  const r = await page.evaluate(() => { const a = (window as any).__neural, f = a._landFilmEl.getBoundingClientRect()
+    return { film: (window as any).__d368film(), top: Math.round(a._landEl.getBoundingClientRect().top - f.bottom), video: Math.round(f.top),
+      moves: Math.round(Math.max(...[...a.optionsRef.current.querySelectorAll('[data-tech]')].map((e: Element) => e.getBoundingClientRect().bottom))) } })
   expect(r.film, 'premise: the current card is shown').toBe(true)
-  expect(r.top, "the question card's top is above the fold").toBeLessThan(900)
+  expect(r.moves, 'every move ends above the window\'s foot').toBeLessThan(r.video)
+  expect(900 - r.video, 'the video looks out by its edge').toBe(46)
+  expect(r.top, 'the question follows the video at the parts\' step').toBe(16)
 })
 
 // D-433 (2026-10-26): the short live catch uses an 80px band and question-first order.
@@ -967,17 +974,17 @@ test('D-433: at 390x631 the smaller live band reverts without moving the native 
   await expect.poll(async () => { await j.advance(200); return (await look()).pressure }, 'the escape resolves').toBe(false)
   await expect.poll(async () => (await look()).conceded, 'the reader lays out the result').toBe(false)
   const after = await look()
-  expect(after, 'the result transition restores the usual 186px band').toMatchObject({ band: 186, cue: 'visible', conceded: false })
+  expect(after, 'the result transition restores the usual band, 257px here since v1.435.0 (186 before: the map has all the room the moves leave)').toMatchObject({ band: 257, cue: 'visible', conceded: false })
   expect(after.end, 'the scrollport still ends above the share cue').toBeLessThanOrEqual(after.cueTop - 8)
   const result = await rect('[data-executing-tech]')
   expect(result.map((v, i) => Math.abs(v - chosen[i])).every((d) => d <= 2), 'the result-time band revert preserves the picked escape rectangle').toBe(true)
 })
 
 // U16 b (owner, 2026-10-24): the narrower band belongs to a LIVE catch, never a calm defender arrival.
-test('U16 b: a calm phone defender landing keeps the usual 186px band', async ({ page }) => {
+test('U16 b: a calm phone defender landing keeps the usual band, not a catch\'s', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   const j = journey(page)
   await j.boot(LOOP + '/Defender', { beforeNavigate: realContent })
   await calm(page); await j.readerLayoutSettled()
-  expect(await page.evaluate(() => (window as any).__neural._reader.nodeBand.height), 'a calm phone defender keeps the usual band').toBe(186)
+  expect(await page.evaluate(() => { const a = (window as any).__neural; return [a._reader.nodeBand.height, a.wrapRef.current.hasAttribute('data-phone-catch')] }), 'a calm phone defender keeps the usual band (470px at 390x844 since v1.435.0, 186 before; a catch\'s is 144), and the page is not laid out as a catch\'s').toEqual([470, false])
 })

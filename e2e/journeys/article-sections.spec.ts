@@ -155,25 +155,18 @@ for (const width of [1366, 390]) {
     expect(normal.headInArticle).toBe(true)
     expect(normal.headGap, 'Moves lead the flow at the parts\' step').toBeCloseTo(normal.step, 0)
     expect(normal.sectionHeaders, 'no header names an open Moves or Questions').toEqual([0, 0])
-    // VIDEO1 closes the visible mobile/tablet gap. The row's bottom padding and the
-    // question's text inset are not painted content; wrapper distance is the old contract.
-    expect(normal.askGap, 'VIDEO1 painted ask gap follows the section token').toBeCloseTo(normal.token, 1)
-    expect(normal.askGap).toBeGreaterThanOrEqual(5)
-    expect(normal.askGap).toBeLessThanOrEqual(6.1)
+    // v1.435.0: the question is a part of its own after the choices (and after the video where there is one: none here), at the parts' step, at
+    // every width. WAS (VIDEO1, VIDEO3): 6px under the choices' cards, on a computer inside the row's own band.
+    expect(normal.cardGap, 'the question follows the choices at the parts\' step').toBeCloseTo(16, 0)
+    expect(normal.askGap, 'and no painted gap is wider than that step, the row\'s own foot and the 6px token').toBeLessThanOrEqual(16 + 8 + normal.token)
     expect(normal.padding).toBe('0px 0px 0px 3px')
-    if (width >= 1024) {
-      expect(normal.askTop, 'VIDEO3 the hint belongs inside the choices band').toBeGreaterThanOrEqual(normal.handTop)
-      expect(normal.askBottom, 'VIDEO3 the hint belongs inside the choices band').toBeLessThanOrEqual(normal.handBottom)
-    }
     // The deck's backs peek 3px per remaining card below the face; the token is paid after them.
     // U47 d: a reading arrival's question asks alone, with no backs until Answer for Points (which
     // would start play, so this reading journey cannot take it up); landcard-deck.spec.ts measures
     // the shown deck's backs and its article clearance.
     expect(normal.backs, 'U47 d: the asking question shows no backs').toBe(0)
-    if (normal.lanes === 2) {
-      const shorter = normal.filmBottom === null ? normal.cardTop : Math.min(normal.cardBottom + normal.backs, normal.filmBottom)
-      expect(normal.articleTop - shorter, 'U104: the article follows the stage\'s shorter cell at the six-pixel token').toBeCloseTo(6, 0)
-    } else expect(normal.sectionGap, 'the article follows Questions (and its backs) at the six-pixel token').toBeCloseTo(normal.backs + 6, 0)
+    // v1.435.0: at every width: the asking line spans both columns (WAS U104: in columns the article followed the stage's shorter cell)
+    expect(normal.sectionGap, 'the article follows Questions (and its backs) at the six-pixel token').toBeCloseTo(normal.backs + 6, 0)
     // U12 a (D-355): the article's own ✕ is its top row; the first section follows it directly.
     // v1.253.0 (U114 a): the article's ✕ row this checked the first section against is retired.
     const gapScale = width < 600 ? 3 : 4
@@ -225,6 +218,9 @@ test('optional chrome frame preserves the node band and every flow gap', async (
     // Questions with Book shown (card over hand with it off), so the part gap is measured
     // in flow order and the article follows the lower part.
     r.gameTop = 180
+    // a submission's choices that come late hold the line being read for 1.5 s, through every layout (`late`, v1.428.0): on a busy machine
+    // this measured inside it, and the 32 px asked for came out as 0 (9 of 100). The hold is over here
+    r.late = 0
     const measure = () => {
       // U65 retains an unpainted Videos preference control; only painted tiles have flow gaps.
       const c = a._landEl.getBoundingClientRect(), h = a.optionsRef.current.getBoundingClientRect(), cards = ([...r.root.querySelectorAll('.ng-section-card')] as HTMLElement[]).filter(e => e.getClientRects().length)
@@ -525,9 +521,9 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
       name: 'Loop Choke ', role: 'Escaping', from: 'from Half Guard', nameFace: ['16px', '"Space Grotesk"'],
       roleFace: ['italic', '500', '12.5px', '"Plus Jakarta Sans"', 'rgb(163, 172, 198)'], fromFace: ['block', '500', '10.5px', 'rgb(143, 152, 181)'] })
     if (viewport.width >= 1350) expect(head.under, 'the origin is a line under the name and its seat').toBe(true)
-    // U104, U108 a (owner, 2026-11-09, as built): the index reads as the screen does, Moves, the question, the video, the article.
+    // U104, U108 a (owner, 2026-11-09, as built): the index reads as the screen does: the moves, the video, the question, the article.
     // v1.253.0 (owner, 2026-11-09): "it's just Video on the index right?"
-    expect((await page.locator('.ng-reader-toc-row a').allTextContents()).slice(0, 4)).toEqual(['Moves', 'Questions', 'Video', 'How it works'])
+    expect((await page.locator('.ng-reader-toc-row a').allTextContents()).slice(0, 4)).toEqual(['Moves', 'Video', 'Questions', 'How it works'])   // v1.435.0: the video before the question
     const hasToc = viewport.width >= 1350 // U97 b
     for (const [part, close] of [['card', '[data-land-close]'], ['hand', '[data-hand-close]']]) {
       const label = page.locator(`[data-game-open="${part}"]`)

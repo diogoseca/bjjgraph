@@ -360,7 +360,8 @@ test.describe("390x631 touch: the dim over another move's card", () => {
       const d = document.querySelector(sel)!, b = d.getBoundingClientRect()
       return spots.find(s => {
         const card = document.querySelector(`[data-tech="${CSS.escape(s.tech)}"]`)!.getBoundingClientRect()
-        const outside = s.x < b.left - 2 || s.x > b.right + 2 || s.y < b.top - 2 || s.y > b.bottom + 2
+        // above or below the video, past a finger's own reach (14px): on the 10px beside it at 390 the browser gives a finger the video, on any page
+        const outside = s.y < b.top - 14 || s.y > b.bottom + 14
         const still = s.x > card.left && s.x < card.right && s.y > card.top && s.y < card.bottom
         return outside && still && document.elementFromPoint(s.x, s.y) === d
       }) || null

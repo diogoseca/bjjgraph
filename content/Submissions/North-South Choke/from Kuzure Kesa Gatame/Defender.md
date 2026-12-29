@@ -75,7 +75,7 @@ description: "The North-South Choke from Kuzure Kesa Gatame starts with an arm s
       "name": "North-South Choke from Kuzure Kesa Gatame: how do you defend it?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "During early setup when the arm begins threading: fight the arm with both hands to prevent deep placement, or frame on the hip to block the slide. During mid-transition as the opponent rotates: bridge and turn toward the choking arm to collapse the shoulder angle, or shrimp hips away to create guard recovery space. During late-stage with shoulder seated: roll toward the choking arm as a last resort, or tap immediately if the choke is fully locked. Defensive effectiveness decreases dramatically at each stage, making early intervention critical."
+        "text": "During early setup when the arm begins threading: fight the arm with both hands to prevent deep placement, or frame on the hip to block the slide. During mid-transition as the opponent rotates: bridge and turn toward the choking arm to collapse the shoulder angle, or shrimp hips away to create guard recovery space. During late-stage with the shoulder seated: one try, at once, to roll toward the choking arm, and only while your neck is not yet pressed on both sides; otherwise tap. Defensive effectiveness decreases dramatically at each stage, making early intervention critical."
       }
     },
     {
@@ -284,14 +284,14 @@ Defending the North-South Choke from Kuzure Kesa Gatame demands early recognitio
 - **When to use**: When the opponent has begun the slide but has not yet established full north-south alignment with a deep shoulder seat
 - **Targets**: [[Positions/Side Control/Kuzure Kesa Gatame]]
 - **If successful**: The turn disrupts the compression angle and may force the opponent back to Kuzure Kesa Gatame to re-establish control
-- **Risk**: Turning into the opponent can expose your back if the bridge is poorly timed or they anticipate the direction
+- **Risk**: Turning into the opponent can expose your back if the bridge is poorly timed or they anticipate the direction. Once both sides of your neck are pressed, tap.
 
 ### 4. Roll toward the choking arm and immediately recover guard with hip movement and knee insertion
 
 - **When to use**: When the choke is partially set and other defensive options have failed, as a last-resort escape before full lock
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: You recover to closed guard with the attacker between your legs, fully neutralizing the choke threat
-- **Risk**: The roll may tighten the choke momentarily before it relieves pressure, and a failed roll leaves you in a worse position with depleted energy
+- **Risk**: The roll may tighten the choke momentarily before it relieves pressure, and a failed roll leaves you in a worse position with depleted energy. Once both sides of your neck are pressed, do not roll: tap.
 
 
 
@@ -304,7 +304,7 @@ Defending the North-South Choke from Kuzure Kesa Gatame demands early recognitio
 <p class="section-subtitle">How do you escape North-South Choke from Kuzure Kesa Gatame?</p>
 
 - Frame on the opponent's hip with your free arm and shrimp your hips away to create enough space to insert a knee and recover to half guard or closed guard before the choking position is established
-- Roll toward the choking arm side to relieve shoulder pressure, then use the momentum to work to turtle or initiate a scramble back to guard
+- Before both sides of your neck are pressed, roll toward the choking arm side to relieve shoulder pressure, then use the momentum to work to turtle or initiate a scramble back to guard
 - Extract the near arm from the trap and immediately establish dual frames on hip and shoulder to prevent any further transition toward north-south
 
 
@@ -368,10 +368,10 @@ Frame on the opponent's hip early to block the rotational slide entirely, forcin
 Partner slowly demonstrates the choking arm thread and transition from Kuzure Kesa Gatame at 10% speed. Defender practices recognizing each telegraph cue: arm feed, knee walk, shoulder shift, far arm control. No resistance, pure pattern recognition. 15 repetitions per side with verbal identification of each cue.
 
 **Phase 2: Frame Development** - Building defensive frame sequences against the transition
-Partner attempts the choke entry at 30% speed with light pressure. Defender practices the full defensive sequence: frame on hip, fight the threading arm, shrimp hips. Focus on frame placement accuracy and timing. Partner pauses at each stage to allow defender to feel the correct frame positions. Progress to 50% speed as frames become reliable.
+Partner attempts the choke entry at 30% speed with light pressure. Defender practices the full defensive sequence: frame on hip, fight the threading arm, shrimp hips. Focus on frame placement accuracy and timing. Partner pauses at each stage to allow defender to feel the correct frame positions. Progress to 50% speed as frames become reliable. Your partner stops before the squeeze.
 
 **Phase 3: Escape Execution Under Pressure** - Completing escapes against progressive resistance
-Partner applies 50-70% resistance with realistic pressure. Defender practices full escape sequences from early, mid, and late-stage setups. Include the roll escape and guard recovery as options when framing fails. Emphasis on remaining calm under chest pressure and executing techniques methodically rather than explosively.
+Partner applies 50-70% resistance with realistic pressure. Defender practices full escape sequences from early, mid, and late-stage setups. Include the roll escape and guard recovery as options when framing fails. Emphasis on remaining calm under chest pressure and executing techniques methodically rather than explosively. Tap as soon as both sides of your neck are pressed.
 
 **Phase 4: Live Positional Sparring** - Integrating defense into free rolling from Kuzure Kesa Gatame
 Full resistance positional sparring starting from Kuzure Kesa Gatame. Defender must read whether the opponent is attacking the choke or other submissions and respond appropriately. Practice tapping early when caught and resetting rather than fighting through locked chokes. 3-minute rounds with position reset on escape or submission.

@@ -67,7 +67,7 @@
       "Monitor partner for injury after release—check shoulder mobility, pain level, and range of motion before continuing"
     ],
     "training_restrictions": [
-      "Never apply full rotational pressure in training—stop when partner signals discomfort or you feel joint resistance at end range",
+      "Never turn the arm past the first firm resistance, neither in training nor in competition—stop there, or earlier if your partner signals discomfort",
       "Beginners should drill the grip sequence and positioning without finishing pressure until movement patterns are established",
       "Avoid training with explosive or jerking application—always use slow, controlled pressure even when drilling at speed",
       "Ensure training partner has at least one hand free to tap at all times during drilling and sparring",
@@ -121,7 +121,7 @@
     },
     {
       "variation_name": "High-Elbow Americana Finish",
-      "description": "Modified finish where you drive the opponent's elbow higher toward their head before initiating the rotation, increasing the shoulder rotation angle and reducing the available space for defensive grip anchoring. Particularly effective against flexible opponents.",
+      "description": "Modified finish where you drive the opponent's elbow higher toward their head before initiating the rotation, increasing the shoulder rotation angle and reducing the available space for defensive grip anchoring. Particularly effective against flexible opponents. At this angle the shoulder comes to its end sooner: turn even more slowly and stop at the first firm resistance.",
       "when_to_use": "When the opponent has flexible shoulders and the standard paint-the-mat angle generates insufficient tap pressure at normal range"
     }
   ],
@@ -218,7 +218,7 @@
       {
         "step_number": 6,
         "action": "Shift weight onto opponent's shoulder",
-        "description": "Transfer additional chest weight onto the opponent's near shoulder to pin it flat against the mat. This weight transfer is critical—a shoulder that can lift or rotate absorbs the rotational force and prevents the submission from reaching the breaking point. Your chest should feel heavy directly over their deltoid.",
+        "description": "Transfer additional chest weight onto the opponent's near shoulder to pin it flat against the mat. This weight transfer is critical—a shoulder that can lift or rotate absorbs the rotational force and the lock has no effect. Your chest should feel heavy directly over their deltoid.",
         "timing": "Simultaneous with elbow pin—continuous pressure throughout"
       },
       {
@@ -230,7 +230,7 @@
       {
         "step_number": 8,
         "action": "Apply finishing rotation, then hold",
-        "description": "Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. At firm resistance in the joint, hold there and wait for the tap. The breaking point is reached when the wrist approaches hip level and the elbow is elevated significantly above the mat surface.",
+        "description": "Continue the arc motion, externally rotating the shoulder joint by driving the wrist further toward the hip and the elbow toward the ceiling. Apply steady, progressive pressure—never spike or jerk. At firm resistance in the joint, hold there and wait for the tap. In a stiff shoulder that comes early, long before the wrist is at hip level.",
         "timing": "Progressive—stop immediately upon tap signal"
       }
     ],
@@ -238,7 +238,7 @@
       {
         "counter": "Opponent straightens arm to prevent figure-four grip from locking",
         "effectiveness": "High",
-        "your_response": "Immediately transition to armbar—the straight arm is perfectly positioned for armbar attack from the 3-4 Mount angle. Maintain wrist control and swing your leg over their face.",
+        "your_response": "Immediately transition to armbar—the straight arm is perfectly positioned for armbar attack from the 3-4 Mount angle. Maintain wrist control, swing your leg over their face and sit back slowly, because the arm is straight already.",
         "targets_outcome": "Mount/Top"
       },
       {
@@ -263,7 +263,7 @@
     "common_errors": [
       {
         "error": "Lifting own elbow off the mat during figure-four setup, creating slack in the grip",
-        "consequence": "Slack in the figure-four allows the opponent to retract their arm, strip the grip, or create rotational space that prevents the submission from reaching the breaking point",
+        "consequence": "Slack in the figure-four allows the opponent to retract their arm, strip the grip, or create rotational space that makes the lock useless",
         "correction": "Keep both elbows squeezed tight together throughout the figure-four—the grip should feel like a solid clamp with zero space between your elbows and the opponent's arm"
       },
       {
@@ -279,7 +279,7 @@
       {
         "error": "Rushing the rotational finish by jerking or spiking the shoulder joint",
         "consequence": "Rapid application risks serious injury to the opponent's rotator cuff and shoulder capsule before they can tap, and may result in disqualification in competition",
-        "correction": "Apply slow, progressive rotational pressure over 3-5 seconds minimum. The paint-the-mat motion should be smooth and continuous, never explosive or sudden."
+        "correction": "Apply slow, progressive rotational pressure over 3-5 seconds minimum, in competition too, and stop at the first firm resistance. The paint-the-mat motion should be smooth and continuous, never explosive or sudden."
       },
       {
         "error": "Attacking the far arm instead of the near arm from the 3-4 Mount position",
@@ -301,22 +301,22 @@
       {
         "phase": "Phase 2: Position Integration",
         "focus": "Americana from 3-4 Mount with compliant partner",
-        "description": "Establish 3-4 Mount on a compliant partner and practice the full sequence from mount consolidation through wrist pin, threading, figure-four lock, to finishing rotation. Focus on maintaining chest pressure throughout and not lifting weight during the grip phases. Partner does not resist."
+        "description": "Establish 3-4 Mount on a compliant partner and practice the full sequence from mount consolidation through wrist pin, threading, figure-four lock, to a slow finishing rotation that stops at the first firm resistance. Focus on maintaining chest pressure throughout and not lifting weight during the grip phases. Partner does not resist."
       },
       {
         "phase": "Phase 3: Chain Attacks",
         "focus": "Submission branching from Americana defense reactions",
-        "description": "Partner applies specific defenses: straighten arm (switch to armbar), bridge toward attacking side (absorb and continue), grab own belt (strip and reattempt), turn away (transition to back take). Develop recognition of each defensive reaction and the correct offensive response."
+        "description": "Partner applies specific defenses: straighten arm (switch to armbar), bridge toward attacking side (absorb it without turning the arm, then go on slowly), grab own belt (strip and reattempt), turn away (transition to back take). Develop recognition of each defensive reaction and the correct offensive response."
       },
       {
         "phase": "Phase 4: Progressive Resistance",
         "focus": "Finishing under increasing defensive pressure",
-        "description": "Apply the Americana from 3-4 Mount against increasing resistance—start at 30% and build to 80%. Partner uses varied defenses including grip anchoring, bridging, straightening arm, and hip escaping. Adjust finishing mechanics in real-time based on defensive responses."
+        "description": "Apply the Americana from 3-4 Mount against increasing resistance—start at 30% and build to 80%. Partner uses varied defenses including grip anchoring, bridging, straightening arm, and hip escaping. Adjust finishing mechanics in real-time based on defensive responses. However hard they defend, turn slowly and stop at the first firm resistance."
       },
       {
         "phase": "Phase 5: Competition Application",
         "focus": "Live implementation and success rate tracking",
-        "description": "Focused sparring rounds starting from 3-4 Mount. Track Americana attempt rate and finishing success. Identify which defensive patterns you encounter most frequently and refine your chain attacks. Apply under time pressure with realistic resistance and competition intensity."
+        "description": "Focused sparring rounds starting from 3-4 Mount. Track Americana attempt rate and finishing success. Identify which defensive patterns you encounter most frequently and refine your chain attacks. Apply under time pressure with realistic resistance and competition intensity. In live rounds too: press slowly, stop at the first firm resistance, and let go at the tap."
       }
     ],
     "flashcards": [
@@ -367,7 +367,7 @@
       },
       {
         "question": "At what point in the Americana sequence does escape become nearly impossible for the defender?",
-        "answer": "Escape becomes extremely difficult once the figure-four grip is fully locked with zero slack and the opponent's elbow is pinned to the mat at approximately 90 degrees. Before this point, the defender can retract the arm, strip the grip, or create rotational space. After the grip locks and elbow pins, the mechanical advantage shifts decisively to the attacker—the lever system of the figure-four prevents arm retraction, and the mounted weight prevents the shoulder rotation needed to relieve pressure. The defender's only remaining options are grip anchoring and explosive bridging, both of which have low success rates against a properly locked Americana.",
+        "answer": "Escape becomes extremely difficult once the figure-four grip is fully locked with zero slack and the opponent's elbow is pinned to the mat at approximately 90 degrees. Before this point, the defender can retract the arm, strip the grip, or create rotational space. After the grip locks and elbow pins, the mechanical advantage shifts decisively to the attacker—the lever system of the figure-four prevents arm retraction, and the mounted weight prevents the shoulder rotation needed to relieve pressure. What is left to the defender is one try before the arm turns, and then the tap.",
         "safety_critical": false,
         "answer_line": "Grip locked, elbow pinned at 90°",
         "distractors": {
@@ -397,7 +397,7 @@
       },
       {
         "question": "What is the most common finishing error that lets opponents escape the Americana from 3-4 Mount?",
-        "answer": "The most common finishing error is lifting your chest weight off the opponent's shoulder during the rotation phase. When the attacker sits upright to apply more arm force, the opponent's shoulder lifts off the mat and gains rotational freedom. This rotational freedom absorbs the external rotation force of the figure-four, preventing the submission from reaching the breaking point. The opponent can then rotate their shoulder enough to relieve pressure and work their arm free. The correction is maintaining heavy chest pressure directly on the near shoulder throughout the entire finishing arc—your sternum should stay pressed into their deltoid from grip lock through tap.",
+        "answer": "The most common finishing error is lifting your chest weight off the opponent's shoulder during the rotation phase. When the attacker sits upright to apply more arm force, the opponent's shoulder lifts off the mat and gains rotational freedom. This rotational freedom absorbs the external rotation force of the figure-four, and the lock has no effect. The opponent can then rotate their shoulder enough to relieve pressure and work their arm free. The correction is maintaining heavy chest pressure directly on the near shoulder throughout the entire finishing arc—your sternum should stay pressed into their deltoid from grip lock through tap.",
         "safety_critical": false,
         "answer_line": "Chest weight lifts off the shoulder",
         "distractors": {
@@ -487,7 +487,7 @@
   "defender": {
     "name": "from 3-4 Mount Defender",
     "description": "Against the Americana from 3-4 Mount, pull your near elbow to your ribs before the grip locks. Bridge toward the attacking side or recover half guard.",
-    "overview": "Defending the Americana from 3-4 Mount requires recognizing the attack early and acting before the figure-four grip locks. Once the figure-four is secured with your elbow pinned, escape options narrow dramatically—the asymmetric mount pressure makes bridging less effective than from standard mount, and the attacker's posted leg provides a stable base that resists your defensive movement. Your primary defensive window occurs during the wrist pin and arm threading phases, when the attacker's grip is not yet complete and their attention shifts from mount maintenance to submission setup.\n\nKeep your elbows tight to your ribs at all times, never allowing your near arm to be pinned flat beside your head. Use the attacker's focus on the submission to create hip movement for escape. If the figure-four locks, your remaining options are gripping your own lapel to anchor against the rotation, bridging explosively toward the attacking side to disrupt their finishing angle, or turning into the attacker to close the rotational space needed for the paint-the-mat motion. Early recognition and immediate defensive action determine whether you survive this position or concede the tap.",
+    "overview": "Defending the Americana from 3-4 Mount requires recognizing the attack early and acting before the figure-four grip locks. Once the figure-four is secured with your elbow pinned, escape options narrow dramatically—the asymmetric mount pressure makes bridging less effective than from standard mount, and the attacker's posted leg provides a stable base that resists your defensive movement. Your primary defensive window occurs during the wrist pin and arm threading phases, when the attacker's grip is not yet complete and their attention shifts from mount maintenance to submission setup.\n\nKeep your elbows tight to your ribs at all times, never allowing your near arm to be pinned flat beside your head. Use the attacker's focus on the submission to create hip movement for escape. If the figure-four locks and the arm does not turn yet, you have one try: grip your own lapel to anchor against the rotation and turn into the attacker to close the space for the paint-the-mat motion, without an explosive move. If the arm turns, tap. Early recognition and immediate defensive action determine whether you survive this position or concede the tap.",
     "key_principles": [
       "Keep elbows glued to your ribs at all times—never allow your near arm to extend or be pinned flat beside your head where it becomes isolated",
       "Recognize the wrist pin as the first warning signal and immediately retract or anchor the threatened arm before the attacker can begin threading",
@@ -526,16 +526,16 @@
       },
       {
         "action": "Grab own lapel, belt, or shorts with threatened hand to anchor against rotational pressure",
-        "when_to_use": "Last-resort option when the figure-four is already locked—creates an anchor point that prevents the paint-the-mat finishing motion",
+        "when_to_use": "At once when the figure-four locks and before the arm turns: one try—the anchor point holds off the paint-the-mat finishing motion",
         "targets_outcome": "3-4 Mount/Top",
         "if_successful": "Stalls the submission and forces the attacker to strip the grip, buying time and potentially opening other defensive windows",
-        "risk": "Anchoring is temporary—skilled attackers will eventually strip the grip through elbow repositioning or angle changes"
+        "risk": "Anchoring is temporary—skilled attackers will eventually strip the grip through elbow repositioning or angle changes; if your grip opens and the hand moves on, tap"
       }
     ],
     "escape_paths": [
       "Hip escape toward the posted leg side during the wrist pin or threading phase to recover half guard before the figure-four establishes",
       "Bridge toward the attacking side combined with arm retraction to disrupt the setup and create space for elbow escape",
-      "Grab own lapel to anchor against rotation, then use the attacker's grip-stripping attempts as windows for bridging and turning to recover guard"
+      "Grab own lapel to anchor against rotation, then use the attacker's grip-stripping attempts as windows for bridging and turning to recover guard; if your grip opens and the hand moves on, tap"
     ],
     "favorable_outcomes": [
       {
@@ -602,9 +602,9 @@
       },
       {
         "question": "At what stage of the Americana should you tap, and what happens if you tap too late?",
-        "answer": "Tap as soon as you feel significant rotational pressure on your shoulder that you cannot escape through technique. Do not wait for pain—the transition from discomfort to rotator cuff tear happens within 1-2 seconds once the joint reaches end-range under the figure-four's leverage. Late tapping can result in rotator cuff tears requiring 3-6 months of recovery and potential surgery, glenohumeral joint capsule damage causing chronic shoulder instability, and AC joint injuries that limit training for weeks. Tap early and often—you can always rework the escape from the earlier phases. No training session is worth a torn rotator cuff.",
+        "answer": "Tap as soon as your shoulder begins to turn and you cannot stop it at once. Do not wait for pain—the transition from discomfort to rotator cuff tear happens within 1-2 seconds once the joint reaches end-range under the figure-four's leverage. Late tapping can result in rotator cuff tears requiring 3-6 months of recovery and potential surgery, glenohumeral joint capsule damage causing chronic shoulder instability, and AC joint injuries that limit training for weeks. Tap early and often—you can always rework the escape from the earlier phases. No round is worth a torn rotator cuff.",
         "safety_critical": true,
-        "answer_line": "Tap at strong rotation, before pain",
+        "answer_line": "Tap when you cannot stop the turn",
         "distractors": {
           "plausible": [
             "Tap only if the shoulder aches",
@@ -617,7 +617,7 @@
       },
       {
         "question": "They have the Americana figure-four but haven't begun rotating—what escapes remain?",
-        "answer": "With the figure-four locked but rotation not yet started, you have a narrow window: immediately grab your own lapel or belt with the trapped hand to create an anchor point that resists the painting motion. Simultaneously bridge explosively toward the attacking side to disrupt their finishing angle and compromise their chest pressure on your shoulder. If the bridge creates space, use it to hip escape toward the posted leg side. You can also attempt to turn your body into the attacker, closing the rotational space needed for the paint-the-mat motion. These options have moderate success rates but are your best remaining defenses.",
+        "answer": "With the figure-four locked but rotation not yet started, you have a narrow window: immediately grab your own lapel or belt with the trapped hand to create an anchor point that resists the painting motion. At the same time bridge toward the attacking side, with your elbow close to your ribs and without a jerk, to disrupt their finishing angle and take their chest pressure off your shoulder. If the bridge creates space, use it to hip escape toward the posted leg side. You can also attempt to turn your body into the attacker, closing the rotational space needed for the paint-the-mat motion. That is one try: as soon as the arm turns and you cannot stop it, tap.",
         "safety_critical": false,
         "answer_line": "Anchor a grip, bridge to their side",
         "distractors": {
@@ -665,7 +665,7 @@
       {
         "phase": "Phase 4: Counter-Positioning",
         "focus": "Combining defense with positional improvement",
-        "description": "Full-speed defensive drilling where successful defense must lead to immediate positional improvement—recover half guard, insert knee shield, or begin hip escape sequence. Never defend and stay flat. Every successful defense transitions into an escape attempt. Track which defensive responses create the best positional outcomes."
+        "description": "Full-speed defensive drilling where successful defense must lead to immediate positional improvement—recover half guard, insert knee shield, or begin hip escape sequence. The attacker turns the arm slowly, and you tap as soon as you cannot stop it. Never defend and stay flat. Every successful defense transitions into an escape attempt. Track which defensive responses create the best positional outcomes."
       }
     ],
     "clips": [

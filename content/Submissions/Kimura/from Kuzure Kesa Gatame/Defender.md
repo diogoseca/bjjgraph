@@ -33,7 +33,7 @@ description: "Defend and escape the Kimura from Kuzure Kesa Gatame. Recognition 
     {
       "@type": "HowToStep",
       "name": "Turn into the attacker and work to recover closed guard during the submission attempt",
-      "text": "After the figure-four is established but before significant rotation has begun—use the attacker's grip commitment to create turning space If successful: Recovers guard position where the Kimura is substantially harder to finish due to hip mobility and distance management",
+      "text": "After the figure-four is established but before the arm turns—use the attacker's grip commitment to create turning space; once it turns and you cannot stop it, tap If successful: Recovers guard position where the Kimura is substantially harder to finish due to hip mobility and distance management",
       "position": 3
     }
   ],
@@ -218,7 +218,7 @@ Defending the Kimura from Kuzure Kesa Gatame requires early recognition and imme
 - Recognize the submission attempt during grip acquisition—not after the figure-four is locked
 - Time escape attempts to the attacker's weight shifts when they reach for your wrist
 - Turn toward the attacker rather than away to reduce rotational angle and enable guard recovery
-- Tap immediately when rotation reaches behind your back—no effective defense exists past this point
+- Tap as soon as the arm turns and you cannot stop it, at the latest when the wrist goes behind your back—no effective defense exists past this point
 
 
 </section>
@@ -247,7 +247,7 @@ Defending the Kimura from Kuzure Kesa Gatame requires early recognition and imme
 
 ### 3. Turn into the attacker and work to recover closed guard during the submission attempt
 
-- **When to use**: After the figure-four is established but before significant rotation has begun—use the attacker's grip commitment to create turning space
+- **When to use**: After the figure-four is established but before the arm turns—use the attacker's grip commitment to create turning space; once it turns and you cannot stop it, tap
 - **Targets**: [[Positions/Closed Guard]]
 - **If successful**: Recovers guard position where the Kimura is substantially harder to finish due to hip mobility and distance management
 - **Risk**: Turning incorrectly or too late can accelerate the shoulder rotation and worsen the submission danger
@@ -263,8 +263,8 @@ Defending the Kimura from Kuzure Kesa Gatame requires early recognition and imme
 <p class="section-subtitle">How do you escape Kimura from Kuzure Kesa Gatame?</p>
 
 - Bridge toward posting leg during grip acquisition, recover trapped arm, and re-establish guard
-- Turn into the attacker to recover closed guard, using hip mobility to neutralize the Kimura grip
-- Straighten the trapped arm explosively to prevent figure-four connection, then immediately frame and hip escape
+- Before the arm turns, turn into the attacker to recover closed guard, using hip mobility to neutralize the Kimura grip
+- Keep the elbow on your ribs and the hand on your own belt to prevent figure-four connection, then immediately frame and hip escape
 
 
 </section>
@@ -302,12 +302,12 @@ Turn your entire body toward the attacker during their grip transition, thread y
 ### 3. Delaying the tap when rotation has already reached behind the back
 
 - **Consequence**: Shoulder damage occurs rapidly once the wrist passes behind the back plane—waiting even one additional second can cause labral tears or rotator cuff injury requiring months of recovery
-- **Correction**: Tap immediately when you feel rotation reaching behind your back. There is no effective defensive technique available at this stage and the risk-reward is catastrophic
+- **Correction**: Tap as soon as you cannot stop the rotation, at the latest when you feel it reaching behind your back. There is no effective defensive technique available at this stage and the risk-reward is catastrophic
 
 ### 4. Using only arm strength to resist the rotation without engaging hip movement
 
 - **Consequence**: Arm muscles fatigue quickly against the attacker's full body rotation, leading to a delayed but inevitable submission with accumulated shoulder strain
-- **Correction**: Engage your entire body by turning your hips toward the attacker, which structurally resists the rotation far more effectively than isolated arm strength
+- **Correction**: Before the arm turns, turn your hips toward the attacker with your whole body, which keeps the turn from starting far better than arm strength alone. Once the arm turns and you cannot stop it, tap
 
 
 
@@ -323,13 +323,13 @@ Turn your entire body toward the attacker during their grip transition, thread y
 Partner establishes Kuzure Kesa Gatame and randomly initiates the Kimura grip. Practice recognizing the initiation cue and immediately activating your defensive grip. Build reaction speed through high-repetition drilling until the defensive response becomes automatic.
 
 **Defensive Grip Resistance** - Maintaining grip integrity under progressive pressure
-Partner has established the figure-four grip. Practice maintaining your defensive belt or pants grip while they apply progressively increasing rotational pressure. Learn where your grip breaks down and develop strategies for reinforcing it under load.
+Partner has established the figure-four grip. Practice maintaining your defensive belt or pants grip while they hold the lock still and only lean on it lightly. Tap as soon as your grip opens or your shoulder begins to turn.
 
 **Escape Integration** - Combining defense with escape sequences
 Partner attempts the full Kimura sequence from grip acquisition through finish. Practice transitioning from defensive grip to guard recovery by turning into the attacker. Progressively increase partner resistance from 50% to full competition intensity. Partner turns slowly and stops at the first firm resistance; tap as soon as you cannot stop the turn.
 
 **Live Defensive Sparring** - Full resistance defense and safe tapping
-Start in Kuzure Kesa Gatame bottom with partner pursuing the Kimura at full resistance. Practice all defensive options including prevention, grip fighting, guard recovery, and recognizing when to tap safely. Track escape success rate and identify technical gaps.
+Start in Kuzure Kesa Gatame bottom with partner pursuing the Kimura at full resistance. Practice all defensive options including prevention, grip fighting, guard recovery, and recognizing when to tap safely. Track escape success rate and identify technical gaps. The attacker turns the arm slowly, and you tap as soon as you cannot stop it.
 
 
 

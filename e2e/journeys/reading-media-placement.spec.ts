@@ -141,7 +141,7 @@ for (const [path, width, fixture] of [
     // reopen around a live player, the Resume press, and, with no moveBefore, the pause-before-append move that rebinds only
     // on Resume): a playing clip now lives in the theater, never in the host the reader closes or moves. Kept: closing and
     // reopening Videos keeps the host and starts nothing. `pauseLandFilm` keeps its own pin below; `resumeFilm` and
-    // `_landFilmMoved` now serve no state a press can reach (tests/artifacts/video_theater_mutants.json, retired rows).
+    // _landFilmMoved now serve no state a press can reach (tests/artifacts/video_theater_mutants.json, retired rows).
     const events = await page.evaluate(() => (window as any).__mediaEvents.length)
     await page.locator('[data-section-toggle=videos]').scrollIntoViewIfNeeded()
     await j.clickByMouse('[data-section-toggle=videos]', 'close a seatless article\'s videos')
@@ -287,19 +287,21 @@ test('same-seat hydration retains the host; a role change retires it', async ({ 
 // kept claims are unchanged; the video cards' A journey pins the stage's sizes. STALE CONTRACT (D-368's
 // phone order): U52 b puts the question straight after Moves, and the current card follows its backs.
 // #346's review, finding 3 (reproduced before the fix: a 19px jump at 1,024, 1,100 and 1,151px). With Moves closed the asking line
-// is not in the Moves band, so the film starts on the question, which opens downward. Control: film-ask-step-without-moves
-// (tests/artifacts/article_sections_mutants.mjs).
-test('#346 review, finding 3: with Moves closed, taking the question up moves the film nowhere (1100x900)', async ({ page }) => {
+// is not in the Moves band, so the film started on the question, which opens downward. v1.435.0: the film is over the question, so the page scrolls to the
+// opened card and the film keeps its place on the page. In a story and a live catch it is beside the question as before (`_fold`, asked for by the
+// app's own switch), and there its control, film-ask-step-without-moves, is red.
+for (const beside of [false, true]) test(`#346 review, finding 3: with Moves closed, taking the question up moves the film nowhere (1100x900${beside ? ", the film beside it" : ""})`, async ({ page }) => {
   await page.setViewportSize({ width: 1100, height: 900 })
   const j = journey(page)
   await j.boot(PATH, { beforeNavigate: async () => { await page.route('**/static/neural/content/*.json', route => route.continue()) } })
   await expect(page.locator('[data-land-film]')).toBeVisible()
+  if (beside) await page.evaluate(() => { const a = (window as any).__neural; a._fold = () => false; a._reader.layoutNow() })
   await j.readerLayoutSettled()
   await page.locator('[data-hand-close]').evaluate(e => e.scrollIntoView({ block: 'center' })); await j.readerLayoutSettled()
   await j.clickByMouse('[data-hand-close]', 'close Moves with its own ✕')
   await j.readerLayoutSettled()
-  const film = () => page.evaluate(() => (window as any).__neural._landFilmEl.getBoundingClientRect().top)
-  expect(await page.evaluate(() => (window as any).__neural._reader.game.dataset.mediaLayout), 'premise: the film is beside the question').toBe('side-by-side')
+  const film = () => page.evaluate(() => { const a = (window as any).__neural; return a._landFilmEl.getBoundingClientRect().top + a._reader.root.scrollTop })
+  expect(await page.evaluate(() => (window as any).__neural._reader.game.dataset.mediaLayout), 'premise: where the film is').toBe(beside ? 'side-by-side' : 'stacked')
   const asking = await film()
   await j.openQuestion()
   expect(Math.abs(await film() - asking), 'taking the question up moves the film nowhere, with Moves closed').toBeLessThan(1.5)
@@ -341,29 +343,19 @@ for (const width of [1366, 390]) {
       return { same: a._landFilmEl === w.__placementHost, hosts: document.querySelectorAll('[data-land-film]').length,
         home: a._landFilmEl.parentElement === r.mediaHome, lifted: !!r.videoCard,
         together: r.mediaHome.parentElement === r.game && card.parentElement === r.game && row.parentElement === r.game,
-        // U104: in columns the film starts level with the asking line, which lives in the Moves row's bottom band, so the film's box
-        // meets the row's empty band. The claim is that it covers no card and no choice, and that a press on it is its own.
-        // Stacked, the film is under the row and the stricter claim, no shared pixel with the row's box at all, still holds (finding 8).
-        layout: r.game.getAttribute('data-media-layout'), overlap: meet(m, c) || (r.game.getAttribute('data-media-layout') === 'side-by-side'
-          ? [...row.querySelectorAll('[data-tech]')].some((el: Element) => meet(m, el.getBoundingClientRect())) : meet(m, h)),
+        // v1.435.0: the film stands between the row and the question at every width: no shared pixel with either box.
+        layout: r.game.getAttribute('data-media-layout'), overlap: meet(m, c) || meet(m, h),
         filmPressed: [2, 8, 16].every(dy => a._landFilmEl.contains(document.elementFromPoint(m.left + m.width / 2, m.top + dy))),
         media: { x: m.x, w: m.width, h: m.height, top: m.top, bottom: m.bottom }, card: { x: c.x, y: c.y, bottom: c.bottom, right: c.right }, hand: { top: h.top, bottom: h.bottom },
-        ask: card.hasAttribute('data-land-ask'), askGap: card.querySelector('[data-land-ask-text]')?.getBoundingClientRect().top - Math.max(...[...row.querySelectorAll('[data-tech]')].map((el: Element) => el.getBoundingClientRect().bottom)),
-        gap: card.classList.contains('ng-land-deck') ? 16 : a.isMobile() ? 8 : 12,
-        backs: 3 * (a._landStackEl?.childElementCount || 0), position: getComputedStyle(a._landFilmEl).position }
+        ask: card.hasAttribute('data-land-ask'), scroll: r.root.scrollTop, position: getComputedStyle(a._landFilmEl).position }
     })
     const g = await geometry()
-    // VIDEO3: the collapsed hint belongs inside the desktop choices band; the
-    // film follows it. The expanded question retains the original paired layout.
-    // U104, U108 a (owner, 2026-11-09): from 1,024px the film is the right column, beside the question, not under it.
-    expect(g).toMatchObject({ same: true, hosts: 1, home: true, lifted: false, together: true, overlap: false, filmPressed: true, ask: true, layout: width > 640 ? 'side-by-side' : 'stacked', position: 'relative' })
+    // v1.435.0: the film follows the choices and the question the film, each at the parts' step, asking or taken up, at both widths. WAS: the
+    // question 6px under the choices (VIDEO1; on a computer in their own band, VIDEO3), the film under it or, from 1,024px, beside it (U104).
+    expect(g).toMatchObject({ same: true, hosts: 1, home: true, lifted: false, together: true, overlap: false, filmPressed: true, ask: true, layout: 'stacked', position: 'relative' })
     expect(g.media.h).toBeGreaterThanOrEqual(width > 640 ? 241.42 : 219.93)
-    if (width > 640) {
-      expect(g.card.y, 'VIDEO3 the hint lies inside the choices band').toBeGreaterThanOrEqual(g.hand.top)
-      expect(g.card.bottom, 'VIDEO3 the hint lies inside the choices band').toBeLessThanOrEqual(g.hand.bottom)
-    }
-    expect(g.askGap, 'VIDEO1 the ask follows the visible Moves cards at the 6px section token').toBeCloseTo(6, 1)
-    if (width <= 640) expect(g.media.top - g.card.bottom - g.backs, 'the current card follows the question (and its backs) at one gap').toBeCloseTo(g.gap, 1)
+    expect(g.media.top - g.hand.bottom, 'the current card follows the choices at the parts\' step').toBeCloseTo(16, 1)
+    expect(g.card.y - g.media.bottom, 'the question follows the current card at the parts\' step').toBeCloseTo(16, 1)
     // FLAKY1 (v1.408.3): the churn pass runs on a page at REST, once every finite animation in the document has ended. The map
     // player's crowd fade is one: its `visibility` turns hidden 0.2 s after `data-crowd`, and the reader read it in its band. The
     // 0.2 s used to end after this pass on a slow runner only (one CI run in eight, 5 of 20 here), so the claim was a lottery; it
@@ -406,24 +398,14 @@ for (const width of [1366, 390]) {
       }
     })
     expect(churn).toEqual({ calls: 1, writes: 0, sets: 0 })
-    await j.clickByMouse('[data-land-ask-go]')
+    await j.scrollTo('[data-land-ask-go]'); await j.clickByMouse('[data-land-ask-go]')
     await j.readerLayoutSettled()
     const expanded = await geometry()
-    expect(expanded).toMatchObject({ same: true, hosts: 1, home: true, lifted: false, together: true, overlap: false, ask: false, layout: width > 640 ? 'side-by-side' : 'stacked', position: 'relative' })
-    expect(expanded.card.y - expanded.hand.bottom, 'the expanded question follows Moves at one gap').toBeCloseTo(expanded.gap, 1)
-    if (width > 640) {
-      // v1.253.0 (owner, 2026-11-09): the tease spans the row and the film starts under it, so beside the expanded question it
-      // starts one tease line lower (the "moves the film nowhere" claim below is the one that matters).
-      expect(expanded.media.top - expanded.card.y, 'the current card starts within one tease line under the expanded question').toBeGreaterThanOrEqual(0)
-      expect(expanded.media.top - expanded.card.y, 'the current card starts within one tease line under the expanded question').toBeLessThanOrEqual(30)
-      // U104, U108 a (owner, 2026-11-09, replacing the film 60px left of the question): the film is the right column, past the
-      // open face's 52px lane for the deck's arrows, and taking the question up moved it nowhere.
-      expect(expanded.media.x - expanded.card.right, 'beside it, right of the face and its arrows\' lane').toBeGreaterThanOrEqual(52)
-      // Measured 1px in round 1 (1.02 here), against 461 to 494px before U104: within a pixel, never a jump.
-      expect(Math.abs(expanded.media.top - g.media.top), 'U104: taking the question up moves the film nowhere').toBeLessThan(1.5)
-    } else {
-      expect(expanded.media.top - expanded.card.bottom - expanded.backs, 'the current card follows the expanded question and its backs at one gap').toBeCloseTo(expanded.gap, 1)
-    }
+    expect(expanded).toMatchObject({ same: true, hosts: 1, home: true, lifted: false, together: true, overlap: false, ask: false, layout: 'stacked', position: 'relative' })
+    expect(expanded.media.top - expanded.hand.bottom, 'and the current card still follows the choices').toBeCloseTo(16, 1)
+    expect(expanded.card.y - expanded.media.bottom, 'the expanded question follows the current card at the same step').toBeCloseTo(16, 1)
+    // the page scrolls to the opened card; on the page itself the film moves nowhere (U104 measured 461 to 494px once)
+    expect(Math.abs(expanded.media.top + expanded.scroll - g.media.top - g.scroll), 'U104: taking the question up moves the film nowhere on the page').toBeLessThan(1.5)
     for (const size of [{ width: 768, height: 1024 }, { width, height: width === 390 ? 844 : 768 }]) {
       await page.setViewportSize(size); await j.advance(100)
     }

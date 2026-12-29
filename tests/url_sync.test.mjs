@@ -38,6 +38,7 @@ function browser(start = "/") {
   const history = { state: null, pushes: 0,
     pushState(state, _t, u) { this.state = state; this.pushes++; url = new URL(u, url); },
     replaceState(state, _t, u) { this.state = state; url = new URL(u, url); } };
+  globalThis.window ??= {};   // a browser has one, and the writer asks it for the statistics library (v1.430.16)
   globalThis.location = location; globalThis.history = history; globalThis.document = { title: "Initial title" };
   return { location, history, go: (p) => { url = new URL(p, url); } };
 }

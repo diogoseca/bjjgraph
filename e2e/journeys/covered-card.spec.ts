@@ -75,6 +75,9 @@ for (const width of [1440, 390]) {
       { asking: true, question: true, go: 1, answers: 0, inert: true, close: true, count: false, clock: false, backs: 0, guides: 0 })
     const before = await state(page)
     expect(before, 'an arriving question has no running clock').toMatchObject({ asking: true, remaining: null })
+    // (at arrival it is under the screen since v1.435.0, and no question's clock runs there: asked again with the line in sight)
+    await j.scrollTo('[data-land-ask-go]', { air: 160 }); await j.advance(300)
+    expect(await state(page), 'an arriving question has no running clock, in sight either').toMatchObject({ asking: true, remaining: null })
     // Letters are INERT while the question asks (they neither answer nor take it up); only
     // Answer for Points or a tap on the question does.
     await page.keyboard.press('a')
@@ -104,7 +107,7 @@ for (const width of [1440, 390]) {
     await expect.poll(async () => (await state(page)).page).toBe(opened.page + 1)
     const next = await state(page)
     expect(next, 'the shown card stays shown across paging, with its own window').toMatchObject({ asking: false, grades: 0 })
-    expect(next.remaining).toBeGreaterThan(0)
+    expect(next.remaining ?? 0, 'its clock begins with the press').toBeGreaterThan(0)
     expect((await face(page)).answers).toBe(3)
     await j.clickByMouse('[data-land-prev]', 'return to the partly used question')
     expect(await state(page)).toMatchObject({ asking: false, remaining: opened.remaining, q: opened.q })
@@ -131,6 +134,8 @@ for (const width of [1440, 390]) {
     // still push it down). Reading declines a LIVE question; it must not decline one still asking.
     // v1.253.0: over an article tile in view. The article's own top now lies under the tease, which spans the choices row from
     // 1,024px (owner, 2026-11-09), so its centre was the tease's Answer for Points: game input, not reading.
+    // v1.435.0: the article begins under the first screen, so the reader has gone down to it first.
+    await j.toArticle()
     const at = await page.evaluate(() => {
       const a = (window as any).__neural, r = a._reader.root.getBoundingClientRect(), art = a._reader.articleEl.getBoundingClientRect()
       const tile = [...a._reader.root.querySelectorAll('[data-reader-body] > .ng-section-card')].map((c: Element) => c.getBoundingClientRect())
@@ -143,8 +148,7 @@ for (const width of [1440, 390]) {
     await j.advance(500)
     expect(await page.evaluate(() => (window as any).__neural._reader.interacting), 'premise: a reading gesture').toBe(true)
     expect((await j.beats()).map(b => b.beat), 'U47 d: scrolling to an asking question does not decline it').not.toContain('land_q_declined')
-    await page.locator(question).scrollIntoViewIfNeeded()
-    await j.readerLayoutSettled()
+    await j.scrollTo(question)
     // U52 b: the link runs inline at the end of the question and its padding gives it a 44px target, which
     // reaches over the line above it; on a two-line question the span's centre is under that target. Tap
     // the question's own words instead: a measured point on its first line, refused unless it hits them.
@@ -290,6 +294,7 @@ test.describe('touch', () => {
     await j.boot('/', { seedRolls: coveredRolls })
     await j.land('Mount Top')
     await j.readerLayoutSettled()
+    await j.toArticle({ touch: true })   // v1.435.0: it begins under the first screen
     const at = await page.evaluate(() => {
       const a = (window as any).__neural, r = a._reader.root.getBoundingClientRect(), art = a._reader.articleEl.getBoundingClientRect()
       const x = Math.round(r.left + r.width / 2), y = Math.round(Math.min(r.bottom - 40, Math.max(art.top + 40, r.top + 200)))
@@ -313,7 +318,13 @@ test.describe('touch', () => {
     await j.dismissReward("dismiss the harness visitor's earned patch")
     await expect(page.locator('.ng-challenge-reward')).toHaveCount(0)
     expect((await state(page)).asking, 'dismissing the notice leaves the question asking').toBe(true)
-    await j.openQuestion()
+    // the throw has run out, and the reader's finger brings the question back (v1.435.0: it is over the article, off the screen by now)
+    await page.waitForFunction(() => { const w = window as any, y = w.__neural._reader.root.scrollTop, still = w.__stillAt === y; w.__stillAt = y; return still }, null, { polling: 120 })
+    await j.scrollTo('[data-land-ask-go]', { touch: true, what: 'Answer for Points' })
+    const go = await centre(page, '[data-land-ask-go]')
+    expect(go, 'Answer for Points is under the finger').toMatchObject({ hit: true, inView: true })
+    await page.touchscreen.tap(go.x, go.y)   // by the same finger: the card forgets a drag at the next touch, not at a mouse's press
+    await expect(page.locator('[data-land-ask-go]')).toHaveCount(0)
     expect((await state(page)).remaining, 'a later take-up gets its clock').toBeGreaterThan(0)
   })
 })

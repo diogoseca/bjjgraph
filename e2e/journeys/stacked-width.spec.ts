@@ -32,7 +32,7 @@ async function opened(page: Page, width: number) {
   await expect(page.locator("[data-land-ask-go]")).toBeVisible()
   await expect(page.locator("[data-land-film]"), "the real film is served").toBeVisible()
   await j.readerLayoutSettled()
-  await j.clickByMouse("[data-land-ask-go]", "Answer for Points")
+  await j.scrollTo("[data-land-ask-go]"); await j.clickByMouse("[data-land-ask-go]", "Answer for Points")
   await j.readerLayoutSettled()
   return page.evaluate(() => {
     const a = (window as any).__neural, r = a._reader, edges = (e: Element | null) => {
@@ -64,7 +64,10 @@ for (const width of [600, 768, 900, 1000]) {
 
 test("U110 a: at 1,024px the columns begin and the cap ends", async ({ page }) => {
   const m = await opened(page, 1024)
-  expect(m.layout, "side by side from 1,024px").toBe("side-by-side")
+  // v1.435.0: the film spans the grid above both columns; the open question takes the left one, with the article's tiles beside it from the same top
+  // (U104 had the film beside the question)
+  expect(m.film, "the film spans the grid").toEqual(m.grid)
+  expect(m.card![1], "the open question is in the left column").toBeLessThan((m.grid![0] + m.grid![1]) / 2)
   expect(m.grid![1] - m.grid![0], "the grid is wider than the stacked cap").toBeGreaterThan(496)
 })
 

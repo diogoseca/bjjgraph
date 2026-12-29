@@ -96,7 +96,7 @@ Within the Gift Wrap attack system, the short choke is the dedicated finishing m
 
 Strategically, this choke creates a cascading dilemma within the Gift Wrap attack system. When the defender commits their only free hand to blocking the forearm from threading under the chin, they lose the ability to create hip escape frames or fight hook removal. When they prioritize positional escape instead, the neck becomes exposed for the choke entry. This forcing function means the attacker can systematically funnel the defender toward submission by alternating between positional pressure and choke threats.
 
-The finishing mechanics rely on shoulder-driven pressure rather than pure arm squeeze. Once the forearm is seated beneath the chin with the blade of the wrist across one carotid artery, the attacker drives their shoulder into the back of the opponent's head while pulling the choking elbow tight to their own ribcage. This creates a vise effect compressing both carotid arteries simultaneously. The choke can produce unconsciousness in eight to twelve seconds once fully locked, making controlled application and immediate tap recognition essential for safe training.
+The finishing mechanics rely on shoulder-driven pressure rather than pure arm squeeze. Once the forearm is seated beneath the chin with the blade of the wrist across one carotid artery, the attacker lowers their shoulder slowly against the back of the opponent's head while pulling the choking elbow tight to their own ribcage. This creates a vise effect compressing both carotid arteries simultaneously. The choke can produce unconsciousness in eight to twelve seconds once fully locked, making controlled application and immediate tap recognition essential for safe training.
 
 **Starting Position**: [[Positions/Gift Wrap]] · **From**: [[Positions/Gift Wrap]] (Top)
 
@@ -160,7 +160,7 @@ The finishing mechanics rely on shoulder-driven pressure rather than pure arm sq
 
 - Thread the choking forearm slowly and methodically - the positional advantage means there is no need to rush and risk losing the arm trap
 
-- Shoulder pressure into the back of the head creates the compression seal, not arm squeeze alone
+- The shoulder behind the head keeps it from moving back, and that closes the choke, not arm squeeze alone
 
 - Maintain chest-to-back connection throughout the choke attempt to prevent the defender from creating rotation angles
 
@@ -184,7 +184,7 @@ The finishing mechanics rely on shoulder-driven pressure rather than pure arm sq
 
 - **Drive shoulder pressure into the occipital bone**: Lower the shoulder of your choking arm slowly against the back of the defender's head, so that the h...
 
-- **Tighten and maintain the choke**: Incrementally increase pressure by expanding your chest into the defender's back while maintaining t...
+- **Tighten and maintain the choke**: Incrementally increase pressure by expanding your chest into the defender's back, with your shoulder...
 
 - **Release upon tap**: The moment you feel or hear a tap signal, or they go limp or quiet, immediately release all choking ...
 
@@ -202,7 +202,7 @@ The finishing mechanics rely on shoulder-driven pressure rather than pure arm sq
 
 - **Attempting to squeeze the choke with arm strength alone without shoulder pressure**
   - Consequence: The choke feels tight but does not produce the bilateral carotid compression needed for a clean finish, leading to a stalemate where the defender can endure the pressure
-  - Correction: Drive the shoulder of the choking arm into the back of the opponent's head while pulling the elbow to your ribcage. The shoulder-to-forearm vise creates far more compression than arm squeeze alone.
+  - Correction: Lower the shoulder of the choking arm slowly against the back of the opponent's head while pulling the elbow to your ribcage. The shoulder-to-forearm vise creates far more compression than arm squeeze alone.
 
 
 </section>
@@ -266,7 +266,7 @@ The finishing mechanics rely on shoulder-driven pressure rather than pure arm sq
 **Standard Forearm Thread from Gift Wrap**: Thread the choking forearm under the chin while the Gift Wrap arm trap immobilizes one defensive arm. Use the free hand to peel the defender's remaining hand away from the neck, then insert the forearm blade across the carotid arteries. (When to use: When the defender is focused on recovering the trapped arm rather than protecting the neck)
 
 
-**Shoulder Crunch Finish**: After seating the forearm, drive the shoulder of the choking arm into the back of the opponent's head while pulling the elbow tight. This creates maximum compression without needing a second arm to complete the choke, keeping the Gift Wrap arm trap fully intact. (When to use: When the defender tucks their chin and you need additional pressure to complete the choke)
+**Shoulder Crunch Finish**: After seating the forearm, lower the shoulder of the choking arm slowly against the back of the opponent's head, so that it cannot move back, while pulling the elbow tight. This closes the choke without a second arm, keeping the Gift Wrap arm trap fully intact. (When to use: When the forearm is already under the chin and the other arm must keep the arm trap)
 
 
 **Gift Wrap to Technical Mount Short Choke**: Transition to technical mount while maintaining the arm trap, then apply the short choke from the mounted position. The mount provides additional weight pressure and makes the choke tighter while eliminating hip escape angles. (When to use: When the defender turns into you during the choke attempt, opening the path to mount)

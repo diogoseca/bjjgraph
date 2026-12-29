@@ -2,7 +2,7 @@ import { expect, test, type Page } from "@playwright/test"
 
 /** v1.231.0 — feedback_owner_rules_reverse_shipped_contracts.
  * Reverses v1.218.1 Inspect / shifted digits and v1.220.0's sheet and 0.6 ratio.
- * D-318 removes Choose/Read: the card commits except for its play circle.
+ * D-318 removes Choose/Read: the card commits except for its film's button, in the picture's corner since v1.432.0 (WAS a circle in its middle).
  * Real mouse input covers the face and play. Synthetic curation flags are
  * test data, served through the real dossier fetch/cache, never a renderer stub.
  * One-host movement and pause/fallback are shared with reading-media-placement.
@@ -68,7 +68,7 @@ for (const width of [320, 390, 768, 1024, 1440]) for (const currentClips of [1, 
 }
 
 for (const [width, height] of [[1440, 900], [390, 844]]) {
-  test(`video choice: only the play circle watches, the card commits (${width}px)`, async ({ page }) => {
+  test(`video choice: only the film's button watches, the card commits (${width}px)`, async ({ page }) => {
     await page.setViewportSize({ width, height })
     const errors: string[] = []; page.on("pageerror", e => errors.push(e.message))
     const j = await boot(page)
@@ -81,10 +81,10 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
     await expect(page.locator(`${CARD} [data-choice-shape]`)).toHaveAttribute("data-choice-shape", "diamond")
     const shortcut = await page.evaluate(() => (window as any).__neural._optionCards.find((c: any) => c.node.t === "Consolidate Mount").num)
     await expect(page.locator(`${CARD} [data-choice-shape] [data-choice-number]`)).toHaveText(shortcut <= 9 ? String(shortcut) : "")
-    const circle = await watch.boundingBox(), media = await page.locator(`${CARD} [data-choice-media]`).boundingBox()
-    expect(circle!.width).toBe(44); expect(circle!.height).toBe(44)
-    expect(circle!.x + 22).toBeCloseTo(media!.x + media!.width / 2, 0)
-    expect(circle!.y + 22).toBeCloseTo(media!.y + media!.height / 2, 0)
+    const button = await watch.boundingBox(), media = await page.locator(`${CARD} [data-choice-media]`).boundingBox()
+    expect(button!.width).toBe(44); expect(button!.height).toBe(44)
+    expect(button!.x + 44, "in the picture's lower corner").toBeCloseTo(media!.x + media!.width, 0)
+    expect(button!.y + 44).toBeCloseTo(media!.y + media!.height, 0)
     await expect(page.locator('[data-choice-group="you"] > div').first()).toContainText("Your moves")
     const before = await state(page)
     await j.clickByMouse(`${CARD} [data-choice-watch]`, "Watch the approved front")
@@ -140,7 +140,7 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
     await expect(frame.locator("[data-choice-shape]")).toHaveAttribute("data-choice-shape", "circle")
     await expect(frame.locator("[data-choice-number]")).toHaveCount(0)
     await expect(frame.locator(".ng-current-title")).toHaveText("Mount")
-    await j.clickByMouse("[data-film-next]", "Next current-node video")
+    await j.scrollTo("[data-land-film]"); await j.clickByMouse("[data-film-next]", "Next current-node video")
     await expect.poll(() => frame.locator(".ng-cliprow").evaluate(el => el.scrollLeft)).toBeGreaterThan(20)
     await expect(frame.locator(".ng-current-title")).toHaveText(before.title)
     await expect(frame.locator("[data-current-film-win]")).toHaveText(before.win)
@@ -159,24 +159,23 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
       const a = (window as any).__neural, media = a._landFilmEl.getBoundingClientRect(), face = a._landEl.getBoundingClientRect(), grid = a._reader.body.getBoundingClientRect()
       return { mediaWidth: media.width, mediaHeight: media.height, reportedHeight: a.currentFilmHeight(), faceWidth: face.width,
         faceLeft: face.left, mediaRight: media.right, gridLeft: grid.left, gridRight: grid.right,
-        // U52 b (superseding D-368's stacked order): stacked, the current card follows the question and its backs
-        // at the parts' step
-        followGap: media.top - face.bottom - 3 * (a._landStackEl?.childElementCount || 0),
-        step: a._landEl.classList.contains("ng-land-deck") ? 16 : a.isMobile() ? 8 : 12,
+        // v1.435.0 (superseding U52 b's stacked order): the question follows the current card, at the parts' step
+        followGap: face.top - media.bottom, step: 16,
         layout: a._reader.game.dataset.mediaLayout, hosts: document.querySelectorAll("[data-land-film]").length }
     })
-    await expect.poll(async () => (await geometry()).layout).toBe(width > 640 ? "side-by-side" : "stacked")
+    await expect.poll(async () => (await geometry()).layout).toBe("stacked")
     const g = await geometry()
     expect(g.hosts).toBe(1)
     expect(g.reportedHeight, "the reader is told the film's measured height").toBe(g.mediaHeight)
     if (width > 640) {
-      // U104, U108 a (owner, 2026-11-09, replacing the film-left stage and its 400px film): the question left and the video right,
-      // each in a column of the article's grid, and the two span the grid. CARDWIDTH (owner, 2026-11-12, v1.263.1): the question's
+      // v1.435.0: the video spans the grid, right under the moves, and the question's column begins under it (U104, U108 a had the two side by
+      // side in the grid's columns). CARDWIDTH (owner, 2026-11-12, v1.263.1): the question's
       // column is its section, the face with one 32px lane per deck arrow inside it, so the film is the face and its two lanes.
       // WAS: the face started on the grid's edge and kept one 52px lane on its right (card-section.spec.ts pins the lanes).
       expect(Math.abs(g.faceLeft - 32 - g.gridLeft), "the face starts one arrow's lane in from the grid's left edge").toBeLessThanOrEqual(1)
       expect(Math.abs(g.mediaRight - g.gridRight), "the film ends on the grid's right edge").toBeLessThanOrEqual(1)
-      expect(g.mediaWidth, "equal columns: the film is the face and its arrows' two lanes").toBeCloseTo(g.faceWidth + 64, 0)
+      expect(g.mediaWidth, "the film spans the grid").toBeCloseTo(g.gridRight - g.gridLeft, 0)
+      expect((g.gridRight - g.gridLeft - 24) / 2, "one of its two equal columns is the face and its arrows' two lanes").toBeCloseTo(g.faceWidth + 64, 0)
     } else {
       // The owner's U154 e (13 Nov 2026, WIDTH4's p5): on a phone the film and the face are the Moves row's 366px at 390.
       // WAS (to v1.264.5): the film 358px (min(496, free - 32)) and the face 302 (the row less two 32px arrow lanes; 286 before CARDWIDTH).
@@ -185,8 +184,8 @@ for (const [width, height] of [[1440, 900], [390, 844]]) {
       expect(g.faceWidth, "U154 e: on a phone the face is the Moves row's 366px").toBe(366)
       // The film 8px wider keeps its 16:9 poster, so it is about 4px taller. WAS 219.94 at 358px.
       expect(g.mediaHeight, "U154 e: the 366px film keeps its 16:9 poster").toBeCloseTo(224.0, 0)
-      expect(g.followGap, "stacked: the current card follows the question at the parts' step").toBeCloseTo(g.step, 0)
     }
+    expect(g.followGap, "the question follows the current card at the parts' step").toBeCloseTo(g.step, 0)
     // The unchanged landcard-deck journeys pin the 44px arrow hit targets.
     // Flush observer/layout frames to catch a host resize feedback loop.
     await page.evaluate(async () => { for (let i = 0; i < 6; i++) await new Promise(requestAnimationFrame) })
@@ -258,6 +257,26 @@ for (const front of ["later", "opposite", "none"] as const) {
   })
 }
 
+// The middle of a card plays the move (v1.432.0; it opened the film). The film's button is pressed on all its 44px, edges and corners, a
+// pixel past them is the move's, and what is drawn of it lies inside them. Mutants: film_in_the_middle, film_small_target.
+for (const [width, height] of [[1440, 900], [390, 631]]) {
+  test(`the film's button is the picture's corner to its edges, and the middle plays the move (${width}x${height})`, async ({ page }) => {
+    await page.setViewportSize({ width, height }); await boot(page); await expect(page.locator(`${CARD} [data-choice-watch]`)).toBeVisible()
+    await page.locator(CARD).evaluate(card => card.scrollIntoView({ inline: "start", block: "nearest" }))
+    const before = await state(page)
+    const at = await page.locator(CARD).evaluate(card => {
+      const b = card.querySelector("[data-choice-watch]")!.getBoundingClientRect(), m = card.querySelector("[data-choice-media]")!.getBoundingClientRect(), d = card.querySelector("[data-choice-watch] svg")!.getBoundingClientRect()
+      const hit = (x: number, y: number) => { const e = document.elementFromPoint(x, y); return !e || !card.contains(e) ? "not the card" : e.closest("[data-choice-watch]") ? "film" : e.closest("[data-choice-execute]") ? "move" : "nothing" }
+      const xs = [b.left + 1, b.left + 22, b.right - 1], ys = [b.top + 1, b.top + 22, b.bottom - 1], x = m.left + m.width / 2, y = m.top + m.height / 2
+      return { size: [b.width, b.height], corner: [m.right - b.right, m.bottom - b.bottom].map(Math.round), inside: xs.flatMap(x => ys.map(y => hit(x, y))), past: [...ys.map(y => hit(b.left - 1, y)), ...xs.map(x => hit(x, b.top - 1)), ...xs.map(x => hit(x, b.bottom + 1))], middle: hit(x, y), x, y, drawn: d.left >= b.left && d.right <= b.right && d.top >= b.top && d.bottom <= b.bottom && d.width > 20 }
+    })
+    expect([at.size, at.corner], "44 by 44px, in the picture's lower corner").toEqual([[44, 44], [0, 0]])
+    expect(at.inside, "the film's, at its edges and corners").toEqual(Array(9).fill("film")); expect(at.past, "a pixel past them is the move's").toEqual(Array(9).fill("move")); expect(at.drawn, "its sign is drawn inside them").toBe(true)
+    expect(at.middle, "the middle of the picture is the move's").toBe("move"); await page.mouse.click(at.x, at.y)
+    expect((await state(page)).commits, "...and plays it").toBe(before.commits + 1); await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+  })
+}
+
 for (const region of ["poster", "statistics", "border"] as const) {
   test(`clicking the ${region} outside Play commits exactly once`, async ({ page }) => {
     await boot(page)
@@ -279,13 +298,28 @@ for (const region of ["poster", "statistics", "border"] as const) {
   })
 }
 
-test("dragging the hand across a card never commits or opens its video", async ({ page }) => {
+// From the title and from the middle of the picture: a browser drags an image itself, and the row stopped there after some 30 px.
+for (const [from, part] of [["title", ".ngchoice-title"], ["picture", "[data-choice-media] img"]]) test(`dragging the hand across a card never commits or opens its video, from its ${from}`, async ({ page }) => {
   await boot(page)
-  const before = await state(page), r = (await page.locator(`${CARD} .ngchoice-title`).boundingBox())!
-  await page.mouse.move(r.x + r.width / 2, r.y + r.height / 2)
+  if (from === "picture") await page.locator(`${CARD} ${part}`).evaluate(async (i: HTMLImageElement) => { i.onerror = null; i.src = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360"><rect width="480" height="360" fill="#345"/></svg>'); await i.decode(); i.style.visibility = "" })   // (the harness serves no pictures, and the app hides one that did not come)
+  const before = await state(page), left = () => page.evaluate(() => (window as any).__neural.optionsRef.current.scrollLeft), was = await left(), r = (await page.locator(`${CARD} ${part}`).boundingBox())!, x = r.x + r.width / 2, y = r.y + r.height / 2
+  expect(await page.evaluate(([x, y, part, card]) => { const e = document.elementFromPoint(+x, +y); return !!e && e === document.querySelector(card + " " + part) || !!e?.closest(card + " .ngchoice-title") }, [x, y, part, CARD]), `premise: the press lies on the ${from}`).toBe(true)
+  await page.mouse.move(x, y)
   await page.mouse.down()
-  await page.mouse.move(r.x + r.width / 2 - 45, r.y + r.height / 2, { steps: 8 })
+  await page.mouse.move(x - 120, y, { steps: 12 })
+  expect(await left() - was, "the row follows the hand all the way").toBeGreaterThan(100)
   await page.mouse.up()
   expect(await state(page)).toEqual(before)
   await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+})
+
+test.describe("by touch", () => {
+  test.use({ hasTouch: true, isMobile: true, viewport: { width: 390, height: 631 } })
+  test("a tap on the film's button opens the film, and one on the picture plays the move", async ({ page }) => {
+    await boot(page); const before = await state(page), tap = async (sel: string) => { const r = (await page.locator(sel).boundingBox())!; await page.touchscreen.tap(r.x + r.width / 2, r.y + r.height / 2) }
+    await page.locator(CARD).evaluate(card => card.scrollIntoView({ inline: "start", block: "nearest" })); await tap(`${CARD} [data-choice-watch]`)
+    await expect(page.locator(".ng-video-theater")).toHaveCount(1); expect(await state(page), "no move was played").toEqual(before)
+    await page.locator(".ng-video-theater").evaluate(async d => { await Promise.all(d.getAnimations().map(a => a.finished)) }); await tap(".ng-video-theater .ngClipX"); await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+    await tap(`${CARD} [data-choice-media]`); expect((await state(page)).commits, "the picture plays the move").toBe(before.commits + 1); await expect(page.locator(".ng-video-theater")).toHaveCount(0)
+  })
 })

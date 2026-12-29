@@ -110,7 +110,7 @@ The Achilles Lock is the compression finish of the straight-ankle family, here f
 
 From inside ashi garami the attacker has the opponent's leg threaded between their own with the foot trapped high against the ribs or armpit. The finishing sequence is a chain of small commitments: the foot must be captured above the level of your own hip line, the blade must sit on the tendon rather than the soft calf, your own knees must close to remove the escape lane, and only then do the hips extend. Extending before the blade is placed converts a submission into a leg-strength contest that a bigger opponent wins.
 
-The Achilles Lock is legal at every IBJJF belt level in both gi and no-gi, which is why its attempt and success profile does not carry the ruleset asymmetry that the heel hooks at this same seat do. That legality also makes it the first serious leg attack most practitioners meet, and the one whose defensive recognition matters earliest. Failing the finish usually leaves the entanglement intact — you return to ashi garami and can rebuild — while losing the leg entirely concedes the position and puts you inside the opponent's guard.
+The IBJJF allows the Achilles Lock in both gi and no-gi (from 1 January 2027: blue belt and up, Adult division and up), which is why its attempt and success profile does not carry the ruleset asymmetry that the heel hooks at this same seat do. That legality also makes it the first serious leg attack most practitioners meet, and the one whose defensive recognition matters earliest. Failing the finish usually leaves the entanglement intact — you return to ashi garami and can rebuild — while losing the leg entirely concedes the position and puts you inside the opponent's guard.
 
 **Starting Position**: [[Positions/Ashi Garami/Inside Ashi-Garami]] · **From**: [[Positions/Ashi Garami/Inside Ashi-Garami]] (Top)
 
@@ -206,7 +206,7 @@ The Achilles Lock is legal at every IBJJF belt level in both gi and no-gi, which
 
 - **Lock the structure**: Close a figure four or grip your own biceps to fix the blade in place, then bring your shoulders bac...
 
-- **Extend slowly to the tap**: Drive the hips forward and the shoulders back as one unit over three to five seconds, arching only a...
+- **Extend slowly, then hold**: Bring the hips forward and the shoulders back as one unit over three to five seconds. Stop at the fi...
 
 
 ### Common Mistakes
@@ -284,7 +284,7 @@ The Achilles Lock is legal at every IBJJF belt level in both gi and no-gi, which
 **Blade-across finish**: The standard mechanic: the blade of the radius sits directly across the Achilles tendon, the wrist is cupped under the heel, and the finish comes from hip extension with the shoulders driving back. (When to use: The default whenever the foot is captured cleanly above your hip line.)
 
 
-**Wrist-bone compression**: Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous. (When to use: Against a thick or flexible ankle where the flat blade cannot generate enough compression — and only with a trusted partner.)
+**Wrist-bone compression**: Instead of the flat forearm, the styloid process of the wrist is driven into the tendon, concentrating the pressure over a much smaller area. It finishes faster and with far less extension, which also makes it considerably more dangerous. Go even more slowly and stop at the first firm resistance. (When to use: Against a thick or flexible ankle where the flat blade cannot generate enough compression — and only with a trusted partner.)
 
 
 **Knee-line hip switch**: Rather than extending straight back, switch the hips toward the opponent's knee line while keeping the blade fixed. The angle change loads the tendon without requiring a long extension, which is useful when your back has nowhere to go. (When to use: When the opponent has posted or is following you and a straight extension gives them a base to follow with.)

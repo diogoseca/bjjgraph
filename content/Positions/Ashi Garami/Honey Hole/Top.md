@@ -256,7 +256,7 @@ This position excels in no-gi grappling and submission-only rulesets where leg a
 - Hip mobility for maintaining entangled position while creating pressure and angle adjustments
 - Grip strength for controlling opponent's leg and upper body to prevent escapes
 - Knowledge of entry sequences from X-guard, single leg X, or ashi garami positions
-- Understanding of leg reaping rules and competition legality (IBJJF brown/black belt no-gi only)
+- Understanding of leg reaping rules and competition legality (in the IBJJF, heel hooks and knee reaping only for brown and black belts in Adult no-gi)
 
 
 </section>

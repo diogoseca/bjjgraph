@@ -1,3 +1,6 @@
+// v1.434.0 recorded NON-KILL, not coverage: fallback-stale-player. Its title had matched no journey since v1.282.0, when films began to play in
+// the theater and none plays any more in the box that moves; under that journey's name of today it survives. The claim is held by
+// tests/reader_handoff.test.mjs ("a film's box moved without moveBefore stops what plays in it").
 // v1.263.1 (CARDWIDTH) recorded NON-KILL, not coverage: prev-climbs-over-choices, retargeted onto the guide's 22px floor once the
 // 70px one beside the index went. Previous now stands level with Next on its own side, and at 1440x560 and 1440x520 enough of the face
 // shows that the floor never binds. u110-card-uncapped is RETIRED with its target (the open face has no cap of its own).
@@ -172,7 +175,7 @@ const mutants = [
   ['reference-videos-removed', seam, 'published reference videos remain playable.*Principles/Frames', s => replace(s, 'if (REFERENCE.test(path) && source)', 'if (false)')],
   ['native-reloads', seam, '1366px media identity and native', s => replace(s, 'if (typeof target.moveBefore === "function")', 'if (false)')],
   ['fallback-no-pause', seam, '1366px media identity and pause-before', s => replace(s, 'else { this.app.pauseLandFilm(); target.appendChild(host);', 'else { target.appendChild(host);')],
-  ['fallback-stale-player', seam, '1366px media identity and pause-before', s => replace(s, 'target.appendChild(host); this.app._landFilmMoved();', 'target.appendChild(host);')],
+  ['fallback-stale-player', seam, '1366px theater preserves the player across resize .no move support', s => replace(s, 'target.appendChild(host); this._landFilmMoved();', 'target.appendChild(host);')],
   ['duplicate-host', seam, '1366px media identity and native', s => replace(s, 'host.toggleAttribute("data-reader-media",', 'target.append(host.cloneNode(true)); host.toggleAttribute("data-reader-media",')],
   ['moved-film-hit-target', seam, '1366px media identity and native', s => s, css => css + '\n:is([data-reader-media],[data-reader-game-media]) .ng-clip{pointer-events:none!important}\n'],  // D-368: a game film moves to the media home
   ['collapse-no-pause', seam, '1366px media identity and native', s => replace(s, 'this.app = app;', 'this.app = app; app.pauseLandFilm = () => {};')],
@@ -264,7 +267,7 @@ const mutants = [
   ['relations-label-shown', 'article-order.spec.ts', 'a position reads in the owner', s => s, css => replace(css, 'article>:is(.also-known-as,.often-confused-with)>em{display:none}', '')],
   // v1.249.2: the reader holds one line at one height through a pane's slide, until its place moves.
   ['pane-hold-rechosen', 'pane-layout.spec.ts', '768px the pane opened and closed at the end of /Transitions', s => replace(s, 'this.placeTop === this.heldAt && this.held?.offsetWidth', 'false')],
-  ['pane-open-hold-lost', 'pane-layout.spec.ts', '768px the line holds while the pane is open, mid-article', s => replace(s, 'keep = this.gridW - (this.gridW = free.width) && ', 'keep = this.gridW - (this.gridW = free.width) && false && ')],
+  ['pane-open-hold-lost', 'pane-layout.spec.ts', '768px the line holds while the pane is open, mid-article', s => replace(s, 'keep = (this.gridW - (this.gridW = free.width) || late || open && !this.filmed && a._landFilmEl) && ', 'keep = (this.gridW - (this.gridW = free.width) || late || open && !this.filmed && a._landFilmEl) && false && ')],
   ['pane-hold-rechosen-mount', 'pane-layout.spec.ts', '768px the pane overlays the article', s => replace(s, 'this.placeTop === this.heldAt && this.held?.offsetWidth', 'false')],
   ['pane-hold-height-lost', 'pane-layout.spec.ts', '768px the pane opened and closed at the end of /Transitions', s => replace(s, '(was = this.heldY, this.held)', '(was = this.held.getBoundingClientRect().top, this.held)')],
   // RECORDED NON-KILL since v1.251.3: with heldAt the read-back, no journey separates root.scrollTop from placeTop. pane-layout.spec.ts says why.
@@ -290,8 +293,8 @@ const mutants = [
   // D-352 (Delta 6): S2's media-home pin, the ready-means-laid-out fix, and N2's two gated D-347 fixes.
   ['d352-film-over-pin', 'reading-media-placement.spec.ts', '390px a film chunk landing after 2.6s', s => replace(s, 'homeMedia = homeMedia && !pin.hid && this.media === pin.film && h <= pin.mh;', 'homeMedia = homeMedia;')],
   ['d352-ready-before-layout', 'systems-surface.spec.ts', 'D-352: a reference page says ready only once', s => replace(s, '      // out of the game\'s header row; a frame later, a click aimed at "ready" hit the map instead.\n      this.layoutNow();\n', '      // out of the game\'s header row; a frame later, a click aimed at "ready" hit the map instead.\n')],
-  ['d352-home-clamp-lost', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'this.root.scrollTop = /Home|Up/.test(event.key) ? Math.min(top, to) : to;', 'this.root.scrollTop = to;')],
-  ['d352-hand-after-questions', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'if (key === "hand") this.gameSections[1].card.before(el); else home.before(el);', 'home.before(el);')],
+  ['d352-home-clamp-lost', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'event.key === "Home" ? up :', 'event.key === "Home" ? start :')],
+  ['d352-hand-after-questions', sections, 'D-352: at arrival Home and PageUp', s => replace(s, 'if (key === "hand") this.gameSections[0].card.after(el); else home.before(el);', 'if (key === "hand") home.after(el); else home.before(el);')],
   // D-353 (Delta 7 B1): a play settles the pin, as grading does.
   ['d353-play-keeps-pin', 'defending-landing.spec.ts', 'D-353: playing the pinned film', s => replace(s, '      if (name === "expandClip") this._readerPin = null;\n', '')],
   // D-368 (layout C) invariants. A: the video card column-wide in the Videos section, lifted above Moves (the
@@ -380,9 +383,10 @@ const mutants = [
   // Closing a tile re-sorts the tiles before it, which is the one thing a close must not do.
   ['columns-close-reorders', 'article-dashboard.spec.ts', 'closing a tile moves nothing', s => replace(s, 'body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held;', 'body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held; if (!shown && !held) this.body.prepend(this.body.lastElementChild);')],
   // The block first in the source, not the one nearest the reader's top: the source order no longer runs down the page.
-  ['line-dom-first', 'article-dashboard.spec.ts', 'opening Explore keeps the line', s => replace(s, 'return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line;', 'return y >= top - 0.5 && !line ? (was = this.heldY = y, e) : line;')],
+  ['line-dom-first', 'article-dashboard.spec.ts', 'opening Explore (keeps the line|holds the place)', s => replace(s, 'return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line;', 'return y >= top - 0.5 && !line ? (was = this.heldY = y, e) : line;')],
   // The anchor on the grid's width again: the grid stands still through most of a slide while the stage grows.
-  ['line-keyed-on-grid', 'article-dashboard.spec.ts', 'at 1152x900 opening Explore keeps the line', s => replace(s, '(this.gridW = free.width)', '(this.gridW = grid)')],
+  // RETIRED (v1.435.0): line-keyed-on-grid. The video is as wide as the grid and stands over the text, so where the grid stands still nothing under it
+  // moves either; only the page of a live catch or a story, with the video beside the question, still tells the two apart.
   // U97 b: the index back at 1,152, and never.
   ['index-from-1152', 'article-order.spec.ts', 'U97 at 1349px', s => replace(s, 'free.width >= 1350', 'free.width >= 1152')],
   ['index-never', 'article-order.spec.ts', 'U97 at 1350px', s => replace(s, 'free.width >= 1350', 'free.width >= 1e4')],
@@ -432,8 +436,8 @@ const mutants = [
   ['wrapping-anchor-lost', 'article-dashboard.spec.ts', 'at 720x900 opening Explore holds the place around a wrapping block just under', s => replace(s, 'if (keep) { this.held = keep;', 'if (false) { this.held = keep;')],
   ['reader-clipped-block-anchored', 'article-dashboard.spec.ts', 'at 720x900 opening Explore holds the place around a wrapping block clipped by', s => replace(s, 'return y >= top - 0.5 && y < was ?', 'return y >= top - 20 && y < was ?')],
 
-  ['ask-line-centred', 'article-order.spec.ts', 'U90 at 1440x900 the question line', s => replace(s, 'if (moves) cardX = rowLeft + moves.offsetLeft - 1;', '')],
-  ['ask-line-label-offset', 'article-order.spec.ts', 'U90 at 390x844 the question line', s => replace(s, 'if (moves) cardX = rowLeft + moves.offsetLeft - 1;', 'if (moves) cardX = rowLeft + 3;')],
+  ['ask-line-centred', 'article-order.spec.ts', 'U90 at 1440x900 the question line', s => replace(s, 'if (moves) cardX = (fold ? free.center - grid / 2 : rowLeft + moves.offsetLeft) - 1;', '')],
+  ['ask-line-label-offset', 'article-order.spec.ts', 'U90 at 390x844 the question line', s => replace(s, 'if (moves) cardX = (fold ? free.center - grid / 2 : rowLeft + moves.offsetLeft) - 1;', 'if (moves) cardX = rowLeft + 3;')],
   // "Tab and visual order agree": the columns mirrored, so focus (source order) runs against the eye.
   ['u59-tab-rtl', 'article-dashboard.spec.ts', 'Tab walks the tiles', s => s, css => css + '\n[data-reader-body]>*{float:right!important}[data-reader-body]>[data-right]{float:left!important}\n'],
   // "Prose at a readable ~65-70ch": the column's measure removed. Only 1920 can show it: a tile's text is 432px at 1440, under
@@ -456,9 +460,10 @@ const mutants = [
   // u55-width-unused retired with U55 b's run to the right edge: width-right-edge is the owner's rule that replaced it.
   // DASH-R4 (the independent review of R3): one control per claim added for its findings.
   // Finding 1, "the stage holds still at the arrival": the anchor without its gate (the article above the reader's top).
-  ['u59r4-anchor-arrival', 'article-dashboard.spec.ts', 'opening Explore at the arrival', s => replace(s, ' && rect(art).top < top', '')],
-  ['u59r4-anchor-resize', 'article-dashboard.spec.ts', 'window narrowed at the arrival', s => replace(s, ' && rect(art).top < top', '')],
-  ['u59r4-anchor-rotation', 'article-dashboard.spec.ts', 'phone turned to landscape', s => replace(s, ' && rect(art).top < top', '')],
+  // u59r4-anchor-arrival is retired and the two others are at tests of their own since v1.435.0: with the question under the video, opening Explore,
+  // narrowing a window or turning a phone to landscape only makes the page shorter, and a page at its top cannot be scrolled up. It shows where it grows.
+  ['u59r4-anchor-resize', 'article-dashboard.spec.ts', 'grows at the arrival \\(900x900 to 1440x900\\)', s => replace(s, ' && (late || open || rect(art).top < (fold ? innerHeight / 3 : top))', '')],
+  ['u59r4-anchor-rotation', 'article-dashboard.spec.ts', 'grows at the arrival \\(844x390 to 390x844\\)', s => replace(s, ' && (late || open || rect(art).top < (fold ? innerHeight / 3 : top))', '')],
   // v1.251.0: keyed on the GRID, as R3 was: the free width does not change when the article is put away, so a control keyed on it
   // reopens nothing and survives with the claim unbroken (measured). The grid does change, because the hidden article has no index.
   // Finding 2, "putting the article away and back returns the same line": restore R3's ungated anchor and
@@ -501,11 +506,14 @@ const mutants = [
   // #346's review (v1.252.1). Finding 2: a tile sortColumns skips keeps neither of its column styles.
   // RETIRED (U131 b2, HIDESEC2): closed-tile-keeps-column-margin. Its journey (#346 finding 2) is retired with the Hidden sections fold it measured.
   // Finding 3: with Moves closed the film starts on the question.
-  ['film-ask-step-without-moves', 'reading-media-placement.spec.ts', 'finding 3', s => replace(s, '(showHand && askStep != null ? step + 3 : 0)', '(askStep != null ? step + 3 : 0)')],
+  // (v1.435.0: this one, tease-drop-lost and tease-drop-moves-closed are about the video beside the question, which a live catch and a story still have)
+  ['film-ask-step-without-moves', 'reading-media-placement.spec.ts', 'finding 3.*the film beside it', s => replace(s, '(showHand && askStep != null ? step + 3 : 0)', '(askStep != null ? step + 3 : 0)')],
   // v1.253.0 (owner, 2026-11-09): the one-line tease spans the choices row, and the film keeps its place under it as the question opens.
-  ['tease-column-width', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'const tease = column && asking && showHand ? grid : column;', 'const tease = column;')],
-  ['tease-drop-lost', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = 0;')],
-  ['tease-drop-asking-only', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = askStep != null && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;')],
+  ['tease-column-width', 'tease-width.spec.ts', 'one-line tease spans.*1440', s => replace(s, 'asking ? column ? showHand ? grid : column :', 'asking ? column ? column :')],
+  // RETIRED (v1.435.0): tease-drop-asking-only. The film stands over the question now, so no tease line drops it; the drop is left only where the film is
+  // beside the question, in a story and a live catch, whose journeys (fold.spec.ts) hold them to the page they had.
+  ['tease-drop-lost', 'tease-width.spec.ts', 'over a submission.s few moves.*1440x900', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = 0;')],
+  ['tease-drop-moves-closed', 'tease-width.spec.ts', 'Moves closed.*the film beside it', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = showCard && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;')],
   // v1.253.0: the article runs to the fold, or to one gap above the win bar where the bar falls under the grid (WINBAR3 retired the
   // bar; the claim that kills this is "the reader runs to the fold").
   // WINBAR1 RETIRED legend-restore-blank and legend-not-docked with their subject: the reader no longer writes the legend's bottom.
@@ -524,7 +532,6 @@ const mutants = [
   // v1.263.1 (CARDWIDTH): the 70 beside the index went with the right-lane rule (Previous is on its own side), so the guard is the
   // 22 floor for both arrows now; retargeted onto it.
   ['prev-climbs-over-choices', 'deck-arrows-index.spec.ts', 'Previous stays on the face', s => replace(s, 'Math.max(22, Math.min(cardHeight - 22, middle))', 'Math.min(cardHeight - 22, middle)')],
-  ['tease-drop-moves-closed', 'tease-width.spec.ts', 'Moves closed', s => replace(s, 'const drop = showCard && showHand && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;', 'const drop = showCard && this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0;')],
   // #354's review, round 7 (finding 1): a closed control only ever opens, and the parts' look is painted on every layout pass.
   // BGCLOSE (v1.294.0): retargeted. `toggle` no longer asks restoreLanding (gone); the rule it pins is unchanged: it only ever opens.
   ['stale-label-turns-off', 'index-reveal.spec.ts', 'never turns the card layer off', s => replace(s, 'if (!this.on(part)) a.setLayer(part, true, "reader");\n    else { this.sync(); return; }', 'a.setLayer(part, !this.on(part), "reader");')],
@@ -536,7 +543,7 @@ const mutants = [
   ['u110-cap-lost', 'stacked-width.spec.ts', 'stacked at 768px', s => replace(s, 'const cap = free.width < 1024 && 496;', 'const cap = 0;')],
   // u110-card-uncapped RETIRED in v1.263.1 with its target (CARDWIDTH): the open face has no cap of its own any more, it is the
   // grid's box (capped, u110-grid-uncapped) less its two arrow lanes, which stacked-width.spec.ts pins as [32, 32].
-  ['u110-film-uncapped', 'stacked-width.spec.ts', 'stacked at 900px', s => replace(s, 'a.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width,', 'a.filmLayout(free.width,')],
+  ['u110-film-uncapped', 'stacked-width.spec.ts', 'stacked at 900px', s => replace(s, 'this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width,', 'this.filmLayout(free.width,')],
   ['u110-grid-uncapped', 'stacked-width.spec.ts', 'stacked at 600px', s => replace(s, 'Math.min(cap || 902, free.width - (flush ? 64 : 24))', 'Math.min(902, free.width - (flush ? 64 : 24))')],
   // U110 a: the Moves row takes the column wherever the stacked box binds, 600 to 640px included (cobbler's check, 2026-11-09).
   ['u110-tray-phone-flush', 'stacked-width.spec.ts', 'stacked at 600px', s => replace(s, 'this.trayFlush = W > 640 || free.width >= 600', 'this.trayFlush = W > 640')],
@@ -612,7 +619,7 @@ const mutants = [
   // SET1 (v1.295.3): the film's switch is the Video row under Articles (one switch for both); retargeted onto its write, name-free.
   ['hidesec2-dead-switch', hidesec, 'the Video row under Articles is the one switch', s => s, null, t => replace(t, 'this.set("readerSection."+', 'this.set("landFilmX"+')],
   // CARDGAP1 (v1.256.3, run by hand there): the deleted film-first line back. Red at "one step under Moves" wherever the stage stacks.
-  ['cardgap-film-first-line', 'card-close-gap.spec.ts', '390x844 by mouse', s => replace(s, '        const follows = homeMedia && !beside && showCard;\n', '        const follows = homeMedia && !beside && showCard;\n        if (homeMedia && !beside && !follows) { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + 12; }\n')],
+  ['cardgap-film-first-line', 'card-close-gap.spec.ts', '390x844 by mouse', s => replace(s, '        let reach = 0;\n', '        let reach = 0;\n        if (homeMedia && !beside && !showCard) { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + 12; }\n')],
   ['hidesec2-card-close-keeps-pin', 'card-close-gap.spec.ts', 'a pinned landing', s => replace(s, '    if (result && name === "card" && on === false) this._readerPin = null;\n', '')],
   ['hidesec2-roam-keeps-message', hidesec, 'free roam takes a standing message.*1440', s => replace(s, '  if (putAway) app._putReaderAway = function (away) { if (away) reader.dropNotices(); return putAway.apply(this, arguments); };\n', '')],
   // #372's review: one control per fix (D1 to D6) and per branch it found uncovered (the key's Undo focus and focus hold, the raised

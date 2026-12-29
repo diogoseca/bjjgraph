@@ -233,6 +233,9 @@ for (const width of [1440, 390]) {
       await a.hydrateDeck(key);
       for(const card of a._cardsOf(a.flashcards.decks[key])) a._bumpStage(key,card,3,3);
       const mid=a.pairMid(n); a.cam={...a.cam,cx:mid.x,cy:mid.y,vw:a.W/3,lvw:Math.log(a.W/3)};
+      // On a phone the drawer just closed covered the map: the first frame after it only notes the place, and the moves held at the map's
+      // edge come in the second (edge-line.src.js). Without a frame in between, the held frame below met one of them for the first time.
+      a.draw();
       // Observe the material calls actually made by draw. Labels/DOM still read
       // their original sources. No colour-space or position math is copied here.
       const calls: any[] = [], paint=a._mapColor;

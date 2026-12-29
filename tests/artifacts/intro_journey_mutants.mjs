@@ -9,10 +9,10 @@
 // after the boot's now (`beforeNavigate`), and a mutant whose file was not fetched is red at "the changed file was served", which is no claim.
 // OUT, because what they took away changes nothing a story can show: the second way to see that one is caught (a `land` as the defender: inside a
 // story only the opponent's finish leads there, and that one says `caught`); `beginPlay` before a story from an article (the roll that opens the
-// story leaves the reading by itself); "It ..." said twice (the core list has it, test 6).
-// NOT COVERED by a journey, so no row: a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
-// last map's right edge (the names there stand far from it), the loose row of moves before the reader has taken it in (too short to be seen),
-// and the frame a move gets above the story's line (`_viewRect`): on the journey's phone the app's own frame already leaves that line free.
+// story leaves the reading by itself); "It ..." said twice (the core list has it, test 6); a digit let through before a side is picked (the
+// app plays no card of a hand that is held back).
+// NOT COVERED by a journey, so no row: the wait for the reader to place the hand before its words come (`_rowsPlaced` in `move`), a name tag on the title at a desk (none comes near it at 1280 x 800), the room for the place's name at the
+// last map's right edge (the names there stand far from it), and the loose row of moves before the reader has taken it in (too short to be seen).
 import { execFileSync } from "node:child_process";
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
@@ -20,15 +20,15 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-journey-"));
-const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "a wrong answer and a missed needle", BACK = "left in the middle", MOST = "map: the move people try most", LATE = "a file that is late";
+const FILM = "film: a newcomer", MAP = "map: a newcomer", KEYS = "the keyboard alone", SET = "Settings shows it once more", ART = "an article is not stopped", LINE = "the quiet line takes no room", WRONG = "the other side and a missed needle", BACK = "left in the middle", MOST = "map: the move people try most", LATE = "a file that is late";
 // [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
 const M = [
-  ["clock", "intro", FILM, "nobody is hurried", 'this.over("_tickDecision", () => () => {});', ""],
-  ["clocknext", "intro", WRONG, "keeps all its time", 'this.over("_tickDecision", () => () => {});', 'this.over("_tickDecision", (was) => (d) => this.n < 5 ? undefined : was.call(a, d));'],
+  ["clock", "intro", WRONG, "keeps all its time", 'this.over("_tickDecision", () => () => {});', ""],
   ["news", "intro", FILM, "the app's own line of it is away", "this.run = true; this.now(this.last);", 'this.run = true; this.now(this.last); this.show("news");'],
   ["told", "intro", FILM, "premise: the map wrote names while a line", "this.root.append(e); this.live", "this.live"],
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
-  ["where", "intro", WRONG, "what the move does is told", 'else if (b.beat === "land") this.now("You are " + this.facts.now);', ""],
+  ["works-overwritten", "intro", MOST, "what the move does is told", "if (this.hit) await this.nap(1500, true);", ""],   // (the place comes with the verdict, v1.433.0)
+  ["where", "intro", WRONG, "what the move does is told", 'else if (b.beat === "land") this.now("You are " + this.end);', ""],
   ["away", "intro", WRONG, "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
   ["nameless", "intro", "light: a missed needle", "the place one is in now has its name", "    this.caught = caught;\n", ""],
   ["veiled", "intro", "light: a missed needle", "the place one is in now has its name", " && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height)", ""],
@@ -45,20 +45,16 @@ const M = [
   ["dumb", "intro", WRONG, "a number is spoken of where there is one", "this.dumb = none();", "this.dumb = false;"],
   ["wide", "intro", MAP, "own place is on the last map", "return c + (s - Math.min(hi, Math.max(lo, s))) * z;", "return c;"],
   ["drawer", "intro", SET, "the drawer Settings stood in", "if (a.deckShown) a.setDeckOpen(false);", ""],
-  ["nofit", "intro", FILM, "stands clear above the hand", "    this.onto(n, [(n.x - t.cx)", "    0 && this.onto(n, [(n.x - t.cx)"],
-  ["back", "intro", FILM, "and again once it is answered", "async unfit() { if (this.was == null) return;", "async unfit() { return;"],
-  ["frame", "intro", FILM, "nothing of the answered card", ".ng-landcard,.ng-landstack,[data-land-nav]", ".ng-landcard,[data-land-nav]"],
+  ["frame", "intro", FILM, "nothing of the question's card", ".ng-landcard,.ng-landstack,[data-land-nav]", ".ng-landcard,[data-land-nav]"],
   ["hides", "intro", FILM, "toEqual", "root.remove(); style.remove(); this.hides.remove();", "root.remove(); style.remove();"],
   ["undone", "intro", FILM, "toEqual", "if (own) a[name] = was; else delete a[name];", ""],
-  ["day", "intro", MAP, "the day's number", "Object.assign(this.facts, a.practiceToday());", "Object.assign(this.facts, { done: 7, goal: 20 });"],
-  ["keys", "intro", KEYS, "", 'if (this.free && ((this.free', 'if (0 && ((this.free'],
+  ["keys", "intro", "with less motion", "a card keeps its digit", 'if (this.free && /^([1-9]|', 'if (0 && /^([1-9]|'],
   ["esc", "intro", KEYS, "", 'if (e.key === "Escape") this.leave("skip"); else if', 'if (e.key === "Escape") 0; else if'],
   ["resume", "intro", BACK, "What you know", "Math.min(passed + 1, NG_INTRO_STEPS)", "1"],
   ["calm", "intro", "with less motion", "Arrows out", "Arrows out are", "Pulses out are"],
   ["flow", "intro", LINE, "moved", "position:absolute;top:8px", "top:8px"],
   ["over", "intro", LINE, "under", "position:absolute;top:8px;right:8px", "position:absolute;top:40%;left:40%"],
   ["miss", "intro", WRONG, "Not this time", 'this.hit === false ? "miss"', 'this.hit === false ? "hit"'],
-  ["learned", "intro", WRONG, "learned", "this.right = !!(await answered).correct;", "await answered; this.right = true;"],
   ["asked", "intro", ART, "", "position:absolute;top:8px;right:8px", "position:absolute;top:8px;left:50%;width:20px;overflow:hidden"],
   ["names", "intro", LINE, '"names": false', "r.game.prepend(line);", "r.root.prepend(line);"],
   ["fade", "intro", LINE, '"names": false', "margin:0;opacity:1", "margin:0"],
@@ -83,7 +79,19 @@ const M = [
   ["role", "intro", KEYS, "no such label", "a._camOpen = this.pair", "this.pair"],
   ["under", "intro-map", KEYS, "every name tag stands clear", "if (more?.tag && word) word.after(e); else root.prepend(e);", "root.prepend(e);"],
   ["tagkeys", "intro-map", KEYS, "the first name tag has the keys", 'root.querySelector(".ngm-tag")?.focus({ preventScroll: true });', ""],
-  ["digit", "intro", "the keyboard alone", "a digit at the question plays no card", "(this.free === PARTS.land ? /^[a-c]$/i : /^[1-9]$/)", "/^[1-9a-c]$/i"],
+  // the choice of a side, v1.430.3
+  ["shown", "intro", FILM, "no question, answer or clock of one", "await this.rest(); await t.say(3);", 'await this.rest(); this.show("land"); await t.say(3); this.hush("land");'],
+  ["place", "intro-light", "light: a newcomer", "never called a place", '"Tap to go on"],', '"Tap your place"],'],
+  ["credits", "intro-film", FILM, "never called a place", '["You started in", ', '["The place", '],
+  ["counted", "intro-film", FILM, "and none is counted", '["Your belt", a.beltWorn().id]]', '["Your belt", a.beltWorn().id], ["Today", a.practiceToday().done + " of 20"]]'],
+  ["notreal", "intro", MAP, "stands on the side they picked", "i !== own && this.deal(", "0 && this.deal("],
+  ["redeal", "intro", FILM, "who keeps their side keeps their roll", "i !== own && this.deal(", "this.deal("],
+  ["swapped", "intro", FILM, "the two sides, in the app's own words", "p.y - q.y", "q.y - p.y"],
+  ["far", "intro", MAP, "an orb is large enough for a finger", "z = 6.8 / (", "z = 13.6 / ("],
+  ["offorb", "intro", MAP, "each press lies on its own orb", "x - w / 2, y - w / 2, w, w", "x - w / 2, y, w, w"],
+  ["sidekept", "intro", BACK, "the side picked is still theirs", 'this.dev.side || "top"', '"top"'],
+  ["owntab", "intro", KEYS, "Enter keeps the side one stands on", "btns[own].focus({ preventScroll: true });", "0;"],
+  ["yours", "intro", WRONG, "Your sideBottom", "this.side = a.playedRole(this.here());", 'this.side = "Top";'],
   ["turn", "intro", "a phone turned in the middle", "", "Math.abs(innerWidth - W) > W / 8 || innerHeight < H * 0.8", "false"],
   ["bars", "intro", "a phone turned in the middle", "390 x 560", "innerHeight < H * 0.8", "innerHeight < H"],
   ["study", "intro", "Settings shows it with the opponent Off", "It worked", "const ENDS = [\"land\", \"roll_end\", \"study_finish\"];", "const ENDS = [\"land\", \"roll_end\"];"],
@@ -91,6 +99,9 @@ const M = [
   ["empty", "intro", "a story that breaks as it starts", "a place, and a hand to play", "if (this.first && a.currentPos == null) a.introDone = false;", ""],
   ["again", "intro", "a story that breaks in the middle", "one landing, no second beginning", "if (this.first && a.currentPos == null)", "if (this.first)"],
   ["attack", "intro", "an attack and its finish played elsewhere", "no story over a player's game", "const left = dev.since(); if (!app", "const left = dev.owed(); if (!app"],
+  ["way", "intro", "film: the opponent's way", "keeps clear of the film's upper bar", "if (!this.run) return r;", "return r;"],
+  ["filmpress", "intro", "a film opened from a card", "its X closes it", " || a._filmTheater || ", " || "],
+  ["filmkeys", "intro", "a film opened from a card", "Escape closes the film", "if (a._filmTheater) return;", ""],
   ["result", "intro", FILM, "the place one is in now has its name", "if (at) a.pulse = null; a.endZoom = false;", "if (at) a.pulse = null;"],
 ];
 

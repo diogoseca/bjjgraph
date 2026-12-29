@@ -36,7 +36,7 @@ const MUTANTS = [
     edit: t => once(t, /this\._declineLandQ\("off_screen"\)/, '(this.fx("land_q_declined",{deckKey:null,reason:"off_screen"}),this._disarmLandClock())', "park-not-decline"),
     tests: [["carried off from the card, a taken-up question", "coming back does not resurrect it"]] },
   { name: "drill-excluded", file: "neural.js", why: "the off-screen check skips a catch's drill",
-    edit: t => once(t, /(_landView\([\w$]*\)\{(?:var [\w$,]+;)?let [\w$]+=this\._landQ,[\w$]+=this\._landEl;if\()/, '$1this._landMode==="defense"||', "drill-excluded"),
+    edit: t => once(t, /(_landView\([\w$,]*\)\{(?:var [\w$,]+;)?let [\w$]+=this\._landQ,[\w$]+=this\._landEl;if\()/, '$1this._landMode==="defense"||', "drill-excluded"),
     tests: [["the escape drill is put down free", "the drill is put down free: its clock stops"]] },
   { name: "reach-ignores-view", file: "neural.js", why: "a scroll on the article is a reach even with every answer in view (the reading rule lost)",
     edit: t => once(t, /(_rch\(\)\{[^}]*?\.on)&&![\w$]+\.all/, "$1", "reach-ignores-view"),
