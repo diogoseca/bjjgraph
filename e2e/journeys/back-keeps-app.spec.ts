@@ -177,7 +177,7 @@ for (const size of [{ name: "phone", width: 390, height: 691, touch: true }, { n
 })
 // THE ONE STEP THAT COMES SCROLLED: an entry with the address of a section is brought to that section. The page opens and goes there first; its moves, its question and its
 // video come in above it a second or three later, and took it down by 479 to 876px. (An app that has just started goes there again as its board shows, `_boardShown`: until a
-// step kept the app up, that hid it.) A link to a section of another page did the same. Now it is held there until the player's first own input (`askedSect`, reader.src.js).
+// step kept the app up, that hid it.) A link to a section of another page did the same. Now it is held there until the player's first own input (`layoutNow`, reader.src.js: who is held).
 const SIDE = "/Positions/Side-Control/Top", FILMLESS = "/Positions/Headquarters-Position/Bottom"
 /** the page's own addresses, in its order; and how far below the reader's top one of them stands */
 const ids = (page: Page) => page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] [data-source-id]")].filter((e) => /^H[23]$/.test(e.tagName) && e.getClientRects().length).map((e) => e.dataset.sourceId!))
