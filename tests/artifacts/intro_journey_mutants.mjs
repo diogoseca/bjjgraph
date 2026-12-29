@@ -29,7 +29,7 @@ const M = [
   ["works", "intro", FILM, "what the move does is told", "if (this.hit) this.now(`Your ${name} works`);", ""],
   ["works-overwritten", "intro", MOST, "what the move does is told", "if (this.hit) await this.nap(1500, true);", ""],   // (the place comes with the verdict, v1.433.0)
   ["where", "intro", WRONG, "what the move does is told", 'this.now("You are " + this.end);', ""],
-  ["away", "intro", LEFT, "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
+  ["away", "intro", "film: it ends in the game, after caught", "the picture goes with the move", 'if (!this.hit || n.ty !== "submissions") a.releaseCamera();', ""],
   ["nameless", "intro", "light: a missed needle", "the place one is in now has its name", "    this.caught = caught;\n", ""],
   ["veiled", "intro", "light: a missed needle", "the place one is in now has its name", " && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height)", ""],
   ["black", "intro-light", "light: a newcomer", "is under", "S.rad = rad; return dark(1);", "S.rad = rad; S.w = S.h = 0; return dark(1);"],
