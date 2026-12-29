@@ -225,8 +225,8 @@ export class Intro {
     a._endStory = () => this.stop();   // a step that is the router's (`_step`, app.src.jsx): over at once, not when the router's page has come
     a._life?.signal.addEventListener("abort", () => this.stop(), { once: true });   // the app goes (a sign-in mounts a new one): its story with it
     // WHO HAS PUT THEIR MOVES AWAY sees them for as long as a story stands, which asks for one of them: it answers for the setting, which is never
-    // written, and at its end the hand is laid out by the player's own again
-    if (!a._handShown()) { this.undo.push(() => a._applyLayers()); this.over("get", (was) => (k, d) => (k === "landHand" ? true : was.call(a, k, d))); a._applyLayers(); }
+    // written, and at its end the hand is laid out by the player's own again. (Held back before it is laid out: no card shows until one is asked for)
+    if (!a._handShown()) { this.hush("hand"); this.undo.push(() => a._applyLayers()); this.over("get", (was) => (k, d) => (k === "landHand" ? true : was.call(a, k, d))); a._applyLayers(); }
     // the app's beats, from a queue: a win and the next roll can fall into one frame, and none may be missed
     this.over("fx", (was) => (beat, props) => { const r = was.call(a, beat, props); this.heard(beat, props); return r; });
     // who is caught may press a way out while the last words stand: the story is over with that press, and the press is the game's

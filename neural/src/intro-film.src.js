@@ -25,7 +25,7 @@ const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointe
 @media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}
 @media (max-height:539px){.ngf-cap h2{font-size:min(25px,5.8vw,5.4vh);line-height:1.2}.ngf-cap p{margin-top:.6vh!important;font-size:min(17px,4.4vh);line-height:1.25}.ngf-pick{top:69%}#ng-intro .ngf-pick .ngi-side{margin-top:1.4vh}}
 @media (min-width:560px) and (max-height:539px){.ngf-cap{top:calc(69% + 18px)}.ngf-cap h2{font-size:min(28px,3.2vw)}.ngf-cap p{margin-top:4px!important;font-size:min(17px,2.6vw);line-height:1.4}.ngf-pick{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:16px;left:12px;right:12px}.ngf-pick div{grid-area:1/2/3}#ng-intro .ngf-pick .ngi-side{margin-top:0}}
-.ngf-over{left:14px;right:auto;margin:0;text-align:left;max-width:calc(100vw - 118px)}.ngf-over:before{inset:-8px -20px -6px}`;
+.ngf-near:before{inset:0 -30px -26px}.ngf-over{left:14px;right:auto;margin:0;text-align:left;max-width:calc(100vw - 118px)}.ngf-over:before{inset:-8px -20px -6px}`;
 
 export function tell(T) {
   const { root, app: a, phone } = T, style = T.style(CSS), make = (cls, html) => T.el("div", cls, html);
@@ -51,9 +51,10 @@ export function tell(T) {
     const tight = pointed && foot + 74 > last(24); e.classList.toggle("ngf-tight", tight); if (pointed) point(foot, last(tight ? 12 : 24)); if (tight && !marks) e.classList.remove("ngf-tight");
     let y = Math.min(last(tight && marks ? 12 : 24), foot + (marks ? marks.foot + (tight ? 10 : 22) : phone ? 30 : 40));
     // A LOW WINDOW: the words lie on no card, for its numbers are what they speak of. Smaller first, then the title alone; and where not even that has room under the cards (a phone
-    // held sideways), over them, beside Skip, where the page's own head is away: the cards stay where they are in every case, for they are the game's too
+    // held sideways), over them, beside Skip, where the page's own head is away: the cards stay where they are in every case, for they are the game's too. (Their dark ground
+    // begins at the words here, `ngf-near`: its soft edge, 14 px over them elsewhere, lay on the numbers)
     const p = e.querySelector("p"), under = () => (y = (foot + innerHeight - e.offsetHeight) / 2) >= foot + 12;
-    if (y < foot + 14) { e.classList.add("ngf-tight"); if (!under()) { p?.remove(); if (!under()) { e.classList.add("ngf-over"); if (p) e.append(p); if (p?.offsetHeight > 30) p.remove(); y = 10; } } }
+    if (y < foot + 14) { e.classList.add("ngf-tight", "ngf-near"); if (!under()) { p?.remove(); if (!under()) { e.classList.add("ngf-over"); if (p) e.append(p); if (p?.offsetHeight > 30) p.remove(); y = 10; } } }
     e.style.top = y + "px";
   };
   /** TWO THIN ARROWS AT THE FIRST CARD'S NUMBERS, their words under it. They go with the row when it is moved. None at a number the card has not (a study has
