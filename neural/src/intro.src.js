@@ -460,13 +460,11 @@ export class Intro {
   /** The app's own framing of the place. */
   home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
   here() { return this.app.nodes[this.app.currentPos]; }
-  /** The whole map in the teller's frame, its few outliers left out. */
+  /** The whole map in the teller's frame, its few outliers left out. The place it begins at lies in it by itself, on every screen from 320 x 568 to 2560 x 1080. */
   wide() {
     const a = this.app, k = this.teller.frame, of = (d) => { const q = a.nodes.map((n) => n[d]).sort((x, y) => x - y); return [q[q.length * 0.01 | 0], q[q.length * 0.99 | 0]]; }, [x0, x1] = of("x"), [y0, y1] = of("y");
     const vw = Math.max((x1 - x0) * a.W / (k.r - k.l), (y1 - y0) * a.H / (k.b - k.t) * a.W / a.H) * 1.1 * (this.phone ? 0.58 : 0.8), z = vw / a.W;
-    // ...moved only as far as the place stood on needs to be seen, its name beside it
-    const n = this.here(), keep = (c, at, lo, hi, mid) => { const s = (at - c) / z + mid; return c + (s - Math.min(hi, Math.max(lo, s))) * z; };
-    this.fly({ cx: keep((x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, n.x, k.l + 30, k.r - Math.min(a.W * 0.6, a._labelWidthPx(n) + 40), a.W / 2), cy: keep((y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, a._LY ? a._LY(n) : n.y, k.t + 70, k.b - 50, a.H / 2), vw });
+    this.fly({ cx: (x0 + x1) / 2 - ((k.l + k.r) / 2 - a.W / 2) * z, cy: (y0 + y1) / 2 - ((k.t + k.b) / 2 - a.H / 2) * z, vw });
   }
   /** Words that point at something wait until the camera is at rest. */
   async rest() {
