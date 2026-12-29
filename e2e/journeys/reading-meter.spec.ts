@@ -582,7 +582,7 @@ test("a page a roll landed on is free for the rest of the month: its other side,
   const chosen = await pressPlace(page, j)
   expect((await shown(page)).wall, "control: a chosen new place past the allowance is walled").toBe(true)
   const step = async (go: () => Promise<unknown>, want: string, what: string) => {
-    // The app that is up answers a history step itself (v1.435.1, back-keeps-app.spec.ts): it is marked, and only it is asked. (Until then the
+    // The app that is up answers a history step itself (v1.435.2, back-keeps-app.spec.ts): it is marked, and only it is asked. (Until then the
     // router mounted the next app for each step, while the one before it opened the article too, for the moment until it was replaced.)
     await page.evaluate(() => { (window as W).__neural.__up = true })
     await go()

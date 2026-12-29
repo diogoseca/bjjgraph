@@ -375,7 +375,7 @@ test.describe("1440x900, mouse", () => {
       return n
     }
     expect(await ours(), "a cloze opened: one of each, counted (a count that ran on nothing would read zero here)").toEqual({ tap: 1, fit: 1 })
-    // a new app twice: Quartz's own router to a page and to another (the browser's Back was the second until v1.435.1: the app answers it itself now)
+    // a new app twice: Quartz's own router to a page and to another (the browser's Back was the second until v1.435.2: the app answers it itself now)
     for (const step of ["to a page", "to another"] as const) {
       await page.evaluate(() => { (window as W).__neural.__s4old = true })
       if (step === "to a page") await page.evaluate(() => (window as W).spaNavigate(new URL("/Positions/Mount", location.href)))

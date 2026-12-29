@@ -160,7 +160,7 @@ test.describe("Challenge curriculum", () => {
       await expect(page.locator(`[data-mini-deck="${pick.key}"]`)).toBeVisible();
       previous = selected.index;
     }
-    // #108: until v1.435.1 Back re-created the app in place (+10 ms no window.__neural, +20 ms a new
+    // #108: until v1.435.2 Back re-created the app in place (+10 ms no window.__neural, +20 ms a new
     // instance with focusIdx -1, +40 ms the first pick focused), and a one-shot read landed inside that
     // window on a slow deploy runner (run 40717372089). The app stays now; the wait on the state Back
     // settles in stays too. The premise keeps the claim non-vacuous:
