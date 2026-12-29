@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "9446189d5f880381d57b2cc712796ecb1b77d94c",
+   "git_head": "0f8a67e4d60f43448ecbcbedd3fbedad16e5f422",
    "inputs": {
-    "tree": "153224a17f8c11585066b9405317543c9bcc9974"
+    "tree": "19768c4463e96a1e619e0248dd3a1bc1c33b477c"
    },
    "package_version": "1.435.0",
    "rows_from": "neural/dist",
@@ -93,12 +93,12 @@
    },
    "static/neural/app/game-study.js": {
     "bytes": 78707,
-    "sha256": "60476d1b32d75c8f2dd4d044036e9c299ff703722a9cb91be643eba99a5e8944",
+    "sha256": "d16e3119d3608cad1db0accadb000c37f00df7e950b453203ccf46e98b10480a",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112379,
-    "sha256": "00f8c3ba241223644853b94ea39191ae4b396ecf0cd252230198bfce41caf51f",
+    "sha256": "9964f107e37c622e9b10401d1912e531db7b7be6498cdde52e0cd5d58ce23538",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-27167e522b1fc5e364cae951a2d7e1aee68312a3e02af13e8e62f9a287b1e17a.js": {
@@ -134,17 +134,17 @@
     "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
    },
    "static/neural/app/neural.css": {
-    "bytes": 70143,
-    "sha256": "93b37b318ed887be943b3f9e816631d6dfc099cb959279e7111bbac60dab4f4c"
+    "bytes": 70124,
+    "sha256": "ad1cacef94e44561879f8fd8a6c9c8ca37ad969c190c7fcac240669beb36268e"
    },
    "static/neural/app/neural.js": {
-    "bytes": 806916,
-    "sha256": "fc694b3daedef9ce78d2fd840c2d531a4fda68839a225e99d561b4b05a6c50ff",
+    "bytes": 806917,
+    "sha256": "4ff434f09f486c6445bf73fe48976006ba790d28bfc2ce04eb0583a7dbf1b562",
     "version_token": "normalised"
    },
    "static/neural/app/reader.js": {
-    "bytes": 59634,
-    "sha256": "ebb2c631e295e6d6962aabdee18b9e9b666b06e51144ab2a222fd698dc6713d1"
+    "bytes": 59902,
+    "sha256": "d28bead82bce757c45ea10ae51f33197e3940bdc9164abb3b0a3143889303b45"
    },
    "static/neural/app/reading.css": {
     "bytes": 13615,
