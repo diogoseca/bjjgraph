@@ -286,10 +286,10 @@ async function endsInGame(page: Page, { press: away = true, won = false, study =
       expect(await page.evaluate(() => { const a = (window as W).__neural, e = [...document.querySelectorAll("[data-tech]")].filter((q) => { const r = q.getBoundingClientRect(), h = document.elementFromPoint(r.left + r.width / 2, r.top + 20); return r.width && h && q.contains(h) }); return { ways: a._optList.every((o: any) => o.action === "escape"), there: e.length > 0 } }), "who is caught has the ways out before them").toEqual({ ways: true, there: true })
       expect(await page.evaluate(() => (window as W).__watch.steps["They caught you"].line.text), "...and is told so").toBe("Pick your way out.")
     }
-    if (out) { const was = await page.evaluate(() => (window as W).__neural._optList.length); expect(was).toBeGreaterThan(0); await press(page, CARD); await expect(page.locator("#ng-intro"), "a way out pressed under the last words ends the story at once").toHaveCount(0, { timeout: 2000 }); expect(await page.evaluate(() => { const a = (window as W).__neural; return { plays: a._execution?.idx != null || a.activeMove?.verb === "Escaping", paused: !!a.paused } }), "...and plays").toEqual({ plays: true, paused: false }); return givenBack(page) }
+    if (out) { const was = await page.evaluate(() => (window as W).__neural._optList.length); expect(was).toBeGreaterThan(0); await press(page, CARD); await expect(page.locator("#ng-intro"), "a way out pressed under the last words ends the story at once").toHaveCount(0, { timeout: 2000 }); expect(await page.evaluate(() => { const a = (window as W).__neural; return { plays: a._execution?.idx != null || a.activeMove?.verb === "Escaping", paused: !!a.paused } }), "...and plays").toEqual({ plays: true, paused: false }); return givenBack(page, [7, 0]) }
     await press(page, "", caught ? [20, 130] : undefined)
   }
-  await expect(page.locator("#ng-intro"), "the film ends in the game, with nothing to press away").toHaveCount(0, { timeout: 20_000 }); await givenBack(page, caught); await expect(page.locator(".ngf-bar,.ngf-end")).toHaveCount(0)
+  await expect(page.locator("#ng-intro"), "the film ends in the game, with nothing to press away").toHaveCount(0, { timeout: 20_000 }); await givenBack(page, [caught ? 7 : 0]); await expect(page.locator(".ngf-bar,.ngf-end")).toHaveCount(0)
   if (!away) { last = await now(); expect(last.line, "the gold line at the foot reaches its end").toBe(0) }
   expect(await page.evaluate(() => (window as W).__watch.titles.at(-1)), "no words come after the last ones").toBe(last.title)
   expect(await page.evaluate(() => document.activeElement === document.body), "the keys are the page's, as after a Skip").toBe(true)
@@ -390,16 +390,17 @@ async function play(page: Page, g: string, { from = 1, side = "top", dot = false
   await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, l = a._lastPairLabel?.focused ? a._lastPairLabel : a._lastRichLabel?.big ? a._lastRichLabel : null, n = a.nodes[a.currentPos]; return !!l && (l.idx === n.idx || l.idx === n.pi) }), { message: "the place one is in now has its name on the map, whoever has whom" }).toBe(true)
   await endsInGame(page, { won: roll < 0.5 && move === "finish", out }); return watched(page, g, roll < 0.5, from, move)
 }
-/** Nothing of the story is left over the app, its clock runs, and its hand can be seen. No hold on the camera either, but for who is `caught`: the app's own, of a catch in any roll, and as long as there. */
-async function givenBack(page: Page, caught = false) {
+/** Nothing of the story is left over the app, its clock runs, and its hand can be seen. No hold on the camera either (`holds`, in seconds), but for who is caught: the app's own, of a catch in any roll, which
+ *  lasts as long as there, or until a way out has landed. */
+async function givenBack(page: Page, holds = [0]) {
   await expect(page.locator("#ng-intro")).toHaveCount(0)
-  await expect.poll(() => page.evaluate(() => {
-    const a = (window as W).__neural, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_planNames", "_syncUrl", "setEvent", "_viewRect"].filter((k) => Object.hasOwn(a, k))
+  await expect.poll(() => page.evaluate((holds) => {
+    const a = (window as W).__neural, hold = a._camHoldTarget ? a._camHoldSecs : 0, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_planNames", "_syncUrl", "setEvent", "_viewRect"].filter((k) => Object.hasOwn(a, k))
     // (the line of marks along the map's edges lays itself over two of them too, for good: whole, or not at all, and never the story's)
     const edge = ["_edge", "draw", "_nameBlocks"].map((k) => Object.hasOwn(a, k)); if (new Set(edge).size > 1 || /data-words|caught/.test(String(a.draw) + a._nameBlocks)) own.push("edge " + edge)
     const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
-    return { own, cut, paused: !!a.paused, held: a._camHoldTarget ? a._camHoldSecs : 0 }
-  }), { message: "nothing of the story is left, and no hold on the camera but a catch's own" }).toEqual({ own: [], cut: 0, paused: false, held: caught ? 7 : 0 })
+    return { own, cut, paused: !!a.paused, held: holds.includes(hold) || hold }
+  }, holds), { message: "nothing of the story is left, and no hold on the camera but a catch's own" }).toEqual({ own: [], cut: 0, paused: false, held: true })
 }
 /** The quiet line on an article: it moves nothing of the page, nothing one can read or press lies under it, and it is on the screen. */
 const lineAlone = (page: Page) => page.evaluate(() => {
