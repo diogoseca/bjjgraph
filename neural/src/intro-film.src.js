@@ -18,7 +18,7 @@ const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointe
 .ngf-cap{position:absolute;left:24px;right:24px;top:calc(69% + 26px);text-align:center}.ngf-cap h2{font-size:25px;line-height:31px}.ngf-cap p{margin-top:8px!important;font-size:17.5px;line-height:26px}
 .ngf-turn{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center}.ngf-turn h2{font-size:32px;line-height:38px}.ngf-turn p{margin-top:6px!important;font-size:17px;line-height:25px;color:#e6e8f0!important}
 .ngf-pick{top:calc(69% + 8px)}.ngf-pick p{font-size:17px}
-.ngf-marks{position:absolute;left:0;top:0}.ngf-marks p{position:absolute;color:#f2f3f7!important;font-size:14px;line-height:18px;font-weight:600;text-wrap:balance}.ngf-marks svg{position:absolute;overflow:visible;fill:none;stroke:#e2c877;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ngf-marks{position:absolute;left:0;top:0;isolation:isolate}.ngf-marks p:before{content:"";position:absolute;inset:-3px -9px;z-index:-1;background:#1a1a2e;filter:blur(6px);border-radius:12px}.ngf-marks p{position:absolute;color:#f2f3f7!important;font-size:14px;line-height:18px;font-weight:600;text-wrap:balance}.ngf-marks svg{position:absolute;overflow:visible;fill:none;stroke:#e2c877;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 [data-choice-group]>div:first-child,[data-hand-close]{visibility:hidden!important}
 @media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}.ngf-pick{top:calc(76% + 14px)}}
 .ngf-tight{max-width:calc(100vw - 24px)}.ngf-turn.ngf-tight h2{font-size:26px;line-height:30px}.ngf-turn.ngf-tight p{margin-top:4px!important;font-size:15.5px;line-height:22px}
@@ -91,7 +91,7 @@ export function tell(T) {
     /** The player's turn: one flight to the app's own framing of the place, the bars open, and then the cards, once. */
     async hand(ready) { T.home(); await Promise.all([bars(false), T.rest()]); await ready(); T.show("hand"); },
     // between the player's turns the film runs on: the bars are shut, and what happens is told on the lower one
-    picked() { clear(); bars(true); },
+    picked() { bars(true); return clear(); },
     /** What came of it. Who is caught has the ways out before them, on the page the game goes on with, and may press one at once. */
     async after(w) {
       far(6); if (T.caught) { T.back(); await Promise.all([bars(false), T.rest()]); T.show("hand"); turn(w); T.ask(true); } else { T.into(); await bars(true); await caption(w); }

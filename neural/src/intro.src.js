@@ -42,7 +42,7 @@ const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;col
 #ng-intro .ngi-now{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center;text-wrap:balance;color:#f2f3f7;font-size:18px;line-height:26px;font-weight:600}#ng-intro .ngi-now span{white-space:normal}
 #ng-intro .ngi-side{min-width:112px;height:46px;margin:16px 6px 0;border:1.5px solid #e2c877;border-radius:23px;background:none;color:#f2f3f7;font-size:16px;font-weight:700}
 #ng-intro .ngi-dot{position:absolute;padding:0;border:0;background:none;animation:ngiCame .3s ease-out}#ng-intro span.ngi-dot{pointer-events:none}.ngi-dot :is(b,i){position:absolute;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%)}
-.ngi-dot.ngi-gone{opacity:0;transition:opacity .24s}.ngi-dot i{opacity:0;transition:opacity .16s;background:radial-gradient(closest-side,#fff 42%,rgba(255,255,255,.5) 58%,rgba(255,255,255,0))}.ngi-dot.ngi-lit i{opacity:1}.ngi-calm .ngi-dot i{background:none;border:3px solid #fff;transition:none}
+.ngi-dot.ngi-gone{opacity:0;transition:opacity .24s}.ngi-dot i{opacity:0;pointer-events:none;transition:opacity .16s;background:radial-gradient(closest-side,#fff 42%,rgba(255,255,255,.5) 58%,rgba(255,255,255,0))}.ngi-dot.ngi-lit i{opacity:1}.ngi-calm .ngi-dot i{background:none;border:3px solid #fff;transition:none}
 @media (min-width:700px){#ng-intro .ngi-now{font-size:22px;line-height:32px}.ngi-skip{right:22px;top:20px}}
 .ngi-calm :is(.ngi-in,.ngi-out,.ngi-ground:before){animation-duration:.01s!important;animation-delay:0s!important}`;
 const AFTER = {
@@ -177,7 +177,8 @@ export class Intro {
     // the words speak of a number, and it can come late, or never (`line`): the cards come with the words, for until then they could not be pressed
     await this.rest(); await t.hand(async () => { for (let i = 0; i < 40 && !number(); i++) await this.nap(200, true); });
     this.dumb = !number(); this.ask(true); await t.say(4); this.dumb = false; await picked;
-    this.ask(false); this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
+    this.ask(false); this.dev.pass(4); a.releaseCamera(); this.stand(false); this.hush("hand"); this.run = this.mute = true;
+    await t.picked(); this.mute = false; this.now(this.last);   // (the words of the hand are gone before the line of the move begins)
     let b = await this.beat("intro_needle", ...ENDS);
     // AN ATTACK IS ENTERED BEFORE IT IS FINISHED: a hand of its own is dealt there, with the one card of the finish. The story plays it, unseen, once
     // the light has come to rest (v1.436.5; until then it was a second press)
@@ -318,7 +319,8 @@ export class Intro {
   }
   /** The place's two halves, the upper first. */
   halves() { const a = this.app, n = this.here(); return [n, a.nodes[n.pi]].sort((p, q) => p.y - q.y); }
-  /** STEP 3, THE TWO DOTS OF THE PLACE, each under a light of the story's own, the upper first; with less motion the light is a ring. Where the side
+  /** STEP 3, THE TWO DOTS OF THE PLACE, each under a light of the story's own, the upper first; with less motion the light is a ring. A light is wide
+   *  enough to lie over the other dot, unseen as well: it takes no press, or the upper dot would pick the lower side. Where the side
    *  is to be picked they are presses, each as large as the two stand apart, and drawn alike: the map draws the one stood on larger, with a rim. */
   dots() {
     const a = this.app, at = this.halves().map((n) => this.xy(n)), w = at[1][1] - at[0][1], css = ({ r, g, b }, k = 0) => `rgb(${[r, g, b].map((c) => Math.round(c + (255 - c) * k))})`;
@@ -426,7 +428,7 @@ export class Intro {
   /** WHAT THE MOVE DOES, WHILE IT DOES IT: one short line where the words stand, from the pressed card to where it led, until the next words come.
    *  The app's own line of it is at the top, where the film's bar cuts it, the dark swallows it, and the name of the place lies under it. */
   now(s) {
-    if (!this.run || !s || s === this.said?.textContent) return; this.unsay();
+    if (!this.run || this.mute || !s || s === this.said?.textContent) return; this.unsay();
     const e = this.said = el("p", "ngi-now ngi-ground", `<span class="ngi-in">${this.app.escHTML(s)}</span>`); e.setAttribute("data-words", ""); e.style.top = this.low + "px"; this.root.append(e); this.live.textContent = s;
   }
   unsay() { this.said?.remove(); this.said = null; }

@@ -80,7 +80,7 @@ const inspect = () => {
 const SEEN = { word: "Skip", kept: true, tall: true, corner: true, edge: true, round: true, letters: true, lost: [], on: [] }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
-  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, awayAt: "", going: false, needle: 0, won: 0, marks: 0, asked: [] as string[], never: [] as string[], cards: [] as string[], head: [] as string[], dots: [] as string[], flow: [] as any[], when: {} as Record<string, number>, skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], hand: null as any, last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null; const HAND = /^(Your turn|They caught you)$/   // where the story shows the cards
+  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, awayAt: "", going: false, two: [] as string[], needle: 0, won: 0, marks: 0, asked: [] as string[], never: [] as string[], cards: [] as string[], head: [] as string[], dots: [] as string[], flow: [] as any[], when: {} as Record<string, number>, skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], hand: null as any, last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null; const HAND = /^(Your turn|They caught you)$/   // where the story shows the cards
   const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
   const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " "); w.__title0 = () => { const e = [...document.querySelectorAll("#ng-intro [data-words]:not(.ngi-out) h2")].at(-1); return e ? text(e) : "" }; w.__title = w.__title0
   const cut = (e: Element | null): boolean => !!e && (getComputedStyle(e).clipPath === "inset(0px 0px 100%)" || cut(e.parentElement))
@@ -103,6 +103,12 @@ const watch = () => {
       if (r.left < -1 || r.right > innerWidth + 1 || r.top < -15 || r.bottom > innerHeight + 15) note(log.off, `${text(e)}: ${[r.left, r.top, r.right, r.bottom].map(Math.round)}`)
       if (Math.abs(q.left - was[0]) > 1.5 || Math.abs(q.width - was[1]) > 1.5) note(log.moved, text(e))
     }
+    // ONE THING IS SAID AT A TIME: words that go are gone before the next begin. How strongly each is seen, in this very frame (the arrows' words belong to those they came with)
+    const said = new Map<Element, { o: number; t: string }>(); for (const e of root.querySelectorAll("[data-words],[data-marks]")) {
+      const o = Math.max(0, ...[e, ...e.querySelectorAll("*")].filter((q) => [...q.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim())).map(opacity)), k = e.hasAttribute("data-marks") ? e.previousElementSibling! : e, had = said.get(k)
+      if (o > 0.05) said.set(k, { o: Math.max(o, had?.o || 0), t: had?.t || text(e).slice(0, 40) })
+    }
+    if (said.size > 1 && log.two.length < 4) log.two.push([...said.values()].map((q) => `${q.o.toFixed(2)} ${q.t}`).join(" | "))
     // Skip, for as long as it is there: its middle is its own, whatever flies, comes or goes
     const skip = root.querySelector(".ngi-skip"), b = skip?.getBoundingClientRect(); if (skip && b) { log.skips++; const on = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); if (on !== skip) note(log.skip, `${log.titles.at(-1)}: ${on?.outerHTML.slice(0, 70)}`) }
     // each step once, as it stands: its words at rest for a third of a second, and the map's names of a frame drawn since (at the needle, and under a phone's panel, it writes none)
@@ -177,6 +183,7 @@ async function watched(page: Page, g: string, hit: boolean, from = 1, move = "fi
   expect(Object.values<any>(s.steps).filter((q) => q.skip).length, "premise: every step with a Skip was looked at: " + Object.keys(s.steps).join(" | ")).toBeGreaterThanOrEqual(7 - from)
   expect(s.asked, "no question, answer or clock of one is shown in a story").toEqual([]); expect(s.never, "a side or a dot is never called a place; the needle is not named, and nothing asks for a press to go on").toEqual([])
   expect(s.cards, "cards are shown while they are asked for, and never else: no hand with the one card of a finish").toEqual([]); expect(s.head, "the line over the cards is not in the story").toEqual([])
+  expect(s.two, "the old words are gone before the new ones begin: how strongly both are seen in one frame").toEqual([])
   if (from <= 3) flows(s, g)
   const caught = s.titles.includes("They caught you"), want = hit ? [/^You go for /, /^Your .+ works$/, ...(move === "finish" ? [] : [/^You are (still )?in /])] : [/^You go for /, /^Your .+ (failed|was countered)$/, /^Opponent goes for /, caught ? /^You are caught in / : /^You are (still )?in /]
   let i = 0; for (const t of s.lines) if (want[i]?.test(t)) i++
@@ -308,7 +315,9 @@ const sides = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, n = a.nodes[a.currentPos], c = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, box = (e: Element) => { const r = e.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom, w: r.width, h: r.height } }
   const btns = [...document.querySelectorAll("#ng-intro .ngi-side")], look = (e: Element) => { const q = getComputedStyle(e); return [q.color, q.backgroundColor, q.borderTopColor, q.borderTopWidth, q.outlineStyle, q.boxShadow, q.opacity].join(" | ") }, two = [n, a.nodes[n.pi]].sort((p: any) => (p.role === "top" ? -1 : 1))
   const at = two.map((q: any) => [(q.x - a.cam.cx) * s + a.W / 2 + c.left, (a._LY(q) - a.cam.cy) * s + a.H / 2 + c.top]), dots = [...document.querySelectorAll("#ng-intro .ngi-dot")]
-  return { at, sides: btns.map((b) => ({ name: b.textContent, look: look(b), ...box(b) })), dots: dots.map((e) => ({ press: e.tagName === "BUTTON", read: e.getAttribute("aria-hidden") !== "true", tab: (e as HTMLElement).tabIndex >= 0, light: box(e.querySelector("i")!).w, ...box(e) })), held: document.activeElement?.closest(".ngi-side,.ngi-dot")?.textContent ?? "" }
+  // whose a press is at three points of each dot: its middle, and a third of the way to the other and from it
+  const own = at.map(([x, y], i) => [0, -0.3, 0.3].map((k) => dots.indexOf(document.elementFromPoint(x, y + k * (at[1][1] - at[0][1]))?.closest(".ngi-dot") as Element) === i))
+  return { at, own, sides: btns.map((b) => ({ name: b.textContent, look: look(b), ...box(b) })), dots: dots.map((e) => ({ press: e.tagName === "BUTTON", read: e.getAttribute("aria-hidden") !== "true", tab: (e as HTMLElement).tabIndex >= 0, light: box(e.querySelector("i")!).w, ...box(e) })), held: document.activeElement?.closest(".ngi-side,.ngi-dot")?.textContent ?? "" }
 })
 /** How large each dot is in the picture itself, whoever draws it, its light out: px from its middle to where the ground begins, on the side away from the other. */
 async function sizes(page: Page) {
@@ -348,6 +357,7 @@ async function play(page: Page, g: string, { from = 1, side = "top", dot = false
       await onScreen(page, "3"); const two = await sides(page)
       expect(two.sides.map((b) => b.name), "the two sides, in the app's own words").toEqual(["Top", "Bottom"]); expect(two.sides.filter((b) => b.h < 44 || b.w < 44), "...each large enough for a finger").toEqual([])
       expect(two.dots.length, "the dots themselves").toBe(2); two.dots.forEach((h, i) => { expect(h.press, "a dot takes the press").toBe(true); expect([h.read, h.tab], "what is read out, and reached by Tab, is the buttons").toEqual([false, false]); expect(Math.min(h.w, h.h), "a dot is large enough for a finger").toBeGreaterThanOrEqual(44); expect(Math.hypot((h.l + h.r) / 2 - two.at[i][0], (h.t + h.b) / 2 - two.at[i][1]), "each press lies on its own dot, the upper on top").toBeLessThan(2) })
+      expect(two.own, "a press on a dot is that dot's, unseen as the other's light may lie there").toEqual([[true, true, true], [true, true, true]])
       expect(two.dots[0].b, "and neither on the other").toBeLessThanOrEqual(two.dots[1].t + 1)
       // NOTHING LOOKS CHOSEN BEFOREHAND: no button has the keys, the two look the same, the two dots are of one size, and the map draws neither as the one stood on
       expect(two.held, "no side has the keys").toBe(""); expect(two.sides[0].look, "the two buttons look the same").toBe(two.sides[1].look); expect(two.dots[0].light, "their lights are of one size").toBe(two.dots[1].light)
@@ -431,7 +441,7 @@ test.describe("on a phone", () => {
     // (the longest names the map has: no line of the story is cut or broken by one)
     await page.evaluate(() => { const a = (window as W).__neural, was = a.posFamily, long = a.nodes.filter((n: any) => n.ty === "positions").map((n: any) => a.posFamily(n.t)).sort((p: string, q: string) => q.length - p.length)[0]; (window as W).__long = long; a.posFamily = function (t: string) { return document.querySelector("#ng-intro") && !/^Side Control/.test(t) ? long : was.call(a, t) } })
     await page.evaluate(() => { const a = (window as W).__neural, was = a.setPaused; (window as W).__kept = null; a.setPaused = function (p: boolean) { const r = was.call(a, p); if (p && /^You are/.test(document.querySelector("#ng-intro .ngi-now")?.textContent || "") && !(window as W).__kept) { const q = a._landQ; a.advance(30_000); const d = a._decision; (window as W).__kept = { folded: a._landAsk, open: !!q && !q.answered && !q.revealed, kept: a._cwArm || (d?.total > 0 && d.remaining === d.total) ? "all" : JSON.stringify(d) } } return r } })
-    await play(page, "pick", { side: "bottom", roll: 0.995, numbers: "never" })
+    await play(page, "pick", { side: "bottom", dot: true, roll: 0.995, numbers: "never" })
     expect(await page.evaluate(() => (window as W).__watch.steps["Not this time"].line.text), "premise: the longest name was written").toContain(await page.evaluate(() => (window as W).__long))
     // (its clock is set, or parked until the app's own frames may set it: `_cwArm`)
     expect(await page.evaluate(() => (window as W).__kept), "the next place's question, unseen under the last words, keeps all its time").toEqual({ folded: false, open: true, kept: "all" })
@@ -442,7 +452,7 @@ test.describe("on a phone", () => {
   // (a roll won, and a move that was countered, are above; a study and a story from Settings are below, at a desk)
   for (const [how, g, opts, run, last] of [
     ["a move that worked", "watch", {}, { move: "place" }, "It worked"],
-    ["the move, and the opponent escaped from it", "pick", { roll: 0.995, opp: OPP.escape }, { roll: 0.995 }, "Not this time"],
+    ["the move, and the opponent escaped from it", "pick", { roll: 0.995, opp: OPP.escape }, { roll: 0.995, dot: true }, "Not this time"],
     ["caught, the words left standing", "watch", { roll: 0.995, opp: OPP.finish }, { roll: 0.995 }, "They caught you"],
     ["caught, and a way out pressed at once", "pick", { roll: 0.995, opp: OPP.finish }, { roll: 0.995, out: true }, "They caught you"],
   ] as const) test(`${g}: it ends in the game, after ${how}`, async ({ page }) => {
