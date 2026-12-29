@@ -401,7 +401,12 @@ jobs:
       # wrangler just published (its own URL, never the `dev` alias, so it cannot race the alias),
       # lets the app navigate, plays a move, and fails naming each offending URL. The Playwright
       # browser is the one installed for the curated gate above.
-      - name: Deployed console is clean (gate)
+      # ITS RED IS THE LAST STEP'S (29 Dec 2026): as a plain gate it skipped the redirects, the IndexNow key and the gate's
+      # time whenever it failed (run 52462614860). They look at other things and run now whatever it says; "Deployed console
+      # is clean (gate)", at the end of this job, turns the run red. Pinned by tests/deployed_console.test.mjs.
+      - name: Deployed console check
+        id: console
+        continue-on-error: true
         run: node scripts/check_deployed_console.mjs "${{ steps.cf.outputs.deployment-url }}"
 
       # THE REDIRECTS AS THIS DEPLOYMENT SERVES THEM (v1.237.2, RDR546), on its own URL: the LAST
@@ -440,3 +445,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/deploy_gate.mjs tripwire
+
+      # The verdict of "Deployed console check" above. It has no `if`: when a step before it fails, the run is red already.
+      - name: Deployed console is clean (gate)
+        run: |
+          if [ "${{ steps.console.outcome }}" != "success" ]; then
+            echo "::error::The deployed console check did not pass (outcome: ${{ steps.console.outcome }}). Its offenders are in the 'Deployed console check' step."
+            exit 1
+          fi
+          echo "deployed console clean"

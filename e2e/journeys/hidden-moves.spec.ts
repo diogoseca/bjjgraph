@@ -99,8 +99,13 @@ type W = any
 const seed = { v: 2, settings: { hideMoves: true }, settingsAt: { hideMoves: 1 } }
 const OWN = ".ng-choice-card:not([data-opponent-threat])"
 
+/** THE DAY STANDS STILL (29 Dec 2026), by the app's own seam: a Yes makes a move known UNTIL its next day, so a run that
+ *  crossed midnight between the Yes and the reload read it as due, without its ring, and was red on a right build. In a copy
+ *  of the @curated test whose clock starts at 23:59:50 and which reloads after midnight, it is red without this line at
+ *  "after a reload the mastered move wears the ring again" and green with it. The init script runs in every later document. */
 async function seatMount(page: Page, hidden = true) {
   const j = journey(page)
+  await page.addInitScript((d) => { (window as W).__NG_EPOCH_DAY__ = d }, DAY)
   await j.boot("/", hidden ? { initialState: seed } : {})
   await j.land("Mount Top")
   await expect.poll(() => page.evaluate(() => ((window as W).__neural._optionCards || []).filter((c: W) => !c.opt.threat).length)).toBeGreaterThan(3)
