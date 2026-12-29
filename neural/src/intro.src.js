@@ -174,8 +174,8 @@ export class Intro {
     this.n = 4; this.stand(true); this.queue.length = 0;
     const picked = this.beat("commit"); this.hold = true;
     for (let i = 0; i < 40 && !a._rowsPlaced(); i++) await this.nap(200, true);   // (the reader places the hand, and can be late: the picture goes to where the place stands over it)
-    await this.rest(); await t.hand();
-    for (let i = 0; i < 40 && !number(); i++) await this.nap(200, true);   // the words speak of a number, and it can come late, or never (`line`)
+    // the words speak of a number, and it can come late, or never (`line`): the cards come with the words, for until then they could not be pressed
+    await this.rest(); await t.hand(async () => { for (let i = 0; i < 40 && !number(); i++) await this.nap(200, true); });
     this.dumb = !number(); this.ask(true); await t.say(4); this.dumb = false; await picked;
     this.ask(false); this.dev.pass(4); a.releaseCamera(); this.stand(false); t.picked(); this.hush("hand"); this.run = true; this.now(this.last);
     let b = await this.beat("intro_needle", ...ENDS);

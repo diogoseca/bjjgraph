@@ -89,7 +89,7 @@ export function tell(T) {
       if (n === 5) { await bars(true); await caption(w); await T.press(T.nap(4050, true)); await clear(); }
     },
     /** The player's turn: one flight to the app's own framing of the place, the bars open, and then the cards, once. */
-    async hand() { T.home(); await Promise.all([bars(false), T.rest()]); T.show("hand"); },
+    async hand(ready) { T.home(); await Promise.all([bars(false), T.rest()]); await ready(); T.show("hand"); },
     // between the player's turns the film runs on: the bars are shut, and what happens is told on the lower one
     picked() { clear(); bars(true); },
     /** What came of it. Who is caught has the ways out before them, on the page the game goes on with, and may press one at once. */

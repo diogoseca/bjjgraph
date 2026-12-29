@@ -80,7 +80,7 @@ const inspect = () => {
 const SEEN = { word: "Skip", kept: true, tall: true, corner: true, edge: true, round: true, letters: true, lost: [], on: [] }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
-  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, needle: 0, won: 0, marks: 0, asked: [] as string[], never: [] as string[], cards: [] as string[], head: [] as string[], dots: [] as string[], flow: [] as any[], when: {} as Record<string, number>, skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], hand: null as any, last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null; const HAND = /^(Your turn|They caught you)$/   // where the story shows the cards
+  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, awayAt: "", going: false, needle: 0, won: 0, marks: 0, asked: [] as string[], never: [] as string[], cards: [] as string[], head: [] as string[], dots: [] as string[], flow: [] as any[], when: {} as Record<string, number>, skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], hand: null as any, last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null; const HAND = /^(Your turn|They caught you)$/   // where the story shows the cards
   const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
   const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " "); w.__title0 = () => { const e = [...document.querySelectorAll("#ng-intro [data-words]:not(.ngi-out) h2")].at(-1); return e ? text(e) : "" }; w.__title = w.__title0
   const cut = (e: Element | null): boolean => !!e && (getComputedStyle(e).clipPath === "inset(0px 0px 100%)" || cut(e.parentElement))
@@ -124,7 +124,8 @@ const watch = () => {
       const dots = [...root.querySelectorAll(".ngi-dot")], lit = dots.map((e, i) => (+getComputedStyle(e.querySelector("i")!).opacity > 0.5 ? ["top", "bottom"][i] : "")).filter(Boolean).join("+"); if (dots.length && log.dots.at(-1) !== lit) log.dots.push(lit)
       // FROM THE SIDE TO THE MOVE, every frame: what is there, what the map says of the place, and where the camera has it
       const l = a._lastPairLabel, n = a.nodes[a.currentPos], m = n && a.pairMid(n), z = a.W / a.cam.vw
-      if (n && /two sides|Your turn/.test(now) && !a._execution && log.flow.length < 1500) log.flow.push({ t: Math.round(performance.now()), now, over: !!document.querySelector("[data-tech]:hover"), words: !!w.__title0(), dots: dots.filter(seen).length, cards: cards.length, marks: all("#ng-intro [data-marks]").length, name: l?.focused ? l.main : "", role: l?.focused ? l.sub : "", lit: Math.max(n.lit, a.nodes[n.pi].lit), x: (m.x - a.cam.cx) * z + a.W / 2, y: (m.y - a.cam.cy) * z + a.H / 2, z })
+      if (a._execution && /Your turn/.test(now)) log.going = true   // the move is on its way: from here the map names what it does
+      if (n && /two sides|Your turn/.test(now) && !log.going && log.flow.length < 1500) log.flow.push({ t: Math.round(performance.now()), now, over: !!document.querySelector("[data-tech]:hover"), words: !!w.__title0(), dots: dots.filter(seen).length, cards: cards.length, marks: all("#ng-intro [data-marks]").length, name: l?.focused ? l.main : "", role: l?.focused ? l.sub : "", lit: Math.max(n.lit, a.nodes[n.pi].lit), x: (m.x - a.cam.cx) * z + a.W / 2, y: (m.y - a.cam.cy) * z + a.H / 2, z })
       if (w.__title0()) log.when[w.__title0()] ??= performance.now(); if (a._sweep && !a.paused) log.when.runs ??= performance.now()
     }
     for (const t of [root.textContent!, ...[root, ...root.querySelectorAll("[aria-label]")].map((e) => e.getAttribute("aria-label")!)]) if (/place|needle|swing|\bgreen\b|go on\b|continue/i.test(t)) note(log.never, t.trim().slice(0, 90))
@@ -133,7 +134,7 @@ const watch = () => {
     const bar = root.querySelector(".ngf-shut .ngf-low"); if (mine && (box(mine).top < innerHeight / 2 || bar && !bar.getAnimations().length && box(mine).top < bar.getBoundingClientRect().top)) note(log.ground, text(mine))
     // the light of a move on its way: how long at most, by the app's clock, it was off the picture (the camera catches up with it)
     const p = mine && a.pulse && !a.pulse.done ? a.headPos() : null
-    if (p) { const s = a.W / a.cam.vw, x = (p.x - a.cam.cx) * s + a.W / 2, y = (p.y - a.cam.cy) * s + a.H / 2 + a.canvas.getBoundingClientRect().top; left = x > 0 && x < innerWidth && y > (root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0) && y < box(mine!).top ? null : left ?? a.now; if (left != null) log.away = Math.max(log.away, a.now - left) } else left = null
+    if (p) { const s = a.W / a.cam.vw, x = (p.x - a.cam.cx) * s + a.W / 2, y = (p.y - a.cam.cy) * s + a.H / 2 + a.canvas.getBoundingClientRect().top; left = x > 0 && x < innerWidth && y > (root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0) && y < box(mine!).top ? null : left ?? a.now; if (left != null && a.now - left > log.away) { log.away = a.now - left; log.awayAt = [log.titles.at(-1), log.lines.at(-1), Math.round(x), Math.round(y), Math.round(s * 100) / 100].join(" | ") } } else left = null
     // how wide the picture is at the needle, and at its widest while a finish works
     if (a._sweep) log.needle = a.cam.vw; if (mine && / works$/.test(text(mine)) && a.nodes[a.currentPos]?.ty === "submissions") log.won = Math.max(log.won, a.cam.vw)
     // the opponent's way, framed: every orb of it over the line and under what lies at the top
@@ -181,7 +182,7 @@ async function watched(page: Page, g: string, hit: boolean, from = 1, move = "fi
   let i = 0; for (const t of s.lines) if (want[i]?.test(t)) i++
   expect(i < want.length ? { said: s.lines, missing: String(want[i]) } : "all", "what the move does is told where the words stand, while it happens").toBe("all")
   expect(s.lines.filter((t: string) => t.split(/\s+/).length > 10 || / from |:/.test(t)), "...one short line at a time").toEqual([])
-  expect(s.away, "the picture goes with the move: seconds its light was out of sight").toBeLessThan(0.8)
+  expect(s.away, "the picture goes with the move: seconds its light was out of sight (" + s.awayAt + ")").toBeLessThan(0.8)
   if (hit && move === "finish") { expect(s.won, "premise: a finish worked").toBeGreaterThan(0); expect(s.won / s.needle, "a win is shown where it happens: the picture does not swing out and back").toBeLessThan(4) }   // (the last words' own picture is up to 2.5 times the needle's; a swing was 29)
   if (!hit) expect(s.way, "the opponent's way is seen, over that line").toBe("seen")
   expect(s.marks, "the map's edge has no marks while a story stands").toBe(0)
@@ -366,7 +367,7 @@ async function play(page: Page, g: string, { from = 1, side = "top", dot = false
   await press(page, CARD); await title(page, TITLES[4])
   if (away) { await onScreen(page, "5"); expect(await page.locator("#ng-intro button").evaluateAll((b) => b.map((q) => q.textContent)), "nothing to press but Skip").toEqual(["Skip"]); expect(await page.evaluate(() => { const a = (window as W).__neural; return !!a._sweep && a.paused }), "premise: the chance is drawn, and stands").toBe(true); await press(page, "") }
   await title(page, roll < 0.5 ? /^(It worked|They tapped\. You won)$/ : /^(Not this time|They caught you)$/)
-  if (!away) { await endsInGame(page, { press: false }); return watched(page, g, roll < 0.5, from, move) }   // (they go by themselves: nothing of them is read by a round trip)
+  if (!away) { await endsInGame(page, { press: false, won: roll < 0.5 && move === "finish" }); return watched(page, g, roll < 0.5, from, move) }   // (they go by themselves: nothing of them is read by a round trip)
   await onScreen(page, "after")
   expect(await page.evaluate((sel) => { const a = (window as W).__neural, s = a.submissionNode(a.nodes[a.currentPos]), t = [...document.querySelectorAll(sel)].at(-1)!.textContent; return (!!s && a.playerRole !== s.fromRole) === (t === "They caught you") }, TITLE), "that they are caught is said to who is caught, and to nobody else").toBe(true)
   expect(await page.evaluate(() => +getComputedStyle((window as W).__neural.evCenterRef.current).opacity), "the app's own word on the round's end does not lie over the move's name").toBeLessThan(0.05)
