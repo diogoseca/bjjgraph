@@ -2069,8 +2069,9 @@ class Reader {
         const rowLeft = flush ? free.center - grid / 2 - free.left : 0;
         const placeHand = () => {
           if (pin) y = pin.rowTop || (pin.rowTop = y);
-          // A catch's escapes stand where they stood with its question, once that is put away (`_caught`): on a phone it was over them.
-          if (a._caught?.()) { if (showCard) this.caughtY = y - band; else if (!a._layerOn("card")) y = band + (this.caughtY ?? y - band); }
+          // A catch's escapes stand where they stood under its question's one line, once that is put away (`_caught`): on a phone it is over them.
+          // Never where an open card had pushed them: a missed one goes with a single X, and they stayed 303px down, under bare map, with Undo under the window.
+          if (a._caught?.()) { if (asking) this.caughtY = y - band; else if (!a._layerOn("card")) y = band + (this.caughtY ?? y - band); }
           const rowTop = handoff?.rowTop ?? y;
           if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);
           const line = this.startHere(handHeight > 99 && headHeight < 9, row);   // 3px in, as the row's title is; tools in the page's head stand in its place

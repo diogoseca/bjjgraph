@@ -395,8 +395,8 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
   })
 
   test("the landing still waits for its win chances, the table empty: a press where the hand will lie does nothing, and the hand comes there", async ({ page }) => {
-    const { j, letGo, s, last } = await waitingAfterMove(page), h = await hand(page, size.touch), at = await bare(page, { within: last, beside: [await rowBox(page)], finger: size.touch })
-    expect(at, "premise: the map lies under a part of the hand's place, beside what the empty row takes of it").not.toBeNull()
+    const { j, letGo, s, last } = await waitingAfterMove(page), h = await hand(page, size.touch), at = await bare(page, { within: last, beside: size.touch ? [] : [await rowBox(page)], finger: size.touch })   // (on a phone the empty row spans the page: nothing lies beside it)
+    expect(at, "premise: the map lies under a part of the hand's place, on a computer beside what the empty row takes of it").not.toBeNull()
     await onTheMap(page, () => h.down(at!)); await h.up()
     let e = await now(page)
     expect([e.roam, e.address, e.stands, e.states], "a press while waiting: the roll is still on, at its place and address").toEqual([false, s.address, s.stands, s.states])

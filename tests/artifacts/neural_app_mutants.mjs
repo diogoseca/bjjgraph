@@ -1243,6 +1243,8 @@ export const controls = [
     [['(this._caughtQ||this._layerOn("card"))', 'this._layerOn("card")']], "the escapes, the map's share and the page stand as they did"],
   ['fold-escapes-take-the-questions-room', 'fold.spec.ts', 'a question put away in a live catch.*390x631',
     [['h._layerOn("card")||(k=H+(this.caughtY??k-H))', '0']], "the escapes, the map's share and the page stand as they did", null, 'reader.js'],
+  ['fold-escapes-left-under-a-missed-card', 'fold.spec.ts', 'a question missed in a live catch.*390x631',
+    [['h._caught?.()&&(ot?this.caughtY=k-H', 'h._caught?.()&&(h._landEl?this.caughtY=k-H']], 'the escapes stand where they stood before the question was opened', null, 'reader.js'],
   ['fold-catch-without-a-question', 'fold.spec.ts', 'caught with the questions put away before it',
     [['(this._caughtQ||this._layerOn("card"))', '!0']], "the map's share"],
   // THE FOCUS STAYS IN THE QUESTION AS THE ORDER CHANGES: moved without moveBefore; not given back where there is none; the pane left where Chrome's took it

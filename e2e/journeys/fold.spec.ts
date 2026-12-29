@@ -140,6 +140,21 @@ for (const size of [[390, 631], [390, 844], [1440, 900]] as const) test(`a quest
   await page.evaluate(() => (window as W).__neural.setLayer("card", true, "settings")); await j.advance(50); await j.readerLayoutSettled(); const back = await stand(page)
   expect([back.asked, back.escapes, back.band], "brought back, it has its place and they have theirs").toEqual([true, was.escapes, was.band])
 })
+// (an open card pushes the escapes down, 303px at 390x631; answered right or not answered, it folds to its line first, and a missed one goes with one X)
+for (const size of [[390, 631], [390, 844]] as const) for (const how of ["missed", "answered right", "opened and not answered"]) test(`a question ${how} in a live catch and put away leaves the escapes where its one line had them, at ${size[0]}x${size[1]}`, async ({ page }) => {
+  const j = await caught(page, size), was = await stand(page)
+  await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.advance(100); await j.readerLayoutSettled()
+  await expect.poll(() => page.evaluate(() => (window as W).__neural._landTapGuard("panic")), { message: "premise: the question's own guard against a double click is over" }).toBe(false)
+  expect((await stand(page)).escapes!, "premise: the open card stands over the escapes, and pushes them down").toBeGreaterThan(was.escapes! + 200)
+  if (how !== "opened and not answered") {
+    const at = await page.evaluate((right) => { const m = (window as W).__neural._mc; return right ? m.correct : (m.correct + 1) % m.n }, how === "answered right")
+    await j.clickByMouse(`[data-panic-mc-opt="${at}"]`, how); await j.advance(300); await j.readerLayoutSettled()
+  }
+  let presses = 0; for (; presses < 3 && (await stand(page)).asked; presses++) { await j.clickByMouse("[data-land-close]", "the question's X"); await j.advance(50); await j.readerLayoutSettled() }
+  const s = await stand(page); expect([s.caught, s.asked, presses], "premise: put away, and the catch goes on").toEqual([true, false, how === "missed" ? 1 : 2])
+  expect([s.escapes, s.band, s.scroll], "the escapes stand where they stood before the question was opened").toEqual([was.escapes, was.band, was.scroll])
+  expect(s.note, "the message with Undo is there").not.toBeNull(); expect(s.note!, "...on the screen").toBeLessThanOrEqual(size[1])
+})
 test("caught with the questions put away before it: there is none to answer, and the page is the one it was", async ({ page }) => {
   let was: W; const j = await caught(page, [1280, 800], async (j) => { await page.evaluate(() => (window as W).__neural.setLayer("card", false, "settings")); await j.advance(50); await j.readerLayoutSettled(); was = await stand(page) })
   const s = await stand(page); expect([was.caught, s.caught, s.asked], "premise: caught, and nothing asked").toEqual([false, true, false]); expect(s.band, "the map's share").toBe(was.band)
