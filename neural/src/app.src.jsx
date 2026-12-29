@@ -224,11 +224,11 @@ const NG_LAND_DECK_MIN_H = 236;
 // with the built root page's own head title, beside every node's.
 const NG_SITE_TITLE = "BJJ Graph - Free BJJ Study App and Technique Map";
 // App instances booted in this document (BGCLOSE). Quartz's router answers a step it is left with (`_step`: most are the
-// app's own since v1.435.2) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
+// app's own since v1.435.6) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
 // across those, so this counts them: 1 is the document's own load.
 let ngBoots = 0;
 // THIS VISIT'S SHELF OUTLIVES THE APP INSTANCE (BGCLOSE-R1, F4; the reader of PR #446). Last rolls is the instance's memory
-// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.435.2 every step did: one press closed a roll and filed it, Back brought the
+// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.435.6 every step did: one press closed a roll and filed it, Back brought the
 // page back and an empty Last rolls, and the roll was lost by the very press offered to get the page back. An instance
 // leaving (`componentWillUnmount`) leaves its shelf here, with its owner; the next instance in this document takes it at
 // its boot when it is the SAME owner (`_takeShelf`), whole: the rolls, their states, their order. A sign-in or a sign-out
@@ -1978,7 +1978,7 @@ class Component extends DCLogic {
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
     this._openReturn();   // back from a sign-in at the front door: the page it left from (nothing to do on any other boot)
     try {
-      // BACK AND FORWARD ARE ANSWERED ONCE (v1.435.2). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
+      // BACK AND FORWARD ARE ANSWERED ONCE (v1.435.6). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
       // 0.5 s the article, the hand and the map were gone, and the app built itself up as on a first visit, 1.4 to 2.7 s in all. Two
       // listeners answered one step: the app's, and the static page's router (source/quartz/components/scripts/spa.inline.ts), which
       // fetches the entry's page, morphs the body and so mounts the app anew.
@@ -1992,7 +1992,7 @@ class Component extends DCLogic {
       // (`_routed`, for this instance's life, which that step ends): the router never drops a page it has asked for, so its late answer
       // to the entry left would come over the page opened here, with that entry's head. Pinned by back-keeps-app.spec.ts.
       // UNDER A ROUTER THAT DOES NOT ASK (a tab whose page is older than its app) the app hears the step itself, after it: both answer, as they
-      // did until v1.435.2, and the roll is filed all the same.
+      // did until v1.435.6, and the roll is filed all the same.
       let asked = false;
       this._on(window, "popstate", () => { if (!asked) this._step(); asked = false; });
       this._step = () => {
@@ -20364,7 +20364,7 @@ class Component extends DCLogic {
    *  mounts the next question at once, so the pin keeps the EVENT, not the current card's state.
    *  D-354 N2: the player reopening Videos settles it too (`toggleSection`), as their own input. */
   _readerGraded() { if (this._readerPin) { this._readerPin.graded = true; this._reader?.layout(); } }
-  /** THE HEAD OF THE PAGE A HISTORY STEP BROUGHT (v1.435.2): canonical link, description, shared cards, page data, as the router's own walk
+  /** THE HEAD OF THE PAGE A HISTORY STEP BROUGHT (v1.435.6): canonical link, description, shared cards, page data, as the router's own walk
    *  leaves them; for the closed map, or a page that did not come, the canonical link alone. ONLY AFTER A STEP, never as a roll lands or a
    *  page is pressed: the front page deals a roll by itself, and whoever reads "/" with scripts on would find some place's canonical link. */
   _ownHead(page) {
@@ -20390,7 +20390,7 @@ class Component extends DCLogic {
       this._declineLandQ("reading");
       this._leaveRollForReference();
       this.setDeckOpen(false);
-      // what a page of ideas or a system lit goes with it, by a link and by a history step alike (v1.435.2: a place's page stood on a
+      // what a page of ideas or a system lit goes with it, by a link and by a history step alike (v1.435.6: a place's page stood on a
       // map still dimmed around the idea's techniques; the drawer's own close clears only where it was open). A list's light is no page's.
       if (this._conceptId || this._systemId) this.clearFocus();
     }

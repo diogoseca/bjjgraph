@@ -30263,7 +30263,37 @@ In `moves` that share stays what it was composed for while a phone's own bars co
 
 **A test's timing, from v1.435.0.** "A sum that takes 2.5 s" waited 150 frames, which is 2.505 s where a frame is quick: it waits in the sum's own time now.
 
-## v1.435.2 — Back and Forward keep the app, and an address with a section keeps its section on the screen (29 Dec 2026)
+## v1.435.3 — The check after a deploy goes again when it met the platform's own 404 (CONSOLE-AGAIN, 29 Dec 2026)
+
+**What was wrong.** `scripts/check_deployed_console.mjs` opens the deployed site in a browser and judges what it saw. Twice in an hour it judged a page that was not ours: `/` had answered READY three times in a row, and the browser's first request for it then got Cloudflare's "Deployment Not Found" (404, no CSP). Preview run 52462614860, attempt 1, and production run 52468243563. The journey waited 75 s on that empty page (45 for a navigation, 30 for a card) and failed with four offenders; the re-ask after it found our page at once, three times in a row. Red was right, because nothing had been looked at, and it said nothing about the site.
+
+**What it does now.** When the DOCUMENT of the navigation is the platform's 404, by the signature the script already had (404, no CSP, not our document), the journey ends there and the WHOLE journey runs again in a new browser, after the readiness rule has held once more: 5 journeys at most, none started later than 180 s after the first one missed. The longest flap measured lasted 41 s (run 46669612873). The body is read from the page the browser shows, because the network's copy of such a body may never settle (v1.350.1 measured one of four).
+
+**The gate is as strict as it was.** A pass is still one full journey on our page: its CSP, the navigation, the move, the head resources. A journey on our page is never run again, whatever it found; nor is our own 404, an answer whose body was not read, any other status, or a platform 404 to a later request (that one keeps its re-ask). A platform 404 in place of the document is an offender of its own, so such a log can never pass. When our page never comes it fails with the offenders it had, and says how often it ran.
+
+**A red skipped three checks on the preview.** In `deploy-dev.yaml` the check was a plain gate, so its red skipped the live redirects, the IndexNow key and the gate's own time (that run's steps 44 to 46). It has production's shape now: the check runs with `continue-on-error`, the three after it run whatever it says, and the last step, "Deployed console is clean (gate)", turns the run red. `deploy.yaml` skipped nothing and is unchanged.
+
+**A test that could not cross midnight.** `hidden-moves.spec.ts`, "Yes files the move as mastered", stands in the deploy gate. It answers Yes, reloads and asks for the ring; a Yes makes a move known until its next day, so a run with midnight between the two was red on a right build. The spec holds its day by the app's own seam (`__NG_EPOCH_DAY__`). A copy whose clock started at 23:59:50 and which reloaded at 00:00:00 was red without the hold and green with it.
+
+**Tests.** `tests/deployed_console.test.mjs`, seven new: 404 then ours; 404 every time; our own page with a fault, and six other answers that are not the platform's document, each run once; the time line; no pass on such a document; `run()` itself on a browser that gets the 404; both deploys skip nothing on a red and read it. Mutants, each red at its case: never run again · run again without waiting · with the wait's answer ignored · on any fault · on our own 404 · on an unread body · on a later request's 404 · no bound on the runs · the time line ignored · the count left out · the 404 document no offender · the journey going on on the empty page · the body read from the network · the browser left open. In a real browser: `run()` on an address with no deployment knew the platform's page in 1.3 s, and behind a proxy that gave that page to the first document only, the second journey ran whole.
+
+## v1.435.5 — A hung checkout gets a limit and one second try (CHECKOUT-AGAIN, 29 Dec 2026)
+
+**What was wrong.** Twice in a day a pull request's run was red with nothing built: `git fetch` inside `actions/checkout` went silent, and the build job's own limit ended it after 25 minutes (runs 52446554353 and 52478724071, attempt 1). The action retries a fetch that FAILS, three times; this one neither failed nor finished. Somebody had to look and start the run again. In the deploys and in ci-validate, whose jobs have no limit of their own, the same hang would last GitHub's 6 hours.
+
+**What holds now.** Every checkout of the four workflows a merge, a deploy or a promotion waits for (`e2e-full.yml` three, `ci-validate.yml` one, `deploy-dev.yaml` one, `deploy.yaml` four) has 5 minutes and one second try: the same step again, run only when the first did not succeed, with 5 minutes of its own. A second hang is red. No gate changes, no new action.
+
+**The limit.** 341 healthy checkouts in the last 76 runs of these workflows took 20 to 31 s (medians by job), the slowest 57 s: 5 minutes is five times that. A fetch that is slow but healthy and passes 5 minutes is ended all the same, and its second try starts from nothing; the run loses those 5 minutes and is red only when the second needs more than 5 too. The longest green job of each file still fits its limit with 5 minutes lost (build 9.8 of 25, shards 30.4 of 45, generated suite 11.2 of 25).
+
+**What the first try leaves behind.** The runner stops the action and not its children: in the hung run's log the old `git fetch` was still alive at the job's end. The second try was tried with the pinned action itself, in a sandbox without network, on a small repository whose first fetch hung and whose action was stopped as the runner stops it: with the old fetch hanging on, and twice with it coming back to life 0.1 and 0.8 s after the second had begun. Three of three: the action empties the directory, starts again and stands at the right commit with its whole history. That a step out of time counts as failed, and `continue-on-error` applies to it, is the runner's own code (`StepsRunner.cs`).
+
+**The local replay.** `scripts/ci-local.sh` refuses a step with an `if:`. A conditional checkout is reported like any other action now, because a checkout is never replayed; every other conditional step is still refused.
+
+**Tests.** `tests/checkout_second_try.test.mjs` holds the form in all nine places, with eleven mutants on each of the four files: no limit on either try, a limit healthy fetches run into, a first try that ends the job, a second that always or never runs, a second hang excused, another version, other inputs, no second try, a job too short for two. `tests/ci_local.test.mjs` holds the replay. `tests/deploy_gate.test.mjs`, "nothing narrows the push-run", forbade any excused or conditional step in the shards and the generated suite; it knows this one pair now, blocking as the one step was. Still red there, each tried: the second try excused, taken away, not the next step or under another condition (in both jobs), another step excused, another step under the second try's condition.
+
+**Not covered.** The weekly bots, `e2e-gen.yml` and `share-pictures.yml` keep their single checkout: nobody waits for them.
+
+## v1.435.6 — Back and Forward keep the app, and an address with a section keeps its section on the screen (29 Dec 2026)
 
 Found by pressing today's app. From Mount to Reverse Mount and Back, the page of Mount stood after 3 to 34 ms. Then everything went: at 0.2 to 0.5 s there was no article, no hand and no map, the map built itself up as on a first visit, and the article was back after 1.4 to 2.7 s. On a phone and on a computer, on every kind of page, Forward the same.
 
@@ -30301,4 +30331,4 @@ The section's own (`a section's address at ...`): three windows, by Back and by 
 
 **Not covered:** the browser's own back-forward cache, which keeps a page whole when the site is left and entered again. The test browser did not keep the page, with Playwright's switch against it taken away too, so the test of that way walks through a new load.
 
-**Payload.** The first download: 402,992 to 403,325 B gzipped (+333). The files loaded after the first hand: 627,669 to 627,995 B (+326): the section's hold in `reader.js`. The reader's `extract` keeps its name in the build, for the app wraps it, and `wallPress` is shortened in its place.
+**Payload.** The first download: 402,992 to 403,325 B gzipped (+333). The files loaded after the first hand: 627,669 to 628,021 B (+352): the section's hold in `reader.js`. The reader's `extract` keeps its name in the build, for the app wraps it, and `wallPress` is shortened in its place.

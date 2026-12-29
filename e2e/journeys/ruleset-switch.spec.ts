@@ -103,7 +103,7 @@ test("a guard no-gi does not have: pressed back before closing nothing has happe
   expect(await page.evaluate(() => { const a = (window as any).__neural; return a.rsAllowsIdx(a.currentPos) }), "one that no-gi has").toBe(true)
 })
 
-// Settings closes with the step, but the seat is left by the step itself: no new roll begins on the way out (v1.435.2).
+// Settings closes with the step, but the seat is left by the step itself: no new roll begins on the way out (v1.435.6).
 test("Back with Settings still open on such a guard: the page is there, and no roll was begun", async ({ page }) => {
   const j = journey(page); await j.boot("/"); await seated(page, j, "gi", "Lasso Guard Top")
   await page.evaluate(() => { const at = location.href; history.replaceState({}, "", "/Positions/Mount/Top"); history.pushState({}, "", at) })   // (an entry before this one, in the same document)

@@ -197,7 +197,7 @@ test("7. the key is named in one module only", () => {
 // reach it. The survey, read whole on 1 Dec 2026: `enterLand(true...)` is called in exactly two functions.
 //   PLAYER'S, counted: `rollFromPosition` calls `enterLand(true)`; its callers: Last rolls' per-state play,
 //     the history's Roll from, a capstone seat, playFrom (Explore's Play from), stageRollAt (a map tap, a list or reference row,
-//     a share link's row), the URL seed, a reading arrival (the reader; Back and Forward come through it since v1.435.2, and are
+//     a share link's row), the URL seed, a reading arrival (the reader; Back and Forward come through it since v1.435.6, and are
 //     the player's as before).
 //   APP'S, free: `startRoll` calls `enterLand(true, true)`; its 4 callers: Restart (a study's new roll), the restart after a
 //     roll ends, the restart when no move is left, the front door's first roll; its place is the app's ("Where the roll starts").
@@ -215,7 +215,7 @@ test("8. which roll starts are chosen: rollFromPosition's (the player's) mark, s
   assert.match(app.slice(i, j), /this\._meterPick = first && !arriving \? \(this\._stagedTech \? this\._stagedTech\.idx : this\.currentPos\) : null;/, "enterLand marks a player's start, and nothing else");
   const callers = (name) => (app.match(new RegExp("[.]" + name + "\\(", "g")) || []).length;
   // (seven until v1.422.0: the intro's hand-over to an address, which no address reached any more, is gone)
-  // (six until v1.435.2: a step of Back or Forward seated the player by itself; it opens the page now, whose arrival is the reader's)
+  // (six until v1.435.6: a step of Back or Forward seated the player by itself; it opens the page now, whose arrival is the reader's)
   assert.equal(callers("rollFromPosition"), 5, "rollFromPosition's callers in the app (the reader's arrival is the sixth)");
   // (the fifth, v1.425.4: `_leaveGoneSeat`, a switch of the ruleset on a seat the new one does not have; the place is the app's)
   assert.equal(callers("startRoll"), 5, "startRoll's callers");

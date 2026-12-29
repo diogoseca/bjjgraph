@@ -42,7 +42,7 @@ const root = resolve(import.meta.dirname, '../..')
 // [name, spec, grep, [[minified target, replacement]...], claim: words of the failing assertion's own message, css edits?]
 // A target's locals are whatever the minifier calls them (_minified_edit.mjs); a stylesheet's targets are its bytes.
 export const controls = [
-  // BACK AND FORWARD KEEP THE APP (v1.435.2, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
+  // BACK AND FORWARD KEEP THE APP (v1.435.6, `_step`). The router's own line, which asks: without it the case "a router that asks nobody".
   ['back-both-answer', 'back-keeps-app.spec.ts', 'computer Back and Forward between two places',
     [['this._ownHead(this._reader?.cache.get(this._reader.path))})),!0}', 'this._ownHead(this._reader?.cache.get(this._reader.path))})),!1}']], 'nothing goes away, no second answer'],
   ['back-router-late-page', 'back-keeps-app.spec.ts', 'a step the router is still fetching',
