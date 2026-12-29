@@ -530,7 +530,7 @@ export const controls = [
   // U104 (owner, 2026-11-06): a card with no video has nothing to dismiss.
   // U104 (v1.252.0): an asking card is fitted inside the pass that measures it, or a pane slide reads a wrapped line.
   ['film-suggest-which-lost', 'film-suggest.spec.ts', 'about that move at 390',
-    [['We only show a video that teaches exactly this move. Paste its link', "Paste the video's link"]], 'the form says which video is shown'],
+    [['We only show a video that teaches exactly this move. Paste its link', 'Paste its link']], 'the form says which video is shown'],
   ['film-none-full-size', 'film-suggest.spec.ts', 'about that move at 1440', [], 'a low strip',
     [['.ng-film-none{aspect-ratio:auto;', '.ng-film-none{']]],
   ['film-none-close-back', 'film-suggest.spec.ts', 'about that move at 1440',
