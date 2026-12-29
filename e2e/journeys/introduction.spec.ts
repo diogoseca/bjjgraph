@@ -481,11 +481,13 @@ test.describe("on a phone", () => {
   for (const [how, g, opts, run, last] of [
     ["a move that worked", "watch", {}, { move: "place" }, "It worked"],
     ["the move, and the opponent escaped from it", "pick", { roll: 0.995, opp: OPP.escape }, { roll: 0.995, dot: true }, "Not this time"],
+    // (the finish fails, and so does what they try next: everybody is where they were)
+    ["a miss on both sides, still in the same place", "watch", { seedRolls: { resolve: [0.995, 0.995], outcome: [0.001, 0.72, 0.72, 0.72], "opp-finish": [0.999, 0.999], "opp-pick": [0, 0] } }, { roll: 0.995 }, "Not this time"],
     ["caught, the words left standing", "watch", { roll: 0.995, opp: OPP.finish }, { roll: 0.995 }, "They caught you"],
     ["caught, and a way out pressed at once", "pick", { roll: 0.995, opp: OPP.finish }, { roll: 0.995, out: true }, "They caught you"],
   ] as const) test(`${g}: it ends in the game, after ${how}`, async ({ page }) => {
     await arrive(page, "/", g, opts); if ("move" in run) await placeFirst(page); await play(page, g, run)
-    expect(await page.evaluate(() => (window as W).__watch.titles.at(-1)), "premise: the roll went as the rig says").toBe(last); expect(await sent(page), "the sixth step and the end are counted as ever").toEqual(all())
+    expect(await page.evaluate(() => (window as W).__watch.titles.at(-1)), "premise: the roll went as the rig says").toBe(last); if (/still/.test(how)) expect(await page.evaluate(() => (window as W).__watch.steps["Not this time"].line.text), "premise: they have not left it").toContain("Side Control"); expect(await sent(page), "the sixth step and the end are counted as ever").toEqual(all())
   })
 
   test("a press on the film's own bar goes on as one anywhere else does", async ({ page }) => {
@@ -580,7 +582,7 @@ test.describe("on a phone", () => {
       w.__hand = () => [...document.querySelectorAll("[data-tech]")].some((e) => { const r = e.getBoundingClientRect(); return r.height > 20 && r.top < innerHeight && r.bottom > 0 && (e as any).checkVisibility({ checkVisibilityCSS: true }) && !cut(e) })
       const each = () => { const t = [...document.querySelectorAll("#ng-intro [data-words] h2")].map((e) => e.textContent); if (document.querySelector("#ng-intro") && !t.includes("Your turn")) { w.__frames++; if (w.__hand()) w.__early.push(t.at(-1) || "before the first words") } requestAnimationFrame(each) }; each()
     }); await look()
-    await expect.poll(async () => (await kept())[2], { message: "premise: the moves are put away, and that is kept" }).toBe(false); const was = await kept(); await expect.poll(hand).toBe(false)
+    await expect.poll(async () => (await kept())[2], { message: "premise: the moves are put away, and that is kept" }).toBe(false); await expect(page.locator(".ng-hidesec-notice"), "premise: its message has gone (a press on its place, as it goes, is the reader's)").toHaveCount(0, { timeout: 15_000 }); const was = await kept(); await expect.poll(hand).toBe(false)
     const again = async () => { await page.evaluate(() => { const w = window as W; w.__early = []; w.__frames = 0 }); await j.openSettings(); await page.locator("[data-intro-again]").scrollIntoViewIfNeeded(); await press(page, "[data-intro-again]"); for (const n of [1, 2, 3]) { await title(page, TITLES[n - 1]); await press(page, "") } await title(page, TITLES[3]); const { early, frames } = await page.evaluate(() => ({ early: (window as W).__early.slice(0, 4), frames: (window as W).__frames })); expect(frames, "premise: it was looked at").toBeGreaterThan(20); expect(early, "no card is seen before the story asks for one").toEqual([])
       await onScreen(page, "4"); await expect.poll(hand, { message: "the cards are there where the story asks for one" }).toBe(true); expect(await kept(), "...and the player's own setting is not touched").toEqual(was) }
     const away = async (how: string) => { await expect.poll(hand, { message: "the moves are away again after " + how }).toBe(false); await page.waitForTimeout(500); expect(await hand(), "...and stay away").toBe(false); expect(await kept(), how + ": the setting is as it was").toEqual(was) }

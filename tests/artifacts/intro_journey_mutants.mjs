@@ -21,7 +21,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = fileURLToPath(new URL("../../", import.meta.url)), only = process.argv.slice(2), work = mkdtempSync(join(tmpdir(), "intro-journey-"));
-const WATCH = "watch: a newcomer", PICK = "pick: a newcomer", ONE = "watch: it asks for one press", TWO = "pick: it asks for two presses", SIDE = "the other side and a move that is countered", PLACE = "watch: it ends in the game, after a move that worked", MISS = "pick: it ends in the game, after the move, and the opponent escaped", CAUGHT = "watch: it ends in the game, after caught", OUT = "pick: it ends in the game, after caught";
+const WATCH = "watch: a newcomer", PICK = "pick: a newcomer", ONE = "watch: it asks for one press", TWO = "pick: it asks for two presses", SIDE = "the other side and a move that is countered", PLACE = "watch: it ends in the game, after a move that worked", MISS = "pick: it ends in the game, after the move, and the opponent escaped", STAYED = "watch: it ends in the game, after a miss on both sides", CAUGHT = "watch: it ends in the game, after caught", OUT = "pick: it ends in the game, after caught";
 const KEYS = "the keyboard alone", CALM = "with less motion the story", SET = "Settings shows it once more", AWAY = "moves put away", ART = "an article is not stopped", LINE = "the quiet line takes no room", BACK = "left in the middle", LATE = "a file that is late", WIDE = ": nothing of the page stands in its picture", MOVING = ": the first press on Skip ends it";
 // [name, the file, the test, the claim that must be red, the text as it is, the text as broken]
 const M = [
@@ -136,7 +136,7 @@ const M = [
   ["lowtype", "intro-film", "in a window of 320 x 320", "the words of step 3 are on the screen", "@media (max-height:539px){.ngf-cap h2", "@media (max-height:1px){.ngf-cap h2"],
   ["lowturn", "intro-film", "in a window of 390 x 600", "no number lies under the words", "if (y < foot + 14) {", "if (0) {"],
   ["titlealone", "intro-film", "in a window of 375 x 553", "no number lies under the words", "if (!under()) { p?.remove();", "if (0) { p?.remove();"],
-  ["overcards", "intro-film", "in a window of 844 x 390", "no number lies under the words", "p.remove(); y = 10; }", "p.remove(); }"],
+  ["overcards", "intro-film", "in a window of 844 x 390", "the words of step 4 are on the screen", "p.remove(); y = 10; }", "p.remove(); }"],
   ["lowground", "intro-film", "in a window of 390 x 580", "no number lies under the words", ".ngf-near:before{inset:0 -30px -26px}", ""],
   ["longover", "intro-film", "in a window of 390 x 400", "words and numbers are on the screen", "if (p?.offsetHeight > 30) p.remove();", ""],
   ["handshown", "intro", AWAY, "the cards are there where the story asks for one", 'k === "landHand" ? true', 'k === "landHands" ? true'],
@@ -144,7 +144,7 @@ const M = [
   ["handaway", "intro", AWAY, "the moves are away again after Skip", "this.undo.push(() => a._applyLayers());", ""],
   ["handkept", "intro", AWAY, "the player's own setting is not touched", 'this.over("get", (was) => (k, d) => (k === "landHand" ? true : was.call(a, k, d)));', 'a.set("landHand", true);'],
   ["stillthere", "intro", "Settings shows it with the opponent Off", "who has just arrived in a submission", "[at?.idx, at?.pi].includes(this.seat)", "at?.posId === PLACE"],
-  ["neverstill", "intro", MISS, "still is said where they have not left the place", "[at?.idx, at?.pi].includes(this.seat)", "0"],
+  ["neverstill", "intro", STAYED, "still is said where they have not left the place", "[at?.idx, at?.pi].includes(this.seat)", "0"],
   ["laidover", "intro", WATCH, "nothing of the story is left", "this.over(name, (was) => (...x) => this.quiet", "((n, make) => { a[n] = make(a[n]); })(name, (was) => (...x) => this.quiet"],
   // Skip is a button one sees, v1.435.9
   ["edgeless", "intro", WATCH, "Skip is a button one sees", "border:1.5px solid rgba(242,243,247,.55);border-radius:22px", "border:0;border-radius:22px"],
