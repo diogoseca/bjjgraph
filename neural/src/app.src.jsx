@@ -2005,7 +2005,7 @@ class Component extends DCLogic {
         // It is idempotent (it empties the roll it files), so the filing in what follows finds nothing and nothing is filed twice.
         this._closeRoll();
         const map = history.state?.ngMap;
-        if (this._routed ||= !map && !NG_PAGE.test(location.pathname) || !!document.getElementById("ng-intro")) return;
+        const left = this._routed ||= !map && !NG_PAGE.test(location.pathname) || !!document.getElementById("ng-intro");
         // what stands over the page goes with it, as it did with the app: a question, a dialog, the drawer (a film's theatre goes with the
         // page or the hand it plays from, by their own close: measured on three kinds of page, onto a page and onto the map)
         this._giMoved = false;   // (Settings, shut by the step, begins no new roll for a seat the new ruleset does not have, `_seatGone`: the step leaves it)
@@ -2018,10 +2018,20 @@ class Component extends DCLogic {
         // opened as a press opens it, without an entry, and at its top (the reader keeps its place on the page it holds, one that was
         // closed or left for one of its own sections: so it forgets which one that is)
         const r = this._reader, at = location.pathname;
-        if (map) { this._leaveRollForReference(); this.clearFocus(); this._roam = false; this._closePage(); this._ownHead(); }
+        if (map || left) { this._leaveRollForReference(); this.clearFocus(); }
+        // A STEP THAT IS THE ROUTER'S: WHAT THE PLAYER HAS LEFT IS OVER NOW, not when the router's page has come (its load, 0.2 s to many). Until
+        // then this app is still up under the entry's address, and it ran on: a question's clock came to its end and stored a miss nobody
+        // gave (that clock never pauses, `_tickDecision`: a pause is not enough), a move under way landed and wrote its place over the
+        // entry, and so did a page still loading at one of its sections (`anchor`, reader.src.js). So all of it goes as it goes for the
+        // closed map (every timer, the hand, the question without an answer, whatever a landing waits for, a practice card's next one), and the
+        // load with it. The article that was read stands until then; a press on it is the player's own, as before.
+        if (left) { this._dropReading(); return; }
+        // its head and its name said aloud, as the router's walk leaves them (its announcer; here the reader's own live region)
+        const own = (p) => { if (at === location.pathname) { this._ownHead(p); this._reader?.say(document.title); } };
+        if (map) { this._roam = false; this._closePage(); this._ownHead(); r?.page(at).then(own, () => {}); }
         else {
           if (r) r.path = null;
-          this._readArticle(at + location.hash, true, false).then(() => { if (at === location.pathname) this._ownHead(this._reader?.cache.get(this._reader.path)); });
+          this._readArticle(at + location.hash, true, false).then(() => own(this._reader?.cache.get(this._reader.path)));
         }
         return true;
       };
@@ -15509,14 +15519,12 @@ class Component extends DCLogic {
     // entry, nothing on screen; reader.src.js `open` pushes when its page arrives). Ended here: a request whose module is
     // still loading never opens (`_readerRequest`), and one in flight is aborted and its serial moved on (`cancel`), so
     // nothing of it renders or writes an address.
-    this._readerRequest = null;
-    this._reader?.cancel();
     // F9 (BGCLOSE-R2; the reader of PR #446): AND THE LANDING'S QUEUED REQUEST. A landing queues its article a frame and a task
     // later (`_queueReader`); a press in that window ran the close first, and the queued request went on as a NEW request that
     // F7's line could not reach (an arrival by URL asks for it hand or no hand). Forgotten here, its deferral finds it is not
     // the queued one and skips. With this, no request without intent can reach the reader after a close: the free-roam latch's
     // keep-away for one is retired (`_readArticle`), and this line is what free-roam-article.spec.ts's fixture pins.
-    this._readerQueued = null;
+    this._dropReading();
     // AN OPEN CLOZE LETS THE MAP GO (S2-R1, the orchestrator's ruling 2 on the reader's finding 2): the close takes the camera
     // for free roam, and the cloze kept holding it and lighting its place over the map the press took away (still lit at
     // +8.5 s). It stays open in the drawer as it is (pane law: a press on the map does not touch the drawer), unlit.
@@ -15527,6 +15535,9 @@ class Component extends DCLogic {
     this._pullBack();
     return true;
   }
+  /** No page that was asked for comes any more (`_closePage` F7 and F9; a step that is the router's, `_step`): the request whose module still loads,
+   *  the landing's queued one, and the one in flight. */
+  _dropReading() { this._readerRequest = this._readerQueued = null; this._reader?.cancel(); }
   /**
    * LEAVING A ROLL LEAVES NO TRACE (ESC2; the owner, 4 Dec 2026): "Pressing Escape should, even when it says 'Starting the
    * roll' and it hasn't shown us the roll yet and hasn't started zooming towards a node, already cancel it. It should stop
@@ -20365,7 +20376,7 @@ class Component extends DCLogic {
    *  D-354 N2: the player reopening Videos settles it too (`toggleSection`), as their own input. */
   _readerGraded() { if (this._readerPin) { this._readerPin.graded = true; this._reader?.layout(); } }
   /** THE HEAD OF THE PAGE A HISTORY STEP BROUGHT (v1.435.6): canonical link, description, shared cards, page data, as the router's own walk
-   *  leaves them; for the closed map, or a page that did not come, the canonical link alone. ONLY AFTER A STEP, never as a roll lands or a
+   *  leaves them; for a page that did not come, and the closed map until its page is read, the canonical link alone. ONLY AFTER A STEP, never as a roll lands or a
    *  page is pressed: the front page deals a roll by itself, and whoever reads "/" with scripts on would find some place's canonical link. */
   _ownHead(page) {
     const h = document.head, c = h.querySelector("link[rel=canonical]");
