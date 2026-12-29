@@ -68,7 +68,7 @@ export const controls = [
     [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'no game begins on the page that was left'],
   // (two ends stop the walk, the drawer's close and the roll's: without both, as when the hand-over came before them)
   ['back-left-walk', 'back-keeps-app.spec.ts', 'practice, and Back onto',
-    [['this.setDeckOpen(!1),this._legalPushNext', 'h||this.setDeckOpen(!1),this._legalPushNext'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
+    [['this.setDeckOpen(!1),this._legalPushNext', 'this._routed||this.setDeckOpen(!1),this._legalPushNext'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
   ['back-dialog-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
     [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closePlayConfirm(),this.setDeckOpen(!1),this._legalPushNext']], 'the dialog goes with the step'],
   ['back-question-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
