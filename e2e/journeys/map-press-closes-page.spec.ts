@@ -134,7 +134,7 @@ const someNode = (page: Page, touch = false) => page.evaluate((touch) => {
     return null
   } finally { a._hover = was }
 }, touch)
-/** Back and Forward are answered by the app that is up (v1.435.1; until then Quartz's router mounted a NEW app for each, and these
+/** Back and Forward are answered by the app that is up (v1.435.6; until then Quartz's router mounted a NEW app for each, and these
  *  steps waited for it). The app is marked before the step, and the step is over when the marked app has heard it; what it shows is each
  *  step's own claim. That no second app comes after it is back-keeps-app.spec.ts's, frame by frame. */
 const markApp = (page: Page) => page.evaluate(() => { const w = window as W; w.__neural.__bgcloseOld = true; w.__bgcloseHeard = false; addEventListener("popstate", () => { w.__bgcloseHeard = true }, { capture: true, once: true }) })
@@ -145,7 +145,7 @@ const NOTHING = { sections: 0, question: false, videos: false, hand: 0, index: f
 const partsOf = (s: Awaited<ReturnType<typeof seen>>) => ({ sections: s.sections, question: s.question, videos: s.videos, hand: s.hand, index: s.index })
 
 /** a point of bare map: the canvas owns it and the four points 14 px around it, and the app's own picker finds no node at
- *  any of them (so it stands 14 px clear of every control and of every node's reach). Right of `rightOf` if given. */
+ *  any of them, nor a number of the edge line, whose press shows more map (so it stands 14 px clear of every control and of every node's reach). Right of `rightOf` if given. */
 const bare = (page: Page, rightOf = 0) => page.evaluate((rightOf) => {
   const a = (window as W).__neural, was = a._hover, ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14], [10, 10], [-10, 10], [10, -10], [-10, -10]]
   // beside an open drawer (`rightOf`) the strip is narrow (46 px at 390): searched point by point, the ring still 14 px clear of it
@@ -153,7 +153,7 @@ const bare = (page: Page, rightOf = 0) => page.evaluate((rightOf) => {
   try {
     for (let y = 46; y < innerHeight - 30; y += rightOf ? 7 : 17) for (let x = x0; x >= x1; x -= step) {
       if (!ring.every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas)) continue
-      if (ring.every(([dx, dy]) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return !a._hover || a._hover.idx < 0 })) return { x, y }
+      if (ring.every(([dx, dy]) => { a._hover = null; if (a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy })) return false; return !a._hover || a._hover.idx < 0 })) return { x, y }
     }
     return null
   } finally { a._hover = was }
@@ -236,6 +236,13 @@ for (const size of SIZES) {
     test.use(size.touch ? { viewport: { width: size.width, height: size.height }, hasTouch: true, isMobile: true } : { viewport: { width: size.width, height: size.height } })
     const press = async (page: Page, at: { x: number; y: number }) => { if (size.touch) await page.touchscreen.tap(at.x, at.y); else await page.mouse.click(at.x, at.y) }
     const pressOn = async (page: Page, selector: string, what: string) => {
+      // a part of the page is scrolled to as a player does (v1.435.0: the question, the videos and the article's tiles are not all on one screen)
+      if (await page.evaluate((sel) => {
+        const e = [...document.querySelectorAll(sel)].find((x) => (x as HTMLElement).getClientRects().length > 0) ?? null
+        document.querySelector("[data-press-on]")?.removeAttribute("data-press-on"); e?.setAttribute("data-press-on", "")
+        return !!(window as W).__neural._reader?.root?.contains(e)
+      }, selector)) await journey(page).scrollTo("[data-press-on]", { touch: size.touch, what })
+      await frames(page, 50)   // the hand's ✕ is placed by the app's own frame
       const at = await page.evaluate((sel) => {
         const e = [...document.querySelectorAll(sel)].find((x) => (x as HTMLElement).getClientRects().length > 0) as HTMLElement | undefined
         if (!e) return null
@@ -264,7 +271,7 @@ for (const size of SIZES) {
       return seen(page)
     }
     /** THE WHOLE MAP AT REST LIES UNDER `someNode`'S LINE ON A PHONE: dragged up for real, so that a place stands where a touch may take it.
-     *  (Until v1.435.1 a step mounted a new app, whose first camera happened to show some there; now it leaves the map as a press does.) */
+     *  (Until v1.435.6 a step mounted a new app, whose first camera happened to show some there; now it leaves the map as a press does.) */
     const raised = async (page: Page) => {
       if (!size.touch) return
       await page.mouse.move(200, 580); await page.mouse.down(); for (let y = 560; y >= 420; y -= 20) await page.mouse.move(200, y); await page.mouse.up(); await frames(page, 400)
@@ -520,7 +527,7 @@ for (const size of SIZES) {
       const by = await storedBy(page, before)
       expect([by.days.length, by.days[0]?.[1] - by.days[0]?.[0], by.other], "and it stored what a filing stores: the day's count up by one, nothing else").toEqual([1, 1, []])
     })
-    // THE SHELF ACROSS A NEW APP (F4, `_leaveShelf`), which until v1.435.1 every Back of this file walked through: now only a step the
+    // THE SHELF ACROSS A NEW APP (F4, `_leaveShelf`), which until v1.435.6 every Back of this file walked through: now only a step the
     // router answers does. Mutant rows back-router-files (the roll not filed when the router takes the step) and back-shelf (the shelf not left).
     if (size.width === 390) test(`a roll played, then Back onto a category's page, which the router answers with a new app: filed once, and Last rolls goes with it (${size.width})`, async ({ page }) => {
       const { j } = await arrived(page)
@@ -750,6 +757,13 @@ for (const size of SIZES) {
       const noFilm = await seen(page)
       expect([noFilm.videos, noFilm.question, noFilm.hand, noFilm.sections > 3, noFilm.address, noFilm.roam], "the videos' ✕ closes the videos and nothing else").toEqual([false, true, was.hand, true, PAGE, false])
       // the hand's ✕
+      // (scrolled back up to it: its ✕ stands while the hand's top edge is on the screen, and the videos lie under it since v1.435.0)
+      await j.scrollTo('[data-choice-group="you"] [data-tech]', { touch: size.touch, what: "the hand" })
+      if (!size.touch) {   // all the way, the wheel turned over the hand: near the window's top a reward's message can lie over it
+        const b = (await page.locator('[data-choice-group="you"] [data-tech]').first().boundingBox())!; await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2); await page.mouse.wheel(0, -2000)
+        await expect.poll(() => page.evaluate(() => (window as any).__neural._reader.root.scrollTop), { message: "premise: the page is back at its top" }).toBe(0)
+      }
+      await page.waitForTimeout(300); await frames(page, 50)
       await pressOn(page, "[data-hand-close]", "the hand's ✕")
       await j.advance(400); await j.readerLayoutSettled()
       const noHand = await seen(page)

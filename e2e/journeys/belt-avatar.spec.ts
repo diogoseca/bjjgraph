@@ -185,6 +185,12 @@ test("the player gives way to a hovered pair's name: on Mount's page at 1440, El
     const a = await cam(); await j.advance(300); const b = await cam()
     return Math.max(Math.abs(b[0] - a[0]) * b[3], Math.abs(b[1] - a[1]) * b[3], Math.abs(b[2] / a[2] - 1) * 1e4) < 0.05
   }, { timeout: 30_000, message: "premise: the camera at rest" }).toBe(true)
+  // v1.435.0: with the taller map this orb lies at the window's very foot, its name over the moves. A player who wants it drags the map up a little.
+  const from = await page.evaluate(() => { const a = (window as W).__neural
+    for (let y = 300; y < 560; y += 13) for (let x = 40; x < 240; x += 13) if (document.elementFromPoint(x, y) === a.canvas && a._pickAt(x, y)[0] < 0) return [x, y] as [number, number]
+    return null })
+  expect(from, "premise: a bare point of the map to drag from").not.toBeNull()
+  await page.mouse.move(...from!); await page.mouse.down(); for (let i = 1; i <= 10; i++) await page.mouse.move(from![0], from![1] - 10 * i); await page.mouse.up(); await j.advance(400)
   const orb = await page.evaluate(() => {
     const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, n = a.nodes.find((x: W) => x.t === "Elbow Escape from Back")
     if (!n) return null

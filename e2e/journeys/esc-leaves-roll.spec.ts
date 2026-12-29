@@ -263,6 +263,7 @@ async function answerRight(page: Page, j: J) {
     { message: "premise: a live landing question", timeout: 20_000 }).toBe(true)
   const mc = await page.evaluate(() => { const m = (window as W).__neural._mc; return { correct: m.correct as number } })
   await j.openQuestion()
+  await j.scrollTo("[data-landcard]"); await j.advance(50)   // v1.435.0: after the first a landing's card comes open, under the first screen, where no key answers it
   await page.keyboard.press("abcd"[mc.correct])
 }
 /** One move played to a new place (a transition, its success rigged), the next hand dealt: momentum.spec.ts's step. */

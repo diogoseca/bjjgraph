@@ -834,7 +834,11 @@ test("e2e-full: the deploy's own gate also runs on a site keyed as a deploy is, 
 // v1.264.2 (GATE7, the reviewer's new 7 on #392): the title said "no job or step condition" while only the suite commands
 // were pinned, so an `if:` on "Download tested site" passed. Every step of `test` and `gen` is pinned now: its only
 // conditions are the browser-cache choice of how to install Chromium, and the failure-artifact upload.
-test("e2e-full: nothing narrows the push-run: no path filter, no job condition beyond 'the site built', no step condition beyond the browser-cache choice and the failure upload", () => {
+// v1.435.5: and the checkout's second try. The first try may fail without ending the job ONLY as half of that pair: the very next
+// step is the same action again, runs when the first did not succeed, and is itself blocking. So the pair is blocking as the one
+// step was: no checkout, no green. Mutants, each red here: the second try excused, taken away, or not the next step; another step
+// excused; another step under the second try's condition.
+test("e2e-full: nothing narrows the push-run: no path filter, no job condition beyond 'the site built', no step condition beyond the browser-cache choice, the failure upload and a checkout's second try", () => {
   const wf = workflow("e2e-full.yml");
   for (const ev of ["push", "pull_request"]) for (const k of ["paths", "paths-ignore", "branches-ignore", "tags", "tags-ignore"])
     assert.ok(!(k in (wf.on[ev] || {})), `e2e-full's ${ev} trigger carries no ${k}`);
@@ -858,11 +862,13 @@ test("e2e-full: nothing narrows the push-run: no path filter, no job condition b
   assert.ok(parts >= 2, `the suite is cut into a number of parts (${shard[0].run})`);
   assert.equal(gen.length, 1, "gen runs the generated suite");
   assert.ok(![...shard, ...gen].some((s) => "if" in s || s["continue-on-error"]), "the suite commands themselves are unconditional and blocking");
-  const ALLOWED = { "steps.pw-cache.outputs.cache-hit != 'true'": "Install Chromium", "steps.pw-cache.outputs.cache-hit == 'true'": "Install Chromium OS deps (cache hit)", "failure()": "Upload failure artifacts" };
+  const ALLOWED = { "steps.pw-cache.outputs.cache-hit != 'true'": "Install Chromium", "steps.pw-cache.outputs.cache-hit == 'true'": "Install Chromium OS deps (cache hit)", "failure()": "Upload failure artifacts", "steps.checkout.outcome != 'success'": "Checkout repository, second try" };
+  const firstTry = (steps, i) => steps[i].id === "checkout" && /^actions\/checkout@/.test(steps[i].uses || "") && steps[i + 1]?.uses === steps[i].uses
+    && steps[i + 1].if === "steps.checkout.outcome != 'success'" && !steps[i + 1]["continue-on-error"];
   let pinned = 0;
-  for (const j of ["test", "gen"]) for (const st of wf.jobs[j].steps) {
+  for (const j of ["test", "gen"]) for (const [i, st] of wf.jobs[j].steps.entries()) {
     pinned++;
-    assert.ok(!st["continue-on-error"], `${j}: "${st.name || st.uses}" is blocking`);
+    assert.ok(!st["continue-on-error"] || firstTry(wf.jobs[j].steps, i), `${j}: "${st.name || st.uses}" is blocking`);
     if ("if" in st) assert.equal(ALLOWED[st.if], st.name, `${j}: "${st.name || st.uses}" carries the condition ${st.if}, which could skip it on a push`);
   }
   assert.ok(pinned >= 20, `positive coverage: every step of test and gen was read (${pinned})`);

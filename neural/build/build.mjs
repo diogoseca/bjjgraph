@@ -118,8 +118,6 @@ const ratingRule = stripExports("rating.src.js");
 const beltAvatar = stripExports("belt-avatar.src.js");
 // intro-ask.src.js (v1.430.0): whom the introduction's later files are fetched for. The app asks it at its start; intro.js imports the same.
 const introAsk = stripExports("intro-ask.src.js");
-// fold.src.js (v1.432.0): the space above the moves, a test of two: the draw, and the numbers of the group `moves`.
-const fold = stripExports("fold.src.js");
 {
   // EVERY top-level binding form, not just function/const: two `let NGL_FOO` in one scope is
   // the same SyntaxError, and it would delete the same whole app. (The guard used to scan
@@ -130,7 +128,7 @@ const fold = stripExports("fold.src.js");
         (m) => m[1],
       ),
     );
-  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk], ["fold.src.js", fold]];
+  const groups = [["lists-codec.src.js", listsCodec], ["lists.src.js", listsStore], ["flow.src.js", flowKernel], ["wire-keys.src.js", wireKeys], ["knowledge-profile.src.js", knowledgeProfile], ["gameplan-debt.src.js", gameplanDebt], ["progress-owner.src.js", progressOwner], ["systems-demand.src.js", systemsDemand], ["belt.src.js", beltRule], ["rating.src.js", ratingRule], ["belt-avatar.src.js", beltAvatar], ["intro-ask.src.js", introAsk]];
   const clash = [];
   for (let a = 0; a < groups.length; a++) {
     for (let b = a + 1; b < groups.length; b++) {
@@ -272,10 +270,6 @@ ${beltAvatar}
 /* ---- begin intro-ask.src.js (whom the introduction is fetched for) ---- */
 ${introAsk}
 /* ---- end intro-ask.src.js ---- */
-
-/* ---- begin fold.src.js (the space above the moves) ---- */
-${fold}
-/* ---- end fold.src.js ---- */
 
 /* ---- begin challenge definitions + pure engine ---- */
 ${challengeDefinitions}
@@ -533,8 +527,8 @@ await build({
 // Its review's fixes add principleLinks, lateLinks, linkSource and tocRow (the late section's); never `linksOwed`, which e2e/dsl.ts reads.
 // v1.434.0: filmLayout to _readerMayFocus came from app.src.jsx, where only the reader called them; the last three are the line above the cards.
 // v1.430.13: the names from wallAt on pay for `turn` (an article stands under its own place's name).
-// v1.435.1: `extract` left the list, for the app wraps it (`_ownHead`); wallPress pays for it.
-const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow|wallAt|unwalling|paintPart|partClosed|openedFor|metered|meterAct|filmLayout|_landFilmMoved|_referenceLanded|_referenceArrives|_readerMayFocus|startHere|startLine|accountHere|wallPress)$/;
+// v1.435.6: `extract` left the list, for the app wraps it (`_ownHead`); wallPress pays for it.
+const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|filmed|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow|wallAt|unwalling|paintPart|partClosed|openedFor|metered|meterAct|filmLayout|_landFilmMoved|_referenceLanded|_referenceArrives|_readerMayFocus|startHere|startLine|accountHere|wallPress|askedSect|askedY|freeSect)$/;
 await build({
   entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", charset: "utf8", outfile: R("dist/reader.js"), logLevel: "info",

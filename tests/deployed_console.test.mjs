@@ -12,7 +12,9 @@
 // fails...". No surviving mutant.
 import { test } from "node:test"
 import assert from "node:assert/strict"
-import { classify, ANALYTICS_SITE_HOST, proxyHost, redactor, report, readyVerdict, waitForReady, READY_MARKER, platformNotReady, notReadyUrls, reaskNotReady, describeAnswer, REASK_MAX_URLS } from "../scripts/check_deployed_console.mjs"
+import { spawnSync } from "node:child_process"
+import { fileURLToPath } from "node:url"
+import { classify, ANALYTICS_SITE_HOST, proxyHost, redactor, report, readyVerdict, waitForReady, READY_MARKER, platformNotReady, notReadyUrls, reaskNotReady, describeAnswer, REASK_MAX_URLS, run, journeys, JOURNEY_MAX_RUNS, JOURNEY_TIMEOUT_MS } from "../scripts/check_deployed_console.mjs"
 
 const CSP = "default-src 'self'; script-src 'self'; connect-src 'self'"
 const clean = (origin, extra = {}) => ({
@@ -532,4 +534,140 @@ test("the re-ask is bounded: only the first REASK_MAX_URLS URLs are re-asked, an
   assert.equal(r.notReady.length, REASK_MAX_URLS)
   assert.deepEqual(r.offenders.map((o) => o.split(" (")[0]), [`HTTP 404: ${urls[REASK_MAX_URLS]}`])
   assert.match(r.offenders[0], /; not re-asked\)$/)
+})
+
+// ── THE PLATFORM'S 404 IN PLACE OF THE DOCUMENT (29 Dec 2026) ─────────────────────────────────────
+// Twice in an hour (runs 52462614860 and 52468243563) three READY answers in a row were followed by the platform's own 404 to the
+// browser's first request: 75 s on an empty page, four offenders, and the site never looked at. The whole journey runs again now,
+// on that answer to the DOCUMENT alone. MUTANTS, each red by the case named: never run again, or run again without waiting ->
+// "404 then ours"; run again on any fault, on OUR 404, or on an unread body -> "our own page with a fault"; no bound on the runs,
+// or the count left out -> "404 every time"; the time line ignored -> "no journey starts after the time line"; the document's
+// 404 no offender of its own -> "a journey whose document was the platform's 404 can never pass"; run() that goes on to wait on
+// the empty page, or reads the body from the network alone -> "run() stops at the platform's 404"; a check after it skipped on
+// its red, or its red read by nothing -> "both deploys".
+const DOC_404 = { ...PLATFORM_404, url: `${NR_ORIGIN}/` }
+const missed = () => ({ origin: NR_ORIGIN, document: DOC_404, responses: [DOC_404], hosts: [new URL(NR_ORIGIN).host], console: [{ ...LOAD_404, at: DOC_404.url }], csp: "", navigated: false, played: false, finalPath: "/", headChecked: 0 })
+/** journeys() over scripted runs and answers, on one fake clock; `each` = how long a journey takes. */
+async function drive(runs, { answers = [GOOD], each = 3_000, ...opts } = {}) {
+  const clock = fakeClock(), srv = fakeServer(answers), lines = [], starts = []
+  const runImpl = async () => {
+    starts.push(clock.now())
+    await clock.sleep(each)
+    return runs[Math.min(starts.length, runs.length) - 1]()
+  }
+  const log = await journeys(NR_ORIGIN, { runImpl, ...clock, fetchImpl: srv.fetchImpl, log: (l) => lines.push(l), ...opts })
+  return { log, lines, starts, asked: srv.calls, res: report(log, {}) }
+}
+
+test("404 then ours: the whole journey runs again once the site answers three times in a row, and its pass says how often", async () => {
+  const r = await drive([missed, missed, () => clean(NR_ORIGIN)], { answers: [GOOD, { status: 404 }, GOOD, GOOD, GOOD, GOOD] })
+  assert.equal(r.res.code, 0, r.res.err.join("\n"))
+  assert.equal(r.starts.length, 3)
+  assert.equal(r.log.runs, 3)
+  // 3 s of journey, then READY, 404, READY x 3 (20 s); then again READY x 3 (10 s)
+  assert.deepEqual(r.starts, [0, 23_000, 36_000], "each new journey waits for three good answers in a row")
+  assert.ok(r.asked.every((u) => u === `${NR_ORIGIN}/`), r.asked.join(" "))
+  assert.match(r.lines[0], /^\[deployed-console\] journey 1 of at most \d+: the document was the platform's own 404 \(no CSP, not this site's document, title "Deployment Not Found", cf-ray a635d07ebbeb3b29-IAD\)/)
+  assert.match(r.res.out.join("\n"), /the journey ran 3 times: the platform's own 404 came in place of the document 2 times, and this verdict is the last journey's/)
+  assert.match(r.res.out.at(-1), /OK/)
+})
+
+test("404 every time: it fails with today's offenders, bounded, and says how often the journey ran", async () => {
+  const r = await drive([missed])
+  assert.equal(r.res.code, 1)
+  assert.equal(r.starts.length, JOURNEY_MAX_RUNS)
+  assert.ok(JOURNEY_MAX_RUNS > 1 && JOURNEY_MAX_RUNS <= 5, "a few times at most")
+  const err = r.res.err.join("\n")
+  assert.match(err, new RegExp(`the journey ran ${JOURNEY_MAX_RUNS} times and each time the platform's own 404 came in place of the document: this site was not looked at`))
+  for (const why of [/no CSP on the document/, /the app never moved the address bar \(still \/\)/, /no move was played/, /only 0 same-origin head resources/]) assert.match(err, why)
+  // the site answers again after the last journey: its 404 is discounted, the unseen site is not
+  const after = await drive([missed])
+  after.log.reasked = [servedAfter(DOC_404.url)]
+  assert.equal(report(after.log, {}).code, 1)
+})
+
+test("our own page with a fault fails after ONE journey, and so does every document but the platform's 404", async () => {
+  const faults = {
+    "a CSP violation": { violations: [{ dir: "script-src", blocked: "https://evil.example/x.js" }] },
+    "no move played": { played: false },
+    "never navigated": { navigated: false, finalPath: "/" },
+    "OUR 404 as the document": { document: { ...OUR_404, url: `${NR_ORIGIN}/` }, responses: [{ ...OUR_404, url: `${NR_ORIGIN}/` }] },
+    "a 404 whose body was not read": { document: { ...DOC_404, marker: null }, responses: [{ ...DOC_404, marker: null }] },
+    "a 500 with no CSP": { csp: "", document: { ...DOC_404, status: 500 }, responses: [{ ...DOC_404, status: 500 }] },
+    "the platform's 404 to a LATER request": { responses: [PLATFORM_404] },
+  }
+  for (const [name, extra] of Object.entries(faults)) {
+    const r = await drive([() => clean(NR_ORIGIN, extra), () => clean(NR_ORIGIN)])
+    assert.equal(r.starts.length, 1, `${name}: never run again`)
+    assert.equal(r.asked.length, 0, `${name}: nothing waited for`)
+    assert.equal(r.res.code, 1, `${name}: fails`)
+    assert.doesNotMatch(r.res.out.concat(r.res.err).join("\n"), /the journey ran/, name)
+  }
+  assert.equal((await drive([() => clean(NR_ORIGIN)])).res.code, 0, "the control passes in one journey")
+})
+
+test("no journey starts after the time line, however many are left", async () => {
+  const slow = await drive([missed], { each: 1_000, answers: [{ status: 404 }], timeoutMs: 40_000 })
+  assert.equal(slow.starts.length, 1, "the site never answered three times in a row: no second journey")
+  assert.ok(slow.asked.length >= 3, "it was asked")
+  assert.match(slow.res.err.join("\n"), /the journey ran 1 time and each time/)
+  const long = await drive([missed], { each: 60_000, maxRuns: 99 })
+  assert.ok(long.starts.length > 1 && long.starts.at(-1) <= 60_000 + JOURNEY_TIMEOUT_MS, `last start ${long.starts.at(-1)}`)
+  assert.equal(long.res.code, 1)
+})
+
+test("a journey whose document was the platform's 404 can never pass, whatever else its log says", () => {
+  const r = classify(clean(NR_ORIGIN, { document: DOC_404, runs: 1, responses: [DOC_404], reasked: [servedAfter(DOC_404.url)] }))
+  assert.equal(r.offenders.length, 1, r.offenders.join("\n"))
+  assert.match(r.offenders[0], /the platform's own 404 came in place of the document/)
+})
+
+test("run() stops at the platform's 404 instead of waiting on the empty page, and reads the page the browser shows", { timeout: 20_000 }, async () => {
+  const at = `${NR_ORIGIN}/`
+  let closed = 0
+  const answer = { status: () => 404, url: () => at, headers: () => ({ "cf-ray": "x-PDX" }), text: () => new Promise(() => {}) }   // the body the network never hands over (GATE1)
+  const page = {
+    on: (name, f) => { if (name === "response") page.seen = f },
+    goto: async () => { page.seen(answer); return answer },
+    url: () => at,
+    content: async () => "<html><head><title>Deployment Not Found</title></head><body></body></html>",
+    evaluate: async () => { throw new Error("nothing to evaluate on the platform's page") },
+    locator: () => { throw new Error("the journey went on on the platform's page") },
+  }
+  const browser = { newContext: async () => ({ addInitScript: async () => {}, newPage: async () => page }), close: async () => { closed++ } }
+  const t0 = Date.now()
+  const log = await run(NR_ORIGIN, { launch: async () => browser })
+  assert.ok(Date.now() - t0 < 10_000, "no 45 s wait for a navigation, no 30 s wait for a card")
+  assert.equal(platformNotReady(log.document), true, JSON.stringify(log.document))
+  assert.equal(log.document.title, "Deployment Not Found")
+  assert.equal(closed, 1, "its browser is closed")
+  assert.equal(report(log, {}).code, 1)
+})
+
+test("both deploys: nothing after the console check is skipped when it is red, and its red still turns the run red", () => {
+  const read = (name) => {
+    const r = spawnSync("python3", ["-B", "-c", "import json,sys,yaml\nprint(json.dumps(yaml.safe_load(open(sys.argv[1])),default=str))", fileURLToPath(new URL(`../.github/workflows/${name}`, import.meta.url))], { encoding: "utf8" })
+    assert.equal(r.status, 0, r.stderr)
+    return JSON.parse(r.stdout)
+  }
+  const problems = (wf) => {
+    const out = [], [jobName, job] = Object.entries(wf.jobs).find(([, j]) => (j.steps ?? []).some((s) => /check_deployed_console\.mjs/.test(s.run ?? ""))) ?? []
+    if (!job) return ["the check is not run"]
+    const steps = job.steps, at = steps.findIndex((s) => /check_deployed_console\.mjs/.test(s.run ?? "")), check = steps[at]
+    if (!check.id || check["continue-on-error"] !== true) out.push("a red check skips the steps after it")
+    const red = (s, ref) => (s.run ?? "").includes(`"\${{ ${ref} }}" != "success"`) && /\bexit 1\b/.test(s.run) && !("if" in s) && !s["continue-on-error"]
+    const here = steps.slice(at + 1).filter((s) => red(s, `steps.${check.id}.outcome`))
+    const output = Object.entries(job.outputs ?? {}).find(([, v]) => v === `\${{ steps.${check.id}.outcome }}`)?.[0]
+    const there = Object.values(wf.jobs).filter((j) => [j.needs].flat().includes(jobName) && !("if" in j)).flatMap((j) => j.steps).filter((s) => output && red(s, `needs.${jobName}.outputs.${output}`))
+    if (here.length + there.length !== 1) out.push(`exactly one step must turn its red into the run's; found ${here.length + there.length}`)
+    if (here.length && steps.at(-1) !== here[0]) out.push("the verdict is not the last step: it skips the ones after it")
+    return out
+  }
+  for (const name of ["deploy.yaml", "deploy-dev.yaml"]) {
+    const wf = read(name)
+    assert.deepEqual(problems(wf), [], name)
+    const mutant = (edit) => { const w = structuredClone(wf); for (const j of Object.values(w.jobs)) for (const s of j.steps ?? []) edit(s, j); return problems(w) }
+    assert.notDeepEqual(mutant((s) => { if (/check_deployed_console/.test(s.run ?? "")) delete s["continue-on-error"] }), [], `${name}: a check that skips what follows`)
+    assert.notDeepEqual(mutant((s) => { if (/outcome|outputs\.console/.test(s.run ?? "")) s.run = "true" }), [], `${name}: a red nobody reads`)
+  }
 })

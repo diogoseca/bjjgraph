@@ -1042,7 +1042,7 @@ const underBar = (page: Page) =>
   page.evaluate(() => {
     const a: App = (window as any).__neural, bar = document.querySelector("[data-replay-bar]") as HTMLElement, b = bar.getBoundingClientRect(), hand = a.optionsRef.current as HTMLElement | null
     const strength = (e: Element) => { let o = 1; for (let n: HTMLElement | null = e as HTMLElement; n; n = n.parentElement) { const cs = getComputedStyle(n); if (cs.visibility === "hidden" || cs.display === "none") return 0; o *= Number(cs.opacity) } return o }
-    const out: Array<{ what: string; hand: boolean; strength: number }> = []
+    const out: Array<{ what: string; hand: boolean; article: boolean; strength: number }> = []
     for (const e of document.querySelectorAll("button, a[href], [role='button'], summary, input, select, [data-seat-star]")) {
       if (bar.contains(e)) continue
       const r = e.getBoundingClientRect()
@@ -1050,7 +1050,7 @@ const underBar = (page: Page) =>
       if (r.right <= 0 || r.left >= innerWidth || r.bottom <= 0 || r.top >= innerHeight) continue
       const s = strength(e)
       if (s <= 0 || getComputedStyle(e).pointerEvents === "none") continue
-      out.push({ what: (e.getAttribute("aria-label") || e.textContent || String(e.className)).trim().slice(0, 30), hand: !!hand && hand.contains(e), strength: Math.round(s * 100) / 100 })
+      out.push({ what: (e.getAttribute("aria-label") || e.textContent || String(e.className)).trim().slice(0, 30), hand: !!hand && hand.contains(e), article: !!a._reader?.articleEl?.contains(e), strength: Math.round(s * 100) / 100 })
     }
     return { controls: out, handPutAwayByTheFilm: !!a._traySup }
   })
@@ -1084,6 +1084,8 @@ for (const [vw, vh] of [[390, 631], [390, 844]] as const) {
           expect([label.text.length > 3, label.left >= 0, label.right <= vw], `${when}: its words are on the screen`).toEqual([true, true, true])
           // what lies under it: only the film's own put-away hand; what a player needs while a film runs is clear of it
           const u = await underBar(page)
+          // (the article scrolls under it, as under every fixed bar: with the hand away its first tile reaches the bar's place since v1.435.0)
+          u.controls = u.controls.filter((c) => !c.article)
           expect(u.controls.filter((c) => !c.hand).map((c) => c.what), `${when}: it covers no control but the hand the film itself put away`).toEqual([])
           if (u.controls.length) expect([u.handPutAwayByTheFilm, Math.max(...u.controls.map((c) => c.strength)) <= 0.15], `${when}: and that hand is put away while the film runs (a tenth of its strength)`).toEqual([true, true])
           const logo = await reach(page, ".ng-logo", screen)

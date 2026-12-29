@@ -97,6 +97,8 @@ test("fresh, cached and backfilled landing pages preserve the pane's answer keys
     return { ownsKeys: a._mc === m, correct: m.correct }
   })
   expect(land.ownsKeys, "the mounted landing block receives its keys back").toBe(true)
+  // v1.435.0: a page of the deck turned to under the drawer takes a key once a frame has found it on the screen, as the player does
+  await j.scrollTo(`[data-land-mc-opt="${land.correct}"]`); await j.advance(60)
   await page.keyboard.press("abc"[land.correct])
   await expect(page.locator(`[data-land-mc-opt="${land.correct}"]`)).toHaveAttribute("data-mc-result", "correct")
 })

@@ -86,6 +86,16 @@ const POSITION_ORDER = "videos aka confused definition principles options safety
 const TECHNIQUE_ORDER = "videos overview mistakes principles principle-links recognition setup prerequisites options safety".split(" ");
 // Where both stand nobody is on top. The data has a top and a bottom for every place and no mark for these, so they are told by name.
 const UPRIGHT = /^standing (?!guard)|clinch/i;
+/** `b` comes after `a` in the page */
+const stands = (a, b) => !!(a.compareDocumentPosition(b) & 4);
+// `el` to its place beside `ref`, and the keyboard's focus stays in it: moveBefore never takes it out, so nothing is announced again; in a browser
+// without it, a node taken out and put back has lost the focus, and what had it gets it back. `pane` stays where it is scrolled to: Chrome's
+// moveBefore brings what has the focus into view at the next layout (987px at 1440x900), which the write asks for before it sets the place.
+const put = (pane, ref, el, after) => {
+  const box = ref.parentElement, had = document.activeElement, top = pane.scrollTop, own = box.moveBefore;
+  if (own) box.moveBefore(el, after ? ref.nextSibling : ref); else after ? ref.after(el) : ref.before(el);
+  if (el.contains(had)) { if (own) pane.scrollTop = top; else had.focus({ preventScroll: true }); }
+};
 // D-338 (owner): one close icon, the same on every width, and a closed section becomes a
 // light label (its glyph above its name, no box). Both faces live in the one toggle and CSS
 // shows the face that matches [data-collapsed]: replacing a child between pointerdown and
@@ -279,6 +289,10 @@ export async function installReader(app) {
   const on = (target, type, fn, opts) => target.addEventListener(type, fn, { ...(typeof opts === "boolean" ? { capture: opts } : opts), signal: life.signal });
   on(document, "keydown", () => { byKey = true; }, true);
   on(document, "pointerdown", () => { byKey = false; }, true);
+  // THE SECTION AN ADDRESS ASKED FOR (`askedSect`, layoutNow) is held until the player's first own input, wherever it is, and then never again (v1.435.6, `freeSect`): a wheel, a
+  // finger, a key, a press on the map or a card.
+  // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
+  for (const type of ["wheel", "pointerdown", "keydown"]) on(window, type, () => reader.freeSect(), { capture: true, passive: true });
   for (const type of ["pointerdown", "mousedown", "touchstart", "pointerup", "mouseup", "touchend", "click"]) {
     // #372's review (D4): a window touch listener that is not passive holds every touch scroll on the page for the main thread. Only
     // the click and the pointer's own events are cancelled; a touch event is stopped, never cancelled, so it can stay passive.
@@ -363,7 +377,7 @@ class Reader {
       toggle.append(faces(part, title)[1]); card.append(toggle); this.game.append(card);
       return { part, type: part, title, id, card, toggle };
     });
-    // Last, so Tab goes Moves, question, film: the left cell, then the right. It never moves after this (D-501: that reloads a player).
+    // It never moves after this (D-501: that reloads a player): the question goes before it or after it (`layoutNow`).
     this.game.append(this.mediaHome);
     this.gameHomes = new Map();
     this.sections = [];
@@ -396,6 +410,9 @@ class Reader {
       // the search's keys go on to the app from the article too (REFSEARCH: a late "/" was dead here)
       if (event.key !== "Escape" && !this.app._isSearchKey(event) && !this.gameInput(event)) { this.readingInteraction(); event.stopPropagation(); }
     });
+    // G2 for the article (v1.435.0): a question taken up scrolls into view, the article with it, so the second click of a double click on "Answer for
+    // Points" lies on the text beside or under the card, and a link there took the player away from the question just opened. It waits as the map does.
+    listen(this.articleEl, "click", (event) => { if (app._landTapGuard("land")) { event.preventDefault(); event.stopPropagation(); } }, true);
     listen(this.root, "click", (event) => this.link(event));
     // The reader's place survives the browser's clamp. When the scrollport grows for a moment (the
     // pane opening moves the bottom reservation) the shorter maximum clamps scrollTop to the new end;
@@ -407,7 +424,7 @@ class Reader {
     // for good (reading-navigation.spec.ts on CI run 42152251420; 2 of 72 under load on two cores, 0 of 40 without).
     listen(this.root, "scroll", () => {
       const r = this.root, end = r.scrollHeight - r.clientHeight;
-      if (!(r.scrollTop >= end - 1 && this.placeTop > end + 1)) this.placeTop = r.scrollTop;
+      if (!(r.scrollTop >= end - 1 && this.placeTop > end + 1)) { this.placeTop = r.scrollTop; if (r.scrollTop !== this.heldAt) this.freeSect(); }   // (v1.435.6: a scroll that is not the hold's own)
       this.layout();
     }, { passive: true });
     this.resize = new ResizeObserver(() => this.layout());
@@ -464,7 +481,9 @@ class Reader {
     if (!own(path) || !intent && this.path === path) return;
     if (this.path !== path) {
       if (this.app._landFilmEl?.dataset.referenceFilm) this.app._clearLandFilm();
-      this.place(this.mediaHome); this.media = null; this.root.scrollTop = this.placeTop = 0;
+      this.place(this.mediaHome); this.media = null;
+      // (and the section the page before was brought to, here and not later: seating the place lays the reader out, a few lines down, and took its old place back)
+      this.root.scrollTop = this.placeTop = this.askedSect = 0;
     }
     this.path = path;
     this.intent = intent;
@@ -534,7 +553,13 @@ class Reader {
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
       this.layoutNow();
-      if (url.hash) this.anchor(url.hash);
+      if (url.hash) {
+        // v1.435.6: THE SECTION AN ADDRESS ASKED FOR IS HELD WHERE IT WAS BROUGHT (`layoutNow`). The page goes there first; its moves, its question and its video come in
+        // above it a second or three later and took it down by 479 to 876px, by a link to a section of another page and by a step onto one. It is a piece of the
+        // article's own text, never of the game, so nothing still being built can be it. Not under an opening, which goes there again as its board shows (`_boardShown`).
+        const to = this.anchor(url.hash);
+        if (to && !a._camOpen) { this.askedSect = to; this.askedY = rect(to).top; this.heldAt = this.placeTop = this.root.scrollTop; }
+      }
       else if (this.interacting && this._readerMayFocus()) this.heading.focus({ preventScroll: true });   // REFSEARCH
       // MORE2: an index that lands after the article (`lateLinks`); `linksOwed` until then, which the harness waits on (e2e/dsl.ts)
       if (concepts) { this.linksOwed = serial; concepts.then(() => this.lateLinks(serial)); }
@@ -1160,8 +1185,9 @@ class Reader {
     if (section?.dataset.collapsed === "true") {
       this.toggleSection(section.dataset.sectionType, true); this.layoutNow();
     }
-    this.scrollTo(node.classList.contains("ng-section-source-title") ? section.querySelector("[data-section-toggle]") : node);
+    const to = this.scrollTo(node.classList.contains("ng-section-source-title") ? section.querySelector("[data-section-toggle]") : node);
     this.app._writeUrl(this.path + hash, { ngReading: !!this.intent }, true);
+    return to;
   }
   scrollTo(node, focus = node) {
     // U65 leaves no painted game Videos card. Both its disclosure and index navigate to
@@ -1172,7 +1198,10 @@ class Reader {
     }
     this.root.scrollTop += rect(node).top - rect(this.root).top - 6;
     if (focus) focus.focus({ preventScroll: true });
+    return node;
   }
+  // As the line held too: what comes in above moves it from there, and the next change of width would have brought the page back to where it had stood.
+  freeSect() { if (this.askedSect) this.askedSect = this.held = 0; }
   readingInteraction(type, event) {
     // U47 d / APTS-R4: a scroll does not decline a question still asking. Chromium sends a touch or pen press's
     // pointerdown BEFORE touchstart, so that press counts as a scroll too; a link still declines on its click
@@ -1519,9 +1548,11 @@ class Reader {
         !/^(Home|End|PageUp|PageDown)$/.test(event.key)) return false;
     // The question's own span: since D-338 Videos and Moves sit above it, so Home is its top edge.
     // Home and PageUp never move the view down (D5-S2: at arrival the reader sits above the card).
-    const top = this.root.scrollTop, start = Math.max(0, card.offsetTop - 6), end = Math.max(start, card.offsetTop + card.offsetHeight + 12 - this.root.clientHeight);
-    const to = event.key === "Home" ? start : event.key === "End" ? end : Math.max(start, Math.min(end, top + this.root.clientHeight * .85 * (event.key === "PageUp" ? -1 : 1)));
-    this.root.scrollTop = /Home|Up/.test(event.key) ? Math.min(top, to) : to;
+    // Under the window's edge (it comes after the video, v1.435.0) PageDown turns one page and stops at it: it went there at once, past what nobody
+    // had seen. And from its top edge PageUp and Home go on up: the moves and the video stand there.
+    const { root } = this, top = root.scrollTop, page = root.clientHeight, step = page * .85, at = card.offsetTop, start = Math.max(0, at - 6), end = Math.max(start, at + card.offsetHeight + 12 - page), up = top > start ? start : 0;
+    root.scrollTop = event.key === "Home" ? up : event.key === "End" ? end : event.key === "PageUp" ? Math.max(up, top - step)
+      : at > top + page - 44 ? Math.min(start, top + step) : Math.max(start, Math.min(end, top + step));
     event.preventDefault();
     return true;
   }
@@ -1848,10 +1879,26 @@ class Reader {
       // the first). And a film comes with them, at the head of the right column: until the next article both columns start under it
       // (`evened`), or the right one goes down alone (303px) and the tiles after it change sides. Asked once, here: a player who
       // starts to scroll a second later has seen the board as it is.
+      // v1.435.0: with a tall video over the question the article is being read before its head has reached the top, and the pane, opening, shrank
+      // the video and took the text up with it (207px at 1152): there its upper third is where the hold begins. And A QUESTION TAKEN UP IS BEING
+      // READ AS SOON AS ITS HEAD STANDS IN THE PANE (`open`): the same shrinking video took it up by 34px at 1440, and a video that came late, over
+      // it, took it 600px down, out of the window. It is the line then: it is the first thing in the pane that is read.
+      // (its text, 60px of it, as `_landView` has it: held at the 46px that look out before a landing's video is in, the place came scrolled by 240px)
+      // v1.435.1: ONLY A CARD THAT IS OUT, AND ONE SOMEBODY HAS HAD BEFORE THEM. A card is built hidden (`data-reader-pending`), 188px down the pane, and laid
+      // out by the pass that publishes it: once a question was taken up in a tab every later card is built open, and this took the building spot for
+      // the reading line. A page whose video was there by then came scrolled by 425 to 1,019px, the map gone; so did a scrolled page whose own place
+      // was pressed on the map. And a page nobody has touched keeps its top: with the moves put away its question is in the window at 0, and a video
+      // over 0.8s late took the page down after it. A scroll says that somebody reads; at 0 the press does, a question taken up (`seen`) or
+      // answered. `seen` alone does not do: no frame sets it while a page is being read (`_landView` answers null under `_readerIntent`).
+      const fold = !!a._fold?.();
       const now = performance.now(); if (this.late === 1) this.late = (this.evened = rect(art).top < innerHeight / 3) && now + 1500;
-      const late = now < this.late;
-      keep = (this.gridW - (this.gridW = free.width) || late) && (late || rect(art).top < top) && (this.placeTop === this.heldAt && this.held?.offsetWidth
-        ? (was = this.heldY, this.held) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
+      const late = now < this.late, q = a._landQ, qa = fold && q && (q.seen || q.answered || root.scrollTop) && !a._landAsk && a._landEl, qy = qa?.offsetWidth && qa.dataset.readerPending !== "" ? rect(qa).top : -1, open = qy >= top && qy < innerHeight - 60;
+      keep = (this.gridW - (this.gridW = free.width) || late || open && !this.filmed && a._landFilmEl) && (late || open || rect(art).top < (fold ? innerHeight / 3 : top)) && (this.placeTop === this.heldAt && this.held?.offsetWidth
+        ? (was = this.heldY, this.held) : open ? (was = this.heldY = qy, qa) : (was = 1 / 0, [...art.querySelectorAll("p,li")].reduce((line, e) => { const y = rect(e).top; return y >= top - 0.5 && y < was ? (was = this.heldY = y, e) : line; }, null)));
+      // v1.435.6, WHO IS HELD, one rule, the first that stands: (1) the section the address asked for, until the player's first own input ends that for good;
+      // then, as before it: (2) what is held already, (3) a question that is out and being read, (4) the line at the top. So over (1) an open question, taken up
+      // earlier in the tab, never wins, and a press on that question ends (1) before the pass that the press asks for.
+      if (this.askedSect?.offsetWidth) { was = this.heldY = this.askedY; keep = this.askedSect; }
       style(art, "--article-width", grid);
       // Owner (2026-11-06, replacing U59 c's rows and U65 b's pairing): two columns, "never a big gap following the
       // previous section". In reading order each open tile goes to the column that is shorter now, and a tie goes left.
@@ -1924,8 +1971,8 @@ class Reader {
             const box = rect(el), top = rect(game).top;
             dock.reader = { rowTop: box.top - top, height: box.bottom - top, rowHeight: box.height };
           }
-          // The hand goes before the closed Questions label: Tab order follows Moves, then Questions.
-          if (key === "hand") this.gameSections[1].card.before(el); else home.before(el);
+          // The hand goes to its own closed label: first of the parts. (Where the question goes, the pass itself says, below.)
+          if (key === "hand") this.gameSections[0].card.after(el); else home.before(el);
           el.setAttribute("data-reader-game-part", key);
           // A late question can replace its body after syncSections. Publish
           // the named eye's target with the actual adopted surface, once.
@@ -1955,7 +2002,7 @@ class Reader {
         homeMedia = homeMedia && !pin.hid && this.media === (pin.film ??= this.media) && !(filmHeight() > pin.mh);
         if (!homeMedia) pin.hid = true;
       }
-      film = homeMedia;
+      this.filmed = film = homeMedia;
       if (note) homeMedia = true;
       let start = Math.max(6, showCard || showHand || homeMedia ? this.gameTop ?? 64 : 0);
       if (chrome) start += chrome.offset;
@@ -1985,13 +2032,11 @@ class Reader {
       // the choices row does": in columns, under an open Moves row, the asking line is the grid's width; opened, it takes the left column.
       // Outside the columns it hands the line's own width over too: the film stands right under it, so it is fitted before anything is placed.
       const tease = asking ? column ? showHand ? grid : column : Math.min(cap || 520, free.width - 32) : column;
-      // THE GROUP `moves` (fold.src.js, v1.432.0): the video by itself under the moves (`alone`), and the question out of the moves' band, in a
-      // place of its own (`after`). An app from before the test has no `_fold`: today's page.
-      const fold = a._fold?.(), after = fold && fold.ask !== "moves", alone = fold && column && homeMedia && fold.video !== "right";
-      let [beside, mediaWidth, askStep] = this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, after ? null : row, column, tease);
-      if (after && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
-      if (fold && card) card.style.display = after && asking && fold.ask === "off" ? "none" : "";
-      if (alone) { beside = false; mediaWidth = fold.video === "full" ? grid : Math.min(grid, 640); }
+      // THE SPACE ABOVE THE MOVES (v1.432.0; `_fold` says where not): the video by itself under the moves, as wide as they are, and the question
+      // after it, in a place of its own. Else the question stands in the moves' band, with the video beside or under it.
+      let [beside, mediaWidth, askStep] = this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width, H, homeMedia && (showCard || column), card, fold ? null : row, column, tease);
+      if (fold && row?._askPadding != null) row.style.paddingBottom = row._askPadding;
+      if (fold && column && homeMedia) { beside = false; mediaWidth = grid; }
       const mediaLayout = homeMedia ? beside ? "side-by-side" : "stacked" : "none";
       if (game.dataset.mediaLayout !== mediaLayout) game.dataset.mediaLayout = mediaLayout;
       // WIDTH4: on a phone the film takes the grid's box too (WAS the viewport less 32, 4px inside the moves on each side at 390).
@@ -2015,8 +2060,8 @@ class Reader {
       // window reaches: the film goes beside the question only from 1,152px free on a window over 500px tall, and there the grid
       // (902px, or 878px and more beside the 200px index) always takes columns.
       if (card && !asking) style(card, "width", (column || grid) - arrowLanes, "important");   // an asking line's is `filmLayout`'s
-      // ...but in the group `moves` the line stands in a place of its own, and `filmLayout` was handed no row to fit it to: its width, and its one line
-      if (after && asking) {
+      // ...but after the video the line stands in a place of its own, and `filmLayout` was handed no row to fit it to: its width, and its one line
+      if (fold && asking) {
         style(card, "width", tease, "important"); const line = card.querySelector("[data-land-ask-text]").parentNode;
         if (line.clientWidth !== line._fitW) a._fitAskLine(line, line._fitW = line.clientWidth);
       }
@@ -2034,12 +2079,6 @@ class Reader {
       if (pin) pin.mh ??= mediaHeight;
       const cardHeight = showCard ? rect(card).height : 0, handHeight = showHand ? rect(row).height : 0;
       const handoff = a._executionDock()?.reader;
-      // the first hand of a new device's first page stands: its draw is told, once (fold.src.js)
-      if (a._foldNew && hold <= 0 && handHeight > 99) {
-        const group = a._foldNew, loaded = !!window.posthog?.__loaded; a._foldNew = 0;
-        // two tabs opened at once can both draw: only the one whose group the device kept tells it, so no device counts in both
-        if (localStorage.getItem("bjj_fold") === group) a.track("neural_fold_drawn", { group, how: "auto", loaded, ...(loaded && { "$feature/fold": group }) }, { send_instantly: true });
-      }
       // Centred on the free area. (Its 10px/16px floor went with CARDWIDTH: every width above is at most the free width less 24.)
       let cardX = free.center - cardWidth / 2, cardY, gameHeight;
       {
@@ -2056,6 +2095,9 @@ class Reader {
         const rowLeft = flush ? free.center - grid / 2 - free.left : 0;
         const placeHand = () => {
           if (pin) y = pin.rowTop || (pin.rowTop = y);
+          // A catch's escapes stand where they stood under its question's one line, once that is put away (`_caught`): on a phone it is over them.
+          // Never where an open card had pushed them: a missed one goes with a single X, and they stayed 303px down, under bare map, with Undo under the window.
+          if (a._caught?.()) { if (asking) this.caughtY = y - band; else if (!a._layerOn("card")) y = band + (this.caughtY ?? y - band); }
           const rowTop = handoff?.rowTop ?? y;
           if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);
           const line = this.startHere(handHeight > 99 && headHeight < 9, row);   // 3px in, as the row's title is; tools in the page's head stand in its place
@@ -2078,13 +2120,13 @@ class Reader {
         // landing (it already did in a catch, so the answers stay on screen).
         // CARDGAP1 (owner, 2026-11-11, v1.256.3): "this big ass space between sections where the landcard used to be". A film-first
         // line stood here, `homeMedia && !beside && !follows`: placed the film, then `y += mediaHeight + 12`. Since U52 b (v1.241.0)
-        // dropped the catch from `follows`, that test IS the closed-card film line's below (`!showCard`), so the two always fired
+        // dropped the catch from `follows`, that test was the closed-card film line's below (`!showCard`), so the two always fired
         // together; the later one moved the film under the label and the first left its height behind, above the label: 240px at
         // 390x844, 311px at 574x760, the film's height plus 20. It was the only thing the line did. Pinned by card-close-gap.spec.ts.
-        const follows = homeMedia && !beside && showCard, filmTop = y;
         let reach = 0;
-        // the group `moves`: the video under the moves, and the question's place under it
-        if (after && homeMedia) { position(home, column && !alone ? free.center + 12 : free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight + (cardHeight || rect(label("card")).height ? step : 0); }
+        const placeFilm = () => { position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; };
+        // the video under the moves, and the question's place under it
+        if (fold && homeMedia) { placeFilm(); if (cardHeight || rect(label("card")).height) y += step; }
         if (pin) y = pin.cardY || (pin.cardY = y);
         cardY = y;
         if (column) cardX = free.center - grid / 2 + arrowLanes / 2;
@@ -2092,32 +2134,31 @@ class Reader {
         // Your choices/moves label". The label is its group's first line, 3px inside it, and the line's text sits 4px inside
         // the card. offsetLeft, because a scrolled tray or Inspect's slide moves the label and must not take the line along.
         const moves = showHand && asking && row.firstElementChild;
-        if (moves) cardX = rowLeft + moves.offsetLeft - 1;
+        // Under the video (`fold`) it is the video's edge: a hand of few moves is centred, and its label's place carried the line out of the page.
+        if (moves) cardX = (fold ? free.center - grid / 2 : rowLeft + moves.offsetLeft) - 1;
         if (card) position(card, cardX, cardY);
         // The deck's backs peek 3px per remaining card below the face; the article clears them.
         if (showCard) y += cardHeight + 3 * (a._landStackEl?.childElementCount || 0);
         else if (!label("card").hidden) { position(label("card"), free.center - grid / 2, y, grid); y += rect(label("card")).height; }
         if (questionFirst) { y += step; placeHand(); y -= step; }
-        if (after) {
-          // An open question is as wide as one column, and the article goes on beside it from where it stood while it asked. With no question
-          // to show, a video in the right column has the article beside it.
+        if (fold) {
+          // An open question is as wide as one column, and the article goes on beside it from where it stood while it asked.
           if (column && cardHeight) {
             if (asking) this.teaseDrop = [card, y - cardY];
             const from = cardY + (this.teaseDrop?.[0] === card ? this.teaseDrop[1] : 0);
             reach = from - y; y = from;
-          } else if (column && homeMedia && !alone && !rect(label("card")).height) { y = filmTop; reach = mediaHeight; }
+          }
         }
-        else if (follows) { y += step; position(home, free.center - mediaWidth / 2, y, mediaWidth); y += mediaHeight; }
-        else if (homeMedia && !showCard && !beside) {
-          // The step after Moves is already in y; a painted label adds its own. None painted (the index carries it, or no card yet
+        else if (homeMedia && !beside) {
+          // The step after Moves is already in y; a shown question, or a painted label, adds its own. None painted (the index carries it, or no card yet
           // on this landing), the film takes the place the label would: one step under Moves, never two.
-          const lead = rect(label("card")).height ? step : 0;
-          position(home, free.center - mediaWidth / 2, y + lead, mediaWidth); y += lead + mediaHeight;
+          if (showCard || rect(label("card")).height) y += step;
+          placeFilm();
         }
         // U104: the film's cell. An asking question is a line in the Moves band, whose padding the row gives back as it opens, so
         // the film starts where the open card will, and taking the question up moves it nowhere. `reach` is how far the taller
         // cell runs past the shorter one, and each column carries on under its own.
-        if (column && !alone && !after) {
+        if (column && !fold) {
           // A closed question leaves its label, a row across the grid, so both cells start under it; from cardY the right column
           // ran up over the label and took its reopening press (D-338, at 1,024 to 1,349px, where no index sits beside it).
           // #346's review (finding 3): the asking line sits in the Moves band only while Moves is open (placeHand), so only then does
@@ -2139,6 +2180,18 @@ class Reader {
       for (const [el, key] of [[a._landStackEl, "stack"], [a._landNavEl, "nav"]]) {
         if (el && card) { moved(el, key); position(el, cardX, cardY, cardWidth); style(el, "height", cardHeight); }
       }
+      // Tab, a screen reader and the index meet the parts as they stand: the video before the question, or after it. The video never moves
+      // (D-501: that reloads a player), so what belongs to the question does, and only when the page's order changes.
+      let last = home;
+      for (const el of [card, this.gameSections[1].card, a._landStackEl, a._landNavEl]) if (el && el.parentElement === game) {
+        if (fold !== stands(fold ? last : home, el)) put(root, fold ? last : home, el, fold);
+        last = el;
+      }
+      const filmRow = this.sections.find(s => s.type === "videos" && s.row)?.row, askRow = this.gameSections[1].row;
+      // (v1.435.6: both in the page. After a page of ideas the question's row is out of it still, for which the browser names either order, as it likes; at the wrong one the
+      // move threw, and the opening of the next place broke off. It takes win chances that are there in the very pass that seats the place, as on the tests' clock; by a real one
+      // 0 of 72 presses and steps met it. The index is made again as the article comes.)
+      if (filmRow?.isConnected && askRow?.isConnected && fold !== stands(filmRow, askRow)) put(toc, filmRow, askRow, fold);
       if (a._landNavEl && showCard) {
         // Long answers keep their outside arrows beside the visible face.
         const cardTop = top + cardY - root.scrollTop;

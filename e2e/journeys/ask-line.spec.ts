@@ -5,6 +5,10 @@ import { journey } from "../dsl"
 // The harness omits remote fonts/provider media; all bounds are relative to the
 // rendered choices row and its existing spacing token. Owner images use a real browser.
 // Source controls must reject a skipped desktop fit and a detached desktop hint.
+// v1.435.0: THE LINE STANDS AFTER THE FILM, and the film after the choices (it stood 6px under the choices, in their own band on a computer, with the
+// film under it or beside it). So its neighbours are the film above it and the article's first tile below, and it is reached by scrolling: what was
+// measured against the choices' band is measured against the page's grid, and presses are sampled once a player's scroll has brought it up. A window
+// at most 500px high keeps the line in the choices' band, and the row's padding for it: pinned there, by the last test.
 const PATH = "/Positions/Side-Control/Bottom"
 const ASK = "[data-land-ask-text]"
 const GO = "[data-land-ask-go]"
@@ -48,26 +52,25 @@ async function geometry(page: Page) {
     })).filter(c => c.box.width && c.box.height)
     if (!cards.length || !text.length || !label.length) throw Error("Missing painted choices or question text")
     const css = getComputedStyle(a._landEl)
-    return { row: row.getBoundingClientRect().toJSON(), cards, text, label, lines,
+    return { row: row.getBoundingClientRect().toJSON(), film: a._landFilmEl.getBoundingClientRect().toJSON(), cards, text, label, lines,
       full: ask.dataset.full || ask.textContent!, shown: ask.textContent!, link: go.textContent,
       padding: css.padding, token: parseFloat(css.getPropertyValue("--section-gap")),
-      gap: ask.getBoundingClientRect().top - Math.max(...cards.map(c => c.box.bottom)),
+      gap: ask.getBoundingClientRect().top - Math.max(...cards.map(c => c.box.bottom)), under: ask.getBoundingClientRect().top - a._landFilmEl.getBoundingClientRect().bottom,
       scroll: a._reader.root.scrollTop, clipped: ask.parentElement!.scrollWidth > ask.parentElement!.clientWidth + 1 }
   })
 }
 
 for (const width of [1024, 1440, 1920]) {
-  test(`VIDEO3 at ${width}px the collapsed question is one hint line inside the choices band`, async ({ page }) => {
+  test(`VIDEO3 at ${width}px the collapsed question is one hint line under the film, inside its edges`, async ({ page }) => {
     const j = await boot(page, width)   // every card's place is kept below
     const g = await geometry(page)
     await test.info().attach("collapsed-question", { body: JSON.stringify(g), contentType: "application/json" })
     expect(g.lines, "VIDEO3 the collapsed question and Answer for Points occupy one line").toHaveLength(1)
     expect(g.text).toHaveLength(1)
     for (const box of [...g.text, ...g.label]) {
-      expect(box.top, "VIDEO3 the question stays inside the choices row").toBeGreaterThanOrEqual(g.row.top)
-      expect(box.bottom, "VIDEO3 the question stays inside the choices row").toBeLessThanOrEqual(g.row.bottom)
-      expect(box.left, "VIDEO3 the question stays inside the choices row").toBeGreaterThanOrEqual(g.row.left)
-      expect(box.right, "VIDEO3 the question stays inside the choices row").toBeLessThanOrEqual(g.row.right)
+      expect(box.top, "VIDEO3 the question stands under the film").toBeGreaterThanOrEqual(g.film.bottom)
+      expect(box.left, "VIDEO3 the question stays inside the film's edges").toBeGreaterThanOrEqual(g.film.left - 2)
+      expect(box.right, "VIDEO3 the question stays inside the film's edges").toBeLessThanOrEqual(g.film.right + 2)
     }
     expect(g.link).toBe("Answer for Points")
     expect(g.shown.length).toBeGreaterThan(3)
@@ -77,10 +80,9 @@ for (const width of [1024, 1440, 1920]) {
     expect(g.shown, "the question stands whole on its one line").toBe(g.full)
     expect(g.clipped).toBe(false)
     expect(g.padding).toBe("0px 0px 0px 3px")
-    expect(g.gap, "VIDEO3 the attached hint keeps the visible section gap").toBeCloseTo(g.token, 1)
-    expect(g.gap).toBeGreaterThanOrEqual(5)
-    expect(g.gap).toBeLessThanOrEqual(6.1)
-    await j.clickByMouse(GO)
+    expect(g.under, "VIDEO3 the hint keeps the parts' step under the film").toBeGreaterThanOrEqual(15)
+    expect(g.under, "VIDEO3 the hint keeps the parts' step under the film").toBeLessThanOrEqual(16 + g.token + 1)
+    await j.scrollTo(GO); await j.clickByMouse(GO)
     await j.readerLayoutSettled()
     await expect(page.locator(GO)).toHaveCount(0)
     const expanded = await page.evaluate(() => {
@@ -92,8 +94,9 @@ for (const width of [1024, 1440, 1920]) {
     expect(expanded.text, "the expanded card restores the complete authored question").toBe(g.full)
     expect(expanded.inert).toBe(false)
     expect(expanded.played, "reading takes up the question without starting a roll").toBe(false)
-    expect(expanded.scroll).toBe(g.scroll)
-    expect(expanded.cards).toEqual(g.cards.map(c => ({ id: c.id, top: c.box.top })))
+    // the page scrolls, the choices move with it and by nothing else (fractions of a pixel are the scroller's own)
+    expect(expanded.cards.map(c => c.id)).toEqual(g.cards.map(c => c.id))
+    for (const [i, c] of expanded.cards.entries()) expect(c.top + expanded.scroll - g.scroll, "opening the question moves no choice").toBeCloseTo(g.cards[i].box.top, 0)
   })
 }
 
@@ -104,7 +107,10 @@ for (const width of [1024, 1440, 1920]) {
 // tall phone stands its two-line question apart.
 for (const [width, height] of [[390, 631], [390, 844], [768, 900], [1024, 900], [1440, 900], [1920, 900]]) {
   test(`VIDEO3 at ${width}x${height} Answer for Points takes no press from the choices or the film`, async ({ page }) => {
-    await boot(page, width, height)
+    const j = await boot(page, width, height)
+    const reach = await page.evaluate(() => { const r = document.querySelector("[data-land-ask-go]")!.getBoundingClientRect(); return r.top - Math.max(...[...(window as any).__neural.optionsRef.current.querySelectorAll("[data-tech]")].map((c: Element) => c.getBoundingClientRect().bottom)) })
+    expect(reach, "VIDEO3 Answer for Points starts below the choices, a film away").toBeGreaterThan(150)
+    await j.scrollTo("[data-land-ask-go]")
     const g = await page.evaluate(() => {
       const a = (window as any).__neural, row = a.optionsRef.current as HTMLElement
       const go = document.querySelector("[data-land-ask-go]") as HTMLElement
@@ -120,31 +126,25 @@ for (const [width, height] of [[390, 631], [390, 844], [768, 900], [1024, 900], 
         }
         return { samples, stolen }
       }
-      const edges = cards.map(c => { const b = c.getBoundingClientRect().bottom; return sample(c, Array.from({ length: 12 }, (_, i) => b - 1 - i)) })
-      const filmTop = film ? film.getBoundingClientRect().top : null
-      const onFilm = film ? sample(film, Array.from({ length: 12 }, (_, i) => filmTop! + 1 + i)) : null
+      const filmBottom = film ? film.getBoundingClientRect().bottom : null
+      const onFilm = film ? sample(film, Array.from({ length: 12 }, (_, i) => filmBottom! - 1 - i)) : null
       go.focus({ preventScroll: true })
       const box = go.getBoundingClientRect(), ring = getComputedStyle(go, "::before")
       const range = document.createRange()
       range.selectNode([...go.childNodes].find(n => n.nodeType === Node.TEXT_NODE)!)
       const label = range.getBoundingClientRect()
       const f = film?.getBoundingClientRect()
-      return { samples: edges.reduce((n, e) => n + e.samples, 0), stolen: edges.reduce((n, e) => n + e.stolen, 0), onFilm, filmTop,
+      return { onFilm, filmBottom,
         overlapsFilm: !!f && box.left < f.right && f.left < box.right && box.top < f.bottom && f.top < box.bottom, layout: a._reader.game.dataset.mediaLayout,
         height: box.height, top: box.top, bottom: box.bottom, cardsBottom: Math.max(...cards.map(c => c.getBoundingClientRect().bottom)),
         focused: go.matches(":focus-visible"), ringStyle: ring.outlineStyle, label: { top: label.top, bottom: label.bottom },
         ring: { top: box.top + parseFloat(ring.top), bottom: box.bottom - parseFloat(ring.bottom) } }
     })
-    expect(g.samples, "premise: the choices' bottom edges were sampled").toBeGreaterThan(0)
-    expect(g.stolen, "VIDEO3 Answer for Points takes no press from the choices").toBe(0)
     expect(g.top, "VIDEO3 Answer for Points starts below the choices").toBeGreaterThanOrEqual(g.cardsBottom)
     expect(g.onFilm?.samples, "premise: this page shows its film").toBeGreaterThan(0)
     expect(g.onFilm!.stolen, "VIDEO3 Answer for Points takes no press from the film").toBe(0)
-    // U104, U108 a (owner, 2026-11-09): in columns the film is the right column, beside the line rather than under it, so "ends above
-    // the film" is stricter than the claim there; the claim is that the link and the film never share a pixel. Stacked, the film is
-    // still under the line, and the stricter claim holds (#346's review, finding 8).
-    if (g.layout === "side-by-side") expect(g.overlapsFilm, "VIDEO3 Answer for Points never overlaps the film").toBe(false)
-    else expect(g.bottom, "VIDEO3 Answer for Points ends above the film").toBeLessThanOrEqual(g.filmTop! + .5)
+    expect(g.overlapsFilm, "VIDEO3 Answer for Points never overlaps the film").toBe(false)
+    expect(g.top, "VIDEO3 Answer for Points starts under the film").toBeGreaterThanOrEqual(g.filmBottom! - .5)
     expect(g.height, "VIDEO3 the link keeps its 44px target").toBeGreaterThanOrEqual(44)
     expect(g.focused, "premise: the link shows keyboard focus").toBe(true)
     if (width <= 640 && height >= 700) return
@@ -163,16 +163,20 @@ for (const [width, height] of [[390, 631], [390, 844], [768, 900], [1024, 900], 
 // question up instead of closing the tile.
 // Round 7's review (nit 7): sampled straight after the film closes, with no scroll that would lay the reader out again, so a pass that
 // decided on the tiles' old places would show here. 768 too (174px² there before the fix).
-for (const [width, height] of [[390, 631], [768, 900]] as const)
-test(`VIDEO3 at ${width}x${height} with the film closed the first tile's close keeps its presses`, async ({ page }) => {
+// v1.435.0: the first tile stands right under the link with the film there too (the film is over the link now), so both are pressed.
+for (const [width, height] of [[390, 631], [768, 900]] as const) for (const film of ["open", "closed"] as const)
+test(`VIDEO3 at ${width}x${height} with the film ${film} the first tile's close keeps its presses`, async ({ page }) => {
   const j = await boot(page, width, height)
-  await j.clickByMouse("[data-film-close]")
+  if (film === "closed") { await j.scrollTo("[data-land-film]"); await j.clickByMouse("[data-film-close]") }
   // U131 b2: the film's message holds its place for five seconds, between the question and the first tile; the corner this claims is
   // there once that place closes, so it is sampled straight after (the mouse moved off first: a mouse over a message holds it).
   await page.mouse.move(2, 2)
   await page.waitForFunction(() => !document.querySelector('[data-hidesec-notice="videos"]'), null, { timeout: 15000 })
   for (let i = 0; i < 6; i++) await j.advance(100)
   await j.readerLayoutSettled()
+  await j.scrollTo("[data-land-ask-go]", { air: 90 })   // the link, and the head of the tile under it
+  // a message that closes shields what slides into its place from a press meant for it, for 0.4 s (hidden-sections.spec.ts pins that)
+  if (film === "closed") await page.waitForTimeout(600)
   const g = await page.evaluate(() => {
     const go = document.querySelector("[data-land-ask-go]") as HTMLElement
     const tile = [...document.querySelectorAll("[data-reader-body] > .ng-section-card")].find(e => e.getClientRects().length && (e as HTMLElement).dataset.collapsed !== "true") as HTMLElement
@@ -201,11 +205,12 @@ test(`VIDEO3 at ${width}x${height} with the film closed the first tile's close k
 })
 
 test("VIDEO3 resize and reveal restore the choices row's original padding", async ({ page }) => {
-  const j = await boot(page, 900)
+  // in a low window, where the line still stands in the choices' band (`_fold` false at 500px and under)
+  const j = await boot(page, 900, 490)
   const padding = () => page.evaluate(() => getComputedStyle((window as any).__neural.optionsRef.current).paddingBottom)
   const original = await padding()
   const resize = async (width: number) => {
-    await page.setViewportSize({ width, height: 900 })
+    await page.setViewportSize({ width, height: 490 })
     for (let i = 0; i < 6; i++) await j.advance(100)
     await j.readerLayoutSettled()
   }
@@ -216,7 +221,7 @@ test("VIDEO3 resize and reveal restore the choices row's original padding", asyn
   const narrow = await geometry(page)
   expect(narrow.gap).toBeCloseTo(narrow.token, 1)
   await resize(1440)
-  await j.clickByMouse(GO)
+  await j.scrollTo(GO); await j.clickByMouse(GO)
   await j.readerLayoutSettled()
   expect(await padding(), "VIDEO3 revealing restores the original choices padding").toBe(original)
 })

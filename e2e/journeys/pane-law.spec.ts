@@ -211,6 +211,7 @@ test("a click on the map closes the pane on desktop; a drag, the drawer, the art
   await page.mouse.click(...over.at); await j.advance(100)
   await page.evaluate(() => document.getElementById("pl-over")!.remove())
   expect(await shown(page), "a press on a box laid over the drawer leaves it open").toBe(true)
+  await j.toArticle()   // v1.435.0: it begins under the first screen
   const onArticle = await page.evaluate(() => {
     const body = document.querySelector("[data-reader-body]") as HTMLElement, r = body.getBoundingClientRect(), ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
     for (let yy = Math.max(r.top + 8, 40); yy < Math.min(r.bottom, innerHeight) - 8; yy += 23) for (let xx = Math.max(r.left, ex.right) + 8; xx < r.right - 8; xx += 31) {

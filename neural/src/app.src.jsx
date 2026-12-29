@@ -81,6 +81,12 @@ const NG_SEARCH_PAGE = 40;
 // the median, 570 at p90 and 589 at worst. The reader ends 20px above the window and an answer keeps 8px above that: 486 + 28.
 // The floor that replaces D-368 on a desktop: every answer of every card can be reached by a real scroll (article-order.spec.ts).
 const NG_LIVE_ANSWER_ROOM = 514;
+// THE SPACE ABOVE THE MOVES (a test of two pages in v1.432.0, the page for everybody since v1.435.0): the map takes what the row of moves leaves,
+// the current video looks out under it with its name, and the question comes after the video. All its numbers, in px:
+//   film   how much of the video looks out over the window's bottom: its name
+//   moves  the row of moves, 224, and the 16 over and under it
+//   bars   a phone's own bars come and go by less than this, and then the map keeps its share (`_readerBand`)
+const NG_SPACE = { film: 46, moves: 256, bars: 120 };
 // v1.230.0: equal choice score columns are styled in choice-value.css.
 // feedback_owner_rules_reverse_shipped_contracts: v1.220.0's 0.6 ratio retired.
 // The chosen card's lift (`_placeOnTable`): a twelfth of its own height (12px on the 144px card),
@@ -218,11 +224,11 @@ const NG_LAND_DECK_MIN_H = 236;
 // with the built root page's own head title, beside every node's.
 const NG_SITE_TITLE = "BJJ Graph - Free BJJ Study App and Technique Map";
 // App instances booted in this document (BGCLOSE). Quartz's router answers a step it is left with (`_step`: most are the
-// app's own since v1.435.1) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
+// app's own since v1.435.6) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
 // across those, so this counts them: 1 is the document's own load.
 let ngBoots = 0;
 // THIS VISIT'S SHELF OUTLIVES THE APP INSTANCE (BGCLOSE-R1, F4; the reader of PR #446). Last rolls is the instance's memory
-// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.435.1 every step did: one press closed a roll and filed it, Back brought the
+// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.435.6 every step did: one press closed a roll and filed it, Back brought the
 // page back and an empty Last rolls, and the roll was lost by the very press offered to get the page back. An instance
 // leaving (`componentWillUnmount`) leaves its shelf here, with its owner; the next instance in this document takes it at
 // its boot when it is the SAME owner (`_takeShelf`), whole: the rolls, their states, their order. A sign-in or a sign-out
@@ -1406,7 +1412,6 @@ class Component extends DCLogic {
       const R = window.__NEURAL_RIG;
       if (R) for (const t in R) this.rig(t, R[t]);
     } catch (e) { /* a malformed rig must never stop the app booting */ }
-    this._foldG = ngFoldGroup(this);   // before the first frame, and before anything of this visit is stored (fold.src.js)
     this.canvas = this.canvasRef.current;
     this.ctx = this.canvas.getContext("2d");
     // THE LIGHTS' OWN LAYER (MAPL1, v1.417.0; painted at the end of `draw()`): a canvas like the map's, right over it and under
@@ -1973,7 +1978,7 @@ class Component extends DCLogic {
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
     this._openReturn();   // back from a sign-in at the front door: the page it left from (nothing to do on any other boot)
     try {
-      // BACK AND FORWARD ARE ANSWERED ONCE (v1.435.1). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
+      // BACK AND FORWARD ARE ANSWERED ONCE (v1.435.6). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
       // 0.5 s the article, the hand and the map were gone, and the app built itself up as on a first visit, 1.4 to 2.7 s in all. Two
       // listeners answered one step: the app's, and the static page's router (source/quartz/components/scripts/spa.inline.ts), which
       // fetches the entry's page, morphs the body and so mounts the app anew.
@@ -1987,7 +1992,7 @@ class Component extends DCLogic {
       // (`_routed`, for this instance's life, which that step ends): the router never drops a page it has asked for, so its late answer
       // to the entry left would come over the page opened here, with that entry's head. Pinned by back-keeps-app.spec.ts.
       // UNDER A ROUTER THAT DOES NOT ASK (a tab whose page is older than its app) the app hears the step itself, after it: both answer, as they
-      // did until v1.435.1, and the roll is filed all the same.
+      // did until v1.435.6, and the roll is filed all the same.
       let asked = false;
       this._on(window, "popstate", () => { if (!asked) this._step(); asked = false; });
       this._step = () => {
@@ -6851,7 +6856,7 @@ class Component extends DCLogic {
     ta.setAttribute("data-feedback-text", "1");
     ta.setAttribute("aria-label", "Feedback");
     ta.maxLength = 500;
-    ta.placeholder = video ? "Paste the video's link, and the second the move starts if you know it." : "What’s wrong, missing or confusing? Where were you when you noticed?";
+    ta.placeholder = video ? "We only show a video that teaches exactly this move. Paste its link, and the second the move starts if you know it." : "What’s wrong, missing or confusing? Where were you when you noticed?";
     ta.style.cssText = "width:100%;min-height:110px;resize:vertical;font-family:inherit;font-size:14px;line-height:1.5;color:#eef1f6;background:rgba(255,255,255,.04);border:1px solid rgba(150,170,210,.25);border-radius:11px;padding:12px 14px;box-sizing:border-box;outline:none;";
     body.appendChild(ta);
     const tech = document.createElement("label");
@@ -19547,15 +19552,14 @@ class Component extends DCLogic {
     // before the click that takes the question up.
     this._reader?.layoutNow();
     this._dockLandCard(el);
-    // G1 (v1.416.3): ON A SHORT PHONE THE PANE GOES TO THE CARD, IN THIS SAME PRESS. The card opens at y 514 on every phone and its
-    // answers end at 716 to 895 (48 landings), so at 390x631 one answer of three was on the screen, and nothing said there were
-    // more. Where an answer would open off the pane, the pane scrolls until the whole card shows, or until its top is at the pane's
-    // top where the pane is too short for it (6 px, as a new page of the deck, reader.src.js). One write, before the first paint: no
-    // motion, and nothing moves under a finger once the guard on the answers lifts. UNDER 844 px ONLY, by the ruling: a phone of 844
-    // and a computer keep the screen they had, where 2 of those 48 cards (the highest) still end below the fold. The app's own
-    // short-phone line (700, `_fitAskLine`) is too low for this: at 700 to 715 px all 48 ended off the pane, at 740 four.
+    // G1 (v1.416.3; every window since v1.435.0): THE PANE GOES TO THE CARD, IN THIS SAME PRESS. The line stands under the video, wherever the
+    // player has scrolled it, mostly low, and its answers opened under the window's edge with nothing to say so. Where one would open off the
+    // pane, the pane scrolls until the whole card shows, or until its top is at the pane's top where the pane is too short for it (6 px, as a new
+    // page of the deck, reader.src.js). One write, before the first paint: no motion, and nothing moves under a finger once the guard on the
+    // answers lifts. WAS: phones under 844 px only, while the line stood right under the moves, on the first screen; a live catch, whose page is
+    // as it was, keeps that rule.
     const root = this._reader?.root;
-    if (root && this.isMobile() && innerHeight < 844) {
+    if (root && (!this._defensePressure || this.isMobile() && innerHeight < 844)) {
       const v = root.getBoundingClientRect(), c = el.getBoundingClientRect(), end = Math.min(innerHeight, v.bottom);
       if (block.getBoundingClientRect().bottom > end) root.scrollTop += Math.min(c.bottom - end + 8, c.top - v.top - 6);
     }
@@ -20360,7 +20364,7 @@ class Component extends DCLogic {
    *  mounts the next question at once, so the pin keeps the EVENT, not the current card's state.
    *  D-354 N2: the player reopening Videos settles it too (`toggleSection`), as their own input. */
   _readerGraded() { if (this._readerPin) { this._readerPin.graded = true; this._reader?.layout(); } }
-  /** THE HEAD OF THE PAGE A HISTORY STEP BROUGHT (v1.435.1): canonical link, description, shared cards, page data, as the router's own walk
+  /** THE HEAD OF THE PAGE A HISTORY STEP BROUGHT (v1.435.6): canonical link, description, shared cards, page data, as the router's own walk
    *  leaves them; for the closed map, or a page that did not come, the canonical link alone. ONLY AFTER A STEP, never as a roll lands or a
    *  page is pressed: the front page deals a roll by itself, and whoever reads "/" with scripts on would find some place's canonical link. */
   _ownHead(page) {
@@ -20386,7 +20390,7 @@ class Component extends DCLogic {
       this._declineLandQ("reading");
       this._leaveRollForReference();
       this.setDeckOpen(false);
-      // what a page of ideas or a system lit goes with it, by a link and by a history step alike (v1.435.1: a place's page stood on a
+      // what a page of ideas or a system lit goes with it, by a link and by a history step alike (v1.435.6: a place's page stood on a
       // map still dimmed around the idea's techniques; the drawer's own close clears only where it was open). A list's light is no page's.
       if (this._conceptId || this._systemId) this.clearFocus();
     }
@@ -20865,8 +20869,9 @@ class Component extends DCLogic {
     film._ngVideoNode = shown;
     const seat = referencePath ? null : shown?.ty === "positions" ? this.playedRole(shown) : this._landPerspSide(shown) || "attacker";
     film.innerHTML = (referencePath ? "" : '<header class="ng-current-title">' + this.choiceShape(shown) + '<span>' + this.choiceEscape(shown ? this.graphName(shown) : "Current move") + '</span></header>')
-      // U109 b (owner, 2026-11-09): the full-size card, and "ask the user to add it if he wants, like using the same feedback form".
-      + (this.filmStudyHTML(filmClips, true) || '<div class="ng-choice-media ng-film-none" data-choice-media><b>No video of this move yet</b><span>We only show a video that teaches exactly this move. Know one?</span><button data-film-suggest>Suggest a video</button></div>')
+      // U109 b (owner, 2026-11-09): "ask the user to add it if he wants, like using the same feedback form". A strip since v1.435.0, not a clip's
+      // full size: it stands between the moves and the question now, and was an empty box of 968x585 there.
+      + (this.filmStudyHTML(filmClips, true) || '<div class="ng-choice-media ng-film-none" data-choice-media><b>No video of this move yet</b><button data-film-suggest>Suggest a video</button></div>')
       + (seat ? '<footer><span>' + this.choiceEscape(seat[0].toUpperCase() + seat.slice(1)) + '</span>' + (this._studyRoll ? "" : '<span class="ng-current-stat"><span>Win %</span><strong data-current-film-win>—</strong></span>') + '</footer>' : "");   // OFF1: no Win % in a study
     film.toggleAttribute("data-single-video", filmClips.length === 1);
     film.querySelector("[data-film-suggest]")?.addEventListener("click", (e) => { e.stopPropagation(); this.openFeedback(shown, film._ngMediaRole); });
@@ -23008,7 +23013,7 @@ class Component extends DCLogic {
   // before that parks in `_cwArm` and fires from `_engage`/`_tickDecision` the moment both
   // are true. The pressure itself is untouched — once engaged, the full window runs.
   // AND IT BEGINS WHEN THE QUESTION FIRST STANDS ON THE SCREEN (v1.432.0): `q.seen`, which `_offTick` sets in the first frame that finds
-  // 44 px of the card there, its text. Where the question comes after the video (the group `moves`, fold.src.js) it lies under the window's edge as a place is
+  // 44 px of the card there, its text. Where the question comes after the video (`_fold`) it lies under the window's edge as a place is
   // reached: its 9 seconds ran out down there, and a card nobody saw was written as missed. Unseen, it has no clock, so no warning and no
   // miss, and a move played past it is a free skip as ever; scrolled to, its whole time runs from there.
   _engage() {
@@ -23113,7 +23118,7 @@ class Component extends DCLogic {
     const v = this._reader ? this._reader.root.getBoundingClientRect() : null;
     const top = Math.max(0, v ? v.top : 0), bot = Math.min(innerHeight, v ? v.bottom : innerHeight);
     const on = r.bottom > top + 0.5 && r.top < bot - 0.5;
-    if (!answers) return { on, all: false, up: r.top < bot - 44 && r.bottom > top + 44 };   // up: its text, not only an edge (`q.seen`; the text ends 48 to 56 px down)
+    if (!answers) return { on, all: false, up: r.top < bot - 60 && r.bottom > top + 60 };   // up: its text, not only an edge (`q.seen`; the text ends 48 to 56 px down, and on a page without a video 46 px of the card look out at arrival, v1.435.0)
     const ans = [...(el.querySelector("[data-land-q]")?.lastElementChild?.querySelectorAll("button") || [])].filter((b) => b.getClientRects().length);
     return { on, all: ans.every((b) => { const a = b.getBoundingClientRect(); return a.top >= top - 0.5 && a.bottom <= bot + 0.5; }) };
   }
@@ -24585,9 +24590,14 @@ class Component extends DCLogic {
   }
   // Reading reserves its node before the deferred reader or a deck has arrived.
   // Layout and the camera share this datum; article scroll never changes it.
-  /** The space above the moves in the group `moves` (fold.src.js): this window's row of the pick, or nothing: today's page. A low window has no
-   *  room for it, and a live catch keeps today's page: its question has a clock and is answered on the first screen. */
-  _fold() { return this._foldG === "moves" && this.H > 500 && !(this._defensePressure && this._layerOn("card")) && NG_FOLD[this.W <= 640 ? "phone" : "pc"]; }
+  /** The map has all the room the moves leave (`NG_SPACE`), the video looks out under them, and the question follows it: every page but these. A low
+   *  window has no room for it; a live catch's question has a clock and is answered on the first screen; a story covers it (intro.src.js). There the
+   *  question stands right under the moves, beside the video where the article has two columns. */
+  _fold() { return this.H > 500 && !this._caught(); }
+  /** A live catch with a question keeps the page it began on until it is over, whatever is put away in it: the question's own ✕ once ended the
+   *  exception, and the escapes went down 135 to 273 px under the pointer while the clock ran, the Undo below the window. (A player whose
+   *  questions were put away before the catch has none to answer, so the page stays as it was; one brought back in it begins the exception.) */
+  _caught() { return this._caughtQ = !!this._defensePressure && (this._caughtQ || this._layerOn("card")); }
   _readerBand(top) {
     const own = Math.max(68, (this.wrapRef?.current?.querySelector(".ng-logo")?.getBoundingClientRect().bottom || 0) + 12);
     top ??= own;
@@ -24603,22 +24613,22 @@ class Component extends DCLogic {
     // the window's bottom if that is higher, and never below the old 144. It reads the window alone, never a card, so nothing moves
     // when a question opens. D-433 stands on a phone; on a desktop a long card's last answer is a scroll away, by his ruling.
     // From the app's own top, not a chrome frame's: D-318 keeps the reservation's height when chrome moves the head.
-    // The group `moves` keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
+    // It keeps the height it was composed for while only a phone's own bars come and go (they do while somebody scrolls, and the
     // line being read moved with them, 60 px): a new width composes it anew, and so does a height changed by more than any bar. A wider window
     // has no such bars, so every height does: kept, a window made 110 px lower cut 40 px off the cards.
-    const f = this._fold(); if (f && (this.W > 640 || this._foldW !== this.W || Math.abs(this.H - this._foldH) > 120)) { this._foldW = this.W; this._foldH = this.H; }
+    const f = this._fold(); if (f && (this.W > 640 || this._foldW !== this.W || Math.abs(this.H - this._foldH) > NG_SPACE.bars)) { this._foldW = this.W; this._foldH = this.H; }
     const H = f ? this._foldH : this.H;
     let height = H > 500 ? this.W <= 640 ? this._phoneCatch() ? H < 700 ? 80 : 144 : 186
       : Math.max(144, Math.min(Math.round(H / 2), H - NG_LIVE_ANSWER_ROOM) - own) : 64;
     // ...and takes all the room the moves and the video's edge leave. It too reads the window alone: the moves' row is one height
-    if (f) height = Math.max(height, H - f.peek - 256 - own);   // 256: that row, 224 px, and the 16 px over and under it
+    if (f) height = Math.max(height, H - NG_SPACE.film - NG_SPACE.moves - own);
     return { top, bottom: top + height, height };
   }
   // U16 b, extended by D-433: only a LIVE phone catch uses the smaller band. A calm defender
   // landing keeps 186. The predicate holds through the pick, whose clearLandCard also clears
   // _landMode, and ends in the escape's travel/result; navigation and restaging clear it too.
   _phoneCatch() {
-    return this.isMobile() && !!this._defensePressure && this._layerOn("card");
+    return this.isMobile() && this._caught();
   }
   // ══ THE VISIBLE GRAPH RECT — THE ONE SEAM EVERY COMPOSITION ASKS (v1.219.0) ═══════════════════
   // Owner (2026-10-05): "it should center the Mount node not to the center of the screen but to the

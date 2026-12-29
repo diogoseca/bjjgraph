@@ -301,6 +301,16 @@ test("the in-roll capture flow survives REAL mouse clicks on a landing card and 
 
   const card = page.locator(".ng-landcard");
   await expect(card, "the landing card is up").toBeVisible();
+  // the mouse rests at the corner where the harness left it, and since v1.435.0's taller map a place's orb can lie there, hovered, its star up beside
+  // the seat's: the player's mouse is on a bare part of the map
+  const rest = await page.evaluate(() => {
+    const a = (window as any).__neural;
+    for (let y = 60; y < innerHeight - 40; y += 17) for (let x = innerWidth - 24; x > 24; x -= 23)
+      if (document.elementFromPoint(x, y) === a.canvas && a._pickAt(x, y)[0] < 0) return [x, y] as [number, number];
+    return null;
+  });
+  expect(rest, "premise: a bare part of the map").not.toBeNull();
+  await page.mouse.move(...rest!); await j.advance(200);
   const add = page.locator('[data-list-add][data-list-surface="seat"]');
   await expect(add, "…and the graph seat carries the capture affordance").toHaveCount(1);
 

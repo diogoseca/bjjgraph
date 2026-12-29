@@ -229,10 +229,13 @@ for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const
 test("390x691: a page over the map: no light runs, and they run again when it is gone; the drawer over it: the layer is empty", async ({ browser }) => {
   const page = await open(browser, PHONE, RUBBER), covered = () => page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw; return document.elementFromPoint((n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2) !== a.canvas })
   expect(await covered(), "premise: the place is in view").toBe(false)
-  await page.mouse.move(195, 640); await page.mouse.wheel(0, 400); await page.waitForTimeout(700); await quiet(page)
+  // (v1.435.0: a taller map, its place further from the page's edge: scrolled until the page lies over it, 400 px then)
+  let far = 0
+  await page.mouse.move(195, 640); while (far < 1200 && !(await covered())) { await page.mouse.wheel(0, 200); far += 200; await page.waitForTimeout(350) }
+  await page.waitForTimeout(350); await quiet(page)
   expect(await covered(), "premise: the page lies over the place").toBe(true)
   expect((await layer(page, 1000)).pics, "a page over the place: nothing is painted").toBe(0)
-  await page.mouse.wheel(0, -400); await page.waitForTimeout(700)
+  await page.mouse.wheel(0, -far); await page.waitForTimeout(700)
   expect(await covered()).toBe(false); await runs(page, "the page gone: they run")
   await page.evaluate(() => (window as unknown as W).__neural.setDeckOpen(true)); await page.waitForTimeout(1200); await quiet(page)
   expect(await layer(page, 1000), "the drawer takes a phone's screen").toMatchObject({ first: 0, last: 0, pics: 0 })

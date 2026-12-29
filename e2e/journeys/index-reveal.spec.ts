@@ -79,6 +79,7 @@ const look = (page: Page) => page.evaluate(() => {
     off: (a.beats || []).filter((b: any) => b.beat === "land_layer" && b.on === false).length }
 })
 async function wheelThenTap(page: Page, j: any) {
+  await j.toArticle()   // v1.435.0: it begins under the first screen
   const tile = await page.evaluate(() => { const c = [...document.querySelectorAll("[data-reader-body] > .ng-section-card")].map(e => e.getBoundingClientRect()).find(r => r.height > 40 && r.top > 80 && r.top < innerHeight - 60); return c && [c.left + c.width / 2, Math.min(c.top + 30, innerHeight - 30)] as [number, number] })
   await page.mouse.move(...tile!); await page.mouse.wheel(0, 200); await j.readerLayoutSettled()
   expect(await page.evaluate(() => (window as any).__neural._reader.interacting), "premise: reading (the wheel)").toBe(true)
