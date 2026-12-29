@@ -45,12 +45,12 @@ const holdSum = (page: Page, after = 0) => page.evaluate((after) => { const w = 
 /** a step of the app's clock, and a real frame for what the page lays out by itself */
 const step = async (j: ReturnType<typeof journey>, page: Page, ms: number) => { await j.advance(ms); await page.evaluate(() => new Promise((r) => requestAnimationFrame(() => setTimeout(r)))); return look(page) }
 /** The move is played to its verdict; the first look at which a card of the NEXT hand takes a press. */
-const landed = async (j: ReturnType<typeof journey>, page: Page, beat: "verdict" | "study" = "verdict") => {
+const landed = async (j: ReturnType<typeof journey>, page: Page, beat: "verdict" | "study" = "verdict", steps = 150) => {
   const from = await look(page); let s = from
   for (let i = 0; i < 200 && (s[beat] == null || s[beat] === from[beat]); i++) s = await step(j, page, 40)
   expect(s[beat], "premise: the move came to its verdict").not.toBeNull()
   const verdict = s[beat]!
-  for (let i = 0; i < 150 && !(s.press && s.moves === from.moves + 1); i++) s = await step(j, page, 40)
+  for (let i = 0; i < steps && !(s.press && s.moves === from.moves + 1); i++) s = await step(j, page, 40)
   expect(s.press && s.moves === from.moves + 1, "premise: the next hand came").toBe(true)
   return { verdict, s }
 }
@@ -125,7 +125,8 @@ test("the hand waits for its win chances: the line of the move stands all the sa
 test("a sum that takes 2.5 s: the hand comes with its win chances, and sorted", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 631 })
   const j = await seat(page); await holdSum(page, 2500); await j.pick(MOVE)
-  const { s } = await landed(j, page)
+  // the 2.5 s are real ones, and a step takes a frame of them at the least: 150 steps were over in 2.505 s on a quick machine, the hand not there yet
+  const { s } = await landed(j, page, "verdict", 400)
   const q = await page.evaluate(() => { const a = (window as any).__neural, own = a._optionCards.filter((c: any) => !c.opt.threat)
     return { waits: (window as any).__waits.length, late: a.beats.filter((b: any) => b.beat === "hand_odds_late").length, wins: own.map((c: any) => c.card.querySelector("[data-choice-win]")?.textContent ?? "") } })
   expect(q.waits, "premise: the landing waited for the sum").toBe(1)
