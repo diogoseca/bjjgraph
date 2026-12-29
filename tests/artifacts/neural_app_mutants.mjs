@@ -500,7 +500,7 @@ export const controls = [
     'Suggest a video opens Feedback'],
   ['film-suggest-node-lost', 'film-suggest.spec.ts', 'about that move at 1440',
     [['f.stopPropagation(),this.openFeedback(a,o._ngMediaRole)});let d=o.querySelector(".ng-cliprow")', 'f.stopPropagation(),this.openFeedback()});let d=o.querySelector(".ng-cliprow")']],
-    'the form asks for the link and the second'],
+    'the form says which video is shown, and asks for the link and the second'],
   ['film-suggest-kind-lost', 'film-suggest.spec.ts', 'about that move at 1440',
     [['...e&&{kind:"video",seat:t}}),this.closeModal(', '}),this.closeModal(']], 'a video suggestion about the shown move'],
   // #346's review (v1.252.1). Finding 1: the Previous arrow's home beside the index, by its rule and by the attribute the app sets.
