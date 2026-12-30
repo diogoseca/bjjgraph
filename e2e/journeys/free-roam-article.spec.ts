@@ -74,7 +74,7 @@ const bareMap = (page: Page, within?: Box | null) => page.evaluate((b) => {
   const a = (window as W).__neural, was = a._hover, box = b || { left: 8, top: 8, right: innerWidth - 8, bottom: innerHeight - 8 }
   try {
     for (let y = box.top + 6; y < box.bottom - 6; y += 23) for (let x = box.right - 6; x > box.left + 6; x -= 29) {
-      if (document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
+      if (!(window as any).__neural._onMap(document.elementFromPoint(x, y))) continue
       a._hover = null
       if (a._updateHover({ type: "pointerup", clientX: x, clientY: y })) continue   // (v1.427.0: true on a number of the edge line, which is no bare map: a press there shows more of it)
       if (!a._hover || a._hover.idx < 0) return [Math.round(x), Math.round(y)] as [number, number]
@@ -89,8 +89,8 @@ const nodePoint = (page: Page, idx: number) => page.evaluate((idx) => {
   const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + ((a._LY ? a._LY(n) : n.y) - a.cam.cy) * s
   try {
     a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
-    const picked = a._hover?.idx, top = document.elementFromPoint(x, y)?.tagName
-    return { x: Math.round(x), y: Math.round(y), ok: picked === idx && top === "CANVAS", picked, top }
+    const picked = a._hover?.idx, at = document.elementFromPoint(x, y), top = a._onMap(at) ? "the map" : at?.tagName
+    return { x: Math.round(x), y: Math.round(y), ok: picked === idx && top === "the map", picked, top }
   } finally { a._hover = was }
 }, idx)
 

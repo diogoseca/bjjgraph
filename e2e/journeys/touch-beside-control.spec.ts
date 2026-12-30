@@ -185,7 +185,7 @@ test("a drag begun beside the ✕ over a place is the map's alone: the map pans,
       // what the card's own touch handlers would hear (bound on the card, as its swipe and `_readTouch` are), and its paging
       a._landEl.addEventListener("touchstart", () => { w.__dr.heard++ }, { passive: true })
       const pg = a._landPageTo.bind(a); a._landPageTo = (...r: W[]) => { w.__dr.paged++; return pg(...r) }
-      document.addEventListener("pointerdown", (e) => { const t = e.target as Element; if (!w.__dr.down) w.__dr.down = { x: !!t.closest?.("[data-land-close]"), canvas: t === a.canvas } }, { capture: true, once: true })
+      document.addEventListener("pointerdown", (e) => { const t = e.target as Element; if (!w.__dr.down) w.__dr.down = { x: !!t.closest?.("[data-land-close]"), canvas: a._onMap(t) } }, { capture: true, once: true })
       return 0
     })
     const cdp = await page.context().newCDPSession(page)

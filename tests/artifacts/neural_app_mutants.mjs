@@ -1488,6 +1488,19 @@ export const controls = [
   ['one-move-says-shown', 'threats-step-back.spec.ts', 'phone one move of yours', [['this._choiceDealt.size>1?"":"none"', 'this._choiceDealt.size>0?"":"none"']], 'ONE: the line above your one move'],
   ['one-move-in-the-plural', 'threats-step-back.spec.ts', 'phone one move of yours', [['e[1]?"Your moves":"Your move"', '"Your moves"']], 'ONE: the line above your one move'],
   ['one-move-no-way-back', 'threats-step-back.spec.ts', 'computer moves put away', [['this._hideMoves()||this._choiceDealt.size>1', 'this._choiceDealt.size>1']], 'ONE: with moves put away'],
+  // v1.436.8 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
+  ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
+    [['t._onMap&&(this.root.dataset.takesTouch="")', '0']], 'a position: no scroller lets the finger through', null, 'reader.js'],
+  ['touchscroll-ground-dead', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
+    [['if(!v&&!this._onMap(_.target)){for(let S of', 'if(!v){for(let S of']], 'the map went with the finger, across'],
+  ['touchscroll-ground-pans-the-article', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
+    [['z-index:-1;touch-action:none', 'z-index:-1']], 'the article has not moved', null, 'reading.css'],
+  ['touchscroll-ground-is-reading', 'touch-scroll.spec.ts', 'in a roll a finger on the map between the cards',
+    [['[this.game,this.ground,', '[this.game,']], 'nobody has begun to read', null, 'reader.js'],
+  ['touchscroll-ground-takes-the-keyboard', 'touch-scroll.spec.ts', 'a tap on a place between the cards',
+    [['i.target===this.ground&&(i.preventDefault(),document.activeElement?.blur())', '0']], 'the column has not taken the keyboard', null, 'reader.js'],
+  ['touchscroll-ground-scrolls-away', 'touch-scroll.spec.ts', 'on a tablet far down the article',
+    [['display:block;position:sticky;top:0', 'display:block;position:relative;top:0']], "bare map is seen inside the column's box", null, 'reading.css'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
@@ -1497,7 +1510,7 @@ export const ownWords = message => {
   return said.split(/\n\s*(?=expect\()/)[0]
 }
 /** the app with a row's edits made, and the stylesheet with its own; throws when one matches nothing, or more than one place */
-export const mutate = ([name, , , edits, , cssEdits], source, css) => {
+export const mutate = ([name, , , edits, , cssEdits, late], source, css) => {
   const css1 = (text, [from, to]) => {
     if (text.split(from).length !== 2) throw Error('the stylesheet target matches ' + (text.split(from).length - 1) + ' places: ' + from)
     return text.replace(from, () => to)
@@ -1507,7 +1520,8 @@ export const mutate = ([name, , , edits, , cssEdits], source, css) => {
     // D-354: a mutant that does not parse never boots; its run waited out the 240s timeout, orphaned
     // the private server, and every later baseline read red on the busy port. Refuse it here instead.
     // (a late file is an ES module: its one closing `export {…}` is no part of a script)
-    if (edits.length) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
+    // (...and a late STYLESHEET, reading.css, is no script at all: v1.436.8)
+    if (edits.length && !late?.endsWith('.css')) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
     return { app: mutant, css: cssEdits ? cssEdits.reduce(css1, css) : null }
   } catch (e) { throw Error(name + ': ' + e.message) }
 }
@@ -1550,7 +1564,7 @@ function run() {
     for (const [name, spec, grep, edits, claim, cssEdits, late] of controls.filter(([n]) => !only || only.test(n))) {
       const base = baseline(spec, grep)
       if (cssEdits && !cssOriginal) throw Error(name + ': a stylesheet control needs NEURAL_MUTANT_CSS')
-      const target = fileOf(late), { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits], files.get(target).toString(), cssOriginal?.toString())
+      const target = fileOf(late), { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits, late], files.get(target).toString(), cssOriginal?.toString())
       if (css) writeFileSync(cssPath, css)
       writeFileSync(target, mutant)
       const report = resolve(out, name + '.json')

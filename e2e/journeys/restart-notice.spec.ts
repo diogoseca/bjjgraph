@@ -181,7 +181,7 @@ const nearOrb = (page: Page) => page.evaluate(() => {
   try {
     for (const q of pool) {
       a._hover = null; a._updateHover({ type: "pointerup", clientX: q.p.x, clientY: q.p.y })
-      if (a._hover?.idx === q.n.idx && document.elementFromPoint(q.p.x, q.p.y) === a.canvas) return { idx: q.n.idx, t: q.n.t, x: q.p.x, y: q.p.y, r: q.n.r * s, offered: pool.length }
+      if (a._hover?.idx === q.n.idx && a._onMap(document.elementFromPoint(q.p.x, q.p.y))) return { idx: q.n.idx, t: q.n.t, x: q.p.x, y: q.p.y, r: q.n.r * s, offered: pool.length }
     }
   } finally { a._hover = was }
   return { idx: -1, t: "", x: 0, y: 0, r: 0, offered: pool.length }
@@ -192,7 +192,7 @@ const barePoint = (page: Page) => page.evaluate(() => {
   try {
     for (let fy = 0.3; fy <= 0.75; fy += 0.05) for (let fx = 0.15; fx <= 0.85; fx += 0.05) {
       const x = innerWidth * fx, y = innerHeight * fy
-      if (document.elementFromPoint(x, y) !== a.canvas) continue
+      if (!a._onMap(document.elementFromPoint(x, y))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (!a._hover || a._hover.idx < 0) return { x, y }
     }

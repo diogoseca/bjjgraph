@@ -626,7 +626,7 @@ test.describe("phone 390x844", () => {
       }, { what, right })
       expect(pt, "premise: a " + what + " point in the strip").not.toBeNull()
       if (what === "node") await j.advance(50)
-      const hit = await page.evaluate(({ x, y }) => { const a = (window as W).__neural, h = document.elementFromPoint(x, y); return h === a.canvas || h === a.wrapRef.current }, pt!)
+      const hit = await page.evaluate(({ x, y }) => { const a = (window as W).__neural, h = document.elementFromPoint(x, y); return a._onMap(h) || h === a.wrapRef.current }, pt!)
       expect(hit, "premise: the point is exposed map, not a card or the drawer").toBe(true)
       if (what === "node") expect(await page.evaluate(({ x, y }) => {
         const a = (window as W).__neural, scale = a.W / a.cam.vw

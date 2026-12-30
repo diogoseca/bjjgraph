@@ -127,7 +127,7 @@ const target = async (page: Page, not: number[] = [], m = 80, whole = false) => 
         const x = a.W / 2 + (n.x - a.cam.cx) * sc, y = a.H / 2 + (ly(n) - a.cam.cy) * sc
         if (x < R.left + m || x > R.left + R.width - m || y < R.top + m || y > R.top + R.height - m) continue
         why.inView++
-        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
         why.canvas++
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
         if (!a._hover || a._hover.idx !== n.idx) continue
@@ -164,7 +164,7 @@ const emptyPoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, R = a._viewRect(), c = a.canvas.getBoundingClientRect(), keep = a._hover
   try {
     for (let y = R.top + 120; y < R.top + R.height - 120; y += 19) for (let x = R.left + 120; x < R.left + R.width - 120; x += 23) {
-      if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+      if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
       a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
       if (!a._hover) return { x: c.left + x, y: c.top + y }
     }
@@ -280,7 +280,7 @@ const wayTarget = async (page: Page, kind: "edge" | "none" | "via", from: number
         const p = S(n, a._LY(n)), m = 20
         if (p.x < m || p.x > a.W - m || p.y < m || p.y > a.H - m) continue
         why.inView++
-        if (document.elementFromPoint(c.left + p.x, c.top + p.y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(c.left + p.x, c.top + p.y))) continue
         why.canvas++
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + p.x, clientY: c.top + p.y, pointerType: "mouse" })
         if (!a._hover || a._hover.idx !== n.idx) continue
@@ -535,7 +535,7 @@ test.describe("1440x900", () => {
           const x = a.W / 2 + (n.x - a.cam.cx) * sc, y = a.H / 2 + (a._LY(n) - a.cam.cy) * sc
           if (x < 60 || y < 60 || x > a.W - 60 || y > a.H - 60 || !box(a, x, y)) continue
           why.inBox++
-          if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+          if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
           why.canvas++
           a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
           if (!a._hover || a._hover.idx !== n.idx) continue
@@ -566,7 +566,7 @@ test.describe("1440x900", () => {
       for (const n of a.nodes) {
         if (n.pi < 0 || n.idx === f || (f >= 0 && n.idx === a.nodes[f].pi) || n.rep === false || !a.rsAllowsIdx(n.idx)) continue
         const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s
-        if (x < 60 || y < 60 || x > innerWidth - 300 || y > innerHeight - 60 || document.elementFromPoint(x, y) !== a.canvas) continue
+        if (x < 60 || y < 60 || x > innerWidth - 300 || y > innerHeight - 60 || !a._onMap(document.elementFromPoint(x, y))) continue
         a._hover = null; a._updateHover({ type: "probe", clientX: x, clientY: y, pointerType: "mouse" })
         if (a._hover?.idx === n.idx) out.push({ idx: n.idx, t: n.t, x, y })
       }
@@ -655,7 +655,7 @@ test.describe("1440x900", () => {
         for (const n of a.nodes) {
           if (n.idx === o.idx || n.idx === me.pi || n.idx === f || !a.rsAllowsIdx(n.idx)) continue
           const q = at(n)
-          if (inBox(q.x, q.y) && document.elementFromPoint(q.x, q.y) === a.canvas && nearest(q.x, q.y).best?.idx === n.idx) { stop = { idx: n.idx, t: n.t, x: q.x, y: q.y }; break }
+          if (inBox(q.x, q.y) && a._onMap(document.elementFromPoint(q.x, q.y)) && nearest(q.x, q.y).best?.idx === n.idx) { stop = { idx: n.idx, t: n.t, x: q.x, y: q.y }; break }
         }
         return { cut, stop }
       }, [o, s] as const)
@@ -739,7 +739,7 @@ test.describe("1440x900", () => {
         for (const n of a.nodes) {
           if (!m0[n.idx] || m1[n.idx] || n.idx === f) continue
           const x = a.W / 2 + (n.x - a.cam.cx) * sc, y = a.H / 2 + (a._LY(n) - a.cam.cy) * sc
-          if (x < 40 || y < 40 || x > a.W - 40 || y > a.H - 40 || document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+          if (x < 40 || y < 40 || x > a.W - 40 || y > a.H - 40 || !a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
           a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
           if (a._hover?.idx === n.idx) return { idx: n.idx, id: n.id, x: c.left + x, y: c.top + y, other }
         }

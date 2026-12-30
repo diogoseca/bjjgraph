@@ -354,13 +354,25 @@ class Reader {
     const slug = document.body.dataset.slug;
     if (slug && document.querySelector("article")) this.cache.set(cleanPath("/" + slug), this.extract(document));
     this.root = app._readerEl = element("section", { class: "ng-reader", "aria-label": "Reading", "data-reader": "", tabindex: "-1" });
-    this.root.style.pointerEvents = "none";
+    // WHO TAKES A PRESS IN THE COLUMN (v1.436.8, issue 583). The map is seen, and pressed, between the column's cards, so the column let every
+    // press through (`pointer-events: none`) and its parts took theirs back. An iPhone's Safari gives a swipe to a scroller only if the scroller
+    // itself takes presses: a finger on the article's text moved nothing, and once the moves and the video (layers of their own, which it does
+    // scroll by) had left the screen the page stood still. SO ON A TOUCH SCREEN THE COLUMN TAKES PRESSES (reading.css, `pointer: coarse`), and
+    // what lies under its cards is `ground`, whose presses are the map's: a tap, a drag, a pinch, the wheel (`_onMap`, app.src.jsx; nothing here
+    // reads them, `gameInput`). Not a layer of its own for the text: whether such a layer is kept is Safari's to decide, not ours.
+    // A mouse is as it was. An app from before this version cannot tell the ground from the column, so its column stays as it was too.
+    this.ground = element("div", { class: "ng-reader-ground", "aria-hidden": "true" });
+    if (app._onMap) this.root.dataset.takesTouch = "";
     // Clicking question text gives subsequent keys to the game, rather than
     // the reading root's native document-key path.
     this.game = element("div", { class: "ng-reader-game", tabindex: "-1" });
     this.mediaHome = element("div", { class: "ng-reader-media-home", "data-land-media-slot": "" });
     this.articleEl = element("div", { class: "ng-reader-article" });
-    this.root.append(this.game, this.articleEl);
+    this.root.append(this.ground, this.game, this.articleEl);
+    // ...and a press on it takes the keyboard from whatever had it, as one on the map does, and never gives it to the column (its nearest
+    // focusable parent), which would be reading. Heard here, not on the ground: the browser gives a near miss of a small control to the control
+    // only while what was hit has no listener of its own (touch-beside-control.spec.ts).
+    listen(this.root, "mousedown", (event) => { if (event.target === this.ground) { event.preventDefault(); document.activeElement?.blur(); } });
     // These controls exist before any article fetch finishes. A late title or
     // prose response must not insert a new toolbar above a live answer.
     // D-338 removed Focus on reading and Browse (the logo opens the same Explore pane).
@@ -436,7 +448,7 @@ class Reader {
   // METER1 (the review of PR #479, F1): the wall's action is the game's, not reading. As reading, its press and its focus declined
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
-  gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAct && path.includes(this.meterAct); }
+  gameInput(event) { const path = event.composedPath(); return [this.game, this.ground, this.meterAct].some((e) => e && path.includes(e)); }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -1846,6 +1858,8 @@ class Reader {
       // With the shelf retired (U114 a) nothing else reserves the bottom: the article runs to the fold (owner, 2026-11-09).
       const end = H - (chrome?.bottomReserve ?? a._readerReserve(lane));
       for (const [key, value] of Object.entries({ left: 0, top, width: W, height: Math.max(80, end - top) })) style(root, key, value);
+      // the ground is as large as the window onto the column and stays there (sticky): it takes no room of its own
+      style(this.ground, "height", Math.max(80, end - top)); style(this.ground, "margin-bottom", -Math.max(80, end - top));
       // Contents never participates in the column's width or centre calculation.
       style(art, "width", Math.min(680, free.width - 24));
       style(art, "margin-left", Math.max(12, free.center - parseFloat(art.style.width) / 2));

@@ -193,7 +193,7 @@ export function installEdgeLine(app) {
     if (!app.cam || !app.nodes) return;   // (no map yet: the first press of a visit fetches this file, and the graph's data may still be on its way)
     const again = last && e.timeStamp - last.timeStamp < 500 && Math.hypot(e.clientX - last.clientX, e.clientY - last.clientY) < 28;
     down = again || number(app._pickAt(e.clientX, e.clientY)[0]); took = 0;
-    if (e.target !== el && e.target !== app.canvas && (again || app._mapTouch(e) >= 0)) { took = down; e.stopPropagation(); app._mapDown(e); }
+    if (e.target !== el && !app._onMap(e.target) && (again || app._mapTouch(e) >= 0)) { took = down; e.stopPropagation(); app._mapDown(e); }
   }, true);
   app.requestFrame("edge");
 }

@@ -15659,6 +15659,9 @@ class Component extends DCLogic {
   _landSurfaces() {
     return [this._landEl, this._landStackEl, this._landNavEl, this._landFilmEl].filter(Boolean);
   }
+  /** IS THIS THE MAP? The canvas, or, on a touch screen, the reading column's ground: the column takes the finger there, so that an iPhone
+   *  scrolls it, and what is seen between its cards is still the map's (v1.436.8, `ground` in reader.src.js). Ask here, never `=== canvas`. */
+  _onMap(t) { return !!t && (t === this.canvas || t === this._reader?.ground); }
   _landTarget(target) { return !!target && this._landSurfaces().some((el) => el.contains(target)); }
   _landHidden(exposedPointer = false) {
     // ASK THE HOLDERS, NOT THE PIXELS. The first cut read the inline opacity `_suppressLand`
@@ -25914,7 +25917,7 @@ class Component extends DCLogic {
     // ...and a MOVE hovers only when the pointer is ON the map: over a card, the row or any control it is not (v1.275.0; it
     // used to hover the node under a card and name it under the card). A seat star belongs to its label and hovers its pair
     // itself. Never the tap's pointerup: the wrap holds the pointer captured then, so its target is the wrap (attachInput).
-    if (!this._graphInputOn() || e.type === "pointermove" && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; return; }
+    if (!this._graphInputOn() || e.type === "pointermove" && !this._onMap(e.target) && !e.target.closest?.("[data-seat-star]")) { this._hover = null; return; }
     if (!this.cam || !this.nodes) return;
     const rect = this.canvas.getBoundingClientRect(), lit = (j) => this._lastHoverLit === j || this._lastRollPulse === j,
       // ...and kept for the node it was for (the reader's M1 of PR #540): a box's hover pulses its pair when lit, but over a roll
@@ -25935,7 +25938,7 @@ class Component extends DCLogic {
       // had spent them). `orb` passes on only from a MOUSE's hover (a touch tap writes one too: R1's sub-case). `p` (below): the
       // node a press here selects, which the light must agree with (`_hoverLit`)
       if (star) star = { idx: star.idx, t: this.now, m: e.pointerType == "mouse", x, y, s: this._pressSelects(star.idx), star: 1, orb: h && h.idx === star.idx && h.orb && h.m ? 1 : 0, pt: was(star.idx) };
-      if (star && e.target !== this.canvas) { star.p = star.idx; star.btn = 1; this._hover = star; return; }   // on the star's own button: a press there is the pair's own
+      if (star && !this._onMap(e.target)) { star.p = star.idx; star.btn = 1; this._hover = star; return; }   // on the star's own button: a press there is the pair's own
     }
     const scale = this.W / this.cam.vw, [best, bd] = this._pickAt(e.clientX, e.clientY);
     // ...and WHERE A PRESS SELECTS, AN ORB IN REACH ON THE MAP WINS OVER A LABEL'S STAR BOX (HOVER2): the box starts 25 px left
@@ -26012,7 +26015,7 @@ class Component extends DCLogic {
   _mapTouch(e) {
     // before the map exists (the canvas takes a press before ingest) there is no camera to pick with: no map touch, as the
     // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
-    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return -1;
+    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || !this._onMap(document.elementFromPoint(e.clientX, e.clientY))) return -1;
     const i = this._pickAt(e.clientX, e.clientY)[0];
     return i >= 0 && this._pressSelects(i) ? i : -1;
   }
@@ -26200,7 +26203,7 @@ class Component extends DCLogic {
       // timed card and film; a new sibling cannot fix suppression while remaining
       // dead to a real mouse. The option sheet, minimized-layer dock and hand ✕ complete the
       // current fixed-control set.
-      if (!mt) for (const ov of [...this._landSurfaces(),
+      if (!mt && !this._onMap(e.target)) for (const ov of [...this._landSurfaces(),
         this._layerDockEl, this._handCloseEl, this._readerEl, this._readerTocEl]) {
         if (ov && e.target && ov.contains(e.target)) return;
       }
@@ -26449,7 +26452,7 @@ class Component extends DCLogic {
     // it would (HOVER6, the reader's L3 of PR #511): no move comes, only the browser's own boundary events, and the light and
     // the pulse ran on beneath it (measured: a box mounted over the lit node, 3 s later still lit and pulsing, the map awake).
     // A label's star keeps its pair (`_updateHover`'s rule for a move).
-    el.addEventListener("pointerover", (e) => { if (this._hover && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; this.requestFrame("input"); } });
+    el.addEventListener("pointerover", (e) => { if (this._hover && !this._onMap(e.target) && !e.target.closest?.("[data-seat-star]")) { this._hover = null; this.requestFrame("input"); } });
     el.addEventListener("wheel", (e) => {
       if (!this._graphInputOn()) { this._cancelGraphInput(); return; }
       if (this._landTarget(e.target)) return;

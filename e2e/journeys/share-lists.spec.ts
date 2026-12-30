@@ -306,7 +306,7 @@ test("the in-roll capture flow survives REAL mouse clicks on a landing card and 
   const rest = await page.evaluate(() => {
     const a = (window as any).__neural;
     for (let y = 60; y < innerHeight - 40; y += 17) for (let x = innerWidth - 24; x > 24; x -= 23)
-      if (document.elementFromPoint(x, y) === a.canvas && a._pickAt(x, y)[0] < 0) return [x, y] as [number, number];
+      if (a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0) return [x, y] as [number, number];
     return null;
   });
   expect(rest, "premise: a bare part of the map").not.toBeNull();

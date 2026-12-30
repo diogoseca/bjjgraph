@@ -499,7 +499,7 @@ test.describe("a phone, 390x631 by touch", () => {
       const a = (window as W).__neural, edge = (a.drillRef.current as HTMLElement).getBoundingClientRect().right, out: W = { edge, map: null, card: null }
       for (let y = 100; y < innerHeight - 30 && !(out.map && out.card); y += 6) for (let x = innerWidth - 6; x > edge + 14; x -= 4) {
         const t = document.elementFromPoint(x, y) as HTMLElement | null; if (!t) continue
-        if (!out.map && t === a.canvas) out.map = { x, y }
+        if (!out.map && a._onMap(t)) out.map = { x, y }
         const c = t.closest(".ng-choice-card") as HTMLElement | null
         if (!out.card && c && !c.hasAttribute("data-opponent-threat")) out.card = { x, y, tech: c.getAttribute("data-tech") }
       }

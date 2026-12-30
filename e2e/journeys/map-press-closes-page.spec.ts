@@ -126,7 +126,7 @@ const someNode = (page: Page, touch = false) => page.evaluate((touch) => {
     for (const kind of ["positions", "transitions", "submissions"]) for (const n of a.nodes) {
       if (n.ty !== kind || (here && (n.idx === here.idx || n.idx === here.pi))) continue
       const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (ly(n) - a.cam.cy) * s
-      if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || y > below || !ring.every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas)) continue
+      if (x < 20 || y < 46 || x > innerWidth - 20 || y > innerHeight - 20 || y > below || !ring.every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy)))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       // `pending`: the reader had a layout frame still to run when this point was measured (CLAUDE.md 6.3); `whole` settles it
       if (a._hover?.idx === n.idx) return { x, y, idx: n.idx as number, id: n.id as string, pending: !!a._reader?.layoutFrame }
@@ -152,7 +152,7 @@ const bare = (page: Page, rightOf = 0) => page.evaluate((rightOf) => {
   const step = rightOf ? 3 : 19, x0 = rightOf ? innerWidth - 15 : innerWidth - 24, x1 = rightOf ? rightOf + 14 : 20
   try {
     for (let y = 46; y < innerHeight - 30; y += rightOf ? 7 : 17) for (let x = x0; x >= x1; x -= step) {
-      if (!ring.every(([dx, dy]) => document.elementFromPoint(x + dx, y + dy) === a.canvas)) continue
+      if (!ring.every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy)))) continue
       if (ring.every(([dx, dy]) => { a._hover = null; if (a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy })) return false; return !a._hover || a._hover.idx < 0 })) return { x, y }
     }
     return null

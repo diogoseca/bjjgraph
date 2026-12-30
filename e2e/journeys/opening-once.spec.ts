@@ -451,7 +451,7 @@ async function lit(page: Page, d: Dots, cam: Cam) {
     const px = g.getImageData(0, 0, im.width, im.height).data, r = im.width / innerWidth, light = (x: number, y: number) => { const i = 4 * (y * im.width + x); return (px[i] + px[i + 1] + px[i + 2]) / 3 }
     const mid = (a: number[]) => a.sort((p, q) => p - q)[a.length >> 1], ground: number[] = []
     for (let i = 0; i < im.width * im.height; i += 97) ground.push(light(i % im.width, Math.floor(i / im.width)))
-    const wrap = (window as any).__neural?.wrapRef?.current, ground0 = (e: Element) => e === wrap || e.tagName === "CANVAS" || e === document.body || e === document.documentElement
+    const wrap = (window as any).__neural?.wrapRef?.current, ground0 = (e: Element) => e === wrap || e.tagName === "CANVAS" || e.className === "ng-reader-ground" || e === document.body || e === document.documentElement
     // (what lies over a dot hides it only if it can be seen itself: a board not up yet lies there at opacity 0)
     const seen = (e: Element | null) => { let o = 1; for (; e; e = e.parentElement) o *= +getComputedStyle(e).opacity; return o > 0.02 }
     const bare = (x: number, y: number) => document.elementsFromPoint(x, y).every((e) => ground0(e) || !seen(e))

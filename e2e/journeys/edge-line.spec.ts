@@ -102,7 +102,7 @@ const clean = (bad: string[], what: string) => { const t = tally(bad); expect(t,
 /** a point of the bare map: nothing of the page over it, and no dot, number or star in reach of a press there */
 const bare = (page: Page) => page.evaluate(() => {
   const a = (window as unknown as W).__neural
-  for (let y = 60; y < a.H - 40; y += 12) for (let x = 60; x < a.W - 40; x += 12) if (document.elementFromPoint(x, y) === a.canvas && a._pickAt(x, y)[0] < 0) return { x, y }
+  for (let y = 60; y < a.H - 40; y += 12) for (let x = 60; x < a.W - 40; x += 12) if (a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0) return { x, y }
   return null
 })
 const focus = (page: Page) => page.evaluate(() => { const a = (window as unknown as W).__neural; return { idx: a.focusIdx as number, vw: a.cam.vw as number } })
@@ -133,7 +133,7 @@ for (const size of ["390x691", "1280x800"] as const)
     await expect.poll(async () => (await focus(page)).vw / from.vw, { message: "twice as much map", timeout: 15_000 }).toBeGreaterThan(1.97); await asleep(page)
     expect(await board(), "the press did nothing else: the page and its hand stay").toEqual(before)
     const wide = await focus(page); expect(wide.vw / from.vw, "and no more than twice").toBeLessThan(2.03); expect(wide.idx, "you still stand on the place").toBe(from.idx)
-    const me = await page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2, e = document.elementFromPoint(x, y); return e === a.canvas || !!e?.closest("[data-seat-star]") })
+    const me = await page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2, e = document.elementFromPoint(x, y); return a._onMap(e) || !!e?.closest("[data-seat-star]") })
     expect(me, "the place is in plain sight").toBe(true); clean((await now(page)).bad, "one line, in the wider view too")
     const dot = (await now(page)).marks.find((m) => m.n < 2)
     expect(dot, "premise: a dot of its own on the edge").toBeTruthy()
@@ -145,7 +145,7 @@ for (const what of ["the first number", "the last number", "a dot", "a number, a
   // a phone's browser gives a touch near a control to the control (its touch adjustment), and the marks over the cards stand 1 px above the
   // hand's row, which keeps its presses to itself. A finger has a width (here a CDP touch of radius 12); Playwright's own tap has none
   const page = await open(browser, "390x691", GUARD), cdp = await page.context().newCDPSession(page), from = await focus(page)
-  await page.evaluate(() => { const w = window as unknown as W; w.__to = []; document.addEventListener("pointerdown", (e) => w.__to.push(e.target === w.__neural.canvas ? "the map" : (e.target as HTMLElement).tagName), true) })
+  await page.evaluate(() => { const w = window as unknown as W; w.__to = []; document.addEventListener("pointerdown", (e) => w.__to.push(w.__neural._onMap(e.target) ? "the map" : (e.target as HTMLElement).tagName), true) })
   if (/in play/.test(what)) {
     // (a board at rest lets every dot be pressed; a roll that runs none, and a number all the same. Started as a press on a card starts it)
     await page.evaluate(() => { const a = (window as unknown as W).__neural; a._reader.beginPlay(); a.setPaused(false) }); await expect.poll(() => page.evaluate(() => (window as unknown as W).__neural._played), { message: "premise: a roll in play" }).toBe(true)
@@ -167,7 +167,7 @@ for (const which of ["first", "last"] as const) test(`390x691: a second quick ta
   // the first tap has moved the map, and the number has gone from under the finger: what lay there by then was opened. The two are 300 ms
   // apart by the finger's own clock (the stamp of the event), however slow the machine
   const page = await open(browser, "390x691", GUARD), cdp = await page.context().newCDPSession(page)
-  await page.evaluate(() => { const w = window as unknown as W, a = w.__neural; w.__to = []; for (const n of ["pointerdown", "pointerup"]) document.addEventListener(n, (e: any) => w.__to.push({ n, t: e.timeStamp, map: e.target === a.canvas || e.target === a.wrapRef.current, on: [...new Set<any>(a._pins.values())].some((m) => m.of[1] && e.clientX > m.l && e.clientX < m.r && e.clientY > m.t && e.clientY < m.b) }), true) })
+  await page.evaluate(() => { const w = window as unknown as W, a = w.__neural; w.__to = []; for (const n of ["pointerdown", "pointerup"]) document.addEventListener(n, (e: any) => w.__to.push({ n, t: e.timeStamp, map: a._onMap(e.target) || e.target === a.wrapRef.current, on: [...new Set<any>(a._pins.values())].some((m) => m.of[1] && e.clientX > m.l && e.clientX < m.r && e.clientY > m.t && e.clientY < m.b) }), true) })
   const over = (await now(page)).marks.filter((m) => m.id === 3 && m.n > 1), m = which === "last" ? over[over.length - 1] : over[0]; expect(m, "premise: a number over the cards").toBeTruthy()
   const board = () => page.evaluate(() => { const a = (window as unknown as W).__neural; return [location.pathname, a.focusIdx, a.currentPos, !!a._played, [...document.querySelectorAll("[data-tech]")].filter((e) => e.getBoundingClientRect().width > 60).length] }), before = await board(); expect(before[4], "premise: a hand").toBeGreaterThan(0)
   const at = Date.now() / 1000, tap = async (t: number, x: number, y: number) => { await cdp.send("Input.dispatchTouchEvent", { type: "touchStart", timestamp: t, touchPoints: [{ x, y, id: 1, radiusX: 12, radiusY: 12, force: 1 }] }); await cdp.send("Input.dispatchTouchEvent", { type: "touchEnd", timestamp: t + 0.05, touchPoints: [] }) }
@@ -274,7 +274,7 @@ test("390x691, the marks' file does not come: the map draws, sleeps and takes a 
   // a dot in plain sight, pressed with a finger, is opened
   const from = await focus(page), dot = await page.evaluate(() => {
     const a = (window as unknown as W).__neural, k = a.W / a.cam.vw, ok = a._rulesetMask()
-    for (const i of a.adj[a.focusIdx]) { const n = a.nodes[i], x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2; if (ok[i] && i !== a.nodes[a.focusIdx].pi && x > 8 && x < a.W - 8 && y > 60 && document.elementFromPoint(x, y) === a.canvas && a._pickAt(x, y)[0] === i) return { i, x, y } }
+    for (const i of a.adj[a.focusIdx]) { const n = a.nodes[i], x = (n.x - a.cam.cx) * k + a.W / 2, y = (a._LY(n) - a.cam.cy) * k + a.H / 2; if (ok[i] && i !== a.nodes[a.focusIdx].pi && x > 8 && x < a.W - 8 && y > 60 && a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] === i) return { i, x, y } }
     return null
   }); expect(dot, "premise: a linked dot in plain sight").toBeTruthy()
   await page.touchscreen.tap(dot!.x, dot!.y); await expect.poll(async () => (await focus(page)).idx, { message: "the dot pressed is opened" }).toBe(dot!.i); expect(dot!.i).not.toBe(from.idx)

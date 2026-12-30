@@ -609,7 +609,7 @@ test.describe("a lit node under the mouse is named once (1440x900)", () => {
       const o = await page.evaluate((i) => {
         const a = (window as W).__neural, s = a.W / a.cam.vw, n = a.nodes[i], x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2
         const r = a.canvas.getBoundingClientRect()
-        return { x: x + r.left, y: y + r.top, name: a.graphName(n), map: document.elementFromPoint(x + r.left, y + r.top) === a.canvas, named: (a._lastNameBoxes || []).some((b: W) => b.i === i && b.w === "point") }
+        return { x: x + r.left, y: y + r.top, name: a.graphName(n), map: a._onMap(document.elementFromPoint(x + r.left, y + r.top)), named: (a._lastNameBoxes || []).some((b: W) => b.i === i && b.w === "point") }
       }, i)
       if (!o.map || !o.named) continue   // the light names it before the pointer comes (the case the lit pass would repeat)
       expect(await inked(o.name), `${o.name}: lit and located, named once by its light`).toBe(1)
@@ -844,7 +844,7 @@ test.describe("the position's own name (POSNAME, 1440x900)", () => {
     const seatCovered = await page.evaluate(() => {
       const a = (window as W).__neural, n = a.nodes[a.focusIdx], s = a.W / a.cam.vw, m = a.pairMid(n), r = a.canvas.getBoundingClientRect()
       const x = (m.x - a.cam.cx) * s + a.W / 2 + r.left, y = (m.y - a.cam.cy) * s + a.H / 2 + r.top
-      return { covered: document.elementFromPoint(x, y) !== a.canvas, x: Math.round(x), y: Math.round(y) }
+      return { covered: !a._onMap(document.elementFromPoint(x, y)), x: Math.round(x), y: Math.round(y) }
     })
     expect(seatCovered.covered, `the drags put the seat's orb under a control (the case; orb at ${seatCovered.x},${seatCovered.y})`).toBe(true)
     const r = await audit(page)

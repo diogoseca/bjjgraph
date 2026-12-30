@@ -471,7 +471,7 @@ test.describe("pinch on a staged board", () => {
     // the actual canvas, at a measured row clear across the full gesture.
     const y = await page.evaluate(() => {
       for (let y = 70; y < 700; y += 5)
-        if ([50, 120, 170, 195, 220, 270, 340].every(x => document.elementFromPoint(x, y)?.tagName === "CANVAS")) return y
+        if ([50, 120, 170, 195, 220, 270, 340].every(x => (window as any).__neural._onMap(document.elementFromPoint(x, y)))) return y
       return null
     })
     expect(y, "the pinch has a clear canvas row, not an overlay").not.toBeNull()
@@ -932,7 +932,7 @@ test("a submission finishes and escapes; a transition attempts and defends", asy
               // A graph coordinate can sit behind the flashcard. Only point at
               // an exposed orb; the card's height follows its authored question.
               const hit = document.elementFromPoint(pick.sx, pick.sy)
-              if (hit !== a.canvas && hit !== a.wrapRef.current) continue
+              if (!a._onMap(hit) && hit !== a.wrapRef.current) continue
               return { sx: pick.sx, sy: pick.sy, t: n.t }
             }
           }

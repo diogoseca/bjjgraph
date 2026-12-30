@@ -16,6 +16,13 @@
   /* U40 c: the owner's softest accent glow. */
   --section-shadow:0 0 16px 2px rgb(155 174 255 / 0.06);
 }
+/* v1.436.8, issue 583: the column takes the finger itself on a touch screen, and the map's presses are its ground's (reader.src.js) */
+.ng-reader { pointer-events:none; }
+.ng-reader-ground { display:none; }
+@media (pointer:coarse) {
+  .ng-reader[data-takes-touch] { pointer-events:auto; }
+  [data-takes-touch]>.ng-reader-ground { display:block;position:sticky;top:0;z-index:-1;touch-action:none;-webkit-user-select:none;user-select:none; }
+}
 .ng-reader[hidden],.ng-reader [hidden] { display:none!important; }
 .ng-reader-game { position:relative;pointer-events:none;overflow-x:clip; }
 .ng-reader-game>:is([data-reader-game-part=card],[data-reader-game-part=hand],.ng-reader-closed-part) { pointer-events:auto; }

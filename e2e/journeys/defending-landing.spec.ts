@@ -183,7 +183,7 @@ test('an orb arrival never retains the warm attacker deck', async ({ page }) => 
     const a = (window as any).__neural, n = a.nodes.find((n: any) => n.id === 'Submissions/Loop-Choke/from-Half-Guard/Defender')
     const r = a.canvas.getBoundingClientRect(), scale = a.W / a.cam.vw
     const x = r.left + a.W / 2 + (n.x - a.cam.cx) * scale, y = r.top + a.H / 2 + (a._LY(n) - a.cam.cy) * scale
-    return { x, y, exposed: document.elementFromPoint(x, y) === a.canvas, journey: a._journeyId }
+    return { x, y, exposed: a._onMap(document.elementFromPoint(x, y)), journey: a._journeyId }
   })
   expect(hit.exposed, 'the drawn escaping orb is reachable').toBe(true)
   await page.mouse.click(hit.x, hit.y)

@@ -1,0 +1,157 @@
+import { expect, test, type CDPSession, type Page } from "@playwright/test"
+import { journey } from "../dsl"
+
+/** A FINGER SCROLLS WHAT IT LIES ON (v1.436.8; issue 583). On an iPhone the article moved once and then stood still. Safari gives a
+ * swipe to a scroller only if the scroller itself takes presses: with `pointer-events: none` on it, a swipe that begins on its own
+ * text is nobody's, however much the text takes presses itself. Only one that began on a part drawn on a layer of its own (the moves,
+ * a video) still scrolled, so the page went as far as the first swipes took those off the screen. Chromium scrolls either way, so no
+ * swipe made here can show it: the first tests read the CAUSE from the page instead, on every surface that scrolls.
+ * The column had let presses through so that the map between its cards could be pressed. On a touch screen that is now
+ * `.ng-reader-ground`, a layer under the cards whose presses are the map's (`_onMap`): the last tests hold what a finger does there.
+ * A mouse is as it was (`pointer: coarse` alone switches): the wheel goes to what lies under it.
+ * MUTANTS: rows `touchscroll-*` of tests/artifacts/neural_app_mutants.mjs. */
+
+type W = any
+test.use({ viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true })
+
+/** every element on the screen that a finger could scroll now, and whether it takes presses itself */
+const scrollers = (page: Page) => page.evaluate(() => {
+  const name = (e: Element) => e.getAttribute("class")?.split(" ")[0] || e.id || [...e.attributes].map((a) => a.name).find((n) => n.startsWith("data-")) || e.tagName
+  return [...document.querySelectorAll<HTMLElement>("body *")].flatMap((e) => {
+    const s = getComputedStyle(e), r = e.getBoundingClientRect()
+    const down = /auto|scroll/.test(s.overflowY) && e.scrollHeight > e.clientHeight + 1, across = /auto|scroll/.test(s.overflowX) && e.scrollWidth > e.clientWidth + 1
+    if (!down && !across || s.visibility === "hidden" || r.width < 8 || r.height < 8 || r.right <= 0 || r.left >= innerWidth || r.bottom <= 0 || r.top >= innerHeight) return []
+    // only where a finger can meet something of it: a part that takes presses (a row put away as a whole takes none)
+    const met = s.pointerEvents !== "none" || [...e.querySelectorAll("*")].some((k) => getComputedStyle(k).pointerEvents !== "none" && k.getClientRects().length)
+    return met ? [{ name: name(e), takes: s.pointerEvents !== "none" }] : []
+  })
+})
+const holds = async (page: Page, where: string, expected: string[]) => {
+  const all = await scrollers(page)
+  for (const n of expected) expect(all.map((s) => s.name), `${where}: ${n} is there and has something to scroll`).toContain(n)
+  expect(all.filter((s) => !s.takes).map((s) => s.name), `${where}: no scroller lets the finger through itself`).toEqual([])
+}
+const ready = async (page: Page, path: string) => {
+  const j = journey(page)
+  await j.boot(path)
+  await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await j.advance(2500); await j.readerLayoutSettled()
+  return j
+}
+
+for (const [what, path] of [["a position", "/Positions/Ashi-Garami/Backside-50-50/Top"], ["a technique", "/Transitions/Knee-Slice-Pass"], ["a system", "/Systems/Danaher-Leg-Lock-System"], ["a principle", "/Principles/Frames"]] as const)
+  test(`the article of ${what} takes the finger itself`, async ({ page }) => {
+    await ready(page, path)
+    await holds(page, what, ["ng-reader"])
+  })
+
+test("the question, the drawer, a list's menu and Settings take the finger themselves", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount")
+  await holds(page, "the moves and the article", ["ng-reader", "ng-optionrow"])
+  await j.openQuestion()
+  await holds(page, "a question taken up", ["ng-reader"])
+  await page.locator(".ng-logo").tap(); await j.advance(600)
+  await holds(page, "the drawer", ["ng-learning-list"])
+  await j.openSettings(); await j.settingsAtRest()
+  await holds(page, "Settings", ["ng-stab-panel"])
+})
+
+/** a point inside the column's box that is the map's, with 14 px of it all round: bare (no node in reach, no number of the edge), or on a `place` that a press there opens */
+const ground = async (page: Page, place = false) => {
+  const p = await page.evaluate((place) => {
+    const a = (window as W).__neural, r = document.querySelector(".ng-reader")!.getBoundingClientRect(), ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]]
+    for (let y = r.top + 20; y < r.bottom - 20; y += 7) for (let x = 15; x < innerWidth - 15; x += 7) {
+      if (!ring.every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy)))) continue
+      const [i, far] = a._pickAt(x, y), n = a.nodes[i]
+      if (place ? n && far < 14 && a._pressSelects(i) && i !== a.currentPos && i !== a.nodes[a.currentPos].pi : ring.every(([dx, dy]) => a._pickAt(x + dx, y + dy)[0] < 0)) return { x, y, i }
+    }
+    return null
+  }, place)
+  expect(p, `premise: ${place ? "a place" : "bare map"} is seen inside the column's box`).not.toBeNull()
+  return p!
+}
+/** what has the keyboard */
+const keyboard = (page: Page) => page.evaluate(() => document.activeElement === document.body ? "nothing" : document.activeElement!.className)
+const cam = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, top: document.querySelector(".ng-reader")!.scrollTop, scale: a.W / a.cam.vw } })
+const touch = (c: CDPSession, type: "touchStart" | "touchMove" | "touchEnd", ...at: [number, number][]) =>
+  c.send("Input.dispatchTouchEvent", { type, touchPoints: at.map(([x, y], id) => ({ x, y, id, radiusX: 1, radiusY: 1 })) })
+
+test("a finger on the map between the cards drags the map, not the article", async ({ page }) => {
+  await ready(page, "/Positions/Mount")
+  const p = await ground(page), c = await page.context().newCDPSession(page), was = await cam(page)
+  await touch(c, "touchStart", [p.x, p.y])
+  for (let i = 1; i <= 6; i++) await touch(c, "touchMove", [p.x + 4 * i, p.y - 10 * i])
+  await touch(c, "touchEnd")
+  const is = await cam(page)
+  expect(is.top, "the article has not moved").toBe(was.top)
+  expect((was.cx - is.cx) * was.scale, "the map went with the finger, across").toBeCloseTo(24, 0)
+  expect((was.cy - is.cy) * was.scale, "the map went with the finger, up").toBeCloseTo(-60, 0)
+})
+
+test("in a roll a finger on the map between the cards is not reading: the roll goes on", async ({ page }) => {
+  const j = journey(page)
+  await j.boot("/"); await j.land("Mount Top"); await j.readerLayoutSettled(); await j.advance(100)
+  const state = () => page.evaluate(() => { const a = (window as W).__neural; return { rolling: !a.paused, reading: !!a._reader.intent, asked: !!a._landQ } })
+  expect(await state(), "premise: a roll in play, its question out, nobody reading").toEqual({ rolling: true, reading: false, asked: true })
+  const p = await ground(page), c = await page.context().newCDPSession(page), was = await cam(page)
+  await touch(c, "touchStart", [p.x, p.y])
+  for (let i = 1; i <= 4; i++) await touch(c, "touchMove", [p.x + 10 * i, p.y])
+  await touch(c, "touchEnd")
+  expect((was.cx - (await cam(page)).cx) * was.scale, "the map went with the finger").toBeCloseTo(40, 0)
+  expect(await state(), "nobody has begun to read").toEqual({ rolling: true, reading: false, asked: true })
+})
+
+test("two fingers on the map between the cards pull it larger", async ({ page }) => {
+  await ready(page, "/Positions/Mount")
+  const p = await ground(page), c = await page.context().newCDPSession(page), was = await cam(page)
+  await touch(c, "touchStart", [p.x - 8, p.y], [p.x + 8, p.y])
+  for (let i = 1; i <= 4; i++) await touch(c, "touchMove", [p.x - 8 - 4 * i, p.y], [p.x + 8 + 4 * i, p.y])
+  await touch(c, "touchEnd")
+  const is = await cam(page)
+  expect(was.vw / is.vw, "three times as large, as the fingers went").toBeCloseTo(3, 1)
+  expect(is.top, "the article has not moved").toBe(was.top)
+})
+
+test("a tap on the bare map between the cards closes the page, as anywhere on the map", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount")
+  const p = await ground(page)
+  await page.touchscreen.tap(p.x, p.y); await j.advance(600)
+  await expect(page.locator("[data-reader-body] > .ng-section-card").first(), "the page is closed").toBeHidden()
+})
+
+test("a tap on a place between the cards opens that place, and the column does not take the keyboard", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount")
+  const p = await ground(page, true)
+  await page.touchscreen.tap(p.x, p.y); await j.advance(600)
+  await expect.poll(() => page.evaluate((i) => { const a = (window as W).__neural, n = a.nodes[i]; return a._reader.path.split("/").includes(n.id.split("/")[1]) || [i, n.pi].includes(a.currentPos) }, p.i), { message: "the place is opened" }).toBe(true)
+  expect(await keyboard(page), "the column has not taken the keyboard").toBe("nothing")
+})
+
+test.describe("on a tablet", () => {
+  test.use({ viewport: { width: 768, height: 1024 } })
+  test("far down the article the margins beside it are still the map", async ({ page }) => {
+    const j = await ready(page, "/Positions/Mount")
+    await page.evaluate(() => { document.querySelector(".ng-reader")!.scrollTop = 1500 }); await j.scrollSettled(".ng-reader")
+    const p = await ground(page), c = await page.context().newCDPSession(page), was = await cam(page)
+    expect(was.top, "premise: the column's first window is far above").toBeGreaterThan(1200)
+    await touch(c, "touchStart", [p.x, p.y])
+    for (let i = 1; i <= 6; i++) await touch(c, "touchMove", [p.x, p.y + 10 * i])
+    await touch(c, "touchEnd")
+    const is = await cam(page)
+    expect([is.top, Math.round((was.cy - is.cy) * was.scale)], "the article stays, the map went with the finger").toEqual([was.top, 60])
+  })
+})
+
+test("a finger on the text scrolls the article from there, again and again", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount")
+  await j.toArticle({ touch: true })
+  const c = await page.context().newCDPSession(page), top = () => page.evaluate(() => document.querySelector(".ng-reader")!.scrollTop)
+  for (let n = 1; n <= 3; n++) {
+    const was = await top()
+    await touch(c, "touchStart", [160, 520])
+    for (let i = 1; i <= 8; i++) await touch(c, "touchMove", [160, 520 - 30 * i])
+    await touch(c, "touchEnd")
+    await expect.poll(async () => (await top()) - was, { message: `swipe ${n} moved the article` }).toBeGreaterThan(150)
+    await j.scrollSettled(".ng-reader")
+  }
+})
