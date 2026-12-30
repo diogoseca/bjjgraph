@@ -28,7 +28,7 @@ const TITLE = "#ng-intro [data-words]:not(.ngi-out) h2"
 const MOVES = JSON.parse(readFileSync("content/Positions/Side Control.json", "utf8")), movesOf = (side: string): string[] => MOVES[side].transitions.map((t: any) => t.transition)
 const TITLES = [/^This is jiu-jitsu$/, /^You start here$/, /^Every technique has two sides$/, /^Your turn$/, /^Every move has a chance of success$/]
 const LINES: Record<string, string[]> = {
-  watch: ["Dots are positions and moves. Lines connect them.", "Pulses out: your moves. Pulses in: ways to get here.", "Top attacks, bottom defends. You start on top."],
+  watch: ["Dots are positions and moves. Lines connect them.", "Pulses out: your moves. Pulses in: ways to get here.", "Top and bottom can both attack. You start on top."],
   pick: ["Dots are positions and moves. Lines connect them.", "Pulses out: your moves. Pulses in: ways to get here.", "Top or bottom? * yours."],
 }
 const LAST = "Choose by Win %. It counts what comes after.", GROWS = "Yours grows as you learn."
