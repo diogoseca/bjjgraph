@@ -56,9 +56,9 @@ export const controls = [
   ['back-map-mark-unread', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
     [['let l=history.state?.ngMap,h=this._routed', 'let l=0,h=this._routed']], 'Forward'],
   ['back-map-stays-lit', 'back-keeps-app.spec.ts', 'from a page of ideas Back',
-    [['(l||h)&&(this._leaveRollForReference(),this.clearFocus())', '(l||h)&&this._leaveRollForReference()']], 'the map alone, nothing lit'],
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),this.clearFocus())', '(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1))']], 'the map alone, nothing lit'],
   ['back-session-kept', 'back-keeps-app.spec.ts', 'a practice card open in the drawer',
-    [['(l||h)&&(this._leaveRollForReference(),this.clearFocus())', '(l||h)&&this.clearFocus()']], "the drawer opened again leaves the address the map's"],
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this.setDeckOpen(!1),']], "the drawer opened again leaves the address the map's"],
   // (a step handed to the router: what the player left is over then, not when the router's page has come)
   ['back-left-game-runs-on', 'back-keeps-app.spec.ts', 'the game that was left, phone (caught|a move under way)',
     [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the game that was left does nothing more'],
@@ -68,15 +68,21 @@ export const controls = [
     [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'no game begins on the page that was left'],
   // (two ends stop the walk, the drawer's close and the roll's: without both, as when the hand-over came before them)
   ['back-left-walk', 'back-keeps-app.spec.ts', 'practice, and Back onto',
-    [['this.setDeckOpen(!1),this._legalPushNext', 'this._routed||this.setDeckOpen(!1),this._legalPushNext'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
+    [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
   ['back-dialog-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
-    [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closePlayConfirm(),this.setDeckOpen(!1),this._legalPushNext']], 'the dialog goes with the step'],
+    [['this.closePlayConfirm(),this.closeModalIfOpen(),this._legalPushNext', 'this.closePlayConfirm(),this._legalPushNext']], 'the dialog goes with the step'],
   ['back-question-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
-    [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext']], 'the sheet goes with the step'],
+    [['this.closePlayConfirm(),this.closeModalIfOpen(),this._legalPushNext', 'this.closeModalIfOpen(),this._legalPushNext']], 'the sheet goes with the step'],
   ['back-drawer-stays', 'back-keeps-app.spec.ts', 'nor does it stay over the closed map',
-    [['this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closeModalIfOpen(),this._legalPushNext']], 'the drawer does not stay over the map'],
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this._leaveRollForReference(),']], 'the drawer does not stay over the map'],
+  // (a drawer that holds a roll, shut before the roll is left, lets it go on for an instant: a lesson and a challenge won by nobody. First the call as
+  // it stood, for a page this app opens itself; then the order where the step ends the roll, for the closed map and the router's pages)
+  ['back-drawer-wins-a-lesson', 'back-keeps-app.spec.ts', 'the drawer open over a roll that runs, and Back onto a place',
+    [['this.closeModalIfOpen(),this._legalPushNext', 'this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext']], 'the roll does not go on'],
+  ['back-drawer-shut-before-the-roll', 'back-keeps-app.spec.ts', 'the drawer open over a roll that runs, and Back onto the closed map',
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this.setDeckOpen(!1),this._leaveRollForReference(),']], 'the roll does not go on'],
   ['back-legal-entry', 'back-keeps-app.spec.ts', "a legal page.s box goes",
-    [['this.setDeckOpen(!1),this._legalPushNext=!1;', 'this.setDeckOpen(!1);']], "a roll's next landing adds no entry"],
+    [['this.closeModalIfOpen(),this._legalPushNext=!1;', 'this.closeModalIfOpen();']], "a roll's next landing adds no entry"],
   ['back-answered-twice', 'back-keeps-app.spec.ts', "today.s router: the app.s answer",
     [['"popstate",()=>{o||this._step(),o=!1}', '"popstate",()=>{this._step(),o=!1}']], 'one answer, and the roll filed'],
   ['back-older-router-unheard', 'back-keeps-app.spec.ts', 'a router that asks nobody',
@@ -216,6 +222,8 @@ export const controls = [
     [['(o||m&&(!this.flashcards', '(m&&(!this.flashcards']], "and the question's row in its own, in one size"],
   ['late-pin-measures-a-folded-film', 'late-film.spec.ts', '390x631 a landing held in its film.s first layout',
     [['&&!(s()>t.mh)', '&&!(s()>(t.mh??=s()))']], 'every pass after it shows the same film in the same place', null, 'reader.js'],
+  ['late-question-waits-again', 'late-film.spec.ts', '390x631 a question that stands .*put away',
+    [['&&(this._filmHold.card=', '&&!1&&(this._filmHold.card=']], 'it was on the screen in every frame'],
   ['late-film-told-by-the-article', 'late-film.spec.ts', '390x631 a move.s landing whose article opens after',
     [['=t?.pub&&t!==this.', '=!1&&t?.pub&&t!==this.']], 'its film is shown over the last place\'s article', null, 'reader.js'],
   ['late-film-not-asked-again', 'late-film.spec.ts', '390x631 a film of the place you left',
@@ -1488,7 +1496,18 @@ export const controls = [
   ['one-move-says-shown', 'threats-step-back.spec.ts', 'phone one move of yours', [['this._choiceDealt.size>1?"":"none"', 'this._choiceDealt.size>0?"":"none"']], 'ONE: the line above your one move'],
   ['one-move-in-the-plural', 'threats-step-back.spec.ts', 'phone one move of yours', [['e[1]?"Your moves":"Your move"', '"Your moves"']], 'ONE: the line above your one move'],
   ['one-move-no-way-back', 'threats-step-back.spec.ts', 'computer moves put away', [['this._hideMoves()||this._choiceDealt.size>1', 'this._choiceDealt.size>1']], 'ONE: with moves put away'],
-  // v1.436.8 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
+  // the index begins with the moves and goes up with the page; the air before the opponent's threats (index-beside-moves.spec.ts)
+  ['index-from-the-top', 'index-beside-moves.spec.ts', 'LEVEL 1440x900', [['y=E+j+10,', 'y=0,']], 'the index begins with the row', null, 'reader.js'],
+  ['index-over-the-legend', 'index-beside-moves.spec.ts', 'LEVEL 1440x900', [['class="ng-legend"', 'class="ng-legend" data-map-foot="1"']], "it ends 12 px over the window's foot"],
+  ['index-past-the-search', 'index-beside-moves.spec.ts', 'UP: .*own pass', [['Math.max(0,Math.round(L-t.scrollTop))', 'Math.round(L-t.scrollTop)']], 'it stands under the search', null, 'reader.js'],
+  ['index-short-once-up', 'index-beside-moves.spec.ts', 'UP: .*own pass', [['"--up":L,transform:"translateY("+S+"px)","max-height":Math.max(44,Math.min(B,...m("[data-map-foot]","top",0))-12-x-S)', '"--up":L,transform:"translateY("+S+"px)","max-height":Math.max(44,Math.min(B,...m("[data-map-foot]","top",0))-12-x-L)']], 'under the search every entry is seen', null, 'reader.js'],
+  ['index-tied-to-another-way', 'index-beside-moves.spec.ts', 'UP: .*tied to its scroll', [['"--up":L,', '"--up":L-40,']], 'no frame parts it from the row', null, 'reader.js'],
+  ['index-only-beside-a-row', 'index-beside-moves.spec.ts', 'NONE: with the moves put away', [['y=E+j+10,I&&X(', 'this.app._handShown()&&(y=E+j+10),I&&X(']], 'its title is level with the message', null, 'reader.js'],
+  ['index-moves-the-notice-at-rest', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', 'n.hidden?']], 'where it stands without an index', null, 'reader.js'],
+  ['index-under-the-notice', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', '!0?']], 'the two do not touch', null, 'reader.js'],
+  ['threats-air-as-before', 'index-beside-moves.spec.ts', 'AIR 1440: a place', [['display:flex;gap:18px;align-items:flex-end;', 'display:flex;gap:12px;align-items:flex-end;']], '18 px between yours and theirs'],
+  ['threats-air-as-before-on-a-phone', 'index-beside-moves.spec.ts', 'AIR 390: a place', [], '18 px between yours and theirs', [['.ng-optionrow{padding-top:10px!important;', '.ng-optionrow{gap:9px!important;padding-top:10px!important;']]],
+  // v1.436.11 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
   ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
     [['h._onMap&&!t.hasAttribute("data-takes-touch")&&t.setAttribute("data-takes-touch","")', '0']], 'a position: no scroller lets the finger through', null, 'reader.js'],
   ['touchscroll-ground-dead', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
@@ -1531,7 +1550,7 @@ export const mutate = ([name, , , edits, , cssEdits, late], source, css) => {
     // D-354: a mutant that does not parse never boots; its run waited out the 240s timeout, orphaned
     // the private server, and every later baseline read red on the busy port. Refuse it here instead.
     // (a late file is an ES module: its one closing `export {…}` is no part of a script)
-    // (...and a late STYLESHEET, reading.css, is no script at all: v1.436.8)
+    // (...and a late STYLESHEET, reading.css, is no script at all: v1.436.11)
     if (edits.length && !late?.endsWith('.css')) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
     return { app: mutant, css: cssEdits ? cssEdits.reduce(css1, css) : null }
   } catch (e) { throw Error(name + ': ' + e.message) }

@@ -2009,7 +2009,7 @@ class Component extends DCLogic {
         // what stands over the page goes with it, as it did with the app: a question, a dialog, the drawer (a film's theatre goes with the
         // page or the hand it plays from, by their own close: measured on three kinds of page, onto a page and onto the map)
         this._giMoved = false;   // (Settings, shut by the step, begins no new roll for a seat the new ruleset does not have, `_seatGone`: the step leaves it)
-        this.closePlayConfirm(); this.closeModalIfOpen(); this.setDeckOpen(false);   // (the drawer's own close takes a list's menu with it)
+        this.closePlayConfirm(); this.closeModalIfOpen();
         this._legalPushNext = false;   // (a legal page's box, shut by the step: the entry it lands on is a page of its own already)
         // the closed map: everything of a place left (`_leaveRollForReference`: the replay, the hand, the place stood on, and a practice
         // session the shut drawer still held, which would write its own address here as the drawer opened next), and what a page of
@@ -2019,7 +2019,10 @@ class Component extends DCLogic {
         // closed or left for one of its own sections: so it forgets which one that is)
         const r = this._reader, at = location.pathname;
         if (left) this._endStory?.();   // an introduction that stands: its overlay, and the address of the place its own roll reached (intro.src.js)
-        if (map || left) { this._leaveRollForReference(); this.clearFocus(); }
+        // THE ROLL IS LEFT BEFORE THE DRAWER IS SHUT (as `_readArticle` does it for a page): a drawer that holds a roll lets it go on when it
+        // shuts, for the moment until the roll was left, and that beat (`pane_resumed`) is a lesson and a challenge won by nobody (v1.436.9).
+        // (the drawer's own close takes a list's menu with it)
+        if (map || left) { this._leaveRollForReference(); this.setDeckOpen(false); this.clearFocus(); }
         // A STEP THAT IS THE ROUTER'S: WHAT THE PLAYER HAS LEFT IS OVER NOW, not when the router's page has come (its load, 0.2 s to many). Until
         // then this app is still up under the entry's address, and it ran on: a question's clock came to its end and stored a miss nobody
         // gave (that clock never pauses, `_tickDecision`: a pause is not enough), a move under way landed and wrote its place over the
@@ -15660,7 +15663,7 @@ class Component extends DCLogic {
     return [this._landEl, this._landStackEl, this._landNavEl, this._landFilmEl].filter(Boolean);
   }
   /** IS THIS THE MAP? The canvas, or, on a touch screen, the reading column's ground: the column takes the finger there, so that an iPhone
-   *  scrolls it, and what is seen between its cards is still the map's (v1.436.8, `ground` in reader.src.js). Ask here, never `=== canvas`. */
+   *  scrolls it, and what is seen between its cards is still the map's (v1.436.11, `ground` in reader.src.js). Ask here, never `=== canvas`. */
   _onMap(t) { return !!t && (t === this.canvas || t === this._reader?.ground); }
   _landTarget(target) { return !!target && this._landSurfaces().some((el) => el.contains(target)); }
   _landHidden(exposedPointer = false) {
@@ -20026,6 +20029,8 @@ class Component extends DCLogic {
     // a pending question neither arms its clock nor consumes a keyboard answer.
     if (!this._readerFailed) el.setAttribute("data-reader-pending", "");
     this.wrapRef.current.appendChild(el);
+    // a card drawn anew for the landing it stands in (a late card file, `_landBackfill`) takes over the wait for its film, over or not (v1.436.9)
+    if (old && this._filmHold?.card === old) this._filmHold.card = el;
     this._landEl = el;
     this._landIdx = node.idx; this._landMode = mode || "land"; // what _landBackfill is allowed to refill
     // ── THE QUESTION CLOCK'S BAR (v1.133.0) ── on the CARD's top edge, not inside [data-land-q]
@@ -20356,7 +20361,9 @@ class Component extends DCLogic {
       }
     }
     // The film's hold applies only before the card's first publication, and shares the article's 800ms ceiling,
-    // counted from the card's first layout. Past it the parts publish pinned, and the pin keeps a late film from
+    // counted from the first layout of the LANDING's card: once for a landing, however often a late file draws its card anew
+    // (`renderLandCard` hands `_filmHold` on). It was counted for each card drawn, and with the moves put away, where no pin
+    // stands, a question being read went out of sight again with every file. Past it the parts publish pinned, and the pin keeps a late film from
     // mounting until the player's own input (D-352 S2).
     if (card && this._filmHold?.card !== card) this._filmHold = { card, at: performance.now() };
     const F = card && this._filmHold;

@@ -4,8 +4,9 @@ import { journey } from "../dsl"
 /**
  * THE INDEX IS A BAND OF THE MAP'S LEFT COLUMN (UXLAB #88 and #91, owner 2026-12-04: "TOC fits between search and play",
  * "TOC: more room between items"). TOCR1 (owner, 2026-12-17: "move the toc right pls"): it stands in the RIGHT margin now, with the
- * same top (12px under the drawer button and search, read wherever the index stands), width, rows, fade and scrolling; its foot is the
- * right corner's legend (`.ng-legend`, `data-map-foot`). toc-right.spec.ts pins the side; the claims here are the band's own.
+ * same top (12px under the drawer button and search, read wherever the index stands), width, rows, fade and scrolling. toc-right.spec.ts
+ * pins the side; the claims here are the band's own. v1.436.10: that top is where the index stands once the page is up (`pageUp`); at rest it
+ * begins on the moves' line (index-beside-moves.spec.ts).
  *
  * The index stood at the reader's own top and ran to the article's end, its rows 44px apart (v1.228.0's 44px minimum) with a
  * scrollbar down its side. Now (the lab's #88 took the rows to 28px, its #91 back up to 34px):
@@ -15,8 +16,8 @@ import { journey } from "../dsl"
  *    owner 2026-12-07; PR #513's M4: zones that do not overlap cannot be 44px at a 34px pitch, and the first cut's overlapping
  *    44px areas opened the row below for a press just under a row's words; the second test);
  *  - it shows no scrollbar; it fades at an edge only while there is more to scroll that way (`data-toc-fade`: t, b, tb, or none);
- *  - its foot is the reader's bottom reserve, or 12px over a map control in that corner (`[data-map-foot]`, the seam the
- *    corner's controls join: since TOCR1 the right corner's legend, whose box ends the band 12px above it at every size here).
+ *  - its foot is 12px over the reader's end, or over a map control in that corner (`[data-map-foot]`, the seam a corner's controls
+ *    join; the legend was one until v1.436.10: its key never shows beside an index).
  * The reader's layout (`layoutNow`) is the one writer of the index's geometry; the fade is `indexFade`, on its scroll.
  *
  * THE CLAIMS, at 1440x900 and 1440x520 by mouse, with the page's real article (its rows are its sections), and a control
@@ -38,6 +39,12 @@ const band = (page: Page) => page.evaluate(() => {
     over: t.scrollHeight - t.clientHeight, scroll: t.scrollTop, fade: t.getAttribute("data-toc-fade"), mask: cs.maskImage || (cs as any).webkitMaskImage }
 })
 
+/** v1.436.10: at rest the index stands lower, on the moves' line (index-beside-moves.spec.ts); its band is this one once the page is up */
+const pageUp = async (page: Page, j: ReturnType<typeof journey>) => {
+  await page.locator("[data-reader]").evaluate((e) => { e.scrollTop = 700 })
+  await j.scrollSettled("[data-reader]"); await j.advance(50)
+}
+
 test.use({ viewport: { width: 1440, height: 900 } })
 
 test("the index sits 12px under the search, its rows 34px apart, no scrollbar, and fades only toward more", async ({ page }) => {
@@ -45,7 +52,7 @@ test("the index sits 12px under the search, its rows 34px apart, no scrollbar, a
   await j.boot("/Positions/Side-Control/Bottom", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
   await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
-  await j.readerLayoutSettled(); await j.advance(50)
+  await j.readerLayoutSettled(); await pageUp(page, j)
   const tall = await band(page)
   expect(tall.rows.length, "premise: the real article gives the index its rows").toBeGreaterThan(8)
   expect(tall.top - tall.controls, `12px under the search (and the drawer button) ${JSON.stringify(tall)}`).toBeCloseTo(12, 0)
@@ -122,7 +129,7 @@ test("each index row answers its own words, the boundaries midway, the ends 5px 
   await j.boot("/Positions/Side-Control/Bottom", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
   await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
-  await j.readerLayoutSettled(); await j.advance(50)
+  await j.readerLayoutSettled(); await pageUp(page, j)
   const m = await page.evaluate(() => {
     const rows = [...document.querySelectorAll(".ng-reader-toc-row a")] as HTMLElement[], x = rows[0].getBoundingClientRect().left + 24
     const hit = (y: number) => { const e = document.elementFromPoint(x, y); return rows.findIndex((r) => !!e && r.contains(e)) }
@@ -204,7 +211,7 @@ test("a section that arrives late: the index gains its row, the band still fits 
   const LINKS = '[data-reader-body] > .ng-section-card[data-section-type="principle-links"]'
   expect(await page.locator(LINKS).count(), "premise: the article is drawn without it").toBe(0)
   // NOT readerLayoutSettled while the index is held: it waits for the owed section (e2e/dsl.ts)
-  await j.scrollSettled("[data-reader]"); await j.advance(50)
+  await pageUp(page, j)
   const t0 = await band(page)
   // a control at the band's foot: every row fits, 17px to spare
   const footTop = Math.round(t0.top + (t0.over + (await page.evaluate(() => (window as any).__neural._readerTocEl.clientHeight))) + 17 + 12)
@@ -283,7 +290,7 @@ test("a control told to step aside leaves the band in the pass its toggle asks f
   await j.boot("/Positions/Side-Control/Bottom", { beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", route => route.continue()) } })
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
   await expect(page.locator(".ng-reader-toc"), "premise: the index stands beside the grid").toBeVisible()
-  await j.readerLayoutSettled(); await j.advance(50)
+  await j.readerLayoutSettled(); await pageUp(page, j)
   const tall = await band(page)
   const footTop = Math.round(tall.rows[tall.rows.length - 1][0] - 40)
   await page.evaluate((footTop) => {

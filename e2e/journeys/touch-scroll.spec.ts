@@ -1,7 +1,7 @@
 import { expect, test, type CDPSession, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
-/** A FINGER SCROLLS WHAT IT LIES ON (v1.436.8; issue 583). On an iPhone the article moved once and then stood still. Safari gives a
+/** A FINGER SCROLLS WHAT IT LIES ON (v1.436.11; issue 583). On an iPhone the article moved once and then stood still. Safari gives a
  * swipe to a scroller only if the scroller itself takes presses: with `pointer-events: none` on it, a swipe that begins on its own
  * text is nobody's, however much the text takes presses itself. Only one that began on a part drawn on a layer of its own (the moves,
  * a video) still scrolled, so the page went as far as the first swipes took those off the screen. Chromium scrolls either way, so no

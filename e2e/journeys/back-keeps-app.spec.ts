@@ -587,6 +587,17 @@ const put = (page: Page, j: ReturnType<typeof journey>): [keyof typeof NONE, () 
 ]
 const FILMS = async (page: Page) => { await page.route("**/static/neural/content/*.json", (r) => r.continue()) }
 
+// The drawer holds a roll that runs, and shut by the player it lets the roll go on: a lesson and a challenge are won by that ("Resume after studying"). Back takes the player away,
+// so nothing goes on: a step shut the drawer while it still held the roll, and both were stored for a press nobody made.
+for (const [what, at] of [["a place", MOUNT], ["a category's page that is slow", "/Positions"], ["the closed map", "/"]]) test(`the drawer open over a roll that runs, and Back onto ${what}: the roll does not go on, and no lesson is won by it`, async ({ page }) => {
+  const j = journey(page); await j.boot(at === "/" ? MOUNT : at, { initialState: { v: 2, settings: { dangerAnimation: false }, settingsAt: {} } })
+  if (at === "/") { await up(page, MOUNT); await page.evaluate(() => (window as W).__neural._closePage()); await shut(page) }
+  await played(page, j, "a move under way"); expect(await page.evaluate(() => { const a = (window as W).__left, ran = !a.paused; a.openPane("explore"); a._flushSave(); return [ran, a.deckShown, a.paused, a._paneAutoPaused] }), "premise: the roll ran, and the drawer is open and holds it").toEqual([true, true, true, true])
+  const before = await kept(page), let_ = at === "/Positions" ? await heldBack(page, at) : () => {}; await page.goBack(); await arrived(page, at); if (at === MOUNT) await up(page, MOUNT); await page.waitForTimeout(500)
+  expect(await page.evaluate(() => { const a = (window as W).__left; a._flushSave(); return a.beats.filter((b: W) => b.beat === "pane_resumed").length }), "the roll does not go on").toBe(0)
+  const after = await kept(page); expect(after.all, "what is stored is what was").toEqual(before.all); expect(after.rolls - before.rolls, "the roll is filed, once").toBe(1); let_()
+})
+
 test("what stands over the page goes with the step: a dialog, a list's menu, the drawer, a question, a film's theatre", async ({ page }) => {
   const j = journey(page); await j.boot(MOUNT, { beforeNavigate: () => FILMS(page) }); await up(page, MOUNT); await link(page, j, /^\/Positions\/(?!Mount)/)
   let dir: "goBack" | "goForward" = "goBack"
