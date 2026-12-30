@@ -8,7 +8,7 @@ import { resolve } from "node:path"
  *  1. "Position, Transition, and Submission should be hidden when we go into a specific node. They should only be revealed at the
  *     beginning, like when ... a node or an article has not yet been selected and revealed." (The win bar stayed; WINBAR3 retired it.)
  *  2. "The table of contents/index is way more important than the legend": where the win bar met the index or came close to
- *     its last rows, the bar went (the bar is retired since WINBAR3; the legend still never meets the index).
+ *     its last rows, the bar went (the bar is retired since WINBAR3; since v1.436.7 the index runs past the legend's place, whose key is away wherever an index stands).
  *  3. "A search icon on the right of the dashboard, next to the open drawer icon."
  * CLAIMS CHANGED (UXLAB #9 and #35, owner 2026-12-04: "Legend: 3 s, then fades away", "Legend: bottom right, shown once"): the
  * legend (the key, and the win bar it held until WINBAR3) moved from the bottom left, where the player's controls stand now, to
@@ -28,7 +28,7 @@ import { resolve } from "node:path"
  *    hidden, and it stays hidden: on the map alone again, and after a resize;
  *  - on a node's page the film's seat row prints the state's own Win % (`currentWinView`, the number the bar printed until WINBAR3);
  *  - over a share cue the legend stands 12px above it;
- *  - the legend never meets the index; every index row stays reachable (1440x560 by wheel, 1366x560 by a finger's drag) and
+ *  - every index row stays reachable (1440x560 by wheel, 1366x560 by a finger's drag) and
  *    answers its press.
  *  - the search icon is a 44px target under the drawer button, in its column (v1.401.0, the owner's lab "medal" #30: at the
  *    drawer's search box row, top 62; until then 6px right of the drawer button, at its top, owner note 3 above). It covers
@@ -132,7 +132,7 @@ const realPage = async (page: Page, j: ReturnType<typeof journey>, path: string)
 
 test.describe("a page on arrival, 1440 by mouse", () => {
   test.use({ viewport: { width: 1440, height: 900 } })
-  test("UXLAB #9/#35: on a node's page the key is away from the start, the legend never meets the index, and the film's seat row prints the state's Win %", async ({ page }) => {
+  test("UXLAB #9/#35: on a node's page the key is away from the start, an index beside it, and the film's seat row prints the state's Win %", async ({ page }) => {
     const j = journey(page)
     await realPage(page, j, "/Positions/Mount/Top")
     await frame(j)
@@ -140,8 +140,9 @@ test.describe("a page on arrival, 1440 by mouse", () => {
     expect(first.now, "premise: inside the legend's 3 s").toBeLessThan(2.5)
     expect([first.film, first.roam], "premise: a page is up, its videos' edge on the screen (its article too until v1.435.0)").toEqual([true, false])
     await expect(page.locator(".ng-legendkey"), "a node revealed: the key is away").toBeHidden()
-    const toc = await page.evaluate(() => { const t = (window as W).__neural._readerTocEl, r = t && !t.hidden ? t.getBoundingClientRect() : null, b = document.querySelector(".ng-legend")!.getBoundingClientRect(); return r && { meets: b.left < r.right && b.right > r.left && b.top < r.bottom && b.bottom > r.top } })
-    expect(toc, "the legend never meets the index").toEqual({ meets: false })
+    // WAS "the legend never meets the index", of the two boxes: since v1.436.7 the index runs to the window's foot, past the key's empty
+    // place, for the key shows on the map alone. So: an index stands, and the key beside it is away.
+    await expect(page.locator(".ng-reader-toc"), "an index stands here, with no key to meet").toBeVisible()
     await j.advance(3200)
     await expect.poll(() => page.evaluate(() => (window as W).__neural.legendRef.current.hasAttribute("data-gone")), { message: "premise: past 3 s, the key is gone" }).toBe(true)
     await expect.poll(async () => { await frame(j); return (await seatFigure(page)).view }, { message: "premise: the state's number is worked out", timeout: 60_000 }).toMatch(/\d/)

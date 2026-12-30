@@ -82,11 +82,11 @@ principles (open in place; an icon opens a tab), setup/recognition, options, saf
 safety guide just before it, S1 a: risks and Go slow, U112 a); 6px gaps; a reference page: safety, mistakes. A position reads: Also known as, Often confused with, Position definition (a faint eyebrow), principles, Decisions, safety, mistakes, Statistics (both with a Beta pill), How it works, prerequisites, training, Related. Learning/System Sources stays last; missing groups are omitted. Hubs include the full Top/Attacker guide; role pages add only
 shared hub safety. **U100 a:** Transitions, Submissions, any width: a tile per Training phase. Failed loads offer Retry.
 
-**The desktop article: two columns.** Above 660px of grid, on
-every article, each open section in reading order goes to the column that is shorter now, and a draw goes left.
+**The desktop article: two columns.** Above 660px of grid each open
+section in reading order goes to the column that is shorter now, a draw left.
 `layoutNow` reads real heights and names the side (`data-right`); floats place it, so the DOM never moves: head tops down the page,
 Tab and the index are one order. With the index shown (from 1,350px free, U97 b) the grid is centred 12px clear of it, sharing both edges with
-the choices row; narrower it is centred, at most 902px. **U110 a:** under 1,024px free, all that
+the choices row, whose line it begins on; narrower it is centred, at most 902px. **U110 a:** under 1,024px free, all that
 stacks is one centred box, at most 496px. **U65 b: tiles end at their own
 content.** The only gap is below the shorter column at the article's end, where the map shows and the reader grid owns input. Closing a tile reflows only what follows it. **The map's share** (`NG_SPACE`,
 `_fold`, `fold.spec.ts`): the window but the moves and the video's name; it reads the window alone, so nothing moves when a question
