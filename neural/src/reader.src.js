@@ -1689,11 +1689,12 @@ class Reader {
   shot(s) {
     const a = this.app, p = a.pulse, size = [a.W, a.H, Math.round(a._paneLayout(true).left)].join("x");
     const fresh = !s.views || p && p.path !== s.path || s.size !== size;
-    if (fresh) { s.size = size; this.compose(s, p ? p.path : s.path || [a.currentPos]); }
+    if (fresh) { s.size = size; s.end = null; this.compose(s, p ? p.path : s.path || [a.currentPos]); }
     s.ride = false;
     const view = c => a._paneCameraTarget({ cx: c[0], cy: c[1], vw: s.w, _paneFraction: s.pane }), last = s.views.length - 1;
-    // the move played stands clear of everything that lies over the map, its name with it
-    const end = a._execution ? this.frameExecution(view(s.views[last]), a.nodes[a._exchangeAt()]) : view(s.views[last]);
+    // the move played stands clear of everything that lies over the map, its name with it. Between an attack's entry and its finish no move is under way for a second,
+    // and after a miss none until the opponent's: the picture is kept, it does not fall back and come again
+    const end = a._execution ? (s.end = this.frameExecution(view(s.views[last]), a.nodes[a._exchangeAt()])) : s.end || view(s.views[last]);
     if (!p || p.done || p.path !== s.path || p.seg >= last) return end;
     const i = p.seg, from = view(a._execution ? s.near([p.path[i]], [end.cx, end.cy]) : s.views[i]), to = i + 1 < last ? view(s.views[i + 1]) : end;
     if (from.cx === to.cx && from.cy === to.cy) return to;

@@ -523,12 +523,12 @@ export class Intro {
   onto(n, at, vw) { const a = this.app, z = vw / a.W, y = a._LY ? a._LY(n) : n.y; this.fly({ cx: n.x - (at[0] - a.W / 2) * z, cy: y - (at[1] - a.H / 2) * z, vw }); }
   /** Both halves of the place round the point `x`, `y`, one 52 or 64 px over the other: near enough to press either. (6.8 of the map's units, wherever it draws two.) */
   both(x, y) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / (this.phone ? 52 : 64); this.fly({ cx: m.x - (x - a.W / 2) * z, cy: m.y - (y - a.H / 2) * z, vw: a.W * z }); }
-  /** The place where the teller has it; `home`: as near as the app has it, so that the picture goes in once and no more. */
-  into(home) { const a = this.app, s = this.teller.spot?.(), n = this.here(); if (s) this.onto(n, s.at, home ? a.rollCamTarget(n, false, n.idx).vw : s.vw); else this.home(); }
+  /** The place where the teller has it. */
+  into() { const a = this.app, s = this.teller.spot?.(), n = this.here(); if (s) this.onto(n, s.at, s.vw); else this.home(); }
   /** The page's own layout again, still unseen, and the framing that goes with it, for who is caught the app's picture of a catch: nothing moves once it is given back. */
   back() { this.own = true; const a = this.app; a._reader?.layoutNow(); const c = this.caught && a._dangerSet && a._fitView([...a._dangerSet]); if (c) this.fly(c); else this.home(); }
   /** The app's own framing of the place. */
-  home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(n, false, n.idx); this.fly({ cx, cy, vw }); }
+  home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(a.pairMid(n), false, n.idx); this.fly({ cx, cy, vw }); }
   here() { return this.app.nodes[this.app.currentPos]; }
   /** The whole map in the teller's frame, its few outliers left out. The place it begins at lies in it by itself, on every screen from 320 x 568 to 2560 x 1080. */
   wide() {

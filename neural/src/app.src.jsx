@@ -25368,12 +25368,16 @@ class Component extends DCLogic {
       // zero-offset hold tracking during the flight even before that gate opens: switching the
       // subject on only at contact also starts the spring too late (H142). Forecasting motion
       // instead over-engaged the hover (H143); the actual silhouette decides whether to lift.
-      const fl = this._cm?.flight, n = this.nodes[this.focusIdx];
+      // WHOSE SILHOUETTE (v1.437.2): of the node the camera has in the middle, never of the one that had the focus before. The focus moves on only with the hand, 0.6 s
+      // after the light has come: until then the new place was held with the reach of the old one, a place far away (677 px on a phone, 2457 at 1440x900,
+      // for the 30 and the 81 it has), and the lift threw it out of the picture while the camera flew to it. A light between two places has no silhouette.
+      const p = this.pulse, at = home ? home.home : !p ? this.focusIdx : p.seg >= p.path.length - 1 ? p.path[p.path.length - 1] : -1;
+      const fl = this._cm?.flight, n = this.nodes[at], f = home ? this.pairMid(n) : this.camFocus;
       if (fl && R.band && !fl.band && n) {
-        const margin = this._camLiftMargin(n, this.camFocus, this.cam.vw, this.paused ? R.top : 16, R.bottom);
-        fl.band = (this.H || 800) / 2 + (this.camFocus.y - this.cam.cy) * (this.W || 1200) / this.cam.vw + margin + NG_CAM_LIFT_SOFT > R.bottom;
+        const margin = this._camLiftMargin(n, f, this.cam.vw, this.paused ? R.top : 16, R.bottom);
+        fl.band = (this.H || 800) / 2 + (f.y - this.cam.cy) * (this.W || 1200) / this.cam.vw + margin + NG_CAM_LIFT_SOFT > R.bottom;
       }
-      if (!R.band || fl) ctx.lift = { f: this.camFocus, n, top: this.paused ? R.top : 16, bottom: R.bottom, active: !R.band || !!fl?.band };
+      if (!R.band || fl) ctx.lift = { f, n, top: this.paused ? R.top : 16, bottom: R.bottom, active: !R.band || !!fl?.band };
     }
     ctx.ceil = (execution || home) && shot.max;
     if (openFrame?.pose && tgt) { ctx.pose = openFrame.pose; ctx.lift = null; }   // the directed path frames the band itself

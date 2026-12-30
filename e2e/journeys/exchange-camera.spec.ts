@@ -13,11 +13,12 @@ import { beginStory, storyTitle } from "../fixtures/intro-story"
  *   · at most one turn, and it is a turn IN          · never wider than three times the rest (`NG_SHOT.max`), 5 % for a flight's swing
  *   · never closer than one stands at rest           · the light that travels is on the screen (0.4 s at most out of it)
  *   · the ring of the chance is all in the map that is to be seen, for as long as its needle runs: the introduction speaks of it
+ *   · where the light goes to is never lost in motion (`straight`): once in the strip its dot stays in it, and its distance to where it will stand only shrinks
  *   · and it ends at the roll's own framing of the place, but for who is caught, whose ways out the app frames itself
  * Every draw that decides where an exchange goes is rigged, and that it went there is a premise.
  */
 type W = any
-type Sample = { ring: number | null; t: number; vw: number; head: boolean | null; at: number; opp: boolean; caught: boolean; story: string }
+type Sample = { go: number[]; cam: number[]; aim: number[]; strip: number[]; size: number[]; ring: number | null; t: number; vw: number; head: boolean | null; at: number; opp: boolean; caught: boolean; story: string }
 
 /** One sample of what is drawn, in the page. */
 const look = () => {
@@ -26,7 +27,9 @@ const look = () => {
     const p = a.pulse && !a.pulse.done ? a.headPos() : null, z = a.W / a.cam.vw, x = p && (p.x - a.cam.cx) * z + a.W / 2, y = p && (p.y - a.cam.cy) * z + a.H / 2
     // the ring of the chance while its needle runs: px from it to the nearest edge of the map that is to be seen (its radius is draw()'s: 22 of the map's units, 44 px at least, 72 at most)
     const n = a._sweep && a.nodes[a._sweep.idx], R = Math.min(72, Math.max(44, 22 * z)), v = n && a._viewRect({ band: true }), rx = n && (n.x - a.cam.cx) * z + a.W / 2, ry = n && (a._LY(n) - a.cam.cy) * z + a.H / 2
-    return { ring: n ? Math.round(Math.min(rx - R - v.left, v.right - rx - R, ry - R - v.top, v.bottom - ry - R)) : null, t: a.now, vw: a.cam.vw / (a.graphW * a.ROLL_ZOOM), head: p && x > 0 && x < a.W && y > 0 && y < a.H, at: a.currentPos, opp: a._chain?.opp != null, caught: !!a._dangerSet, story: document.querySelector("#ng-intro [data-words]:not(.ngi-out)")?.textContent || "" }
+    // where the light goes to now, or stands: the move while it waits for its verdict; the place one lands on, or stays in, for a move that has failed can leave one there
+    const l = a.pulse, ex = a._execution, to = a.pairMid(a.nodes[l && !l.done ? l.path[l.seg + 1] : ex && !ex.result ? ex.idx : a.currentPos]), view = (c: any) => [c.cx, c.cy, c.vw], b = a._viewRect({ band: true })
+    return { go: [to.x, to.y], cam: view(a.cam), aim: view(a.camTarget), strip: [b.left, b.top, b.right, b.bottom], size: [a.W, a.H], ring: n ? Math.round(Math.min(rx - R - v.left, v.right - rx - R, ry - R - v.top, v.bottom - ry - R)) : null, t: a.now, vw: a.cam.vw / (a.graphW * a.ROLL_ZOOM), head: p && x > 0 && x < a.W && y > 0 && y < a.H, at: a.currentPos, opp: a._chain?.opp != null, caught: !!a._dangerSet, story: document.querySelector("#ng-intro [data-words]:not(.ngi-out)")?.textContent || "" }
   }
 }
 /** The turns of the zoom: the widths at which it changes its direction. */
@@ -38,6 +41,29 @@ function turns(S: Sample[]) {
   }
   return out
 }
+/** WHERE THE LIGHT GOES IS NEVER LOST IN MOTION: from when it is first seen in the strip of the map (between a story's bars, above a roll's cards) its dot stays in it, and
+ *  goes straight to where it will stand: the distance only shrinks. A leg of the light at a time; the last is the place one lands on, until the end. */
+function straight(S: Sample[], what: string) {
+  const legs: Sample[][] = []; for (const s of S) { const was = legs.at(-1)?.[0].go; if (was && Math.hypot(was[0] - s.go[0], was[1] - s.go[1]) < 1) legs.at(-1)!.push(s); else legs.push([s]) }
+  for (let k = legs.length - 1; k >= 0; k--) if (legs[k].length < 6 && legs.length > 1) legs.splice(k, 1)   // (a frame or two between two lights)
+  const on = (s: Sample, [cx, cy, vw]: number[]) => [((s.go[0] - cx) * s.size[0]) / vw + s.size[0] / 2, ((s.go[1] - cy) * s.size[0]) / vw + s.size[1] / 2]
+  const far = (a: number[], b: number[]) => Math.hypot(a[0] - b[0], a[1] - b[1]); let still = 0
+  legs.forEach((leg, k) => {
+    const last = k === legs.length - 1, who = `${what}, leg ${k + 1} of ${legs.length}`; let seen = false, out = 0, least = Infinity, grew = 0, stand: number[] | null = null, was = leg[0].strip
+    const way = leg.filter((_, i) => i % Math.ceil(leg.length / 14) === 0).map((s) => `${(s.t - leg[0].t).toFixed(1)}s ${on(s, s.cam).map(Math.round)}`).join(" | ") + ` (strip ${leg[0].strip.map(Math.round)})`
+    for (const s of leg) {
+      if (s.strip.some((v, i) => Math.abs(v - was[i]) > 2)) seen = false; was = s.strip   // (another strip: a story's bars open, the cards come. The camera brings it in again)
+      const p = on(s, s.cam), [l, t, r, b] = s.strip, over = Math.max(l - p[0], p[0] - r, t - p[1], p[1] - b); if (over <= 0) seen = true; else if (seen) out = Math.max(out, over)
+      // (on the way: where the light meets it. In the place: where the camera is about to bring it, which a new strip may move)
+      const rest = last ? on(s, s.aim) : on(leg.at(-1)!, leg.at(-1)!.cam); if (!stand || far(rest, stand) > 2) least = Infinity; else if (last) still++; stand = rest
+      const d = far(p, rest); least = Math.min(least, d); grew = Math.max(grew, d - least)
+    }
+    expect(seen, `${who}: it is seen, and in the strip as it is at last: ${way}`).toBe(true)
+    expect(Math.round(out), `${who}: where the light goes never leaves the strip again, px out of it: ${way}`).toBeLessThanOrEqual(2)
+    expect(Math.round(grew), `${who}: ...and goes straight to where it will stand, px it went away from there: ${way}`).toBeLessThanOrEqual(8)
+  })
+  expect(still, `premise, ${what}: frames in the place`).toBeGreaterThan(20)
+}
 function calm(S: Sample[], what: string, { caught = false, end = true, needle = true } = {}) {
   const until = caught ? S.findIndex((s) => s.caught) : S.length, mine = S.slice(0, until < 0 ? S.length : until), start = S[0].vw, t = turns(S)
   expect(S.length, `premise, ${what}: the frames were looked at`).toBeGreaterThan(60)
@@ -48,6 +74,7 @@ function calm(S: Sample[], what: string, { caught = false, end = true, needle = 
   const rings = S.map((s) => s.ring).filter((v) => v != null); if (needle) expect(rings.length, `premise, ${what}: the needle ran`).toBeGreaterThan(10); expect(Math.min(0, ...rings), `${what}: the ring of the chance is never cut off, px over the edge`).toBe(0)
   let off = 0, most = 0, was = S[0].t; for (const s of S) { off = s.head === false ? off + s.t - was : 0; most = Math.max(most, off); was = s.t }
   expect(S.some((s) => s.head != null), `premise, ${what}: a light travelled`).toBe(true); expect(most, `${what}: seconds the light was off the screen`).toBeLessThan(0.4)
+  if (!caught) straight(S, what)
   if (end && !caught) expect(S.at(-1)!.vw, `${what}: it ends at the roll's own framing`).toBeLessThan(1.06)
 }
 /** The way of a move, by the draws. `ty`: what kind of card is pressed. */

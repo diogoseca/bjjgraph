@@ -118,7 +118,7 @@ export function tell(T) {
     picked() { bars(true); return clear(); },
     /** What came of it. Who is caught has the ways out before them, on the page the game goes on with, and may press one at once. */
     async after(w) {
-      if (T.caught) { T.back(); await Promise.all([bars(false), T.rest()]); T.show("hand"); turn(w); T.ask(true); } else { T.into(true); await bars(true); await caption(w); }
+      if (T.caught) { T.back(); await Promise.all([bars(false), T.rest()]); T.show("hand"); turn(w); T.ask(true); } else { T.home(); await bars(true); await caption(w); }   // (where the app has just flown it: it stays there)
       T.takes(3200); await T.press(T.nap(3200, true), T.caught);
     },
   };
