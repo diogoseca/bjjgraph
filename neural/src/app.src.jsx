@@ -3141,7 +3141,7 @@ class Component extends DCLogic {
   // the caller owns it, because every label site draws at its own size.
   _fitText(ctx, text, maxW) {
     if (!(maxW > 0) || !text) return text || "";
-    if (ctx.measureText(text).width <= maxW) return text;
+    if (ctx.measureText(text).width <= maxW + 0.01) return text;   // (room reckoned as a - (a - width) is a hair less than the width: "Turt…" stood where 270 px were free)
     let lo = 0, hi = text.length;
     while (lo < hi) {
       const mid = (lo + hi + 1) >> 1;
@@ -27729,10 +27729,11 @@ class Component extends DCLogic {
         const gw = Math.max(wid(fN, nm), wid(fQ, qual), widRole(fS, sub, focused) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
         // the position's own group is placed (POSNAME): its usual side, the mirror, or not this frame (`true`: named, nothing
         // else stands in for it); the pointer's group mirrors once as before (`side`). While the camera flies to a framing: `_flyName`, place-view.src.js
-        const ox = focused ? this._flyName?.(sx + hw2 + 11, gw, sx - hw2 - 11) ?? place(sx + hw2 + 11, gw > W - sx - hw2 - 23 && gw <= sx - hw2 - 23 ? gw : Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
+        const gp = gw > W - sx - hw2 - 23 && gw <= sx - hw2 - 23 ? gw : Math.min(gw, Math.max(60, W - sx - hw2 - 23));
+        const ox = focused ? this._flyName?.(sx + hw2 + 11, gw, sx - hw2 - 11) ?? place(sx + hw2 + 11, gp, gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
         if (!focused && onYou(ox, ox + gw, gt, gb)) this._nameOnYou = true;
-        const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
+        const gMaxW = Math.max(60, ox > sx ? Math.max(W - ox - 12, focused && gp) : sx - hw2 - 11 - ox);   // (placed whole, written whole: `place` takes it to 4 px from the edge)
         // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
         const tr = focused && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };
         ctx.font = fN;

@@ -44,12 +44,13 @@ function stand([W, H], frame, install = true, log) {
   if (install) installPlaceView(a); return a;
 }
 const deals = (a, n) => [...new Set((a._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.idx))].filter((k) => a.nodes[k] && k !== n.pi && a.rsAllowsIdx(k));
-/** `n` stood on: the camera at rest where the app wants it, and one frame drawn */
+/** `n` stood on: the camera at rest where the app wants it, and drawn there */
 function at(a, n) {
   Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, playerRole: n.role === "bottom" ? "bottom" : "top" }); const ks = deals(a, n);
   Object.assign(a, { optionIdxs: ks, _nm: null, _camPrev: null, _lastOptLabels: null });
   for (let i = 0; i < 2; i++) { Object.assign(a.cam, a.rollCamTarget(a.pairMid(n), false, n.idx)); a._liftNow(); }
-  a.now += 1; a.draw(); const s = a.W / a.cam.vw, seen = (k) => { const q = a.nodes[k], x = (q.x - a.cam.cx) * s + a.W / 2, y = (a._LY(q) - a.cam.cy) * s + a.H / 2; return x > 0 && x < a.W && y > 0 && y < a.b; };
+  // (two frames: in the first the camera has just come from elsewhere, and a name in flight is whole whatever room it has, `_fitText`. Read there, no name was ever cut)
+  for (let i = 0; i < 2; i++) { a.now += 1; a.draw(); } const s = a.W / a.cam.vw, seen = (k) => { const q = a.nodes[k], x = (q.x - a.cam.cx) * s + a.W / 2, y = (a._LY(q) - a.cam.cy) * s + a.H / 2; return x > 0 && x < a.W && y > 0 && y < a.b; };
   return { ks, seen: ks.filter(seen), named: ks.filter((k) => seen(k) && a._lastOptLabels?.includes(k)), s };
 }
 const places = (a) => a.nodes.filter((n) => n.ty === "positions" && a.rsAllowsIdx(n.idx) && deals(a, n).length), say = (n) => n.id.replace("Positions/", "") + " " + n.role;
