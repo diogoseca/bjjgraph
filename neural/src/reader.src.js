@@ -295,6 +295,17 @@ export async function installReader(app) {
   // finger, a key, a press on the map or a card.
   // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
   for (const type of ["wheel", "pointerdown", "keydown"]) on(window, type, () => reader.freeSect(), { capture: true, passive: true });
+  // A WHEEL IN THE STRIP BETWEEN TWO CARDS IS THE PAGE'S (v1.438.0): the map shows in it, 16 px between the moves and what stands under them, and a
+  // mouse there met the map: the page stood still under the pointer and the map was pulled smaller. The browser scrolls only what the pointer meets,
+  // so the page is moved here, as the row's own glide is. Only where the page is met close above and close below: beside the cards the wheel is the
+  // map's. Only the wheel: a press in the strip stays the map's, and closes the page. On a touch screen what is met is the page's ground, never the
+  // canvas, and the wheel between the cards is the map's there (`ground`; touch-scroll.spec.ts). strip-wheel.spec.ts.
+  on(app.wrapRef.current, "wheel", (event) => {
+    const { clientX: x, clientY: y, deltaX, deltaY, deltaMode } = event, page = (d) => reader.root.contains(document.elementFromPoint(x, y + d));
+    if (event.target !== app.canvas || event.ctrlKey || Math.abs(deltaX) > Math.abs(deltaY) || !page(-17) || !page(17)) return;
+    event.preventDefault(); event.stopPropagation();
+    reader.root.scrollBy(0, deltaY * (deltaMode === 1 ? 16 : deltaMode === 2 ? innerHeight : 1));
+  }, { capture: true, passive: false });
   for (const type of ["pointerdown", "mousedown", "touchstart", "pointerup", "mouseup", "touchend", "click"]) {
     // #372's review (D4): a window touch listener that is not passive holds every touch scroll on the page for the main thread. Only
     // the click and the pointer's own events are cancelled; a touch event is stopped, never cancelled, so it can stay passive.
