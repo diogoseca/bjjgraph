@@ -12838,6 +12838,7 @@ class Component extends DCLogic {
       if (this._pickAnchor === b) this.closeListPicker();
       b.remove(); buttons.delete(idx);
     }
+    this._reader?.stars?.();
   }
   _listAddButton(nodeId, surface, glyphPx) {
     const b = document.createElement("button");
@@ -15665,6 +15666,8 @@ class Component extends DCLogic {
   /** IS THIS THE MAP? The canvas, or, on a touch screen, the reading column's ground: the column takes the finger there, so that an iPhone
    *  scrolls it, and what is seen between its cards is still the map's (v1.436.11, `ground` in reader.src.js). Ask here, never `=== canvas`. */
   _onMap(t) { return !!t && (t === this.canvas || t === this._reader?.ground); }
+  /** ...or a star beside a place's name: its button, or its place on that ground (`stars`, reader.src.js) */
+  _onStar(t) { return !!t?.closest?.("[data-seat-star],[data-star-for]"); }
   _landTarget(target) { return !!target && this._landSurfaces().some((el) => el.contains(target)); }
   _landHidden(exposedPointer = false) {
     // ASK THE HOLDERS, NOT THE PIXELS. The first cut read the inline opacity `_suppressLand`
@@ -25924,7 +25927,7 @@ class Component extends DCLogic {
     // ...and a MOVE hovers only when the pointer is ON the map: over a card, the row or any control it is not (v1.275.0; it
     // used to hover the node under a card and name it under the card). A seat star belongs to its label and hovers its pair
     // itself. Never the tap's pointerup: the wrap holds the pointer captured then, so its target is the wrap (attachInput).
-    if (!this._graphInputOn() || e.type === "pointermove" && !this._onMap(e.target) && !e.target.closest?.("[data-seat-star]")) { this._hover = null; return; }
+    if (!this._graphInputOn() || e.type === "pointermove" && !this._onMap(e.target) && !this._onStar(e.target)) { this._hover = null; return; }
     if (!this.cam || !this.nodes) return;
     const rect = this.canvas.getBoundingClientRect(), lit = (j) => this._lastHoverLit === j || this._lastRollPulse === j,
       // ...and kept for the node it was for (the reader's M1 of PR #540): a box's hover pulses its pair when lit, but over a roll
@@ -26165,11 +26168,6 @@ class Component extends DCLogic {
       const eng = () => this._engage();
       for (const ev of ["pointerdown", "pointermove", "keydown"])
         this._on(document, ev, eng, { once: true, capture: true });
-      // A PRESS ON THE READING COLUMN'S GROUND (`ground`, reader.src.js) TAKES THE KEYBOARD FROM WHATEVER HAD IT, as one on the map does, and never
-      // gives it to the column, its nearest focusable parent, which would be reading. HERE, because it has to be heard first: a story keeps every
-      // press to itself at the window (intro.src.js), and listens there before the reader's own file is in (712 ms and 1071 ms on a phone's first
-      // page). Set by that file the rule never ran, the browser moved the keyboard all the same, and the column had it when the story was over.
-      this._on(window, "mousedown", (e) => { if (e.target === this._reader?.ground) { e.preventDefault(); document.activeElement?.blur(); } }, { capture: true });
       // A LATE ROW TAKES NO TAP (OPEN2): a landing that ended before its rows were placed leaves
       // them refusing presses until they are, asked at the press itself (in test mode no frame runs between presses)
       // ...and THE CLICK OF A PRESS THAT BEGAN WHILE THE HAND WAS HELD (`_handHeld`, G0) plays and answers nothing: a finger's click
@@ -26212,7 +26210,7 @@ class Component extends DCLogic {
       // at the finger's own point, and the controls below never see it
       const mi = this._mapTouch(e), mt = mi >= 0;
       if (ptrs.size === 0) mtap = mi;
-      if (!mt && e.target && e.target.closest && e.target.closest("[data-seat-star]")) return;
+      if (!mt && this._onStar(e.target)) return;
       // ...AND EVERY GAME-CARD SIBLING. `_landSurfaces()` is the one list for the
       // timed card and film; a new sibling cannot fix suppression while remaining
       // dead to a real mouse. The option sheet, minimized-layer dock and hand ✕ complete the
@@ -26466,7 +26464,7 @@ class Component extends DCLogic {
     // it would (HOVER6, the reader's L3 of PR #511): no move comes, only the browser's own boundary events, and the light and
     // the pulse ran on beneath it (measured: a box mounted over the lit node, 3 s later still lit and pulsing, the map awake).
     // A label's star keeps its pair (`_updateHover`'s rule for a move).
-    el.addEventListener("pointerover", (e) => { if (this._hover && !this._onMap(e.target) && !e.target.closest?.("[data-seat-star]")) { this._hover = null; this.requestFrame("input"); } });
+    el.addEventListener("pointerover", (e) => { if (this._hover && !this._onMap(e.target) && !this._onStar(e.target)) { this._hover = null; this.requestFrame("input"); } });
     el.addEventListener("wheel", (e) => {
       if (!this._graphInputOn()) { this._cancelGraphInput(); return; }
       if (this._landTarget(e.target)) return;

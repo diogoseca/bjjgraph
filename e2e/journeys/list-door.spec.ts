@@ -111,8 +111,8 @@ async function press(page: Page, sel: string, what: string, touch: boolean) {
       if (!el.getClientRects().length || moving(el)) continue
       el.scrollIntoView({ block: "nearest" })
       const r = el.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, top = document.elementFromPoint(x, y)
-      // (the map's star, on a touch screen: under the reading column's ground, which hands the press on to it, v1.436.11)
-      if (top && (top === el || el.contains(top) || top.className === "ng-reader-ground" && (window as W).__neural._reader.starAt({ clientX: x, clientY: y }) === el)) return { x, y }
+      // (the map's star, on a touch screen: its place on the reading column's ground, which lies over it, v1.436.11)
+      if (top && (top === el || el.contains(top) || top.matches("[data-star-for]") && top.getAttribute("data-star-for") === el.getAttribute("data-seat-star"))) return { x, y }
     }
     return null
   }, sel)), { message: `${what}: on the screen, at rest, and what a press at its centre reaches` }).not.toBeNull()

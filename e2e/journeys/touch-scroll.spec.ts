@@ -65,7 +65,7 @@ const ground = async (page: Page, place = false) => {
   const p = await page.evaluate((place) => {
     const a = (window as W).__neural, r = document.querySelector(".ng-reader")!.getBoundingClientRect(), ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]]
     for (let y = r.top + 20; y < r.bottom - 20; y += 7) for (let x = 15; x < innerWidth - 15; x += 7) {
-      if (!ring.every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy)) && !a._reader.starAt({ clientX: x + dx, clientY: y + dy }))) continue
+      if (!ring.every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy)))) continue
       const [i, far] = a._pickAt(x, y), n = a.nodes[i]
       if (place ? n && far < 14 && a._pressSelects(i) && i !== a.currentPos && i !== a.nodes[a.currentPos].pi : ring.every(([dx, dy]) => a._pickAt(x + dx, y + dy)[0] < 0)) return { x, y, i }
     }
@@ -152,10 +152,12 @@ const under = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, root = document.querySelector(".ng-reader")!, found = new Set<string>()
   let ground = 0
   for (let y = 3; y < innerHeight; y += 6) for (let x = 3; x < innerWidth; x += 6) {
-    const [top, ...rest] = document.elementsFromPoint(x, y)
-    if (top !== a._reader.ground) continue
+    const all = document.elementsFromPoint(x, y), [top] = all
+    if (top !== a._reader.ground && !top.matches("[data-star-for]")) continue
     ground++
-    const next = rest.find((e) => !root.contains(e))
+    const next = all.find((e) => !root.contains(e))
+    // a star has its place on the ground, over itself: nowhere the one without the other
+    if ((next?.closest(".ng-seat-star")?.getAttribute("data-seat-star") ?? null) !== top.getAttribute("data-star-for")) { found.add("a star without its place, or a place without its star"); continue }
     if (next && next !== a.canvas) found.add((next.closest("button,a,[class]") || next).getAttribute("class")?.split(" ")[0] || next.tagName)
   }
   return { ground, found: [...found] }
@@ -185,7 +187,7 @@ test("a tap on the star between the cards is the star's: its menu opens, and the
   const at = await page.evaluate(() => {
     const a = (window as W).__neural, r = document.querySelector(".ng-reader")!.getBoundingClientRect()
     return [...document.querySelectorAll(".ng-seat-star")].map((e) => e.getBoundingClientRect()).map((b) => ({ x: b.x + b.width / 2, y: b.y + b.height / 2 }))
-      .find((p) => p.y > r.top && p.y < r.bottom && a._onMap(document.elementFromPoint(p.x, p.y)) || document.elementFromPoint(p.x, p.y)?.closest(".ng-seat-star")) || null
+      .find((p) => p.y > r.top && p.y < r.bottom && document.elementFromPoint(p.x, p.y)?.matches("[data-star-for]")) || null
   })
   expect(at, "premise: a star stands between the cards").not.toBeNull()
   const was = await cam(page), here = await page.evaluate(() => (window as W).__neural.currentPos)
@@ -211,8 +213,8 @@ test("a star that comes under a finger which pressed a place is not pressed too"
   await touch(c, "touchStart", [p.x, p.y])
   expect(await page.evaluate((p) => {
     const star = document.querySelector(".ng-seat-star") as HTMLElement, b = star.getBoundingClientRect()
-    star.style.transform = `translate(${p.x - b.width / 2}px,${p.y - b.height / 2}px)`
-    return document.elementsFromPoint(p.x, p.y).some((e) => e.closest(".ng-seat-star"))
+    star.style.transform = `translate(${p.x - b.width / 2}px,${p.y - b.height / 2}px)`; (window as W).__neural._reader.stars()
+    return document.elementFromPoint(p.x, p.y)!.matches("[data-star-for]")
   }, p), "premise: the star lies under the finger now").toBe(true)
   await touch(c, "touchEnd")
   await expect.poll(() => page.evaluate(() => location.pathname), "the place is opened").not.toBe("/Positions/Mount")
@@ -225,7 +227,7 @@ test("a star taken off the page while the finger lies on it is not pressed", asy
   const p = await page.evaluate(() => {
     const a = (window as W).__neural, r = document.querySelector(".ng-reader")!.getBoundingClientRect()
     return [...document.querySelectorAll(".ng-seat-star")].map((e) => e.getBoundingClientRect()).map((b) => ({ x: b.x + b.width / 2, y: b.y + b.height / 2 }))
-      .find((p) => p.y > r.top && p.y < r.bottom && a._onMap(document.elementFromPoint(p.x, p.y))) || null
+      .find((p) => p.y > r.top && p.y < r.bottom && document.elementFromPoint(p.x, p.y)?.matches("[data-star-for]")) || null
   })
   expect(p, "premise: a star stands between the cards").not.toBeNull()
   await touch(c, "touchStart", [p!.x, p!.y])
@@ -244,9 +246,49 @@ test("the wheel over the map between the cards is the map's (a tablet with a tra
   expect((await cam(page)).top, "the article has not moved").toBe(was.top)
 })
 
+// (the map draws only when something changes: a column that takes the finger, or moves, after its last frame cannot wait for another)
+test("the star has its place as soon as the column takes the finger, and where the column goes", async ({ page }) => {
+  await ready(page, "/Positions/Mount")
+  const off = () => page.evaluate(() => {
+    const s = document.querySelector(".ng-seat-star")!.getBoundingClientRect(), p = document.querySelector("[data-star-for]")?.getBoundingClientRect()
+    return p ? [p.left - s.left, p.top - s.top, p.width - s.width, p.height - s.height].map((v) => Math.abs(Math.round(v))) : "no place"
+  })
+  expect(await off(), "premise: at rest it lies over its star").toEqual([0, 0, 0, 0])
+  await page.evaluate(() => { const r = (window as W).__neural._reader; r.root.removeAttribute("data-takes-touch"); r.stars(); r.layoutNow() })
+  expect(await off(), "the column has just taken the finger").toEqual([0, 0, 0, 0])
+  // the column begins under the logo
+  const [was, now] = await page.evaluate(() => { const r = (window as W).__neural._reader, a = (window as W).__neural, top = () => Math.round(r.root.getBoundingClientRect().top), was = top(), logo = a.wrapRef.current.querySelector(".ng-logo") as HTMLElement; logo.style.translate = "0 20px"; r.layoutNow(); return [was, top()] })
+  expect(now - was, "premise: the column went down").toBeGreaterThan(5)
+  expect(await off(), "the column has gone down, the star has not").toEqual([0, 0, 0, 0])
+})
+
 test.describe("on a wide touch screen, with the index beside the column", () => {
   test.use({ viewport: { width: 1440, height: 900 }, isMobile: false })
-  // (a press on an entry takes the index away with the page, and for 0.6 s the map where it stood takes no press, `_mapWaits`: so no star there may, which has its press from the ground)
+  // (a tablet with a trackpad: the pair under the pointer carries a star too, and it must not go when the pointer comes to it)
+  test("a mouse goes from a pair to its star, and the star stays and opens its menu", async ({ page }) => {
+    const j = await ready(page, "/Positions/Mount"); await j.advance(4000); await j.readerLayoutSettled()
+    const orbs = await page.evaluate(() => {
+      const a = (window as W).__neural, box = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, seat = a.nodes[a.focusIdx], out: { idx: number; x: number; y: number }[] = []
+      for (const n of a.nodes) {
+        if (n.pi < 0 || n.idx === seat.idx || n.idx === seat.pi || n.rep === false || !a.rsAllows(n)) continue
+        const x = box.left + a.W / 2 + (n.x - a.cam.cx) * s, y = box.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s
+        if (x > 60 && y > 100 && x < innerWidth - 300 && y < innerHeight - 60 && a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] === n.idx) out.push({ idx: n.idx, x, y })
+      }
+      return out.slice(0, 8)
+    })
+    let at: { x: number; y: number } | null = null, idx = -1
+    for (const o of orbs) {
+      await page.mouse.move(o.x, o.y)
+      for (let t = 0; t < 400 && !at; t += 50) { await j.advance(50); at = await page.evaluate((i) => { const b = document.querySelector(`[data-star-for="${i}"]`)?.getBoundingClientRect(); return b ? { x: b.x + b.width / 2, y: b.y + b.height / 2 } : null }, o.idx) }
+      if (at) { idx = o.idx; break }
+    }
+    expect(at, `premise: one of ${orbs.length} pairs shows its star, over the column's ground`).not.toBeNull()
+    await page.mouse.move(at!.x, at!.y); await j.advance(300)
+    await expect(page.locator(`.ng-seat-star[data-seat-star="${idx}"]`), "its star is still there under the mouse").toHaveCount(1)
+    await page.mouse.down(); await page.mouse.up(); await j.advance(100)
+    await expect(page.locator("[data-list-picker]"), "its menu is open").toHaveCount(1)
+  })
+  // (a press on an entry takes the index away with the page, and for 0.6 s the map where it stood takes no press, `_mapWaits`: so no star there may)
   test("the second tap of two on an entry does not reach a star that stands where the index stood", async ({ page }) => {
     const j = await ready(page, "/Positions/Mount"), c = await page.context().newCDPSession(page)
     const p = await page.locator('[data-toc-type="card"] a').evaluate((e) => { const b = e.getBoundingClientRect(); return { x: b.left + 30, y: b.top + b.height / 2 } })
@@ -257,8 +299,8 @@ test.describe("on a wide touch screen, with the index beside the column", () => 
     }
     const starHere = () => page.evaluate((p) => {
       const star = document.querySelector(".ng-seat-star") as HTMLElement, b = star.getBoundingClientRect(), r = (window as W).__neural._reader
-      star.style.transform = `translate(${p.x - b.width / 2}px,${p.y - b.height / 2}px)`
-      return document.elementFromPoint(p.x, p.y) === r.ground && r.starAt({ clientX: p.x, clientY: p.y }) === star
+      star.style.transform = `translate(${p.x - b.width / 2}px,${p.y - b.height / 2}px)`; r.stars()
+      return document.elementFromPoint(p.x, p.y)!.getAttribute("data-star-for") === star.getAttribute("data-seat-star")
     }, p)
     const menus = () => page.locator("[data-list-picker]").count(), t0 = Date.now()
     await tap(t0)
@@ -268,6 +310,73 @@ test.describe("on a wide touch screen, with the index beside the column", () => 
     expect(await starHere(), "premise: the star stands there still").toBe(true)
     await tap(t0 + 900)
     expect(await menus(), "900 ms after it the star takes its tap, as ever").toBe(1)
+  })
+})
+
+/** A FINGER IS WIDE, AND A FEW PIXELS BESIDE A SMALL CONTROL THE BROWSER GIVES IT TO THE CONTROL. It does so only while what was really hit is no
+ * press target of its own: over the canvas it always did, and the column's ground must be as the canvas is. (Where it was not, a finger beside the
+ * star or Search pressed the bare map: the page closed, and a roll under way was over.) Every side of every control that does not lie in the column
+ * and has bare map beside it, the finger 6 px off, 14 px wide each way: whose the browser says it is, with the column there and with it out of the
+ * way (as before v1.436.11: `pointer-events: none`, so the canvas is met). The second is what the first is held to, not "always the control": between
+ * two controls the nearer one has it, and to the right of the moves' ✕ the map has it either way. */
+const beside = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, root = document.querySelector(".ng-reader")!, w = window as W
+  const map = (x: number, y: number) => x > 1 && y > 1 && x < innerWidth - 1 && y < innerHeight - 1 && a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0
+  const nameOf = (e: Element) => e.matches(".ng-seat-star") ? "the star" : e.matches(".ng-search") ? "Search" : (e.getAttribute("aria-label") || e.textContent || "").trim().slice(0, 30)
+  const ours = [...document.querySelectorAll<HTMLElement>("button,a,input,[role=button]")].filter((e) => !root.contains(e)), out: { at: string; name: string; x: number; y: number }[] = []
+  addEventListener("pointerdown", (e) => {   // (whose it is, and nobody hears it: the page stays as it is for the next)
+    const t = e.target as Element, star = t.getAttribute("data-star-for"), own = star ? document.querySelector(`.ng-seat-star[data-seat-star="${star}"]`) : t.closest("button,a,input,[role=button]")
+    w.__whose = a._onMap(t) ? "the map" : own ? nameOf(own) : t.tagName; e.stopImmediatePropagation()
+  }, true)
+  for (const k of ["pointerup", "click", "touchstart", "touchend"]) addEventListener(k, (e) => { e.stopImmediatePropagation(); if (k === "click") e.preventDefault() }, true)
+  for (const e of ours) {
+    const b = e.getBoundingClientRect(), cx = (b.left + b.right) / 2, cy = (b.top + b.bottom) / 2, name = nameOf(e)
+    if (b.width < 4 || b.height < 4 || !document.elementsFromPoint(cx, cy).includes(e)) continue
+    for (const [side, x, y] of [["left of", b.left - 6, cy], ["right of", b.right + 6, cy], ["above", cx, b.top - 6], ["below", cx, b.bottom + 6]] as const) if (map(x, y)) out.push({ at: side + " " + name, name, x, y })
+  }
+  return out
+})
+for (const [w, h, has] of [[390, 631, ["the star"]], [390, 691, ["the star", "Search"]], [844, 390, ["the star", "Search"]], [768, 1024, ["the star", "Search"]]] as const) test.describe(`a finger a few pixels beside a control over the map, ${w}x${h}`, () => {
+  test.use({ viewport: { width: w, height: h } })
+  test("is whose it was with no column there: the control's", async ({ page }) => {
+    await ready(page, "/Positions/Mount")
+    const all = await beside(page), c = await page.context().newCDPSession(page)
+    const whose = async () => {
+      const said: string[] = []
+      for (const s of all) {
+        await page.evaluate(() => { (window as W).__whose = null })
+        await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: s.x, y: s.y, id: 1, radiusX: 14, radiusY: 14, force: 1 }] })
+        await touch(c, "touchEnd")
+        said.push(`${s.at}: ${await page.evaluate(() => (window as W).__whose)}`)
+      }
+      return said
+    }
+    const now = await whose()
+    expect(await page.evaluate(() => document.querySelector(".ng-reader")!.toggleAttribute("data-takes-touch")), "premise: the column took the finger, and now is out of the way").toBe(false)
+    const before = await whose()
+    for (const n of has) expect(before.filter((s) => s.endsWith(": " + n)).length, `premise: with no column there a finger beside ${n} is its own`).toBeGreaterThan(0)
+    expect(now, `whose the ${all.length} fingers are`).toEqual(before)
+  })
+})
+
+for (const [what, sel, w, h] of [["the star", ".ng-seat-star", 390, 691], ["Search", ".ng-search", 768, 1024]] as const) test.describe(`with a roll under way, ${w}x${h}`, () => {
+  test.use({ viewport: { width: w, height: h } })
+  for (const side of ["right of", "below"] as const) test(`a finger 6 px ${side} ${what} opens it, and the roll goes on`, async ({ page }) => {
+    const j = journey(page), c = await page.context().newCDPSession(page)
+    await j.boot("/"); await j.land("Mount Top"); await j.readerLayoutSettled(); await j.advance(100)
+    const state = () => page.evaluate(() => { const a = (window as W).__neural; return { played: !!a._played, roam: !!a._roam, path: location.pathname, hand: a._optList?.length > 0 } })
+    const was = await state(); expect([was.played, was.hand], "premise: a roll is under way, its moves dealt").toEqual([true, true])
+    await expect(page.locator(sel), `premise: ${what} is there`).toHaveCount(1)
+    const p = await page.evaluate(([sel, below]) => {
+      const a = (window as W).__neural, b = document.querySelector(sel as string)!.getBoundingClientRect(), x = below ? (b.left + b.right) / 2 : b.right + 6, y = below ? b.bottom + 6 : (b.top + b.bottom) / 2
+      return { x, y, bare: a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0 }
+    }, [sel, side === "below"] as const)
+    expect(p.bare, "premise: the finger's own point is bare map").toBe(true)
+    await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: p.x, y: p.y, id: 1, radiusX: 14, radiusY: 14, force: 1 }] })
+    await touch(c, "touchEnd"); await j.advance(600)
+    expect(await state(), "the roll goes on where it was").toEqual(was)
+    if (what === "Search") await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), "Search is open").toBe(true)
+    else await expect(page.locator("[data-list-picker]"), "the star's menu is open").toHaveCount(1)
   })
 })
 

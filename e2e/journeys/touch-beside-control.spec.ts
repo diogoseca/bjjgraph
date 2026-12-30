@@ -71,6 +71,18 @@ async function rolling(page: Page, j: J) {
   expect(await page.evaluate(() => { const a = (window as W).__neural; return [!a.paused, !!a._played, !a._roam, !!document.querySelector("[data-land-close]")] }), "premise: a roll in play, the question card's ✕ up").toEqual([true, true, true, true])
 }
 
+test("a place 6 px beside Search takes its own tap, and the search does not open as well", async ({ page }) => {
+  // (the press was the place's and the click still Search's, so both happened: edge-line.src.js, `took`)
+  const j = journey(page)
+  await heldPage(page, j)
+  const p = await page.evaluate(() => { const b = document.querySelector(".ng-search")!.getBoundingClientRect(); return { x: b.right + 6, y: (b.top + b.bottom) / 2 } })
+  const at = await place(page, p, "canvas")
+  expect(at, "premise: a place is drawn there, on the map").not.toBeNull()
+  const r = await tapAt(page, j, p, 14)
+  expect([r.down.canvas, r.down.x], "premise: the browser gave the finger to a control").toEqual([false, false])
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return { at: a.nodes[a.currentPos].id, search: !!a.deckShown } }), "the place is opened, and only it").toEqual({ at: at!.id, search: false })
+})
+
 test("a node 1 or 5 px beside the question card's ✕ takes its own tap: the node is staged, the ✕ does not fire", async ({ page }) => {
   const j = journey(page)
   // the place drawn 34 px or more off its stored point (zoomed in), so a pick on the stored point cannot name it (X3)

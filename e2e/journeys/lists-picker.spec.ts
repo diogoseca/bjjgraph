@@ -583,8 +583,8 @@ test.describe("in the 390px drawer", () => {
     expect(await page.evaluate(({ x, y, width, height }) => {
       const b = document.querySelector('[data-list-add="Positions/Mount"][data-list-surface="seat"]')!;
       const hit = document.elementFromPoint(x + width / 2, y + height / 2);
-      // (or the reading column's ground, which lies over the map on a touch screen and hands the press on to it, v1.436.11: the tap below proves it)
-      return b === hit || b.contains(hit) || hit?.className === "ng-reader-ground" && (window as any).__neural._reader.starAt({ clientX: x + width / 2, clientY: y + height / 2 }) === b;
+      // (or its place on the reading column's ground, which lies over the map on a touch screen, v1.436.11: the tap below proves it)
+      return b === hit || b.contains(hit) || !!hit?.matches("[data-star-for]") && hit.getAttribute("data-star-for") === b.getAttribute("data-seat-star");
     }, ab), "the seat star owns the touch target").toBe(true);
     await page.touchscreen.tap(ab.x + ab.width / 2, ab.y + ab.height / 2);
 
