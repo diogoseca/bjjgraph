@@ -59,7 +59,7 @@ export function installEdgeLine(app) {
     place = 0;
     // held while nothing else moves the eye: not while a move or the opening flies, over a film or the opponent's turn. (A phone's open
     // drawer covers the whole map)
-    if (!me || f !== app.focusIdx || !app.adj || app.deckShown && app.isMobile() || app.pulse && !app.pulse.done || dop && !dop.cancelled || app._replay || app._chain) return pins;
+    if (!me || f !== app.focusIdx || !app.adj || app.deckShown && app.isMobile() || app.pulse && !app.pulse.done || dop && !dop.cancelled || app._replay || app._chain || !app._mapHand && !app._viewOld) return pins;
     nb = blocks.call(app);
     const px = (n) => [(n.x - cam.cx) * sc + W / 2, (LY(n) - cam.cy) * sc + H / 2], P = place = px(me), kp = app._nodeK * sc, l = app._paneLayout(true).left, K = [], rows = [];
     P[2] = f;
