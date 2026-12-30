@@ -133,6 +133,8 @@ function faces(type, title) {
 // Thirty and eleven call sites; the bundle shortens locals but keeps a property name whole, and the deferred cap is exact.
 const rect = el => el?.getBoundingClientRect();
 const listen = (el, ...args) => el.addEventListener(...args);
+// `neural_section_seen` has been sent (`seeSection`). This file is loaded once a page load, so once a visit, whatever the app does with its reader.
+let sectionSeen = false;
 function element(tag, attrs = {}, text = "") {
   const node = document.createElement(tag);
   for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
@@ -477,6 +479,21 @@ class Reader {
       if (at.css !== css) at.style.cssText = at.css = css;
     }
   }
+  /** WHO GETS AS FAR AS AN ARTICLE'S SECTIONS (v1.436.12): `neural_section_seen`, once a visit, with the kind of page and nothing else (docs/SEO.md).
+   *  Seen is: 60px of them, the first one's head, in the reader's window for a second. The second because a page draws its article before its moves and
+   *  its video, which then stand over it and push it under the first screen: that counts nobody. It is this file's own, no byte of the first download. */
+  seeSection() {
+    const type = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\//.exec(this.path)?.[1].toLowerCase();
+    this.seeing?.disconnect(); clearTimeout(this.seen);
+    if (sectionSeen || !type || !window.IntersectionObserver) return;
+    this.seeing = new IntersectionObserver(all => {
+      clearTimeout(this.seen);
+      if (all.pop().isIntersecting) this.seen = setTimeout(() => {
+        sectionSeen = true; this.seeing.disconnect(); this.app.track("neural_section_seen", { node_type: type });
+      }, 1000);
+    }, { root: this.root, rootMargin: "0px 0px -60px" });
+    this.seeing.observe(this.body);
+  }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -593,6 +610,7 @@ class Reader {
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
       this.layoutNow();
+      this.seeSection();
       if (url.hash) {
         // v1.435.8: THE SECTION AN ADDRESS ASKED FOR IS HELD WHERE IT WAS BROUGHT (`layoutNow`). The page goes there first; its moves, its question and its video come in
         // above it a second or three later and took it down by 479 to 876px, by a link to a section of another page and by a step onto one. It is a piece of the
@@ -1876,14 +1894,16 @@ class Reader {
       // a tile's text is 468px, 70 characters of the body text at its measured 6.68px each (Plus Jakarta Sans, 16px), and at 600px the
       // deck's outside arrows have exactly their 52px. Each keeps its own phone width under the cap, so a phone is unchanged. The cap
       // also keeps the grid under 660px, so the article is one column and the stage stacks until 1,024px, where nothing changes.
-      const cap = free.width < 1024 && 496;
       // U110 a: the Moves row shares the column's edges wherever the stacked box binds, from 600px free (the cap), so on a
       // phone-sized screen from 600 to 640px too. Under 600px a phone keeps its full-width tray.
       const flush = this.trayFlush = W > 640 || free.width >= 600;
+      // v1.436.12: and only there does the cap bind. Under 600px free the row runs from 12px and off the window, and a column kept at 496 stood
+      // narrower than the row over it (32 to 528 under 12 to 552 at 559): there every part is the window less the row's 12px sides, up to 599.
+      const cap = free.width < 1024 && (flush ? 496 : 600);
       // WIDTH4 (owner, 2026-11-12 18:18, on a phone: "it still doesnt look as wide as the choices row and as other sections in the
-      // article"): under 600px free the grid takes the Moves row's width, the viewport less the row's own 12px gutters, under the same
-      // cap, so on a phone the moves, the question, the film and the article's tiles share one box (12-378 at 390), and where the cap
-      // binds (528 to 599px) the question, the film and the tiles share U110 a's 496px box. WAS: the viewport less 64 (32-358 at 390,
+      // article"): under 600px free the grid takes the Moves row's width, the viewport less the row's own 12px gutters,
+      // so on a phone the moves, the question, the film and the article's tiles share one box (12-378 at 390, 12-547 at 559;
+      // from 521 to 599px the 496px cap still bound them until v1.436.12). WAS: the viewport less 64 (32-358 at 390,
       // 20px inside the moves on each side). The 24 is the phone stylesheet's `.ng-optionrow:not([data-flush])` padding, 12px a side,
       // as a constant: reading it costs 55B the deferred set does not have. card-section.spec.ts measures the row's content box and the
       // face against each other at 390 and 360, so the two cannot part silently.
@@ -2332,7 +2352,7 @@ class Reader {
     for (const n of this.noticeMap.values()) clearTimeout(n.timer);
     this.live?.remove();
     this.place(this.mediaOrigin); this.restoreGame();
-    this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.root.remove(); this.contents?.remove();
+    this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.seeing?.disconnect(); clearTimeout(this.seen); this.root.remove(); this.contents?.remove();
     this.app._readerTocEl = null;
     (this.app.__ngRoot || document.body).style.removeProperty("--toc-clear");   // TOCR1: the reward notice back in its corner
     document.removeEventListener("pointerup", this.selectionEnd);

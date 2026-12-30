@@ -30432,6 +30432,18 @@ Issue 583: the article moved a little and then stood still. **The cause.** The r
 
 **Tests.** `e2e/journeys/touch-scroll.spec.ts` reads from the page that no scroller lets the finger through itself (articles, moves, question, drawer, Settings), that nothing but the map and its stars lies under the new layer (four articles, a landing, its question, a catch), what a finger and a wheel do on the map between the cards, and, in four windows, that a finger 6 px beside any control outside the column has the owner it has with no column there, also with a roll under way; rows `touchscroll-*`. The touch tests ask the app where the map is (`_onMap`), no longer for the canvas.
 
+## v1.436.12 — The article's cards are as wide as the row of moves (30 Dec 2026)
+
+Found by looking at today's app: in a window of 521 to 599 px the row of moves began at 12 px and ran off the window, and everything under it stood in a narrower box in the middle, 32 to 528 at 559. The 496 px cap of v1.252.0 (U110 a) is for windows where the row itself stands on that box, from 600 px of free width; under them it began to bind at 521. **Now it binds only there** (`cap`, reader.src.js): on a phone's page the video, the question taken up, every section and a hidden part's message are the window less 12 px a side, 12 to 547 at 559, up to 599. The question's line keeps the place it has at 390, its words under the title of the moves, and the line over the moves ("You are on the bottom. Tap a move to play it.") begins where that title does there too; it stood 20 px further in.
+
+The text of a section fills its card. In the body's own face the 46 characters of `max-width:46ch` are 552 px, more than any card under 600 px has, so there only the card had to grow: at 559 px a line holds a median of 59 characters, 53 before. In the fallback face (the web fonts blocked, or not in yet) 46ch is 409 px and stood 63 px inside the row's edge; from 521 to 599 px that stop is off (reading.css).
+
+**What did not move**: every box of the page and its length are the same before and after at 390x631, 390x691, 430x932, 460, 520, 600, 640, 700, 768x1024, 1024x768 and 1440x900. The step at 599/600, where the row goes onto the column's edges, was there before and is larger now: 575 px of column at 599, 496 at 600.
+
+Tests: stacked-width.spec.ts at 559x829, both ends of the band and four windows outside it; card-section.spec.ts asks the row's own box at 574 and 599 now. Red on v1.436.11 at their claims. Rows `phone-column-*`; `cardwidth-b-starts-early`, a recorded non-kill since v1.265.0, has a test that sees it.
+
+**An event with it**: `neural_section_seen`, once a visit, when an article's sections have stood in the window for a second. It holds the kind of page and nothing else, and says how many browsers a day get as far as the text (docs/SEO.md). A second, because a page draws its article before its moves and its video, which then come in above it: such a passing glimpse counts nobody. It is in the reader's own file, no byte of the first download. Test: section-seen.spec.ts, red without it; rows `section-seen-*`.
+
 ## v1.437.0 — The front page waits (30 Dec 2026)
 
 The front page threw a visitor into a roll before they could look around: a second of map, then a place and a hand nobody had asked for. Now "/" shows the whole map at rest from its first picture, small lights running over it, and one button, "Start rolling", with a line under it: "Starts in 8 s. Tap anywhere to look around first." The button fills in those eight seconds, then the roll starts as it always did.

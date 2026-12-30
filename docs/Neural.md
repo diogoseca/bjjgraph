@@ -87,12 +87,12 @@ section in reading order goes to the column that is shorter now, a draw left.
 `layoutNow` reads real heights and names the side (`data-right`); floats place it, so the DOM never moves: head tops down the page,
 Tab and the index are one order. With the index shown (from 1,350px free, U97 b) the grid is centred 12px clear of it, sharing both edges with
 the choices row, whose line it begins on; narrower it is centred, at most 902px. **U110 a:** under 1,024px free, all that
-stacks is one centred box, at most 496px. **U65 b: tiles end at their own
+stacks is one centred box: 496px, under 600 the row's. **U65 b: tiles end at their own
 content.** The only gap is below the shorter column at the article's end, where the map shows and the reader grid owns input. Closing a tile reflows only what follows it. **The map's share** (`NG_SPACE`,
 `_fold`, `fold.spec.ts`): the window but the moves and the video's name; it reads the window alone, so nothing moves when a question
 opens. In a live catch (to its end, `_caught`) or a story the question stands right under the moves and the map ends at half a desktop's window, or
 `NG_LIVE_ANSWER_ROOM` above its bottom, never under 144px (U90 a, U99 b); under 500px of height too, with 64px of map. **U90 note:** the asking line runs from the "Your moves" label to the grid's end. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
-text is a centred 46ch column, except an article holding a wide table.
+text is a centred 46ch column, except a wide table's.
 The media slot is outside the prose measure. Reader, legend end above the share cue;
 the account badge lives in the drawer. When the grid's width changes (Explore
 opening, a resize) and the article has scrolled above the reader's top, `layoutNow` keeps the text block nearest the
