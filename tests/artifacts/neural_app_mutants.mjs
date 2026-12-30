@@ -1529,8 +1529,9 @@ export const controls = [
     [['this.articleEl])I(s,"click"', 'this.articleEl,this.root])I(s,"click"']], 'fingers are', null, 'reader.js'],
   ['touchscroll-column-is-a-tab-stop', 'touch-scroll.spec.ts', 'beside a control over the map, 768x1024',
     [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'fingers are', null, 'reader.js'],
+  // (the star does not hang on that: its place on the ground is nearer than the column. Without the place no finger finds the star at all)
   ['touchscroll-ends-a-roll-beside-the-star', 'touch-scroll.spec.ts', 'a finger 6 px right of the star opens it',
-    [['this.articleEl])I(s,"click"', 'this.articleEl,this.root])I(s,"click"']], 'the roll goes on where it was', null, 'reader.js'],
+    [['s=e.hasAttribute("data-takes-touch")?[', 's=!1?[']], 'the roll goes on where it was', null, 'reader.js'],
   ['touchscroll-ends-a-roll-beside-search', 'touch-scroll.spec.ts', 'a finger 6 px below Search opens it',
     [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'the roll goes on where it was', null, 'reader.js'],
   ['touchscroll-ground-takes-the-keyboard', 'touch-scroll.spec.ts', 'a tap on a place between the cards',
