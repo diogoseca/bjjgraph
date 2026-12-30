@@ -247,7 +247,7 @@ for (const size of SIZES) {
 //   width4-film-phone-lost ......... the film back to filmLayout's, 360x740 . killed: the film shares the face's two edges (16..344)
 //   width4-padding-lost ............ the face's 44px padding gone, 390x631 .. killed: an answer runs under neither arrow
 //   width4-arrows-outside-on-phone . the phone arrow rule gone, 390x844 ..... killed: Previous is on screen
-//   width4-switch-media-early ...... the phone query at 589px, 599x760 ..... killed: Previous stands 32px inside the face
+//   width4-switch-media-early ...... the phone query at 589px, 599x760 ..... killed: Previous is on screen (v1.436.12: the card at the window's edge)
 //   width4-asking-padded ........... the padding on the asking line too ..... killed in article-order.spec.ts: the line starts at the label
 //   cardwidth-b-starts-early ....... NON-KILL under WIDTH4, equivalent: at 599px the cap binds on both sides of the reader's switch
 // WIDTH5 (v1.265.0, the owner's U154 e, 13 Nov 2026), under the build lock on a private tree, each against a green baseline:

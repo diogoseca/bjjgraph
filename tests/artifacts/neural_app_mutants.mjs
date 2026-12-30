@@ -590,10 +590,10 @@ export const controls = [
     'runs under neither arrow', [['[data-landcard].ng-landcard.ng-land-deck:not([data-land-ask]){padding-left:44px!important;padding-right:44px!important}', '[data-landcard].ng-landcard.ng-land-deck:not([data-land-ask]){padding-left:12px!important;padding-right:12px!important}']]],
   ['width4-arrows-outside-on-phone', 'card-section.spec.ts', 'at its edges \\(390x844', [],
     'Previous is on screen', [['.ng-landnav [data-land-prev]{right:auto;left:-12px}', '.ng-landnav [data-land-prev]{}']]],
-  // The phone/tablet switch at 600px is the stylesheet's own query (the reader's flush switch is equivalent there: at 599 the cap binds
-  // on both sides of it, so cardwidth-b-starts-early is a recorded non-kill under WIDTH4).
+  // The phone/tablet switch at 600px, the stylesheet's half (the reader's is cardwidth-b-starts-early, article_sections_mutants.mjs). Since v1.436.12
+  // the card at 599 is 12px from the window's edge, so an arrow outside it is off the screen, as at 390; until then it stood in a margin of 51px.
   ['width4-switch-media-early', 'card-section.spec.ts', 'at its edges \\(599x760', [],
-    'Previous stands 32px inside the face', [['@media(max-width:599px){[data-landcard]', '@media(max-width:589px){[data-landcard]']]],
+    'Previous is on screen', [['@media(max-width:599px){[data-landcard]', '@media(max-width:589px){[data-landcard]']]],
   // WIDTH5 (the owner's U154 e, 13 Nov 2026): each phone glyph in the middle of the free space on its side inside the face. Each row moves
   // one glyph 4px, or puts back the lane's 6px ride p5 shipped with (the build he saw), at one phone size each.
   ['width5-glyph-4px', 'card-section.spec.ts', 'at its edges \\(390x631', [],
