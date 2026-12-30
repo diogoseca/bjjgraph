@@ -13,7 +13,7 @@
 // touching.
 //
 // DRAWN ONCE PER DEVICE, and only for a newcomer's (`ngIntroNewcomer`). Two ways in, told apart by `how`:
-//   auto   the front page, when the app is ready to choose its first place (`ngIntroFirst`): the same moment in every group, before
+//   auto   the front page, when the app is ready to choose its first place (`ngFront`): the same moment in every group, before
 //          anything on the screen differs. These are the test. The group is known a little earlier, to this page alone (`coming`), so that
 //          its file can be fetched ahead; a page that goes before that moment has drawn nobody.
 //   asked  a page of its own (an article), when its one line "Show me how it works" would be shown. Drawn for all three groups as the

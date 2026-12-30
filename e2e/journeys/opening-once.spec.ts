@@ -1,5 +1,6 @@
 import { journey } from "../dsl"
 import { test, expect, type Page } from "@playwright/test"
+import { pressStart, rollAtOnce } from "../front-page"
 
 /**
  * THE OPENING COMES ONCE, AND TURNS ABOUT ITS PLACE (v1.422.0, the owner's pick of 23 Dec 2026).
@@ -87,6 +88,7 @@ async function open(page: Page, path: string, hold: Hold = {}) {
   if (hold.choices) await page.route("**/submission-details/*.json*", async (r) => { await late(hold.choices!); await r.continue() })
   if (hold.article) await page.route(/\/(Positions|Transitions|Submissions)\/[^.]*$/, async (r) => { if (r.request().resourceType() !== "document") await late(hold.article!); await r.continue() })
   await page.goto(path, { waitUntil: "commit" })
+  if (path === "/") await pressStart(page)
   await page.waitForFunction(() => {
     const L = (window as W).__open as W[], z = L[L.length - 1], a = (window as W).__neural
     const same = (f: W) => f.cam && f.cam.vw === z.cam.vw && f.cam.cy === z.cam.cy && JSON.stringify([f.hand, f.film, f.article]) === JSON.stringify([z.hand, z.film, z.article])
@@ -172,14 +174,16 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`${path
     await page.addInitScript(LOG)
     page.on("request", (r) => { if (/\/content\/[0-9a-f]+\.json/.test(r.url())) { first ||= "film"; asked() } })
     await page.route(/\/app\/reader\.js/, async (route) => { await Promise.race([film, new Promise((r) => setTimeout(r, 6000))]); first ||= "reader"; await route.continue() })
-    await page.goto(path, { waitUntil: "commit" })
+    await page.goto(path, { waitUntil: "commit" }); if (path === "/") await pressStart(page)
     await expect.poll(() => first, { message: "one of the two went first", timeout: 30_000 }).not.toBe("")
     expect(first, "the film's file did not wait for the reader").toBe("film")
   })
 
   test("reduced motion: no flight, and the board comes once", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" })
-    const r = await open(page, path), F = r.frames.filter((f) => f.cam && f.cam.a > 0.02), z = F[F.length - 1]
+    const r = await open(page, path); let F = r.frames.filter((f) => f.cam && f.cam.a > 0.02); const z = F[F.length - 1]
+    // (the front page's map stands at rest until the press, front-page-waits.spec.ts: those frames, all alike, and then the cut; none in between)
+    if (path === "/") F = F.slice(F.findIndex((f) => f.cam!.vw !== F[0].cam!.vw || f.cam!.cx !== F[0].cam!.cx))
     comesOnce(r)
     expect(F.length, "premise: the map was seen").toBeGreaterThan(40)
     expect(F.filter((f) => Math.abs(f.cam!.vw / z.cam!.vw - 1) > 0.001 || Math.hypot(f.cam!.cx - z.cam!.cx, f.cam!.cy - z.cam!.cy) > 0.002 * z.cam!.vw).map((f) => [f.t, Math.round(f.cam!.vw)]).slice(0, 4), "CALM: the camera stands at its rest on every frame that shows the map").toEqual([])
@@ -229,7 +233,7 @@ for (const [name, path, clocked] of [["the front page", "/", true], ["a place's 
     const look = () => page.evaluate(() => { const a = (window as W).__neural; return { answered: !!a._landQ?.answered, graded: a._landResolved || 0, stored: JSON.stringify((({ stage, srs, rec, dayLog }) => ({ stage, srs, rec, dayLog }))(JSON.parse(localStorage.getItem("bjj-neural-owner:guest:progress") || "{}").blob || { stage: {}, srs: {}, rec: {}, dayLog: {} })) } })   // (what a grade writes)
     let before: W = null
     for (let i = 0; i < 4; i++) {   // (a key takes its time to arrive: on a busy machine the board may have come first)
-      await page.goto(path, { waitUntil: "commit" })
+      await page.goto(path, { waitUntil: "commit" }); if (path === "/") await pressStart(page)
       await page.waitForFunction(() => { const a = (window as W).__neural; return a?.wrapRef?.current?.dataset.ngOpen === "faint" && a._landEl && !a._landEl.hasAttribute("data-reader-pending") && a._mc?.answer && a._mc.surface === "land" }, undefined, { timeout: 30_000, polling: "raf" })
       before = await look(); await page.keyboard.press("a")
       if ((await page.evaluate(() => (window as W).__keys))[0] === "faint") break
@@ -485,7 +489,7 @@ const gate = async (page: Page, url: string) => { let open!: () => void; const h
 for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the outline, ${path === "/" ? "the front page" : "a place's own page"}, ${size.name}`, () => {
   test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
   test("IN PLACE: from the first paint to the map alone the dots are there on every frame, and none takes a step", async ({ page }) => {
-    await page.addInitScript(STEPPED)
+    await page.addInitScript(STEPPED); if (path === "/") await rollAtOnce(page)   // (the map at rest, which comes otherwise: front-page-waits.spec.ts)
     const sheet = await gate(page, "**/static/neural/app/neural.css*"), app = await gate(page, APP), graph = await gate(page, GRAPH)
     await page.goto(path, { waitUntil: "commit" })
     const d = await outline(page), own = frameOf(d)
@@ -527,7 +531,7 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
 for (const size of SIZES) for (const path of ["/", PLACE]) for (const fps of [10, 5]) test.describe(`${path === "/" ? "the front page" : "a place's own page"}, ${size.name}, ${fps} frames a second`, () => {
   test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
   test("BY THE CLOCK: the outline is gone in 1.5 s, never wider and stronger than on the map's first frame, and none is left when the camera lands", async ({ page }) => {
-    await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED)
+    await page.addInitScript(STEPPED); await page.addInitScript(OUTLINED); if (path === "/") await rollAtOnce(page)
     await page.goto(path, { waitUntil: "commit" })
     await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
     const seen: { t: number; px: number; a: number }[] = [], late: { t: number; px: number; a: number }[] = []; let alpha = 0, landed = 0

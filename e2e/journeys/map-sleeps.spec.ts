@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { pressStart } from "../front-page"
 
 /**
  * THE MAP SLEEPS WHEN IT IS STILL (SLEEP1, v1.388.0). The owner, 7 Dec: "when nothing is moving yeah, the map should stop
@@ -184,6 +185,7 @@ async function boot(page: Page, opts: { opening?: boolean; path?: string; legend
   // concepts index, then hands it on (`fallback`)
   if (opts.held) await opts.held()
   await page.goto(opts.path || "/", { waitUntil: "commit" })
+  if (!opts.path) await pressStart(page)
   await page.waitForFunction(() => {
     const a = (window as any).__neural
     return !!(a && a._fr && a.nodes && a.nodes.length > 1000 && a.introDone)
