@@ -25,6 +25,8 @@ async function start(page: Page, path: string, throws: number, { late = 0, keep 
     if (late) await page.route("**/neural/app/reader.js*", async (r) => { await new Promise((f) => setTimeout(f, late)); await r.continue() })
     await page.addInitScript((throws) => {
       const w = window as W; w.__NG_SECTIONS__ = true; w.__NEURAL_RIG = { sections: [throws] }; w.__sent = []; w.__marks = {}; w.__looks = []
+      // what the reader watches in its pane, the draw's own watch among it (claim 2)
+      const watch = IntersectionObserver.prototype.observe; IntersectionObserver.prototype.observe = function (e) { if ((this.root as Element | null)?.matches?.(".ng-reader") && e.matches(".ng-jump,[data-reader-body]")) w.__watched = e; return watch.call(this, e) }
       w.posthog = { __loaded: true, init() {}, register(m: object) { Object.assign(w.__marks, m) }, push() {}, on() {}, capture(name: string, props: object) { w.__sent.push({ name, at: performance.now(), props }) } }
       // every look a section has ever stood on the page in, read at each change of the page
       new MutationObserver(() => { const r = document.querySelector<HTMLElement>(".ng-reader"), way = r?.querySelector(".ng-section-card") && (r.dataset.sections || "none"); if (way && w.__looks.at(-1) !== way) w.__looks.push(way) }).observe(document, { subtree: true, childList: true, attributes: true, attributeFilter: ["data-sections"] })
@@ -48,8 +50,8 @@ for (const { size, touch, view } of [{ size: { width: 390, height: 691 }, touch:
   })
 
   test("2. what the draw waits for begins at one height in both groups", async ({ page }) => {
-    const at: number[] = []; for (const [, throws, look] of GROUPS) { await start(page, PLACE, throws); expect(await looks(page), "premise").toEqual([look]); at.push(await page.evaluate(() => { const r = (window as W).__neural._reader; return Math.round((r.jump?.offsetHeight ? r.jump : r.body).getBoundingClientRect().top + r.root.scrollTop) })) }
-    expect(await page.locator(".ng-jump").isVisible(), "premise: the second has a row of names, on a phone").toBe(view === "phone"); expect(Math.abs(at[0] - at[1]), at.join(" and ")).toBeLessThanOrEqual(1)
+    const at: number[] = []; for (const [, throws, look] of GROUPS) { await start(page, PLACE, throws); expect(await looks(page), "premise").toEqual([look]); at.push(await page.evaluate(() => Math.round((window as W).__watched.getBoundingClientRect().top + (window as W).__neural._reader.root.scrollTop))) }
+    expect(await page.locator(".ng-jump").isVisible(), "premise: the second has a row of names, on a phone").toBe(view === "phone"); expect(Math.abs(at[0] - at[1]), `one height: ${at.join(" and ")}`).toBeLessThanOrEqual(1)
   })
 })
 

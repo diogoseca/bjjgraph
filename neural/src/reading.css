@@ -221,7 +221,8 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
    the row). From a density of 1.5 Chromium moves the page on a thread of its own, ahead of the script: tied to that scroll here, 0 of 89 frames
    part the two, while the pass's transform (`seat`, reader.src.js) trailed in 52 of 79, by up to 252px. Under it the page moves with the
    script's own frame: there the pass is exact (0 of 79) and this tie trailed in 11 of 76. So a browser without scroll timelines has the pass at
-   every density. No journey sees such a frame: they read the page from inside, where the two always agree. Film it again before changing this. */
+   every density. No journey sees such a frame: they read the page from inside, where the two always agree. Film it again before changing this.
+   A tie, not a motion: a general rule for reduced motion that sets `animation-duration:0s` would undo it and leave the index standing `--up` too low. */
 @supports (animation-timeline:scroll()) { @media (min-resolution:1.5dppx) {
   body { timeline-scope:--ng-page; }
   .ng-reader { scroll-timeline:--ng-page; }
