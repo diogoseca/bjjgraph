@@ -1,5 +1,6 @@
 import { test, expect, type Page } from "@playwright/test"
 import { journey } from "../dsl"
+import { pressStart } from "../front-page"
 
 /**
  * THE THREE WAYS A SECTION CLOSES (v1.438.0; neural/src/sections-look.src.js says which, reader.src.js draws them). `original` is every other journey's: a browser under
@@ -10,6 +11,7 @@ import { journey } from "../dsl"
  *   new        the accordion, and   7. on a phone, for a kind nobody has closed or opened: what one reads through starts open, what one looks things up in starts closed, and
  *              nothing is stored of it; what is stored counts, both ways; the injury risks always start open; a computer starts with all of it open   8. a closed head says in
  *              one line what is inside, from the section's own text   9. on a phone a row of the sections' names stays at the top: it says where one is, and jumps
+ *   front page 11. it keeps the address it was opened with and has it again after Back: a reload there does not take the word in over a later choice
  *   dashboard  10. the same choice is a row beside the sections' boxes: the page behind follows at once, at the section one was reading, the choice is kept, and which
  *              kinds are closed is not touched; a box says what the page shows, also of a list that starts closed
  */
@@ -156,10 +158,10 @@ for (const { width, height, touch } of SIZES) test.describe(`new, ${width}x${hei
     expect(await page.locator(".ng-jump [data-jump]").allTextContents(), "every section, in the page's order").toEqual(names)
     const at = () => page.evaluate(() => { const n = document.querySelector(".ng-jump")!, r = n.getBoundingClientRect(), lit = n.querySelector<HTMLElement>("[aria-current]"), l = lit?.getBoundingClientRect(), top = (window as W).__neural._reader.root.getBoundingClientRect().top; return { top: Math.round(r.top - top), height: Math.round(r.height), lit: lit?.dataset.jump ?? null, seen: !!l && l.left >= r.left && l.right <= r.right, over: n.contains(document.elementFromPoint(r.left + r.width * 0.6, r.top + r.height / 2)) } })
     await j.scrollTo(card("principles") + ">h2", { touch, air: 90 }); await j.readerLayoutSettled(); await expect.poll(at, "it stands at the top, over the text, and lights the one being read").toMatchObject({ top: 0, height: 44, seen: true, over: true })
-    await j.scrollTo(card("principles") + " li:last-child", { touch, air: 90 }); await expect.poll(async () => (await at()).lit).toBe("principles")
+    await j.scrollTo(card("principles") + " li:last-child", { touch, air: 90 }); await expect.poll(async () => (await at()).lit, { message: "the one being read is lit" }).toBe("principles")
     // a press on the name of a closed section, far to the right of the row: opened, and its head right under the row
     const chip = page.locator('.ng-jump [data-jump="training"]'); await chip.evaluate((e) => { e.parentElement!.scrollLeft = (e as HTMLElement).offsetLeft - 80 }); expect(await chip.getAttribute("data-closed"), "premise: closed, and the row says so").toBe("")
-    await tap(page, '.ng-jump [data-jump="training"]', touch); await j.readerLayoutSettled(); expect(await look(page, "training")).toMatchObject({ says: "true", text: true })
+    await tap(page, '.ng-jump [data-jump="training"]', touch); await j.readerLayoutSettled(); expect(await look(page, "training"), "a press on its name opens it").toMatchObject({ says: "true", text: true })
     const gap = await page.evaluate((s) => document.querySelector(s)!.getBoundingClientRect().top - document.querySelector(".ng-jump")!.getBoundingClientRect().bottom, card("training")); expect(gap, "right under the row").toBeGreaterThanOrEqual(0); expect(gap).toBeLessThan(14)
     await expect.poll(async () => (await at()).lit).toBe("training"); expect(await chip.getAttribute("data-closed")).toBe(null)
     await tap(page, ".ng-jump [data-jump-top]", touch); await expect.poll(() => page.evaluate(() => (window as W).__neural._reader.root.scrollTop), { message: "the arrow goes to the top" }).toBe(0)
@@ -184,5 +186,18 @@ for (const { width, height, touch } of SIZES) test.describe(`dashboard, ${width}
     if (phone) { await box.scrollIntoViewIfNeeded(); await box.tap(); await expect(box).toBeChecked(); expect(await stored(page, "training")).toBe(true); expect((await states(page)).training, "and opens it").toBe(true) }
     await next(page, j, "/Positions/Mount/Bottom"); expect(await way(), "kept").toBe("new")
     await settings(); await pick("Original"); expect(await way()).toBe("original"); expect(await look(page, "definition")).toMatchObject({ seen: false })
+  })
+})
+
+test.describe("the front page, 390x664", () => {
+  test.use({ viewport: { width: 390, height: 664 }, hasTouch: true, isMobile: true })
+  test("11. its address keeps the word: a reload does not take it in over a later choice", async ({ page }) => {
+    // as a visitor's page, without the harness's test mode: there the front page does not wait (front-page-waits.spec.ts)
+    await page.addInitScript(() => { (window as W).__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] } })
+    await page.route("**/*", (r) => /^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(r.request().url()) ? r.continue().catch(() => {}) : r.abort())
+    const way = page.locator('.ng-reader[data-reader-ready="true"]'), stands = () => expect(page.locator("#ng-open[data-on]"), "premise: the front page waits").toBeVisible({ timeout: 45_000 })
+    await page.goto("/?sections=accordion", { waitUntil: "commit" }); await stands(); await pressStart(page); await expect(way, "the first article").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 })
+    await page.evaluate(() => (window as W).__neural._sectionsLook.choose("new", "settings")); await page.goBack({ waitUntil: "commit" }); await stands(); expect(new URL(page.url()).search, "premise: the word is back in the bar").toContain("sections=accordion")
+    await page.reload({ waitUntil: "commit" }); await stands(); await pressStart(page); await expect(way).toBeVisible({ timeout: 45_000 }); await expect(way, "the later choice stands").toHaveAttribute("data-sections", "new")
   })
 })

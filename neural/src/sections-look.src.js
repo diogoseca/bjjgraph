@@ -9,9 +9,11 @@
 // CHOSEN BY AN ADDRESS, on any page: `?sections=original|accordion|new`, kept from then on, and `?sections=auto`, which gives the choice back.
 // The word is taken in once and leaves the address without an entry of its own. Any other word does nothing. The reader's file can come after a
 // roll on the front page has pushed another address: the one this page was opened with is read then, once a page (`TAKEN`), so that a second app
-// in the same page (a sign-in) does not take it in again over a later choice.
+// in the same page (a sign-in) does not take it in again over a later choice. The front page keeps the address it was opened with and has it again
+// after Back: a reload there, or a step back to it, does not take in a second time the word this browser took last (`a`). Opened afresh it counts.
 //
-// THE KEY, `bjj_sections`: a plain browser key, `{w, t}`: the word and its time. Never in the saved progress, where a guest's choice would make
+// THE KEY, `bjj_sections`: a plain browser key: `w` the word, `t` its time, `a` the last word an address brought, `o` an account has it, `g` and `c`
+// the test's (all below). Never in the saved progress, where a guest's choice would make
 // this browser a returning player's and take the introduction away from it. WHICH KINDS are closed stays where it always was, in the settings
 // (`readerSection.<kind>`): nothing stored is rewritten, and one put away in `original` is closed in the two others and the other way about.
 // tests/sections_look.test.mjs.
@@ -53,11 +55,11 @@ export class SectionsLook {
     try { this.store = win.localStorage; } catch (e) { /* refused: the choice lives as long as the page */ }
     try {
       const url = new URL(win.location.href), here = wordOf(url.href);
-      const word = here || !TAKEN.has(win) && wordOf(win.performance.getEntriesByType("navigation")[0].name);
+      const nav = win.performance.getEntriesByType("navigation")[0], word = here || !TAKEN.has(win) && wordOf(nav.name);
       TAKEN.add(win);
       // (by hand: `searchParams` would write the rest of the query anew)
       if (here) win.history.replaceState(win.history.state, "", url.pathname + url.search.replace(/([?&])sections=[^&]*(&|$)/, (_, lead, more) => more && lead) + url.hash);
-      if (word) this.choose(word, "address");
+      if (word && (nav?.type === "navigate" || this.read().a !== word)) this.choose(word, "address");
     } catch (e) { /* the page as it is */ }
     this.give();
   }
@@ -70,7 +72,7 @@ export class SectionsLook {
   write(v) { this.kept = v; try { const s = JSON.stringify(v); this.store.setItem(NG_SECTIONS_KEY, s); return this.store.getItem(NG_SECTIONS_KEY) === s; } catch (e) { return false; } }
   choose(word, how) {
     const a = this.app, own = a._authUserId || a._progressLocalOnly ? 1 : 0;
-    const v = { ...this.read(), w: word, t: Date.now(), o: own }; this.write(v);
+    const v = { ...this.read(), w: word, t: Date.now(), o: own, ...(how === "address" && { a: word }) }; this.write(v);
     if (own) a.set(NG_SECTIONS_SETTING, word);
     this.carry(v); a.track("neural_sections_chosen", { to: word, how, group: v.c == null ? "" : v.g });
   }

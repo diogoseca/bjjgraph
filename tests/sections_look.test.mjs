@@ -2,6 +2,7 @@
 //   1. nobody has chosen: today's sections, and nothing is stored   2. the three words of the address, each kept over a reload
 //   3. the word leaves the address: the rest of it, its state and the number of entries stay   4. `auto` gives the choice back
 //   5. any other word does nothing at all   6. the reader's file comes after the app has pushed another address: the word still counts, once
+//   6b. the front page keeps its address and gives it back: a reload or a step back does not take the same word in over a later choice
 //   7. a storage that refuses, forgets or is damaged   8. the switch   9. one module names the key, and git sees the file
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -20,10 +21,10 @@ function memory(init = {}) {
 function browser(init) {
   const store = memory(init);
   return { store, get key() { return JSON.parse(store.getItem(NG_SECTIONS_KEY)); },
-    page(href = "/Positions/Mount/Top", { opened = href, localStorage = store, state = { ngNode: 3 }, settings = {} } = {}) {
+    page(href = "/Positions/Mount/Top", { opened = href, type = "navigate", localStorage = store, state = { ngNode: 3 }, settings = {} } = {}) {
       const at = (h) => new URL(h, "https://site.test").href, writes = [];
       const location = { get href() { return at(this.now); }, now: href };
-      const win = { location, localStorage, performance: { getEntriesByType: (t) => t === "navigation" ? [{ name: at(opened) }] : [] },
+      const win = { location, localStorage, performance: { getEntriesByType: (t) => t === "navigation" ? [{ name: at(opened), type }] : [] },
         history: { state, replaceState: (s, t, u) => { writes.push(["replace", s, u]); location.now = u; }, pushState: () => { writes.push(["push"]); } } };
       const app = { settings, get(k, d) { return this.settings[k] ?? d; }, track() {} };
       return { win, app, writes, look: new SectionsLook(app, win) };
@@ -68,6 +69,14 @@ test("6. the reader's file comes after the app has pushed another address: the w
   assert.equal(p.look.look(), "accordion"); assert.deepEqual(p.writes, [], "the address that stands now has no word to lose");
   p.look.choose("new"); const again = new SectionsLook(p.app, p.win);   // a sign-in mounts a second app in the same page
   assert.equal(again.look(), "new", "not taken in a second time over a later choice");
+});
+
+test("6b. a page that kept its address: the same word is not taken in a second time over a later choice", () => {
+  for (const type of ["reload", "back_forward"]) {
+    const b = browser(), again = () => b.page("/Positions/Mount/Top", { opened: "/?sections=accordion", type }); again(); assert.equal(b.key.w, "accordion", type + ": a first time it counts");
+    b.page("/").look.choose("new", "settings"); assert.equal(again().look.look(), "new", type); assert.deepEqual(b.page("/Positions/Mount/Top?sections=accordion", { type }).writes.length, 1, "the bar is cleared all the same"); assert.equal(b.key.w, "new");
+    assert.equal(b.page("/Positions/Mount/Top", { opened: "/?sections=original", type }).look.look(), "original", "another word counts"); b.page("/").look.choose("new", "settings"); assert.equal(b.page("/?sections=original").look.look(), "original", "and the same one, opened afresh");
+  }
 });
 
 test("7. a storage that refuses, forgets or is damaged", () => {
