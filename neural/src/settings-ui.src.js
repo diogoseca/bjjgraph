@@ -513,6 +513,9 @@ renderSettings() {
       }
       sf.appendChild(sfNote);
       sec.appendChild(sf);
+      // THE FRONT PAGE WAITS (v1.437.0, opening.src.js), and who wants the roll at once says so here. A key of its own, off by default; its default is
+      // read as the app reads it at its start (on in test mode).
+      sec.appendChild(this.settingRow("Start rolling when I open the app", "Off: the front page shows the whole map, and a roll starts when you press its button, or after eight seconds.", [["On", true], ["Off", false]], "rollOnOpen", this.isTest(), null, true));
       // HIDDEN MOVES (v1.255.0, owner U115-U116): the dealt row's names and films stay face down
       // until you look, and each look asks "Did you get it?". One boolean key, off by default
       // (a settings key can never be deleted, CLAUDE.md §6.6). Since v1.266.0 a move you know stays face up until it is

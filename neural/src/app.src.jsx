@@ -771,7 +771,7 @@ class Component extends DCLogic {
   clearTimers() {
     this._chainEnd(false);   // OPP1: every way elsewhere ends the opponent's chain (its lifters, `_chainOn`)
     this._chainBackTo = null;
-    if (this._rewardAfter != null) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
+    if (this._rewardAfter != null) { this._rewardAfter = null; this._rewardSoon(); }
     // A LANDING'S LIGHTS THAT ARE STILL ON THEIR WAY (`ripples`; the light of the move that landed can take seconds, `_moveLands`) HURRY HOME
     // from where they are, in 0.3 s: at a press the last one is there as the next sets out from that place (0.38 s, the hold in
     // `updateTravel`). One light after the other, none cut off, none left lying (v1.433.0)
@@ -1919,10 +1919,14 @@ class Component extends DCLogic {
     { const k = NG_LEGAL_PAGE.exec(location.pathname); if (k) { this._legalHold = true; this.openLegal(k[1], { arrival: true, hash: location.hash }); } }
     // THE INTRODUCTION (v1.430.0): asked for beside the graph, so that a newcomer's first landing on the front page is the story's own
     // place. `_introHold` is asked by updateCamera when it is ready to choose that place. For this file the opening waits no longer than it
-    // may take by itself, and the visit then has none; `ngIntroFirst` lays its own over it, with its own limit, and lets go.
-    if (location.pathname === "/" && ngIntroWanted(this)) {
+    // may take by itself, and the visit then has none; `ngFront` lays its own over it, with its own limit, and lets go.
+    // EVERYBODY ELSE MEETS THE MAP AT REST, and a button that fills in eight seconds (v1.437.0, opening.src.js): the same request, the same limit, so a
+    // file that does not come leaves the roll that starts by itself, as before. "Start rolling when I open the app" (Settings, Rolling) asks for
+    // neither; in test mode it stands on by default, so a journey that boots there has its roll at once.
+    const story = ngIntroWanted(this);
+    if (location.pathname === "/" && (story || !this.get("rollOnOpen", this.isTest()))) {
       this._introHold = (t) => t < NG_CAM_OPEN_PICK;
-      import(this._appAsset("intro.js")).then((m) => m.ngIntroFirst(this)).catch(() => {});
+      import(this._appAsset(story ? "intro.js" : "opening.js")).then((m) => m.ngFront(this)).catch(() => {});
     }
     let data = null, graphBytes = null;
     this._loadHandOdds();   // beside the graph, so that the first hand can be dealt sorted
@@ -3395,7 +3399,7 @@ class Component extends DCLogic {
       // A hand that ended closes its move's theater quietly (`_closeChoiceWatch(false)`): no pause restored, no focus.
       if (!quiet) { restore = onClose; if (source.isConnected) source.focus({ preventScroll: true }); }
       // D-326's release, the same microtask as clearExecution's: the held notice gets its full time now.
-      if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward());
+      this._rewardSoon();
     }
     if (card._loop) { clearInterval(card._loop); card._loop = null; }
     if (card._player) { try { card._player.destroy(); } catch (e) {} card._player = null; }
@@ -5397,8 +5401,8 @@ class Component extends DCLogic {
     job();
     if (n >= 0 && !at.isConnected && document.activeElement === document.body) list.querySelectorAll(sel)[n]?.focus({ preventScroll: true });
   }
-  // member graph nodes, resolved once per concept against the ingested id index (systemNodeIdxs
-  // is the same shape one payload over — a concept lights the techniques its author linked).
+  // member graph nodes of a concept or a System (`systemNodeIdxs`), resolved once per item against the ingested id index:
+  // it lights, and points the camera at, the techniques its author linked.
   conceptNodeIdxs(c) {
     if (!c) return [];
     if (!c._idxs) {
@@ -10424,6 +10428,9 @@ class Component extends DCLogic {
   _mapPlayer() { if (!this.deckShown) this.toggleExplorer(); }
   /** the map's play: Master the game, as the slab opens it (a session already under way is shown again) */
   _mapPlay() {
+    // (before the map's data its press is remembered, as the drawer's and the search's are: EARLY1, `openPane`. Until v1.437.0 it opened the drawer
+    // at once, and `ingest` then took the drawer for shut while it stood there: Esc did nothing, and nothing led on)
+    if (!Array.isArray(this.nodes)) return this._setEarlyOpen({ call: "play" });
     if (this._session?.practice && !this.deckShown) { this.deckReady = true; this.deckOpen = true; this.applyDeckVisibility(); }
     this.openPlanSession("due", undefined, "map");
   }
@@ -11298,6 +11305,7 @@ class Component extends DCLogic {
     if (p.page !== location.pathname || (this.deckShown && p.call !== "search")) return;
     if (p.call === "search") this.openSearchPane(p.via);
     else if (p.call === "logo") this.toggleExplorer();
+    else if (p.call === "play") this._mapPlay();
     else this.openPane(p.view);
   }
   // AN EMPTY QUERY ON A REFERENCE PAGE SHOWS THAT PAGE'S ENTRY, HOWEVER IT BECAME EMPTY (REFSEARCH-R1, the orchestrator's
@@ -11319,8 +11327,8 @@ class Component extends DCLogic {
   // back: a press that seems dead invites the second press that takes it back (the reader of #432, its note)
   _setEarlyOpen(p) {
     this._earlyOpen = p ? { ...p, page: location.pathname } : null;
-    for (const el of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search") || []) {
-      if (p && el.classList.contains(p.call === "search" ? "ng-search" : "ng-logo")) el.setAttribute("aria-busy", "true");
+    for (const el of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search,.ng-mapyou-play") || []) {
+      if (p && el.classList.contains({ search: "ng-search", play: "ng-mapyou-play" }[p.call] || "ng-logo")) el.setAttribute("aria-busy", "true");
       else el.removeAttribute("aria-busy");
     }
   }
@@ -11888,21 +11896,7 @@ class Component extends DCLogic {
     for (const s of this.systems) if (s && s.id) this._systemsById[s.id] = s;
     this._afterPress(() => { if (this.deckShown && this._viewMode === "explore") this._renderPaneBody(); }); // payload can land after the pane is already up
   }
-  // member graph nodes, resolved once per system against the ingested id index
-  systemNodeIdxs(s) {
-    if (!s) return [];
-    if (!s._idxs) {
-      const out = [];
-      for (const id of (Array.isArray(s.nodes) ? s.nodes : [])) {
-        const i = this._idIndex ? this._idIndex.get(id) : null;
-        // a system's roster is authored gi-first; lighting a member the ruleset removed would
-        // point the camera at an orb that is not drawn. Released per-system by `setGiMode`.
-        if (i != null && this.nodes[i] && this.rsAllows(this.nodes[i]) && out.indexOf(i) < 0) out.push(i);
-      }
-      s._idxs = out;
-    }
-    return s._idxs;
-  }
+  systemNodeIdxs(s) { return this.conceptNodeIdxs(s); }
   async openSystem(id, retry = false) {
     if (this.__ngDestroyed) return null;
     // Reading can already own the graph highlight. A newly opened study pane
@@ -15604,11 +15598,13 @@ class Component extends DCLogic {
     if (!this._sessionShown()) this._sessionNodes = null;
     this._beltTest = null;   // a capstone left by the close is cancelled cleanly, no attempt and no belt (CAP1, `rollFromPosition`)
   }
+  /** The next reward's notice, in a microtask: whatever begins in the same breath can still hold it. */
+  _rewardSoon() { if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
   /** `_rewardBare`'s lifter on a roll beginning (`startRoll`, `rollFromPosition`): the held notice shows, its full time. */
   _noticesBack() {
     if (!this._rewardBare) return;
     this._rewardBare = false;
-    if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward());
+    this._rewardSoon();
   }
   _enterRoam() {
     if (this._roam) return;
@@ -19101,8 +19097,12 @@ class Component extends DCLogic {
     if (this._residencyHold) this._residencyHold.dirty = true;
     else this._gameValueChanged("option-odds");
     if (this._defendSub != null) { this.refreshEscapeOdds(); return; } // defense window: the tray holds ESCAPE cards
+    this._paintThreatOdds();
+  }
+  /** The numbers on the opponent's cards; a player's own belong to the stamped choice view (`paintChoiceValues`). */
+  _paintThreatOdds() {
     for (const oc of (this._optionCards || [])) {
-      if (!oc.opt.threat) continue; // player immediate values belong to the stamped choice view
+      if (!oc.opt.threat) continue;
       const el = oc.card.querySelector(".ngodds"); if (!el) continue;
       const chance = this.choiceChance(oc.opt), pct = chance == null ? null : Math.round(chance * 100);
       el.textContent = pct == null ? "—" : String(pct);
@@ -21509,14 +21509,7 @@ class Component extends DCLogic {
   refreshEscapeOdds() {
     this._gameValueChanged("escape-odds");
     if (this._defendSub == null) return;
-    for (const oc of (this._optionCards || [])) {
-      if (!oc.opt.threat) continue;
-      const el = oc.card.querySelector(".ngodds"); if (!el) continue;
-      const chance = this.choiceChance(oc.opt), pct = chance == null ? null : Math.round(chance * 100);
-      el.textContent = pct == null ? "—" : String(pct);
-      el.style.color = this.choiceOddsColor(pct, oc.opt.threat);
-      this._paintEdge(oc);
-    }
+    this._paintThreatOdds();
   }
   pickFirstEscape() { const p = this._optPick, l = this._optList; if (p && l && l.length) p(l[0]); }
 
@@ -22610,7 +22603,7 @@ class Component extends DCLogic {
     const kept = !!keepShownSession && this._studyShown();   // EARLY1; the quiz in the open drawer too (v1.425.4)
     if (!kept) this._cancelCheckpoint(); // and never a stale checkpoint quiz
     this._combo = 0; this._landPending = false; this._updateComboChip(); // momentum is per-MATCH: a new roll starts cold
-    this.track("neural_roll_started", {});
+    this.track("neural_roll_started", { by: opening?.by });   // (the front page's first roll: "auto", by itself; "button" or "clock", opening.src.js)
     // the roll that just ended becomes a PAST roll here — archive, clear, repaint (_closeRoll)
     this._closeRoll();
     this._roam = false; // any fresh roll leaves free roam
@@ -23494,7 +23487,7 @@ class Component extends DCLogic {
     this._execution = null;
     // D-326: the held reward shows once the move lands. A microtask, so a
     // startExecution that clears its predecessor keeps holding it.
-    if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward());
+    this._rewardSoon();
     this._sweep = null;
     this._bandBot = null;
     if (ex.card) ex.card.remove();
@@ -24100,7 +24093,7 @@ class Component extends DCLogic {
     // OPP1-R1 (the orchestrator's ruling 3): a reward notice held through his turn shows once the hand has SETTLED,
     // NG_CHAIN.settle later, not at the same moment; if he presses first, his exchange holds it (startExecution, D-326)
     // and it shows after that exchange. A way elsewhere (`clearTimers`, `settle` false) shows it at once, as before.
-    if (!settle) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); return; }
+    if (!settle) { this._rewardAfter = null; this._rewardSoon(); return; }
     this._rewardAfter = this.now + NG_CHAIN.settle;
     this.after(NG_CHAIN.settle, () => { this._rewardAfter = null; if (this.showNextChallengeReward && !this._challengeRewardActive) this.showNextChallengeReward(); });
   }
@@ -24886,7 +24879,7 @@ class Component extends DCLogic {
       || this.currentPos != null || this.camHeld()) return null;
     this._openBoot = true;   // this boot's intro hands over on the opening's clock (NG_CAM_OPEN_PICK), even once the token is gone
     this._drawAhead();
-    return (this._camOpen = { pick: null, cancelled: false });
+    return (this._camOpen = { pick: null, cancelled: false, by: "auto" });
   }
   /** The reader is seating a place's own page (`rollFromPosition`) while its opening is under way: the seat is part of it, and ends
    *  nothing of it. The app's own mark, never the reader's: the build renames the reader's own fields (READER_ONLY_PROPS). */
@@ -24928,7 +24921,7 @@ class Component extends DCLogic {
    *  draw the same curve; `_camStep` only records it. Everything the board and the heading need
    *  (the rise's progress, the node's remaining rise, the old node's descent) is left on `op`. */
   _openingPose(op) {
-    const W = this.W || 1200, H = this.H || 800, t = this.now;
+    const W = this.W || 1200, H = this.H || 800, t = this.now, { x = this.gcx, y = this.gcy } = op;   // (the middle of its zoom: the graph's, or where the map rested, opening.src.js)
     const lstar = Math.log(this.graphW * this.ROLL_ZOOM);   // the landing width before there is a node
     const sm = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * x * (x * (x * 6 - 15) + 10); };
     if (op.t0 == null && !op.restart) {   // a first opening's first frame: a place's own page knows its place, the front page draws it soon (updateCamera)
@@ -24944,7 +24937,7 @@ class Component extends DCLogic {
     if (lost > 0) { op.t0 += lost; if (op.land) { op.pick += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; } }
     // the whole map comes slowly closer about its centre until there is a place; then one zoom of NG_CAM_OPEN_LAND, from that speed
     const Lp = op.L0 - NG_CAM_OPEN_V0 * (op.L0 - lstar) / NG_CAM_OPEN_LAND * ((op.pick ?? t) - op.t0);
-    if (op.pick == null) return { x: this.gcx, y: this.gcy, w: Math.exp(Lp) };
+    if (op.pick == null) return { x, y, w: Math.exp(Lp) };
     op.land ??= op.pick + NG_CAM_OPEN_LAND;
     // the node named at the pick stays the subject even if the landing canonicalises the seat; a page's, once seated, is the one it lights
     const at = op.url && this.focusIdx >= 0 ? this.focusIdx : op.idx ?? (op.idx = this.currentPos), n = this.nodes && this.nodes[at]; if (!n) return null;
@@ -24970,7 +24963,7 @@ class Component extends DCLogic {
     if (!op.restart) {
       // THE FIRST OPENING (NG_CAM_OPEN_GLIDE). The place goes from where the zoom about the centre has it to its landing point,
       // smootherstep: at 0 it is that zoom, speed and all; from the glide's end it IS the landing point, whatever the width
-      const k = sm((t - op.pick) / NG_CAM_OPEN_GLIDE), l = lstar + k * (G.l - lstar), w = Math.exp(Lp + (l - Lp) * ngOpenZoom((t - op.pick) / NG_CAM_OPEN_LAND, NG_CAM_OPEN_V0, NG_CAM_OPEN_UP)), C = scr(q, { x: this.gcx, y: this.gcy, w });
+      const k = sm((t - op.pick) / NG_CAM_OPEN_GLIDE), l = lstar + k * (G.l - lstar), w = Math.exp(Lp + (l - Lp) * ngOpenZoom((t - op.pick) / NG_CAM_OPEN_LAND, NG_CAM_OPEN_V0, NG_CAM_OPEN_UP)), C = scr(q, { x, y, w });
       return { x: q.x - (C.x + (P1.x - C.x) * k - W / 2) * w / W, y: q.y - (C.y + (P1.y - C.y) * k - H / 2) * w / W, w };
     }
     if (!op.ov) this._openRestartPath(op);

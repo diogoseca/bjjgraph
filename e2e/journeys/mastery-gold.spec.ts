@@ -2,6 +2,7 @@ import { expect, test, type Page, type TestInfo } from "@playwright/test";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { journey } from "../dsl";
+import { pressStart } from "../front-page";
 
 /**
  * Production cache + draw, real mouse Settings/grade controls, and owned persistence.
@@ -164,7 +165,7 @@ test("overview mixes both halves without ever opening Settings", async ({ page }
   });
   await page.route(moduleURL,async r=>{await gate;await r.continue();});
   try {
-    await page.goto("/",{waitUntil:"commit"});
+    await page.goto("/",{waitUntil:"commit"}); await pressStart(page);
     await expect(page.locator("[data-tech]").first()).toBeVisible({timeout:180000});
     await expect.poll(()=>page.evaluate(()=>!!(window as any).__neural?._mapPaintReady)).toBe(true);
     expect(await page.evaluate(()=>{

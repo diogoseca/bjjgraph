@@ -6,10 +6,11 @@
 //   6. what a move does is said in one short line   7. a story that breaks gives the page back   8. a slow file, and what was begun meanwhile
 //   9. a card played or a question answered where no story stands ends the one left in the middle   10. a telling that has left the test (`light`,
 //   `film`, `map`), or no group's name at all: asked for in the address, and held by a device, the app opens as it always does
+//   11. the front page waits (v1.437.0): whom no story is meant for gets the map at rest, asked for from here; the stand-in's app begins at once, as in test mode
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { Intro, ngIntro, ngIntroFirst, ngIntroLine } from "../neural/src/intro.src.js";
+import { Intro, ngFront, ngIntro, ngIntroLine } from "../neural/src/intro.src.js";
 import { IntroDevice } from "../neural/src/intro-draw.src.js";
 
 const PLAY = Intro.prototype.play;   // (`device` lays a stand-in over it)
@@ -29,11 +30,11 @@ function device() {
       globalThis.document = { createElement: node, body: { dataset: { slug } }, head: { append: (l) => d.ahead.push([l.rel, l.href]) } };
       performance.getEntriesByType = () => [{ type: reload ? "reload" : "navigate" }];
       globalThis.__fetched = (name) => { d.fetched.push([name, d.key?.r]); };
-      const a = { _returningVisitor: () => false, _auth: () => null, rng: () => rng, _reducedMotion: () => false, posNodeForId: () => 0, nodes: [{}], wrapRef: { current: { dataset: {} } }, modalRef: { current: { style: {} } }, _introHold: (t) => t < 1.3, __ngRoot: { append: (l) => d.lines.push(l) },
+      const a = { get: (key, v) => v, isTest: () => true, _returningVisitor: () => false, _auth: () => null, rng: () => rng, _reducedMotion: () => false, posNodeForId: () => 0, nodes: [{}], wrapRef: { current: { dataset: {} } }, modalRef: { current: { style: {} } }, _introHold: (t) => t < 1.3, __ngRoot: { append: (l) => d.lines.push(l) },
         track(e, p) { w.posthog.capture(e, p); }, _appAsset: (f) => "data:text/javascript," + encodeURIComponent(`globalThis.__fetched("${f}");${file};//${++files}`), ...app };
       const p = { a, rolled: null, frame(t) { if (!a.introDone && !a._introHold?.(t)) { a.introDone = true; p.rolled = t; } return p.rolled; } };
       Intro.prototype.play = async function (make, passed, first) { d.played.push([make, passed, first, a.introDone, a._introHold]); d.story = this; };   // what it shows is the journey's
-      p.done = slug === "index" && !now ? ngIntroFirst(a) : ngIntro(a, look, now);
+      p.done = slug === "index" && !now ? ngFront(a) : ngIntro(a, look, now);
       return p;
     } };
   return d;
@@ -191,4 +192,23 @@ test("10. a telling that has left the test, or a name nobody knows: in the addre
       d.store.setItem(KEY, JSON.stringify({ ...d.key, d: 0 })); const a = article(), fx = () => {}; await d.page({ slug: "Positions/Mount", reload: true, app: { ...a.app, fx } }).done; assert.deepEqual([a.r.game.kids, d.sent, d.key.d], [[], [], 1], what + ": no line on an article, a reload neither"); assert.equal(Object.hasOwn(d, "story"), false);
     }
   }
+});
+
+test("11. the front page waits: `today` gets the map at rest and is drawn at its own moment, a story never does, and without that file all goes on as before", async () => {
+  const waits = (rest = "globalThis.__rest.push(ready)", more) => { globalThis.__rest = []; const asked = []; return { asked, get: () => false, _appAsset: (f) => (asked.push(f), "data:text/javascript," + encodeURIComponent(f === "opening.js" ? `export const ngFront = (app, ready) => { ${rest} };//${++files}` : HANGS + "//" + ++files)), ...more }; };
+  const d = device(), w = waits(), p = d.page({ rng: 0.1, app: w }); await tick(20);
+  assert.deepEqual([w.asked, d.sent, d.store.getItem(KEY)], [["opening.js"], [], null], "asked for at once; nobody is drawn while the map is on its way"); assert.equal(__rest.length, 1);
+  __rest[0](); await p.done; assert.deepEqual([d.sent, d.key.g, d.key.d], [["drawn"], "today", 1]);
+  // (the button pressed before that moment: the roll begins in the same breath, and they are drawn all the same)
+  const b = device(), q = b.page({ rng: 0.1, app: waits("globalThis.__rest.push(() => { ready(); app.currentPos = 3; })") }); await tick(20); __rest[0](); await q.done; assert.deepEqual(b.sent, ["drawn"]);
+  const o = device(), r = o.page({ rng: 0.1, app: waits(undefined, { deckShown: true }) }); await tick(20); __rest[0](); await r.done; assert.deepEqual([o.sent, o.store.getItem(KEY)], [[], null], "nor one who has begun something of their own");
+  // the visit after it: the introduction is over, and the map rests again
+  const w2 = waits(), again = d.page({ app: w2 }); await tick(20); await again.done; assert.deepEqual([w2.asked, __rest.length, d.sent], [["opening.js"], 1, ["drawn"]]);
+  for (const rng of [0.6, 0.9]) { const e = device(), v = waits(), s = e.page({ rng, app: v }); await tick(5); s.frame(1); await tick(20); assert.deepEqual([v.asked.includes("opening.js"), e.sent], [false, ["drawn"]], "a story comes instead of it"); }
+  // a name nobody knows in the address: the map waits as for everybody, and nobody is drawn; a story left in the middle stays as it was
+  for (const look of ["nonsense", "film", ""]) for (const key of [null, { g: "watch", how: "auto", s: 3, b: 1, r: 1, c: 2, l: 0, d: 0, p: "0000000" }]) {
+    const x = device(), v = waits(); if (key) x.store.setItem(KEY, JSON.stringify(key)); await x.page({ look, app: v }).done;
+    assert.deepEqual([v.asked, __rest.length, x.sent, x.store.getItem(KEY)], [["opening.js"], 1, [], key && JSON.stringify(key)], JSON.stringify(look) + ": as with no name at all, and no roll by itself");
+  }
+  const n = device(), gone = n.page({ rng: 0.1, app: waits("throw new Error('gone')") }); await tick(20); assert.equal(gone.frame(0.4), null); await tick(20); await gone.done; assert.deepEqual([n.sent, gone.frame(0.5)], [["drawn"], 0.5], "no such file: the roll starts by itself");
 });
