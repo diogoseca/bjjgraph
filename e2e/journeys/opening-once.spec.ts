@@ -482,9 +482,9 @@ const OUTLINED = () => {
   const w = window as W, P = CanvasRenderingContext2D.prototype as W, real = P.stroke; w.__outlined = []
   P.stroke = function (...a: W[]) { if (this === w.__neural?.ctx && this.lineCap === "round" && this.lineWidth === 18) w.__outlined.push({ px: 18 * this.getTransform().a / devicePixelRatio, a: +/([\d.]+)\)$/.exec(String(this.strokeStyle))![1] }); return real.apply(this, a) }
 }
-const GRAPH = "**/static/neural/graph-data*.json*", APP = "**/static/neural/app/neural.js*"
+const GRAPH = /\/static\/neural\/(app\/)?graph-data[^/]*\.json/, APP = "**/static/neural/app/neural.js*"
 const status = (page: Page) => page.getByRole("status").filter({ hasText: "Loading the graph" })
-const gate = async (page: Page, url: string) => { let open!: () => void; const held = new Promise<void>((r) => { open = r }); await page.route(url, async (r) => { await held; await r.continue().catch(() => {}) }); return open }
+const gate = async (page: Page, url: string | RegExp) => { let open!: () => void; const held = new Promise<void>((r) => { open = r }); await page.route(url, async (r) => { await held; await r.continue().catch(() => {}) }); return open }
 
 for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the outline, ${path === "/" ? "the front page" : "a place's own page"}, ${size.name}`, () => {
   test.use({ viewport: { width: size.width, height: size.height }, hasTouch: size.touch, isMobile: size.touch })
