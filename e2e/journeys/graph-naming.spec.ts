@@ -1,4 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
+import { near } from "../place-framing";
 import { heldReward, journey } from "../dsl";
 
 type Any = any;
@@ -703,12 +704,9 @@ test("a qualified technique name is drawn as two lines, not one long one", async
   await j.advance(6000)
 
   // Pixel differences need the same camera for both frames. The arrival flight can
-  // still be settling after the content is revealed; take a lease at its current view.
-  await page.evaluate(() => {
-    const a = (window as any).__neural
-    a.holdCamera()
-    a.camTarget = { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw }
-  })
+  // still be settling after the content is revealed; take a lease on a view of our own
+  // (v1.439.0: was the arrival's own, which has the place's moves all around it now).
+  await near(page, j)
 
   // a technique pair with a real qualifier, well clear of other nodes in its own label bands
   const pick = await page.evaluate(() => {

@@ -86,6 +86,8 @@ async function read(page: Page, at: number[], still = false) {
     const map = (px: number, py: number) => { const k = Math.floor(px / 2) * 1000 + Math.floor(py / 2); if (!bare.has(k)) { const e = document.elementFromPoint(px, py); bare.set(k, a._onMap(e) || !!e?.closest("[data-seat-star]")) }; return bare.get(k) && !names.some((b: any) => px > b.l && px < b.r && py > b.t && py < b.b) }
     const ways = a._ways.map((w: any) => { const [u, v] = [(w.x - a.cam.cx) * sc + a.W / 2, (w.y - a.cam.cy) * sc + a.H / 2], L = Math.hypot(u - x, v - y), c = a.__col.call(a, w.n); return { id: w.n.id as string, out: w.k > 0, r: w.r as number, L, ux: (u - x) / L, uy: (v - y) / L, seen: 0, lift: 0, lum: 0.55 * grey(c.r, c.g, c.b) + 0.45 * 255, seq: [] as { t: number; u: number[]; own: number[] }[] } })
     for (const w of ways) for (let u = a.nodes[a.focusIdx].r * a._nodeK * sc; u < w.L - 4; u += 2) { const px = x + w.ux * u, py = y + w.uy * u; if (px < 0 || py < 0 || px >= a.W || py >= a.H) break; if (map(px, py)) w.seen += 2 }
+    // (which way a light runs is read off its colour: at full strength, also on a way IN, which is weaker while the rest of the map is dim, v1.439.0)
+    const dims = a._dims, weak = dims?.low; if (dims) dims.low = 1
     const low = Math.ceil(Math.min(a.H, ...[...document.querySelectorAll(".ng-optionrow")].map((e) => e.getBoundingClientRect().top).filter((t) => t > y)) * d)   // (the layer down to the hand)
     const under = a.ctx.getImageData(0, 0, cv.width, low).data
     a._zz = null; const raf = window.requestAnimationFrame; let loop: any = null, tick = performance.now()
@@ -115,6 +117,7 @@ async function read(page: Page, at: number[], still = false) {
       }
       own.forEach((us, i) => { us.sort((p, q) => p - q); const runs: number[][] = []; for (const u of us) { const r = runs[runs.length - 1]; if (r && u - r[r.length - 1] < 1.6) r.push(u); else runs.push([u]) } ways[i].seq.push({ t, u: put[i], own: runs.filter((r) => r.length > 1).map((r) => (r[0] + r[r.length - 1]) / 2) }) })
     }
+    if (dims) dims.low = weak
     delete g.beginPath; delete g.moveTo; delete g.lineTo; window.requestAnimationFrame = raf; a._zz = zz; a._touchT = still ? touch : a.now; a.requestFrame("probe")
     return ways as { id: string; out: boolean; r: number; L: number; ux: number; uy: number; seen: number; lift: number; seq: { t: number; u: number[]; own: number[] }[] }[]
   }, { at, still })

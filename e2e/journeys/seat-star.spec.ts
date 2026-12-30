@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test"
+import { near } from "../place-framing"
 import { heldReward, journey } from "../dsl"
 
 // Capture belongs to the graph seat and survives dismissal of the question card.
@@ -423,7 +424,7 @@ test.describe("1440x900, a hovered pair's star and a resize", () => {
   }
 
   test("a hovered pair's star whose menu touches its own label: the menu stays, its star where it was pressed; an orb hovered meanwhile gets no label", async ({ page }) => {
-    const j = await arrive(page)
+    const j = await arrive(page); await near(page, j)   // (a pair whose menu leaves the seat's name alone: a near place)
     const { o: hit, sel, at0 } = await pressPairWhere(j, page, (p) => p.touchesOwn && !p.hidesSeat, "touches its own label and leaves the seat's name alone")
     await settle(j, page, 2000)
     await expect(page.locator("[data-list-picker]"), "still open two seconds after the press").toBeVisible()

@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { STILL } from "../place-framing"
 import { journey } from "../dsl"
 
 /** THE MAP'S GOLD, BY THE INK (v1.280.0, GOLD1; the owner's U183 a, "Gold outlines on the map: yes, build it as drawn").
@@ -212,7 +213,7 @@ for (const vp of [{ width: 1440, height: 900, touch: false, dpr: 2 }, { width: 3
     test(`by the ink: the orb's own colour in every state at every size; gold outside with a Yes, inside with the questions answered (${vp.width}, dpr ${vp.dpr})`, async ({ page }) => {
       test.setTimeout(240_000)
       const j = journey(page)
-      await j.boot("/")
+      await j.boot("/", STILL)
       await j.land("Mount Top")
       const r = await shoot(page)
       console.log(`[map-gold] ${vp.width} dpr ${vp.dpr}: ${r.specimens.length} specimens, ${r.out.length} sizes, canvas dpr ${r.dpr}`)

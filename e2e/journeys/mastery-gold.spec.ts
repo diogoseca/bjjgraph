@@ -1,4 +1,5 @@
 import { expect, test, type Page, type TestInfo } from "@playwright/test";
+import { STILL } from "../place-framing";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { journey } from "../dsl";
@@ -134,7 +135,7 @@ async function renderedOff(page: Page, info: TestInfo, phase: string, stored = f
 }
 
 test("rendered Off focus and resting glow preserve the player perspective", async ({page},info) => {
-  const j=journey(page); await j.boot("/"); await j.land("Mount Top"); await ready(page);
+  const j=journey(page); await j.boot("/", STILL); await j.land("Mount Top"); await ready(page);
   await renderedOff(page,info,"default-off");
   // v1.280.0: was "On then Off by mouse" (the row is gone); now the stored key On, as the row left it for a player
   expect(await storeOn(page)).toBe(true);
@@ -324,7 +325,7 @@ test("a real landing-card grade that completes the deck turns the map's test on 
 test("a delayed palette import with the stored key On paints only the base site mix", async ({ page },info) => {
   const j=journey(page); let release!:()=>void;
   const gate=new Promise<void>(r=>{release=r;});
-  await j.boot("/",{beforeNavigate:async()=>{await page.route(moduleURL,async r=>{await gate;await r.continue();});}});
+  await j.boot("/",{...STILL,beforeNavigate:async()=>{await page.route(moduleURL,async r=>{await gate;await r.continue();});}});
   await j.land("Mount Top");
   try {
     await openSettings(page,j);

@@ -44,6 +44,7 @@
 // faithful harness needs rewrite rules, a different server, or a tree without the duplicates.
 // None of those is measured yet; quartz-cto is not naming a fix until one is.
 import { test, expect, type Page } from "@playwright/test"
+import { expectPlaced, near } from "../place-framing"
 import { journey } from "../dsl"
 
 type Any = any
@@ -294,6 +295,7 @@ test("the hit-test reads where the orb is drawn, not where it is stored", async 
   const j = journey(page)
   await bootContent(page, j, AT)
   await settle(page, j)
+  await near(page, j)   // (the lift grows with the zoom)
 
   const g = await geometry(page)
   const other = g.partner!
@@ -583,6 +585,7 @@ test("hovering any pair names it once, on the midline, with the role on the hove
   const j = journey(page)
   await bootContent(page, j, AT)
   await settle(page, j)
+  await near(page, j)   // (away from the hand's own moves, which are named without being pointed at)
 
   const o = await otherPair(page)
   expect(o.lodK, "the graph is at split scale, where a pair has two orbs").toBeGreaterThan(0.5)
@@ -766,50 +769,29 @@ test("zoomed out, a pair is one site again and the group stands down", async ({ 
  * Desktop is deliberately untouched: there is room to the right either way, and 44% is the reading
  * bias ("every name hanging off a node runs left-to-right FROM it") which nothing here overturns.
  */
-test("the phone frames the orb AND its name, centred together", async ({ page }) => {
+/** what a phone shows of the place it stands at: its written name against the width the name asks for */
+const nameWhole = async (page: Page, where: string) => {
+  const p = await expectPlaced(page, where)
+  const asks = await page.evaluate(() => { const a: any = (window as any).__neural; return a._labelWidthPx(a.nodes[a.focusIdx]) as number })
+  return { ...p, asks, written: p.name.r - p.name.l }
+}
+// v1.439.0: was "...centred together": the block of the orb and its name in the middle of the screen, the orb left of it. The place shares the picture
+// with its moves now, on whichever side of the screen their names fit, and its name takes the side where it is whole.
+test("the phone frames the orb AND its name", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   const j = journey(page)
   await bootContent(page, j, AT)
   await settle(page, j)
-
-  const block = (p: Page) =>
-    p.evaluate(() => {
-      const a: any = (window as any).__neural
-      const scale = a.W / a.cam.vw
-      const K = Math.max(0.4, Math.min(1, a.cam.vw / (a.graphW * 0.5)))
-      const f = a.nodes[a.focusIdx]
-      const partner = f.pi >= 0 ? a.nodes[f.pi] : null
-      const mid = a.pairMid(f)
-      const sx = (mid.x - a.cam.cx) * scale + a.W / 2
-      // the focus mark is 1.28x the orb (v1.114.0), which is the silhouette the label clears
-      const r = Math.max(f.r * K * scale, partner ? partner.r * K * scale : 0) * 1.28
-      const w = a._labelWidthPx(f)
-      return { W: a.W, orbSx: sx, left: sx - r, right: sx + r + 11 + w, labelW: w }
-    })
-
-  const b = await block(page)
-  expect(b.labelW, "the focus really has a name to frame").toBeGreaterThan(40)
-  expect(b.right, "the whole name is on screen").toBeLessThan(b.W)
-  expect(b.left, "and so is the orb").toBeGreaterThan(0)
-  // THE CLAIM: the BLOCK is centred, which necessarily means the ORB is not.
-  expect(
-    Math.abs((b.left + b.right) / 2 - b.W / 2),
-    `orb+label centres on the screen (block ${Math.round(b.left)}..${Math.round(b.right)} of ${b.W})`,
-  ).toBeLessThan(6)
-  expect(
-    b.orbSx,
-    `…and the orb itself sits left of centre to buy that (at ${Math.round(b.orbSx)})`,
-  ).toBeLessThan(b.W / 2 - 10)
+  const b = await nameWhole(page, "at 390")
+  expect(b.asks, "the focus really has a name to frame").toBeGreaterThan(40)
 
   // THE WORST POSITION NAME IN THE CORPUS still fits — this is the 18-of-136 half of the fix, and
   // it is the one a constant framing could not deliver at any offset.
   await page.goto("/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard")
   await bootContent(page, j, "/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard")
   await settle(page, j)
-  const w = await block(page)
-  expect(w.labelW, "this is the widest position label in the corpus").toBeGreaterThan(200)
-  expect(w.right, `the widest name still fits (${Math.round(w.left)}..${Math.round(w.right)})`).toBeLessThan(w.W)
-  expect(w.left, "without pushing the orb off the left").toBeGreaterThan(0)
+  const w = await nameWhole(page, "the widest name at 390")
+  expect(w.asks, "this is the widest position label in the corpus").toBeGreaterThan(200)
 })
 
 /**
@@ -818,52 +800,21 @@ test("the phone frames the orb AND its name, centred together", async ({ page })
  * Owner: "we want the node to be on the left of the centered label BUT not so close to the edge
  * (at least like 50px distance from the left edge i guess)."
  *
- * Pure block-centring puts the orb further left the longer the name is, and on a narrow phone that
- * walks it into the bezel. `NG_LABEL_LEFT_MIN` is a floor on the drawn SILHOUETTE — not the centre —
- * so a big focus orb is held off by the same visible margin as a small one.
- *
- * MEASURED, on the widest position name in the corpus ("Reverse De La Riva Guard"): at 320px
- * (iPhone SE) pure centring wants the orb edge at 30 and the clamp holds it at exactly 50, with the
- * label still ending at 309 of 320; at 360 it binds at exactly 50; at 390 it does NOT bind (64) and
- * pure centring wins. A floor that engages only when it is needed, which is what makes it a floor
- * and not a constant.
+ * `NG_LABEL_LEFT_MIN` is a floor on the drawn SILHOUETTE — not the centre — so a big focus orb is held off by
+ * the same visible margin as a small one. It binds the search of place-view.src.js since v1.439.0, as it bound the
+ * centring of the orb with its name before.
  */
 test("on a narrow phone the clamp holds the orb off the edge, and the name still fits", async ({
   page,
 }) => {
   const j = journey(page)
-  for (const width of [320, 360, 390]) {
+  for (const width of [320, 360, 390]) for (const at of [AT, "/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard"]) {
     await page.setViewportSize({ width, height: 780 })
-    await bootContent(page, j, "/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard")
+    await bootContent(page, j, at)
     await settle(page, j)
-    const g = await page.evaluate(() => {
-      const a: any = (window as any).__neural
-      const scale = a.W / a.cam.vw
-      const K = Math.max(0.4, Math.min(1, a.cam.vw / (a.graphW * 0.5)))
-      const f = a.nodes[a.focusIdx]
-      const p = f.pi >= 0 ? a.nodes[f.pi] : null
-      const sx = (a.pairMid(f).x - a.cam.cx) * scale + a.W / 2
-      const r = Math.max(f.r * K * scale, p ? p.r * K * scale : 0) * 1.28
-      const lw = a._labelWidthPx(f)
-      return {
-        W: a.W,
-        min: a.NG_LABEL_LEFT_MIN,
-        orbLeft: sx - r,
-        wantedLeft: a.W / 2 - (11 + lw) / 2 - r, // where pure centring alone would put it
-        labelRight: sx + r + 11 + lw,
-      }
-    })
-    expect(
-      g.orbLeft,
-      `${width}px: the orb keeps its margin (edge at ${Math.round(g.orbLeft)}, floor ${g.min})`,
-    ).toBeGreaterThanOrEqual(g.min - 0.5)
-    expect(g.labelRight, `${width}px: and the name still fits on screen`).toBeLessThan(g.W)
-    // the floor must ENGAGE somewhere, or it is untested decoration: 320 is the case that needs it
-    if (width === 320)
-      expect(
-        g.wantedLeft,
-        "at 320px pure centring really would have pushed the orb inside the floor",
-      ).toBeLessThan(g.min)
+    const g = await nameWhole(page, `${width}px, ${at}`), min = await page.evaluate(() => (window as any).__neural.NG_LABEL_LEFT_MIN)
+    expect(min, "the owner's number").toBe(50)
+    expect(g.ball.l, `${width}px: the orb keeps its margin (edge at ${Math.round(g.ball.l)}, floor ${min})`).toBeGreaterThanOrEqual(min - 0.5)
   }
 })
 
@@ -1080,6 +1031,7 @@ test("at a wide split the role word sits at its orb, not the midline", async ({ 
     await page.evaluate(() => document.body.getBoundingClientRect().top)
     await j.advance(400)
   }
+  await near(page, j)   // (a wide split is a near place)
   const g = await page.evaluate(() => {
     const a: any = (window as any).__neural
     const L = a._lastPairLabel

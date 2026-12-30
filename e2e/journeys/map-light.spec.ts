@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { STILL } from "../place-framing"
 import { heldReward, journey } from "../dsl"
 
 /**
@@ -116,9 +117,9 @@ async function dismissReward(page: Page, touch: boolean) {
   }
 }
 /** a roll from Mount (top) that has moved once, so Mount is a row of Last rolls and not where the roll stands; the roll live */
-async function rolled(page: Page, touch: boolean, beforeNavigate?: (p: Page) => Promise<void>) {
+async function rolled(page: Page, touch: boolean, beforeNavigate?: (p: Page) => Promise<void>, how = {}) {
   const j = journey(page)
-  await j.boot("/", beforeNavigate ? { beforeNavigate } : {})
+  await j.boot("/", { ...how, ...(beforeNavigate ? { beforeNavigate } : {}) })
   await j.land("Mount Top")
   const t = await page.evaluate(() => {
     const a = (window as W).__neural
@@ -322,7 +323,7 @@ for (const [label, vp] of [["mouse 1440x900 dpr 1", { viewport: { width: 1440, h
     const touch = label.startsWith("touch")
 
     test(`Show on the map lights the place: the map steps back, the place and the moves it deals stand clear, no name is dimmed (${label})`, async ({ page }) => {
-      const j = await rolled(page, touch)
+      const j = await rolled(page, touch, undefined, STILL)
       await show(page, touch)
       // the arrival's bloom (`flare`, 3.2 s) is over, and the light is full: read it at rest, inside the camera's 7 s lease
       await j.advance(3600)

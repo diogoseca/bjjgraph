@@ -345,7 +345,8 @@ test.describe("1440x900, mouse", () => {
     await settle(j, page)
     const cz = await realFrames(page)
     console.log("[frames] the board's own view", JSON.stringify(roll), "the cloze's framing", JSON.stringify(cz))
-    expect(cz.zoom >= 2 * roll.zoom, `premise: the cloze's framing (${cz.zoom} times the roll's zoom) at least twice as far out as the board's own (${roll.zoom})`).toBe(true)
+    // (twice as far out before v1.439.0, whose board stands farther out itself)
+    expect(cz.zoom >= 1.25 * roll.zoom, `premise: the cloze's framing (${cz.zoom} times the roll's zoom) farther out than the board's own (${roll.zoom})`).toBe(true)
     // (measured 23 Nov on this box: here a frame takes 56 to 60 ms at the board's own view, the drawer open, and 35 at the
     // cloze's framing; on the frame-time script's lighter page 17 and 20 ms, tests/artifacts/_map_names_frametime.mjs --wide.
     // The bound is the board's own plus 15 ms; KT1's 60 ms of work a frame read 93. The main thread's lag, how long a press

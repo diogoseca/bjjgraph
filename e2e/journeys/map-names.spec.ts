@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { bring } from "../place-framing"
 import { journey } from "../dsl"
 
 /** NAMES ON THE MAP NEVER SIT ON EACH OTHER, ARE NEVER CUT BY THE SCREEN, NEVER RUN UNDER A CONTROL (v1.275.0).
@@ -459,7 +460,7 @@ for (const vp of VPS) {
       test.setTimeout(240_000)
       await seat(page, "Standing Position Top", "top")
       const cam0 = await camOf(page)
-      await pullBack(page, 4, cam0)
+      await pullBack(page, 2, cam0)   // (4 before v1.439.0, from twice as near)
       const r = await page.evaluate(() => {
         const a = (window as W).__neural
         a._nm = null; a.advance(17)   // a fresh plan: nothing written before, so every move claims in the row's order
@@ -839,6 +840,9 @@ test.describe("the position's own name (POSNAME, 1440x900)", () => {
       await page.mouse.up(); at = { x: at.x + dx, y: at.y + dy }
       await j.advance(34)
     }
+    // (v1.439.0: from there on to under the middle of the row, wherever the place stood at first)
+    const row = await page.evaluate(() => { const r = (window as W).__neural._optionCards[2].card.getBoundingClientRect(); return { x: (r.left + r.right) / 2, y: r.top + 60 } })
+    await bring(page, j, row)
     await page.mouse.move(4, 4)
     await j.advance(600)   // at rest, the hover gone
     const seatCovered = await page.evaluate(() => {

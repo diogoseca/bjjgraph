@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { expectPlaced } from "../place-framing";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { journey } from "../dsl";
@@ -121,8 +122,9 @@ test.describe("Challenge curriculum", () => {
     expect(state.sx).toBeLessThan(state.W);
     expect(state.sy).toBeGreaterThan(0);
     expect(state.sy).toBeLessThan(state.H);
-    const visCentre = 360 + (state.W - 360) / 2;
-    expect(Math.abs(state.sx - visCentre), "centred in the VISIBLE half, not the viewport").toBeLessThan(120);
+    // v1.439.0: was "centred in the VISIBLE half, not the viewport": the free map is still what is right of the pane
+    const p = await expectPlaced(page, "beside the open pane");
+    expect(p.room.l, "the pane's width is not map").toBeGreaterThanOrEqual(360);
   });
 
   test("technique rows replace selection and history without list stars", async ({ page }) => {

@@ -338,7 +338,7 @@ test.describe("on a wide touch screen, with the index beside the column", () => 
  * two controls the nearer one has it, and to the right of the moves' ✕ the map has it either way. */
 const beside = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, root = document.querySelector(".ng-reader")!, w = window as W
-  const map = (x: number, y: number) => x > 1 && y > 1 && x < innerWidth - 1 && y < innerHeight - 1 && a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0
+  const map = (x: number, y: number) => x > 1 && y > 1 && x < innerWidth - 1 && y < innerHeight - 1 && a._onMap(document.elementFromPoint(x, y))   // (bare, or a ball: a place stands among its moves since v1.439.0)
   const nameOf = (e: Element) => e.matches(".ng-seat-star") ? "the star" : e.matches(".ng-search") ? "Search" : (e.getAttribute("aria-label") || e.textContent || "").trim().slice(0, 30)
   const ours = [...document.querySelectorAll<HTMLElement>("button,a,input,[role=button]")].filter((e) => !root.contains(e)), out: { at: string; name: string; x: number; y: number }[] = []
   addEventListener("pointerdown", (e) => {   // (whose it is, and nobody hears it: the page stays as it is for the next)
@@ -386,9 +386,9 @@ for (const [what, sel, w, h] of [["the star", ".ng-seat-star", 390, 691], ["Sear
     await expect(page.locator(sel), `premise: ${what} is there`).toHaveCount(1)
     const p = await page.evaluate(([sel, below]) => {
       const a = (window as W).__neural, b = document.querySelector(sel as string)!.getBoundingClientRect(), x = below ? (b.left + b.right) / 2 : b.right + 6, y = below ? b.bottom + 6 : (b.top + b.bottom) / 2
-      return { x, y, bare: a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0 }
+      return { x, y, map: a._onMap(document.elementFromPoint(x, y)) }
     }, [sel, side === "below"] as const)
-    expect(p.bare, "premise: the finger's own point is bare map").toBe(true)
+    expect(p.map, "premise: the finger's own point is the map's").toBe(true)
     await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: p.x, y: p.y, id: 1, radiusX: 14, radiusY: 14, force: 1 }] })
     await touch(c, "touchEnd"); await j.advance(600)
     expect(await state(), "the roll goes on where it was").toEqual(was)

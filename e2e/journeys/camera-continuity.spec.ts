@@ -1,4 +1,5 @@
 import { test, expect, type Page } from "@playwright/test";
+import { expectPlaced } from "../place-framing";
 import { journey } from "../dsl";
 import { seatsWithoutVideos } from "../decks";
 import { lightRule, movesOf, walk } from "../exchange-walk";
@@ -502,12 +503,13 @@ for (const viewport of VIEWPORTS) {
         const R = band ? { ...visibleRect(last), top: band.top, bottom: band.bottom } : visibleRect(last);
         const w = R.right - R.left, h = R.bottom - R.top;
         const info = JSON.stringify({ R, node: [last.fx, last.fy], lo: last.lo, rows: last.rows });
-        // the central band: the middle 40% vertically, the middle 70% horizontally (the composition
-        // biases left, and a phone centres the orb+label block, so the orb sits left of centre)
-        expect(last.fy!, `central band (vertical) ${info}`).toBeGreaterThan(R.top + h * 0.3);
-        expect(last.fy!, `central band (vertical) ${info}`).toBeLessThan(R.bottom - h * 0.3);
-        expect(last.fx!, `central band (horizontal) ${info}`).toBeGreaterThan(R.left + w * 0.15);
-        expect(last.fx!, `central band (horizontal) ${info}`).toBeLessThan(R.right - w * 0.15);
+        // v1.439.0: was "the middle 40% vertically, the middle 70% horizontally". A place stands where its moves' names fit now:
+        // whole in the visible rect with its name, and its moves by name around it (place-framing.ts)
+        expect(last.fy!, `in the visible rect (vertical) ${info}`).toBeGreaterThan(R.top);
+        expect(last.fy!, `in the visible rect (vertical) ${info}`).toBeLessThan(R.bottom);
+        expect(last.fx!, `in the visible rect (horizontal) ${info}`).toBeGreaterThan(R.left);
+        expect(last.fx!, `in the visible rect (horizontal) ${info}`).toBeLessThan(R.right);
+        await expectPlaced(page, `Explore → Mount (${name})`);
         if (last.rows != null) expect(last.lo!, `not under a layer ${info}`).toBeLessThan(last.rows - 2);
         expect(last.lo!, `clear of the occupied article/shelf band ${info}`).toBeLessThan(R.bottom + 10);
         // not the screen centre, wherever the visible rect's centre is somewhere else
