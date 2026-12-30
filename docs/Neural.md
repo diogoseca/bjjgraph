@@ -108,6 +108,14 @@ only its message, 5 s (bold name, Settings link, Undo; press rule in `reader.src
 width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92); 12px below search,
 34px rows, each its own box (U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
 
+**How a section closes, three looks (v1.438.0, `sections-look.src.js`).** `original` is the one above and what everybody gets. In `accordion` a closed
+part leaves its head, name and arrow: a press anywhere on it opens it, the head stays under the finger, no message comes, and the browser's search, a
+link and print still reach the text. `new` is `accordion`, and a closed head says in one line what is inside (`section-line.src.js`, from the
+section's own text); up to 640 px a row of the sections' names stays at the top and jumps, and a kind nobody has closed or opened starts closed unless
+it is one of `STARTS_OPEN` (what one reads through, and the injury risks), which stores nothing. Chosen by `?sections=original|accordion|new` on any
+page (`auto` gives it back) or in Settings → Articles; kept in the browser (`bjj_sections`) and in the account's setting `articleSections`, the later
+wins. Which kinds are closed is `readerSection.*` in all three. `NG_SECTIONS_WINNER` is the test's switch: `today`, off.
+
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
 unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); no win bar (WINBAR3). `landFilm/Card/Hand` store
 normal visibility; the film follows `readerSection.videos`.
