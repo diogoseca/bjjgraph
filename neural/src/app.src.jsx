@@ -24180,7 +24180,9 @@ class Component extends DCLogic {
     if (on) r.setAttribute("data-ng-step-back", ""); else r.removeAttribute("data-ng-step-back");
     // inline, on the reader's own elements, which nothing else styles inline this way (so removing what this set restores
     // them, CLAUDE.md 6.1's `style.x = ""` trap does not apply); 0.3 s, none under reduced motion
-    for (const el of r.querySelectorAll(".ng-reader-article, .ng-reader-head, .ng-reader-toc")) {
+    // (the list of contents stands on the wrap beside the page, not in it: looked for inside, it was never dimmed until v1.438.0. Its scroll tie is an
+    // `animation` of its transform, which this leaves alone)
+    for (const el of [this._readerTocEl, ...r.querySelectorAll(".ng-reader-article, .ng-reader-head")]) if (el) {
       if (on) { el.style.transition = this._reducedMotion() ? "" : "opacity .3s ease"; el.style.opacity = String(NG_CHAIN.dim); }
       else { el.style.removeProperty("opacity"); }
     }

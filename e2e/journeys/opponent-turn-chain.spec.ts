@@ -257,14 +257,16 @@ test("S4 the article steps back from his miss until he can act, never swapped, a
   const art = () => page.evaluate(() => [...document.querySelectorAll("article[data-source-path]")].filter((e: W) => e.offsetParent !== null).map((e: W) => e.dataset.sourcePath).join(","));
   const page0 = await art();
   const frames: W[] = [];
-  let dimmed: number | null = null;
+  let dimmed: number | null = null, index: W = null;
+  const contents = () => page.evaluate(() => { const e = document.querySelector(".ng-reader-toc") as HTMLElement, r = e?.getBoundingClientRect(); return { shown: !!e && e.checkVisibility(), opacity: e ? +getComputedStyle(e).opacity : null, where: r ? [r.left, r.top].map(Math.round) : null } });
+  const indexAt = (await contents()).where;
   for (let k = 0; k < 300; k++) {
     await j.advance(100);
     const s = await snap(page);
     frames.push(s);
     if (dimmed == null && s.actor === "Defending") {
       await page.waitForTimeout(450);   // the step back's 0.3 s transition runs on the page's own clock
-      dimmed = (await snap(page)).articleOpacity;
+      dimmed = (await snap(page)).articleOpacity; index = await contents();
       expect(await art(), "the same article, never swapped for the opponent's move's").toBe(page0);
     }
     if (k > 3 && s.hand > 0 && !s.pulse && !s.actor) break;
@@ -272,8 +274,10 @@ test("S4 the article steps back from his miss until he can act, never swapped, a
   const c = choiceAt(frames);
   expect(frames.slice(c).filter((f) => f.actor === "Defending").every((f) => f.stepBack && f.url === before.url), "the article steps back all his turn, on the page he pressed from").toBe(true);
   expect(dimmed, "…dimmed to NG_CHAIN.dim").toBeCloseTo(0.22, 2);
+  expect(index, "…and its list of contents with it (it stands beside the page, not in it)").toEqual({ shown: true, opacity: dimmed, where: indexAt });
   const last = frames[frames.length - 1];
   expect(last.stepBack, "and comes back when he can act").toBe(false);
+  await expect.poll(async () => (await contents()).opacity, { message: "...the list of contents too" }).toBe(1);
   expect(last.hist, "no history entry for his turn").toBe(before.hist);
 });
 
