@@ -30465,3 +30465,19 @@ The front page threw a visitor into a roll before they could look around: a seco
 **What is counted**: `neural_opening_shown`, once in a page's life, and `by` on `neural_roll_started`: `button`, `clock`, or `auto` where the app started by itself.
 
 **Tests.** `e2e/journeys/front-page-waits.spec.ts` opens "/" as a visitor does, on two phones and a computer; one test waits the eight seconds by the wall, the others move the clock. In test mode the setting stands on, so a journey that boots through the DSL has its roll at once, and none waits; the eleven that open "/" by themselves say which they want (`e2e/front-page.ts`: a press, or the setting). `tests/opening_waits.test.mjs` measures the page's own outline against the map it gives way to.
+
+## v1.439.0 — A place stands on the map with its own moves (30 Dec 2026)
+
+The camera had one distance for every place and every screen, and never asked where the moves lie. At Closed Guard from the top, on a laptop, none of its seven moves stood on the free part of the map; half of all moves had no name there. Now a place is framed as you come to it so that its moves stand there with their names: above the cards, beside the index, off the two buttons, the first cards of the row before the others.
+
+**Framed once.** What happens at a place moves nothing: the cards are dealt, they sort themselves, a question covers them, a hand has moved the map. Another place, another ruleset or a window of another size is framed anew. The flight from the waiting front page ends in this framing, and nothing corrects it afterwards.
+
+**Who judges a framing.** The first try had a placer of names of its own, and at some 25 places the framing counted on names the frame then did not write: one question answered in two places. Now the app's own planner (`_planNames`) is asked about each candidate, with the very balls, rows and boxes the frame will draw. Framing and frame count the same names at every side of both rulesets on five window sizes (`tests/place_view.test.mjs`), and **no side names fewer of its moves than before**: today's framing is always a candidate, and its count, drawn as it was, is the floor for all the others.
+
+**The rest steps back.** Your moves are full, a little lighter, and never under 5 px in half; ways in and the other side's moves stand at 42 %, everything else at 14 %, its lines at 20 %. All of it is at full strength on the map from afar (over 60 % of its width), once the place has left the picture, and while something else lights the map. What a mouse rests on and a move's path are never dim. The ball you stand on has one size of its own with a floor (`NG_SEAT`).
+
+**No marks at the edge until a hand has moved the map** (`_mapHand`: a drag, a pinch, the wheel). They are gone again at the next place.
+
+**A file of its own**, `place-view.js`, asked for beside the graph. It hangs itself on the app, as the edge's marks do; the first file holds only the strengths `draw()` multiplies by. Where it does not come, the map is the one there was; where it comes late, the place that stands keeps its framing.
+
+**A long name takes its other side.** Beside a place near the right edge the name used to be cut, though the left was free. It is cut now only where neither side holds it.

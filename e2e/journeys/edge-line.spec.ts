@@ -53,6 +53,9 @@ async function open(browser: Browser, size: keyof typeof SIZES, path: string, re
   await page.goto(path, { waitUntil: "commit" })
   await page.waitForFunction(() => { const a = (window as unknown as W).__neural; return !!(a && a._fr && a.nodes?.length > 1000 && a.introDone && a.focusIdx >= 0) }, null, { timeout: 120_000 })
   if (file) await page.waitForFunction(() => !!(window as unknown as W).__neural._edge, null, { timeout: 30_000 })
+  // THE MARKS WAIT FOR A HAND (v1.439.0, place-view.src.js; the hand itself is place-view.spec.ts's): here it has moved the map, whatever comes after
+  await page.waitForFunction(() => !!(window as unknown as W).__neural._placeView, null, { timeout: 30_000 })
+  await page.evaluate(() => { const a = (window as unknown as W).__neural; Object.defineProperty(a, "_mapHand", { get: () => 1, set() {}, configurable: true }); a.requestFrame("a hand") })
   expect(await page.locator(".ng-start-line").count(), "premise: the first move's line stands on a newcomer's page alone").toBe(newcomer ? 1 : 0)
   await page.evaluate(watch); await asleep(page)
   return page

@@ -630,17 +630,18 @@ Others: no mark.
 
 ## 6. Camera
 
-`rollCamTarget(f, moving)` is the single seam for framing. Vertically it centres the node's **label**
+`rollCamTarget(f, moving)` is the single seam for framing: the node's **label** centred
 in the visible graph rect (`_viewRect`: beside the pane, below the announcer, above the highest
-showing row; `frameNodes` fits into the same rect) — measured, never a constant, and before a
-landing's rows mount it frames into the band they will leave.
+showing row; also `frameNodes`), measured, before a landing's rows mount too.
+**A place is framed with its moves** (`place-view.src.js`), once per arrival, where most are named
+(`_planNames`), the row's first before all, never fewer than there. The rest is dim (`_calm`) while the place is in
+sight. Edge marks wait for a hand (`_mapHand`). Pinned by `place_view.test.mjs`, `place-view.spec.ts`.
 
-The camera has velocity (v1.219.0, `_camStep`): a new destination is an eased flight (zooming
-out for a long pan), tracking is a damped spring, and a row that mounts unannounced is cleared
-within 0.35 s, never in one frame.
-Horizontally it parks the node at ~44% of the width on desktop, as a name runs right
-of its node; on a phone it centres the **orb + label block**, with `NG_LABEL_LEFT_MIN` as a floor
-on the drawn silhouette.
+The camera has velocity (v1.219.0, `_camStep`): a new destination is an eased flight (out
+for a long pan), tracking a damped spring; an unannounced row is cleared
+within 0.35 s.
+Without that file a node parks at ~44% of a desktop's width; on a phone the **orb + label block** is centred
+(`NG_LABEL_LEFT_MIN`).
 
 **Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in the first
 frame; words: only reduced motion, high contrast.
@@ -667,15 +668,14 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 a film of six steps, a move; one group picks its side; the game. The third meets the map at rest. The opening waits 1.5 s, then has none. The roll stands while words do;
 Skip or Esc ends it; left, it resumes. An article: one line. Pinned by `introduction.spec.ts`.
 
-A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
-yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The
-lease expires on its own.
+A focus flight takes a **lease** (`holdCamera`, ~7s): every automatic retarget
+yields until it ends, or a pan, pinch, wheel or "go elsewhere" does it.
 
 `camFocus` is `pairMid` — the drawn midpoint of the two members — so a swap between halves moves the
 camera not at all.
 
 The arrival is the event: `flare(idx, amp)` blooms where the roll **stops**, and `REST_GLOW` is the
-resting presence that the bloom decays into, so there is no cliff and no stale state. Nothing is
+resting presence it decays into, without a cliff. Nothing is
 drawn inside a node at any zoom; zoom changes how many nodes you can see, never what one says.
 
 ---

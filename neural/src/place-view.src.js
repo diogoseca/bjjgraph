@@ -1,0 +1,185 @@
+// A PLACE STANDS ON THE MAP WITH ITS OWN MOVES, AND THE REST STEPS BACK (v1.439.0).
+//
+// The camera had one distance for every place and every screen, and never asked where the moves lie: at Closed Guard, top, on a laptop none of the
+// seven stood on the free map. Now a place is framed ONCE, as you come to it, so that its moves stand there with their names: above the cards, beside
+// the article's index, off the two buttons. The place itself goes where its moves leave it room, and the first cards of the row count most.
+//
+// WHO JUDGES A FRAMING: the app's own planner of names (`_planNames`), asked with the very balls, names and distances the frame will draw. A placer of
+// its own stood here at first, and at some 25 places the framing counted on names that the frame then did not write. Today's framing is always among
+// the candidates, and one that names fewer moves than it is never taken.
+//
+// A FILE OF ITS OWN, asked for beside the graph (app.src.jsx, boot). It hangs itself on the app it is given; the app's own part is four words in `draw()`
+// (`_calm`) and `_mapHand`, which a drag, a pinch and the wheel set. Where it does not come, the map is as it was without it. Where it comes late, the
+// place that stands keeps the framing it has: nothing moves by itself.
+//
+// NO MARKS AT THE EDGE (edge-line.src.js) until a hand has moved the map; the next arrival takes them away again.
+
+/** THE BALL YOU STAND ON: its one size, never less than this, px in half. */
+export const NG_SEAT = 12;
+/** ...and the least a move of yours is drawn with. */
+const MOVE = 5;
+// near, nearPhone   the closest, as a share of the map's width: a place whose moves lie beside it. Closer on a phone, whose names need the room
+// split             the farthest, in px to a unit of the map: beyond it the two halves of a pair run together (`_liftNow`), and nobody can tell the
+//                   side a move is played from; `far` holds a wide window to a part of the map all the same
+// few               ...but down to here where fewer than three moves could be read otherwise (Back Control, whose chokes lie far off). Not lower:
+//                   there the two halves are drawn as one, and the place's name is laid out by another rule than `tag` below
+const VIEW = { near: 0.12, nearPhone: 0.06, split: 2.2, few: 1.7, far: 0.42 };
+/** How strong stays what is no move of yours: a way in or a threat, all the rest, the lines of the rest. */
+const DIM = [0.42, 0.14, 0.2];
+/** How many framings the planner is asked about, at most. */
+const ASK = 16;
+
+export function installPlaceView(app) {
+  if (app._placeView || app.__ngDestroyed) return;
+  const { draw, rollCamTarget: frame, _nodeHalfW: half, _mapColor: color } = app, kept = new Map(), W3 = { r: 255, g: 255, b: 255 };
+  let at = app.focusIdx, late = app.camTarget && at >= 0 ? at : -1, asked, drawing;
+
+  /** The ways out of `n`, in the order that counts: a place's own moves as its cards lie (as they are dealt, before there are cards), the
+   *  escapes of a catch, and where a move can lead, the likeliest first. */
+  const ways = (n) => {
+    const place = n.ty === "positions", cards = app.currentPos === n.idx && place ? (app._optionCards || []).filter((c) => !c.opt.threat).map((c) => c.opt.action === "escape" ? c.opt.res : c.opt.idx) : [];
+    const ks = cards.length ? cards : place ? (app._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.idx)
+      : [...app.adj[n.idx]].filter((k) => app._way(n.idx, k) > 0).sort((a, b) => app._way(n.idx, b) - app._way(n.idx, a));
+    return [...new Set(ks)].filter((k) => app.nodes[k] && k !== n.pi && app.rsAllowsIdx(k));
+  };
+
+  // ───── the framing ─────
+  const hit = (a, c, m) => a.l < c.r + m && a.r > c.l - m && a.t < c.b + m && a.b > c.t - m, ball = (x, y, r) => ({ l: x - r, t: y - r, r: x + r, b: y + r }), worth = (j) => Math.max(0.12, 1 - 0.13 * j);
+  /** The balls of the place and its moves at `s` px a unit, from the pair's middle, as the app itself lifts and draws them there. `bare`: without the least sizes. */
+  const zoom = (n, ks, s, bare) => {
+    const { cam, optionIdxs } = app, vw = cam.vw; cam.vw = app.W / s; asked = new Set(ks); if (n.ty === "positions") app.optionIdxs = ks;
+    try {
+      const LY = app._liftNow(), { _nodeK: k, _lodK: q } = app, size = bare ? half.bind(app) : half1, P = app.pairMid(n), of = (i) => { const m = app.nodes[i]; return { i, n: m, dx: (m.x - P.x) * s, dy: (LY(m) - P.y) * s, r: size(m, s, k, q, true), hw: size(m, s, k, q), s: app.graphName(m) }; };
+      return { s, P, M: ks.map(of), you: [n.idx, ...(n.pi >= 0 && q >= 0.5 ? [n.pi] : [])].map(of) };
+    } finally { cam.vw = vw; app.optionIdxs = optionIdxs; asked = null; app._liftNow(); }
+  };
+  /** The place's own name and its star as the frame lays them beside the pair (`draw()`, `pairGroup`): the rows hang on the pair's middle, the side's
+   *  word on its own ball `dy` px from there. All from the pair's middle; `w` the width it asks for, `top`, `foot` the room it is tried in. */
+  const tag = (n, ctx) => {
+    const sp = app.splitName(n.t), q = n.ty === "positions" ? "" : sp.from, up = n.z > 0, px = app.nameFontPx(n), L = app.NG_LABEL_LEAD, fam = "px " + (app._displayFam || "'Space Grotesk'") + ", sans-serif", star = app.isMobile() ? 22 : 14;
+    const line = (font, t, ls) => { ctx.font = font + fam; ctx.letterSpacing = ls || "0px"; const m = ctx.measureText(t); ctx.letterSpacing = "0px"; return m; };
+    const a = line("700 " + px, app.graphName(n)), b = q && line("600 11.5", q), c = line("800 15.6", app.seatWord(n.ty, up), "0.6px");
+    const name = 6 - (q ? L / 2 : 0), low = q ? name + L : name, clr = Math.max(18, Math.round(px * 0.78 + 4)), w = Math.max(a.width, b ? b.width : 0, c.width + 15 + star);
+    return (dy) => {
+      const role = up ? Math.min(name - clr, dy + 4) : q ? low + L : Math.max(name + clr, dy + 4);
+      return { w, top: Math.min(name, role) - px, foot: Math.max(low, role) + 4, ink: [Math.min(name - a.actualBoundingBoxAscent, role - c.actualBoundingBoxAscent), Math.max(low + (b || a).actualBoundingBoxDescent, role + c.actualBoundingBoxDescent), Math.max(a.width, b ? b.width : 0, c.width)],
+        star: [c.width + 15 - star, c.width + 15 + star, role - 4 - star, role - 4 + star] };
+    };
+  };
+  /** What the app would name of framing `f`, and what that is worth; nothing where the place's own name would not stand whole and free. */
+  const judge = (f, B, ctx) => {
+    const { W } = app, { x, y, z, old } = f, Y = z.you[0].r * 1.28, h = Math.max(...z.you.map((m) => m.hw)) + 11, T = B.tag(z.you[0].dy), put = (m) => ({ ...m, sx: x + m.dx, sy: y + m.dy });
+    const right = W - x - h - 12, w = T.w > right && T.w <= x - h - 12 ? T.w : Math.min(T.w, Math.max(60, right)), sides = [x + h, x - h - w], fits = (l) => { const c = { l, r: l + w, t: y + T.top, b: y + T.foot }; return l >= B.edge + 4 && c.r <= W - 4 && c.t >= 4 && !B.blocks.some((q) => hit(c, q, 3)); };
+    const l = sides.find(fits) ?? (old ? sides[0] : -1e4); if (!old && (l < B.l || l + w > B.r || w < Math.min(T.w, 0.7 * (W - B.edge)))) return;
+    const own = { l, r: l + Math.min(w, T.ink[2]), t: y + T.ink[0], b: y + T.ink[1] }, star = { l: l + T.star[0], r: l + T.star[1], t: y + T.star[2], b: y + T.star[3] };
+    // (as the frame has it: a name for every ball of which some shows, room kept from every ball, also from those beyond the edge; worth something
+    // only where the ball's middle is in sight)
+    const P = z.M.map(put), orbs = [...z.you.map(put), ...P].map((m, j) => ({ i: m.i, x: m.sx, y: m.sy, r: m.r, reach: (j ? m.r : Y + 1) + 2 }));
+    const M = P.filter((m, j) => { m.j = j; const c = ball(m.sx, m.sy, m.r), l = Math.max(0, c.l), t = Math.max(0, c.t), r = Math.min(W, c.r), b = Math.min(app.H, c.b); return c.r > B.edge && l < r && t < b && !B.blocks.some((q) => l >= q.l && r <= q.r && t >= q.t && b <= q.b); });
+    if (app._nm) delete app._nm.view;
+    ctx.font = "600 12px 'Plus Jakarta Sans', sans-serif";
+    const plan = app._planNames("view", ctx, M, [own, star], orbs, "", true, { l: B.edge, r: W, b: app.H, blocks: B.blocks, v: 0 });
+    const seen = (m) => m.sx > B.edge && m.sx < W && m.sy > 0 && m.sy < B.blocks[0].t; f.n = 0;
+    f.score = M.reduce((v, m) => v + (seen(m) && plan.has(m.i) && ++f.n, worth(m.j)) * (hit(ball(m.sx, m.sy, m.r), own, 0) ? -0.15 : !seen(m) ? 0 : plan.has(m.i) ? 1 : 0.35), -f.cost); f.all = [ball(x, y, Y), own, star, ...M.map((m) => ball(m.sx, m.sy, m.r)), ...plan.values()];
+    return f;
+  };
+  /** THE FRAMING of `n` that names the most, the first cards of the row counting most. `old`: the app's own. */
+  const find = (n, ks, old, B, pane) => {
+    const { W, H, graphW } = app, mob = app.isMobile(), ctx = app._measCtx || (app._measCtx = document.createElement("canvas").getContext("2d")), near = W / graphW / (mob ? VIEW.nearPhone : VIEW.near);
+    // today's framing, as it is drawn with the least sizes, and how many it names as it was drawn before them: the floor for all the others
+    B.tag = tag(n, ctx); const s0 = W / old.vw, [was, floor] = [0, 1].map((bare) => { const z = zoom(n, ks, s0, bare); return judge({ old: 1, z, cost: 0.4, x: (z.P.x - old.cx - (old._paneFraction || 0) * old.vw) * s0 + W / 2 + pane.shift, y: (z.P.y - old.cy) * s0 + H / 2 }, B, ctx); });
+    let best = was;
+    for (const lim of [VIEW.split, VIEW.few]) {
+      const far = Math.min(near, Math.max(lim, W / graphW / VIEW.far)), S = [], N = 8;
+      for (let i = 0; i <= N; i++) {
+        const z = zoom(n, ks, near * (far / near) ** (i / N)), Y = z.you[0].r * 1.28, T = B.tag(z.you[0].dy);
+        for (let u = 0; u <= 10; u++) for (let v = 0; v <= 6; v++) {
+          const x = B.l + Y + 8 + (B.r - B.l - 2 * Y - 16) * u / 10, y = B.t - T.top + (B.b - B.t + T.top - T.foot) * v / 6, free = (c, m) => !B.blocks.some((q) => hit(c, q, m));
+          if (!free(ball(x, y, Y), 6)) continue;
+          const cost = 0.55 * i / N + 0.25 * Math.hypot((u - 4) / 10, (v - 3) / 6);
+          S.push({ z, x, y, cost, top: z.M.reduce((t, m, j) => { const c = ball(x + m.dx, y + m.dy, m.r); return t + (c.l > B.l && c.r < B.r && c.t > B.t && c.b < B.b && free(c, 2) && worth(j)); }, -cost) });
+        }
+      }
+      let asks = 0;
+      for (const f of S.sort((a, c) => c.top - a.top)) {
+        const low = best.n < floor.n; if (asks > (low ? 4 * ASK : ASK) || !low && f.top <= best.score) break;
+        if (judge(f, B, ctx) && ++asks && f.n >= floor.n && (low || f.score > best.score)) best = f;   // (one whose name would not stand is refused before anybody is asked)
+      }
+      if (best.n >= Math.min(3, ks.length)) break;
+    }
+    if (best.old) return best;
+    // the same picture, moved to the middle of the room it leaves: as far as nothing of it comes on what stands there
+    const A = best.all, e = (k, m) => m(...A.map((c) => c[k])), dx = (B.l + B.r - e("l", Math.min) - e("r", Math.max)) / 2, dy = (B.t + B.b - e("t", Math.min) - e("b", Math.max)) / 2;
+    // (and asked again there: at another edge the place's name may take its other side)
+    for (const g of [1, 0.75, 0.5, 0.25]) {
+      const f = judge({ ...best, x: best.x + dx * g, y: best.y + dy * g }, B, ctx);
+      if (f && f.n >= best.n && f.score > best.score - 0.05 && !f.all.some((c) => B.blocks.some((q) => hit(c, q, 6)))) return f;
+    }
+    return best;
+  };
+  /** FRAMED ONCE and kept until the player goes somewhere else: cards that sort themselves, a question, a file that comes late, a scroll or the drawer
+   *  frame nothing anew (the drawer pushes the map aside, as ever). A window of another size does. */
+  app._placeView = (n, old) => {
+    if (at !== app.focusIdx) { at = app.focusIdx; late = -1; app._mapHand = 0; for (const k of kept.keys()) if (k !== n.idx) kept.delete(k); }
+    if (n.idx === late || !app.adj || !app.cam) return;
+    const { W, H } = app, R = app._readerBand(), esc = app.currentPos === n.idx && app._optionCards?.[0]?.opt.action === "escape", key = [W, R.bottom, app._giMode, esc].join();
+    let v = kept.get(n.idx);
+    if (v?.key !== key) {
+      const ks = v && v.esc === esc ? v.ks : ways(n); if (!ks.length) return;
+      const mob = app.isMobile(), pane = app._paneLayout(true), l = pane.left, side = mob ? 8 : 24;
+      // the free map: over the cards, beside the index (24 + 200 px, where the reader will show it), off the controls at the top left. The true edges, for
+      // the side the place's name takes; the air is in `l`, `r` and `b`
+      const blocks = [{ l: 0, r: W, t: R.bottom, b: H }, ...app._nameBlocks().blocks.filter((q) => q.l < l + 40 && q.r < l + 90 && q.b < 130)], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
+      const f = find(n, ks, old, { l: l + side, t: 40, r: W - (index ? 240 : side), b: R.bottom - 6, blocks, edge: l }, pane);
+      kept.set(n.idx, v = { key, esc, ks, n: f.n, at: { cx: f.z.P.x - (f.x - W / 2) / f.z.s, cy: f.z.P.y - (f.y - H / 2) / f.z.s, vw: W / f.z.s, _paneFraction: pane.shift / W } });
+    }
+    return v;
+  };
+  app.rollCamTarget = (f, moving, i, ahead) => {
+    const t = frame.call(app, f, moving, i, ahead), n = !moving && !ahead && app.nodes?.[i ?? app.focusIdx], v = n && app._placeView(n, t);
+    return v ? app._paneCameraTarget(v.at) : t;
+  };
+
+  // ───── what steps back ─────
+  /** ONE STRENGTH FOR EVERY BALL, eased: your moves over 1, ways in and the other side's moves weaker, the rest a hint. All at full again on the map from
+   *  afar, once the place has left the picture, and wherever something else lights the map (a page's places, a look, danger). What a mouse rests on and
+   *  a move's path are never dimmed. */
+  const calm = (LY, scale) => {
+    const N = app.nodes.length, f = app.focusIdx, n = app.nodes[f], wall = performance.now(), game = (app.now || 0) * 1000;
+    let C = app._calm; if (C?.K.length !== N) C = app._calm = { K: new Float32Array(N).fill(1), line: 1, low: DIM[0], wall, game };
+    const dt = Math.max(wall - C.wall, game - C.game); C.wall = wall; C.game = game;
+    if (!app.pulse || app.pulse.done) {   // (while a move travels it stays as it was: the place left may leave the picture)
+      const x = n && (n.x - app.cam.cx) * scale + app.W / 2, y = n && (LY(n) - app.cam.cy) * scale + app.H / 2;
+      C.on = !!n && !!app.adj && app.cam.vw < app.graphW * 0.6 && x > app._paneLayout(true).left && x < app.W && y > 0 && y < app.H && !app._focusIdxSet?.size && !app._dangerSet && !app._pathDim && !app._lightOf();
+      const cards = n && app.currentPos === f ? app._optionCards : null, key = [f, app._giMode, cards?.length, cards?.[0]?.opt.action].join();
+      if (C.on && C.key !== key) {
+        const T = C.T = new Float32Array(N).fill(DIM[1]), pr = n.pi >= 0 ? app.nodes[n.pi] : null; C.key = key;
+        for (const a of [n, pr]) if (a) for (const k of app.adj[a.idx]) if (app._way(k, f) > 0 || n.ty === "positions" && a === pr && app._way(a.idx, k) > 0) T[k] = DIM[0];
+        C.out = new Set(ways(n));
+        for (const k of C.out) { T[k] = 1.5; const o = app.nodes[k].pi; if (o >= 0) T[o] = DIM[0]; }
+        T[f] = 1; if (pr) T[pr.idx] = 1;
+      }
+    }
+    const r = app._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), { K } = C, T = C.on && C.T, L = T ? DIM[2] : 1; C.line += (L - C.line) * r; let far = Math.abs(L - C.line);
+    for (let i = 0; i < N; i++) { const t = T ? T[i] : 1, d = t - K[i]; if (d) { K[i] = Math.abs(d) < 0.01 ? t : K[i] + d * r; far = Math.max(far, Math.abs(t - K[i])); } }
+    if (far > 0.004) app._live("calm");
+    for (const i of [app._hover?.idx, ...(app.pulse?.path || [])]) if (i >= 0 && K[i] < 1) K[i] = 1;
+  };
+
+  // ───── the least sizes ─────
+  // A ball under its least size IS larger for the rest of the frame: its radius is LENT (as edge-line.src.js lends a place), so that its ring, its name
+  // and its mark follow by the app's own measures, and given back at the frame's end, also when the frame threw.
+  const least = (n) => n.idx === app.focusIdx ? NG_SEAT / 1.28 : asked?.has(n.idx) || app._calm?.on && app._calm.out.has(n.idx) ? MOVE : 0;
+  const half1 = app._nodeHalfW = (n, scale, k, q, bare) => {
+    const R = drawing ? 0 : least(n) / k / scale;
+    return half.call(app, R > n.r || R > n.rSite ? { idx: n.idx, ty: n.ty, z: n.z, rep: n.rep, r: Math.max(n.r, R), rSite: Math.max(n.rSite || 0, R) } : n, scale, k, q, bare);
+  };
+  app._mapColor = (n, low) => { const c = color.call(app, n, low), u = drawing && low ? app._calm.K[n.idx] - 1 : 0; return u > 0 ? app.lerp3(c, W3, 0.4 * u) : c; };   // (a move of yours: fuller, and a little lighter)
+  app.draw = (...a) => {
+    if (!app.nodes || !app.cam) return draw.apply(app, a);
+    const scale = app.W / app.cam.vw, LY = app._liftNow(), lent = []; calm(LY, scale);
+    for (const i of new Set([app.focusIdx, ...(app._calm.out || [])])) { const n = app.nodes[i], R = n ? least(n) / app._nodeK / scale : 0; if (R > n?.r || R > n?.rSite) { lent.push([n, n.r, n.rSite]); n.r = Math.max(n.r, R); if (n.rSite) n.rSite = Math.max(n.rSite, R); } }
+    drawing = 1;
+    try { return draw.apply(app, a); } finally { drawing = 0; for (const [n, r, s] of lent) { n.r = r; n.rSite = s; } }
+  };
+}

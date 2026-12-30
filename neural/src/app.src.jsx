@@ -87,54 +87,6 @@ const NG_LIVE_ANSWER_ROOM = 514;
 //   moves  the row of moves, 224, and the 16 over and under it
 //   bars   a phone's own bars come and go by less than this, and then the map keeps its share (`_readerBand`)
 const NG_SPACE = { film: 46, moves: 256, bars: 120 };
-// A PLACE STANDS ON THE MAP WITH ITS OWN MOVES (`ngPlaceView`, `_placeView`, `_calmMap`).
-//   near, nearPhone  the closest framing, as a share of the map's width: a place whose moves lie beside it. Closer on a phone, whose names need the room
-//   split            the farthest, in px to a unit of the map: under it the two halves of a pair begin to run together (`_liftNow`), and
-//                    nobody could tell the side a move is played from; `far` holds a wide window to a part of the map all the same.
-//                    `few`: down to here where fewer than three moves could be read otherwise (Back Control, whose chokes lie far off)
-//   seat, move       the least radius, px, the ball you stand on and the ball of a move of yours are drawn with
-//   calm             what is neither (two strengths): [a way in or a threat, all the rest, the lines of the rest]
-const NG_VIEW = { near: 0.12, nearPhone: 0.06, split: 2.2, few: 1.6, far: 0.42, seat: 12, move: 5, calm: [[0.6, 0.32, 0.45], [0.42, 0.14, 0.2]] };
-/** WHERE A PLACE STANDS so that its moves are in the picture with their names. The nearest distance and the spot in the free map `box`
- *  [l, t, r, b] that name the most of them, the first cards of the row counting most. Pure: `P` the pair's middle and `y(s)` heights in the
- *  map's units at `s` px a unit; `moves` {x, y, r, w} in the row's order, `w` the name's width; `blocks` what stands on the box; `name` the
- *  place's own [width, above, below]. Returns { s, x, y, n }: the zoom, the place's middle on the screen, the moves named. */
-function ngPlaceView({ P, you, moves, k, near, far, box: [l, t, r, b], blocks, name, min }) {
-  const N = 8, worth = (j) => Math.max(0.12, 1 - 0.13 * j), hit = (a, c, m) => a[0] < c[2] + m && a[2] > c[0] - m && a[1] < c[3] + m && a[3] > c[1] - m, S = [];
-  for (let i = 0; i <= N; i++) {
-    const s = near * Math.pow(far / near, i / N), q = k(s) * s, py = P.y(s), Y = Math.max(you.min, you.r * q * 1.28), M = moves.map((m) => ({ dx: (m.x - P.x) * s, dy: (m.y(s) - py) * s, r: Math.max(min, m.r * q * 1.2) }));
-    for (let u = 0; u <= 10; u++) for (let v = 0; v <= 6; v++) {
-      const x = l + Y + 8 + (r - l - 2 * Y - 16) * u / 10, y = t + name[1] + (b - t - name[1] - name[2]) * v / 6;
-      if (blocks.some((c) => hit([x - Y, y - Y, x + Y, y + Y], c, 6))) continue;
-      const cost = 0.55 * i / N + 0.25 * Math.hypot((u - 4) / 10, (v - 3) / 6), on = M.map((m) => { const a = [x + m.dx - m.r, y + m.dy - m.r, x + m.dx + m.r, y + m.dy + m.r]; return a[0] > l && a[2] < r && a[1] > t && a[3] < b && !blocks.some((c) => hit(a, c, 2)); });
-      S.push({ s, x, y, Y, M, on, cost, top: on.reduce((z, o, j) => z + (o && worth(j)), -cost) });
-    }
-  }
-  let best = null;
-  for (const f of S.sort((a, c) => c.top - a.top)) {
-    if (best && f.top <= best.score) break;
-    const d = f.Y + 11, own = [[f.x + d, f.y - name[1], f.x + d + name[0], f.y + name[2]], [f.x - d - name[0], f.y - name[1], f.x - d, f.y + name[2]]].find((c) => c[0] > l && c[2] < r && !blocks.some((z) => hit(c, z, 3)));
-    if (!own) continue;
-    const taken = [own, ...blocks], O = f.M.map((m, j) => ({ j, x: f.x + m.dx, y: f.y + m.dy, r: m.r })).filter((o) => f.on[o.j]), at = [f.x - f.Y, f.y - f.Y, f.x + f.Y, f.y + f.Y], ball = (o) => [o.x - o.r, o.y - o.r, o.x + o.r, o.y + o.r];
-    let score = -f.cost;
-    for (const o of O) {
-      if (hit(ball(o), own, 0)) { score -= 0.15 * worth(o.j); continue; }
-      score += 0.35 * worth(o.j);
-      if (O.some((z) => z !== o && Math.hypot(z.x - o.x, z.y - o.y) - z.r - o.r < 6)) continue;
-      const g = o.r * 2 + 9, w = moves[o.j].w, h = 12;
-      for (const [X, Y] of [[o.x + g, o.y - 7], [o.x + g, o.y + h / 2], [o.x + g, o.y + 7 + h], [o.x - g - w, o.y - 7], [o.x - g - w, o.y + h / 2], [o.x - g - w, o.y + 7 + h], [o.x - w / 2, o.y - g + 5], [o.x - w / 2, o.y + g - 5 + h]]) {
-        const c = [X, Y - h, X + w, Y];
-        if (c[0] > l - 14 && c[2] < r + 14 && c[1] > t - 14 && c[3] < b + 6 && !hit(c, at, 2) && !taken.some((z) => hit(c, z, 6)) && !O.some((z) => z !== o && hit(c, ball(z), 0))) { taken.push(c); score += 0.65 * worth(o.j); break; }
-      }
-    }
-    if (!best || score > best.score) best = { ...f, score, n: taken.length - 1 - blocks.length, all: [at, own, ...O.map(ball), ...taken.slice(1 + blocks.length)] };
-  }
-  if (!best) return null;
-  // the same picture, moved to the middle of the room it leaves: as far as nothing of it comes on what stands there
-  const A = best.all, e = (i, m) => m(...A.map((c) => c[i])), dx = (l + r - e(0, Math.min) - e(2, Math.max)) / 2, dy = (t + b - e(1, Math.min) - e(3, Math.max)) / 2;
-  const g = [1, 0.75, 0.5, 0.25, 0].find((g) => !g || !A.some((c) => blocks.some((z) => hit([c[0] + dx * g, c[1] + dy * g, c[2] + dx * g, c[3] + dy * g], z, 6))));
-  return { s: best.s, x: best.x + dx * g, y: best.y + dy * g, n: best.n };
-}
 // v1.230.0: equal choice score columns are styled in choice-value.css.
 // feedback_owner_rules_reverse_shipped_contracts: v1.220.0's 0.6 ratio retired.
 // The chosen card's lift (`_placeOnTable`): a twelfth of its own height (12px on the 144px card),
@@ -1976,6 +1928,7 @@ class Component extends DCLogic {
       this._introHold = (t) => t < NG_CAM_OPEN_PICK;
       import(this._appAsset(story ? "intro.js" : "opening.js")).then((m) => m.ngFront(this)).catch(() => {});
     }
+    import(this._appAsset("place-view.js")).then((m) => m.installPlaceView(this), () => {});   // a place framed with its moves, the rest dimmed: before the first place is
     let data = null, graphBytes = null;
     this._loadHandOdds();   // beside the graph, so that the first hand can be dealt sorted
     for (let attempt = 0; attempt < 5 && !data; attempt++) {
@@ -21956,7 +21909,6 @@ class Component extends DCLogic {
     this._prefetchLandDeck(chosen);              // the flight is the deck's runway (v1.106.6)
     this.hideCenter(); this.setPaused(!!staged); // staged: land here, but hold the clock
     if (staged) this._stagedCamFree = true;      // ...and its framing tracks until they pan
-    this._mapHand = 0;
     // Mount and dock before the first flight frame, so this target uses the NEW rows.
     if (!this._ownSeat()) this.flare(chosen);   // a page's own opening lights its place itself (NG_CAM_OPEN_GLIDE)
     {
@@ -24592,8 +24544,6 @@ class Component extends DCLogic {
     const wantY = (top + bot) / 2;
     const ni = nodeIdx == null ? this.focusIdx : nodeIdx;
     const n = this.nodes && ni >= 0 ? this.nodes[ni] : null;
-    const own = !moving && !ahead && n && this._placeView(n);
-    if (own) return this._paneCameraTarget(own);
     // Fit both drawn seats in the actual remaining band. A full article preview
     // and film can make it smaller even on a deliberately staged game board.
     if (!moving && (this._readerIntent || this.paused) && n) {
@@ -24646,65 +24596,6 @@ class Component extends DCLogic {
       }
     }
     return this._paneCameraTarget({ cx, cy, vw });
-  }
-  /** The ways out of `n`, in the order that counts: a place's own moves as its cards lie (as they are dealt, before there are cards), the
-   *  escapes of a catch, and where a move can lead, the likeliest first. */
-  _waysOut(n) {
-    const cards = this.currentPos === n.idx && n.ty === "positions" ? (this._optionCards || []).filter((c) => !c.opt.threat).map((c) => c.opt.action === "escape" ? c.opt.res : c.opt.idx) : [];
-    const ks = cards.length ? cards : n.ty === "positions" ? (this._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.idx)
-      : [...this.adj[n.idx]].filter((k) => this._way(n.idx, k) > 0).sort((a, b) => this._way(n.idx, b) - this._way(n.idx, a));
-    return [...new Set(ks)].filter((k) => this.nodes[k] && k !== n.pi && this.rsAllowsIdx(k));
-  }
-  /** THE PLACE WITH ITS MOVES, FRAMED ONCE and kept until the player goes somewhere else: cards that sort themselves, a question, a file that
-   *  comes late, a scroll or the drawer frame nothing anew (the drawer pushes the map aside, as ever). A window of another size does. */
-  _placeView(n) {
-    if (this._viewOld || !this.adj || !n) return null;
-    const kept = this._views || (this._views = new Map()), W = this.W, H = this.H;
-    if (this._viewsAt !== this.focusIdx) { this._viewsAt = this.focusIdx; this._mapHand = 0; for (const k of kept.keys()) if (k !== n.idx) kept.delete(k); }
-    const R = this._readerBand(), esc = this.currentPos === n.idx && this._optionCards?.[0]?.opt.action === "escape", key = [W, R.bottom, this._giMode, esc].join();
-    let v = kept.get(n.idx);
-    if (v?.key !== key) {
-      const mob = this.isMobile(), pane = this._paneLayout(true), l = pane.left, free = W - l, p = n.pi >= 0 ? this.nodes[n.pi] : n, ks = v && v.esc === esc ? v.ks : this._waysOut(n);
-      if (!ks.length) return null;
-      const k = (s) => Math.max(0.4, Math.min(1, W / s / (this.graphW * 0.5))), up = (s) => { const q = Math.max(0, Math.min(1, (s - 1.15) / 1.05)); return 1 - k(s) * q * q * (3 - 2 * q); }, y = (q) => (s) => q.z ? q.y + q.z * q.h * up(s) : q.y;
-      const c = this._measCtx || (this._measCtx = document.createElement("canvas").getContext("2d")); c.font = "600 12px 'Plus Jakarta Sans', sans-serif";
-      const near = W / this.graphW / (mob ? NG_VIEW.nearPhone : NG_VIEW.near), above = (n.z || 0) >= 0, qual = n.ty !== "positions" && this.splitName(n.t).from ? 14 : 0;
-      const view = (far) => ngPlaceView({ P: { x: (n.x + p.x) / 2, y: (s) => (y(n)(s) + y(p)(s)) / 2 }, k, near, far: Math.min(near, Math.max(far, W / this.graphW / NG_VIEW.far)),
-        you: { r: n.r, min: NG_VIEW.seat }, min: NG_VIEW.move, moves: ks.map((i) => { const m = this.nodes[i]; return { x: m.x, y: y(m), r: m.r, w: c.measureText(this.graphName(m)).width }; }),
-        // the free map: over the cards, beside the index (24 + 200 + 12 px, where the reader shows it), off the two controls at the top left
-        box: [l + (mob ? 8 : 24), 40, W - (!mob && H > 500 && free >= 1350 ? 240 : mob ? 8 : 24), R.bottom - 6], blocks: l ? [] : [[0, 0, mob ? 56 : 68, 108]],
-        name: [Math.min(this._labelWidthPx(n), free * 0.7), (above ? 33 : 18) + qual / 2, (above ? 14 : 36) + qual / 2] });
-      let f = view(NG_VIEW.split); if ((f ? f.n : 0) < Math.min(3, ks.length)) { const g = view(NG_VIEW.few); if (g && g.n > (f ? f.n : 0)) f = g; }
-      if (!f) return null;
-      kept.set(n.idx, v = { key, esc, ks, ...f, px: (n.x + p.x) / 2, py: (y(n)(f.s) + y(p)(f.s)) / 2, frac: pane.shift / W });
-    }
-    return { cx: v.px - (v.x - W / 2) / v.s, cy: v.py - (v.y - H / 2) / v.s, vw: W / v.s, _paneFraction: v.frac };
-  }
-  /** WHAT IS NEITHER A WAY IN NOR A WAY OUT STEPS BACK while you stand on a place. One strength per node, eased: your moves over 1, ways in and
-   *  the other side's moves weaker, the rest a hint. All at full again on the map from afar, once the place has left the picture, and wherever
-   *  something else lights the map (a page's places, a look, danger). What a mouse rests on and a move's path are never dimmed. */
-  _calmMap(f, LY, scale) {
-    const N = this.nodes.length, n = this.nodes[f], wall = performance.now(), game = (this.now || 0) * 1000;
-    let C = this._back; if (!C || C.K.length !== N) C = this._back = { K: new Float32Array(N).fill(1), line: 1, wall, game, on: false, out: null };
-    const dt = Math.max(wall - C.wall, game - C.game); C.wall = wall; C.game = game;
-    if (!(this.pulse && !this.pulse.done)) {   // (while a move travels it stays as it was: the place left may leave the picture)
-      const x = n && (n.x - this.cam.cx) * scale + this.W / 2, y = n && (LY(n) - this.cam.cy) * scale + this.H / 2;
-      C.on = !this._viewOld && !!n && !!this.adj && this.cam.vw < this.graphW * 0.6 && x > this._paneLayout(true).left && x < this.W && y > 0 && y < this.H && !(this._focusIdxSet && this._focusIdxSet.size) && !this._dangerSet && !this._pathDim && !this._lightOf();
-      const D = NG_VIEW.calm[this._dimK || 0], cards = n && this.currentPos === f ? this._optionCards : null, key = [f, this._giMode, D[1], cards?.length, cards?.[0]?.opt.action].join();
-      if (C.on && C.key !== key) {
-        const T = C.T = new Float32Array(N).fill(D[1]), pr = n.pi >= 0 ? this.nodes[n.pi] : null; C.key = key; C.D = D;
-        for (const [a, w] of [[n, 1], [pr, 1]]) if (a) for (const k of this.adj[a.idx]) if (this._way(k, f) > 0 || (n.ty === "positions" && a === pr && this._way(a.idx, k) > 0)) T[k] = D[0];
-        C.out = new Set(this._waysOut(n));
-        for (const k of C.out) { T[k] = 1.5; const o = this.nodes[k].pi; if (o >= 0) T[o] = D[0]; }
-        T[f] = 1; if (pr) T[pr.idx] = 1;
-      }
-    }
-    const r = this._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), K = C.K, T = C.on ? C.T : null; let far = 0;
-    const L = T ? C.D[2] : 1; C.line += (L - C.line) * r; far = Math.abs(L - C.line);
-    for (let i = 0; i < N; i++) { const t = T ? T[i] : 1, d = t - K[i]; if (d) { K[i] = Math.abs(d) < 0.01 ? t : K[i] + d * r; far = Math.max(far, Math.abs(t - K[i])); } }
-    if (far > 0.004) this._live("calm");
-    for (const i of [this._hover?.idx, ...(this.pulse?.path || [])]) if (i >= 0 && K[i] < 1) K[i] = 1;
-    return C;
   }
   // Horizontal pane framing is independent of camera ownership. Each camera/target records
   // its applied inset as a viewport fraction, so paused views, manual pans and leased flights
@@ -24890,8 +24781,7 @@ class Component extends DCLogic {
   _nodeHalfW(n, scale, nodeK, kLOD, bare) {
     const rr = (n.z && n.rep) ? n.rSite + (n.r - n.rSite) * kLOD : n.r;
     const f = n.ty === "submissions" ? 1.242 : n.ty === "positions" ? 1 : 1.18;
-    const C = this._back, big = C?.on && C.out.has(n.idx) ? NG_VIEW.move : n.idx === this.focusIdx && !this._viewOld ? NG_VIEW.seat / 1.28 : 0;
-    if (bare) return Math.max(big, rr * nodeK * scale) * f;
+    if (bare) return rr * nodeK * f * scale;
     // ...and it must clear whatever the node is WEARING, not just its own silhouette. The
     // focus mark and the three ring passes are all concentric circles centred on it, and the
     // widest wins: measured on screen, an option's name started INSIDE its own 2.4x ring.
@@ -24903,7 +24793,7 @@ class Component extends DCLogic {
     // berth for a ring that is not there (the first cut read `set`, and map-cloze-place's K9 saw the lit place's name move)
     const S = this._lastSessionRings;
     if (S && S.drawn.indexOf(n.idx) >= 0) worn = Math.max(worn, 3);
-    return Math.max(big, rr * nodeK * scale) * worn;
+    return rr * nodeK * worn * scale;
   }
   /**
    * WHAT A SESSION RINGS (RINGS1, v1.404.1). The owner, 17 Dec 2026, on a frame of a "Guess the moves" card at Side Control
@@ -26896,7 +26786,7 @@ class Component extends DCLogic {
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
     const rsOk = this._rulesetMask();
     const cfg = this.cfg();
-    const A = this.alpha, calm = this._calmMap(drawFocus, LY, scale), KM = calm.K, outs = calm.on ? calm.out : null;
+    const A = this.alpha, calm = this._calm;   // (how strong each ball is: place-view.src.js)
     // THE NAME'S ONE FADE IN (OPEN1; it was the v1.168.0 hand-off ramp, the canvas label fading in as the centre's copy
     // faded out): 0 before the state is named, easing to 1 over NG_ARRIVE_FADE, with the kicker's own fade. `_arriveLabelT`
     // is a stamp on the game clock; null (or any past arrival) reads as 1, so every non-arrival frame draws exactly what it
@@ -27006,7 +26896,7 @@ class Component extends DCLogic {
       ctx.beginPath();
       for (const n of this.nodes) {
         if (!n.rep || !n.z) continue;                       // one per site, singles have no pool
-        if (!rsOk[n.idx] || KM[n.idx] < 0.5) continue;      // absent in this ruleset, or stepped back
+        if (!rsOk[n.idx] || calm?.K[n.idx] < 0.5) continue;   // absent in this ruleset, or stepped back
         const gyy = n.y + n.z * n.h;                        // the ground point itself
         if (n.x < L - pad || n.x > R + pad || gyy < Tp - pad || gyy > B + pad) continue;
         const rx = n.rSite * nodeK * 2.2, ry = rx / 1.7320508;
@@ -27017,7 +26907,7 @@ class Component extends DCLogic {
     }
 
     // base links
-    ctx.lineWidth = 0.6 / scale; ctx.strokeStyle = "rgba(170,182,215," + (0.12 * A * dim * calm.line) + ")";
+    ctx.lineWidth = 0.6 / scale; ctx.strokeStyle = "rgba(170,182,215," + (0.12 * A * dim * (calm ? calm.line : 1)) + ")";
     ctx.beginPath();
     for (const [a, b] of this._edge?.(LY, scale, drawFocus) || this.links) { if (!rsOk[a] || !rsOk[b]) continue; const na = this.nodes[a], nb = this.nodes[b]; ctx.moveTo(na.x, LY(na)); ctx.lineTo(nb.x, LY(nb)); }
     ctx.stroke();
@@ -27238,7 +27128,7 @@ class Component extends DCLogic {
         const n = this.nodes[k]; if (n.pin) continue;
         ctx.strokeStyle = this.rgba(this._mapColor(n), (0.3 + 0.35 * pulse) * A);
         ctx.lineWidth = 1.4 / scale;
-        ctx.beginPath(); ctx.arc(n.x, LY(n), (outs ? Math.max(n.r * nodeK, NG_VIEW.move / scale) : n.r * nodeK) * 2.4, 0, 6.2832); ctx.stroke();
+        ctx.beginPath(); ctx.arc(n.x, LY(n), n.r * nodeK * 2.4, 0, 6.2832); ctx.stroke();
       }
     }
 
@@ -27299,10 +27189,9 @@ class Component extends DCLogic {
         else { aK = kLOD; if (aK < 0.02) continue; }
       }
       const bk = br ? 1 + br * Math.sin(ab * 1.4 + n.idx * 0.83) : 1;
-      const fogK = (fogSet && !fogSet.has(n.idx) ? fogLow : 1) * Math.min(1, KM[n.idx]);
-      const rD = (outs && outs.has(n.idx) ? Math.max(rr * nodeK, NG_VIEW.move / scale) : rr * nodeK) * bk;
-      const mc = this._mapColor(n, true), up = Math.max(0, KM[n.idx] - 1);   // (up to 0.5: a move of yours, fuller and a little lighter)
-      ctx.fillStyle = this.rgba(up ? this.lerp3(mc, { r: 255, g: 255, b: 255 }, 0.4 * up) : mc, 0.62 * A * dim * fogK * aK * (1 + up));
+      const fogK = (fogSet && !fogSet.has(n.idx) ? fogLow : 1) * (calm ? calm.K[n.idx] : 1);
+      const rD = rr * nodeK * bk;
+      ctx.fillStyle = this.rgba(this._mapColor(n, true), 0.62 * A * dim * fogK * aK);
       ctx.beginPath(); this.shapePath(ctx, n.ty, n.x, ny, rD); ctx.fill();
       // THE MAP'S GOLD (v1.280.0): which orbs wear it is the dot's old gate (a member, never the defender twin, drawn at more
       // than 0.55 of its alpha); the seat wears its outside line on its mark below, and no inside mark
@@ -27400,7 +27289,7 @@ class Component extends DCLogic {
       // 1.28 is the AUTHORED ratio, restored — the bug was never the ratio, it was `nodeK`
       // missing from it. The mark is a quarter bigger than its neighbours, repainted at 0.98
       // alpha against their 0.62, and rimmed; that is "this one" without being a wide circle.
-      const rM = Math.max(n.r * nodeK * 1.28, this._viewOld ? 0 : NG_VIEW.seat / scale) * settle;
+      const rM = n.r * nodeK * 1.28 * settle;
       // recolor the current node to YOUR perspective (red when you're losing, blue when winning)
       ctx.fillStyle = this.rgba(pc, 0.98 * A);
       ctx.beginPath(); this.shapePath(ctx, n.ty, n.x, LY(n), rM); ctx.fill();
@@ -27836,7 +27725,7 @@ class Component extends DCLogic {
         const gw = Math.max(wid(fN, nm), wid(fQ, qual), widRole(fS, sub, focused) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
         // the position's own group is placed (POSNAME): its usual side, the mirror, or not this frame (`true`: named, nothing
         // else stands in for it); the pointer's group mirrors once as before (`side`)
-        const ox = focused ? place(sx + hw2 + 11, !this._viewOld && gw > W - sx - hw2 - 23 && gw <= sx - hw2 - 23 ? gw : Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
+        const ox = focused ? place(sx + hw2 + 11, gw > W - sx - hw2 - 23 && gw <= sx - hw2 - 23 ? gw : Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
         if (!focused && onYou(ox, ox + gw, gt, gb)) this._nameOnYou = true;
         const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
@@ -28115,7 +28004,7 @@ class Component extends DCLogic {
           const c = cand(n, (n.x - this.cam.cx) * scale + W / 2, (LY(n) - this.cam.cy) * scale + H / 2, { act: acted.has(idx) });
           if (on(c)) cands.push(c);
         }
-        const plan = write("move", cands, (c) => this.rgba(this._viewOld ? c.n.col : this.lerp3(c.n.col, { r: 255, g: 255, b: 255 }, 0.35), 0.95 * A));
+        const plan = write("move", cands, (c) => this.rgba(calm ? this.lerp3(c.n.col, { r: 255, g: 255, b: 255 }, 0.35) : c.n.col, 0.95 * A));
         this._lastOptLabels = cands.filter((c) => plan.has(c.i)).map((c) => c.i);
         // the name's INK box, not a guessed pad
         this._lastOptBoxes = this._lastOptLabels.map((idx) => { const b = plan.get(idx); return { idx, l: b.l, r: b.r, t: b.t, b: b.b }; });
@@ -28160,7 +28049,7 @@ class Component extends DCLogic {
             // three frames, under lights that had just left. At rest, and under reduced motion, the clock is long past and gives 1 by itself)
             const up = wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
-            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up * (k < 0 && calm.on ? calm.D[0] : 1));   // (a lit page fades them with the rest of the map)
+            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up * (k < 0 && calm?.on ? calm.low : 1));   // (a lit page fades them with the rest of the map)
             g.beginPath();
             if (still) for (let d = 0, u = len * (0.5 + 0.3 * own); d < len && !put(u + d) && !put(u - d); d += 4);
             else for (let gap = 1 << Math.max(3, Math.log2(len / (2.5 + 12 * r))), from = k * this.now * (26 + 6 * own), m = (-from / gap | 0) - 1, u; (u = from + (m + Math.sin(m) / 6) * gap) < len; m++) put(u);

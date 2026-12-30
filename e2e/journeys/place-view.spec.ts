@@ -1,0 +1,89 @@
+import { expect, test, type Page } from "@playwright/test"
+import { pressStart } from "../front-page"
+
+/**
+ * A PLACE STANDS ON THE MAP WITH ITS OWN MOVES (v1.439.0): neural/src/place-view.src.js, asked for beside the graph. Which framing names what, on every
+ * side of both rulesets, needs no browser: tests/place_view.test.mjs. Here, in the page as a player has it: the flight ends in the framing and nothing
+ * corrects it afterwards; the marks at the edge wait for a real hand and are gone at the next place; the rest of the map is dim until the player looks
+ * around; a dim ball answers to a press; without the file, or with a late one, the map is the one there was.
+ */
+type W = any
+const PHONE = { width: 390, height: 691, touch: true }, PC = { width: 1440, height: 900, touch: false }
+const PLACE = "/Positions/Closed-Guard/Top"
+type Opts = { path?: string; file?: "never" | Promise<unknown>; settle?: boolean }
+
+async function open(page: Page, { path = PLACE, file, settle = true }: Opts = {}) {
+  await page.addInitScript(() => {
+    const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
+    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw]); requestAnimationFrame(look) }; requestAnimationFrame(look)
+  })
+  await page.route("**/*", async (r) => {
+    const u = r.request().url()
+    if (/\/app\/place-view\.js/.test(u) && file) { if (file === "never") return r.abort(); await file }
+    if (/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.continue().catch(() => {})
+    return /fonts\.(googleapis|gstatic)\.com/.test(u) ? r.fulfill({ status: 200, contentType: "text/css", body: "" }) : r.abort()
+  })
+  await page.goto(path, { waitUntil: "commit" }); if (settle) await rests(page)
+}
+/** the hand is dealt, the marks' own file is there, and the map sleeps */
+const rests = async (page: Page) => { await expect(page.locator("[data-tech]").first(), "the hand comes").toBeVisible({ timeout: 60_000 }); await page.waitForFunction(() => !!(window as W).__neural._edge, null, { timeout: 30_000 }); await asleep(page) }
+const asleep = (page: Page) => expect.poll(() => page.evaluate(() => { const w = window as W, a = w.__neural, d = a._fr.drawn; if (w.__d !== d || a._zz == null) { w.__d = d; w.__q = performance.now(); return 0 } return performance.now() - w.__q }), { message: "the map sleeps", timeout: 45_000 }).toBeGreaterThan(400)
+/** what the frame on the screen shows: names written, marks at the edge, how strong the rest is, where the camera stands */
+const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, K = a._calm?.K, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, own = new Set([n.idx, n.pi, ...(a.optionIdxs || [])])
+  const far = a.nodes.filter((q: W) => a.rsAllowsIdx(q.idx) && !own.has(q.idx) && !a.adj[n.idx].includes(q.idx) && !a.adj[n.pi]?.includes(q.idx) && ![...own].some((o: W) => a.nodes[o]?.pi === q.idx))
+  return { place: n.id, names: (a._lastOptLabels || []).length, marks: new Set((a._pins || new Map()).values()).size, rest: K ? Math.max(...far.map((q: W) => K[q.idx])) : 1, least: K ? Math.min(...[...own].filter((i: W) => i >= 0 && a._calm.out?.has(i)).map((i: W) => K[i])) : 1, seat: [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2], cam: [a.cam.cx, a.cam.cy, a.cam.vw] as number[] } })
+/** px of the screen between two cameras */
+const apart = (p: number[], q: number[], w: number) => Math.hypot(p[0] - q[0], p[1] - q[1]) * w / q[2] + Math.abs(p[2] / q[2] - 1) * w / 2
+/** a real drag over the bare map, from where nothing lies under the hand */
+async function drag(page: Page, dx: number, dy: number, touch: boolean) {
+  const p = await page.evaluate(([dx, dy]) => { const a = (window as W).__neural, k = a.W / a.cam.vw, all = a.nodes.map((n: W) => [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2]); for (let y = 120; y < innerHeight - 40; y += 14) for (let x = 90; x < innerWidth - 20; x += 14) if (x + dx > 4 && x + dx < innerWidth - 4 && y + dy > 4 && a._onMap(document.elementFromPoint(x, y)) && all.every(([u, v]: number[]) => Math.hypot(u - x, v - y) > 24)) return { x, y }; return null }, [dx, dy]); expect(p, "premise: a bare spot of the map").not.toBeNull()
+  if (!touch) { await page.mouse.move(p!.x, p!.y); await page.mouse.down(); await page.mouse.move(p!.x + dx / 2, p!.y + dy / 2, { steps: 4 }); await page.mouse.move(p!.x + dx, p!.y + dy, { steps: 4 }); return page.mouse.up() }
+  const c = await page.context().newCDPSession(page), t = (type: string, k: number) => c.send("Input.dispatchTouchEvent", { type, touchPoints: type === "touchEnd" ? [] : [{ x: p!.x + dx * k, y: p!.y + dy * k }] } as W)
+  await t("touchStart", 0); for (let i = 1; i <= 8; i++) { await t("touchMove", i / 8); await page.waitForTimeout(16) } await page.waitForTimeout(120); await t("touchEnd", 1)
+}
+const broken: string[] = []
+test.beforeEach(({ page }) => { broken.length = 0; page.on("pageerror", (e) => broken.push(e.stack || String(e))) })
+test.afterEach(() => expect(broken, "no script of the page has failed").toEqual([]))
+
+for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
+  test.use({ viewport: { width: s.width, height: s.height }, hasTouch: s.touch, isMobile: s.touch })
+
+  test("FLIGHT: from the waiting front page into the framing, and from there nothing moves the map", async ({ page }) => {
+    await open(page, { path: "/", settle: false }); await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!document.querySelector("#ng-open[data-on]") && a?.alpha === 1 && !!a._placeView }), { message: "the front page waits, the file is there", timeout: 60_000 }).toBe(true)
+    expect(await page.evaluate(() => { const c = (window as W).__neural._calm; return c ? [c.on, Math.min(...c.K)] : null }), "WHOLE MAP: the waiting map is dimmed nowhere").toEqual([false, 1])
+    await pressStart(page); await rests(page); await page.waitForTimeout(1500); const end = await seen(page)
+    const want = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], t = a.rollCamTarget(a.pairMid(n), false, n.idx); return [t.cx, t.cy, t.vw] }); expect(apart(end.cam, want, s.width), "it stands where the place is framed").toBeLessThan(1)
+    // ONE FLIGHT: once it has come within 2 px of where it ends it never leaves again, and it was never on its way back out
+    const way = (await page.evaluate(() => (window as W).__cams)).map(([, ...c]: number[]) => apart(c, end.cam, s.width)), first = way.findIndex((d: number) => d < 2); expect(first, "premise: the flight was seen").toBeGreaterThan(5)
+    expect(Math.max(...way.slice(first)), "NO SECOND CORRECTION").toBeLessThan(2.5); expect(end.marks, "NO MARKS at the edge").toBe(0); expect(end.rest, "the rest is a hint").toBeLessThan(0.2)
+  })
+
+  test("HAND: the marks at the edge come when a hand moves the map, and are gone at the next place", async ({ page }) => {
+    await open(page); const rest = await seen(page); expect(rest.marks, "NO MARKS at rest").toBe(0); expect(rest.least, "your moves are full").toBeGreaterThanOrEqual(1)
+    await drag(page, s.touch ? -60 : -120, 0, s.touch); await asleep(page); const moved = await seen(page); expect(apart(moved.cam, rest.cam, s.width), "premise: the map followed the hand").toBeGreaterThan(30); expect(moved.marks, "MARKS after a hand").toBeGreaterThan(0); expect(moved.rest, "and the place still has its map").toBeLessThan(0.2)
+    await page.locator("[data-tech]:not([disabled])").first().click(); await expect.poll(async () => (await seen(page)).place, { message: "premise: the player goes on", timeout: 60_000 }).not.toBe(rest.place)
+    await expect.poll(async () => (await seen(page)).marks, { message: "GONE at the next place" }).toBe(0)
+  })
+
+  test("LOOK AROUND: the whole map is there again once the place has left the picture, and dims again at the place", async ({ page }) => {
+    await open(page); expect((await seen(page)).rest, "premise: dim").toBeLessThan(0.2)
+    for (let i = 0; i < 12; i++) { const { seat } = await seen(page); if (seat[0] < -10) break; await drag(page, s.touch ? -230 : -700, 0, s.touch) } expect((await seen(page)).seat[0], "premise: the place is out of the picture").toBeLessThan(0)
+    await expect.poll(() => page.evaluate(() => Math.min(...(window as W).__neural._calm.K)), { message: "FULL again" }).toBe(1); await asleep(page)
+  })
+
+  test("PRESS: a dim ball is found by a press, and its page opens with it full", async ({ page }) => {
+    await open(page); const p = await page.evaluate(() => { const a = (window as W).__neural, k = a.W / a.cam.vw, all = a.nodes.map((n: W) => ({ n, x: (n.x - a.cam.cx) * k + a.W / 2, y: (a._LY(n) - a.cam.cy) * k + a.H / 2 }))
+      return all.filter((d: W) => a.rsAllowsIdx(d.n.idx) && d.n.idx !== a.focusIdx && a._calm.K[d.n.idx] < 0.2 && d.x > 70 && d.x < a.W - 20 && d.y > 110 && d.y < a._readerBand().bottom - 20 && a._onMap(document.elementFromPoint(d.x, d.y)))
+        .map((d: W) => ({ x: d.x, y: d.y, i: d.n.idx, near: Math.min(...all.filter((q: W) => q !== d && q.n.idx !== d.n.pi).map((q: W) => Math.hypot(q.x - d.x, q.y - d.y))) })).sort((u: W, v: W) => v.near - u.near)[0] ?? null }); expect(p, "premise: a dim ball in the picture").not.toBeNull()
+    if (s.touch) await page.touchscreen.tap(p.x, p.y); else { await page.mouse.move(p.x, p.y); await expect.poll(() => page.evaluate((i) => (window as W).__neural._calm.K[i], p.i), { message: "POINTED AT: full" }).toBe(1); await page.mouse.click(p.x, p.y) }
+    await expect.poll(() => new URL(page.url()).pathname, { message: "its page" }).not.toBe(PLACE); await expect.poll(() => page.evaluate((i) => { const a = (window as W).__neural, n = a.nodes[i]; return Math.max(a._calm.K[i], n.pi >= 0 ? a._calm.K[n.pi] : 0) }, p.i), { message: "PRESSED: full", timeout: 20_000 }).toBeGreaterThanOrEqual(1)
+  })
+
+  test("FILE: without it the map is as it was, and one that comes late moves nothing", async ({ page, context }) => {
+    let come = () => {}; const late = new Promise<void>((ok) => { come = ok })
+    await open(page, { file: late }); const was = await seen(page); expect(was.rest, "premise: nothing is dim").toBe(1); expect(was.marks, "the marks at the edge as before").toBeGreaterThan(0)
+    come(); await page.waitForFunction(() => !!(window as W).__neural._placeView, null, { timeout: 30_000 }); await page.evaluate(() => (window as W).__neural.requestFrame("test")); await page.waitForTimeout(1200); const now = await seen(page); expect(apart(now.cam, was.cam, s.width), "LATE: the map stands").toBeLessThan(0.5)
+    const other = await context.newPage(); await open(other, { file: "never" }); const never = await seen(other); expect(apart(never.cam, was.cam, s.width), "NEVER: the app's own framing").toBeLessThan(1); expect(never.rest).toBe(1)
+    const page3 = await context.newPage(); await open(page3); const full = await seen(page3); expect(full.names, `MORE NAMES with it: ${never.names} -> ${full.names}`).toBeGreaterThan(never.names)
+  })
+})
