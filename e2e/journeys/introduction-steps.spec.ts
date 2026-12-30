@@ -2,7 +2,7 @@ import { test, expect, type Page } from "@playwright/test"
 import { TITLE, beginStory, storyTitle } from "../fixtures/intro-story"
 
 /**
- * THE INTRODUCTION NEVER LOOKS STUCK (v1.437.1): six marks at the foot of the screen, one for each step, and "Next" beside a quieter "Skip" (`count`, `takes`, `press`,
+ * THE INTRODUCTION NEVER LOOKS STUCK (v1.437.2): six marks at the foot of the screen, one for each step, and "Next" beside a quieter "Skip" (`count`, `takes`, `press`,
  * intro.src.js; `marks`, intro-film.src.js). What the story says and does is introduction.spec.ts's.
  *   1  the present step's mark fills while the step runs, and FULL MEANS IT GOES ON: within 150 ms, on every step that goes on by itself. It never goes back, those passed are
  *      full, those to come empty, and in the last seconds, where the time is known to the end, it runs evenly, as a clock does

@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
+import { pressStart } from '../front-page';
 
 // Real emitted library, loader, graph and auth facade; no Systems response stubs.
 // Actual app loads the index on explicit Explore/library entry, not a later topic click.
@@ -58,6 +59,7 @@ test('real library waits for Explore intent, fetches only the selected record an
     return route.abort();
   });
   await page.goto('/', { waitUntil: 'domcontentloaded' });
+  await pressStart(page);
   await expect(page.locator('[data-tech]').first()).toBeVisible({ timeout: 45_000 });
   await expect.poll(() => page.evaluate(() => (window as any).__neural?._gameValueGraph?.status), { timeout: 45_000 }).toBe('verified');
   expect(requests.filter(url => indexRequest(url) || recordRequest(url) || legacyRequest(url))).toEqual([]);

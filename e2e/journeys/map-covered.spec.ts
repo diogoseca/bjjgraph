@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { pressStart } from "../front-page"
 
 /**
  * A MAP THAT IS COVERED IS NOT DRAWN. What covers it is a box over the whole page, whose ground dims the map: the menu's boxes, a legal
@@ -29,6 +30,7 @@ async function boot(page: Page, path = "/", ready: "asleep" | "dealt" | "box" = 
     return r.abort()
   })
   await page.goto(path, { waitUntil: "commit" })
+  if (path === "/") await pressStart(page)
   await page.waitForFunction((box) => { const a = (window as unknown as W).__neural; return !!(a && a._fr && a.nodes?.length > 1000 && (box || a.introDone)) }, ready === "box", { timeout: 120_000 })
   await page.evaluate(() => { const w = window as unknown as W, a = w.__neural, draw = a.draw; w.__n = 0; a.draw = function (...p: any[]) { w.__n++; return draw.apply(this, p) }
     const g = a._wayG, clear = g.clearRect; w.__l = 0; g.clearRect = function (...p: any[]) { w.__l++; return clear.apply(this, p) } })

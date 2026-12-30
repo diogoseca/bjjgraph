@@ -2,6 +2,7 @@ import { test, expect, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { journey, collectConsoleErrors } from "../dsl"
 import { openChoiceVideo } from "../fixtures/video-cards"
+import { pressStart } from "../front-page"
 
 /**
  * THE INTRODUCTION IN THE BROWSER (v1.430.0): neural/src/intro.src.js and its one telling, the film (intro-film.src.js), which two groups of the
@@ -48,7 +49,7 @@ const pump = () => {
   }, 50)
 }
 /** ONE LOOK AT EVERY STEP, taken in the page once its words stand (a caption goes on by itself, so no round trip may come between).
- *  SKIP CAN BE READ AND IS QUIETER THAN NEXT (v1.437.1; from v1.435.9 it had a light edge): light letters, no edge, large enough for a finger, in the corner. Every point of it is its own (`lost`, of `points` looked at),
+ *  SKIP CAN BE READ AND IS QUIETER THAN NEXT (v1.437.2; from v1.435.9 it had a light edge): light letters, no edge, large enough for a finger, in the corner. Every point of it is its own (`lost`, of `points` looked at),
  *  and it covers nothing one reads, presses or waits for (`on`): the words, the cards, the needle's ring, a dot, a name the map writes (`names`, this frame's).
  *  A LINE IS ONE OR TWO SHORT SENTENCES, ten words at most, and none is broken in its middle (`broken`), nor cut.
  *  A STORY SHOWS ONLY WHAT IT NAMES (`beside`): everything else of the page that has words, a picture or a control of its own, is on the screen and is not held back. The map is two
@@ -145,7 +146,7 @@ const watch = () => {
     // how wide the picture is at the needle, and at its widest while a finish works
     if (a._sweep) log.needle = a.cam.vw; if (mine && / works$/.test(text(mine)) && a.nodes[a.currentPos]?.ty === "submissions") log.won = Math.max(log.won, a.cam.vw)
     // the opponent's way: every place it goes through has been over the line and under what lies at the top while it was on its way (the picture is three times the rest at most and pans with
-    // the light where they lie further apart, v1.437.1: exchange-camera.spec.ts); and how far under the upper bar the one it leads to stands
+    // the light where they lie further apart, v1.437.2: exchange-camera.spec.ts); and how far under the upper bar the one it leads to stands
     const c = a._chain; if (c?.opp != null && c.out == null && mine) {
       const s = a.W / a.cam.vw, y0 = a.canvas.getBoundingClientRect().top, top = Math.max(0, root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0), low = box(mine).top
       const at = (i: number) => [(a.nodes[i].x - a.cam.cx) * s + a.W / 2, (a._LY(a.nodes[i]) - a.cam.cy) * s + a.H / 2 + y0], way = c.legs.filter((L: any) => L.who === "opp").flatMap((L: any) => [L.a, L.b]); log.room = at(way.at(-1))[1] - top
@@ -761,7 +762,7 @@ test.describe("at a desk", () => {
     for (const [path, g] of [["/", "today"], ["/Positions/Mount/Top", "watch"]] as const) {
       await page.addInitScript((u) => { localStorage.clear();   // here, not before leaving the last page: an app saves its progress as it goes
         const w = window as W, q: any = (w.posthog = []); q.capture = (...a: any[]) => q.push(["capture", ...a]); q.register = () => {}; w.__NG_INTRO__ = true; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], onboarding: [u] } }, U[g])
-      await page.goto(path); await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn"]); expect(await key(page)).toMatchObject({ g }); await expect(page.locator("[data-intro-offer]")).toHaveCount(g === "today" ? 0 : 1)
+      await page.goto(path); await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn"]); if (g === "today") await pressStart(page); expect(await key(page)).toMatchObject({ g }); await expect(page.locator("[data-intro-offer]")).toHaveCount(g === "today" ? 0 : 1)
       expect(await page.evaluate(() => (window as W).__neural.isTest()), "premise: not in test mode").toBe(false)
       // the window opens as map-sleeps' does (`restsFor`): asleep, no wake of its own ahead, and the hand settled: its win chances and films each wake the map as they come
       await page.waitForFunction(() => { const a = (window as W).__neural; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 && !/\u2026$/.test(document.querySelector("[data-choice-value-status]")?.textContent || "")

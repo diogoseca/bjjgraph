@@ -3,7 +3,7 @@ import { journey } from "../dsl"
 import { beginStory, storyTitle } from "../fixtures/intro-story"
 
 /**
- * FROM THE PRESSED CARD TO THE PLACE IT LEADS TO THE ZOOM TURNS AT MOST ONCE (v1.437.1): out, as far as the picture needs, then in. One owner has
+ * FROM THE PRESSED CARD TO THE PLACE IT LEADS TO THE ZOOM TURNS AT MOST ONCE (v1.437.2): out, as far as the picture needs, then in. One owner has
  * the camera for that stretch (`_shot`, app.src.jsx; the picture itself is `shot` and `compose`, reader.src.js). Found by playing: under the
  * introduction a countered move on a phone went 147 → 727 → 93 → 1114 → 144 → 224 map units wide, six turns in 15 s, and in an ordinary
  * roll out to 1117 of the map's 1724.

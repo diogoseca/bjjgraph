@@ -2,7 +2,7 @@ import { expect, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 
 /**
- * THE INTRODUCTION, BEGUN AND DRIVEN (v1.437.1): what exchange-camera.spec.ts and introduction-steps.spec.ts share. The group is forced through the
+ * THE INTRODUCTION, BEGUN AND DRIVEN (v1.437.2): what exchange-camera.spec.ts and introduction-steps.spec.ts share. The group is forced through the
  * rig, as in introduction.spec.ts, and the app's clock (the rails') is driven at the wall clock's own pace, for the story waits in real time.
  */
 type W = any

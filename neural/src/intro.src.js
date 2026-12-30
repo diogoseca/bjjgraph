@@ -1,6 +1,6 @@
 // THE INTRODUCTION (v1.430.0): a newcomer sees the map, finds where they are, picks one of the two sides (v1.430.3; it was a question
 // until then), plays one real move and sees its chance decide. This file is app/intro.js, fetched for a device nobody has played on, for one whose story was left in the middle, or on request
-// (`?onboarding=watch|pick`, Settings): on the front page by the app at its start (intro-ask.src.js, `ngIntroFirst`), on any other by
+// (`?onboarding=watch|pick`, Settings): on the front page by the app at its start (intro-ask.src.js, `ngFront`), on any other by
 // the reader (`installReader`, `ngIntro`). It holds when a story may begin, the six steps, the camera, what is held back, Skip and giving
 // everything back. Which group a device is in, and what is counted, is intro-draw.src.js, in the same file. HOW it is told, the look and the words, is
 // a file of its own (`intro-film.src.js`, app/intro-film.js), fetched only for a device that has a story: `tell(T)` there returns the teller, a set
@@ -74,13 +74,22 @@ const busy = (app) => !!(app._refPage || app._sharedIncoming || app._staged != n
  *  up and be taken away again. So its file is fetched as soon as this one is here, unread, and the app asks `_introHold` when it is ready to
  *  choose its first place: that is when the group is drawn, in every group alike. The opening is then held, the whole map standing, until the
  *  story's file has run, and for `LATE` at the most: by the clock, not by frames, which come seldom where a machine is slow. A wait one
- *  can notice has a word on the map. A file later than that has lost its visit: it is told as `late`, in its own group, and the opening goes on. */
-export async function ngIntroFirst(app) {
+ *  can notice has a word on the map. A file later than that has lost its visit: it is told as `late`, in its own group, and the opening goes on.
+ *  WHOM NO STORY IS MEANT FOR gets the map at rest and its button (v1.437.0, opening.src.js), asked for from here. The group `today` is drawn at the
+ *  moment it always was: that file says when the app would have chosen its first place. Where it does not come, all goes on as before it. */
+export async function ngFront(app) {
   const line = el("p", "", "Setting up your first roll\u2026"), look = new URLSearchParams(location.search).get("onboarding");
   let word, over; const free = () => { app._introHold = null; clearTimeout(word); line.remove(); };
-  if (app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
-  const dev = new IntroDevice(app, { look }), left = dev.since(), g = dev.coming(left);
-  if (app.introDone || !g) return free();
+  if (app.__ngDestroyed) return free();
+  // (a name in the address that is none of the groups': no story, nobody drawn, and the map waits as for everybody, v1.437.0)
+  const known = look == null || NG_INTRO_GROUPS.includes(look), dev = new IntroDevice(app, { look }), left = known && dev.since(), g = known && dev.coming(left);
+  const atOnce = app.get("rollOnOpen", app.isTest()), rest = (ready) => import(app._appAsset("opening.js")).then((m) => m.ngFront(app, ready));
+  if (app.introDone || !g && atOnce) return free();
+  if (!g) return rest().catch(free);
+  if (g === "today" && !atOnce) {   // (asked in the same breath: a press on the button may begin the roll in it)
+    const free = await new Promise((ok) => rest(() => ok(!busy(app))).catch(() => ok()));
+    if (free != null) return void (free && await dev.draw("auto"));
+  }
   if (g !== "today") { const ahead = el("link", ""); ahead.rel = "modulepreload"; ahead.href = app._appAsset(TELLING); document.head.append(ahead); }
   await new Promise((ready) => { app._introHold = () => { over ||= real(LATE).then(() => { free(); return 0; }); ready(); return true; }; });
   if (busy(app)) return free();
@@ -101,7 +110,7 @@ export async function ngIntro(app, look, now) {
   if (look != null && !NG_INTRO_GROUPS.includes(look)) return;
   const dev = new IntroDevice(app, { look });
   if (now) return tell(app, dev, { g: look, s: 0 });
-  if (location.pathname === "/") return;   // `ngIntroFirst` has it
+  if (location.pathname === "/") return;   // `ngFront` has it
   const left = dev.since(); if (!app._sharedIncoming) await offer(app, dev, left);
 }
 /** The story, called for by a press. */

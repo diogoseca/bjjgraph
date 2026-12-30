@@ -9,7 +9,7 @@ import { journey } from "../dsl";
  * exception scoped to the chain, each of the opponent's legs at most 1.0 s, the reward notice held through his turn, the
  * names and lines readable at the widest framing, the banner's two lines clear of the chain at 390.
  *
- *   S1 one framing for the whole chain (since v1.437.1 the exchange's own picture, `_shot`: exchange-camera.spec.ts), the opponent's legs capped (NG_CHAIN.leg), the reward held
+ *   S1 one framing for the whole chain (since v1.437.2 the exchange's own picture, `_shot`: exchange-camera.spec.ts), the opponent's legs capped (NG_CHAIN.leg), the reward held
  *   S2 the path with direction (`_drawChain`, published `_lastChain`), the chain named (pass "chain"), the light's exception
  *   S3 the banner as one sentence (`_chainLine`)
  *   S4 the article stepped back (`_chainArticle`, reading.css)

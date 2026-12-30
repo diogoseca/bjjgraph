@@ -30460,7 +30460,7 @@ Tests: e2e/journeys/answer-given.spec.ts, nine. Eight are red on v1.436.12 at th
 
 Tests: introduction.spec.ts, `lateWinChance`, for both groups on a phone and in a wide window; the four of the late number are red on v1.436.12 at "two arrows, each at its own number", the four of the picked card hold what stays. Two older looks at the arrows, taken once, wait for the second number now; what they ask is unchanged.
 
-## v1.437.1 — The camera is calm after a counter, and the introduction's steps fill (30 Dec 2026)
+## v1.437.2 — The camera is calm after a counter, and the introduction's steps fill (30 Dec 2026)
 
 Found by playing today's app: after a move that was countered the camera went out, in, out and in again, and the introduction looked stuck between its words, with Skip as the only button.
 
@@ -30486,3 +30486,37 @@ The ring of the chance is 44 px at least: at the picture's width its 22 map unit
 Weight: the first download is 95 bytes smaller; the reader's file 980 larger, the introduction's two 1,130, all compressed.
 
 Tests: e2e/journeys/exchange-camera.spec.ts counts the turns of the zoom in every frame drawn, in a roll and in the introduction, both sides, three windows, countered to a place and to a finish, a move that works, an attack's entry, a way out; introduction-steps.spec.ts holds the marks and Next. Rows `exchange-camera-*`, `steps-*`.
+
+## v1.437.0 — The front page waits (30 Dec 2026)
+
+The front page threw a visitor into a roll before they could look around: a second of map, then a place and a hand nobody had asked for. Now "/" shows the whole map at rest from its first picture, small lights running over it, and one button, "Start rolling", with a line under it: "Starts in 8 s. Tap anywhere to look around first." The button fills in those eight seconds, then the roll starts as it always did.
+
+**What ends the clock, for as long as the page lives**: a touch, a click, a drag, the wheel, a key, the focus set on anything, a drawer or a box that opens. The button stays, and the line says "or tap any dot to look around". A press on a dot opens its page and starts nothing. Back, Esc and a press on the bare map lead to this opening, not to a new draw. The clock runs only while the page is in sight, and it is the button's own fill, one Web Animation: what is seen filling and what starts the roll cannot come apart. Under reduced motion there are no lights and no fill, and the seconds go on in words. A screen reader has the button at once and is not read the seconds.
+
+**One row in Settings, Rolling**: "Start rolling when I open the app" (`rollOnOpen`, off) is the opening as it was. The introduction comes before all this: a newcomer it has a story for gets the story; the group without one (`today`) gets this, and is drawn at the moment it always was.
+
+**Two play marks side by side.** The small round one beside the player starts today's session. While the opening stands it wears two cards instead of the triangle, with the same press and the same name; in the roll it is the triangle again.
+
+**A file of its own**, `opening.js`, asked for on "/" alone, beside the graph. The first file holds the decision and its limit: it waits for that file no longer than the opening may take by itself (1.5 s), so where the file does not come, or fails, the roll starts as before. It is never a dead page. The first file had 349 bytes left under its line, so three pieces that stood there twice were folded first, each held by a test that was green on both copies (`tests/said_once.test.mjs`).
+
+**The flight** of the first opening zooms about the graph's middle, where the app's first picture had the camera. The resting map stands beside that, and the picture stepped 47 px on a phone and 105 px on a computer as the flight began; now it zooms about where the map rests (`_openingPose`).
+
+**A tap right after a flick.** For half a second or more after a fast flick of the map the browser sends no click for the next tap: it takes it for the end of the flick, on a page with nothing of ours too, wherever `touch-action` is `none`. The finger's down and up still come, so "Start rolling" answers to the lift as well, where the finger lifts over it.
+
+**The lights cost no picture of the map.** They are twelve small dots the browser moves by itself, from a place over one of its moves to where that move leads, and the seconds are written into the text that is there: the map sleeps under both. They run for thirty seconds, from the last touch or the opening's first picture; then the last ones run out, and the page asks for no frame and no timer of its own.
+
+**Whoever stands on "/" can start, whatever way led there.** After a page had been read, Back or Esc led to the opening and its button did nothing: the reader still held the clock (`setPaused` refuses while a page is meant to be read), and `startRoll`, which ends the reading, came after it. Now the front page is nobody's page as soon as it stands again (`own`): no reader's intent, no page still on its way, no framing beside a page of ideas, which had put every roll after a way back 26 px higher. The journey had looked at the opening after each way back and never pressed it; it is a table now, a way out, a way back, and then the press.
+
+**A practice begun on the front page gives it back.** Its cards take the address, and the opening went away for good: with the drawer closed there was a bare map and no way on, and Back left the site, for the card had replaced the front page's own entry. Now the first card has an entry of its own, so Back leads to the front page; the drawer closed, the address is "/" again and the button stands. That entry is used again by the next practice, and one Back from it leaves the front page, however often a practice was opened.
+
+**One press, one roll.** While the start is under way the button's place takes no other press: a second tap 0.6 to 1.5 s after the first closed the start and began another roll, and on a computer the second click cancelled it. A tap that closes a page and brings the button up under the finger does not press it. A press on the map beside the button, and Esc, still leave the start, as in every roll. A press while the map loads is told ("Starting the roll...", "The map is still loading"), and any later press takes it back. Whoever goes takes their press and their clock along: an app taken down under a running clock (a sign-out in another tab) had ended the clock of the next one's opening, whose button filled and did nothing.
+
+**Two presses that were lost.** The small play button beside the player, pressed before the map's data was there, opened its drawer at once; the data then reset the drawer's state under it (`ingest`), so the app took it for shut, and Esc did nothing. It is remembered and opens with the map now, as the drawer's and the search's presses have been since v1.288.1. And a page asked for whose title the app does not know yet lays the reader's empty ground over the front page until it comes: the button, in plain sight, was under it.
+
+**An unknown word in `?onboarding=`** is as none: the map waits (the roll had started by itself).
+
+**What is counted**: `neural_opening_shown`, once in a page's life, and `by` on `neural_roll_started`: `button`, `clock`, or `auto` where the app started by itself.
+
+**Tests.** `e2e/journeys/front-page-waits.spec.ts` opens "/" as a visitor does, on two phones and a computer; one test waits the eight seconds by the wall and one the lights' thirty, the others move the clock. In test mode the setting stands on, so a journey that boots through the DSL has its roll at once, and none waits; the eleven that open "/" by themselves say which they want (`e2e/front-page.ts`: a press, or the setting). `tests/opening_waits.test.mjs` measures the page's own outline against the map it gives way to.
+
+**A test of v1.436.11 mended with it.** "The column takes the finger only once its ground is there, at /" (`e2e/journeys/touch-scroll.spec.ts`) asked for the reader's layout without waiting for the reader's file, which comes by the network's clock while the test pumps its own: 2 of 40 runs red, before this change and with it. It waits for the file now; with that file held back 0.8 s the old wording was red 4 of 4 and the new one green 4 of 4.
