@@ -721,14 +721,19 @@ test.describe("the cache of what hides an orb (CACHE414, 1440x900)", () => {
     test.setTimeout(240_000)
     await seat(page, "Standing Position Top", "top", undefined, false)
     expect(await page.evaluate(() => !!(window as W).__neural._edge), "premise: the map without its edge line").toBe(false)
-    // (v1.439.0: a framed place keeps its moves clear of the controls. Pulled back until one of them lies in a control's box, or there is nothing to ask)
-    const cam = await camOf(page); let asks = 0
-    for (const f of [2, 3, 2.5, 3.5, 4, 1.6]) {
-      await pullBack(page, f, cam)
+    // (v1.439.0: a framed place keeps its moves clear of the controls. So the map is drawn aside until a dealt move lies in the middle of a control's box)
+    await pullBack(page, 2, await camOf(page))
+    const spots = await page.evaluate(() => {
+      const a = (window as W).__neural, s = a.W / a.cam.vw, { vw } = a.cam
+      return a._nameBlocks().blocks.filter((q: W) => q.r - q.l > 60 && q.b - q.t > 60).flatMap((q: W) => a.optionIdxs.slice(0, 4).map((k: number) => ({ cx: a.nodes[k].x - ((q.l + q.r) / 2 - a.W / 2) / s, cy: a._LY(a.nodes[k]) - ((q.t + Math.min(q.b, a.H)) / 2 - a.H / 2) / s, vw })))
+    })
+    let asks = 0
+    for (const c of spots) {
+      await pullBack(page, 1, c)
       asks = await page.evaluate(() => { const a = (window as W).__neural, proto = Object.getPrototypeOf(a); let n = 0; a._hides = function (...x: W[]) { n++; return proto._hides.apply(this, x) }; try { a.advance(17) } finally { delete a._hides } return n })
       if (asks) break
     }
-    expect(asks, "premise: an orb lies in a control's box at one of these distances").toBeGreaterThan(0)
+    expect(asks, "premise: a dealt move lies in a control's box").toBeGreaterThan(0)
     const r = await page.evaluate(() => {
       const a = (window as W).__neural, proto = Object.getPrototypeOf(a)
       let inH = false, n = 0, calls = 0
