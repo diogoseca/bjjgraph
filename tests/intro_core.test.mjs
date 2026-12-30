@@ -212,3 +212,16 @@ test("11. the front page waits: `today` gets the map at rest and is drawn at its
   }
   const n = device(), gone = n.page({ rng: 0.1, app: waits("throw new Error('gone')") }); await tick(20); assert.equal(gone.frame(0.4), null); await tick(20); await gone.done; assert.deepEqual([n.sent, gone.frame(0.5)], [["drawn"], 0.5], "no such file: the roll starts by itself");
 });
+
+test("12. what a file of the app's lays over one of its methods while a story stands is there after it, and the story's own part of it is not", () => {
+  // (place-view.js comes on a slow line in the middle of a story, and lays itself over `draw`: the story's end took it away again, and the map had its framings without its light)
+  class App { draw(x) { return ["app", x]; } get() { return "app"; } }
+  const app = new App(), told = Object.assign(Object.create(Intro.prototype), { app, undo: [] }), end = () => { for (const f of told.undo.reverse()) f(); told.undo = []; };
+  told.over("draw", (was) => (x) => ["story", ...was.call(app, x)]); told.over("get", (was) => () => "story");
+  assert.deepEqual([app.draw(1), app.get()], [["story", "app", 1], "story"], "premise: the story lies over both");
+  const under = app.draw, late = app.draw = (x) => ["late", ...under(x)]; assert.deepEqual(app.draw(2), ["late", "story", "app", 2]);
+  end(); assert.equal(app.draw, late, "what came later stays"); assert.deepEqual(app.draw(3), ["late", "app", 3], "and nothing of the story is in it");
+  assert.equal(app.get(), "app"); assert.equal(Object.hasOwn(app, "get"), false, "what nobody laid over is the app's own again");
+  // what stood there before the story is put back as it was
+  told.over("draw", (was) => (x) => ["story", ...was(x)]); assert.deepEqual(app.draw(4), ["story", "late", "app", 4]); end(); assert.equal(app.draw, late);
+});

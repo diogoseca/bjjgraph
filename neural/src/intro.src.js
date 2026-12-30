@@ -389,10 +389,12 @@ export class Intro {
   }
   style(css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); return s; }
   el(tag, cls, html) { return el(tag, cls, html); }
-  /** Lay `make(the app's own)` over one of its methods for as long as the story stands. */
+  /** Lay `make(the app's own)` over one of its methods for as long as the story stands. What a file of the app's laid over it meanwhile stays, with
+   *  nothing of the story left in it (place-view.src.js on a slow line: its `draw` went with the story, and the map had its framings without its light). */
   over(name, make) {
-    const a = this.app, own = Object.hasOwn(a, name), was = a[name]; a[name] = make(was);
-    this.undo.push(() => { if (own) a[name] = was; else delete a[name]; });
+    const a = this.app, own = Object.hasOwn(a, name), was = a[name]; let now = make(was);
+    const mine = a[name] = (...x) => now.apply(a, x);
+    this.undo.push(() => { now = was; if (a[name] === mine) if (own) a[name] = was; else delete a[name]; });
   }
 
   // ───── waiting ─────
