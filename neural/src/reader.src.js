@@ -898,7 +898,16 @@ class Reader {
     // Ambient state (z:6), outside the native scrollport. Its inline hit surface
     // is named separately in attachInput: pointerdown must not capture the wrap.
     contents.style.pointerEvents = "auto";
-    listen(contents, "click", event => this.link(event));
+    // THE SECOND PRESS OF TWO ON ONE SPOT IS THE FIRST ONE'S (v1.436.10). A press on an entry moves the page, and the index with it, in the same
+    // moment: what comes under a pointer that has not moved is the map, where a press closes the page, or another entry (the list
+    // scrolls inside itself too, `syncIndex`). The index stood still until now, so the second press met the entry of the first. So for 0.6 s after a press in it (`pressed`) the place the index has just left takes no
+    // press for the map (`indexLeft`, which `_mapWaits` asks), and another entry come under the same spot takes none either.
+    listen(contents, "click", event => {
+      const p = this.pressed, link = event.target.closest("a");
+      if (this.indexLeft(event) && link != p.link && Math.hypot(event.clientX - p.x, event.clientY - p.y) < 24) { event.preventDefault(); event.stopPropagation(); return; }
+      if (event.detail) this.pressed = { t: event.timeStamp, x: event.clientX, y: event.clientY, link, box: rect(contents) };   // (a key's press has no spot)
+      this.link(event);
+    });
     listen(contents, "scroll", () => this.indexFade(), { passive: true });
     for (const type of ["wheel", "touchstart", "focusin"]) listen(contents, type, event => {
       this.readingInteraction(); event.stopPropagation();
@@ -1575,6 +1584,11 @@ class Reader {
       if (seen > most) { most = seen; best = s.row; }
     }
     if (best && best !== this.indexBest) { this.indexBest = best; c.scrollTop = best.offsetTop - c.clientHeight / 2 + best.clientHeight / 2; }
+  }
+  /** Is this press where the index stood when it was pressed, 0.6 s ago or less? (`pressed`; the events' own clock, which a busy page does not stretch) */
+  indexLeft(e) {
+    const p = this.pressed, b = p?.box;
+    return !!b && e.timeStamp - p.t < 600 && e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom;
   }
   // UXLAB #88: the index scrolls with no scrollbar, so an edge fades only while there is more of it that way: "t" above, "b" below
   // (reading.css). Read on the index's own scroll and after each layout of its band; it writes one attribute and nothing else.

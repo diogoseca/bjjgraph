@@ -15,6 +15,9 @@ import { handNumbersIn, handShown, heldReward, journey } from "../dsl"
  *   STILL   it stands there from its first frame: the article late, the choices late, a card pressed and the roll gone on, the drawer opened and
  *           shut, the window made another size
  *   NOTICE  a reward keeps its corner while the index is down, and stands left of it once it is up
+ *   TWICE   a press on an entry moves the page, and the index with it, from under the pointer: the second press of two on one spot, by mouse or
+ *           finger, within half a second, does nothing, neither on the map that came under it (a press there closes the page) nor on another entry.
+ *           A press on the map where no index stood closes the page as ever, and so does one where it stood, once the half second is over
  *   AIR     18 px between your last card and the opponent's first, twice the step between two cards, on a phone too; nothing of it without threats
  * The rows that break each claim: `index-*` and `threats-air-*` in tests/artifacts/neural_app_mutants.mjs.
  */
@@ -111,6 +114,66 @@ for (const tied of [true, false]) test.describe(tied ? "1440x900, a dense screen
     const way1 = (await frames(page)).filter((l) => l.row != null)
     expect(new Set(way1.map((l) => Math.round(l.scroll))).size, "premise: the page was seen on its way").toBeGreaterThan(5)
     for (const l of way1) expect(Math.abs(l.top - Math.max(l.stop, l.row! + 10)), `no frame parts it from the row ${JSON.stringify(l)}`).toBeLessThanOrEqual(1.5)
+  })
+})
+
+/** presses on one spot by the browser's own input, each with the time it says it came (`at`, ms): a slow machine cannot stretch the time between two */
+async function presser(page: Page, finger: boolean) {
+  const c = await page.context().newCDPSession(page)
+  return async (x: number, y: number, at: number) => {
+    const t = at / 1000
+    if (finger) { await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x, y }], timestamp: t }); await c.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [], timestamp: t + 0.03 }) }
+    else for (const [type, dt] of [["mouseMoved", -0.01], ["mousePressed", 0], ["mouseReleased", 0.03]] as const) await c.send("Input.dispatchMouseEvent", { type, x, y, button: type === "mouseMoved" ? "none" : "left", clickCount: type === "mouseMoved" ? 0 : 1, timestamp: t + dt })
+  }
+}
+for (const [height, second] of [[900, "the map"], [520, "another entry"]] as const) for (const finger of [false, true]) test.describe(`1440x${height}, ${finger ? "finger" : "mouse"}`, () => {
+  test.use({ viewport: { width: 1440, height }, hasTouch: finger })
+  test(`TWICE: two presses on one spot of the index are one: the second meets ${second}, and does nothing (1440x${height}, ${finger ? "finger" : "mouse"})`, async ({ page }) => {
+    const j = await at(page, PLACE), press = await presser(page, finger)
+    await handShown(page, PLACE); await settle(j)
+    await page.evaluate(() => { const w = window as W; w.__downs = []; addEventListener("pointerdown", (e) => w.__downs.push(e.timeStamp), true) })
+    const now = () => page.evaluate(() => { const w = window as W, a = w.__neural, r = a._reader.root as HTMLElement
+      return { path: location.pathname, open: getComputedStyle(r).visibility === "visible" && !!a._reader.articleEl.getClientRects().length, place: a.focusIdx as number, scroll: Math.round(r.scrollTop) } })
+    const spot = async (entry = "card", from = 0) => { await page.locator("[data-reader]").evaluate((e, y) => { e.scrollTop = y }, from); await settle(j); return page.locator(`[data-toc-type="${entry}"] a`).evaluate((e) => { const b = e.getBoundingClientRect(); return { x: b.left + 30, y: b.top + b.height / 2 } }) }
+    const under = (x: number, y: number) => page.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y)!; return e === (window as W).__neural.canvasRef.current ? "the map" : e.closest("[data-toc-type]")?.getAttribute("data-toc-type") ?? e.tagName }, [x, y])
+    // (in a low window "Video", pressed twice with the page far down, met the map or a node of it before the index went with the page, too)
+    const cases = second === "the map" ? [["card", 0]] as const : [["card", 0], ["videos", 1500]] as const
+    for (const [entry, from] of cases) for (const gap of [150, 300, 500]) {
+      const { x, y } = await spot(entry, from), t0 = Date.now(); await page.evaluate(() => { (window as W).__downs.length = 0 })
+      expect(await under(x, y), "premise: the first press is on the entry").toBe(entry)
+      await press(x, y, t0); await settle(j)
+      const went = await now(), meets = await under(x, y)
+      expect(Math.abs(went.scroll - from), "premise: it took the page to its section").toBeGreaterThan(300)
+      if (second === "the map") expect(meets, "premise: the index has gone from under the pointer").toBe("the map")
+      else expect([entry, "the map"], `premise: another entry has come under the pointer: ${meets}`).not.toContain(meets)
+      await press(x, y, t0 + gap); await settle(j)
+      const [d0, d1] = await page.evaluate(() => (window as W).__downs as number[])
+      expect(Math.abs(d1 - d0 - gap), `premise: the app sees the two ${gap} ms apart`).toBeLessThan(20)
+      expect(await now(), `${entry}: ${gap} ms after the first the second did nothing: the page is open where the first took it`).toEqual(went)
+    }
+    if (second !== "the map") return
+    // the half second over, that spot is the map's again: the first press there closes the page, as a press on the map does
+    const { x, y } = await spot(), t0 = Date.now(); await press(x, y, t0); await settle(j)
+    expect(await under(x, y), "premise: the map is under the pointer").toBe("the map")
+    await press(x, y, t0 + 700); await settle(j)
+    expect((await now()).path, "700 ms after it a press there closes the page, as ever").toBe("/")
+  })
+})
+
+test.describe("1440x900", () => {
+  test.use({ viewport: { width: 1440, height: 900 } })
+
+  test("TWICE: right after a press in the index a press on the map elsewhere closes the page as ever", async ({ page }) => {
+    const j = await at(page, PLACE), press = await presser(page, false)
+    await handShown(page, PLACE); await settle(j)
+    const to = await page.locator('[data-toc-type="card"] a').evaluate((e) => { const b = e.getBoundingClientRect(); return { x: b.left + 30, y: b.top + b.height / 2 } }), t0 = Date.now()
+    await press(to.x, to.y, t0); await settle(j)
+    const bare = await page.evaluate(() => { const a = (window as W).__neural, c = a.canvasRef.current   // left of the column, where no node takes a press
+      for (let y = 160; y < 700; y += 20) for (let x = 90; x < 200; x += 10) if (document.elementFromPoint(x, y) === c && a._pickAt(x, y)[0] < 0) return { x, y }
+      return null })
+    expect(bare, "premise: a bare spot of the map left of the column").not.toBeNull()
+    await press(bare!.x, bare!.y, t0 + 300); await settle(j)
+    expect(await page.evaluate(() => location.pathname), "300 ms after a press in the index").toBe("/")
   })
 })
 
