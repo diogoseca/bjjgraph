@@ -30492,6 +30492,8 @@ The front page threw a visitor into a roll before they could look around: a seco
 
 **Tests.** `e2e/journeys/front-page-waits.spec.ts` opens "/" as a visitor does, on two phones and a computer; one test waits the eight seconds by the wall and one the lights' thirty, the others move the clock. In test mode the setting stands on, so a journey that boots through the DSL has its roll at once, and none waits; the eleven that open "/" by themselves say which they want (`e2e/front-page.ts`: a press, or the setting). `tests/opening_waits.test.mjs` measures the page's own outline against the map it gives way to.
 
+**A test of v1.436.11 mended with it.** "The column takes the finger only once its ground is there, at /" (`e2e/journeys/touch-scroll.spec.ts`) asked for the reader's layout without waiting for the reader's file, which comes by the network's clock while the test pumps its own: 2 of 40 runs red, before this change and with it. It waits for the file now; with that file held back 0.8 s the old wording was red 4 of 4 and the new one green 4 of 4.
+
 ## v1.439.0 — A place stands on the map with its own moves (30 Dec 2026)
 
 The camera had one distance for every place and every screen, and never asked where the moves lie. At Closed Guard from the top, on a laptop, none of its seven moves stood on the free part of the map; half of all moves had no name there. Now a place is framed as you come to it so that its moves stand there with their names: above the cards, beside the index, off the two buttons, the first cards of the row before the others.
