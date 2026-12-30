@@ -81,8 +81,8 @@ export function installEdgeLine(app) {
     return r;
   };
   // NO NAME IN PIECES: does the page cover any part of `q`, with 6 px of air? By a part that paints (`_hides`, on a memory of its own: the boxes at rest have the app's), or
-  // by a line of text: the index, a part as low as one, and the first 32 px of any, where the row of moves has its heading
-  const cut = (q, i) => { const o = { l: q.l - 6, r: q.r + 6, t: q.t - 6, b: q.b + 6 }; return nb.blocks.some((b) => b.now && o.l < b.r && o.r > b.l && o.t < b.b && o.b > b.t && (b.all || o.t < b.t + 32 || hides.call(eye, b, o, i, true))); };
+  // by a line of text: the index, a part as low as one, and the heading over the moves, 8 to 32 px under the top of its row, as wide as the cards below it (a name between its words would be one of them)
+  const cut = (q, i) => { const o = { l: q.l - 6, r: q.r + 6, t: q.t - 6, b: q.b + 6 }; return nb.blocks.some((b) => b.now && o.l < b.r && o.r > b.l && o.t < b.b && o.b > b.t && (b.all || hides.call(eye, b, o.b > b.t + 8 && o.t < b.t + 32 ? { ...o, b: b.t + 48 } : o, i, true))); };
   const line = (LY, sc, f) => {
     const { W, H, cam, _camOpen: dop, _lastPosCand: U, _pins: was } = app, me = app.nodes[f], pins = app._pins = new Map(), p0 = place;
     place = 0;

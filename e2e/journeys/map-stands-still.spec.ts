@@ -53,9 +53,10 @@ function watch() {
     ink.push({ s: String(s), a: this.globalAlpha, x: X, y: Y, number: /^\d+$/.test(String(s)) }); return write.call(this, s, x, y, ...more)
   }
   type Box = { l: number; r: number; t: number; b: number }
-  // what of the page paints or writes over the map, by its own boxes: the cards, the lines of text between them, the hand's ✕ and the index
-  const page = () => [...document.querySelectorAll<HTMLElement>(".ng-section-card,.ng-landfilm,.ng-landcard,.ng-optionrow *,.ng-start-line,[data-hand-close],.ng-reader-toc")].flatMap((e) => {
-    if (e.matches(".ng-optionrow *:not([data-tech])") && (e.closest("[data-tech]") || ![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim())) || !(e as any).checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return []
+  // what of the page paints or writes over the map, by its own boxes: the cards, the lines of text between them, the hand's ✕ and the index. (The heading over the moves is one line, as wide as its group:
+  // a move's name between its words would be one of them)
+  const page = () => [...document.querySelectorAll<HTMLElement>(".ng-section-card,.ng-landfilm,.ng-landcard,.ng-optionrow *,.ng-optionrow [data-choice-group]>:first-child,.ng-start-line,[data-hand-close],.ng-reader-toc")].flatMap((e) => {
+    if (e.matches(".ng-optionrow *:not([data-tech]):not([data-choice-group]>:first-child)") && (e.closest("[data-tech]") || ![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim())) || !(e as any).checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) return []
     const r = e.getBoundingClientRect(); return r.width > 1 && r.height > 1 ? [{ l: r.left, r: r.right, t: r.top, b: r.bottom }] : []
   })
   const near = (all: Box[], q: Box, m: number) => all.some((b) => q.l < b.r + m && q.r > b.l - m && q.t < b.b + m && q.b > b.t - m)

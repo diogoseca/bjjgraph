@@ -27,9 +27,9 @@
 //     where it was: forgotten, or kept only when it showed more map · the half second for ever, on the map's clock, or anywhere on the map ·
 //     a control under the finger hears the second tap, gets its click, or loses a key's or its own next one · a link there is followed ·
 //     asked before the map is there · past the wheel's limit · not twice the map · away from its dots · not held
-//   the page scrolled (v1.437.1, all 19 RED on 30 Dec after a clean control): the edges, or the names' places, read from the cards as they are now · the hand's ✕ left behind ·
+//   the page scrolled (v1.437.1, all 20 RED on 30 Dec after a clean control): the edges, or the names' places, read from the cards as they are now · the hand's ✕ left behind ·
 //     the index taken where it is · the boxes of the first scrolled frame kept · asked before the map is there · a name under a card not let go, or its star kept, or only
-//     the line of it that is covered let go · the heading over the moves, or the index, covering nothing · a name let go under the empty part of a row · at once, or at once
+//     the line of it that is covered let go · the heading over the moves, or the index, covering nothing, or the heading from the very top of its row · a name let go under the empty part of a row · at once, or at once
 //     after a sleep, or slowly under reduced motion · the map not kept awake for it, or for ever · the pointer's name asking the page at its top · a number let go as a name is
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
@@ -395,11 +395,11 @@ test("the page scrolled: every mark, every number and every name stands as at it
   assert.ok(names > 60 && marks > 60, `premise: ${names} texts and ${marks} marks at rest`); assert.deepEqual(bad, []);
 });
 /** every label of the last frame, whole: the place's name with its role and its star, each move's name; its box, what was written of it, and how much. The page's own boxes where they are now: a card paints
- *  everywhere, the row of moves (`upto`) from 32 px under its top, for its heading stands there, and only as far as its last card; the index writes, and paints nothing */
+ *  everywhere, the row of moves (`upto`) from 32 px under its top, for its heading stands there, one line from 8 px on, both only as far as its last card; the index writes, and paints nothing */
 const labels = (f) => {
   const { a } = f, by = new Map(), text = f.map.filter((d) => d.op === "text" && !/^\d+$/.test(d.s)); for (const q of a._lastNameBoxes) by.set(q.g, [...(by.get(q.g) || []), q]);
-  const all = a.boxes().blocks.filter((b) => b.el === "card" || b.el === "index" || b.el === "close"), page = all.flatMap((b) => b.upto ? [{ ...b, b: b.t + 32 }, { ...b, t: b.t + 32, r: b.upto }] : [b]), near = (q, m) => page.some((b) => q.l < b.r + m && q.r > b.l - m && q.t < b.b + m && q.b > b.t - m);
-  return [...by.values()].map((L) => ({ what: L[0].w, i: L[0].i, cut: L.some((q) => near(q, 0)), close: L.some((q) => near(q, 8)), air: L.some((q) => all.some((b) => b.upto && q.l > b.upto && q.r < b.r && q.t > b.t + 32 && q.b < b.b)), said: text.filter((d) => L.some((q) => q.w !== "star" && d.x > q.l - 1 && d.x < q.r + 1 && d.y > q.t - 1 && d.y < q.b + 1)), star: L.find((q) => q.w === "star") }));
+  const all = a.boxes().blocks.filter((b) => b.el === "card" || b.el === "index" || b.el === "close"), page = all.flatMap((b) => b.upto ? [{ ...b, t: b.t + 8, r: b.upto }] : [b]), near = (q, m) => page.some((b) => q.l < b.r + m && q.r > b.l - m && q.t < b.b + m && q.b > b.t - m);
+  return [...by.values()].map((L) => ({ what: L[0].w, i: L[0].i, cut: L.some((q) => near(q, 0)), close: L.some((q) => near(q, 8)), air: L.some((q) => all.some((b) => b.upto && q.l > b.upto && q.r < b.r && q.t > b.t && q.b < b.b)), said: text.filter((d) => L.some((q) => q.w !== "star" && d.x > q.l - 1 && d.x < q.r + 1 && d.y > q.t - 1 && d.y < q.b + 1)), star: L.find((q) => q.w === "star") }));
 };
 const shown = (f, l) => [...l.said.map((d) => d.a), ...(l.star ? [f.a.stars.find((q) => q.idx === l.star.i)?.alpha ?? 0] : [])];
 const starred = (a) => { a.stars = []; a._syncSeatStars = (S) => { a.stars = S.filter((q) => q.alpha >= 0.15); }; a._hides = (q, o) => q.el !== "index" && (!q.upto || o.b > q.t + 32 && o.l < q.upto); };
