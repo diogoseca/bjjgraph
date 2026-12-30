@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -175,13 +175,13 @@
         "counter": "Opponent drives aggressive forward pressure to smash through the transition before SLX is established",
         "effectiveness": "High",
         "your_response": "If forward pressure comes during reconfiguration, abandon the SLX transition and use the momentum to enter deep half guard by threading underneath them, or revert to X-Guard by re-establishing the knee hook. The opponent's forward drive can be redirected into a sweep if you maintain your ankle grip.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent extracts their trapped leg during the reconfiguration gap between X-Guard hooks and SLX wrap",
         "effectiveness": "High",
         "your_response": "Maintain the anchor hand grip on their ankle at all costs and immediately re-insert either the X-Guard hook or the SLX wrap. If they get their leg partially free, switch to butterfly guard hooks or seated guard to retain some form of guard rather than conceding the pass completely.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent backsteps around the transitioning legs to avoid the SLX configuration entirely",
@@ -396,21 +396,21 @@
       {
         "action": "Drive forward pressure and flatten opponent during transition gap",
         "when_to_use": "When you feel the inside hook loosening or the outside leg withdrawing from your hip, immediately drive your weight forward and down",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Your forward pressure collapses the guard structure during the vulnerable reconfiguration, forcing opponent to abandon the transition and potentially allowing you to pass to open guard top or side control",
         "risk": "If timed incorrectly, forward drive into established SLX gives the opponent sweep leverage to dump you forward"
       },
       {
         "action": "Extract trapped leg by angling knee outward during hook transition",
         "when_to_use": "When the opponent releases their inside knee hook to begin the ankle wrap, angle your knee laterally outward and step your foot free before the wrap completes",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You completely disengage from the leg entanglement and establish open guard top position with freedom to initiate passing sequences",
         "risk": "Pulling too aggressively can compromise your base if the opponent maintains ankle grip and redirects your momentum into a sweep"
       },
       {
         "action": "Backstep around the transitioning legs to avoid SLX establishment",
         "when_to_use": "When you recognize the outside leg withdrawing from your hip, step your free leg behind and around before the opponent can reposition their foot onto your hip in the SLX configuration",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You circle past the guard structure entirely, establishing a passing angle or reaching side control through the backstep",
         "risk": "Incomplete backstep may leave you in a worse leg entanglement if the opponent follows your hip rotation with their hooks"
       },
@@ -424,7 +424,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Time your leg extraction or forward pressure drive precisely during the reconfiguration gap when the opponent releases their X-Guard hooks but has not yet completed the SLX ankle wrap. The window is brief—typically less than one second—so preemptive recognition of the transition cues is essential. Driving forward the moment you feel the inside hook loosen is the highest-percentage counter, as it exploits the structural weakness before the new control system is established."
       },
       {

@@ -130,7 +130,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -229,7 +229,7 @@
         "counter": "Rolling with the rotation to relieve pressure and escape the entanglement",
         "effectiveness": "Medium",
         "your_response": "Follow their roll by adjusting your body angle. If they roll toward you, the rotation grows by itself: take the pressure off at once. If they roll away, follow with your ashi-garami control without turning the foot any further, and start slowly again once you both lie still.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Kicking through with the free leg to straighten the trapped leg and strip the grip",
@@ -686,14 +686,14 @@
       {
         "action": "Roll with the rotation and kick free leg through to escape entanglement",
         "when_to_use": "As soon as the figure-four closes, before the foot turns: one try, in the direction they will turn it, never against it. Once it turns, tap at once",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You escape the leg entanglement entirely by using the rotational momentum to extract your leg and recover to guard position",
         "risk": "Mistiming the roll can amplify the rotational force on your ankle if you roll against the direction of the toe hold pressure"
       },
       {
         "action": "Push attacker's hips away with free leg to break inside leg control across hip",
         "when_to_use": "When the attacker is focused on completing the toe hold grip and momentarily loosens their ashi-garami leg control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You create enough space to extract your trapped leg from the entanglement, eliminating all submission threats and recovering to a neutral guard position",
         "risk": "If the attacker maintains tight leg control, pushing with the free leg expends energy without creating meaningful space"
       }
@@ -705,7 +705,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully strip the toe hold grip or, before the foot turns, roll with the rotation to escape the ashi-garami leg entanglement entirely, then immediately recover to closed guard by pulling the attacker into your guard before they can re-establish the leg attack position"
       },
       {

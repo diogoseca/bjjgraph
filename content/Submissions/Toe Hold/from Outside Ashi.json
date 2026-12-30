@@ -41,7 +41,7 @@
       "result": "failure"
     },
     {
-      "to": "Inside Ashi-Garami/Top",
+      "to": "Inside Ashi-Garami/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -244,7 +244,7 @@
         "counter": "Opponent counter-attacks your trapped leg with a heel hook while your hands are committed to the toe hold",
         "effectiveness": "High",
         "your_response": "Do not race their heel hook: immediately abandon the toe hold and prioritize defending your own leg before structural damage occurs",
-        "targets_outcome": "Inside Ashi-Garami/Top"
+        "targets_outcome": "Inside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent strips your cupping hand grip with two-on-one hand fighting before the figure-four is established",
@@ -506,7 +506,7 @@
       {
         "action": "Advance to Inside Ashi-Garami by threading your inside leg deeper as opponent's hands reach for the toe hold",
         "when_to_use": "When the opponent reaches for your foot and their hands leave your hips, as long as their figure-four is not closed; once it is, your foot comes first",
-        "targets_outcome": "Inside Ashi-Garami/Top",
+        "targets_outcome": "Inside Ashi-Garami/Bottom",
         "if_successful": "You advance to a more dominant entanglement position while opponent is forced to abandon their counter-attack to address the worsening positional threat",
         "risk": "Medium—requires precise timing and may briefly expose your foot further during the transition"
       },
@@ -529,7 +529,7 @@
         "how": "Strip the toe hold grip early through two-on-one hand fighting and foot retraction, maintaining your offensive leg entanglement position with no positional loss"
       },
       {
-        "outcome": "Inside Ashi-Garami/Top",
+        "outcome": "Inside Ashi-Garami/Bottom",
         "how": "When the opponent's hands leave your hips to reach for the foot, and before their figure-four closes, advance your entanglement through the inside space, transforming their counter-attack into your positional improvement"
       }
     ],

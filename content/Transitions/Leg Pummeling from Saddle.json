@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -191,7 +191,7 @@
         "counter": "Opponent uses your leg movement to completely disengage from the entanglement and transition to a passing position",
         "effectiveness": "Medium",
         "your_response": "If the opponent disengages during your pummel, immediately recover guard by establishing foot-on-hip frames and hand grips. While losing the entanglement entirely means they may pass, this outcome is preferable to remaining in saddle. Transition to open guard retention immediately.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent increases hip pressure and drives perpendicular to shut down the space needed for pummeling",
@@ -441,7 +441,7 @@
       {
         "action": "Strategically disengage from the compromised entanglement and transition to a passing position",
         "when_to_use": "When the opponent's pummel has progressed past the point of recovery and your saddle control is irretrievably compromised",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You escape the entanglement entirely and achieve top position in open guard, converting from a deteriorating leg lock position to a passing opportunity",
         "risk": "If you disengage without securing a passing grip, the opponent may recover guard and you lose your leg attack position entirely"
       },
@@ -459,7 +459,7 @@
         "how": "Maintain heavy hip pressure and immediately re-lock your figure-four or triangle configuration at the first sign of pummeling. Drive your inside controlling leg deeper across the opponent's hip and squeeze your legs together to eliminate the gap needed for insertion. Address their framing hands by stripping grips or pinning their arms before they can wedge your legs apart."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "When saddle control is irretrievably compromised, proactively disengage by extracting your legs while simultaneously establishing upper body controls for guard passing. Push off the opponent's hips as you clear your legs, immediately establish grips on their legs or collar, and transition to a headquarters or combat base position. This is a tactical retreat that preserves top position rather than fighting for a lost entanglement."
       }
     ],

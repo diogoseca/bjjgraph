@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -250,7 +250,7 @@
         "counter": "Turning into you to face guard position",
         "effectiveness": "Low",
         "your_response": "This defensive movement typically tightens the choke as it loads their weight into your shoulder pressure. Let them turn with your grip closed and the squeeze loose, and close the choke slowly when you both lie still. Alternatively, go to closed guard and take a front guillotine there.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Hand fighting to prevent grip lock",
@@ -548,7 +548,7 @@
       {
         "action": "Turn into the attacker and sit to guard by rotating your body to face them while tucking chin",
         "when_to_use": "When the attacker begins rotating to perpendicular angle but has not yet locked their grip configuration, making their position unstable during the transition",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Forces the attacker into your closed guard where the Japanese Necktie angle is neutralized and you can work standard front headlock defense from guard",
         "risk": "If the choke is already partially locked, turning into the attacker may actually tighten the compression as your weight loads into their shoulder. If both sides of your neck are pressed, tap."
       },
@@ -562,7 +562,7 @@
       {
         "action": "Granby roll away from the trapped arm side to invert and recover guard",
         "when_to_use": "When the attacker commits their weight forward during the rotation and their hips are high, creating space underneath for the rolling escape. Only while their grip is still open",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates complete separation from the choking position and allows full guard recovery with the attacker's grips broken by the rotational momentum",
         "risk": "If timing is off, the roll can expose your back further and the attacker may transition to back control instead of maintaining the choke attempt. With the grip locked, the roll twists your own neck: do not roll, tap."
       }
@@ -578,7 +578,7 @@
         "how": "Extract the trapped arm early before grip lock is established, then use the freed arm to post and create frames that allow you to stand up or circle away from the front headlock position entirely"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Before the grip is locked, turn into the attacker during their rotation phase and pull them into your closed guard, where the perpendicular angle required for the Japanese Necktie is impossible to achieve and you can work standard guard attacks"
       }
     ],

@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -181,13 +181,13 @@
         "counter": "Opponent initiates Old School Sweep during extraction by hooking far ankle and bridging",
         "effectiveness": "Medium",
         "your_response": "Immediately widen base by posting your free arm wide and sprawling your free leg backward. The sweep requires hip elevation and angle creation. Deny both by driving weight into the opponent and keeping hips heavy and low. Temporarily pause arm extraction to address the sweep threat.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent transitions to back take as you drive arm forward and create space underneath",
         "effectiveness": "High",
         "your_response": "When you feel the opponent beginning to turn underneath you, stop the arm drive and immediately drive your shoulder into their chest. Turn your hips to face them directly and re-establish heavy top pressure. The back take requires angle creation so deny the angle by staying square and heavy on their torso.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent releases Kimura grip to establish underhook and sweep from half guard bottom",
@@ -398,14 +398,14 @@
       {
         "action": "Initiate Old School Sweep timed to the extraction attempt",
         "when_to_use": "When the opponent lifts hips or shifts weight forward during extraction, creating the base vulnerability needed for sweep mechanics",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Sweep the opponent and achieve top position while potentially maintaining the Kimura grip for continued offensive pressure from top",
         "risk": "Failed sweep attempt may accelerate the extraction as your hip movement and bridge temporarily loosens the grip structure"
       },
       {
         "action": "Transition to back take as opponent drives arm forward and creates space underneath",
         "when_to_use": "When the opponent commits heavily to forward arm drive with chest pressure, creating enough space for you to turn underneath them",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Take the back and establish back control, transforming their extraction attempt into a significantly worse positional outcome",
         "risk": "Incomplete back take attempt may result in a scramble where the Kimura grip is lost without achieving positional gain"
       },
@@ -423,7 +423,7 @@
         "how": "Prevent extraction by maintaining deep grip with elbows tight, adding lockdown for secondary control, and using hip movement to constantly adjust the grip angle. Attack the opponent's forward pressure by threatening sweeps whenever their weight shifts forward during extraction attempts."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Use the extraction attempt as a trigger for sweeping. When the opponent commits weight forward for the arm drive or lifts their hips during extraction mechanics, time the Old School Sweep or rolling Kimura to capitalize on their compromised base and divided attention."
       }
     ],

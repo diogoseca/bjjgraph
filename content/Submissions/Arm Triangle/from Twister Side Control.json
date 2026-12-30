@@ -123,7 +123,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -234,7 +234,7 @@
         "counter": "Opponent pulls guard and locks closed guard to prevent hip walk-around",
         "effectiveness": "Low",
         "your_response": "Maintain the head-and-arm grip and work to open their guard by posting your knee into their tailbone. Once the guard opens, immediately walk to the finishing angle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -501,14 +501,14 @@
       {
         "action": "Bridge toward the trapped arm side and pull guard",
         "when_to_use": "When the arm triangle is partially locked but the attacker has not fully sealed the position with their hip and head",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to pull the attacker into your closed guard where the arm triangle angle is disrupted",
         "risk": "A strong bridge against a well-positioned attacker may fail and waste energy"
       },
       {
         "action": "Walk feet toward attacker's hips and re-guard",
         "when_to_use": "When the attacker has locked the grip but is still adjusting their hip position",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the finishing mechanics by pulling the attacker back into a guard position where they cannot generate chest compression",
         "risk": "If the choke is already tight, movement may accelerate the submission"
       }
@@ -525,7 +525,7 @@
         "how": "Retract your framing arm during the grip transition, preventing the arm triangle lock. The attacker returns to Twister Side Control top position without the arm triangle, and you resume defending from bottom."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge powerfully toward the trapped arm side while pulling the attacker into your closed guard. The guard position disrupts the finishing angle and removes the chest compression needed to complete the choke."
       }
     ],

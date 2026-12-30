@@ -128,7 +128,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 11,
         "nogi": 11
@@ -239,7 +239,7 @@
         "counter": "Hip escape toward the posted leg to recover guard during the grip establishment phase",
         "effectiveness": "High",
         "your_response": "Follow their hip movement by adjusting your across-body knee position and sliding with them. If they create significant space before the figure-four is locked, prioritize position retention by re-settling Modified Mount rather than chasing a poorly-established submission. Reset and re-attempt once control is re-established.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -473,7 +473,7 @@
       {
         "action": "Bridge explosively toward the posted leg and execute hip escape to recover closed guard",
         "when_to_use": "During the grip transition phase before rotational pressure is applied, when the opponent's hands are occupied with grip fighting",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recover to closed guard, neutralizing both the Americana threat and the Modified Mount position entirely",
         "risk": "If timed poorly, the bridge provides no escape and wastes significant energy against the posted leg stability"
       }
@@ -485,7 +485,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge explosively toward the posted leg during the grip establishment phase before the figure-four is fully locked, then execute a strong hip escape to recover closed guard. The posted leg side is structurally weaker for the attacker, and their commitment to grip fighting momentarily reduces their ability to follow your hip movement."
       }
     ],

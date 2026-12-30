@@ -131,7 +131,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -229,7 +229,7 @@
         "counter": "Hip turn and facing attempt to recover clinch",
         "effectiveness": "Medium",
         "your_response": "Follow the rotation by circling with the opponent while tightening harness control. If they complete a partial turn, switch to front headlock or arm triangle threat rather than fighting against their momentum to maintain back position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Drop to knees and turtle defense",
@@ -512,7 +512,7 @@
       {
         "action": "Hip turn and face the attacker",
         "when_to_use": "When the attacker's lower body control is weak — no hooks or only one hook engaged",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Eliminates back exposure entirely, transitions to clinch or guard position",
         "risk": "If harness grip is still strong, the turn can tighten the choke rather than create escape; once the figure-four locks, tap"
       },
@@ -531,7 +531,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully strip the harness grip, turn to face the opponent, and pull them into your closed guard during the resulting scramble. This requires defeating the choking arm first, then using an explosive hip turn when the attacker's hooks are not fully engaged."
       }
     ],

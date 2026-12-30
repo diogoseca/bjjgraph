@@ -83,7 +83,7 @@ async function read(page: Page, at: number[], still = false) {
     const [x, y] = pt(a.nodes[a.focusIdx]), names = [...a._lastNameBoxes, ...new Set(a._pins?.values() || [])], bare = new Map<number, boolean>()
     // a player sees the map there: the page's topmost thing is the map (asked once a 2 px cell; a star's press area is
     // wider than its star and shows the map), and no name is written on it, nor a mark of a dot out of sight (EDGE1, `_pins`)
-    const map = (px: number, py: number) => { const k = Math.floor(px / 2) * 1000 + Math.floor(py / 2); if (!bare.has(k)) { const e = document.elementFromPoint(px, py); bare.set(k, e === a.canvas || !!e?.closest("[data-seat-star]")) }; return bare.get(k) && !names.some((b: any) => px > b.l && px < b.r && py > b.t && py < b.b) }
+    const map = (px: number, py: number) => { const k = Math.floor(px / 2) * 1000 + Math.floor(py / 2); if (!bare.has(k)) { const e = document.elementFromPoint(px, py); bare.set(k, a._onMap(e) || !!e?.closest("[data-seat-star]")) }; return bare.get(k) && !names.some((b: any) => px > b.l && px < b.r && py > b.t && py < b.b) }
     const ways = a._ways.map((w: any) => { const [u, v] = [(w.x - a.cam.cx) * sc + a.W / 2, (w.y - a.cam.cy) * sc + a.H / 2], L = Math.hypot(u - x, v - y), c = a.__col.call(a, w.n); return { id: w.n.id as string, out: w.k > 0, r: w.r as number, L, ux: (u - x) / L, uy: (v - y) / L, seen: 0, lift: 0, lum: 0.55 * grey(c.r, c.g, c.b) + 0.45 * 255, seq: [] as { t: number; u: number[]; own: number[] }[] } })
     for (const w of ways) for (let u = a.nodes[a.focusIdx].r * a._nodeK * sc; u < w.L - 4; u += 2) { const px = x + w.ux * u, py = y + w.uy * u; if (px < 0 || py < 0 || px >= a.W || py >= a.H) break; if (map(px, py)) w.seen += 2 }
     const low = Math.ceil(Math.min(a.H, ...[...document.querySelectorAll(".ng-optionrow")].map((e) => e.getBoundingClientRect().top).filter((t) => t > y)) * d)   // (the layer down to the hand)
@@ -227,7 +227,7 @@ for (const [name, viewport] of [["390x691", PHONE], ["1280x800", DESK]] as const
 }
 
 test("390x691: a page over the map: no light runs, and they run again when it is gone; the drawer over it: the layer is empty", async ({ browser }) => {
-  const page = await open(browser, PHONE, RUBBER), covered = () => page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw; return document.elementFromPoint((n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2) !== a.canvas })
+  const page = await open(browser, PHONE, RUBBER), covered = () => page.evaluate(() => { const a = (window as unknown as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw; return !a._onMap(document.elementFromPoint((n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2)) })
   expect(await covered(), "premise: the place is in view").toBe(false)
   // (v1.435.0: a taller map, its place further from the page's edge: scrolled until the page lies over it, 400 px then)
   let far = 0
@@ -245,9 +245,9 @@ test("1280x800: the names stand, and a press and a drag go to the map under the 
   const page = await open(browser, DESK, RUBBER)
   const at = await page.evaluate(() => {
     const a = (window as unknown as W).__neural, k = a.W / a.cam.vw, names = (a._lastNameBoxes || []).map((b: any) => b.w)
-    const orbs = a._ways.filter((w: any) => w.k > 0).map((w: any) => ({ id: w.n.id, idx: w.n.idx, x: (w.n.x - a.cam.cx) * k + a.W / 2, y: (a._LY(w.n) - a.cam.cy) * k + a.H / 2 })).filter((o: any) => o.x > 200 && o.x < 1100 && o.y > 20 && document.elementFromPoint(o.x, o.y) === a.canvas && a._pickAt(o.x, o.y)[0] === o.idx)
+    const orbs = a._ways.filter((w: any) => w.k > 0).map((w: any) => ({ id: w.n.id, idx: w.n.idx, x: (w.n.x - a.cam.cx) * k + a.W / 2, y: (a._LY(w.n) - a.cam.cy) * k + a.H / 2 })).filter((o: any) => o.x > 200 && o.x < 1100 && o.y > 20 && a._onMap(document.elementFromPoint(o.x, o.y)) && a._pickAt(o.x, o.y)[0] === o.idx)
     const n = a.nodes[a.focusIdx], top = document.elementFromPoint((n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2)
-    return { names, press: top === a.canvas ? "the map" : top === a._wayG.canvas ? "the lights' layer" : String(top?.className), orb: orbs[0] }
+    return { names, press: a._onMap(top) ? "the map" : top === a._wayG.canvas ? "the lights' layer" : String(top?.className), orb: orbs[0] }
   })
   expect(at.press, "what a press at the place meets").toBe("the map")
   expect(at.names, "the place is named").toContain("position"); expect(at.names, "and its moves").toContain("move")

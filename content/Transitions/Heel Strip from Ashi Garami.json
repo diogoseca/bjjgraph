@@ -11,7 +11,7 @@
     "heel-strip",
     "leg-entanglement"
   ],
-  "from_position": "Ashi Garami/Bottom",
+  "from_position": "Ashi Garami/Top",
   "outcomes": [
     {
       "to": "Open Guard/Bottom",
@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Saddle/Top",
+      "to": "Saddle/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -181,7 +181,7 @@
         "counter": "Opponent advances to Saddle or Cross Ashi during the strip attempt, using your hand commitment as a positional advancement window",
         "effectiveness": "High",
         "your_response": "Abandon the strip and immediately address positional defense—boot the leg and create distance before re-attempting strip from the worse position, prioritizing survival over escape",
-        "targets_outcome": "Saddle/Top"
+        "targets_outcome": "Saddle/Bottom"
       },
       {
         "counter": "Opponent re-grips immediately after strip completes, catching the heel before extraction finishes",
@@ -402,7 +402,7 @@
       {
         "action": "Advance to Saddle or Cross Ashi during the strip attempt by using legs to improve entanglement position",
         "when_to_use": "When opponent commits both hands to strip, leaving their legs undefended against your positional advancement through the hierarchy",
-        "targets_outcome": "Saddle/Top",
+        "targets_outcome": "Saddle/Bottom",
         "if_successful": "Achieve dominant finishing position where stronger entanglement compensates for grip challenges and even a successful strip is harder to convert to escape",
         "risk": "If advancement fails, may lose heel grip entirely during the positional transition attempt"
       },
@@ -427,7 +427,7 @@
         "how": "Maintain grip integrity through layered control and grip switches. When strip attempt begins, immediately reinforce primary grip with secondary foot or ankle control and use grip intelligence rather than pure strength to retain heel position."
       },
       {
-        "outcome": "Saddle/Top",
+        "outcome": "Saddle/Bottom",
         "how": "Capitalize on opponent's hand commitment to stripping by advancing leg entanglement position. While they fight your grip with both hands, use your legs to transition to Saddle where heel exposure is maximum and the stronger entanglement makes escape exponentially harder even if a subsequent strip succeeds."
       }
     ],

@@ -15,7 +15,7 @@
   "from_position": "Toe Hold Control/Top",
   "outcomes": [
     {
-      "to": "Straight Ankle Lock Control/Top",
+      "to": "Straight Ankle Lock Control/Bottom",
       "probability": {
         "gi": 55,
         "nogi": 55
@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,7 +182,7 @@
         "counter": "Leg extraction during grip release window",
         "effectiveness": "High",
         "your_response": "Maximize leg entanglement squeeze before initiating grip change. If extraction begins during the switch, immediately abandon the ankle lock attempt and re-establish toe hold grips on whatever foot control remains. Prevention through tight leg control is more effective than recovery after extraction begins.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Defender sits up and posts during momentary grip looseness",
@@ -206,7 +206,7 @@
         "counter": "Defender counter-entangles with free leg during transition window",
         "effectiveness": "High",
         "your_response": "If the defender threads their free leg into your entanglement creating 50-50 or counter-ashi, complete the ankle lock grip as quickly as possible and race to finish before their counter-control consolidates. Alternatively, abandon the switch and focus on defending the counter-entanglement.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -413,7 +413,7 @@
       {
         "action": "Explosive leg extraction during grip release window",
         "when_to_use": "The moment you feel the toe hold figure-four grip loosen or release, immediately pull your knee toward your chest with maximal hip flexion while pushing off the attacker's hips with your free leg",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Complete leg extraction from the entanglement, recovering to half guard where the leg lock threat is eliminated and you have re-established a functional guard position",
         "risk": "If the attacker's leg entanglement is sufficiently tight, the extraction attempt fails and you may end up more extended, potentially facilitating the ankle lock they are transitioning toward"
       },
@@ -434,14 +434,14 @@
       {
         "action": "Free leg frame and counter-entangle",
         "when_to_use": "During the transition window when the attacker's attention and hands are focused on grip reconfiguration rather than controlling your free leg",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Establishing a frame on the attacker's hips creates distance for leg extraction, or threading your free leg into their entanglement creates a symmetrical position that neutralizes the submission threat",
         "risk": "Counter-entanglement attempts that fail may result in the attacker gaining additional control over both legs, worsening your defensive position"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the grip release window by pulling your knee to your chest with maximum hip flexion while simultaneously pushing the attacker's hips away with your free leg. The staggered hand release during the grip change creates a 1-2 second window where leg extraction is most viable. Time your escape attempt to the moment you feel the figure-four grip loosen rather than waiting for the new grip to consolidate."
       },
       {

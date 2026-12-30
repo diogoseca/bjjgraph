@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -145,7 +145,7 @@
         "counter": "Opponent turns into you and attempts to pass your guard as you sit back",
         "effectiveness": "Medium",
         "your_response": "Use the seated position to establish butterfly hooks and elevate, or transition to single leg X if they drive forward",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent sits up and fights your leg control with their hands",
@@ -157,7 +157,7 @@
         "counter": "Opponent backsteps over your body to escape the entanglement",
         "effectiveness": "Low",
         "your_response": "Follow their rotation and pursue the back take as they turn away, or transition to cross ashi as their leg rotates",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -405,14 +405,14 @@
       {
         "action": "Turn into the attacker by sitting up and facing them directly while fighting their leg hooks with your hands",
         "when_to_use": "When the attacker has begun threading their inside leg but has not yet consolidated the knee line hook",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You face the attacker directly, strip their leg hooks, and can recover to half guard or establish a seated guard position",
         "risk": "Sitting up without addressing the leg hooks first can result in the attacker using your momentum to tighten the entanglement"
       },
       {
         "action": "Create hip separation by pushing against their hip with your free leg while extracting your trapped leg",
         "when_to_use": "When partially caught with the attacker's inside leg across your hip but before they secure the heel grip",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough space to pull your knee free from their leg triangle and recover to half guard or open guard",
         "risk": "Pushing with your free leg can compromise your base and allow the attacker to transition to a different entanglement like cross ashi"
       },
@@ -430,7 +430,7 @@
         "how": "Straighten your trapped leg explosively the moment you feel the attacker's upper body pressure release and their hips drop. Kick your heel to the mat and retract your knee before they can establish the outside hook over your knee line. This returns you to the leg drag bottom position where the attacker must restart their passing or leg attack sequence."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Turn into the attacker by sitting up and facing them while stripping their leg hooks with your hands. Push their inside leg off your hip and retract your knee to your chest. As you clear the entanglement, immediately insert a knee shield or establish an underhook to transition to half guard bottom, which provides significantly better defensive and offensive options than being in leg entanglement bottom."
       }
     ],

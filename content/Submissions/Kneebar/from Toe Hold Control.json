@@ -121,7 +121,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -208,7 +208,7 @@
         "counter": "Sit-up and leg extraction — opponent sits up explosively, fights grips on the shin, and pulls their leg free during the transition",
         "effectiveness": "Medium",
         "your_response": "Increase forward chest pressure before the sit-up develops fully. If they achieve the sit-up, transition to outside ashi-garami or re-engage the toe hold rather than fighting a weakened kneebar position",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Push-kick frame — opponent uses free leg to push against your hips, creating distance that separates your hips from the knee",
@@ -485,7 +485,7 @@
       {
         "action": "Hip escape and leg extraction — execute a strong hip escape away from the attacker while pushing their hips off your knee with your free leg",
         "when_to_use": "When you successfully disrupt the attacker's hip placement and create a gap between their hips and your knee",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Full leg extraction combined with hip escape recovers to closed guard or half guard, completely escaping the leg entanglement",
         "risk": "If extraction fails mid-attempt, the movement may straighten your leg further and improve the attacker's kneebar angle"
       },
@@ -504,7 +504,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a strong hip escape combined with free leg framing after disrupting the attacker's grip transition, extracting the trapped leg fully and closing your guard around the attacker before they can re-engage the leg entanglement"
       }
     ],

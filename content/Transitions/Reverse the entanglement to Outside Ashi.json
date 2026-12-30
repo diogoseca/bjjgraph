@@ -13,7 +13,7 @@
   "from_position": "Leg Knot/Bottom",
   "outcomes": [
     {
-      "to": "Outside Ashi-Garami/Top",
+      "to": "Outside Ashi-Garami/Bottom",
       "probability": {
         "gi": 65,
         "nogi": 65
@@ -149,7 +149,7 @@
         "counter": "Opponent drives forward and stacks during reversal attempt",
         "effectiveness": "Medium",
         "your_response": "Use their forward momentum to accelerate your hip switch, allowing their drive to complete your rotation rather than fighting it",
-        "targets_outcome": "Outside Ashi-Garami/Top"
+        "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent disengages completely and creates distance",

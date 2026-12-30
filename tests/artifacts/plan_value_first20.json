@@ -21,10 +21,10 @@
     "move 458 @ Standing Position|Top",
     "card Standing Position|Top",
     "card Standing Position|Top",
-    "move 1242 @ Side Control|Top",
-    "move 316 @ Side Control|Top",
-    "card Kimura from Side Control|Attacker",
-    "card Kimura from Side Control|Attacker"
+    "move 807 @ Half Guard|Bottom",
+    "move 1444 @ Half Guard|Bottom",
+    "card Half Guard|Bottom",
+    "card Half Guard|Bottom"
    ]
   },
   "gi one": {
@@ -47,10 +47,10 @@
     "move 458 @ Standing Position|Top",
     "card Standing Position|Top",
     "card Standing Position|Top",
-    "move 1242 @ Side Control|Top",
-    "move 316 @ Side Control|Top",
-    "card Kimura from Side Control|Attacker",
-    "card Kimura from Side Control|Attacker"
+    "move 807 @ Half Guard|Bottom",
+    "move 1444 @ Half Guard|Bottom",
+    "card Half Guard|Bottom",
+    "card Half Guard|Bottom"
    ]
   },
   "gi white": {
@@ -110,7 +110,7 @@
    "value": "ok",
    "first20": [
     "move 781 @ Standing Position|Top",
-    "move 1054 @ Standing Position|Top",
+    "move 1277 @ Standing Position|Top",
     "card Standing Position|Top",
     "card Standing Position|Top",
     "move 1242 @ Side Control|Top",
@@ -199,14 +199,14 @@
     "move 316 @ Side Control|Top",
     "card Arm Triangle from Side Control|Attacker",
     "card Arm Triangle from Side Control|Attacker",
-    "move 807 @ Half Guard|Bottom",
-    "move 1444 @ Half Guard|Bottom",
-    "card Half Guard|Bottom",
-    "card Half Guard|Bottom",
     "move 375 @ Back Control|Top",
     "move 490 @ Back Control|Top",
     "card Rear Naked Choke from Back Control|Attacker",
-    "card Rear Naked Choke from Back Control|Attacker"
+    "card Rear Naked Choke from Back Control|Attacker",
+    "move 458 @ Standing Position|Top",
+    "move 1277 @ Standing Position|Top",
+    "card Standing Position|Top",
+    "card Standing Position|Top"
    ]
   },
   "nogi one": {
@@ -225,14 +225,14 @@
     "move 316 @ Side Control|Top",
     "card Arm Triangle from Side Control|Attacker",
     "card Arm Triangle from Side Control|Attacker",
-    "move 807 @ Half Guard|Bottom",
-    "move 1444 @ Half Guard|Bottom",
-    "card Half Guard|Bottom",
-    "card Half Guard|Bottom",
     "move 375 @ Back Control|Top",
     "move 490 @ Back Control|Top",
     "card Rear Naked Choke from Back Control|Attacker",
-    "card Rear Naked Choke from Back Control|Attacker"
+    "card Rear Naked Choke from Back Control|Attacker",
+    "move 458 @ Standing Position|Top",
+    "move 1277 @ Standing Position|Top",
+    "card Standing Position|Top",
+    "card Standing Position|Top"
    ]
   },
   "nogi white": {
@@ -243,10 +243,6 @@
     "move 1362 @ Standing Position|Bottom",
     "card Standing Position|Bottom",
     "card Standing Position|Bottom",
-    "move 1444 @ Half Guard|Bottom",
-    "move 807 @ Half Guard|Bottom",
-    "card Half Guard|Bottom",
-    "card Half Guard|Bottom",
     "move 781 @ Standing Position|Top",
     "move 458 @ Standing Position|Top",
     "card Standing Position|Top",
@@ -255,6 +251,10 @@
     "move 490 @ Back Control|Top",
     "card Rear Naked Choke from Back Control|Attacker",
     "card Rear Naked Choke from Back Control|Attacker",
+    "move 807 @ Half Guard|Bottom",
+    "move 1444 @ Half Guard|Bottom",
+    "card Half Guard|Bottom",
+    "card Half Guard|Bottom",
     "move 463 @ Open Guard|Bottom",
     "move 423 @ Open Guard|Bottom",
     "card Open Guard|Bottom",
@@ -281,8 +281,8 @@
     "move 1444 @ Half Guard|Bottom",
     "card Half Guard|Bottom",
     "card Half Guard|Bottom",
-    "move 1395 @ Closed Guard|Bottom",
     "move 840 @ Closed Guard|Bottom",
+    "move 1395 @ Closed Guard|Bottom",
     "card Closed Guard|Bottom",
     "card Closed Guard|Bottom"
    ]
@@ -323,18 +323,18 @@
     "card Side Control|Top",
     "card Side Control|Top",
     "card Side Control|Top",
-    "card Closed Guard|Bottom",
-    "card Closed Guard|Bottom",
-    "card Closed Guard|Bottom",
-    "card Closed Guard|Bottom",
-    "card Closed Guard|Bottom",
-    "card Closed Guard|Bottom",
     "card Mount|Top",
     "card Mount|Top",
     "card Mount|Top",
     "card Mount|Top",
     "card Mount|Top",
     "card Mount|Top",
+    "card Closed Guard|Bottom",
+    "card Closed Guard|Bottom",
+    "card Closed Guard|Bottom",
+    "card Closed Guard|Bottom",
+    "card Closed Guard|Bottom",
+    "card Closed Guard|Bottom",
     "card Side Control|Bottom",
     "card Side Control|Bottom"
    ]
@@ -347,14 +347,14 @@
     "move 847 @ Side Control|Bottom",
     "card Side Control|Bottom",
     "card Side Control|Bottom",
-    "card Butterfly Half Guard|Bottom",
-    "card Butterfly Half Guard|Bottom",
-    "card Butterfly Half Guard|Bottom",
-    "card Butterfly Half Guard|Bottom",
     "move 677 @ Mount|Bottom",
     "move 1447 @ Mount|Bottom",
     "card Mount|Bottom",
     "card Mount|Bottom",
+    "card Butterfly Half Guard|Bottom",
+    "card Butterfly Half Guard|Bottom",
+    "card Butterfly Half Guard|Bottom",
+    "card Butterfly Half Guard|Bottom",
     "card Kesa Gatame|Bottom",
     "card Kesa Gatame|Bottom",
     "card Kesa Gatame|Bottom",

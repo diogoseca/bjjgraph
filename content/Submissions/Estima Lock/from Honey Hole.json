@@ -123,7 +123,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 16,
         "nogi": 16
@@ -218,7 +218,7 @@
         "counter": "Explosive hip rotation and leg extraction while grips are transitioning",
         "effectiveness": "Medium",
         "your_response": "Follow rotation with your hips and tighten inside leg triangle. If they fully extract, retain whatever grip you have and transition to a guard passing sequence",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -449,7 +449,7 @@
       {
         "action": "Explosive hip rotation and leg extraction during grip transition",
         "when_to_use": "When attacker is focused on grip transition and has momentarily reduced hip pressure or triangle tension",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Extract trapped leg from entanglement entirely and close guard around opponent's waist",
         "risk": "Failed extraction attempt while attacker has partial grip can accelerate the submission by driving your foot into their forearm"
       },
@@ -472,7 +472,7 @@
         "how": "Strip the Estima Lock grip through two-handed grip fighting or foot retraction before the lock is secured, returning to standard Honey Hole defensive position"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the grip transition window to execute explosive hip rotation and extract the trapped leg from the entanglement entirely, closing guard around opponent"
       }
     ],

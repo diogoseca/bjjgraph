@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -187,13 +187,13 @@
         "counter": "Opponent executes explosive granby roll during the rotation phase when pressure momentarily shifts",
         "effectiveness": "High",
         "your_response": "Follow the roll direction with your chest, using the seatbelt to stay connected. If they complete the roll, you may end up in front headlock or scramble position. Prevent the granby by keeping weight extremely heavy and forward during rotation.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent sits through toward your hips during rotation, attempting to recover guard",
         "effectiveness": "Medium",
         "your_response": "When you feel the sit-through attempt, immediately switch your hip angle to follow them. Drive your near hook deeper and use the seatbelt to pull their upper body back toward you. The sit-through often exposes their back more if you stay attached.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent stands up explosively before rotation is complete, using their legs to create distance",
@@ -426,14 +426,14 @@
       {
         "action": "Sit through toward the opponent's near hip during the rotation phase",
         "when_to_use": "When you feel the opponent's weight shift as they begin walking their hips behind you—the rotation creates a momentary pressure gap on your near side that enables the sit-through",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You rotate underneath the opponent and recover half guard or open guard, completely defeating the back take and establishing a defensible guard position",
         "risk": "If mistimed, the sit-through can accelerate the back take by exposing your back further to the opponent's chest as you rotate"
       },
       {
         "action": "Explosive granby roll in the direction opposite to the opponent's rotation",
         "when_to_use": "When the opponent has committed to rotating behind you and their weight has shifted past the perpendicular angle, creating momentum you can use to roll through",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You invert and recover guard position, often ending up in half guard or closed guard with the opponent on top but facing you rather than behind you",
         "risk": "A poorly timed granby with an attached opponent can result in giving up back control even faster if they follow the roll with their seatbelt intact"
       },
@@ -447,7 +447,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a sit-through or granby roll during the opponent's rotation phase when their perpendicular pressure momentarily lightens. The rotation creates a weight shift you can exploit by moving in the opposite direction, enabling you to turn and face the opponent and establish half guard entanglement on their advancing leg."
       },
       {

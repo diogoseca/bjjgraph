@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Seated Guard/Top",
+      "to": "Seated Guard/Bottom",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -188,7 +188,7 @@
         "counter": "Opponent steps over to pass before sweep completes",
         "effectiveness": "Low",
         "your_response": "Use their stepping motion to reverse the sweep direction or transition to deep half guard. Their movement creates opportunity for back takes or alternative sweeps.",
-        "targets_outcome": "Seated Guard/Top"
+        "targets_outcome": "Seated Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -462,7 +462,7 @@
       {
         "action": "Step over the sweeping motion and immediately attack with a leg drag or toreando pass, converting their sweep attempt into a passing opportunity",
         "when_to_use": "When the sweep is already in motion but you have enough base to redirect your momentum into a passing angle",
-        "targets_outcome": "Seated Guard/Top",
+        "targets_outcome": "Seated Guard/Bottom",
         "if_successful": "You bypass their guard entirely and establish a dominant top position, punishing their offensive attempt",
         "risk": "Mistiming the step-over can accelerate the sweep and put you in a worse position than if you had simply defended"
       }
@@ -473,7 +473,7 @@
         "how": "Defend the sweep by retracting the targeted foot early, breaking the upper body grip, or loading weight onto the grabbed foot to kill the sweep mechanics. Any of these actions returns the position to the starting state where you retain your passing initiative and the opponent must rebuild their attack from scratch."
       },
       {
-        "outcome": "Seated Guard/Top",
+        "outcome": "Seated Guard/Bottom",
         "how": "Convert the sweep defense into a guard pass by timing a step-over or leg drag as the opponent commits to the sweeping motion. When they reach for your foot, their upper body is momentarily unprotected, and their hips are committed to the sweep angle. Use this opening to change your angle and pass to side control, turning their offensive attempt into your advancement."
       }
     ],

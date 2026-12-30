@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -212,7 +212,7 @@
         "counter": "Defender turns into the armbar during the belly-down rotation, following the rotation direction to relieve elbow pressure and work to pass",
         "effectiveness": "Medium",
         "your_response": "Complete the rotation without pressing on the elbow and clamp knees tighter — if they begin to come on top, transition to standard face-up armbar finish with your far heel across their chest and hips raised",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -452,7 +452,7 @@
       {
         "action": "Turn into the armbar rotation direction and come to your knees to relieve elbow pressure while working to pass",
         "when_to_use": "During the belly-down rotation as the attacker turns, while your elbow is still bent — you must follow the same rotation direction they are turning",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Relieve the elbow extension pressure by following the rotation and work to extract the arm while advancing to a top position",
         "risk": "If the attacker clamps knees tighter and accelerates the turn, you may be unable to keep pace and get caught in a deeper prone finish"
       }
@@ -464,7 +464,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Follow the belly-down rotation direction to relieve elbow pressure, extract your arm while coming to your knees, and establish a passing position against the guard player's closed guard recovery"
       }
     ],

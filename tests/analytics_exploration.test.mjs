@@ -22,7 +22,7 @@ const noop = () => {};
 
 function fixture() {
   const events = [], opened = [], historyWrites = [];
-  globalThis.window = { NG_APP_VERSION: "1.2.3", posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440 };
+  globalThis.window = { NG_APP_VERSION: "1.2.3", posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440, addEventListener: () => {} };
   globalThis.location = { href: "https://example.test/Positions/Mount/Top", origin: "https://example.test", pathname: "/Positions/Mount/Top", search: "" };
   globalThis.history = { state: {}, pushState: (...args) => historyWrites.push(args), replaceState: (...args) => historyWrites.push(args) };
   const a = Object.create(Component.prototype);
@@ -42,7 +42,7 @@ function fixture() {
   a.rsAllowsIdx = i => a.rsAllows(a.nodes[i]);
   a.posNodeForId = id => id === "mount" ? 0 : -1;
   a._readerLoad = Promise.resolve();
-  a._reader = { path: "/Positions/Mount/Top", on: () => true, turn: noop, open: r => opened.push(r) };
+  a._reader = { path: "/Positions/Mount/Top", on: () => true, turn: noop, open: r => opened.push(r), indexLeft: Reader.prototype.indexLeft };
   a.optionsRef = { current: null }; // a class field, which Object.create leaves out; no hand on screen, so the map holds no press (`_handHeld`, v1.416.3)
   a._declineLandQ = a._leaveRollForReference = a.setDeckOpen = noop;
   a.noteChallenges = noop; // challenge module is outside this analytics fixture

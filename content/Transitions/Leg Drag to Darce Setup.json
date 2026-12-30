@@ -37,7 +37,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -159,7 +159,7 @@
         "counter": "Opponent rolls through your Darce attempt toward open space",
         "effectiveness": "Medium",
         "your_response": "Follow the roll maintaining grip and finish from the opposite side, or release and take top position",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent sits back into you rather than turtling away",
@@ -430,14 +430,14 @@
       {
         "action": "Turn into the attacker and fight for underhook on the choking arm side",
         "when_to_use": "Mid-stage—opponent has begun threading their arm but has not yet locked the figure-four grip",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You face the opponent and strip the partial Darce grip, recovering to turtle or half guard with your neck protected",
         "risk": "Turning in exposes your back if you fail to secure the underhook, potentially giving up back control"
       },
       {
         "action": "Strip the grip by two-on-one fighting the locking hand before the figure-four connects",
         "when_to_use": "Late stage—opponent has threaded the arm deep but has not yet completed the bicep grip connection",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Breaking the grip connection forces opponent to reattempt the lock, buying time to extract your trapped arm and recover turtle",
         "risk": "If the grip is already locked, you waste energy on a defense that cannot succeed and lose time for alternative escapes"
       },
@@ -455,7 +455,7 @@
         "how": "Deny the arm threading early by keeping elbows tight and sitting back into the attacker. The attacker cannot progress the Darce and is forced back to standard leg drag control, giving you another chance to escape through conventional leg drag defense."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "If the Darce grip is partially established, turn into the attacker aggressively and fight the locking hand with both hands. Strip the figure-four connection and immediately tuck into a tight turtle with chin protected. While turtle is still defensive, it removes the immediate Darce threat and resets the exchange."
       }
     ],

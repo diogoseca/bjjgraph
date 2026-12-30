@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -457,7 +457,7 @@
       {
         "action": "Hip escape explosively away while framing on opponent's shoulder to create distance and extract trapped leg",
         "when_to_use": "When opponent releases leg grip to transition to seatbelt, creating a momentary gap in their control system",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough distance to recover half guard by recapturing their leg with yours, re-establishing a defensive guard position",
         "risk": "If the hip escape is not explosive enough, opponent follows your movement and takes your back with even more space to work"
       },
@@ -482,7 +482,7 @@
         "how": "Turn into your opponent aggressively at the first sign of the back take attempt. Fight for an underhook on the near side and drive your shoulder into them to face them directly. This forces the exchange back to leg drag control where you can work standard leg drag escapes rather than defending the far more dangerous back control."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When the opponent releases their leg drag grip to transition to seatbelt, exploit this momentary gap by executing an explosive hip escape away from them. Simultaneously pull your trapped knee to your chest and insert it between your bodies to recapture their leg in half guard. The key timing is the release moment—the grip change creates a brief window where neither leg drag control nor back control is fully established."
       }
     ],

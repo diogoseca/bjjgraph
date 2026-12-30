@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -175,7 +175,7 @@
         "counter": "Explosive leg extraction during grip release window",
         "effectiveness": "High",
         "your_response": "Maintain maximum leg clamping pressure throughout the transition and minimize the grip change duration through repetitive drilling. If extraction begins, abort the transition and re-establish toe hold grip before opponent fully clears their leg.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Sit-up and frame establishment during grip change",
@@ -193,7 +193,7 @@
         "counter": "Defensive roll away during vulnerability window to disengage entirely",
         "effectiveness": "High",
         "your_response": "Follow the roll by maintaining chest-to-leg connection and pursuing with hip movement. If they roll toward you, use their momentum to advance to saddle position. If they roll away, maintain heel grip and scoot to maintain leg entanglement connection.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -394,7 +394,7 @@
       {
         "action": "Explosive heel extraction during grip release",
         "when_to_use": "The instant you feel the figure-four grip loosening and before the attacker establishes C-grip heel control in the new ashi garami configuration",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Complete escape from leg entanglement with recovery to half guard or better defensive position free from submission threat",
         "risk": "If extraction fails, the attacker may establish ashi garami with tighter control due to your extended leg position"
       },
@@ -415,14 +415,14 @@
       {
         "action": "Sit up and establish grips during vulnerability window",
         "when_to_use": "During the brief moment when the attacker's hands are transitioning between grip configurations and cannot effectively control your upper body posture",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates postural advantage that enables systematic leg extraction through hip extension and angular movement away from entanglement",
         "risk": "If the attacker completes the transition to ashi garami while you are sitting up, they may use your upright posture to advance to saddle position"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the grip change vulnerability window by immediately extracting your heel when the figure-four releases, using your free leg to push on the attacker's hips to create separation distance, and recovering half guard through hip escape and leg insertion before they can re-establish any form of leg entanglement control."
       }
     ],

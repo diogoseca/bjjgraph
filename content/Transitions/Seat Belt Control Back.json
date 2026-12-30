@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -422,7 +422,7 @@
       {
         "action": "Bridge explosively and turn into the attacker during the moment they release crucifix leg control, aiming to face them and recover inside position",
         "when_to_use": "When you feel the attacker's legs releasing the crucifix entanglement and their weight shifting to one side for the hip slide",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You turn to face the attacker during their transition, recovering to half guard or closed guard rather than conceding back control",
         "risk": "If your timing is off and the seat belt is already locked, turning into them may expose your neck to an immediate choke attempt"
       },
@@ -436,7 +436,7 @@
       {
         "action": "Immediately strip hooks by straightening legs and pushing feet away if attacker completes back position, focusing on bottom hook first",
         "when_to_use": "When back take has been completed and attacker is inserting hooks - immediate hook defense before they settle",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Removing hooks eliminates the attacker's hip control, allowing you to begin rotation escapes to recover guard despite the seat belt grip",
         "risk": "Fighting hooks while ignoring the seat belt leaves your neck exposed to immediate rear naked choke attempts"
       }
@@ -447,7 +447,7 @@
         "how": "Block the seat belt grip establishment by keeping elbows tight and intercepting the over-arm. If the attacker cannot lock the seat belt, they remain in mounted crucifix where you have established defensive patterns. Time your arm defense with the moment their arm begins threading over your shoulder."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the moment when attacker releases crucifix leg control by bridging explosively and turning into them. Time your bridge to coincide with their leg release and hip shift. Drive your near-side knee between their legs as you turn to establish half guard entanglement before they can insert hooks from back control."
       }
     ],

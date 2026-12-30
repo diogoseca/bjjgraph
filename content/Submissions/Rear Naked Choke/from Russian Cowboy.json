@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -212,13 +212,13 @@
         "counter": "Opponent rolls their body toward the hook side attempting to turn and face you",
         "effectiveness": "Low",
         "your_response": "Follow the roll with chest contact and the hook in place, without squeezing, and go on slowly once you end on top, or transition to truck if they overcommit to the roll",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent strips the leg hook and shrimps away to create distance for guard recovery",
         "effectiveness": "Medium",
         "your_response": "Immediately re-engage the hook by driving your knee back under their thigh while pulling with your seatbelt to collapse the space they created, or follow into standard back control with both hooks",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -477,7 +477,7 @@
       {
         "action": "Hip escape toward the free leg side when attacker commits both arms to the choking sequence",
         "when_to_use": "When the attacker loosens their positional control to commit fully to the choke—the moment their seatbelt breaks or hook lightens",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escape to guard position facing the opponent, neutralizing both the back control and the choke threat entirely",
         "risk": "If timed poorly before the attacker has truly committed to the choke, they maintain back control with a partially set choking grip; when it locks and one pull does not open it, tap"
       }
@@ -489,7 +489,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Strip the choking arm grip with two-on-one defense, create separation through hip escape toward the opponent's free leg side, then turn to face the opponent and close your guard around their waist before they can re-establish back control"
       }
     ],

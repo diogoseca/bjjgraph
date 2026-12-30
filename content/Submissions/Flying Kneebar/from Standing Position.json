@@ -99,7 +99,7 @@
       "result": "failure"
     },
     {
-      "to": "Standing Guard/Top",
+      "to": "Standing Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -247,13 +247,13 @@
         "counter": "Turn into the kneebar to alleviate pressure (rotate toward trapped leg)",
         "effectiveness": "High",
         "your_response": "Take your hips off the knee and turn with them, or switch to heel hook position as their knee turns inward. Press again only when they lie still, and turn a heel as slowly as you stretch a knee.",
-        "targets_outcome": "Standing Guard/Top"
+        "targets_outcome": "Standing Guard/Bottom"
       },
       {
         "counter": "Sit forward and grab your head/upper body to prevent full rotation",
         "effectiveness": "Medium",
         "your_response": "Use your outside leg to push their torso away while continuing rotation. Finish the turn before they establish upper body control, and press nothing until you both lie still.",
-        "targets_outcome": "Standing Guard/Top"
+        "targets_outcome": "Standing Guard/Bottom"
       },
       {
         "counter": "Lock their hands together (gable grip) around their own knee to create defensive structure",
@@ -265,7 +265,7 @@
         "counter": "Stack you by driving weight forward over your head",
         "effectiveness": "Low",
         "your_response": "Maintain outside leg pressure across torso to prevent forward drive. If stack begins, immediately adjust angle 45 degrees to either side to redirect their pressure away from vertical stack.",
-        "targets_outcome": "Standing Guard/Top"
+        "targets_outcome": "Standing Guard/Bottom"
       },
       {
         "counter": "Create knee bend by tucking heel toward buttocks",
@@ -561,21 +561,21 @@
       {
         "action": "Turn into the kneebar by rotating your body toward your trapped leg while bending your knee maximally and clasping hands behind your hamstring",
         "when_to_use": "After the attacker has landed and established initial kneebar position but before they lock their legs together and establish hip alignment - the first 1-2 seconds after landing",
-        "targets_outcome": "Standing Guard/Top",
+        "targets_outcome": "Standing Guard/Bottom",
         "if_successful": "Rotation removes kneebar angle, and continued turning allows you to face the attacker and begin extracting your leg to recover standing position or top control",
         "risk": "Medium - turning exposes your heel to heel hook transition if the attacker is experienced with leg lock chains"
       },
       {
         "action": "Drive forward and stack the attacker by pushing your weight over their head while simultaneously bending your trapped knee and fighting their ankle grip",
         "when_to_use": "Immediately after landing when the attacker is still consolidating position and their outside leg has not yet locked across your torso - you must act before they secure leg configuration",
-        "targets_outcome": "Standing Guard/Top",
+        "targets_outcome": "Standing Guard/Bottom",
         "if_successful": "Forward pressure collapses their finishing structure, and combined with grip fighting on your trapped ankle, allows full leg extraction and return to top position",
         "risk": "Medium - if the attacker has strong outside leg control, driving forward can actually deepen their kneebar position"
       },
       {
         "action": "Grab the attacker's outside leg (over your torso) with both hands and push it toward your feet while simultaneously sitting up and rotating",
         "when_to_use": "When the attacker has established position but your knee is still bent and you can move your upper body - effective when their leg configuration is imperfect with loose outside leg control",
-        "targets_outcome": "Standing Guard/Top",
+        "targets_outcome": "Standing Guard/Bottom",
         "if_successful": "Removing their outside leg eliminates half their control structure, allowing you to step over their body and extract your trapped leg to recover standing or top position",
         "risk": "Medium - requires releasing any defensive grips on your own knee, briefly exposing you to the finish if the leg removal fails"
       }
@@ -591,7 +591,7 @@
         "how": "Recognize the setup early and pull your targeted leg back before the attacker commits to the jump, resetting to neutral standing position with no positional disadvantage"
       },
       {
-        "outcome": "Standing Guard/Top",
+        "outcome": "Standing Guard/Bottom",
         "how": "While the knee is still bent, turn into the kneebar and use the rotation to face the attacker, then drive forward to establish top position as they attempt to retain guard from their back"
       }
     ],

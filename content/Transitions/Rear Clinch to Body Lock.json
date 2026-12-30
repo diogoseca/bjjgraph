@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -189,7 +189,7 @@
         "counter": "Opponent sits to guard during the transition window",
         "effectiveness": "High",
         "your_response": "If your hands are already at waist level, follow them down and complete the body lock around their seated position. If the lock is not yet established, maintain whatever grip you have and work to pass their guard immediately.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent turns to face you during the momentary grip weakness",
@@ -411,7 +411,7 @@
       {
         "action": "Sit to guard proactively before the body lock is consolidated",
         "when_to_use": "When you feel both of the attacker's arms reaching waist level and the lock is about to be completed, making standing defense unlikely to succeed",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You control your descent into a defensive guard position rather than being thrown into a worse position, and can immediately work guard retention",
         "risk": "The attacker may follow you down with the body lock intact and immediately begin a body lock pass, putting you in guard under pressure"
       },
@@ -425,7 +425,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Execute a controlled guard pull or counter the takedown attempt during the transition window by sitting while maintaining frame contact, inserting a knee shield, and closing half guard to prevent full pass. Time the sit so you control the landing position rather than being thrown into side control."
       },
       {

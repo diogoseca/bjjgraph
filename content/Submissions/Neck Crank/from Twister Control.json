@@ -110,7 +110,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 21,
         "nogi": 21
@@ -215,13 +215,13 @@
         "counter": "Explosive roll or scramble sacrificing position to escape rotation",
         "effectiveness": "Medium",
         "your_response": "If the opponent rolls through, let go of the head at once and follow the roll with your hooks and body connection only. Be prepared to transition to back control or guillotine control if they expose their neck during the scramble. Prioritize maintaining leg control over finishing the crank.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Extracting the trapped leg to reduce overall body control",
         "effectiveness": "High",
         "your_response": "Immediately reinforce leg control by deepening your hook or transitioning to a different leg entanglement. If the leg is fully extracted, abandon the neck crank and transition to back control or a guillotine before the opponent can fully recover their posture and alignment.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -609,7 +609,7 @@
       {
         "action": "Explosive roll with the rotation to scramble free of the position entirely",
         "when_to_use": "Only before the grip on your head is locked, when the leg control loosens; once the head is held, do not roll, tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You escape the Twister Control position entirely and recover to a guard position, neutralizing both the neck crank and the positional disadvantage",
         "risk": "If the attacker maintains leg control during your roll attempt, the scramble can increase spinal rotation and accelerate the submission"
       }
@@ -620,7 +620,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully scramble free during the attacker's grip transition by exploiting the moment when they release body control to secure the head grip, then immediately recover to closed guard by wrapping the legs"
       }
     ],

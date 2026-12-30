@@ -30,7 +30,18 @@ jobs:
       # the gate-time tripwire reads this run's own jobs API (scripts/deploy_gate.mjs)
       actions: read
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      # one second try for a hung checkout: the reason and the limit stand at e2e-full.yml's first checkout
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
+        continue-on-error: true
+        with:
+          fetch-depth: 0
+      - name: Checkout repository, second try
+        if: steps.checkout.outcome != 'success'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        timeout-minutes: 5
         with:
           fetch-depth: 0
 
@@ -401,7 +412,12 @@ jobs:
       # wrangler just published (its own URL, never the `dev` alias, so it cannot race the alias),
       # lets the app navigate, plays a move, and fails naming each offending URL. The Playwright
       # browser is the one installed for the curated gate above.
-      - name: Deployed console is clean (gate)
+      # ITS RED IS THE LAST STEP'S (29 Dec 2026): as a plain gate it skipped the redirects, the IndexNow key and the gate's
+      # time whenever it failed (run 52462614860). They look at other things and run now whatever it says; "Deployed console
+      # is clean (gate)", at the end of this job, turns the run red. Pinned by tests/deployed_console.test.mjs.
+      - name: Deployed console check
+        id: console
+        continue-on-error: true
         run: node scripts/check_deployed_console.mjs "${{ steps.cf.outputs.deployment-url }}"
 
       # THE REDIRECTS AS THIS DEPLOYMENT SERVES THEM (v1.237.2, RDR546), on its own URL: the LAST
@@ -440,3 +456,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/deploy_gate.mjs tripwire
+
+      # The verdict of "Deployed console check" above. It has no `if`: when a step before it fails, the run is red already.
+      - name: Deployed console is clean (gate)
+        run: |
+          if [ "${{ steps.console.outcome }}" != "success" ]; then
+            echo "::error::The deployed console check did not pass (outcome: ${{ steps.console.outcome }}). Its offenders are in the 'Deployed console check' step."
+            exit 1
+          fi
+          echo "deployed console clean"

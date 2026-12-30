@@ -201,9 +201,9 @@ Understanding Ashi Garami requires recognizing the position as a complete system
 ### Available Transitions
 
 
-- **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** (19% of attempts)
+- **[[Transitions/Inside Ashi Entry/Attacker|Inside Ashi Entry]]** (20% of attempts)
 
-- **[[Submissions/Heel Hook/from Ashi Garami/Attacker|Heel Hook from Ashi Garami]]** (19% of attempts)
+- **[[Submissions/Heel Hook/from Ashi Garami/Attacker|Heel Hook from Ashi Garami]]** (20% of attempts)
 
 - **[[Transitions/Straight Ankle Lock Entry/Attacker|Straight Ankle Lock Entry]]** (14% of attempts)
 
@@ -214,8 +214,6 @@ Understanding Ashi Garami requires recognizing the position as a complete system
 - **[[Transitions/Single Leg X Transition/Attacker|Single Leg X Transition]]** (8% of attempts)
 
 - **[[Transitions/Ashi Garami Maintenance/Attacker|Ashi Garami Maintenance]]** (13% of attempts)
-
-- **[[Transitions/Heel Strip from Ashi Garami/Attacker|Heel Strip from Ashi Garami]]** (2% of attempts)
 
 - **[[Transitions/Standing Up from Ashi Garami/Attacker|Standing Up from Ashi Garami]]** (3% of attempts)
 
@@ -282,7 +280,7 @@ Understanding Ashi Garami requires recognizing the position as a complete system
 
 - **[[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape]]** (13% of attempts)
 
-- **[[Transitions/Counter Ashi Entry/Attacker|Counter Ashi Entry]]** (17% of attempts)
+- **[[Transitions/Counter Ashi Entry/Attacker|Counter Ashi Entry]]** (16% of attempts)
 
 - **[[Transitions/Pass to Side Control/Attacker|Pass to Side Control]]** (14% of attempts)
 
@@ -290,11 +288,13 @@ Understanding Ashi Garami requires recognizing the position as a complete system
 
 - **[[Transitions/Back Step Pass/Attacker|Back Step Pass]]** (13% of attempts)
 
-- **[[Submissions/Toe Hold/from Ashi Garami/Attacker|Toe Hold from Ashi Garami]]** (14% of attempts)
+- **[[Submissions/Toe Hold/from Ashi Garami/Attacker|Toe Hold from Ashi Garami]]** (13% of attempts)
 
 - **[[Transitions/Back Take from Ashi/Attacker|Back Take from Ashi]]** (8% of attempts)
 
 - **[[Transitions/Ashi Garami to Leg Entanglement/Attacker|Ashi Garami to Leg Entanglement]]** (13% of attempts)
+
+- **[[Transitions/Heel Strip from Ashi Garami/Attacker|Heel Strip from Ashi Garami]]** (2% of attempts)
 
 
 ### Common Mistakes

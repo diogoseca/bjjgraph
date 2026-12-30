@@ -123,7 +123,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 16,
         "nogi": 16
@@ -223,7 +223,7 @@
         "counter": "Rolling toward the trapped leg to relieve dorsiflexion pressure and recover guard",
         "effectiveness": "Low",
         "your_response": "Follow the roll with the grip still and your hips off the lock: their roll already loads the ankle. Their rolling motion often exposes the foot to deeper grip penetration. If they complete the roll to guard, keep the grip without pressure until you both lie still, and go on slowly from there, or let the foot go. Never stand up with the foot in the lock: your weight would land on it at once.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Grip fighting on the figure-four to strip the heel control hand",
@@ -464,7 +464,7 @@
       {
         "action": "Roll toward the trapped leg to relieve the dorsiflexion angle and recover guard position",
         "when_to_use": "As soon as the lock closes, before the angle does: one try. Once the foot is loaded, tap at once",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Relieves the dorsiflexion pressure on the ankle and can create enough positional change to recover closed guard",
         "risk": "The rolling motion can increase torque on the ankle if the attacker follows the roll while maintaining their grip, potentially worsening the submission"
       },
@@ -482,7 +482,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Before the foot is loaded, roll toward the trapped leg while simultaneously pushing the attacker's hips with your free leg to break the grip configuration and recover to closed guard where the leg entanglement is fully dissolved"
       },
       {

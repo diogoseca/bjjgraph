@@ -57,6 +57,7 @@ import { expect, test, type Page } from "@playwright/test"
  *       knowledge  knowledge published (the gold outlines) is drawn           M9   red at the counter (a DOM change woke it too)
  *       due        the hover label goes 0.5 s after the pointer stopped, on a map asleep with it up (FLAKY2: its test's own
  *                  header)                                                    M10h red: the name stays; M10 red: the name stays
+ *                  a dealt move's name that had to go is back 0.5 s later (its test's own header)   row map-sleeps-names-no-return
  *       camera     a flight started from a timer (`frameNodes`) is flown      M15  red: no frame is drawn
  *  3. A PULSE TRAVELS TO ITS END, NEVER FROZEN MID-FLIGHT: one leg sent from a plain timer (so only `startTravel`'s own
  *     wake sets it off), the camera held, nothing else moving; sampled every 10 ms, a pulse in flight on a sleeping map is
@@ -233,14 +234,16 @@ async function restsFor(page: Page, ms: number) {
   expect(opened, `the map comes to rest, its hand settled, with no wake of its own inside the next ${ms} ms (30 s waited)`).toBeNull()
 }
 
+/** what woke the map between two readings, and how often */
+const wokeInside = (s0: Stats, s1: Stats) => JSON.stringify(Object.fromEntries(Object.entries(s1.woke).filter(([k, v]) => v !== (s0.woke[k] || 0)).map(([k, v]) => [k, v - (s0.woke[k] || 0)])))
+
 /** asleep for `ms` of real time: not one frame drawn, still asleep at the end */
 async function staysAsleep(page: Page, ms = 1500) {
   await restsFor(page, ms)
   const s0 = await stats(page)
   await page.waitForTimeout(ms)
   const s1 = await stats(page)
-  const inside = Object.fromEntries(Object.entries(s1.woke).filter(([k, v]) => v !== (s0.woke[k] || 0)).map(([k, v]) => [k, v - (s0.woke[k] || 0)]))
-  expect(s1.drawn, `a frame was drawn at rest (why: ${s1.why}, woke inside the window: ${JSON.stringify(inside)}, in all: ${JSON.stringify(s1.woke)})`).toBe(s0.drawn)
+  expect(s1.drawn, `a frame was drawn at rest (why: ${s1.why}, woke inside the window: ${wokeInside(s0, s1)}, in all: ${JSON.stringify(s1.woke)})`).toBe(s0.drawn)
   expect(s1.asleep).toBe(true)
 }
 
@@ -283,14 +286,21 @@ async function handSettles(page: Page): Promise<number> {
   return r.ms
 }
 
-/** THE SLEEPING MAP IS THE MAP: a frame forced while asleep draws exactly the canvas that was left */
+/** THE SLEEPING MAP IS THE MAP: a frame forced while asleep draws exactly the canvas that was left.
+ *  Its two pictures are a window like the others (v1.435.7), so it opens on `restsFor`. Until then it opened on `asleep` alone, and a
+ *  map asleep with a deadline of its own a moment ahead changes at it, as it must: "camera" was red twice on 29 Dec 2026, and 5 times
+ *  in 60 with its timeline kept (1 worker, a quiet runner). Each time the camera had come to rest early, the map slept with two moves'
+ *  names out of the way of others and due back 17 to 50 ms later (`_planNames`' half second), and they were written between the two
+ *  pictures: 3,029 pixels, all in those names' boxes. Opened on `restsFor` it was the same picture 60 times in 60, 12 of them past such
+ *  a deadline. A mover that never said so has no deadline to wait for, and is red here as before; the message says what woke the map. */
 async function fixedPoint(page: Page) {
-  await asleep(page)
-  const before = await pixels(page), d0 = (await stats(page)).drawn
+  await restsFor(page, 1000)
+  const before = await pixels(page), s0 = await stats(page)
   await page.evaluate(() => (window as any).__neural.requestFrame("probe"))
-  await page.waitForFunction((d) => (window as any).__neural._fr.drawn > d, d0)
+  await page.waitForFunction((d) => (window as any).__neural._fr.drawn > d, s0.drawn)
   await asleep(page)
-  expect(await pixels(page), "a frame drawn later differs from the map that slept: a mover did not keep it awake").toBe(before)
+  const after = await pixels(page), s1 = await stats(page)
+  expect(after, `a frame drawn later differs from the map that slept: a mover did not keep it awake (woke inside the window: ${wokeInside(s0, s1)})`).toBe(before)
 }
 
 /** the world point at the centre of the screen now, and its screen x where every frame from here leaves it (`cam`), in `__xs`; its
@@ -314,7 +324,7 @@ const openOrbs = (page: Page) => page.evaluate(() => {
     if (cur && (n.pi === cur.pi || n.pairId === cur.id || n.id === cur.pairId)) continue
     const x = a.W / 2 + (n.x - a.cam.cx) * k, y = a.H / 2 + (a._LY(n) - a.cam.cy) * k
     if (x < 40 || y < 40 || x > innerWidth - 40 || y > innerHeight - 40) continue
-    if (document.elementFromPoint(x, y) === a.canvasRef.current) out.push({ idx: n.idx, x, y })
+    if (a._onMap(document.elementFromPoint(x, y))) out.push({ idx: n.idx, x, y })
     if (out.length >= 12) break
   }
   return out
@@ -405,6 +415,40 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     const s1 = await stats(page), grew = Object.keys(s1.woke).filter((k) => s1.woke[k] !== (s0.woke[k] || 0))
     expect(grew, `between the sleep with the name up and the name gone only a deadline woke the map (woke ${JSON.stringify(s0.woke)} -> ${JSON.stringify(s1.woke)})`).toEqual(["due"])
     await staysAsleep(page, 1000)
+  })
+
+  /** A NAME THAT HAD TO GO COMES BACK HALF A SECOND LATER, ON A MAP ASLEEP BY THEN (v1.435.7). A dealt move's name with no room is not
+   *  written, and may come back at rest 0.5 s after it left (`_planNames`): no event comes then, so only its own deadline can wake the
+   *  map to write it. Here a see-through box over the whole map takes every place a name could stand, and goes the moment they are gone.
+   *  First left alone: the names are back, and only `due` woke the map. Then a picture asked for (`fixedPoint`) with that deadline a few
+   *  hundredths of a second ahead: it waits for the names, where one opened on `asleep` is red.
+   *  MUTANT (a row, map-sleeps-names-no-return): the wait without its deadline, red at "the names are back". */
+  test("due: a name that had to go comes back half a second later, on a map asleep, and a picture asked for just before waits for it", async ({ page }) => {
+    await boot(page)
+    const names = () => page.evaluate(() => ((window as any).__neural._lastNameBoxes || []).filter((b: any) => b.w === "move").map((b: any) => b.i).sort())
+    // every dealt move's name out of its place, for as long as it takes them to go; then the map asleep, the names still away
+    const push = async () => {
+      await restsFor(page, 1000)
+      const had = await names()
+      await page.evaluate(async () => {
+        const a = (window as any).__neural, box = document.createElement("div"), t0 = performance.now()
+        box.style.cssText = "position:absolute;inset:0;pointer-events:none"
+        a.wrapRef.current.append(box)
+        while (a._lastNameBoxes.some((b: any) => b.w === "move") && performance.now() - t0 < 2000) await new Promise((r) => setTimeout(r, 2))
+        box.remove()
+      })
+      await asleep(page)
+      expect(await names(), "premise: the map sleeps, the names still away").toEqual([])
+      return had
+    }
+    const had = await push(), s0 = await stats(page)
+    expect(had.length, "premise: a dealt move is named at rest").toBeGreaterThan(0)
+    await expect.poll(names, { message: "the names are back, written by a frame nothing but their deadline asked for", timeout: 3_000 }).toEqual(had)
+    expect(Object.keys(JSON.parse(wokeInside(s0, await stats(page)))), "what woke the map for them").toEqual(["due"])
+    expect(await push()).toEqual(had)
+    await page.waitForFunction(() => { const a = (window as any).__neural; return a._zz != null && a._dueT - performance.now() / 1000 < 0.06 }, null, { timeout: 3_000 })
+    await fixedPoint(page)
+    expect(await names(), "the names are in the picture").toEqual(had)
   })
 
   test("resize: a resized canvas is drawn again", async ({ page }) => {
@@ -701,7 +745,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
           if (!hp || hp.length !== 2) continue
           const p = S(n, a._LY(n)), e = S(n, n.y)
           if (p.x < 20 || p.y < 20 || p.x > a.W - 20 || p.y > a.H - 20) continue
-          if (document.elementFromPoint(c.left + p.x, c.top + p.y) !== a.canvas) continue
+          if (!a._onMap(document.elementFromPoint(c.left + p.x, c.top + p.y))) continue
           a._hover = null; a._updateHover({ type: "probe", clientX: c.left + p.x, clientY: c.top + p.y, pointerType: "mouse" })
           if (a._hover && a._hover.idx === n.idx) out.push({ idx: n.idx, id: n.id, x: c.left + p.x, y: c.top + p.y, len: Math.hypot(e.x - f0.x, e.y - f0.y) })
         }
@@ -781,7 +825,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     const a = (window as any).__neural, c = a.canvas.getBoundingClientRect(), keep = a._hover
     try {
       for (let y = 60; y < a.H - 40; y += 37) for (let x = 40; x < a.W - 40; x += 41) {
-        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
         if (!a._hover) return { x: c.left + x, y: c.top + y }
       }
@@ -975,7 +1019,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
           if (!hp || hp.length !== 2) continue
           const p = S(n, a._LY(n)), e = S(n, n.y)
           if (p.x < 20 || p.y < 20 || p.x > a.W - 20 || p.y > a.H - 20) continue
-          if (document.elementFromPoint(c.left + p.x, c.top + p.y) !== a.canvas) continue
+          if (!a._onMap(document.elementFromPoint(c.left + p.x, c.top + p.y))) continue
           a._hover = null; a._updateHover({ type: "probe", clientX: c.left + p.x, clientY: c.top + p.y, pointerType: "mouse" })
           if (a._hover && a._hover.idx === n.idx) out.push({ idx: n.idx, id: n.id, x: c.left + p.x, y: c.top + p.y, len: Math.hypot(e.x - f0.x, e.y - f0.y) })
         }
@@ -1080,7 +1124,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     let spot: { x: number; y: number } | null = null
     for (const [fx, fy] of [[0.55, 0.2], [0.85, 0.25], [0.6, 0.8], [0.9, 0.7], [0.7, 0.15], [0.5, 0.85]]) {
       const x = left + (1440 - left) * fx, y = 900 * fy
-      if (!(await page.evaluate(([x, y]) => document.elementFromPoint(x, y) === (window as any).__neural.canvasRef.current, [x, y]))) continue
+      if (!(await page.evaluate(([x, y]) => (window as any).__neural._onMap(document.elementFromPoint(x, y)), [x, y]))) continue
       await page.mouse.move(x, y)
       await asleep(page, 15_000)
       if (await page.evaluate(() => { const h = (window as any).__neural._hover; return !h || !(h.idx >= 0) })) { spot = { x, y }; break }

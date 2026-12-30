@@ -40,7 +40,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -208,7 +208,7 @@
         "counter": "Opponent sweeps during extraction by attacking your posted leg base",
         "effectiveness": "Medium",
         "your_response": "Widen your base post and shift weight distribution to maintain balance. If the sweep is initiated, abandon the extraction temporarily and re-post. It is better to reset the extraction from the same position than to be swept to bottom while partially extracted.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent transitions to different entanglement variant during your extraction",
@@ -220,7 +220,7 @@
         "counter": "Opponent recovers full closed guard as you clear the entanglement",
         "effectiveness": "Low",
         "your_response": "Accept the closed guard position as a better outcome than remaining in the leg entanglement. From closed guard top, you can begin standard guard passing without submission threat. To prevent this, drive your knee across their thigh immediately as hooks clear rather than allowing space for their legs to close around your waist.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -458,7 +458,7 @@
       {
         "action": "Execute sweep by attacking opponent's posted base leg during extraction",
         "when_to_use": "When opponent commits significant weight to forward drive and their posted leg is within reach of your free leg or hands",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You end up on top from the scramble, converting the opponent's extraction attempt into a positional reversal in your favor",
         "risk": "If the sweep fails, you have compromised your entanglement structure by releasing hooks to attack the base, accelerating their extraction"
       }
@@ -469,7 +469,7 @@
         "how": "Maintain the entanglement by re-pummeling hooks faster than the opponent can clear them, transitioning between variants to reset extraction progress, and using submission threats to force the opponent to address danger rather than continue advancing. Keep active heel control and stay mobile on your side to follow their hip movement."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If the extraction progresses past the point of re-entry, immediately transition to offensive half guard bottom by securing an underhook on the previously-trapped leg side and establishing knee shield or butterfly hooks. Convert the failed entanglement into a strong half guard bottom position with sweep and back take threats rather than accepting flat-on-back half guard."
       }
     ],

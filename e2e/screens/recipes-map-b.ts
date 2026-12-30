@@ -41,7 +41,7 @@ const bareMap = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, was = a._hover
   try {
     for (let y = 100; y < innerHeight - 60; y += 37) for (let x = innerWidth - 40; x > 40; x -= 53) {
-      const e = document.elementFromPoint(x, y); if (e?.tagName !== "CANVAS") continue
+      const e = document.elementFromPoint(x, y); if (!a._onMap(e)) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (!a._hover || a._hover.idx < 0) return [x, y] as [number, number]
     }
@@ -713,7 +713,7 @@ async function nextPlace(c: Ctx) {
 /** esc-leaves-roll.spec.ts `points().bare`: the canvas owns the point and its 14 px ring, and the app's picker finds no node there. */
 const barePoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, was = a._hover
-  const owns = (x: number, y: number) => document.elementFromPoint(x, y) === a.canvas
+  const owns = (x: number, y: number) => a._onMap(document.elementFromPoint(x, y))
   const picks = (x: number, y: number) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y }); return a._hover && a._hover.idx >= 0 ? a._hover.idx : -1 }
   try {
     for (let fy = 0.3; fy <= 0.8; fy += 0.04) for (let fx = 0.12; fx <= 0.88; fx += 0.04) {
@@ -740,7 +740,7 @@ async function restTarget(page: Page) {
         if (mine.has(n.idx) || mine.has(n.pi) || !a.rsAllowsIdx(n.idx)) continue
         const x = a.W / 2 + (n.x - a.cam.cx) * sc, y = a.H / 2 + (ly(n) - a.cam.cy) * sc
         if (x < R.left + m || x > R.left + R.width - m || y < R.top + m || y > R.top + R.height - m) continue
-        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
         if (!a._hover || a._hover.idx !== n.idx) continue
         const edges = [...new Set(a.adj[n.idx] || [])].filter((k: W) => a.rsAllowsIdx(k)).length

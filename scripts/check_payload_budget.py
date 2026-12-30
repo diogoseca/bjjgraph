@@ -187,11 +187,9 @@ DEFERRED = (
     "app/mastery-gold.js",
     # v1.401.0 (U264 a): the belt drawn and the slab's pace, imported after the first playable hand or on intent.
     "app/belt-art.js",
-    # v1.430.0: the introduction, for a newcomer's device alone, beside the graph: what its tellings share, and one file per telling.
+    # v1.430.0: the introduction, for a newcomer's device alone, beside the graph: the draw and the steps, and the file that tells it.
     "app/intro.js",
-    "app/intro-light.js",
     "app/intro-film.js",
-    "app/intro-map.js",
     # v1.428.0 (EDGE1): the marks for the linked dots out of sight, imported with belt-art.js.
     "app/edge-line.js",
     # The belt lessons and the collection, drawn (v1.429.0): imported when Master the game first opens (`_ensureCorridor`).

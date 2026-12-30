@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -407,7 +407,7 @@
       {
         "action": "If swept, immediately spin toward the bottom player and face them rather than allowing back exposure during the fall",
         "when_to_use": "When the sweep cannot be prevented and you are already falling - focus shifts from sweep prevention to back defense",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You concede the sweep but land facing the opponent, preventing back control and ending in half guard or scramble position instead",
         "risk": "Spinning incorrectly may accelerate the back take if the bottom player follows your rotation with hook insertion"
       }
@@ -418,7 +418,7 @@
         "how": "Strip the lapel grip early using both hands before the bottom player establishes secondary grips. Address the wrap systematically by peeling the lapel from around your leg while controlling their grip-fighting hand. Once the lapel is free, immediately establish passing grips before they can re-thread."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If the sweep cannot be prevented, spin toward the sweeping player during the fall to face them and prevent back exposure. Post your hands and establish frames as you land, then immediately work to recover guard or establish half guard position. Conceding the sweep to half guard is far preferable to giving up back control."
       }
     ],

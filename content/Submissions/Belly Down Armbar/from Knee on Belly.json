@@ -113,7 +113,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -212,7 +212,7 @@
         "counter": "Turning into attacker and closing guard during rotation — opponent follows your belly-down rotation by turning toward you and threading legs to recover closed guard",
         "effectiveness": "Medium",
         "your_response": "Keep the rotation smooth and maintain a firm knee squeeze to prevent them from pulling the arm free. If they recover guard before the rotation completes, maintain wrist control and work the armbar from inside their guard or transition to a different arm attack.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Grip fighting and wrist rotation to break two-on-one control — opponent actively strips grips by spinning their wrist or grabbing their own lapel",
@@ -457,7 +457,7 @@
       {
         "action": "Turn into the attacker and close guard during the rotation phase by threading legs and establishing guard hooks",
         "when_to_use": "After the step-over is complete but before the belly-down rotation finishes, when the attacker is transitioning between positions",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers closed guard position with arm still controlled but submission threat significantly reduced",
         "risk": "If the rotation completes before guard is established, you are caught in the belly-down armbar with no escape"
       }
@@ -468,7 +468,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn into the attacker during the rotation phase and thread your legs to establish closed guard. This requires timing the turn to coincide with the attacker's belly-down rotation and establishing hooks before they complete the prone position. From closed guard, the submission threat is largely neutralized even if they maintain wrist control."
       }
     ],

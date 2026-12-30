@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -212,7 +212,7 @@
         "counter": "Rolling through the armbar during belly down rotation to escape and pass to top position",
         "effectiveness": "Low",
         "your_response": "Maintain tight knee squeeze and wrist control throughout the rotation. If they begin to roll, follow their roll without pressing on the elbow, and complete your own rotation to belly down. The rolling escape is difficult because your knee squeeze traps their arm regardless of body orientation.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -426,7 +426,7 @@
       {
         "action": "Drive posture aggressively upward and pull trapped arm back during the grip transition phase when head control is temporarily released",
         "when_to_use": "The moment the attacker releases head control to establish wrist grip - this brief window is when Mission Control's structure is weakest",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Breaking posture free of Mission Control resets to standard closed guard top where you have significantly more defensive and offensive options",
         "risk": "If the attacker maintains overhook during your posture attempt, they can transition to triangle or use your upward movement against you"
       },
@@ -445,7 +445,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Exploit the grip transition window when the attacker releases head control to drive posture aggressively upward, pull the trapped arm free, and break the high guard to settle into standard closed guard top position"
       },
       {

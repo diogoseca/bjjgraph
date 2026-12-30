@@ -132,7 +132,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -231,7 +231,7 @@
         "counter": "Sit-up with hip extension to extract the trapped leg",
         "effectiveness": "High",
         "your_response": "Increase forward chest pressure immediately when you feel the opponent beginning to post on elbows. If they achieve a full sit-up, transition to saddle entry by crossing your legs over their trapped leg, converting their upward momentum into a deeper entanglement rather than allowing complete extraction.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Internal knee rotation to reduce ankle leverage",
@@ -243,7 +243,7 @@
         "counter": "Free leg framing on hips to create distance and break chest pressure",
         "effectiveness": "Medium",
         "your_response": "Use your near-side hip or knee to collapse the framing leg before it achieves full extension. If the frame establishes, maintain grip connection while walking your hips back into close range. Control the free leg with your hip position to prevent repeated framing attempts.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -477,14 +477,14 @@
       {
         "action": "Sit-up with hip extension to create posture and begin leg extraction",
         "when_to_use": "After partially disrupting the grip or when the opponent's chest pressure momentarily decreases, creating space to post and generate hip power",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates the postural advantage needed for complete leg extraction, with guard recovery immediately available once the foot clears the opponent's grip",
         "risk": "If the opponent maintains deep grip control, sitting up can actually increase rotational leverage on the ankle by creating a longer lever arm through leg extension"
       },
       {
         "action": "Free leg frame on opponent's hips combined with angular leg extraction",
         "when_to_use": "When you have partially disrupted grips and need to create distance for the final leg extraction phase",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates separation between your trapped leg and the opponent's grip system, allowing the foot to clear while your free leg maintains defensive framing for guard recovery",
         "risk": "The free leg must generate enough force to overcome the opponent's forward pressure while you simultaneously work the trapped leg free, requiring significant core strength and coordination"
       }
@@ -496,7 +496,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully break the attacker's figure-four grip using two-on-one wrist control, extract the endangered leg through angular movement while using the free leg to frame on the attacker's hips, then immediately close your guard around their torso to prevent re-entry to any leg entanglement position"
       }
     ],

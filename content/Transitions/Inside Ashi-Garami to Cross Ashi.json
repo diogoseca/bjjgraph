@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -158,7 +158,7 @@
         "counter": "Opponent retracts leg during transition when control loosens between configurations",
         "effectiveness": "High",
         "your_response": "Accelerate transition while increasing heel grip tension. If leg begins escaping, immediately return to Inside Ashi and reset before attempting again with better timing",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent sits up aggressively during the switch to establish upper body frames and create distance",
@@ -170,7 +170,7 @@
         "counter": "Opponent turns toward the entanglement to enter their own leg attacks on your exposed leg",
         "effectiveness": "Medium",
         "your_response": "Use your inside leg to block their hip rotation. If they achieve angle, complete transition quickly to attack first or address their leg threat before continuing",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent kicks free leg into your hip to create separation during leg reconfiguration",
@@ -422,7 +422,7 @@
       {
         "action": "Retract trapped leg aggressively during the outside leg release window by driving your knee toward your chest and pulling your heel tight to your hip",
         "when_to_use": "The moment you feel the attacker's outside leg hook release from behind your knee, before they can thread it across to the crossed position",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "You extract your leg from the entanglement entirely and recover to open guard where you can re-establish defensive positioning",
         "risk": "If you fail to fully extract, the attacker may recapture in a tighter configuration or immediately threaten heel hook during your attempted escape"
       },
@@ -443,14 +443,14 @@
       {
         "action": "Strip the attacker's heel grip with aggressive two-on-one hand fighting while simultaneously pushing their inside leg off your hip with your free leg",
         "when_to_use": "Early in the transition before the attacker can secure the crossed configuration, when their grip may be adjusting during the positional change",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Without heel control, the attacker cannot threaten submissions and the leg transition becomes purely positional, giving you time to extract your leg",
         "risk": "Committing both hands to grip fighting leaves you vulnerable if the attacker has already secured a deep grip that you cannot break"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Extract your trapped leg during the outside leg release window by retracting forcefully while framing on attacker's hip with your free leg. Strip their heel grip with two-on-one hand fighting if possible. The key window is the 1-2 seconds when the attacker's outside leg is between positions and total leg control is at its weakest."
       },
       {

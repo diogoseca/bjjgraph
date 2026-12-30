@@ -183,7 +183,7 @@ test('an orb arrival never retains the warm attacker deck', async ({ page }) => 
     const a = (window as any).__neural, n = a.nodes.find((n: any) => n.id === 'Submissions/Loop-Choke/from-Half-Guard/Defender')
     const r = a.canvas.getBoundingClientRect(), scale = a.W / a.cam.vw
     const x = r.left + a.W / 2 + (n.x - a.cam.cx) * scale, y = r.top + a.H / 2 + (a._LY(n) - a.cam.cy) * scale
-    return { x, y, exposed: document.elementFromPoint(x, y) === a.canvas, journey: a._journeyId }
+    return { x, y, exposed: a._onMap(document.elementFromPoint(x, y)), journey: a._journeyId }
   })
   expect(hit.exposed, 'the drawn escaping orb is reachable').toBe(true)
   await page.mouse.click(hit.x, hit.y)
@@ -538,7 +538,7 @@ for (const width of [390, 1440]) test.describe(`catch drawer ${width}`, () => {
     // Positive control: the same native wheel still zooms exposed canvas. The narrow viewport
     // case is mouse-wheel input too; it makes no claim about phone touch scrolling.
     const graph = { x: width - 5, y: 180 }
-    expect(await page.evaluate(p => document.elementFromPoint(p.x, p.y) === (window as any).__neural.canvas, graph),
+    expect(await page.evaluate(p => (window as any).__neural._onMap(document.elementFromPoint(p.x, p.y)), graph),
       'premise: exposed canvas for the wheel control').toBe(true)
     await page.mouse.move(graph.x, graph.y)
     await page.mouse.wheel(0, 240)
@@ -971,7 +971,10 @@ test('D-433: at 390x631 the smaller live band reverts without moving the native 
   // stays in place, including when the result restores the taller band.
   const stand = await rect('[data-executing-tech]')
   expect(stand.map((v, i) => Math.abs(v - chosen[i])).every((d) => d <= 2), `the stand-in sits where the escape was (${stand} vs ${chosen})`).toBe(true)
-  await expect.poll(async () => { await j.advance(200); return (await look()).pressure }, 'the escape resolves').toBe(false)
+  // (counted in the game's time: the first escape leads to the closed guard since v1.436.0, 4.2 s away, where the half guard was 1.8 s)
+  let held = true
+  for (let i = 0; i < 60 && held; i++) { await j.advance(200); held = (await look()).pressure }
+  expect(held, 'the escape resolves').toBe(false)
   await expect.poll(async () => (await look()).conceded, 'the reader lays out the result').toBe(false)
   const after = await look()
   expect(after, 'the result transition restores the usual band, 257px here since v1.435.0 (186 before: the map has all the room the moves leave)').toMatchObject({ band: 257, cue: 'visible', conceded: false })

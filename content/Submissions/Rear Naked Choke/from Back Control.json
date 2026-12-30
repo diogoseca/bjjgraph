@@ -146,7 +146,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -234,7 +234,7 @@
         "counter": "Turning into the attacker and sliding hips to escape back control entirely",
         "effectiveness": "Medium",
         "your_response": "Maintain tight hooks and follow the rotation with hip adjustment, tighten the seatbelt to prevent full rotation, and if they complete the turn consider transitioning to mounted position or gift wrap control",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Stripping hooks by pushing feet outward with hands while defending neck with shoulder",
@@ -524,14 +524,14 @@
       {
         "action": "Turn toward the choking arm side and drive hips down to escape back control to guard",
         "when_to_use": "When you have successfully defended the neck and created enough space to initiate a positional escape from back control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escapes back control entirely by turning to face the attacker and establishing closed guard, eliminating the choke threat completely",
         "risk": "If hooks are still deep or the choke is partially set, turning can tighten the choke by exposing the far-side carotid, only attempt after neck defense is secure; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Strip the bottom hook and slide hips to the mat on the hookless side",
         "when_to_use": "When neck defense is stable and you can spare one hand to address hook removal while maintaining wrist control with the other",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Removes the foundation of back control, making it significantly easier to turn and face the attacker to recover guard position",
         "risk": "Briefly reduces neck defense to one-handed control, creating a window for the attacker to advance the choking arm"
       }
@@ -543,7 +543,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully defend the neck through sustained hand fighting, then strip hooks and turn to face the attacker by driving hips down and rotating toward the choking arm side, establishing closed guard with legs wrapped around the attacker's waist"
       }
     ],

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -146,7 +146,7 @@
         "counter": "Opponent explosively bridges as you release wrist to secure wrap",
         "effectiveness": "Medium",
         "your_response": "Keep head position past their shoulder and widen base leg—their bridge without arm posting has minimal power and you can resettle",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent turns aggressively into you during wrap transition",
@@ -398,14 +398,14 @@
       {
         "action": "Explosive bridge timed to the moment attacker releases wrist to secure wrap grip",
         "when_to_use": "During the grip transition when attacker switches from wrist control to figure-four lock—this is the weakest moment in their control chain",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Bridge disrupts attacker's base during their most vulnerable moment, creating space to recover guard or escape to turtle",
         "risk": "If mistimed, attacker re-secures control and you have spent energy without gaining position"
       },
       {
         "action": "Turn aggressively into the attacker during wrap attempt to deny head positioning",
         "when_to_use": "When attacker commits to driving head past your far shoulder—turning into them prevents the head from reaching past your shoulder",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Disrupts the wrap consolidation and may create scramble opportunity to recover half guard or closed guard",
         "risk": "Turning into attacker without sufficient arm defense may accelerate the mount transition"
       }
@@ -416,7 +416,7 @@
         "how": "Prevent the wrap entirely by maintaining a stiff arm frame on the attacker's hip with your far hand. This denies wrist access and forces the attacker to abandon the wrap attempt, returning to standard Kuzure Kesa Gatame where you retain both arms for defense. Combine the frame with small hip escapes to begin working toward standard bottom escapes."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge to the precise moment the attacker transitions from wrist control to the wrap grip. This brief window where both hands are occupied creates maximum base vulnerability. Bridge perpendicular to their posting leg and immediately shrimp your hips away to insert a knee shield, recovering to half guard where you have full use of both arms."
       }
     ],

@@ -2,7 +2,7 @@
 // the win chances are summed while the map opens, and the roll that begins goes on with that sum, or, when it is another roll than the one
 // summed for, never with it. The app's own roll starters, sum and hands on the real download; only what they paint is left out.
 // MUTANTS: the pair kept for a second roll ["once"]; a roll that draws anew beside a kept pair ["goes on with the sum"]; the record without the
-// skill ["a study"]; without the belt ["a belt test"]; an answer that begins no new sum ["an answer before the roll"].
+// skill ["a study"]; without the belt ["a belt test"]; an answer that begins no new sum ["an answer before the roll"]; a page's later sum 1e-9 off ["the second roll's own sum"].
 import test from "node:test";
 import assert from "node:assert/strict";
 import { appFor, dealt, K, Odds, ways } from "./_hand_odds_harness.mjs";
@@ -32,6 +32,11 @@ const afresh = a => { const b = page({ app: { maxMoves: a.maxMoves, aiSkill: a.a
 const start = (a, how) => how === "startRoll" ? a.startRoll({ pick: null, cancelled: false }) : a.rollFromPosition(seat(a), false, "top");
 const ahead = more => { const a = page(more); a._drawAhead(); const first = begun(() => a._odds.finish(0)); return Object.assign(a, { first }); };
 
+/** TWO SUMS OF ONE ROLL, BUILT IN A DIFFERENT ORDER, MAY DIFFER IN THE LAST BIT (v1.436.4). A sum counts its places from where its page stands: the second roll
+ *  begins anywhere, the fresh page at Mount, so the same 1,193 places add up in another order. Over 434 draws of length and skill 5 pairs were apart, by 1.1e-16, each
+ *  draw every time, and the test went red on them. Only that comparison may be 1e-12 apart. The first roll's stays exact to the bit: none of 643 draws was apart. */
+const near = (a, b, what) => { const off = a.map((x, i) => Math.abs(x - b[i])); assert.ok(a.length === b.length && off.every(d => d <= 1e-12), `${what}: ${a.length} and ${b.length} numbers, apart by ${Math.max(...off)}`); };
+
 for (const how of ROLL) {
   test(`${how}: the page's first roll goes on with the sum begun before it, and every later one draws its own, once each`, () => {
     const a = ahead(), pair = [a.maxMoves, a.aiSkill]; assert.equal(a.first, 1, "premise: summed before there is a place"); assert.deepEqual(drawn, ["max-moves", "ai-skill"]);
@@ -40,7 +45,7 @@ for (const how of ROLL) {
     let hand; assert.equal(begun(() => { assert.equal(a._odds.ready(1), true, "ready as the roll begins"); hand = numbers(a); }), 0, "no sum but the first"); assert.deepEqual(hand, afresh(a));
     a._drawAhead(); assert.equal(a.aiSkill, pair[1], "never drawn ahead again"); drawn.length = 0; start(a, how);
     assert.deepEqual(drawn.filter(t => /max-moves|ai-skill/.test(t)), ["max-moves", "ai-skill"], "once: the second roll draws where it always did"); assert.notEqual(a.aiSkill, pair[1]);
-    assert.equal(a._odds.ready(0), false, "and has a sum of its own"); a._odds.finish(0); assert.deepEqual(numbers(a), afresh(a));
+    assert.equal(a._odds.ready(0), false, "and has a sum of its own"); a._odds.finish(0); near(numbers(a), afresh(a), "the second roll's own sum");
   });
 
   test(`${how}: a study begins after all: no opponent, and no numbers`, () => {

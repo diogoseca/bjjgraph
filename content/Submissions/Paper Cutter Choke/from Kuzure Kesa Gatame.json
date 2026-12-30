@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -207,7 +207,7 @@
         "counter": "Opponent explosively bridges and hip escapes to recover guard during the grip transfer",
         "effectiveness": "Medium",
         "your_response": "Keep your base wide and maintain hip pressure. If they create enough space to threaten guard recovery, abandon the choke and focus on re-passing. The grip transfer is the most vulnerable moment, so ensure your base is solid before attempting it.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent tucks chin tightly to block forearm placement across the neck",
@@ -482,14 +482,14 @@
       {
         "action": "Explosive bridge and turn toward opponent during their grip transfer",
         "when_to_use": "During the moment the opponent transfers the lapel from one hand to the other when structural control is weakest",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You create enough space to recover guard or disrupt the choke setup enough to force a positional reset",
         "risk": "If mistimed, the bridge expends energy and the opponent resettles with the choke partially locked; once both sides of your neck are pressed, tap"
       },
       {
         "action": "Turn aggressively into the opponent to reduce choking angle and work to recover guard",
         "when_to_use": "When the choke is partially set but not yet finished, as turning reduces the perpendicular forearm angle",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You escape the choke threat entirely by changing the body angle and recovering to closed or half guard",
         "risk": "Turning into the opponent may expose your back if you over-rotate past them. One try: once both sides of your neck are pressed, tap"
       }
@@ -501,7 +501,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Time an explosive bridge and turn-in during the opponent's grip transfer moment. Their structural weakness during the hand switch creates a window to create space, work to recover your trapped arm, and pull the opponent into your closed guard."
       },
       {

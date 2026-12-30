@@ -116,7 +116,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -198,7 +198,7 @@
         "counter": "Opponent turns into you by rotating toward the under-hook side and recovers guard",
         "effectiveness": "Medium",
         "your_response": "Drive hooks deeper and increase chest pressure to prevent rotation. If they commit to the turn, switch to a guillotine or arm triangle setup that capitalizes on their exposed neck during the rotation rather than fighting their momentum.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent grabs your sleeve opening before you can feed your hand into it",
@@ -481,7 +481,7 @@
       {
         "action": "Turn toward the under-hook side while hip escaping to recover guard position",
         "when_to_use": "When the choking arm is partially across but not yet locked with the sleeve grip, and you have enough hip mobility to initiate rotation",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Escapes back control entirely and recovers to a neutral guard position where the choke threat is eliminated",
         "risk": "Incomplete rotation may allow the opponent to secure a deeper choke or follow the turn to maintain back control; if the sleeve grip locks and does not open at one try, tap"
       },
@@ -500,7 +500,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully strip the choking arm using two-on-one control and rotate toward the under-hook side, using hip movement and momentum to turn fully and establish closed guard from the resulting scramble"
       }
     ],

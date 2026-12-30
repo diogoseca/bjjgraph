@@ -120,7 +120,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -190,7 +190,7 @@
         "counter": "Stacking defense by driving forward before leg clears over head",
         "effectiveness": "High",
         "your_response": "If they stack early, switch to triangle entry by pulling the target arm across and throwing your leg over their neck instead of committing to the armbar rotation",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Arm retraction by bending the elbow and pulling the arm back during the hip angle phase",
@@ -434,7 +434,7 @@
       {
         "action": "Stack forward by driving your weight into the attacker as the leg swings over your head",
         "when_to_use": "When the attacker's leg is crossing over your head and you cannot retract the arm in time to prevent the armbar position",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Compress the attacker and prevent the belly-down rotation, potentially passing to side control or settling in closed guard",
         "risk": "If the attacker has strong sleeve control, stacking may not prevent the finish and can compress you into a worse position"
       },
@@ -457,7 +457,7 @@
         "how": "Recognize the isolation early, recover posture, and retract the targeted arm before the hip angle is established, resetting to neutral spider guard engagement"
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Stack forward when the leg crosses over your head, driving your weight into the attacker to prevent rotation and settling into their closed guard where you can work to pass"
       }
     ],

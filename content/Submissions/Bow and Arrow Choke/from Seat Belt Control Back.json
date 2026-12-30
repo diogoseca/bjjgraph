@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -222,7 +222,7 @@
         "counter": "Opponent turns into you during the grip transition phase when seat belt is partially released",
         "effectiveness": "Medium",
         "your_response": "Maintain bottom hook pressure and keep the collar grip without pulling on it: their turn tightens it by itself. If they complete the turn, accept the transition to mount or re-establish back control from the resulting scramble.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent strips the pants grip by straightening their leg or pushing your hand away",
@@ -507,7 +507,7 @@
       {
         "action": "Turn into the attacker by rotating your body toward them, driving your inside shoulder toward the mat",
         "when_to_use": "As the last try when both grips are established and the extension has not begun - the rotation disrupts the choking angle",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Rotating to face the attacker can recover closed guard or half guard, eliminating the back control position entirely",
         "risk": "If the attacker maintains the collar grip during the turn, you may end up in a cross-collar choke from guard or give up mount. Once both sides of your neck are pressed, tap."
       }
@@ -519,7 +519,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Turn into the attacker during the grip transition phase before extension is applied, driving your inside shoulder to the mat and rotating your hips to face them, then lock closed guard around their waist"
       },
       {

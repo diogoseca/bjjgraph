@@ -136,7 +136,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -212,7 +212,7 @@
         "counter": "Hip rotation escape — opponent explosively rotates their hips toward you to align their knee with the rotational force and extract their leg from the triangle",
         "effectiveness": "High",
         "your_response": "Drive your outside leg deeper across their hip before they initiate rotation. Follow their rotation with your hips, maintaining perpendicular alignment. Tighten the triangle and leave the heel until they lie still: their own turn would load a held knee.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Boot hiding — opponent tucks their heel deep into their own armpit or behind your body, denying access to the heel for the cup grip",
@@ -230,7 +230,7 @@
         "counter": "Counter-entangle into 50-50 — opponent rotates their body and threads their free leg to establish symmetrical 50-50 entanglement, neutralizing your inside position advantage",
         "effectiveness": "High",
         "your_response": "Prevent the rotation by maintaining heavy hip pressure through your outside leg. If they begin threading their leg, take the heel before the 50-50 is established — the transition creates a momentary window where it is exposed — and turn it as slowly as always.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -496,7 +496,7 @@
       {
         "action": "Explosive hip rotation toward opponent's legs to enter 50-50 guard",
         "when_to_use": "Immediately upon feeling the inside leg triangle forming, before the opponent secures your heel — this is the highest-percentage escape with a 1-2 second window",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Neutralizes the asymmetric advantage of Honey Hole by establishing symmetrical 50-50 entanglement where neither player has dominant position",
         "risk": "If rotation is incomplete, you remain in Honey Hole with reduced energy and the opponent tightens control during your failed attempt"
       },
@@ -517,7 +517,7 @@
       {
         "action": "Inversion escape — roll away from opponent while threading free leg to disrupt the triangle",
         "when_to_use": "When the opponent's triangle is slightly loose during a grip adjustment or transition — requires a momentary window of reduced control, and only while no hand holds your heel",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Extracts your leg from the entanglement and allows you to recover to open guard or half guard",
         "risk": "Failed inversion can worsen your position by giving the opponent a deeper entanglement and better angle for the finish"
       }
@@ -529,7 +529,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute explosive hip rotation into 50-50 guard before the opponent secures the heel grip, then disentangle from the symmetrical position and recover to closed guard"
       }
     ],

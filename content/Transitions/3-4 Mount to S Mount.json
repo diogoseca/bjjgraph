@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -193,7 +193,7 @@
         "counter": "Opponent hip escapes toward the posted leg side during transition, creating space to recover half guard",
         "effectiveness": "Medium",
         "your_response": "Follow their hip movement with your own hips, maintaining the shoulder connection. If they create significant space, immediately secure side control rather than forcing S Mount from a compromised angle. Maintain top position at all costs.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent turns into the mounted side and attempts to reguard during the momentary base disruption",
@@ -420,21 +420,21 @@
       {
         "action": "Explosive bridge timed to the leg swing to disrupt base and create reversal or escape opportunity",
         "when_to_use": "Late phase—when the attacker commits to the leg swing and their posted leg leaves the ground, creating momentary base instability",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Disrupts the attacker's base during their most vulnerable moment, potentially reversing to top position or recovering half guard as they scramble to maintain balance",
         "risk": "A mistimed bridge when the attacker's base is still solid wastes energy and may accelerate the arm isolation as you lift your shoulders off the mat"
       },
       {
         "action": "Hip escape toward the posted leg side during the weight shift phase to recover half guard",
         "when_to_use": "When you feel the attacker shifting weight heavily toward the mounted side, creating lighter pressure on the posted leg side",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough space to insert a knee and recover half guard, completely negating the S Mount entry and improving your position significantly",
         "risk": "If the hip escape is too slow or the attacker follows your movement, you may end up flattened in a worse position with the arm still isolated"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge to coincide with the attacker's leg swing, then immediately hip escape toward the posted leg side while the attacker's base is disrupted. Insert your near-side knee between your bodies and recover half guard entanglement on their leg before they can re-establish mount control."
       },
       {

@@ -32,7 +32,7 @@ const barePoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, was = a._hover, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
   try {
     for (let y = 120; y < innerHeight - 120; y += 23) for (let x = innerWidth - 8; x > ex.right + 4; x -= 9) {
-      if (document.elementFromPoint(x, y) !== a.canvasRef.current) continue
+      if (!a._onMap(document.elementFromPoint(x, y))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (!a._hover || a._hover.idx < 0) return [x, y] as [number, number]
     }
@@ -46,7 +46,7 @@ const placePoint = (page: Page) => page.evaluate(() => {
   const own = new Set([a.currentPos, a.focusIdx].flatMap((i: number) => (a.nodes[i] ? [i, a.nodes[i].pi] : [])))
   try {
     for (let y = 120; y < innerHeight - 120; y += 13) for (let x = innerWidth - 8; x > ex.right + 4; x -= 7) {
-      if (document.elementFromPoint(x, y) !== a.canvasRef.current) continue
+      if (!a._onMap(document.elementFromPoint(x, y))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (a._hover && a._hover.idx >= 0 && !own.has(a._hover.idx)) return { at: [x, y] as [number, number], idx: a._hover.idx as number, path: a._nodeUrlPath(a._hover.idx) as string }
     }
@@ -265,7 +265,7 @@ const anyPlace = (page: Page) => page.evaluate(() => {
   const own = new Set([a.currentPos, a.focusIdx].flatMap((i: number) => (a.nodes[i] ? [i, a.nodes[i].pi] : [])))
   try {
     for (let y = 120; y < innerHeight - 120; y += 13) for (let x = innerWidth - 30; x > left + 6; x -= 7) {
-      if (document.elementFromPoint(x, y) !== a.canvasRef.current) continue
+      if (!a._onMap(document.elementFromPoint(x, y))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (a._hover && a._hover.idx >= 0 && !own.has(a._hover.idx)) return { at: [x, y] as [number, number], idx: a._hover.idx as number, pi: a.nodes[a._hover.idx].pi as number }
     }
@@ -454,11 +454,11 @@ const runOf = (page: Page, keys: string[]) => page.evaluate((keys) => {
  *  control near it (measured: the reward card's ✕, 7 px off, took a tap meant for the strip, and the drawer stayed for that). */
 const stripPoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, was = a._hover, ex = document.querySelector(".ng-explorer")!.getBoundingClientRect()
-  const control = (x: number, y: number) => { const t = document.elementFromPoint(x, y) as HTMLElement | null; return !!t && t !== a.canvasRef.current && !!t.closest("button,a,input,select,textarea,[role=button],[tabindex]") }
+  const control = (x: number, y: number) => { const t = document.elementFromPoint(x, y) as HTMLElement | null; return !!t && !a._onMap(t) && !!t.closest("button,a,input,select,textarea,[role=button],[tabindex]") }
   const ring = [[0, 0], [-24, 0], [24, 0], [0, -24], [0, 24], [-17, -17], [17, -17], [-17, 17], [17, 17]]
   try {
     for (let y = 120; y < innerHeight - 120; y += 23) for (let x = innerWidth - 8; x > ex.right + 4; x -= 9) {
-      if (document.elementFromPoint(x, y) !== a.canvasRef.current || ring.some(([dx, dy]) => control(x + dx, y + dy))) continue
+      if (!a._onMap(document.elementFromPoint(x, y)) || ring.some(([dx, dy]) => control(x + dx, y + dy))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (!a._hover || a._hover.idx < 0) return [x, y] as [number, number]
     }
@@ -909,7 +909,7 @@ async function receivedRun(page: Page, j: ReturnType<typeof journey>, touch: boo
       const a = (window as W).__neural, was = a._hover, set = a._focusIdxSet, left = document.querySelector(".ng-explorer")!.getBoundingClientRect().right
       try {
         for (let y = 90; y < innerHeight - 90; y += 5) for (let x = innerWidth - 8; x > left + 8; x -= 5) {
-          if (document.elementFromPoint(x, y) !== a.canvasRef.current) continue
+          if (!a._onMap(document.elementFromPoint(x, y))) continue
           a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
           if (a._hover && a._hover.idx >= 0 && set && set.has(a._hover.idx)) return [x, y] as [number, number]
         }

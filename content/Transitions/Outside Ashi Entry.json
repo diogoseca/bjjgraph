@@ -15,7 +15,7 @@
   "from_position": "Standing Position/Top",
   "outcomes": [
     {
-      "to": "Outside Ashi-Garami/Top",
+      "to": "Outside Ashi-Garami/Bottom",
       "probability": {
         "gi": 65,
         "nogi": 65
@@ -202,7 +202,7 @@
         "counter": "Opponent drops weight onto you before rotation completes",
         "effectiveness": "Low",
         "your_response": "Use the compression to create a reaction, then explode into the rotation as they attempt to establish base. The added weight can actually assist your rotation if timed correctly.",
-        "targets_outcome": "Outside Ashi-Garami/Top"
+        "targets_outcome": "Outside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent attacks front headlock as you drop level",

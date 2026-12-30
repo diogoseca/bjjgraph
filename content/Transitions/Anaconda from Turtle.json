@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -169,7 +169,7 @@
         "counter": "Counter Roll - opponent rolls in opposite direction to escape the choking angle",
         "effectiveness": "Medium",
         "your_response": "Follow their roll with the figure-four closed but not squeezed and adjust to the new angle, or release and scramble for dominant turtle top position if grip integrity is compromised during their rotation",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Explosive Stand Up - opponent drives to feet before roll is initiated to create space",
@@ -468,7 +468,7 @@
       {
         "action": "Roll with opponent's momentum while fighting grip at the elbow joint, then immediately scramble to re-establish turtle or recover guard",
         "when_to_use": "When the roll has already been initiated and cannot be stopped - going with the roll rather than resisting reduces choking pressure during transition",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "Survive the roll transition and create enough space during the scramble to escape to turtle position facing your opponent or recover half guard",
         "risk": "If grip remains fully locked after the roll, you end up in completed anaconda control with limited escape options: once both sides of your neck are pressed, tap"
       },
@@ -486,7 +486,7 @@
         "how": "Prevent the anaconda from developing by retracting your near arm, hand fighting the grip before it locks, or executing an explosive stand-up during the setup phase. The goal is to force the attacker back to neutral turtle top position where they must restart their attack sequence, buying you time to initiate your own turtle escape."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "If caught in the roll, go with the opponent's momentum while aggressively fighting the grip at the elbow joint. Use the chaos of the rolling transition to create space and scramble to re-establish a defensive turtle position facing your opponent. From here you have reset the situation and can work standard turtle escapes."
       }
     ],

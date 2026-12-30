@@ -121,7 +121,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -227,7 +227,7 @@
         "counter": "Explosive bridge and roll toward the Kimura side to escape mount",
         "effectiveness": "Medium",
         "your_response": "Post your outside foot wide for base when you feel the bridge coming. If they succeed in rolling you, maintain the figure-four grip without turning the arm during the roll, and finish the Kimura slowly from guard or transition to a sweep from the new position.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Tucking the elbow tight to the body and turning away to prevent arm isolation",
@@ -500,7 +500,7 @@
       {
         "action": "Bridge explosively toward the Kimura side while the attacker commits weight to the finish",
         "when_to_use": "When the attacker shifts their weight laterally to angle for the finish, before the arm turns; once it turns, do not bridge: tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Rolls the attacker over and allows you to recover closed guard or escape to a neutral position",
         "risk": "If the bridge is weak, the attacker maintains mount and the Kimura grip, leaving you in a worse position"
       },
@@ -518,7 +518,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Execute a well-timed bridge toward the Kimura side when the attacker shifts their weight laterally, before the arm turns, using their off-balance position to roll them into your closed guard"
       }
     ],

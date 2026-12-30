@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -165,7 +165,7 @@
         "counter": "Opponent sits out explosively as you begin the lateral rotation, creating space to face you",
         "effectiveness": "High",
         "your_response": "Follow the sit-out direction with your chest, maintaining contact and driving them back to turtle. If they complete the sit-out, immediately re-engage with front headlock or guillotine control before they establish guard.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent tucks arms tight and forward rolls during the transition to escape chest pressure",
@@ -177,13 +177,13 @@
         "counter": "Opponent frames against your near-side knee and hip escapes to recover half guard or butterfly guard",
         "effectiveness": "Medium",
         "your_response": "Drive heavy shoulder pressure to collapse their frames before they can fully extend. If they achieve a frame, switch to a leg weave or knee slice passing approach to maintain top pressure while addressing the guard recovery.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       },
       {
         "counter": "Opponent reaches back and strips the seatbelt grip during the rotational transition",
         "effectiveness": "High",
         "your_response": "Immediately re-establish a collar tie or front headlock grip before they can fully separate. The moment you feel the harness breaking, switch to head and arm control to maintain upper body dominance even if the original grip configuration is lost.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -396,14 +396,14 @@
       {
         "action": "Sit out toward the direction the opponent is rotating, turning to face them before cross body ride is established",
         "when_to_use": "During the early phase of the transition when the opponent's hips are still moving and their base is compromised by the rotation",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You face the opponent and can establish guard or scramble to a neutral position before they consolidate cross body pressure",
         "risk": "If mistimed, the opponent follows your sit-out and establishes cross body ride on the opposite side with increased pressure"
       },
       {
         "action": "Hip escape away from the opponent's rotation direction and recover to half guard or butterfly guard",
         "when_to_use": "When you feel the opponent's knee arriving at your near hip, indicating they are almost at the perpendicular angle",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You create enough space to insert a knee shield or butterfly hook, converting from turtle to a guard position with legitimate defensive options",
         "risk": "If the harness grip holds, you may drag the opponent with you and still end up under cross body pressure in a worse angle"
       },
@@ -417,14 +417,14 @@
       {
         "action": "Forward roll or granby roll in the opposite direction of the opponent's rotation to create maximum separation",
         "when_to_use": "When you feel the opponent committing heavily to one side during their lateral shift, creating a directional opening on the opposite side",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "The roll creates enough separation to recover guard or escape to a neutral scramble position",
         "risk": "If the opponent maintains harness grip through the roll, they may end up in an even better cross body position on the other side"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Act during the transition window by sitting out or hip escaping before the opponent establishes all three cross body ride control points. The key is recognizing the transition early through the feeling of lateral hip rotation and immediately initiating your escape before perpendicular pressure is locked in. Chain sit-out attempts with hip escapes if the first movement is blocked."
       },
       {

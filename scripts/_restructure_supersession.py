@@ -32,6 +32,17 @@ class RestructureSupersession:
             row["name"]: (path, row)
             for path, row in self.ledger.get("techniques", {}).items()
         }
+        # THE CORRECTED SIDES (v1.436.0) come last and win over both: the same hands and moves, with the seat the outcome's own
+        # sentence gives, or a move under the seat it starts from. Nothing but the seats differs from the older approval.
+        sides = root / "calibration/graph_side_corrections.json"
+        self.sides = json.loads(sides.read_text()) if sides.exists() else {}
+        self.hands.update({
+            (row["path"], hand.rsplit("/", 1)[1].lower()): row
+            for hand, row in self.sides.get("hands", {}).items()
+        })
+        for path, row in self.sides.get("techniques", {}).items():
+            older = self.techniques.get(row["name"], (path, {}))[1]
+            self.techniques[row["name"]] = (path, {**older, "after": row["after"]})
         archive = root / "calibration/node_identity_retirements.json"
         self.retirements = {
             row["old_path"]: row["replacement_path"]

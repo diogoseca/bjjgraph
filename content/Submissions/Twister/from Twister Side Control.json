@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 21,
         "nogi": 21
@@ -216,7 +216,7 @@
         "counter": "Extracting legs from entanglement through hip extension and shrimping away while defending the upper body",
         "effectiveness": "High",
         "your_response": "Prioritize re-securing the leg hook immediately—once the legs are free, the twister is no longer viable. Drive hips forward to close the gap and re-hook before they can fully extract. If the entanglement is lost, transition to conventional side control, knee on belly, or north-south rather than forcing a compromised twister.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -443,7 +443,7 @@
       {
         "action": "Turn into the opponent by hip escaping toward their legs and pummeling inside position to create frames, working to recover guard",
         "when_to_use": "When the arm thread has been blocked and you need to transition from static defense to active escape before the attacker resets",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers to closed guard by turning toward the opponent's legs, dismantling the lateral control angle, and re-establishing guard framework",
         "risk": "Turning in may expose the neck to darce or anaconda choke if the opponent capitalizes on the movement"
       }
@@ -454,7 +454,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully block the arm thread, establish frames against the shoulder pressure, turn into the opponent while extracting legs from the entanglement, and recover to closed guard by getting hips underneath and locking the legs around the opponent's torso"
       }
     ],

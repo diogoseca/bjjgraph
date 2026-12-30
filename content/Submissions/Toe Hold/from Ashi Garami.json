@@ -130,7 +130,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -218,7 +218,7 @@
         "counter": "Leg straightening with hip escape - opponent extends their leg forcefully while shrimping away to break knee line control",
         "effectiveness": "High",
         "your_response": "If the knee line opens, the toe hold becomes mechanically compromised. Release the grip and immediately re-engage your leg entanglement control or transition to an ankle lock on the now-extended leg.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -491,7 +491,7 @@
       {
         "action": "Leg straightening with hip escape - extend your trapped leg forcefully while shrimping away to break the knee line clamp",
         "when_to_use": "When both the figure-four grip and knee line control are established but the foot does not turn yet; once it turns, tap",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Extended leg denies the bent-knee angle required for toe hold mechanics, potentially leading to full disengagement from the entanglement",
         "risk": "The straightened leg may be vulnerable to a straight ankle lock transition if the opponent releases the toe hold and switches attacks"
       },
@@ -515,7 +515,7 @@
         "how": "Deny or strip the toe hold grip through early foot retraction or figure-four disruption, maintaining your offensive bottom Ashi Garami position to continue leg entanglement advancement"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Straighten your leg and hip escape to fully disengage from the leg entanglement, pulling the opponent into your closed guard where you have superior control and they lose all leg attack access"
       }
     ],

@@ -531,7 +531,7 @@ export const NG_HOVER = { settle: 0.4, deaf: 24, leave: 0.7, drawerOnly: true };
 // boolean (the map is the page's one canvas), never the element, which would hold a dead app through its subtree.
 const ngPtr = { x: 0, y: 0, m: false, map: false };
 if (typeof window !== "undefined" && window.addEventListener) {
-  window.addEventListener("pointermove", (e) => { ngPtr.x = e.clientX; ngPtr.y = e.clientY; ngPtr.m = e.pointerType === "mouse"; ngPtr.map = !!e.target && e.target.nodeName === "CANVAS"; }, { capture: true, passive: true });
+  window.addEventListener("pointermove", (e) => { ngPtr.x = e.clientX; ngPtr.y = e.clientY; ngPtr.m = e.pointerType === "mouse"; ngPtr.map = !!e.target && (e.target.nodeName === "CANVAS" || e.target.className === "ng-reader-ground"); }, { capture: true, passive: true });
   window.addEventListener("pointerout", (e) => { if (!e.relatedTarget) ngPtr.map = false; }, { capture: true, passive: true });   // off the window
 }
 export function ngHoverLook(app) {

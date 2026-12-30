@@ -997,7 +997,7 @@ export class Journey {
       const n = read == null ? null : a.nodes[a.nodes[read].pi], scale = a.W / a.cam.vw;
       if (!n) return { read, agree: false, canvas: false, x: 0, y: 0 };
       const x = a.W / 2 + (n.x - a.cam.cx) * scale, y = a.H / 2 + (a._LY(n) - a.cam.cy) * scale;
-      return { read, agree: a.focusIdx < 0 || a.focusIdx === read, x, y, canvas: document.elementFromPoint(x, y) === a.canvasRef.current };
+      return { read, agree: a.focusIdx < 0 || a.focusIdx === read, x, y, canvas: a._onMap(document.elementFromPoint(x, y)) };
     });
     expect(point.read ?? null, 'the reader path names a drawn pair member').not.toBeNull();
     expect(point.agree, 'a focused node is the node being read').toBe(true);
@@ -1493,6 +1493,27 @@ export class Journey {
     await expect(this.page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
     const type = await this.page.evaluate(() => [...document.querySelectorAll<HTMLElement>("[data-reader-body] > .ng-section-card")].find((e) => e.getBoundingClientRect().height > 48)?.dataset.sectionType)
     return this.scrollTo(`[data-reader-body] > [data-section-type="${type}"]`, { touch, air: 90, what: "the article" })
+  }
+
+  /** A press on an entry of the reading index (`data-toc-type`). The index goes up and down with the page (v1.436.10), so the page is let
+   *  come to rest first: an entry measured in the frame of a scroll stands elsewhere in the next, and the press lands on the map, which
+   *  closes the page. At rest the index stands low and its later entries wait inside its own list: a wheel over it brings the entry up,
+   *  as a reader does, and the page behind it must not move. */
+  async pressIndex(type: string, what?: string) {
+    const label = what || `the index's ${type}`
+    await this.readerLayoutSettled()
+    const seen = () => this.page.evaluate((t) => {
+      const w = window as W, c = w.__neural._readerTocEl, e = c.querySelector(`[data-toc-type="${t}"] a`), b = c.getBoundingClientRect(), r = e.getBoundingClientRect(), air = Math.min(40, b.height / 4)
+      return { by: r.bottom > b.bottom - air ? Math.min(Math.ceil(r.bottom - b.bottom + air), Math.max(0, c.scrollHeight - c.clientHeight - c.scrollTop)) : r.top < b.top + air ? -Math.min(Math.ceil(b.top + air - r.top), c.scrollTop) : 0,
+        x: b.left + b.width / 2, y: b.top + b.height / 2, list: c.scrollTop, page: w.__neural._reader.root.scrollTop }
+    }, type)
+    const at = await seen()
+    if (Math.abs(at.by) >= 1) {
+      await this.page.mouse.move(at.x, at.y); await this.page.mouse.wheel(0, at.by)
+      await expect.poll(async () => Math.abs((await seen()).by), { message: `${label}: the wheel over the index brings the entry into its window` }).toBeLessThan(1)
+      expect((await seen()).page, `${label}: the page behind the index stays where it was`).toBe(at.page)
+    }
+    return this.clickByMouse(`[data-toc-type="${type}"] a`, label)
   }
 
   async clickByMouse(selector: string, what?: string) {

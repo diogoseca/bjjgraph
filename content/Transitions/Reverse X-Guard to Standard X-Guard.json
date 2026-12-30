@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Headquarters Position/Top",
+      "to": "Headquarters Position/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -150,7 +150,7 @@
         "counter": "Backstep during hook transition to disengage leg and establish passing angle",
         "effectiveness": "High",
         "your_response": "Accelerate your transition and follow their movement, converting to Single Leg X if they backstep before you complete the reconfiguration",
-        "targets_outcome": "Headquarters Position/Top"
+        "targets_outcome": "Headquarters Position/Bottom"
       },
       {
         "counter": "Drop weight and smash forward during the brief moment of reduced hook pressure",
@@ -162,13 +162,13 @@
         "counter": "Strip sleeve grip and establish cross-face control during transition",
         "effectiveness": "Medium",
         "your_response": "Maintain secondary grip on belt or far collar and complete transition quickly, then re-establish sleeve control from X-Guard",
-        "targets_outcome": "Headquarters Position/Top"
+        "targets_outcome": "Headquarters Position/Bottom"
       },
       {
         "counter": "Step over bottom leg during hook exchange to clear entanglement entirely",
         "effectiveness": "High",
         "your_response": "Use sleeve grip to pull them off-balance as they step, and immediately re-hook the stepping leg to recover guard or transition to butterfly guard retention",
-        "targets_outcome": "Headquarters Position/Top"
+        "targets_outcome": "Headquarters Position/Bottom"
       }
     ],
     "common_errors": [
@@ -399,7 +399,7 @@
       {
         "action": "Backstep and extract the controlled leg during hook exchange, driving hips away from bottom player",
         "when_to_use": "When you feel the primary hook behind your knee loosen as it begins repositioning, indicating the transition has started",
-        "targets_outcome": "Headquarters Position/Top",
+        "targets_outcome": "Headquarters Position/Bottom",
         "if_successful": "You clear the leg entanglement entirely and establish Headquarters Position for systematic passing",
         "risk": "If timed too early, the bottom player still has strong hooks and can use your backstep movement to take your back"
       },
@@ -413,21 +413,21 @@
       {
         "action": "Strip the sleeve grip aggressively and establish cross-face control while hooks are in transition",
         "when_to_use": "When you notice the bottom player tightening their sleeve grip as a precursor to the transition, before hooks begin moving",
-        "targets_outcome": "Headquarters Position/Top",
+        "targets_outcome": "Headquarters Position/Bottom",
         "if_successful": "Without the sleeve grip, the bottom player cannot freeze your posture and you can freely disengage or initiate passing",
         "risk": "Reaching to strip grips while entangled can compromise your base if the bottom player attacks with a sweep during your hand fighting"
       },
       {
         "action": "Step over the transitioning bottom hook before it establishes the new butterfly position under your thigh",
         "when_to_use": "When the secondary hook releases from the hip position and is in transit toward the butterfly hook configuration",
-        "targets_outcome": "Headquarters Position/Top",
+        "targets_outcome": "Headquarters Position/Bottom",
         "if_successful": "You clear the bottom leg entirely and achieve a dominant passing position with the bottom player's guard completely broken",
         "risk": "Stepping over requires momentary single-leg balance, and a well-timed elevation from the remaining hook can sweep you"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Headquarters Position/Top",
+        "outcome": "Headquarters Position/Bottom",
         "how": "Time your backstep or leg extraction to coincide with the hook exchange window. When the primary hook releases from behind your knee, immediately drive your hips back and step your leg free while maintaining upper body control. Transition directly to Headquarters by establishing knee-line control on the now-freed leg."
       },
       {

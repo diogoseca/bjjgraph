@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -166,7 +166,7 @@
         "counter": "Sprawling forward aggressively to flatten the inverted guard player before hooks are set",
         "effectiveness": "Low",
         "your_response": "Convert their forward pressure directly into the sweep as their weight loads onto your hooks, or transition to Deep Half Guard entry",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -411,7 +411,7 @@
       {
         "action": "Drive forward aggressively into a stack pass before hooks are fully set, using your weight to flatten the inverted guard player's shoulders and collapse their inverted structure",
         "when_to_use": "Only when the attacker is still in early inverted phase and has not yet threaded legs into X-Guard configuration - timing must be before hooks are loaded",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Collapses the inverted guard entirely, flattening the attacker and advancing to a passing position such as half guard top or side control",
         "risk": "If hooks are already partially set, your forward pressure loads directly onto the attacker's platform and provides the momentum they need to complete the elevation sweep to mount"
       }
@@ -422,7 +422,7 @@
         "how": "Deny the X-Guard hook insertion through base widening, leg extraction, or grip breaking before the attacker can load their hips underneath your center of gravity. Force the attacker to remain in unsustainable inverted guard without completing the transition to X-Guard, draining their energy while you maintain safe standing position. Patient circling and active leg movement prevent the attacker from threading hooks while their core fatigues."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When the sweep partially succeeds but you manage to insert a knee during the transition, intercept the sweep arc by turning to your side and establishing half guard before the attacker can consolidate mount. This requires timing your hip turn during the fall to catch one of the attacker's legs between yours, converting what would have been a clean mount landing into a half guard recovery that gives you defensive options."
       }
     ],

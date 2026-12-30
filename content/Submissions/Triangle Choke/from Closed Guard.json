@@ -80,7 +80,7 @@
       "result": "success"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -88,7 +88,7 @@
       "result": "failure"
     },
     {
-      "to": "Side Control/Top",
+      "to": "Side Control/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -231,25 +231,25 @@
         "counter": "Standing up to stack or slam",
         "effectiveness": "High",
         "your_response": "Hook opponent's far leg with your bottom arm immediately as they start to stand, preventing them from achieving the base needed to stack effectively. Alternatively, if already standing, release triangle and transition to armbar or sweep rather than risk injury from slam.",
-        "targets_outcome": "Side Control/Top"
+        "targets_outcome": "Side Control/Bottom"
       },
       {
         "counter": "Posturing up aggressively with arms pushing on hips/knees",
         "effectiveness": "High",
         "your_response": "Instead of fighting their posture directly, release one grip to control their far arm and pull it across, using their defensive posture against them. Alternatively, open to armbar transition when they commit to posting both hands. Never allow sustained upright posture as this makes triangle ineffective.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Turning toward the choking leg to relieve pressure",
         "effectiveness": "Medium",
         "your_response": "Follow their turn by adjusting your angle - move your shoulders in the direction they're turning with the legs closed but not squeezed while they turn. You can also transition to armbar on the trapped arm as they turn, or switch to opposite-side triangle if they fully turn out.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Extracting the trapped arm by pulling elbow back",
         "effectiveness": "Medium",
         "your_response": "Immediately switch to armbar when they pull their arm back - their extraction attempt pulls their arm into perfect armbar position. Alternatively, overhook their arm and pull it deeper across their centerline before they can fully extract it.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Defending the choke by tucking chin or grabbing own lapel",
@@ -553,28 +553,28 @@
       {
         "action": "Posture up and stack defense - drive head upward while clasping hands together and driving weight forward into opponent to compress their triangle",
         "when_to_use": "When triangle is partially locked but opponent has not yet achieved proper angle; most effective in the first 2-3 seconds after leg swings over shoulder",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Opponent's triangle loosens as their hips are compressed, allowing you to extract arm and recover to closed guard top or begin passing",
         "risk": "If opponent has good angle, stacking can actually tighten the choke; also exposes you to omoplata if they redirect your forward pressure; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Turn toward the choking leg and drive shoulder into opponent's inner thigh to create space and relieve neck pressure",
         "when_to_use": "When triangle is locked and stacking is not possible due to opponent's angle; turning toward the choking leg relieves the most pressure",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Pressure on neck is relieved, creating window to extract trapped arm and begin working to pass or recover posture",
         "risk": "If you turn too far, opponent can transition to armbar on your trapped arm; must maintain awareness of arm position during the turn; if both sides of your neck are pressed, tap"
       },
       {
         "action": "Stand up in base while maintaining posture and drive opponent's hips to the mat to break the triangle configuration",
         "when_to_use": "When you still have base and opponent's triangle is not fully locked; requires good balance and timing before they complete the lock",
-        "targets_outcome": "Side Control/Top",
+        "targets_outcome": "Side Control/Bottom",
         "if_successful": "Standing breaks the triangle's structural advantage; you can then work to pass guard or shake loose the triangle entirely",
         "risk": "Opponent may transition to armbar from the standing triangle position; never lift and drop them: a slam lands on their neck, and it is illegal in competition"
       },
       {
         "action": "Two-on-one grip break on controlling hand while driving posture upward to prevent triangle lock completion",
         "when_to_use": "Early stage defense when opponent has wrist control and is beginning to open guard but has not yet swung leg over shoulder",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Breaking the controlling grip prevents the setup from progressing; you return to neutral closed guard top with opportunity to re-establish posture",
         "risk": "Releasing your own grips to fight their wrist control may open brief window for opponent to attempt alternative attacks"
       }
@@ -587,11 +587,11 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Successfully break opponent's triangle by stacking, turning, or extracting trapped arm, then recover posture and re-establish inside their closed guard with defensive grips preventing re-attack"
       },
       {
-        "outcome": "Side Control/Top",
+        "outcome": "Side Control/Bottom",
         "how": "Use the stack defense to fold opponent and pass directly to side control as their triangle loosens, or stand and pass while their legs are disorganized from the failed triangle attempt"
       }
     ],

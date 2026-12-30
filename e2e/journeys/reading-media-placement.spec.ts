@@ -148,8 +148,7 @@ for (const [path, width, fixture] of [
     await expect(page.locator('[data-section-type=videos] .ng-section-body')).toBeHidden()
     const indexLink = page.locator('[data-toc-type=videos] [data-section-link]')
     if (await indexLink.isVisible()) {
-      await indexLink.scrollIntoViewIfNeeded()
-      await j.clickByMouse('[data-toc-type=videos] [data-section-link]', 'reopen Videos through the visible index')
+      await j.pressIndex('videos', 'reopen Videos through the visible index')
     } else {
       // WAS (U25 a): opened "Hidden sections" and pressed the same Videos control there. NOW (U131 b2): the Video tile holds its
       // message in its place, and its Undo reopens the same section.
@@ -425,8 +424,10 @@ for (const width of [1366, 390]) {
 // MUTANT (index-crowd-late, the read reverted): red 10 of 10, at the claim ("118px/412px" where the fade leaves "118px/471px").
 // SIDE2 (v1.409.0): the reader's own pass now ends by asking the player (`_paintMapYou`; mutant crowd-reader), so the pass that
 // counts the shown player also tells him to step aside, and the pass it asks for runs a frame later: the band the shown player
-// ends lives for one pass only. The premise is read straight after a pass run at once (`layoutNow`), before that next frame;
-// read two frames after `layout()`, it was already the fade's band. The same order holds on a reader that does not ask.
+// ends lived for one pass only, read straight after a pass run at once (`layoutNow`).
+// v1.436.10: the reader seats the index last, after it has asked the player, so that band is never written: the very pass that tells him to
+// step aside writes the one his fade leaves. WAS the premise "the shown player ends the band" (`b0` not `b2`); now it is his box, which
+// stands in the column over the band's foot, and `b0` is part of the claim. The mutant above is red there: he is painted for 0.2 s more.
 test('280px the reading index lets a player told to step aside go in the pass his toggle asks for', async ({ page }) => {
   await page.setViewportSize({ width: 280, height: 653 })
   const j = journey(page)
@@ -459,17 +460,20 @@ test('280px the reading index lets a player told to step aside go in the pass hi
     const crowded = you.hasAttribute('data-crowd'), lead = parseFloat(toc.style.left), me = you.getBoundingClientRect()
     you.removeAttribute('data-crowd'); await frames()
     const shown = getComputedStyle(you).visibility
-    reader.layoutNow(); const b0 = read()
+    reader.layoutNow(); const b0 = read(), told0 = you.hasAttribute('data-crowd') && getComputedStyle(you).visibility === 'visible'
     a._paintMapYou(); await frames()
     const b1 = read(), told = you.hasAttribute('data-crowd')
     await rest(); reader.layout(); await frames()
-    return { crowded, lead, you: [Math.round(me.left), Math.round(me.right)], shown, told, b0, b1, b2: read() }
+    const foot = parseFloat(toc.style.top) + new DOMMatrix(toc.style.transform).f + parseFloat(toc.style.maxHeight)
+    return { crowded, lead, you: [Math.round(me.left), Math.round(me.right)], head: me.top, foot, shown, told0, told, b0, b1, b2: read() }
   })
   expect(band.crowded, 'premise: the article takes the corner, so the player is told to step aside').toBe(true)
   expect(band.you[1] > band.lead && band.you[0] < band.lead + 200, `premise: the player stands over the index's column (from ${band.lead}px; the player ${band.you})`).toBe(true)
   expect(band.shown, 'premise: shown again, the player is painted').toBe('visible')
   expect(band.told, 'premise: the app\'s own toggle tells him to step aside').toBe(true)
-  expect(band.b0, 'premise: the shown player ends the band').not.toBe(band.b2)
+  expect(band.told0, 'premise: the pass itself told him, and he is still painted').toBe(true)
+  expect(band.foot - band.head, 'premise: he stands over the foot of the band, and would end it').toBeGreaterThan(20)
+  expect(band.b0, 'the pass that tells him to step aside writes the band his fade leaves').toBe(band.b2)
   expect(band.b1, 'the pass his toggle asks for writes the band his fade leaves').toBe(band.b2)
 })
 

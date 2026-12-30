@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -166,7 +166,7 @@
         "counter": "Bridging and rolling to escape mount position before triangle can be established",
         "effectiveness": "Medium",
         "your_response": "Base with your free hand during transition and keep weight forward. If roll succeeds, maintain triangle lock—you transition to standard guard triangle with excellent position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -417,7 +417,7 @@
       {
         "action": "Explosively bridge toward the attacker's choking leg side while they are mid-transition with their leg elevated",
         "when_to_use": "During the leg swing when attacker has one leg off the mat and reduced base stability—a narrow timing window",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You disrupt the triangle entry, potentially capturing the swinging leg with your legs to recover half guard or force a scramble",
         "risk": "Mistimed bridge when attacker has already posted expends energy without creating escape, and the leg may still clear your head"
       },
@@ -431,7 +431,7 @@
       {
         "action": "Frame on the attacker's hip with your free arm and hip escape toward the choking leg side to create space for head extraction",
         "when_to_use": "When the triangle is locked but the attacker has not yet established full finishing angle and you have your free arm available for framing",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough distance to slip your head free from the triangle, potentially recovering to half guard as their legs disengage",
         "risk": "Hip escaping without controlling their legs may allow them to follow your movement and re-establish the triangle from a new angle"
       }
@@ -442,7 +442,7 @@
         "how": "Prevent the triangle from locking by retracting your isolated arm early in the setup phase, keeping your elbow tight to your hip and turning your body to deny the head-and-arm configuration. Force the attacker to abandon the triangle attempt and re-establish modified mount, which resets to a standard mount defense scenario."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge during the attacker's leg swing when their base is compromised by having one leg elevated. Bridge toward the choking leg side and immediately capture their leg between yours as the position breaks down. Alternatively, hip escape aggressively once you create any space from the triangle to recover half guard and establish knee shield."
       }
     ],

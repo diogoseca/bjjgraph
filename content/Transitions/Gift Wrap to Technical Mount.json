@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -158,7 +158,7 @@
         "counter": "Opponent attempts to continue rolling past mount toward guard recovery",
         "effectiveness": "High",
         "your_response": "Post your far foot firmly and drop your weight low. Use the Gift Wrap arm to anchor their upper body rotation while your posted leg stops hip rotation. If they persist, follow to technical mount on opposite side.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent stiffens and refuses to rotate, denying the transition trigger",
@@ -404,7 +404,7 @@
       {
         "action": "Insert bottom knee as a shield across the attacker's hip to recover half guard",
         "when_to_use": "During the rotation phase when attacker's knee is approaching but has not yet fully cleared your hip line",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Recover half guard position where sweep and escape options become available despite arm trap",
         "risk": "If timing is late, the knee insertion fails and attacker consolidates full technical mount with arm trap intact"
       },
@@ -429,7 +429,7 @@
         "how": "Prevent the mount transition by framing against the transitioning knee with your free arm and leg, forcing the attacker to reset to back control. Time your defensive frame to coincide with hook removal when their control is weakest. From Gift Wrap back control, standard back escape sequences remain available."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Insert your bottom knee across the attacker's hip line as a shield during the rotation phase, before their knee fully clears. Even with one arm trapped, half guard provides sweep mechanics through the trapped leg and the ability to create angles for further guard recovery. This is the most realistic favorable outcome when the transition is already in progress."
       }
     ],

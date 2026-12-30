@@ -496,10 +496,10 @@ await build({
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/errors.js"), logLevel: "info",
 });
 
-// THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, what the three tellings share), asked for at the start for a
-// newcomer's device (intro-ask.src.js), and one file per telling, of which a device fetches its own group's. No static import between them: the story's
-// file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
-for (const name of ["intro", "intro-light", "intro-film", "intro-map"]) await build({
+// THE INTRODUCTION (v1.430.0): intro.js (the draw, what is counted, the steps), asked for at the start for a newcomer's device
+// (intro-ask.src.js), and the file that tells it, fetched only where the group has a story (two of the three, v1.436.5). No static import between
+// them: the story's file is handed what it needs. Declared in check_payload_budget.py's DEFERRED; banned on boot by payload-first-hand.
+for (const name of ["intro", "intro-film"]) await build({
   entryPoints: [R("src/" + name + ".src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, legalComments: "none", charset: "utf8", outfile: R("dist/" + name + ".js"), logLevel: "info",
 });
@@ -527,7 +527,8 @@ await build({
 // Its review's fixes add principleLinks, lateLinks, linkSource and tocRow (the late section's); never `linksOwed`, which e2e/dsl.ts reads.
 // v1.434.0: filmLayout to _readerMayFocus came from app.src.jsx, where only the reader called them; the last three are the line above the cards.
 // v1.430.13: the names from wallAt on pay for `turn` (an article stands under its own place's name).
-const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|extract|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|filmed|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow|wallAt|unwalling|paintPart|partClosed|openedFor|metered|meterAct|filmLayout|_landFilmMoved|_referenceLanded|_referenceArrives|_readerMayFocus|startHere|startLine|accountHere)$/;
+// v1.435.8: `extract` left the list, for the app wraps it (`_ownHead`); wallPress pays for it.
+const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|filmed|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow|wallAt|unwalling|paintPart|partClosed|openedFor|metered|meterAct|filmLayout|_landFilmMoved|_referenceLanded|_referenceArrives|_readerMayFocus|startHere|startLine|accountHere|wallPress|askedSect|askedY|freeSect)$/;
 await build({
   entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", charset: "utf8", outfile: R("dist/reader.js"), logLevel: "info",

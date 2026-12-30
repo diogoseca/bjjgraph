@@ -125,7 +125,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -219,7 +219,7 @@
         "counter": "Opponent shrimps away explosively and recovers guard during the grip change window",
         "effectiveness": "Low",
         "your_response": "Follow their hip movement with the figure-four grip closed and without turning the arm, and go on slowly from inside their closed guard once you both lie still",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -484,7 +484,7 @@
       {
         "action": "Straighten arm forcefully to prevent the elbow bend required for Kimura rotation mechanics",
         "when_to_use": "When opponent is attempting to bend your arm for the figure-four but has not yet fully secured elbow control against their body",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Prevents Kimura mechanics entirely and may create enough space for guard recovery when combined with hip escape",
         "risk": "Straight arm is vulnerable to Americana transition or armbar if opponent recognizes the defense and switches attacks"
       }
@@ -496,7 +496,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the grip transition moment when opponent releases head control by bridging forcefully and hip escaping to recover closed guard before the figure-four is established"
       }
     ],

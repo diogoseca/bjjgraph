@@ -176,6 +176,18 @@ test("a landing whose place lies under a card in its first frames: the arrowhead
   a.now = 11.01; assert.ok(Math.min(...ink()) > 0.3, "whole 1 s after the landing, though the card still lies there");
 });
 
+// ── the word at the move under way ──────────────────────────────────────────────────────────────────────────────
+test("your own move is an attempt, and an attack only where it is a submission: in the roll, and in its replay", () => {
+  const said = {};
+  for (const ty of ["transitions", "submissions"]) {
+    const { a, n } = stand(), opt = a.optionsFor(n.idx).find((o) => o.node.ty === ty); assert.ok(opt, "premise: Mount deals one of " + ty);
+    for (const k of ["releaseCamera", "startExecution", "_flushLandSkipDebt", "_disarmLandClock", "executionEvent", "_prefetchLandDeck", "_askOnTheWay", "startTravel", "setEvent", "_replayAim", "_renderReplayBar"]) a[k] = () => {};
+    a._hideMoves = () => false; a.after = () => null; a.enterAttempt(opt, null); assert.ok(a.activeMove, "premise: the move is under way"); said[ty] = [a.activeMove.verb];
+    for (const actor of ["you", "opp"]) { a.activeMove = null; a._replay = { i: -1, steps: [{ kind: "move", from: n.idx, via: opt.idx, to: n.idx, actor, name: "x" }] }; a._replayStep(); said[ty].push(a.activeMove.verb); }
+  }
+  assert.deepEqual(said, { transitions: ["Attempting", "Attempting", "Defending"], submissions: ["Attacking", "Attacking", "Defending"] });
+});
+
 // ── the place a move leaves ─────────────────────────────────────────────────────────────────────────────────────
 test("the place you leave goes out with the light and stays out until the exchange leads back to it; the camera's hold changes nothing", () => {
   const f = stand(), { a, n } = f, move = a.optionsFor(n.idx).find((o) => o.node.ty === "transitions").idx, dest = a.nodes.find((q) => q.ty === "positions" && q.t === "Side Control Top").idx;
@@ -186,7 +198,7 @@ test("the place you leave goes out with the light and stays out until the exchan
   const glow = () => { const r = Math.max(44 / f.scale, 0) - 1e-9; stops = f.frame().map.filter((q) => q.op === "fill" && q.style?.at && !q.style.white && q.path.length === 1 && q.path[0].r >= r && q.path[0].x === n.x && q.path[0].y === a._LY(n)); assert.ok(stops.length < 2, "one glow"); return stops[0]?.style.first ?? 0; };
   a.now = 20; const rest = glow(); assert.ok(rest > 0.05, `premise: the place glows at rest (${rest})`);
   for (const camera of [true, false]) {
-    a._execution = { idx: move, card: null, camera, result: false }; a.activeMove = { idx: move, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
+    a._execution = { idx: move, card: null, camera, result: false }; a.activeMove = { idx: move, verb: "Attempting", col: { r: 94, g: 149, b: 255 } };
     a.pulse = { path: [n.idx, move], seg: 0, t: 0, done: false }; assert.ok(glow() > 0.9 * rest, "it streams into the light as that leaves");
     a.pulse.t = 0.35; const half = glow(); assert.ok(half > 0.3 * rest && half < 0.7 * rest, "half way out");
     a.pulse.t = 0.8; assert.equal(glow(), 0, "out: the light has left");

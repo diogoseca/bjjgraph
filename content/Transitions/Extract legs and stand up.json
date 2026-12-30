@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Ashi Garami/Bottom",
+      "to": "Ashi Garami/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -144,7 +144,7 @@
         "counter": "Opponent pulls guard during standing phase to re-establish leg entanglement",
         "effectiveness": "Medium",
         "your_response": "Maintain strong posture and base, keep hips back, establish grips before engaging, pass standing rather than entering guard where leg attacks resume",
-        "targets_outcome": "Ashi Garami/Bottom"
+        "targets_outcome": "Ashi Garami/Top"
       },
       {
         "counter": "Opponent transitions to ankle lock as you create space",
@@ -422,7 +422,7 @@
       {
         "action": "Transition to Inside Ashi-Garami or Saddle as they begin creating space",
         "when_to_use": "When you sense extraction is likely to succeed and maintaining 50-50 is becoming untenable, use their movement to advance your own position",
-        "targets_outcome": "Ashi Garami/Bottom",
+        "targets_outcome": "Ashi Garami/Top",
         "if_successful": "You achieve a superior leg entanglement position with better control and submission percentage than 50-50, converting their escape energy into your advancement",
         "risk": "Transitional movement creates a window where both your control and their extraction could succeed, potentially resulting in complete disengagement"
       },
@@ -440,7 +440,7 @@
         "how": "Maintain heel and ankle grips through aggressive re-gripping whenever opponent strips control. Follow their hip escape with your own hip drive to deny space. Keep constant submission pressure to force them into defensive mode rather than extraction mode. The longer they remain in bottom 50-50 against your superior control, the more their defensive energy depletes."
       },
       {
-        "outcome": "Ashi Garami/Bottom",
+        "outcome": "Ashi Garami/Top",
         "how": "When 50-50 retention becomes difficult, use opponent's extraction movement to transition to Inside Ashi-Garami or Saddle. As they create space by shrimping, reposition your inside hook deeper and rotate your hips to achieve cross-body control. Their extraction momentum actually assists your positional advancement if you redirect it into a superior entanglement rather than fighting to maintain 50-50."
       }
     ],

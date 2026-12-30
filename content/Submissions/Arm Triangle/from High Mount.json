@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -222,7 +222,7 @@
         "counter": "Opponent bridges explosively toward the choking arm side during the transition",
         "effectiveness": "Medium",
         "your_response": "Post your far-side hand wide and drop your hip to absorb the bridge. If the bridge is powerful enough to displace you, keep the head-and-arm grip through the roll without squeezing, and finish slowly from bottom using a guard arm triangle configuration.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent creates a far-arm frame to prevent chest-to-chest compression at the finishing angle",
@@ -234,7 +234,7 @@
         "counter": "Opponent hip escapes and recovers closed guard during the step-over transition",
         "effectiveness": "Low",
         "your_response": "Maintain the head-and-arm grip and work to pass their guard or open their legs by posting your knee into their tailbone. The arm triangle grip remains effective even inside guard if you can establish the finishing angle. Avoid releasing the grip to pass—instead, pass while maintaining the lock.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -509,14 +509,14 @@
       {
         "action": "Bridge toward the trapped-arm side and recover guard during the step-over transition",
         "when_to_use": "When the attacker steps over your body to walk to the finishing angle and their base is momentarily compromised during the transition",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to pull the attacker into closed guard where the arm triangle angle is disrupted and finishing becomes difficult",
         "risk": "A strong bridge against a well-positioned attacker may fail and waste energy needed for later defense"
       },
       {
         "action": "Hip escape and re-guard before the choke is sealed at the perpendicular angle",
         "when_to_use": "When the attacker has stepped over but is still adjusting hip position and has not dropped hip to seal",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the finishing mechanics by recovering guard where the attacker cannot generate the chest compression needed for the choke",
         "risk": "If the choke is already tight, movement may accelerate the submission by tightening the arm triangle configuration"
       }
@@ -529,7 +529,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge powerfully toward the trapped-arm side during the attacker's step-over transition, exploiting their momentary base compromise to sweep them into your closed guard where the arm triangle angle is neutralized."
       },
       {

@@ -13,7 +13,7 @@
   "from_position": "Ashi Garami/Top",
   "outcomes": [
     {
-      "to": "Outside Ashi-Garami/Top",
+      "to": "Outside Ashi-Garami/Bottom",
       "probability": {
         "gi": 65,
         "nogi": 65
@@ -417,7 +417,7 @@
       {
         "action": "Accelerate heel hook or ankle lock attempt to force opponent to abort counter entry and prioritize heel defense",
         "when_to_use": "When opponent commits weight forward and begins upper body connection, which typically creates momentary heel exposure on their trapped leg",
-        "targets_outcome": "Outside Ashi-Garami/Top",
+        "targets_outcome": "Outside Ashi-Garami/Bottom",
         "if_successful": "Opponent must abandon counter entry entirely to address immediate submission threat, often giving you time to advance to superior entanglement position",
         "risk": "If your submission attempt fails while opponent completes their entry, you may end up in a bilateral exchange from an inferior angle"
       },

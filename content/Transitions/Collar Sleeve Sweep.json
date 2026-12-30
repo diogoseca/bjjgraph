@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -191,7 +191,7 @@
         "counter": "Opponent drives forward with heavy pressure to flatten your hips against the mat",
         "effectiveness": "Medium",
         "your_response": "Use the hip-posted foot to push them away and re-create distance. If they commit fully forward, redirect their momentum overhead with a tomoe nage variation or switch to a hip bump sweep that exploits their forward weight commitment.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent strips the collar grip before the sweep loads using a two-on-one wrist peel",
@@ -431,7 +431,7 @@
       {
         "action": "Drive forward with heavy hip pressure to flatten sweeper's hips to the mat",
         "when_to_use": "When you feel the sweeper creating angle and loading the sweep, drive your hips forward and down to pin their hips flat, eliminating the space they need for sweeping momentum",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Sweeper cannot generate hip elevation or rotational force with hips pinned flat. You advance into a pressure passing position and can work to break their guard structure entirely.",
         "risk": "Driving forward aggressively can be redirected into a tomoe nage or overhead sweep if the sweeper adjusts quickly to exploit your forward momentum"
       },
@@ -452,7 +452,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Drive forward with heavy hip pressure when you feel the sweep loading, flattening the sweeper's hips and breaking their guard structure. Use the forward momentum to advance past their legs and transition to a pressure passing position. Simultaneously strip their sleeve grip to free your arm for establishing crossface or collar control."
       },
       {

@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Deep Half Guard/Bottom",
+      "to": "Deep Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -160,7 +160,7 @@
         "counter": "Opponent transitions to Deep Half Guard as you break the lockdown by diving underneath toward your far hip",
         "effectiveness": "Medium",
         "your_response": "Sprawl hips immediately and establish whizzer control on their underhooking arm. Use your free leg to backstep and prevent their hips from getting under yours. Drive weight forward to flatten them.",
-        "targets_outcome": "Deep Half Guard/Bottom"
+        "targets_outcome": "Deep Half Guard/Top"
       },
       {
         "counter": "Opponent uses the lockdown release to hit Old School sweep by rolling backward with deep underhook",
@@ -448,7 +448,7 @@
       {
         "action": "Transition to Deep Half Guard by releasing lockdown and diving underneath opponent's hips with deep underhook on far leg",
         "when_to_use": "When opponent has successfully broken or is about to break the foot triangle and lockdown re-engagement is unlikely",
-        "targets_outcome": "Deep Half Guard/Bottom",
+        "targets_outcome": "Deep Half Guard/Top",
         "if_successful": "You establish a new offensive guard position with powerful sweep leverage, converting the lockdown loss into a positionally advantageous transition",
         "risk": "If opponent reads the transition and sprawls early, you may end up flattened underneath without proper deep half structure"
       },
@@ -473,7 +473,7 @@
         "how": "Maintain tight ankle triangle by actively squeezing knees together and pulling opponent's heel toward your hip. When they begin extraction, immediately attack with Old School sweep or whip-up to force them to defend rather than extract. Fight for the underhook constantly and use hip extension to disrupt their forward pressure. If they break the triangle, immediately re-engage by recapturing their ankle before full clearance."
       },
       {
-        "outcome": "Deep Half Guard/Bottom",
+        "outcome": "Deep Half Guard/Top",
         "how": "When you sense the lockdown is about to be broken—their hand is on your feet, the triangle is loosening—proactively release the lockdown and thread your body underneath their hips. Secure a deep underhook on their far leg and position your head and shoulder against their inner thigh. This converts a losing defensive exchange into a new offensive platform with powerful sweep leverage."
       }
     ],

@@ -361,7 +361,7 @@ for (const [label, viewport, touch] of [["390x631 by touch", { width: 390, heigh
       let spot: { x: number; y: number } | null = null
       for (const [fx, fy] of [[0.5, 0.18], [0.8, 0.25], [0.2, 0.3], [0.85, 0.12], [0.15, 0.15], [0.5, 0.35]]) {
         const x = viewport.width * fx, y = viewport.height * fy
-        if (!(await page.evaluate(([x, y]) => document.elementFromPoint(x, y) === (window as any).__neural.canvasRef.current, [x, y]))) continue
+        if (!(await page.evaluate(([x, y]) => (window as any).__neural._onMap(document.elementFromPoint(x, y)), [x, y]))) continue
         await page.mouse.move(x, y); await page.waitForTimeout(150)
         if (await page.evaluate(() => { const h = (window as any).__neural._hover; return !h || !(h.idx >= 0) })) { spot = { x, y }; break }
       }

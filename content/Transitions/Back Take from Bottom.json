@@ -32,7 +32,7 @@
     },
     {
       "result": "counter",
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -152,7 +152,7 @@
         "counter": "Opponent turns fully through and faces you, preventing back control establishment",
         "effectiveness": "Medium",
         "your_response": "Accept the guard recovery and look for immediate sweep or submission from the new guard configuration, using your seatbelt attempt as an arm drag setup",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent posts hands on mat and creates distance during transition",
@@ -418,7 +418,7 @@
       {
         "action": "Complete the turn explosively and immediately establish defensive frames against the attacker's chest while pulling your hips away to create distance",
         "when_to_use": "When you have already committed too far into the turn to stop, and the attacker has not yet secured the seatbelt or inserted hooks",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You complete the rotation, face the attacker, and re-establish guard position, negating the back take entirely",
         "risk": "If the attacker follows your rotation and locks seatbelt during the fast turn, you accelerate into back control instead of escaping"
       },
@@ -432,7 +432,7 @@
       {
         "action": "Drive forward aggressively into the attacker's guard to flatten them and prevent the transition by smashing their hips to the mat",
         "when_to_use": "When you recognize the guillotine pressure is decreasing and the attacker is preparing to transition, but before you have begun turning",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "The forward drive prevents the rotation-based back take, potentially stacks the attacker, and may open guard passing opportunities",
         "risk": "Driving forward into an intact guillotine grip may actually tighten the choke if the attacker does not fully commit to the back take transition"
       }
@@ -443,7 +443,7 @@
         "how": "Stop your turn early when you recognize the attacker releasing their guillotine grip. Square your shoulders back toward the attacker, drive your hips forward, and use two-on-one grip fighting to strip their transitioning arm before it crosses your chest into seatbelt position. This returns you to the original position where you can resume guillotine defense."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Complete your rotation fully and explosively before the attacker can establish seatbelt control. As you turn through, immediately frame against their chest with both arms, push your hips away to create distance, and establish closed guard or open guard before they can insert hooks. The key is turning faster than they can follow with their grip transition."
       }
     ],

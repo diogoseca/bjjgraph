@@ -200,7 +200,7 @@
             "result": "failure"
           },
           {
-            "to": "Half Guard/Bottom",
+            "to": "Half Guard/Top",
             "probability": {
               "gi": 14,
               "nogi": 14
@@ -290,7 +290,7 @@
             "result": "failure"
           },
           {
-            "to": "Half Guard/Bottom",
+            "to": "Half Guard/Top",
             "probability": {
               "gi": 20,
               "nogi": 20

@@ -223,17 +223,22 @@ const NG_LAND_DECK_MIN_H = 236;
 // Two places hold these words, so a gate holds them equal: `scripts/check_page_titles.py` compares `_pageTitle("/")`
 // with the built root page's own head title, beside every node's.
 const NG_SITE_TITLE = "BJJ Graph - Free BJJ Study App and Technique Map";
-// App instances booted in this document (BGCLOSE). Quartz's router answers every Back and Forward by fetching the entry
-// and REMOUNTING the app, and the bundle stays resident across those, so this counts them: 1 is the document's own load.
+// App instances booted in this document (BGCLOSE). Quartz's router answers a step it is left with (`_step`: most are the
+// app's own since v1.435.8) and every soft navigation by fetching the page and REMOUNTING the app, and the bundle stays resident
+// across those, so this counts them: 1 is the document's own load.
 let ngBoots = 0;
 // THIS VISIT'S SHELF OUTLIVES THE APP INSTANCE (BGCLOSE-R1, F4; the reader of PR #446). Last rolls is the instance's memory
-// (`_pastRolls`), and Back and Forward mount a new instance (above): one press closed a roll and filed it, Back brought the
+// (`_pastRolls`), and a step the router answers mounts a new instance (above); until v1.435.8 every step did: one press closed a roll and filed it, Back brought the
 // page back and an empty Last rolls, and the roll was lost by the very press offered to get the page back. An instance
 // leaving (`componentWillUnmount`) leaves its shelf here, with its owner; the next instance in this document takes it at
 // its boot when it is the SAME owner (`_takeShelf`), whole: the rolls, their states, their order. A sign-in or a sign-out
 // mounts another owner's instance, which takes nothing: the shelf is lost there exactly as before (the host replaced the
 // instance then too). Document memory only, never storage: a reload empties it, as before; nothing is stored or synced.
 let ngShelf = null;
+// a page of the site's own six kinds, not the kind's own list page: what the app opens as an article (an arrival's, a history step's)
+const NG_PAGE = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\/./i;
+// what of a page's head is the page's own (its title is `_writeUrl`'s): `_ownHead`
+const NG_HEAD = 'link[rel=canonical],meta[name=description],meta[property],meta[name^="twitter:"],script[type="application/ld+json"]';
 const NG_LEGAL_PAGE = /^\/(privacy|terms|contact)(?:\.html|\/)?$/;
 const NG_LAYER_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const NG_LAYER_ORDER = ["film", "card", "hand"];
@@ -713,7 +718,6 @@ class Component extends DCLogic {
     this._renderLocalOnly();   // __ngDestroyed: removes the banner and its `online` listener
     clearTimeout(this._saveT); clearTimeout(this._flowSaveT);
     if (this._onAffiliateClick) document.removeEventListener("click", this._onAffiliateClick);
-    if (this._onNeuralPopstate) window.removeEventListener("popstate", this._onNeuralPopstate);
     this._invalidateCloudSync();
     if (typeof this._authUnsubscribe === "function") this._authUnsubscribe();
     this._authUnsubscribe = null;
@@ -1967,42 +1971,74 @@ class Component extends DCLogic {
     // needed. Synchronous (not deferred through after()) so the lit graph and the list are
     // the first thing the recipient sees, on the first frame.
     try { this._openSharedListFromUrl(); } catch (e) { console.warn("[neural] share link failed:", e); }
-    // METER1 (neural/src/meter.src.js): `?meter=on` turns the monthly allowance on for this visit, held on the window (Quartz
-    // remounts the app on Back/Forward, the page stays) and never stored, so a reload without it is off again.
+    // METER1 (neural/src/meter.src.js): `?meter=on` turns the monthly allowance on for this visit, held on the window (the router
+    // may mount a new app, the page stays) and never stored, so a reload without it is off again.
     if (/[?&]meter=on\b/.test(location.search)) window.__NG_METER_VISIT__ = 1;
     // arriving on a node's own page rolls there; Back/Forward walk the nodes you chose.
     try { this._urlSeeded = this._seedFromUrl(); } catch (e) { console.warn("[neural] url seed failed:", e); }
     this._openReturn();   // back from a sign-in at the front door: the page it left from (nothing to do on any other boot)
     try {
-      this._onNeuralPopstate = () => {
+      // BACK AND FORWARD ARE ANSWERED ONCE (v1.435.8). Found by pressing today's app: Back showed the page after 3 to 34 ms, at 0.2 to
+      // 0.5 s the article, the hand and the map were gone, and the app built itself up as on a first visit, 1.4 to 2.7 s in all. Two
+      // listeners answered one step: the app's, and the static page's router (source/quartz/components/scripts/spa.inline.ts), which
+      // fetches the entry's page, morphs the body and so mounts the app anew.
+      // NOW THE ROUTER HAS THE ONE LISTENER, AND ASKS THIS FIRST: true, and the step is the app's, the router does nothing. (A listener
+      // here cannot stop it: both stand on `window`, which runs its own in the order they were added, capture or not, and the
+      // router's is there first. Built so at first, and measured: it still fetched.)
+      // WHAT IT TAKES: an entry the app can open whole from where it is, a page of the site's own six kinds (`NG_PAGE`), known to the
+      // graph or not, and the closed map (`ngMap`). WHAT IT LEAVES TO THE ROUTER, whole and as before: what only an arrival opens (the front page, a
+      // category, a legal page, a shared list, any other page), a step while an introduction stands (its end is the app's own,
+      // intro.src.js `stop`), and every step before this line has run or after the app has gone. And ONCE IT HAS A STEP, EVERY ONE AFTER IT
+      // (`_routed`, for this instance's life, which that step ends): the router never drops a page it has asked for, so its late answer
+      // to the entry left would come over the page opened here, with that entry's head. Pinned by back-keeps-app.spec.ts.
+      // UNDER A ROUTER THAT DOES NOT ASK (a tab whose page is older than its app) the app hears the step itself, after it: both answer, as they
+      // did until v1.435.8, and the roll is filed all the same.
+      let asked = false;
+      this._on(window, "popstate", () => { if (!asked) this._step(); asked = false; });
+      this._step = () => {
+        asked = true;
         if (!this._progressCurrent()) return;
         this._writeUrl();
-        // A HISTORY STEP FILES THE ROLL THAT WAS PLAYED, WHATEVER ENTRY IT LANDS ON (BGCLOSE-R2, F8; the reader of PR #446). The step
-        // remounts the app, and this visit's shelf goes on to the next instance (`_leaveShelf`), but only what is FILED goes: a step
-        // onto a node page filed the roll under way (below, `rollFromPosition` → `_closeRoll`), a step onto the closed map returned
-        // first and the roll was lost (close; Back; two moves; Forward: the shelf held the first roll only). `_closeRoll` is the one
-        // filing, with its own rule for what counts as played and its one stored effect (the day's count). It is idempotent (it
-        // empties the roll it files), so the node page's own filing that follows finds nothing and nothing is filed twice.
+        // A HISTORY STEP FILES THE ROLL THAT WAS PLAYED, WHATEVER ENTRY IT LANDS ON (BGCLOSE-R2, F8; the reader of PR #446), whoever
+        // answers it: a step the router takes ends this instance, and only what is FILED goes on to the next (`_leaveShelf`).
+        // `_closeRoll` is the one filing, with its own rule for what counts as played and its one stored effect (the day's count).
+        // It is idempotent (it empties the roll it files), so the filing in what follows finds nothing and nothing is filed twice.
         this._closeRoll();
-        // Onto the entry a closed page wrote (BGCLOSE-R1; the reader of PR #446): nothing for this instance to open. Quartz's router
-        // mounts the next app on it, whose boot stands the map alone (`_seedFromUrl`); opened here, "/" was read as an article and
-        // the reader's loading line showed for the ~0.3 s before that (`_readerIntent` still set from the page that was closed).
-        if (history.state?.ngMap) return;
-        if (history.state?.ngReading || this._readerIntent) { this._readArticle(location.pathname + location.hash, true, false); return; }
-        const hit = this._nodeAndRoleForPath(location.pathname);
-        if (hit.idx >= 0) {
-          // Restore the entry, including a hub URL, without pushing a role URL
-          // over it. Quartz is concurrently fetching this same history entry.
-          this._urlRestoring = true;
-          try { this.rollFromPosition(hit.idx, true, hit.role); }
-          finally { this._urlRestoring = false; }
+        const map = history.state?.ngMap;
+        const left = this._routed ||= !map && !NG_PAGE.test(location.pathname) || !!document.getElementById("ng-intro");
+        // what stands over the page goes with it, as it did with the app: a question, a dialog, the drawer (a film's theatre goes with the
+        // page or the hand it plays from, by their own close: measured on three kinds of page, onto a page and onto the map)
+        this._giMoved = false;   // (Settings, shut by the step, begins no new roll for a seat the new ruleset does not have, `_seatGone`: the step leaves it)
+        this.closePlayConfirm(); this.closeModalIfOpen();
+        this._legalPushNext = false;   // (a legal page's box, shut by the step: the entry it lands on is a page of its own already)
+        // the closed map: everything of a place left (`_leaveRollForReference`: the replay, the hand, the place stood on, and a practice
+        // session the shut drawer still held, which would write its own address here as the drawer opened next), and what a page of
+        // ideas or a system lit (`clearFocus`: no close's own, the shut drawer's only where one was open), then the page's own
+        // close at the address already there (its `_roam` guard is the reference law's, and nothing is read here); else the page,
+        // opened as a press opens it, without an entry, and at its top (the reader keeps its place on the page it holds, one that was
+        // closed or left for one of its own sections: so it forgets which one that is)
+        const r = this._reader, at = location.pathname;
+        if (left) this._endStory?.();   // an introduction that stands: its overlay, and the address of the place its own roll reached (intro.src.js)
+        // THE ROLL IS LEFT BEFORE THE DRAWER IS SHUT (as `_readArticle` does it for a page): a drawer that holds a roll lets it go on when it
+        // shuts, for the moment until the roll was left, and that beat (`pane_resumed`) is a lesson and a challenge won by nobody (v1.436.9).
+        // (the drawer's own close takes a list's menu with it)
+        if (map || left) { this._leaveRollForReference(); this.setDeckOpen(false); this.clearFocus(); }
+        // A STEP THAT IS THE ROUTER'S: WHAT THE PLAYER HAS LEFT IS OVER NOW, not when the router's page has come (its load, 0.2 s to many). Until
+        // then this app is still up under the entry's address, and it ran on: a question's clock came to its end and stored a miss nobody
+        // gave (that clock never pauses, `_tickDecision`: a pause is not enough), a move under way landed and wrote its place over the
+        // entry, and so did a page still loading at one of its sections (`anchor`, reader.src.js). So all of it goes as it goes for the
+        // closed map (every timer, the hand, the question without an answer, whatever a landing waits for, a practice card's next one), and the
+        // load with it. The article that was read stands until then; a press on it is the player's own, as before.
+        if (left) { this._dropReading(); return; }
+        // its head and its name said aloud, as the router's walk leaves them (its announcer; here the reader's own live region)
+        const own = (p) => { if (at === location.pathname) { this._ownHead(p); this._reader?.say(document.title); } };
+        if (map) { this._roam = false; this._closePage(); this._ownHead(); r?.page(at).then(own, () => {}); }
+        else {
+          if (r) r.path = null;
+          this._readArticle(at + location.hash, true, false).then(() => own(this._reader?.cache.get(this._reader.path)));
         }
-        // ...and Back onto a concept or system page re-opens that page, the same way arriving on
-        // it does. Without this the address bar said "Principles/Frames" and the pane showed
-        // whatever it was showing before.
-        else if (hit.idx < 0) this._seedPageFromUrl(location.pathname);
+        return true;
       };
-      this._on(window, "popstate", this._onNeuralPopstate);
     } catch (e) { /* non-fatal */ }
     // DECKS: boot from the MANIFEST, fetch each deck on demand (v1.80.4). The monolith was
     // 16.4MB raw / 4.4MB gzip of flashcards — every card for all 2,924 decks — pulled before
@@ -2854,9 +2890,9 @@ class Component extends DCLogic {
    *   submissions  FINISHING / ESCAPING
    *   transitions  ATTEMPTING / DEFENDING
    *
-   * "ATTEMPTING", not "ATTACKING", remains the owner's word for transitions, and it keeps this
-   * clear of `activeMove.verb`, which names YOUR POSTURE during travel (v1.104.1) and must not
-   * start sharing vocabulary with a label about which half of a pair you are on.
+   * "ATTEMPTING", not "ATTACKING", is the owner's word for transitions, here and, since v1.436.5,
+   * for a move of yours on its way too (`activeMove.verb`, v1.104.1). The two stay two labels: that
+   * one names YOUR POSTURE during travel, this one the half of a pair you are on.
    *
    * @param kind    a node `ty` ("positions"/"submissions"/"transitions") OR a deck `cat`
    *                ("Position"/"Submission"/"Transition"). Both spellings reach this function from
@@ -6953,7 +6989,7 @@ class Component extends DCLogic {
    *  (reader.src.js readingInteraction). A latch of its own was built and measured unreachable by any press, so it is not here. ON
    *  ARRIVAL there is no roll yet: the box holds the intro's hand-over instead (`_legalHold`, read in updateCamera), so the map plays its opening behind it
    *  and nothing is dealt; closing lets that same hand-over run, exactly as on "/", and the first landing PUSHES its address
-   *  (`_legalPushNext`, read in _syncUrl) so Back comes here again. Back itself needs nothing here: Quartz's router answers every
+   *  (`_legalPushNext`, read in _syncUrl) so Back comes here again. Back itself needs nothing here: Quartz's router answers this
    *  Back by fetching the page and morphing the body, which re-mounts the app, so Back onto /privacy is a fresh arrival (measured on dev:
    *  a Back between two node pages also hands over a new instance). Their one lifter is `_legalClosed`: every close goes through
    *  closeModal, and another surface taking the modal (openModal) ends the box the same way. */
@@ -12802,6 +12838,7 @@ class Component extends DCLogic {
       if (this._pickAnchor === b) this.closeListPicker();
       b.remove(); buttons.delete(idx);
     }
+    this._reader?.stars?.();
   }
   _listAddButton(nodeId, surface, glyphPx) {
     const b = document.createElement("button");
@@ -15462,10 +15499,9 @@ class Component extends DCLogic {
    *  · A ROLL UNDER WAY is closed with it and filed in Last rolls exactly as free roam always filed it (`_closeRoll`,
    *    inside `_enterRoam`); nothing new is stored. A roll still STARTING (no landing yet: "Starting the roll") has nothing
    *    to file (`rollLog` is empty until its first landing), and is cancelled whole (`_bareMap`).
-   *  · THE ADDRESS is PUSHED, so the browser's Back brings the page back and Forward closes it again. Quartz's router
-   *    answers both by remounting the app on the entry it lands on: Back is a fresh arrival on the page, and Forward
-   *    boots on this entry, which carries `ngMap` so that the boot stands the map alone instead of dealing the root's
-   *    roll (`_seedFromUrl`). The title is the site's own (`_pageTitle` answers the root). Already at the root, only the
+   *  · THE ADDRESS is PUSHED, so the browser's Back brings the page back and Forward closes it again, both answered by this
+   *    app (`_step`): the entry carries `ngMap`, and a step onto it is this same close. A boot on it (a step the
+   *    router answers) reads the mark too, and stands the map alone instead of dealing the root's roll (`_seedFromUrl`). The title is the site's own (`_pageTitle` answers the root). Already at the root, only the
    *    title is written. A reload there does what the root does. On a share preview (/l/) the address stays, as for
    *    every push.
    *    Analytics hears nothing new: the address writer sends no event, here or anywhere.
@@ -15488,14 +15524,12 @@ class Component extends DCLogic {
     // entry, nothing on screen; reader.src.js `open` pushes when its page arrives). Ended here: a request whose module is
     // still loading never opens (`_readerRequest`), and one in flight is aborted and its serial moved on (`cancel`), so
     // nothing of it renders or writes an address.
-    this._readerRequest = null;
-    this._reader?.cancel();
     // F9 (BGCLOSE-R2; the reader of PR #446): AND THE LANDING'S QUEUED REQUEST. A landing queues its article a frame and a task
     // later (`_queueReader`); a press in that window ran the close first, and the queued request went on as a NEW request that
     // F7's line could not reach (an arrival by URL asks for it hand or no hand). Forgotten here, its deferral finds it is not
     // the queued one and skips. With this, no request without intent can reach the reader after a close: the free-roam latch's
     // keep-away for one is retired (`_readArticle`), and this line is what free-roam-article.spec.ts's fixture pins.
-    this._readerQueued = null;
+    this._dropReading();
     // AN OPEN CLOZE LETS THE MAP GO (S2-R1, the orchestrator's ruling 2 on the reader's finding 2): the close takes the camera
     // for free roam, and the cloze kept holding it and lighting its place over the map the press took away (still lit at
     // +8.5 s). It stays open in the drawer as it is (pane law: a press on the map does not touch the drawer), unlit.
@@ -15506,6 +15540,9 @@ class Component extends DCLogic {
     this._pullBack();
     return true;
   }
+  /** No page that was asked for comes any more (`_closePage` F7 and F9; a step that is the router's, `_step`): the request whose module still loads,
+   *  the landing's queued one, and the one in flight. */
+  _dropReading() { this._readerRequest = this._readerQueued = null; this._reader?.cancel(); }
   /**
    * LEAVING A ROLL LEAVES NO TRACE (ESC2; the owner, 4 Dec 2026): "Pressing Escape should, even when it says 'Starting the
    * roll' and it hasn't shown us the roll yet and hasn't started zooming towards a node, already cancel it. It should stop
@@ -15626,6 +15663,11 @@ class Component extends DCLogic {
   _landSurfaces() {
     return [this._landEl, this._landStackEl, this._landNavEl, this._landFilmEl].filter(Boolean);
   }
+  /** IS THIS THE MAP? The canvas, or, on a touch screen, the reading column's ground: the column takes the finger there, so that an iPhone
+   *  scrolls it, and what is seen between its cards is still the map's (v1.436.11, `ground` in reader.src.js). Ask here, never `=== canvas`. */
+  _onMap(t) { return !!t && (t === this.canvas || t === this._reader?.ground); }
+  /** ...or a star beside a place's name: its button, or its place on that ground (`stars`, reader.src.js) */
+  _onStar(t) { return !!t?.closest?.("[data-seat-star],[data-star-for]"); }
   _landTarget(target) { return !!target && this._landSurfaces().some((el) => el.contains(target)); }
   _landHidden(exposedPointer = false) {
     // ASK THE HOLDERS, NOT THE PIXELS. The first cut read the inline opacity `_suppressLand`
@@ -15935,7 +15977,7 @@ class Component extends DCLogic {
     this.fx("url_fault", { kind: kind, path: String(path || "").slice(0, 200), error: (e && e.name) || String(e), n: this._urlFaults });
   }
   _syncUrl(idx, replace = false) {
-    if (this._readerIntent || this._urlRestoring) return; // reader/popstate own their canonical entry
+    if (this._readerIntent) return; // the reader owns its canonical entry
     if (this._legalPushNext) { this._legalPushNext = false; replace = false; }   // LEGAL3: Back from the first landing returns to the page
     const path = this._nodeUrlPath(idx); if (!path) return;
     this._pushUrl(path, { ngNode: this.nodes[idx].id }, replace);
@@ -16092,7 +16134,8 @@ class Component extends DCLogic {
    */
   _seedFromUrl(again = ++ngBoots > 1) {
     // THE CLOSED PAGE'S OWN ENTRY (BGCLOSE, v1.294.0): Forward, or Back, onto the entry a press on the bare map wrote
-    // (`_closePage`: `ngMap`). A history step remounts the app (above, `ngBoots`), so it is THIS boot that answers it, and
+    // (`_closePage`: `ngMap`), where the router answered the step (before `_step` is there, or as an introduction stands; else
+    // `_step` closes the page in place). It mounts the app anew (above, `ngBoots`), so it is THIS boot that answers, and
     // by default it would do what the root does: deal a roll at a start position and push that position's address over
     // the forward history. Instead the map stands alone, as the press left it: nothing is started (the reference
     // posture, `_refPage`: no seat, no hand, no roll until a node is pressed) and the board is in free roam.
@@ -16104,8 +16147,7 @@ class Component extends DCLogic {
     if (NG_LEGAL_PAGE.test(location.pathname)) return false;   // LEGAL3: the box owns this arrival (opened in boot, before the graph), not the reader
     if (/^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\/?$/i.test(location.pathname))
       return this._seedPageFromUrl(location.pathname);
-    const content = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i.test(location.pathname);
-    if (content) {
+    if (NG_PAGE.test(location.pathname)) {
       this._readerInitialPath = location.pathname + location.hash;
       // `readingFocus` is no longer read (D-338 retired Focus on reading; the key stays, §6.6).
       const hit = this._nodeAndRoleForPath(location.pathname);
@@ -18165,7 +18207,7 @@ class Component extends DCLogic {
       text = n ? "Updating win chances…" : "Calculating win chances…";
       if (!this._odds) { act = "retry"; word = "Retry"; }   // a landing has waited in vain for the file (`_oddsMissed`)
     }
-    else if (n.order.every((o, i) => own[i]?.opt === o)) text = "Sorted by win chance";
+    else if (n.order.every((o, i) => own[i]?.opt === o)) text = own[1] ? "Sorted by win chance" : "";   // (one move has no order, v1.436.4)
     else { act = "sort"; word = "Sort by win chance"; }
     if (status.textContent !== text) status.textContent = text;
     press.innerHTML = word ? (text ? '<span aria-hidden="true">\u00a0·\u00a0</span>' : "") + '<span class="ng-value-press-word">' + word + "</span>" : "";
@@ -18249,8 +18291,10 @@ class Component extends DCLogic {
     };
     // The row's title (owner, 11 Nov: "'Your move' (which should become 'Your moves')", v1.256.7): it heads every
     // move you can make. A sentence that means "it is your move" (the settings' clock line, the map's YOUR MOVE tag on
-    // one orb) stays singular.
-    add("Your moves", own, false);
+    // one orb) stays singular. ONE MOVE IS "YOUR MOVE" (v1.436.4), and nothing beside it about an order or Shown: 174 px held neither, and
+    // it read "Your moves · Shown  Sorted …" (most finishes are one card). What is left there: a sum that still runs, Retry, and the way to
+    // bring a move back that is put away (`_paintHideSwitch`).
+    add(own[1] ? "Your moves" : "Your move", own, false);
     add("Opponent threats", threats, true);
     this.fitChoiceTitles();
     this._observeChoiceMedia();
@@ -18540,7 +18584,7 @@ class Component extends DCLogic {
       if (card.hasAttribute("data-hide") && this._hideTap(card, e)) return;
       this.activateOption(opt, onPick, card, undefined, key);
     });
-    (this._optionCards = this._optionCards || []).push({ node: n, card, bar: card.querySelector(".ngbar"), opt, num, esc: isEsc });
+    (this._optionCards = this._optionCards || []).push({ node: n, card, opt, num, esc: isEsc });
     return card;
   }
   // ═══ HIDDEN MOVES (v1.255.0, owner U115 b + U116, 10 Nov) ═══
@@ -18817,6 +18861,7 @@ class Component extends DCLogic {
     // In its place, words and no press; after Show and after the place closes the roll's own switch is back (`_czSync`).
     const cz = this._czHand();
     sw.disabled = cz; sw.style.cursor = cz ? "default" : "";
+    sw.style.display = cz || this._hideMoves() || this._choiceDealt.size > 1 ? "" : "none";   // one move that is shown needs no "Shown" (v1.436.4)
     if (cz) {
       sw.setAttribute("aria-label", "Moves face down while you answer"); sw.removeAttribute("title");
       sw.innerHTML = '<span aria-hidden="true">\u00b7</span><span data-cz-words>face down while you answer</span>';
@@ -19040,9 +19085,8 @@ class Component extends DCLogic {
     el.toggleAttribute("data-choice-stale", stale);
     if (stale) el.setAttribute("aria-label", tip); else el.removeAttribute("aria-label");
     el.textContent = this.choiceNumber(n ? n.value : "—"); el.title = tip;
-    const col = n ? this.hex(this.domColor(n.win * 2 - 1)) : "#b3c6ea";
-    el.style.color = col;
-    if (oc.bar) oc.bar.style.background = col;
+    // (seen under the pointer: at rest a threat's numbers are one quiet grey, and since v1.436.4 its lower edge is red, choice-value.css)
+    el.style.color = n ? this.hex(this.domColor(n.win * 2 - 1)) : "#b3c6ea";
   }
   // THE NUMBERS MOVE, THE CARDS DO NOT (v1.118.0). Grading during a decision raises this
   // move's odds, and EDGE is a function of those odds, so the corner number and its colour MUST
@@ -19988,6 +20032,8 @@ class Component extends DCLogic {
     // a pending question neither arms its clock nor consumes a keyboard answer.
     if (!this._readerFailed) el.setAttribute("data-reader-pending", "");
     this.wrapRef.current.appendChild(el);
+    // a card drawn anew for the landing it stands in (a late card file, `_landBackfill`) takes over the wait for its film, over or not (v1.436.9)
+    if (old && this._filmHold?.card === old) this._filmHold.card = el;
     this._landEl = el;
     this._landIdx = node.idx; this._landMode = mode || "land"; // what _landBackfill is allowed to refill
     // ── THE QUESTION CLOCK'S BAR (v1.133.0) ── on the CARD's top edge, not inside [data-land-q]
@@ -20318,7 +20364,9 @@ class Component extends DCLogic {
       }
     }
     // The film's hold applies only before the card's first publication, and shares the article's 800ms ceiling,
-    // counted from the card's first layout. Past it the parts publish pinned, and the pin keeps a late film from
+    // counted from the first layout of the LANDING's card: once for a landing, however often a late file draws its card anew
+    // (`renderLandCard` hands `_filmHold` on). It was counted for each card drawn, and with the moves put away, where no pin
+    // stands, a question being read went out of sight again with every file. Past it the parts publish pinned, and the pin keeps a late film from
     // mounting until the player's own input (D-352 S2).
     if (card && this._filmHold?.card !== card) this._filmHold = { card, at: performance.now() };
     const F = card && this._filmHold;
@@ -20343,6 +20391,14 @@ class Component extends DCLogic {
    *  mounts the next question at once, so the pin keeps the EVENT, not the current card's state.
    *  D-354 N2: the player reopening Videos settles it too (`toggleSection`), as their own input. */
   _readerGraded() { if (this._readerPin) { this._readerPin.graded = true; this._reader?.layout(); } }
+  /** THE HEAD OF THE PAGE A HISTORY STEP BROUGHT (v1.435.8): canonical link, description, shared cards, page data, as the router's own walk
+   *  leaves them; for a page that did not come, and the closed map until its page is read, the canonical link alone. ONLY AFTER A STEP, never as a roll lands or a
+   *  page is pressed: the front page deals a roll by itself, and whoever reads "/" with scripts on would find some place's canonical link. */
+  _ownHead(page) {
+    const h = document.head, c = h.querySelector("link[rel=canonical]");
+    if (page?.head) { h.querySelectorAll(NG_HEAD).forEach((e) => e.remove()); h.insertAdjacentHTML("beforeend", page.head); }
+    else if (c) c.href = new URL(location.pathname, c.href);   // (on the host the page names, also on a preview)
+  }
   _readArticle(path, intent = true, push = true, surface) {
     if (!path) return;
     // Only explicit input callers supply a surface. Boot/popstate/automatic articles and
@@ -20361,10 +20417,18 @@ class Component extends DCLogic {
       this._declineLandQ("reading");
       this._leaveRollForReference();
       this.setDeckOpen(false);
+      // what a page of ideas or a system lit goes with it, by a link and by a history step alike (v1.435.8: a place's page stood on a
+      // map still dimmed around the idea's techniques; the drawer's own close clears only where it was open). A list's light is no page's.
+      if (this._conceptId || this._systemId) this.clearFocus();
     }
     const request = this._readerRequest = { path, intent, push };
     if (!this._readerLoad) this._readerLoad = import(this._appAsset("reader.js") + (this._readerRetry ? "&retry=" + this._readerRetry : ""))
       .then((m) => { if (!this.__ngDestroyed) return m.installReader(this); })
+      // each page the reader keeps, with its own part of its head (`_ownHead`); the arrival's it has already, off this document
+      .then(() => {
+        const r = this._reader, own = r?.extract, head = (d) => [...d.head.querySelectorAll(NG_HEAD)].map((e) => e.outerHTML).join("");
+        if (r) { r.cache.forEach((p) => { p.head = head(document); }); r.extract = (d) => ({ ...own(d), head: head(d) }); }
+      })
       .catch((error) => {
         this._readerFailed = true;
         this._afterFirstHand();   // nothing will lay the landing out now (`_readerAwaited`)
@@ -22144,7 +22208,7 @@ class Component extends DCLogic {
       const kicker = s.kind === "finish"
         ? (s.outcome === "win" ? "Finished with" : "Tapped to")
         : (s.escape ? "You escaped" : (you ? "You went for" : "Opponent went for"));
-      const verb = s.escape ? "Escaping" : (you ? "Attacking" : "Defending");
+      const verb = s.escape ? "Escaping" : (!you ? "Defending" : this.nodes[s.via].ty === "submissions" ? "Attacking" : "Attempting");
       const col = s.escape ? { r: 126, g: 224, b: 168 } : (you ? { r: 94, g: 149, b: 255 } : { r: 255, g: 140, b: 100 });
       this.setEvent(kicker, s.name, s.kind === "finish" ? (s.outcome === "win" ? "good" : "bad") : (you ? "info" : "bad"));
       this.activeMove = { idx: s.via, verb: verb, col: col };
@@ -23520,9 +23584,9 @@ class Component extends DCLogic {
     // contradict each other on screen — "OPPONENT DEFENDS Crucifix Maintenance" over a graph
     // reading "DEFENDING Crucifix Maintenance", for a move the opponent was going FOR.
     //   opponent acts -> "Opponent goes for X"  + graph "DEFENDING X"
-    //   you act       -> "You go for Y"         + graph "ATTACKING Y"
+    //   you act       -> "You go for Y"         + graph "ATTACKING Y" for a submission, "ATTEMPTING Y" for any other move (v1.436.5)
     this.executionEvent("You go for", act.t, "info", "executing");
-    this.activeMove = { idx: opt.idx, verb: "Attacking", col: { r: 94, g: 149, b: 255 } };
+    this.activeMove = { idx: opt.idx, verb: act.ty === "submissions" ? "Attacking" : "Attempting", col: { r: 94, g: 149, b: 255 } };
     if (this._studyRoll) this._askLanding(opt);   // it will land (`_studyLand`)
     // v1.134.0 (owner): committing the technique you are already STANDING ON must not rewind the
     // camera to its origin and travel back — the execution happens here, in place.
@@ -25863,7 +25927,7 @@ class Component extends DCLogic {
     // ...and a MOVE hovers only when the pointer is ON the map: over a card, the row or any control it is not (v1.275.0; it
     // used to hover the node under a card and name it under the card). A seat star belongs to its label and hovers its pair
     // itself. Never the tap's pointerup: the wrap holds the pointer captured then, so its target is the wrap (attachInput).
-    if (!this._graphInputOn() || e.type === "pointermove" && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; return; }
+    if (!this._graphInputOn() || e.type === "pointermove" && !this._onMap(e.target) && !this._onStar(e.target)) { this._hover = null; return; }
     if (!this.cam || !this.nodes) return;
     const rect = this.canvas.getBoundingClientRect(), lit = (j) => this._lastHoverLit === j || this._lastRollPulse === j,
       // ...and kept for the node it was for (the reader's M1 of PR #540): a box's hover pulses its pair when lit, but over a roll
@@ -25884,7 +25948,7 @@ class Component extends DCLogic {
       // had spent them). `orb` passes on only from a MOUSE's hover (a touch tap writes one too: R1's sub-case). `p` (below): the
       // node a press here selects, which the light must agree with (`_hoverLit`)
       if (star) star = { idx: star.idx, t: this.now, m: e.pointerType == "mouse", x, y, s: this._pressSelects(star.idx), star: 1, orb: h && h.idx === star.idx && h.orb && h.m ? 1 : 0, pt: was(star.idx) };
-      if (star && e.target !== this.canvas) { star.p = star.idx; star.btn = 1; this._hover = star; return; }   // on the star's own button: a press there is the pair's own
+      if (star && !this._onMap(e.target)) { star.p = star.idx; star.btn = 1; this._hover = star; return; }   // on the star's own button: a press there is the pair's own
     }
     const scale = this.W / this.cam.vw, [best, bd] = this._pickAt(e.clientX, e.clientY);
     // ...and WHERE A PRESS SELECTS, AN ORB IN REACH ON THE MAP WINS OVER A LABEL'S STAR BOX (HOVER2): the box starts 25 px left
@@ -25961,7 +26025,7 @@ class Component extends DCLogic {
   _mapTouch(e) {
     // before the map exists (the canvas takes a press before ingest) there is no camera to pick with: no map touch, as the
     // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
-    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || document.elementFromPoint(e.clientX, e.clientY) !== this.canvas) return -1;
+    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || !this._onMap(document.elementFromPoint(e.clientX, e.clientY))) return -1;
     const i = this._pickAt(e.clientX, e.clientY)[0];
     return i >= 0 && this._pressSelects(i) ? i : -1;
   }
@@ -25982,7 +26046,9 @@ class Component extends DCLogic {
   //    "Answer for Points" stands right of the open card, so the second click of a double click met the bare map and closed the
   //    page with the question. The map only: a move pressed in the row inside that half second plays, as it always did.
   _handHeld() { const r = this.optionsRef.current; return !!(r?.hasAttribute("data-reader-pending") && r.querySelector("[data-tech]")); }
-  _mapWaits(e) { return this._onHand(e) || this._landTapGuard("land"); }
+  //  · THE INDEX WAS JUST PRESSED (v1.436.10): it has gone up or down with the page, and the second press of a double one met the map where it
+  //    had stood (reader.src.js, `indexLeft`).
+  _mapWaits(e) { return this._onHand(e) || this._landTapGuard("land") || this._reader?.indexLeft(e); }
   /** A landing waits, and lays its cards by itself when it is over. Not one whose choices could not load: that one waits for Retry. */
   _cardsComing() { return !!this._waitingSubmission && !this._waitingSubmission.failed; }
   /** Where the hand stands, kept as it is cleared: the next one is laid in the same box (to the pixel at 390x631 and 1280x800, for hands of
@@ -26144,12 +26210,12 @@ class Component extends DCLogic {
       // at the finger's own point, and the controls below never see it
       const mi = this._mapTouch(e), mt = mi >= 0;
       if (ptrs.size === 0) mtap = mi;
-      if (!mt && e.target && e.target.closest && e.target.closest("[data-seat-star]")) return;
+      if (!mt && this._onStar(e.target)) return;
       // ...AND EVERY GAME-CARD SIBLING. `_landSurfaces()` is the one list for the
       // timed card and film; a new sibling cannot fix suppression while remaining
       // dead to a real mouse. The option sheet, minimized-layer dock and hand ✕ complete the
       // current fixed-control set.
-      if (!mt) for (const ov of [...this._landSurfaces(),
+      if (!mt && !this._onMap(e.target)) for (const ov of [...this._landSurfaces(),
         this._layerDockEl, this._handCloseEl, this._readerEl, this._readerTocEl]) {
         if (ov && e.target && ov.contains(e.target)) return;
       }
@@ -26398,7 +26464,7 @@ class Component extends DCLogic {
     // it would (HOVER6, the reader's L3 of PR #511): no move comes, only the browser's own boundary events, and the light and
     // the pulse ran on beneath it (measured: a box mounted over the lit node, 3 s later still lit and pulsing, the map awake).
     // A label's star keeps its pair (`_updateHover`'s rule for a move).
-    el.addEventListener("pointerover", (e) => { if (this._hover && e.target !== this.canvas && !e.target.closest?.("[data-seat-star]")) { this._hover = null; this.requestFrame("input"); } });
+    el.addEventListener("pointerover", (e) => { if (this._hover && !this._onMap(e.target) && !this._onStar(e.target)) { this._hover = null; this.requestFrame("input"); } });
     el.addEventListener("wheel", (e) => {
       if (!this._graphInputOn()) { this._cancelGraphInput(); return; }
       if (this._landTarget(e.target)) return;

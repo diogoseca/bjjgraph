@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -190,7 +190,7 @@
         "counter": "Opponent executes a well-timed sweep by bridging into the stacking pressure and inverting",
         "effectiveness": "Low",
         "your_response": "Keep your base wide and weight distributed low. If they bridge, ride the bridge while maintaining your grips, then re-establish pressure as they come down. Your chest-to-chest connection should prevent them from sitting up if maintained properly. Drive forward pressure constantly.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -459,7 +459,7 @@
       {
         "action": "Execute a strong hip escape toward the over-hook side while bridging to off-load the stack, then turn into the opponent to recover guard or execute a sweep reversal",
         "when_to_use": "Late phase - when the stack is partially loaded but the opponent has not yet begun hip circulation, and you still have some hip mobility remaining",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You break the stacking angle and create enough space to recover half guard with proper frames, or in the best case reverse the position through a well-timed sweep",
         "risk": "A poorly timed bridge can accelerate the pass if the opponent is already circling, and turning toward them can expose your back if they follow the rotation"
       },
@@ -477,7 +477,7 @@
         "how": "Deny the over-under grip configuration early by maintaining an active knee shield that blocks the under-hook arm from threading under your thigh. Frame against the opponent's shoulder to prevent chest pressure from collapsing your guard structure. Use hip escape to re-establish proper half guard positioning with frames and distance."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If the stack has partially loaded, execute a well-timed bridge and hip escape toward the over-hook side to break the stacking angle. As the opponent's pressure shifts, pummel your far leg free and re-insert it as a knee shield or butterfly hook. Even recovering to a neutral half guard position with your frames intact is a successful defensive outcome that resets the passing exchange."
       }
     ],

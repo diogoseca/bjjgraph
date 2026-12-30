@@ -152,7 +152,7 @@ description: "Outside to Ushiro Ashi follows you as you invert to escape. Finish
 
 Defending against the Outside to Ushiro Ashi transition requires understanding that your inversion escape from Outside Ashi-Garami is being followed by an attacker maintaining leg entanglement. The primary defensive challenge is preventing the attacker from consolidating the reversed Ushiro configuration while completing your escape sequence. Success depends on creating sufficient separation during the rotation to extract your trapped leg, or committing fully to continued rotation into turtle position before the attacker can establish stable Ushiro control. Recognizing whether the attacker is following your movement early enough determines your available defensive options and the urgency of your response.
 
-**Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Top)
+**Opponent's Starting Position**: [[Positions/Ashi Garami/Outside Ashi-Garami]] (Bottom)
 
 **Other side**: [[Transitions/Outside to Ushiro Ashi/Attacker|Outside to Ushiro Ashi as the attacker]] · **Both sides**: [[Transitions/Outside to Ushiro Ashi|Outside to Ushiro Ashi]]
 

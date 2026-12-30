@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -227,7 +227,7 @@
         "counter": "Opponent turns into you and recovers guard during the finishing sprawl",
         "effectiveness": "Medium",
         "your_response": "If they turn before the choke is locked, maintain the collar grip and look for a loop choke or cross collar choke from inside their guard. If the grips are lost, work to pass guard and re-establish side control.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent tucks chin and blocks forearm from crossing the throat",
@@ -485,7 +485,7 @@
       {
         "action": "Hip escape toward the attacker and insert knee for half guard recovery while they focus on collar grips",
         "when_to_use": "When the attacker removes a controlling hand from your hip to establish collar grips, creating momentary hip freedom",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "You recover guard and neutralize the choke threat entirely by breaking the perpendicular alignment needed for the finish",
         "risk": "If the collar grip is already deep, turning in may tighten the choke rather than alleviate it; if both sides of your neck are pressed, tap"
       },
@@ -504,7 +504,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Strip collar grips and immediately hip escape toward the attacker, inserting your knee and recovering closed guard before they can re-establish side control grips"
       },
       {

@@ -1,18 +1,22 @@
-// THE INTRODUCTION'S DRAW AND ITS EVENTS (v1.430.0): which of four openings a newcomer's device meets, and what is counted of it.
+// THE INTRODUCTION'S DRAW AND ITS EVENTS (v1.430.0): which of three openings a newcomer's device meets, and what is counted of it.
 // Bundled into the introduction's own later file (app/intro.js), never into the first download. The story itself is not here: it
 // calls `draw`, `owed`, `begin`, `stand`, `pass`, `leave` and `done`; this module keeps the device's one key and sends the events.
 //
-// THE FOUR GROUPS, equal shares: `today` (no story, the control: the app opens as it always has), `light`, `film` and `map`, three
-// tellings of one story.
+// THE THREE GROUPS, equal shares: `today` (no story, the control: the app opens as it always has), `watch` and `pick`: one film, told by one
+// file, which differs in one thing: `watch` starts everybody on top, `pick` lets the player pick the side.
+// `light`, `film` AND `map` LEFT THE TEST in v1.436.5, three other tellings, and the names are new so that nobody of theirs is counted with these.
+// A device's key can still name one, in any state. Such a key is read as any other that names no group: over. `owed` says so in the key as well,
+// once, or this file would be fetched for an open one on every page. Nothing is sent of it, it is never drawn again, and Settings has no row for
+// it. What the library kept of its label stays, so its events are still known for what they are.
 // ONE SWITCH ENDS THE TEST: `NG_INTRO_WINNER`, empty while it runs. A group's name there is what every newcomer gets from then on;
-// nothing is drawn or counted any more, and a story of another group left in the middle is not gone on with, so the other groups'
-// files can be deleted and nothing else needs touching.
+// nothing is drawn or counted any more, and a story of another group left in the middle is not gone on with, so nothing else needs
+// touching.
 //
 // DRAWN ONCE PER DEVICE, and only for a newcomer's (`ngIntroNewcomer`). Two ways in, told apart by `how`:
 //   auto   the front page, when the app is ready to choose its first place (`ngIntroFirst`): the same moment in every group, before
 //          anything on the screen differs. These are the test. The group is known a little earlier, to this page alone (`coming`), so that
 //          its file can be fetched ahead; a page that goes before that moment has drawn nobody.
-//   asked  a page of its own (an article), when its one line "Show me how it works" would be shown. Drawn for all four groups as the
+//   asked  a page of its own (an article), when its one line "Show me how it works" would be shown. Drawn for all three groups as the
 //          others are (`today` gets no line), so the line is never a reason to leave one group and stay in another. The story begins
 //          (`begin`) when the line is pressed, or on the front page at a later visit if nothing has been saved here by then.
 // Both are asked at a page's start: "newcomer" is fixed there, and does not see what is played after it.
@@ -39,8 +43,8 @@
 //                          A draw that counts (`auto`, loaded) says its group once more as `$feature/onboarding`: this event is then the
 //                          exposure of PostHog's own Experiments page (its "experiments without feature flags"). A device drawn before
 //                          v1.430.3 sends none later: only what comes after an exposure counts there, and theirs was long ago
-//   neural_onboarding_step  {group, step, how}         1 to 6, when the player has passed it, once each; 3 with the `side` picked, top or bottom
-//                          (until v1.430.2 step 3 was a question answered)
+//   neural_onboarding_step  {group, step, how}         1 to 6, when the player has passed it, once each; 3 with the `side`, top or bottom: the one
+//                          picked, and always top in `watch`, where nobody picks (until v1.430.2 step 3 was a question answered)
 //   neural_onboarding_left  {group, step, why, how}    `skip`, `closed` or `failed`, with the step they were in; once
 //   neural_onboarding_done  {group, how}               once
 // ORDER AND ONCE are the key's: each is written BEFORE its event goes out, so a page that dies between the two loses an event and
@@ -67,7 +71,7 @@
 
 export { NG_INTRO_KEY, ngIntroWanted } from "./intro-ask.src.js";
 import { NG_INTRO_KEY } from "./intro-ask.src.js";
-export const NG_INTRO_GROUPS = ["today", "light", "film", "map"];
+export const NG_INTRO_GROUPS = ["today", "watch", "pick"];
 export const NG_INTRO_WINNER = "";
 export const NG_INTRO_STEPS = 6;
 export const NG_INTRO_TRIES = 3;   // beginnings without a new step: the first, and two more
@@ -87,7 +91,7 @@ export function ngIntroAccount(app, store, search = "") {
  *  spoil it). That asks the guest's own progress alone, hence the account beside it. */
 export const ngIntroNewcomer = (app, store, search) => !app._returningVisitor() && !ngIntroAccount(app, store, search);
 
-/** The telling Settings can show once more: the one this device has met, or none (never met, or `today`, whose app stays as it is). */
+/** The story Settings can show once more: the one this device has met, or none (never met, one that has left the test, or `today`, whose app stays as it is). */
 export function ngIntroMet(win = window) {
   try { const v = JSON.parse(win.localStorage.getItem(NG_INTRO_KEY)); return v.b && v.g !== "today" && NG_INTRO_GROUPS.includes(v.g) ? NG_INTRO_WINNER || v.g : ""; } catch (e) { return ""; }
 }
@@ -154,6 +158,7 @@ export class IntroDevice {
     if (this.look) return null;
     try {
       const v = this.read(); if (!v) return null;
+      if (!v.g) { const raw = this.store.getItem(NG_INTRO_KEY), shut = raw.replace('"d":0', '"d":1'); if (shut !== raw) this.store.setItem(NG_INTRO_KEY, shut); return null; }   // no group of the test's, or damaged
       if (this.counts(v)) this.carry(v);
       if (v.d || this.page.over) return null;
       if (v.s === NG_INTRO_STEPS) { this.done(); return null; }

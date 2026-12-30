@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -167,7 +167,7 @@
         "counter": "Opponent turns into you during the transition when the hook is withdrawn, attempting to recover guard or escape to half guard",
         "effectiveness": "Medium",
         "your_response": "Use the remaining hook and your underhook control to prevent the turn. If they partially turn, adapt by transitioning to a front triangle or switch to an armbar setup using the exposed arm",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent postures up explosively and stacks forward when they feel the leg coming over, attempting to create distance and prevent the lock",
@@ -414,7 +414,7 @@
       {
         "action": "Turn into the opening - when you feel the hook withdraw, immediately hip escape and turn your body toward the side where the hook was removed to face the attacker",
         "when_to_use": "During the transition window when one hook is removed and the attacker has reduced lower body control, before the leg begins its arc over the shoulder",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You escape the back position entirely and recover to half guard or closed guard by turning to face your opponent before they can re-establish back control",
         "risk": "If the turn is too slow or the remaining hook prevents full rotation, you end up in a worse position with the attacker able to transition to a mounted triangle or front-facing control"
       },
@@ -439,7 +439,7 @@
         "how": "Block the triangle entry by keeping shoulders tight and denying the gap, or strip the leg before the figure-four locks. Maintain two-on-one control on the choking arm while using your far-side elbow to block leg threading attempts. The attacker returns to standard harness position where you resume normal back escape sequences."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the transition window when the attacker removes a hook to thread the leg. Immediately hip escape and turn toward the opening to face the attacker. Use the reduced lower body control to create enough rotation to recover half guard before the attacker can re-establish hooks or complete the triangle. This requires committed timing and willingness to accept the momentary risk of turning."
       }
     ],

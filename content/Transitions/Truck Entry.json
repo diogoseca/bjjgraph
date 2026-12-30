@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Turtle/Bottom",
+      "to": "Turtle/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -183,7 +183,7 @@
         "counter": "Opponent attempts to granby roll away from your hook",
         "effectiveness": "Medium",
         "your_response": "Follow the granby motion while keeping your leg hook engaged. Use their momentum to complete the roll into Truck, or transition to back control if they expose their back during the granby.",
-        "targets_outcome": "Turtle/Bottom"
+        "targets_outcome": "Turtle/Top"
       }
     ],
     "common_errors": [
@@ -438,7 +438,7 @@
       {
         "action": "Granby roll away from the hooking side to create separation",
         "when_to_use": "When the hook is partially threaded but the attacker has not yet secured upper body control, and their weight is committed forward",
-        "targets_outcome": "Turtle/Bottom",
+        "targets_outcome": "Turtle/Top",
         "if_successful": "You escape the partial hook and recover to turtle or guard position, creating distance from the attacker",
         "risk": "If the attacker follows the granby with their hook maintained, they may complete the Truck Entry using your rolling momentum"
       },
@@ -456,7 +456,7 @@
         "how": "Deny the entry early by sitting back to guard, flattening hips, or stripping the threading leg before it establishes. This returns the exchange to a standard turtle top versus turtle bottom scenario where the attacker must find a new attack."
       },
       {
-        "outcome": "Turtle/Bottom",
+        "outcome": "Turtle/Top",
         "how": "Execute a granby roll or explosive hip escape when the attacker commits to the entry, using their forward weight commitment against them to create separation. Time the escape for the moment they release base hand pressure to begin threading."
       }
     ],

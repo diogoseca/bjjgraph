@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -152,13 +152,13 @@
         "counter": "Opponent inserts a knee shield as you step your far leg across",
         "effectiveness": "Medium",
         "your_response": "If you feel a knee entering, immediately redirect to knee on belly or backstep to re-establish leg drag. Do not force the mount against an established knee shield—this wastes energy and creates scramble opportunities.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent hip escapes toward you and attempts to recover half guard",
         "effectiveness": "Medium",
         "your_response": "Follow their hip escape by stepping your far leg even wider and driving your near knee into their hip. Use their movement to complete the transition more quickly. The hip escape actually makes mount easier if you follow it properly.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent frames strongly against your shoulder and creates space",
@@ -393,7 +393,7 @@
       {
         "action": "Insert near-side knee shield during the step-over phase by hip escaping slightly and driving your knee between your body and the passer's torso",
         "when_to_use": "The moment you feel the opponent release leg control or begin lifting their far leg to step over—timing is critical, act on the first cue",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with knee shield established, completely nullifying the mount attempt and returning to a playable guard position",
         "risk": "If timed too late, the passer's far leg is already across your belly and your knee shield gets trapped underneath, worsening your position"
       },
@@ -414,7 +414,7 @@
       {
         "action": "Explosive bridge and hip escape combination timed to the exact moment the passer's far leg is mid-air during the step-over",
         "when_to_use": "When the passer commits fully to the step-over and their weight is momentarily unbalanced with one leg off the ground",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts the passer's balance during the vulnerable mid-step-over moment, and the follow-up hip escape creates space to insert your knee and recover half guard",
         "risk": "If mistimed, the bridge expends significant energy without creating meaningful space and you end up flat under mount with depleted reserves"
       }
@@ -425,7 +425,7 @@
         "how": "Frame aggressively at the passer's shoulder and hip before they can initiate the step-over. Use hip escape to create distance and prevent them from releasing leg control. If successful, you force them to remain in leg drag rather than advancing, and from there you can work standard leg drag escapes to recover guard or stand up."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time your knee shield insertion to the exact moment the passer releases leg control or begins the step-over. Hip escape slightly to create the angle needed to slide your near knee between your bodies, then pinch your knees together to lock the half guard position. This is your highest-percentage defensive outcome and returns you to a position with strong offensive options."
       }
     ],

@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,13 +182,13 @@
         "counter": "Opponent posts hands on your hips and creates straight-arm distance to prevent leg wrap",
         "effectiveness": "High",
         "your_response": "Attack the posting arm with a two-on-one grip break, pulling their arm across your body to eliminate the frame. Alternatively, angle your body 45 degrees to bypass the frame on one side and wrap from an angle rather than directly forward.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent circles laterally and angles away from the guard pull attempt",
         "effectiveness": "Medium",
         "your_response": "Track their movement by pivoting on your hip and maintaining grip connection. Use the collar grip to prevent full disengagement while scooting your hips to follow their angle change. If they create too much angle, transition to De La Riva or single leg X entry instead.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent grabs your collar and pushes you flat on your back while stiff-arming to prevent hip elevation",
@@ -595,14 +595,14 @@
       {
         "action": "Post straight-arm frame on opponent's hips to create distance barrier",
         "when_to_use": "When opponent has grips but has not yet initiated the hip bridge, use frames to prevent distance closure before the explosive pull",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Opponent cannot close guard around your waist and ends up in open guard where you have passing opportunities",
         "risk": "Extended arms are vulnerable to two-on-one grip breaks and arm drag attacks if you commit too much weight through the frames"
       },
       {
         "action": "Circle laterally and change angle to prevent guard closure",
         "when_to_use": "When opponent begins the pull and you feel their legs approaching your hips, lateral movement changes the geometry and prevents successful wrap",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You bypass their guard closure attempt and establish an angle for passing while they are still on their back",
         "risk": "Lateral movement may expose your back momentarily if opponent maintains collar grip and converts to a collar drag in the direction of your circle"
       },
@@ -620,7 +620,7 @@
         "how": "Deny grips through proactive hand fighting and maintain hip distance through sprawling mechanics. React within the first half-second of any pull attempt by driving hips back and breaking collar grip. Keep weight distributed wide and low to resist forward pulling forces."
       },
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "If opponent successfully wraps legs but cannot lock ankles, immediately posture up with both hands on their hips and drive your hips back to prevent guard closure. Peel their legs apart by controlling one knee and pushing it toward the mat while your hips create distance. Establish passing grips before they can re-attempt guard closure."
       }
     ],

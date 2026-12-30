@@ -28,7 +28,7 @@
       "result": "failure"
     },
     {
-      "to": "Ashi Garami/Bottom",
+      "to": "Ashi Garami/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -158,7 +158,7 @@
         "counter": "Shooting legs through - opponent threads their legs underneath as you back step",
         "effectiveness": "Medium",
         "your_response": "Pin their legs to the mat with your hands as you extract, preventing them from following. Sprawl your hips if they manage to get underneath.",
-        "targets_outcome": "Ashi Garami/Bottom"
+        "targets_outcome": "Ashi Garami/Top"
       },
       {
         "counter": "Technical standup - opponent abandons guard and comes up to standing as you disengage",
@@ -442,7 +442,7 @@
       {
         "action": "Shoot legs through for ashi garami - as the passer's weight shifts to their base leg, thread your legs around the stationary base leg to establish inside or outside ashi garami",
         "when_to_use": "When you detect the weight transfer to the base leg and recognize you cannot follow the retreating leg. The base leg becomes momentarily vulnerable as it bears full weight.",
-        "targets_outcome": "Ashi Garami/Bottom",
+        "targets_outcome": "Ashi Garami/Top",
         "if_successful": "You transition from a defensive situation into an offensive leg entanglement, converting their passing attempt into your submission opportunity",
         "risk": "If the passer sprawls or back steps the second leg before you secure hooks, you end up flat with both legs cleared and no guard structure"
       },
@@ -467,7 +467,7 @@
         "how": "Follow the retreating leg with a reinversion, threading your hooks back into their knee space before the extraction completes. Time your reinversion to begin as you feel the weight shift, not after the leg has already cleared. Alternatively, recover any open guard position by framing and creating distance before the forward drive consolidates."
       },
       {
-        "outcome": "Ashi Garami/Bottom",
+        "outcome": "Ashi Garami/Top",
         "how": "Attack the stationary base leg as the passer shifts weight onto it for the back step. Thread your inside leg hook around their standing leg and secure outside control with your other leg, transitioning directly into inside or outside ashi garami. The base leg is most vulnerable during the single-leg weight bearing phase of the back step."
       }
     ],

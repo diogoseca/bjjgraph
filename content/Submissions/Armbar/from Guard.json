@@ -76,7 +76,7 @@
       "result": "success"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -84,7 +84,7 @@
       "result": "failure"
     },
     {
-      "to": "Side Control/Top",
+      "to": "Side Control/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -223,25 +223,25 @@
         "counter": "Opponent postures up and keeps strong arm frame",
         "effectiveness": "High",
         "your_response": "Cannot finish armbar if posture is intact. Reset by using closed guard to break posture, threatening with collar chokes, or transitioning to triangle or omoplata to force defensive reactions.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Opponent pulls elbow back toward their body before you establish angle",
         "effectiveness": "High",
         "your_response": "Maintain overhook grip on their arm and use your legs to prevent posture recovery. Consider switching to omoplata or triangle as they defend the arm, or use the pulling motion to sweep them forward.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Opponent stacks you by driving forward and standing up",
         "effectiveness": "Medium",
         "your_response": "Immediately shift angle further (toward their back) to prevent stacking pressure. If they complete the stack, transition to omoplata sweep or release and reguard rather than fighting from compromised position.",
-        "targets_outcome": "Side Control/Top"
+        "targets_outcome": "Side Control/Bottom"
       },
       {
         "counter": "Opponent rotates their arm so thumb points down (hitchhiker escape)",
         "effectiveness": "Medium",
         "your_response": "Squeeze knees tighter together to prevent rotation. If they complete rotation, transition to wristlock or triangle rather than forcing compromised armbar. Can also follow their rotation and adjust to belly-down armbar.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Opponent locks their hands together in defensive grip",
@@ -544,28 +544,28 @@
       {
         "action": "Posture recovery and arm extraction",
         "when_to_use": "Early stage—when opponent has broken your posture and begun isolating your arm but has not yet established leg position over your head",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Return to neutral closed guard top position with posture intact, denying all submission entries",
         "risk": "Low risk if executed before opponent's legs are positioned. If too late, you expose yourself to triangle as you pull the arm back"
       },
       {
         "action": "Stack defense by driving weight forward and standing up",
         "when_to_use": "Mid-stage—when opponent has begun rotating and positioning legs but has not yet locked hips tight to your shoulder",
-        "targets_outcome": "Side Control/Top",
+        "targets_outcome": "Side Control/Bottom",
         "if_successful": "Nullify the armbar by compressing attacker's hips and removing their extension space, then pass to side control as they open their guard",
         "risk": "Medium risk—if the attacker has deep hip-to-shoulder connection, stacking may not relieve pressure and can actually tighten the armbar"
       },
       {
         "action": "Hitchhiker escape by rotating thumb down and walking toward opponent's head",
         "when_to_use": "Late stage—when you cannot stack or extract your arm but the elbow is still bent; once the arm is straight, do not turn: tap",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Rotate your arm out of the hyperextension plane and extract it by walking your body toward opponent's head, returning to top position",
         "risk": "Medium-high risk—requires precise timing and if the attacker squeezes knees or transitions to belly-down armbar, escape becomes much harder"
       },
       {
         "action": "Grip defense with hand clasp and forward pressure",
         "when_to_use": "Emergency defense—when your arm is between opponent's legs but the elbow is still bent, buying time to set up a proper escape; once the arm is straight, tap",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Prevent immediate finish and create window to stack, hitchhike, or extract the arm while opponent works to break your grip",
         "risk": "High risk—this is a temporary measure only. Sustained hip pressure will eventually break any grip, and you are burning energy while the attacker conserves theirs"
       }
@@ -577,11 +577,11 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Recover posture early in the armbar sequence by stripping the collar grip and driving your chest upward while keeping elbows tight, or complete the hitchhiker escape to return to closed guard top with arm safely extracted"
       },
       {
-        "outcome": "Side Control/Top",
+        "outcome": "Side Control/Bottom",
         "how": "Execute a successful stack defense that compresses the attacker's guard structure, then circle past their legs as they open guard to relieve pressure, consolidating into side control"
       }
     ],

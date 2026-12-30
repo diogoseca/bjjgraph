@@ -71,11 +71,11 @@ const ONCE = [
 ];
 const handsOf = frame => frame === "nogi" ? [...HANDS, ...ONCE] : HANDS;
 // A chance of exactly 0, by name: the moments are those of the players of the big comparison that hold them (seeds 3 and 1)
-const ZEROS = { nogi: [[3, "Positions/Kimura-Trap/Bottom", "bottom"]], gi: [[1, "Positions/Collar-Sleeve-Guard/Bottom", "bottom"], [1, "Positions/Mount/Mounted-Triangle", "top"]] };
+const ZEROS = { nogi: [[3, "Positions/Back-Control", "top"]], gi: [[1, "Positions/Collar-Sleeve-Guard/Bottom", "bottom"], [1, "Positions/Mount/Mounted-Triangle", "top"]] };
 const zeros = (win, loss) => ({ win, loss, threat: 0 });
 const RANGES = {
-  nogi: { "the last move": zeros(2, 2), "a chance of 0: Positions/Kimura-Trap/Bottom": zeros(0, 1) },
-  gi: { "the last move": zeros(1, 1), "a chance of 0: Positions/Collar-Sleeve-Guard/Bottom": zeros(1, 1), "a chance of 0: Positions/Mount/Mounted-Triangle": zeros(1, 1) },
+  nogi: { "the last move": zeros(2, 4), "a chance of 0: Positions/Back-Control": zeros(0, 1) },
+  gi: { "the last move": zeros(1, 1), "a chance of 0: Positions/Collar-Sleeve-Guard/Bottom": zeros(3, 3), "a chance of 0: Positions/Mount/Mounted-Triangle": zeros(1, 1) },
 };
 
 for (const frame of FRAMES) test(`every number and every order is the solver's, ${frame}`, () => {

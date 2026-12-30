@@ -21,13 +21,13 @@ description: "Gogoplata Control Top means a shin is across your throat. Stay cal
     {
       "@type": "HowToStep",
       "name": "Execute Head Extraction to Posture",
-      "text": "From this position, attempt Head Extraction to Posture. This technique is attempted in 18% of exchanges from this position.",
+      "text": "From this position, attempt Head Extraction to Posture. This technique is attempted in 19% of exchanges from this position.",
       "position": 1
     },
     {
       "@type": "HowToStep",
       "name": "Execute Shin Removal to Pass",
-      "text": "From this position, attempt Shin Removal to Pass. This technique is attempted in 13% of exchanges from this position.",
+      "text": "From this position, attempt Shin Removal to Pass. This technique is attempted in 14% of exchanges from this position.",
       "position": 2
     },
     {
@@ -45,13 +45,13 @@ description: "Gogoplata Control Top means a shin is across your throat. Stay cal
     {
       "@type": "HowToStep",
       "name": "Execute Hand Control to Extract",
-      "text": "From this position, attempt Hand Control to Extract. This technique is attempted in 16% of exchanges from this position.",
+      "text": "From this position, attempt Hand Control to Extract. This technique is attempted in 17% of exchanges from this position.",
       "position": 5
     },
     {
       "@type": "HowToStep",
       "name": "Execute Posture Recovery",
-      "text": "From this position, attempt Posture Recovery. This technique is attempted in 16% of exchanges from this position.",
+      "text": "From this position, attempt Posture Recovery. This technique is attempted in 17% of exchanges from this position.",
       "position": 6
     }
   ],

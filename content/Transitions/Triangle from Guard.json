@@ -39,7 +39,7 @@
       "result": "failure"
     },
     {
-      "to": "Headquarters Position/Top",
+      "to": "Headquarters Position/Bottom",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -457,7 +457,7 @@
       {
         "action": "Stand up explosively while keeping posture low and head turned, using height and hip extension to break the bottom player's high guard structure and deny the triangle lock",
         "when_to_use": "When you feel the bottom player's hip elevation momentarily drop or their grip control weaken, indicating a window where the structural integrity of Mission Control is compromised",
-        "targets_outcome": "Headquarters Position/Top",
+        "targets_outcome": "Headquarters Position/Bottom",
         "if_successful": "Standing breaks the high guard configuration entirely, forcing the bottom player to release the rubber guard and transition to open guard retention. You achieve a standing passing position with initiative",
         "risk": "If the bottom player maintains deep head control during your standing attempt, they can use your upward momentum to accelerate the triangle entry. Failed standing attempts waste significant energy and can leave you more compromised than before"
       },
@@ -479,7 +479,7 @@
         "how": "Extract the trapped arm during the transition window when the bottom player reduces head control to facilitate the leg swing. Rotate the elbow outward and pull through forcefully while the bottom player's grip is split between head control and leg transition. With the arm freed, the shoulder isolation that defines Mission Control is broken, and you can begin systematic posture recovery to return to a standard closed guard top position where passing becomes viable."
       },
       {
-        "outcome": "Headquarters Position/Top",
+        "outcome": "Headquarters Position/Bottom",
         "how": "Time a standing break during a moment of reduced hip elevation or grip fatigue from the bottom player. Drive both feet underneath you and extend hips while keeping head low and turned. The standing motion must be committed and explosive to break through the high guard before the bottom player can adjust. Once standing, immediately step one leg back into headquarters position and begin establishing passing grips before they can re-guard or pull you back into rubber guard."
       }
     ],

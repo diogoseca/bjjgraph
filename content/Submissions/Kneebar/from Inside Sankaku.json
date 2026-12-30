@@ -125,7 +125,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -224,7 +224,7 @@
         "counter": "Counter leg entanglement - opponent reaches for your legs to establish their own leg attack, creating mutual vulnerability",
         "effectiveness": "Low",
         "your_response": "Maintain offensive kneebar pressure while tucking your vulnerable leg away from their reach. Do not press faster to win a race: if they do secure your leg, let the kneebar go and free your own leg first.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -459,7 +459,7 @@
       {
         "action": "Hip escape and guard recovery during transition window",
         "when_to_use": "When any space is created during the attacker's grip transition or positional adjustment",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Full extraction from the leg entanglement and recovery to closed guard or half guard position",
         "risk": "Must maintain heel protection during the escape to prevent the attacker from catching an exposed heel hook mid-escape"
       }
@@ -471,7 +471,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Exploit the grip transition window when the attacker releases heel hook grips to reach for the ankle. Use this moment to straighten leg, extract from the entanglement, and recover to closed guard before the kneebar position is established."
       },
       {

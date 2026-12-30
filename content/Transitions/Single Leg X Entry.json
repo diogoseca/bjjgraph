@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Seated Guard/Top",
+      "to": "Seated Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -168,7 +168,7 @@
         "counter": "Opponent posts their free leg far away creating wide base and drops weight onto your frame",
         "effectiveness": "Low",
         "your_response": "This wide base actually makes them vulnerable to immediate off-balancing because their weight is distributed. Execute your sweep earlier in the sequence, or transition to attacking the posted leg with your outside leg, creating Ashi Garami entry opportunity.",
-        "targets_outcome": "Seated Guard/Top"
+        "targets_outcome": "Seated Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -423,7 +423,7 @@
       {
         "action": "Sprawl forward and drive chest pressure down onto opponent's outside leg frame to flatten their hips",
         "when_to_use": "When opponent has already inserted the inside hook but has not yet elevated their hips or established the outside foot on your hip",
-        "targets_outcome": "Seated Guard/Top",
+        "targets_outcome": "Seated Guard/Bottom",
         "if_successful": "You flatten opponent's guard structure, collapse their frame, and can begin passing sequences from a smash or pressure position",
         "risk": "If opponent is quick, they redirect your forward pressure into a transition to X-Guard or Deep Half Guard using your momentum against you"
       },
@@ -437,7 +437,7 @@
       {
         "action": "Drop your base low and pin opponent's inside leg to the mat with knee pressure before they can insert the hook",
         "when_to_use": "When you recognize the entry early and are close enough to drop weight directly onto their threading leg",
-        "targets_outcome": "Seated Guard/Top",
+        "targets_outcome": "Seated Guard/Bottom",
         "if_successful": "You neutralize the hook threat entirely and establish a passing position with pressure, potentially moving directly to knee slice or headquarters",
         "risk": "Dropping base too early without controlling their grips allows them to pull you into butterfly guard or close their guard around you"
       }
@@ -448,7 +448,7 @@
         "how": "Extract your leg early by backstopping or circling away before the inside hook is established, stripping the ankle grip simultaneously. This resets the exchange to neutral seated guard where you retain standing advantage and passing initiative."
       },
       {
-        "outcome": "Seated Guard/Top",
+        "outcome": "Seated Guard/Bottom",
         "how": "Sprawl forward with committed chest pressure to flatten opponent's hips and collapse their frame structure. Drive your weight through their outside leg frame while controlling their upper body with collar ties. This converts their failed entry attempt into a top pressure passing position where you can immediately begin guard passing sequences."
       }
     ],

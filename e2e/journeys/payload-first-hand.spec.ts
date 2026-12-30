@@ -407,7 +407,7 @@ test("a newcomer is given the introduction's core and one telling, and nobody el
   for (const [who, seed, want] of [
     ["the group without a story", { u: 0.1 }, ["intro"]],
     ["a player", { saved: { "bjj-neural-owner:guest:progress": JSON.stringify({ format: "bjj-progress-owner-v1", owner: { kind: "guest" }, blob: { v: 2, seen: {}, knowledge: { "Mount|Top": { right: 3, seen: 3 } } }, savedAt: 0 }) } }, []],
-    ["a device through with it", { saved: { bjj_onboarding: JSON.stringify({ v: 1, g: "film", d: 1 }) } }, []],
+    ["a device through with it", { saved: { bjj_onboarding: JSON.stringify({ v: 1, g: "watch", d: 1 }) } }, []],
   ] as const) {
     const c = await browser.newContext(); try { expect(await visit(await c.newPage(), seed as any), who).toEqual(want) } finally { await c.close() }
   }

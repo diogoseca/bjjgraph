@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -141,7 +141,7 @@
         "counter": "Opponent immediately extracts leg during grip change by pulling knee to chest",
         "effectiveness": "High",
         "your_response": "Delay grip release until leg triangle is fully secured; if extraction begins, follow the leg with your hips and transition to single leg X-guard or pursue the leg drag pass",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent sits up and establishes frames on your hips during transition",
@@ -153,7 +153,7 @@
         "counter": "Opponent rolls through the transition attempting back take or reversal",
         "effectiveness": "Medium",
         "your_response": "Follow the roll while maintaining leg control, often ending in 50-50 guard or inside sankaku depending on roll direction; be prepared to address counter leg attacks",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent bridges and creates space to recover guard before ashi garami consolidates",
@@ -405,14 +405,14 @@
       {
         "action": "Knee retraction—immediately pull your trapped knee to your chest while posting on your free hand to sit up, preventing the attacker from threading their inside leg deep enough to complete the ashi garami triangle",
         "when_to_use": "As soon as you feel the attacker's hips shifting laterally and their Estima Lock pressure decreasing, before the inside leg thread begins or during its early phase",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "You extract your leg from the entanglement entirely and recover to open guard with both legs free, resetting the engagement from a neutral position",
         "risk": "If the retraction is too slow, the attacker follows your knee with their hips and secures 50-50 guard instead of ashi garami, maintaining leg entanglement"
       },
       {
         "action": "Hip push escape—use your free leg to push forcefully against the attacker's far hip while turning your body away, creating distance that prevents them from closing the leg triangle around your trapped leg",
         "when_to_use": "When the attacker has begun threading their inside leg but has not yet positioned their outside leg to complete the triangle—your free leg must reach their hip before they lock the position",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "The distance created by the hip push allows you to slide your trapped leg free from the incomplete entanglement and recover guard with defensive frames established",
         "risk": "If the push is misdirected or the attacker has already secured the outside leg, your free leg becomes trapped as well, potentially worsening the entanglement"
       },
@@ -426,7 +426,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Extract your trapped leg during the transitional gap by pulling your knee to your chest while the attacker's grips are in flux between Estima Lock and ashi garami configurations. Combine knee retraction with free leg hip push and immediate guard recovery to establish open guard with both legs free and defensive frames in place."
       },
       {

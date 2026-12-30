@@ -70,6 +70,9 @@ async function playToTap(j: any, page: any, maxMoves = 8): Promise<boolean> {
     if (submission) {
       await j.pick(submission); // establish the submission state
       await j.advance(3000);
+      // (a finish further off on the map is reached later: Suloev Stretch from Half Guard after more than these three seconds)
+      const there = () => page.evaluate((t: string) => { const a = (window as any).__neural; return (a.optionIdxs || []).some((i: number) => a.nodes[i].t === t) }, submission);
+      for (let i = 0; i < 40 && !(await there()); i += 1) await j.advance(500);
       await j.pick(submission); // its one Finish action completes the exchange
       await j.advanceUntil("roll_end", 20000);
       return true;
@@ -471,7 +474,7 @@ async function pressNode(page: any, j: any, idx: number) {
       const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s;
       try {
         a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y });
-        return { x, y, ok: a._hover?.idx === k && document.elementFromPoint(x, y) === a.canvas };
+        return { x, y, ok: a._hover?.idx === k && a._onMap(document.elementFromPoint(x, y)) };
       } finally { a._hover = was; }
     }, idx);
     if (p.ok) { await page.mouse.click(p.x, p.y); return; }
@@ -487,7 +490,7 @@ async function pressablePlace(page: any, j: any) {
     const r = await page.evaluate(() => {
       const a = (window as any).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, was = a._hover;
       const here = a.nodes[a.currentPos], skip = new Set([a.currentPos, here?.pi]);
-      const owns = (x: number, y: number) => document.elementFromPoint(x, y) === a.canvas;
+      const owns = (x: number, y: number) => a._onMap(document.elementFromPoint(x, y));
       try {
         for (const n of a.nodes) {
           if (n.ty !== "positions" || skip.has(n.idx) || !a.rsAllows(n)) continue;

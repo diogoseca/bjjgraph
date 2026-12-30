@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Triangle Control/Bottom",
+      "to": "Triangle Control/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -151,7 +151,7 @@
         "counter": "Opponent transitions to triangle as you extract arm by locking legs around head and arm",
         "effectiveness": "High",
         "your_response": "Address leg control first before arm extraction; if triangle starts locking, tuck chin, posture aggressively, and work standard triangle defense by pushing trapped knee",
-        "targets_outcome": "Triangle Control/Bottom"
+        "targets_outcome": "Triangle Control/Top"
       },
       {
         "counter": "Opponent switches to omoplata when you create distance by rotating hips and extending arm",
@@ -392,7 +392,7 @@
       {
         "action": "Transition to triangle by shooting legs up around opponent's head and extracted arm as they begin circular arm withdrawal",
         "when_to_use": "When opponent begins arm extraction phase and creates the arm-plus-head configuration needed for triangle lock",
-        "targets_outcome": "Triangle Control/Bottom",
+        "targets_outcome": "Triangle Control/Top",
         "if_successful": "Locks triangle control with strong finishing angle, opponent must now defend immediate choke threat",
         "risk": "If triangle lock is incomplete, opponent may stack and complete pass with accelerated urgency"
       },
@@ -431,7 +431,7 @@
         "how": "Maintain grip on shin or foot throughout opponent's escape attempt by actively fighting their hand that pushes your knee. Use hip elevation to re-lock the leg configuration before they complete arm extraction. Pull their head down with your free hand to re-break posture whenever they create any vertical space. The key is preventing the escape from progressing past the leg control phase - if you keep your shin anchored across their back, the arm trap remains functional."
       },
       {
-        "outcome": "Triangle Control/Bottom",
+        "outcome": "Triangle Control/Top",
         "how": "Time your triangle entry to the precise moment the opponent begins extracting their trapped arm using circular motion. As their arm withdraws toward their body, shoot your hips up and lock your legs around their head and the withdrawing arm before it clears your chest. The extraction movement naturally creates the one-arm-in, one-arm-out configuration that triangles require. Cut the angle immediately by rotating your hips 30-45 degrees and pull their head down to prevent posture recovery."
       }
     ],

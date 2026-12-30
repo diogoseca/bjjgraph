@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,7 +182,7 @@
         "counter": "Defender explosively turns hips during hook insertion attempt to create space for escape",
         "effectiveness": "High",
         "your_response": "Immediately abandon the hook attempt and reinforce seat belt grip by tightening chest-to-back pressure and following their hip movement with your body. Re-stabilize the seat belt control position before attempting hook insertion again. Chasing the hook during explosive movement risks losing the entire position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Defender reaches back to grab your legs or feet to prevent hook insertion",
@@ -415,7 +415,7 @@
       {
         "action": "Timed hip escape during hook insertion attempt—when the attacker commits to threading a hook, explosively hip escape toward the insertion side to create space and begin turning to face them",
         "when_to_use": "Execute the moment you feel the attacker's base shift as they commit to hook insertion. The attacker's stability is lowest during active hook threading, making this the optimal escape timing window.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You create enough separation to begin turning your hips, recovering to half guard or turtle position before the attacker can re-establish control. The attacker loses their positional advantage.",
         "risk": "Mistiming the escape—moving too early or too late—allows the attacker to insert the hook during your movement and potentially achieve deeper control than they would have from a static insertion."
       },
@@ -429,14 +429,14 @@
       {
         "action": "Explosive bridge and turn when the attacker inserts only one hook—use the single-hook moment as an escape trigger rather than waiting for both hooks",
         "when_to_use": "Immediately after the attacker successfully inserts their first hook but before they can insert the second. One hook provides significantly less hip control than two, making this a viable escape window.",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You exploit the transitional moment to turn into the attacker, recovering to half guard by trapping the inserted hook between your legs as you rotate. The single hook becomes your half guard entanglement.",
         "risk": "If the bridge is insufficient to create turning space, the attacker uses the momentum to insert the second hook faster, completing full back control during your failed escape attempt."
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Exploit the hook insertion window by timing an explosive hip escape to the insertion side the moment the attacker commits to threading their first hook. Their base is temporarily compromised as they shift leg position, and your hip movement creates enough separation to begin turning your hips toward them. As you turn, trap the insertion leg between your legs to establish half guard, converting their offensive transition into a defensive position reset for them."
       }
     ],

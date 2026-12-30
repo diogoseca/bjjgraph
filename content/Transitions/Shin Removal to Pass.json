@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -146,13 +146,13 @@
         "counter": "Opponent transitions to triangle as you extract your head by switching leg configuration",
         "effectiveness": "Medium",
         "your_response": "Keep your extracted shoulder high and immediately posture when head clears; do not allow them to lock the triangle by keeping your arm inside their legs",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent releases gogoplata and recovers to closed guard when they feel escape imminent",
         "effectiveness": "Low",
         "your_response": "This is acceptable as closed guard is far safer than gogoplata; maintain posture and work standard guard passing sequences",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -379,14 +379,14 @@
       {
         "action": "Transition to triangle by switching leg configuration as opponent's head begins lateral extraction movement",
         "when_to_use": "When opponent has successfully loosened the shin position and begun lateral head extraction, making gogoplata finish unlikely",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Catches opponent in triangle choke during the transition, or at minimum forces them to defend the triangle and abandon the pass attempt",
         "risk": "Failed triangle attempt may leave you in open guard with opponent having already cleared the shin, resulting in easier pass to side control"
       },
       {
         "action": "Release gogoplata voluntarily and recover to closed guard before opponent completes the pass",
         "when_to_use": "When shin position is compromised beyond recovery and opponent is clearing the leg but has not yet established side control contact",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Resets to neutral closed guard position where you retain offensive options and avoid being passed to side control",
         "risk": "Minimal risk as closed guard is a safe position, though you surrender the submission attempt and must rebuild offense from guard"
       },
@@ -404,7 +404,7 @@
         "how": "Maintain constant hip elevation and keep foot deeply secured behind their head with both hands controlling your own ankle. When you feel downward hip pressure, counter by engaging your core to drive hips toward the ceiling. When they attempt to address the foot, pull it deeper while simultaneously adjusting shin angle to increase compression. The goal is preventing them from ever reaching the lateral extraction phase."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "When the gogoplata structure is compromised beyond recovery, release the position proactively rather than allowing the pass. Uncross the shin from their throat, immediately close your guard around their waist before they can establish side control, and re-establish posture-breaking grips on their collar or behind their head. This controlled retreat preserves guard position and offensive options."
       }
     ],

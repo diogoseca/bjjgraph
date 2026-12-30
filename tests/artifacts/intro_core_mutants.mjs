@@ -7,15 +7,15 @@ import { join } from "node:path";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 
-const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 9, source = (f) => readFileSync(ROOT + `neural/src/${f}.src.js`, "utf8");
+const ROOT = fileURLToPath(new URL("../../", import.meta.url)), TESTS = 10, source = (f) => readFileSync(ROOT + `neural/src/${f}.src.js`, "utf8");
 // [what breaks, the test that must see it, the text as it is, the text as broken, the file if it is not intro.src.js]
 const M = [
-  ["a try is counted after the file ran", 1, "|| !dev.begin()) return free();", ") return free(); await import(app._appAsset(\"intro-\" + got.g + \".js\")); if (!dev.begin()) return free();"],
+  ["a try is counted after the file ran", 1, "|| !dev.begin()) return free();", ") return free(); await import(app._appAsset(TELLING)); if (!dev.begin()) return free();"],
   ["a file that fails is not told", 2, "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return free();", "return free();"],
   ["a file that fails holds the opening to its limit", 2, "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return free();", "dev.leave(make ? \"busy\" : make === 0 ? \"late\" : \"failed\"); return;"],
   ["a device through with it holds the opening", 2, "if (app.introDone || !g) return free();", "if (app.introDone) return free();"],
   ["the file is not fetched ahead", 3, " document.head.append(ahead);", ""],
-  ["the file runs ahead", 3, "ahead.rel = \"modulepreload\";", "ahead.rel = \"modulepreload\"; import(app._appAsset(\"intro-\" + g + \".js\"));"],
+  ["the file runs ahead", 3, "ahead.rel = \"modulepreload\";", "ahead.rel = \"modulepreload\"; import(app._appAsset(TELLING));"],
   ["`today` fetches a file ahead", 3, "if (g !== \"today\") { const ahead", "{ const ahead"],
   ["`today` holds the opening", 3, "if (!got || got.g === \"today\" || !dev.begin()) return free();", "if (got?.g === \"today\") return; if (!got || !dev.begin()) return free();"],
   ["over a page that starts nothing", 3, "app._refPage || ", ""],
@@ -84,6 +84,8 @@ const M = [
   ["...a move", 8, "app._staged, app._execution?.idx].join", "app._staged].join"],
   ["...another page", 8, "[location.pathname, app.currentPos, app._staged", "[app.currentPos, app._staged"],
   ["...and is told as failed", 8, "dev.leave(make ? \"busy\" : \"failed\")", "dev.leave(\"failed\")"],
+  ["an old name in the address begins a story", 10, "look != null && !NG_INTRO_GROUPS.includes(look)) return free();", "0) return free();"],
+  ["...and one from Settings", 10, "  if (look != null && !NG_INTRO_GROUPS.includes(look)) return;\n", ""],
   ["a story left in the middle is not watched on another page", 9, "const left = dev.since(); if (!app", "const left = dev.owed(); if (!app"],
   ["...nor on the front page", 9, "left = dev.since(), g = dev.coming(left);", "left = dev.owed(), g = dev.coming(left);"],
   ["...nor there once the app has opened by itself", 9, "  if (app.__ngDestroyed || look != null &&", "  if (app.introDone || app.__ngDestroyed || look != null &&"],

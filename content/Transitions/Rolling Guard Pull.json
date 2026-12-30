@@ -32,7 +32,7 @@
       "result": "success"
     },
     {
-      "to": "Standing Position/Top",
+      "to": "Standing Position/Bottom",
       "probability": {
         "gi": 25,
         "nogi": 25
@@ -201,7 +201,7 @@
         "counter": "Opponent steps back and disengages as you initiate the roll",
         "effectiveness": "High",
         "your_response": "Maintain strong grip control throughout the movement and pull them forward as you roll. If they successfully disengage, immediately technical stand up or transition to seated guard and pursue with shin-to-shin or De La Riva entries from seated position.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       },
       {
         "counter": "Opponent sprawls and applies heavy chest pressure during the roll",
@@ -219,7 +219,7 @@
         "counter": "Opponent circles laterally to avoid being caught in guard",
         "effectiveness": "Medium",
         "your_response": "Adjust your rolling angle to follow their movement direction. Use your grip as a tether that limits their lateral escape distance. If they achieve the angle, complete the roll and immediately face them with active feet and grips rather than chasing from a compromised position.",
-        "targets_outcome": "Standing Position/Top"
+        "targets_outcome": "Standing Position/Bottom"
       }
     ],
     "common_errors": [
@@ -426,14 +426,14 @@
       {
         "action": "Strip grips and disengage backward before the roll initiates",
         "when_to_use": "When you recognize the setup cues early: opponent establishes deep grip, begins increasing pull tension, and starts shifting weight backward",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "Opponent falls to their back without guard established, giving you immediate passing or standing advantage",
         "risk": "If you strip grips too late and they have already committed, you may lose your own balance from the pulling momentum"
       },
       {
         "action": "Circle laterally and maintain distance as the roll begins",
         "when_to_use": "When the opponent has already committed to the hip drop and stripping grips is no longer viable, but the roll has not completed",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "You avoid being pulled into guard and end up standing over an opponent who is on their back without established guard hooks",
         "risk": "Circling too slowly allows them to adjust their rolling angle and catch you with hooks as the roll completes"
       },
@@ -447,14 +447,14 @@
       {
         "action": "Post on their hip and establish immediate passing grips as they complete the roll",
         "when_to_use": "When the roll has already completed and you could not prevent it, but they have not yet closed their guard or established hooks",
-        "targets_outcome": "Standing Position/Top",
+        "targets_outcome": "Standing Position/Bottom",
         "if_successful": "You deny guard closure and immediately begin a passing sequence from standing while they are still orienting from the roll",
         "risk": "Delayed response allows them to lock closed guard or establish De La Riva hooks, placing you in their preferred guard game"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Standing Position/Top",
+        "outcome": "Standing Position/Bottom",
         "how": "Strip grips early when you recognize the setup, step backward to break the connection, and force the opponent to fall to their back without guard established. Immediately pressure forward into a passing position or re-engage from standing with grip advantage."
       },
       {

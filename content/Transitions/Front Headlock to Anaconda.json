@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Front Headlock/Bottom",
+      "to": "Front Headlock/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -182,7 +182,7 @@
         "counter": "Opponent rolls through with you and escapes to top position, reversing the exchange",
         "effectiveness": "Medium",
         "your_response": "Prevent by securing figure-four grip completely before rolling. If they begin counter-rolling, keep the grip without squeezing and use your legs to control their hips and prevent their rotation. Close the choke only once both of you are still.",
-        "targets_outcome": "Front Headlock/Bottom"
+        "targets_outcome": "Front Headlock/Top"
       },
       {
         "counter": "Opponent creates space by pushing their hips away during the roll",
@@ -487,7 +487,7 @@
       {
         "action": "Roll through in the same direction as the attacker's intended roll, using the momentum to scramble free or reverse position",
         "when_to_use": "Last-resort option when the roll has begun and the loop is still loose on your neck; if the choke is closed, tap instead. Rather than resisting the roll, accelerate through it to land in a scramble position where the grip loosens.",
-        "targets_outcome": "Front Headlock/Bottom",
+        "targets_outcome": "Front Headlock/Top",
         "if_successful": "The accelerated roll disrupts the attacker's planned finishing position and can create a scramble where you extract your head and arm from the loosened grip",
         "risk": "If the attacker maintains tight grip through the roll, you may end up in a worse finishing position: then tap at once."
       }
@@ -498,7 +498,7 @@
         "how": "Deny the arm trap by keeping near arm clamped tight to body, fight the choking arm wrist to prevent deep threading, then use explosive stand-up or lateral circling to break the attacker's grip configuration and force them back to standard front headlock position where their submission threat is neutralized."
       },
       {
-        "outcome": "Front Headlock/Bottom",
+        "outcome": "Front Headlock/Top",
         "how": "If the grip is partially locked, use aggressive roll-through in the attacker's intended direction to disrupt their finishing position. During the chaotic landing, fight the grip and work to extract your trapped arm and head. Even recovering to front headlock bottom is preferable to being caught in locked anaconda control, as you retain more defensive options from standard front headlock."
       }
     ],

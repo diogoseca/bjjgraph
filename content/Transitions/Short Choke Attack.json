@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Back Control/Bottom",
+      "to": "Back Control/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -154,7 +154,7 @@
         "counter": "Explosive bridge and roll attempt to escape back position entirely",
         "effectiveness": "Medium",
         "your_response": "Absorb the bridge with forward hip pressure; if they roll, follow and maintain back control or transition to mounted Gift Wrap",
-        "targets_outcome": "Back Control/Bottom"
+        "targets_outcome": "Back Control/Top"
       },
       {
         "counter": "Turning toward attacker to face them and reduce choke angle",
@@ -414,14 +414,14 @@
       {
         "action": "Explosive bridge and hip rotation toward the attacker's choking arm side, turning your body to face them while the Gift Wrap is partially loosened during their choke attempt",
         "when_to_use": "When attacker commits their free arm to threading the choke, temporarily reducing their ability to control your hip movement and follow rotational escapes",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "You escape the Gift Wrap entirely and recover to standard back control bottom where both arms are available for defense, or potentially recover to half guard",
         "risk": "Failed bridge wastes significant energy and may flatten you further if attacker absorbs it, worsening your position"
       },
       {
         "action": "Trapped arm recovery by rotating your shoulder forward and shrimping your hips in the same direction while the attacker's attention is divided between maintaining Gift Wrap and threading the choke",
         "when_to_use": "When attacker begins loosening Gift Wrap control to transition to choke setup - the moment of divided attention is your window for arm recovery",
-        "targets_outcome": "Back Control/Bottom",
+        "targets_outcome": "Back Control/Top",
         "if_successful": "Recovered arm restores full defensive capability, converting the situation to standard back control defense where both hands can fight grips and protect neck",
         "risk": "If recovery attempt fails mid-execution, you may expose your neck further as your free arm shifts from chin defense to assist the trapped arm"
       },
@@ -439,7 +439,7 @@
         "how": "Successfully defend the choke through chin tuck and grip fighting, forcing the attacker to reset their submission attempt. While this keeps you in Gift Wrap Bottom, it buys time and forces the attacker to expend energy on repeated failed attempts, creating cumulative opportunities for escape."
       },
       {
-        "outcome": "Back Control/Bottom",
+        "outcome": "Back Control/Top",
         "how": "Use the attacker's divided attention during choke setup to execute explosive bridge and hip rotation or recover the trapped arm. When the attacker commits their free arm to threading the choke, their Gift Wrap control temporarily weakens, creating a window to escape back to standard back control where both arms are available for defense."
       }
     ],

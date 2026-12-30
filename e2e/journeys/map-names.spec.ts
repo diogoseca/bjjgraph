@@ -537,7 +537,8 @@ test.describe("what the pointer is on is named (1440x900)", () => {
         const n = a.nodes[c.opt.idx], o = (window as W).__at(n.idx); if (!o) continue
         const { x, y } = o, cr = c.card.getBoundingClientRect()
         if (written.has(n.idx) || x < 40 || x > a.W - 40 || y < 80 || y > rowTop - 20) continue
-        if (needCard && (cr.left < 0 || cr.right > a.W)) continue
+        // (the pointer must meet the card itself: the row shows a part of its cards, and one past its edge is not under the mouse)
+        if (needCard && (cr.left < 0 || cr.right > a.W || !c.card.contains(document.elementFromPoint(cr.left + cr.width / 2, cr.top + cr.height / 2)))) continue
         out.push({ idx: n.idx, x, y, card: { x: cr.left + cr.width / 2, y: cr.top + cr.height / 2 } })
       }
       return out
@@ -608,7 +609,7 @@ test.describe("a lit node under the mouse is named once (1440x900)", () => {
       const o = await page.evaluate((i) => {
         const a = (window as W).__neural, s = a.W / a.cam.vw, n = a.nodes[i], x = (n.x - a.cam.cx) * s + a.W / 2, y = (a._LY(n) - a.cam.cy) * s + a.H / 2
         const r = a.canvas.getBoundingClientRect()
-        return { x: x + r.left, y: y + r.top, name: a.graphName(n), map: document.elementFromPoint(x + r.left, y + r.top) === a.canvas, named: (a._lastNameBoxes || []).some((b: W) => b.i === i && b.w === "point") }
+        return { x: x + r.left, y: y + r.top, name: a.graphName(n), map: a._onMap(document.elementFromPoint(x + r.left, y + r.top)), named: (a._lastNameBoxes || []).some((b: W) => b.i === i && b.w === "point") }
       }, i)
       if (!o.map || !o.named) continue   // the light names it before the pointer comes (the case the lit pass would repeat)
       expect(await inked(o.name), `${o.name}: lit and located, named once by its light`).toBe(1)
@@ -694,7 +695,7 @@ test.describe("the drawer open on a desktop (1440x900)", () => {
     // place while the camera moves, so an orb sliding wholly under the drawer must take its name with it
     await pullBack(page, 1, last)
     const at = { x: 1100, y: 300 }
-    expect(await page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, at), "the drag starts on the map beside the drawer").toBe(true)
+    expect(await page.evaluate((p) => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), at), "the drag starts on the map beside the drawer").toBe(true)
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     const hid: string[] = []
     let slid = 0
@@ -825,7 +826,7 @@ test.describe("the position's own name (POSNAME, 1440x900)", () => {
     const j = await seat(page, "Standing Position Top", "top")
     // the orchestrator's live repro on v1.278.1 (a fresh guest, Standing top): wheel back three steps over the map, then drag
     // the map by the mouse +480,0, then -960,0, then +480,330; each drag starts on the map (225 until v1.435.0: the row stands 212 px lower now)
-    const onMap = (p: { x: number; y: number }) => page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, p)
+    const onMap = (p: { x: number; y: number }) => page.evaluate((p) => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), p)
     const c = { x: 720, y: 300 }
     expect(await onMap(c), "the wheel turns over the map").toBe(true)
     await page.mouse.move(c.x, c.y)
@@ -843,7 +844,7 @@ test.describe("the position's own name (POSNAME, 1440x900)", () => {
     const seatCovered = await page.evaluate(() => {
       const a = (window as W).__neural, n = a.nodes[a.focusIdx], s = a.W / a.cam.vw, m = a.pairMid(n), r = a.canvas.getBoundingClientRect()
       const x = (m.x - a.cam.cx) * s + a.W / 2 + r.left, y = (m.y - a.cam.cy) * s + a.H / 2 + r.top
-      return { covered: document.elementFromPoint(x, y) !== a.canvas, x: Math.round(x), y: Math.round(y) }
+      return { covered: !a._onMap(document.elementFromPoint(x, y)), x: Math.round(x), y: Math.round(y) }
     })
     expect(seatCovered.covered, `the drags put the seat's orb under a control (the case; orb at ${seatCovered.x},${seatCovered.y})`).toBe(true)
     const r = await audit(page)
@@ -926,7 +927,7 @@ test.describe("a drag (1440x900)", () => {
     // so rightwards the names that left with their orbs were refused under it before their orbs left the canvas (0 back while
     // moving): the rule had no subject again. The drag is mirrored again, from x 1140, 6 px LEFT, the side the index left.
     const at = { x: 1140, y: 330 }
-    expect(await page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, at), "the drag starts on the map").toBe(true)
+    expect(await page.evaluate((p) => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), at), "the drag starts on the map").toBe(true)
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     const rec: W[] = [], off: string[] = []
     for (let k = 1; k <= 240; k++) {

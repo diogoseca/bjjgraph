@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -192,7 +192,7 @@
         "counter": "Opponent hip escapes toward the leg-over side creating space to insert knee",
         "effectiveness": "Medium",
         "your_response": "Follow the hip escape by scooting your hips with their movement to maintain the hip-to-shoulder connection. If they create enough space to insert a knee, abandon S Mount and immediately secure side control or re-establish mount before they recover full half guard.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent frames on your hip with free hand to prevent leg swing completion",
@@ -460,14 +460,14 @@
       {
         "action": "Hip escape toward the leg-over side during transition",
         "when_to_use": "When the attacker commits to the leg swing and cannot easily change direction — timing must coincide with their single-base moment",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough space to insert your knee and recover half guard, completely escaping both high mount and the S Mount entry",
         "risk": "If the hip escape is too slow, the attacker lands in S Mount with your hips displaced, potentially worsening your position"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a hip escape toward the side the attacker is swinging their leg, exploiting the momentary instability when they are on a single knee. Insert your knee before they can re-establish control, recovering to half guard where you have legitimate sweep and escape options."
       },
       {

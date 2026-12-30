@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -170,7 +170,7 @@
         "counter": "Explosive hip escape during leg reconfiguration to extract trapped leg completely",
         "effectiveness": "High",
         "your_response": "Maintain constant leg-to-leg contact and follow their hip movement by scooting your hips toward them. If extraction begins, immediately clamp both legs and abort the transition to retain any control. Consider using an emergency ankle grip to maintain connection even if leg positioning is lost temporarily.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Free leg pummel to prevent inside leg from crossing hip during transition",
@@ -182,7 +182,7 @@
         "counter": "Frame on hips and straighten body to create maximum distance during control changeover",
         "effectiveness": "Medium",
         "your_response": "Follow their body movement by scooting your hips toward them aggressively rather than reaching with arms. Use the transitional ankle grip to prevent their leg from fully extending away. If significant distance forms, prioritize clamping any remaining leg control and accept a loose ashi that requires subsequent consolidation.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Reach for opponent's far leg to disrupt base and attempt counter-entanglement",
@@ -389,14 +389,14 @@
       {
         "action": "Explosive hip escape with free leg frame during the leg reconfiguration window",
         "when_to_use": "The moment you feel the attacker's deeper leg entanglement release and before they establish inside ashi structure—a one to two second window",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You extract your trapped leg completely and recover to half guard, escaping all leg entanglement and eliminating the submission threat",
         "risk": "If mistimed too early or too late, the attacker re-clamps their configuration and you waste energy while remaining trapped in a potentially tighter position"
       },
       {
         "action": "Pummel free leg to block attacker's inside leg from crossing your hip",
         "when_to_use": "During the transition as the attacker attempts to place their inside leg across your hip—intercept and redirect this leg before it establishes the ashi frame",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Without the inside leg across your hip the attacker cannot establish functional inside ashi and continued pummeling creates further escape openings",
         "risk": "If the attacker overpowers the pummel with hip extension they establish inside ashi while your free leg is momentarily out of position"
       },
@@ -410,7 +410,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time your hip escape to coincide with the moment the attacker releases their deeper saddle leg configuration. Frame with your free leg on their hip and push away while simultaneously extracting your trapped leg through the momentary gap in their control. The key is explosive but controlled movement during the one to two second window when their legs are actively reconfiguring and cannot generate full clamping force."
       }
     ],

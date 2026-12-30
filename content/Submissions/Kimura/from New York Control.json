@@ -124,7 +124,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -212,7 +212,7 @@
         "counter": "Posturing up explosively to break New York Control structure and extract the arm",
         "effectiveness": "Medium",
         "your_response": "Tighten leg pressure across their back and pull down with both arms simultaneously. If they partially escape, immediately transition to triangle or gogoplata setup as their posture creates space for leg attacks.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Rolling toward the Kimura side to relieve shoulder pressure",
@@ -493,7 +493,7 @@
       {
         "action": "Drive forward explosively to stack the opponent while circling toward the trapped arm side",
         "when_to_use": "When the attacker begins hip escaping and you still have enough base to generate forward pressure",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Collapses the attacker's angle and removes the space needed for rotational finishing, potentially allowing guard pass",
         "risk": "Forward pressure into New York Control can increase gogoplata and triangle danger if the Kimura grip breaks"
       }
@@ -505,7 +505,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Successfully stack the attacker and collapse their hip escape angle by driving forward while circling toward the trapped arm side, forcing them to abandon the Kimura grip and falling back to closed guard retention"
       }
     ],

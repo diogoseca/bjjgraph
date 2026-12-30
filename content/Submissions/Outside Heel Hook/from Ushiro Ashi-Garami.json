@@ -141,7 +141,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -235,7 +235,7 @@
         "counter": "Full inversion escape—opponent commits to completing rotation to turtle and pulls free",
         "effectiveness": "Medium",
         "your_response": "If entanglement is degrading, immediately follow to back control rather than chasing a deteriorating heel hook. Use the rotational momentum to take the back as they turtle. Only pursue the heel hook if your grip is already established and the finish is imminent.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -483,7 +483,7 @@
       {
         "action": "Counter-entangle the attacker's legs by entering your own ashi-garami with your free leg",
         "when_to_use": "When the attacker releases leg control to focus on heel access, exposing their own legs to counter-attack",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates a leg lock exchange that neutralizes the one-sided attack or forces the attacker to abandon their heel hook to defend",
         "risk": "Attempting counter-entanglement while your own heel is exposed risks being finished during the transition"
       }
@@ -495,7 +495,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully counter the heel hook attempt by clearing your legs before the heel is held and pulling the opponent into your closed guard, converting the leg lock exchange into a guard position"
       },
       {

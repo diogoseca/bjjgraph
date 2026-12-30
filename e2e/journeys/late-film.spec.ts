@@ -88,6 +88,29 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     await expect.poll(async () => { await j.advance(50); const s = await look(page); return [s.pinned, s.film] }, { message: "the second landing shows its film" }).toEqual([false, true])
   })
 
+  // A card file that comes late draws the landing's card anew around its question. The 0.8 s a card waits for its film were counted for each card drawn, not for the landing: with
+  // the moves put away (nothing holds the film back there) the question a player was reading went out of sight again, for 0.8 s with each file.
+  for (const moves of ["on the table", "put away"] as const) test(`a question that stands stays on the screen when a card file comes late, its film later still: the moves ${moves}`, async ({ page }) => {
+    test.setTimeout(90_000)
+    const j = journey(page); let late = false, asked = 0, let_ = () => {}, film_ = () => {}; const file = new Promise<void>((ok) => (let_ = ok)), film = new Promise<void>((ok) => (film_ = ok))
+    await j.boot("/Positions/Mount/Top", { beforeNavigate: async () => {
+      await page.route("**/static/neural/content/*.json", async (route) => { if (late) await film; await route.continue().catch(() => {}) })
+      await page.route("**/static/neural/flashcards/*.json", async (route) => { if (late && ++asked > 1) await file; await route.continue().catch(() => {}) })
+    } })
+    await j.readerLayoutSettled(); if (moves === "put away") await page.evaluate(() => (window as any).__neural.setLayer("hand", false, "x"))
+    late = true; await page.evaluate(() => { void (window as any).__neural._readArticle("/Positions/Side-Control/Top") })
+    const card = () => page.evaluate(() => { const w = window as any, a = w.__neural, q = a._landEl; return { place: a.nodes[a._landIdx]?.t, stands: !!q && q.getClientRects().length > 0 && getComputedStyle(q).visibility === "visible", file: a._filmPending(), same: q === w.__card, hidden: w.__hidden } })
+    await expect.poll(async () => { await j.advance(100); return card() }, { message: "premise: the card stands, its film's file still to come", timeout: 20_000 }).toMatchObject({ place: "Side Control Top", stands: true, file: true })
+    await page.waitForTimeout(300); expect(asked, "premise: a card file is still to come").toBeGreaterThan(1)
+    await page.evaluate(() => {
+      const w = window as any, a = w.__neural; w.__card = a._landEl; w.__hidden = 0
+      const look = () => { const q = a._landEl; if (!q || getComputedStyle(q).visibility !== "visible" || !q.getClientRects().length) w.__hidden++; requestAnimationFrame(() => setTimeout(look)) }; look()
+    })
+    let_(); await expect.poll(async () => { await j.advance(50); return (await card()).same }, { message: "premise: the late file draws the card anew", timeout: 15_000 }).toBe(false)
+    for (let i = 0; i < 15; i++) { await j.advance(100); await page.waitForTimeout(100) }
+    expect(await card(), "it was on the screen in every frame").toMatchObject({ stands: true, file: true, hidden: 0 }); film_()
+  })
+
   test("an article that never comes holds the hand back once: the next landings in the same place show it at once, with their film", async ({ page }) => {
     test.setTimeout(90_000)
     const j = journey(page)

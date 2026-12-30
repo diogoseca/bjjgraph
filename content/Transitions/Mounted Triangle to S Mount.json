@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -177,7 +177,7 @@
         "counter": "Opponent bridges explosively when the triangle lock is released during step 3",
         "effectiveness": "High",
         "your_response": "Absorb the bridge by posting your head-side foot wide and driving your weight down through the hip-to-shoulder connection. If the bridge is too powerful, immediately abandon the transition and remount to high mount or standard mount to maintain top position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent yanks the trapped arm free during the leg repositioning window",
@@ -189,7 +189,7 @@
         "counter": "Opponent hip escapes toward your legs during the transition creating distance",
         "effectiveness": "Medium",
         "your_response": "Follow their hip movement by scooting your hips to maintain the shoulder connection. If significant space opens, drive your weight forward to recollapse the distance. Their hip escape direction actually helps your transition since it moves their body underneath your repositioning legs.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent frames against your hip with their free arm to prevent S mount settling",
@@ -426,7 +426,7 @@
       {
         "action": "Explosive bridge timed to the triangle unlock moment",
         "when_to_use": "The instant you feel the triangle ankle lock release and the attacker's legs separate from the locked configuration",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "The bridge disrupts the attacker's base during leg repositioning, creating enough space to insert a knee and recover half guard or potentially escape mount entirely",
         "risk": "If mistimed or the attacker has already settled S mount, the bridge wastes energy and may extend the trapped arm into a more vulnerable position"
       },
@@ -447,14 +447,14 @@
       {
         "action": "Hip escape toward the attacker's repositioning legs during the transition window",
         "when_to_use": "Simultaneously with or immediately after the triangle unlock, moving hips away from the attacker's settling direction",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough distance to insert a knee shield and recover half guard before the attacker can consolidate S mount control",
         "risk": "Hip escape without arm extraction may drag the trapped arm into a worse position, and insufficient distance risks the attacker following your movement and completing S mount anyway"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge or hip escape to the precise moment the attacker unlocks the triangle and begins repositioning legs. The brief window of reduced control during leg movement allows you to create enough space to insert your knee between bodies and establish half guard. Combine the bridge with pulling the trapped arm back toward your body to maximize the disruption."
       },
       {

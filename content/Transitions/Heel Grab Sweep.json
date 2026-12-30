@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Single Leg X-Guard/Top",
+      "to": "Single Leg X-Guard/Bottom",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -175,7 +175,7 @@
         "counter": "Opponent circles their trapped leg and extracts it from your X-hook before you can execute",
         "effectiveness": "Low",
         "your_response": "Follow their leg movement and immediately transition to De La Riva Guard or Reverse De La Riva Guard, maintaining leg contact and attacking with sweeps from the new guard configuration",
-        "targets_outcome": "Single Leg X-Guard/Top"
+        "targets_outcome": "Single Leg X-Guard/Bottom"
       },
       {
         "counter": "Opponent posts their hand on the mat behind them to prevent falling backward from the sweep",
@@ -442,7 +442,7 @@
       {
         "action": "Circle your trapped leg to extract it from the X-hook configuration before the sweep can be executed, rotating your knee outward to break the hook connection",
         "when_to_use": "When the opponent's X-hook is not fully deep behind your knee and you detect a gap in their control",
-        "targets_outcome": "Single Leg X-Guard/Top",
+        "targets_outcome": "Single Leg X-Guard/Bottom",
         "if_successful": "Full extraction from Single Leg X Guard, allowing you to establish a passing position from standing",
         "risk": "Failed extraction attempt may tighten the opponent's hooks and accelerate their sweep timing"
       }
@@ -453,7 +453,7 @@
         "how": "Strip the opponent's heel grips early and maintain your base while systematically working to remove their X-hook. Address the bottom hook first through knee alignment and pressure, then clear the top hook and extract your leg to begin passing. This keeps you in top position within the guard while progressively weakening their control."
       },
       {
-        "outcome": "Single Leg X-Guard/Top",
+        "outcome": "Single Leg X-Guard/Bottom",
         "how": "Successfully extract your trapped leg by circling your knee outward when the opponent's hook connection has a gap, or by systematically clearing both hooks through pressure and angle changes. Once free, immediately establish a passing position such as headquarters or combat base before they can re-entangle your legs."
       }
     ],

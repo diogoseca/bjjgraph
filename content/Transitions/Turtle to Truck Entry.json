@@ -32,7 +32,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -178,7 +178,7 @@
         "counter": "Opponent stands up to both feet in a wrestler's stance before you can establish the hook",
         "effectiveness": "Medium",
         "your_response": "Maintain grip on their far leg and use it as a trip anchor while driving forward to return them to turtle. If they fully stand, transition to a body lock or single leg position. The standing posture is less stable than turtle for resisting your weight, so driving forward is often effective at collapsing them back down.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -460,7 +460,7 @@
       {
         "action": "Explosive granby roll: perform a forward shoulder roll away from the attacker's threading side, using rotational momentum to disrupt the leg insertion angle and potentially recover guard",
         "when_to_use": "When the attacker has committed their weight to the perpendicular position and their hips are driving against your near hip, limiting their ability to follow lateral movement",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You escape the turtle position entirely, recovering to half guard or closed guard while the attacker's threading attempt is disrupted by your rotation",
         "risk": "The attacker may follow the roll and complete the hook thread from the opposite angle, or transition to back control during the rotation if they maintain chest contact"
       },
@@ -478,7 +478,7 @@
         "how": "Deny the initial hook thread through early recognition and explosive reaction. Use sit-back, far leg extraction, or elbow block to prevent the attacker from establishing the far leg grip or threading their near-side leg. Maintaining a tight defensive turtle with rearward weight distribution is the foundation. Once the entry is stuffed, the attacker returns to standard turtle top and you can proceed with normal turtle escapes."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Execute a well-timed granby roll or sit-through when the attacker commits to the perpendicular position. Their lateral weight commitment makes it difficult to follow your rotational movement. Thread your legs around one of their legs during the recovery to establish half guard, which is a significant positional improvement from turtle bottom and removes all Truck entry threats."
       }
     ],

@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -182,7 +182,7 @@
         "counter": "Opponent postures hard as you create angle, regaining base and beginning guard pass",
         "effectiveness": "Medium",
         "your_response": "Immediately transition to omoplata or overhead sweep using the momentum from their posture recovery, or switch to opposite side triangle setup",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Opponent circles away from triangle side preventing leg throw",
@@ -194,7 +194,7 @@
         "counter": "Opponent stacks weight forward during leg throw to crush setup and initiate pass",
         "effectiveness": "Low",
         "your_response": "Use their forward pressure to execute pendulum sweep to mount, or accept the stack position and transition to overhead sweep variations while maintaining leg control",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -492,7 +492,7 @@
       {
         "action": "Stack and drive forward — as opponent creates angle and begins leg throw, drive your weight forward and upward, stacking their hips over their shoulders to compress their body and prevent the leg from completing its arc over your shoulder",
         "when_to_use": "When opponent has achieved angle and the leg throw is imminent or in progress — stacking reduces the space available for the leg to clear your shoulder and compresses their offensive structure",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Opponent's triangle setup is crushed under your weight, their angle is neutralized, and you can begin working to pass from the stacked position or reset to standard closed guard top",
         "risk": "Committed forward drive can be redirected into pendulum sweep if opponent abandons triangle and uses your momentum against you, or they may transition to omoplata from the stacked angle"
       },
@@ -517,7 +517,7 @@
         "how": "Maintain or recover posture before the opponent can complete the setup sequence. Keep elbows tight to ribs, retract any isolated arm immediately, and use hands on hips to frame against posture-breaking attempts. Deny the angle by controlling opponent's hip movement. The earlier you interrupt the setup chain, the more likely you return to neutral closed guard top position with minimal energy expenditure."
       },
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "When the opponent over-commits to the triangle setup — particularly during angle creation or leg throw — exploit the momentary opening of their guard to initiate a guard pass. Stack their hips as they attempt the leg throw, then drive forward to begin a passing sequence. Alternatively, use the moment when they uncross their ankles for the setup to begin your own guard opening sequence. The counter opportunity arises specifically because the triangle setup requires them to open their closed guard, creating the space you need to advance."
       }
     ],

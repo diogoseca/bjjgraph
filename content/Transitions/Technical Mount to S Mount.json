@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -187,7 +187,7 @@
         "counter": "Opponent bridges explosively during the mid-rotation instability, attempting to reverse position",
         "effectiveness": "Medium",
         "your_response": "Ride the bridge by staying heavy on your posted leg and keeping your center of gravity low. Use their upward momentum to accelerate your rotation into S Mount. If the bridge is powerful enough to displace you, prioritize maintaining arm control and landing in a recoverable position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent frames against your hip with their free arm to block the rotation path",
@@ -430,7 +430,7 @@
       {
         "action": "Timed bridge during mid-rotation weight shift to displace the opponent and reverse position",
         "when_to_use": "When the opponent is mid-rotation with weight transitioning between Technical Mount and S Mount base, creating a moment of compromised balance",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Opponent loses top position during the unstable mid-rotation phase, allowing recovery to half guard or potentially achieving full reversal",
         "risk": "If bridge is mistimed or insufficient, the opponent uses the upward momentum to accelerate their rotation and may reach S Mount faster"
       },
@@ -451,7 +451,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time an explosive bridge to coincide with the opponent's mid-rotation weight shift. As their balance is compromised between Technical Mount and S Mount base positions, drive hips upward and toward their posted leg side to displace them. Follow the bridge by immediately hip escaping and inserting a knee to recover half guard."
       },
       {

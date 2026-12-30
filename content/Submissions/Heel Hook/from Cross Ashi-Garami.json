@@ -136,7 +136,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 19,
         "nogi": 19
@@ -236,7 +236,7 @@
         "counter": "Counter leg entanglement - defender threads their free leg to enter their own ashi garami",
         "effectiveness": "High",
         "your_response": "Stop their counter-entanglement with your legs first; the heel hook keeps its slow pace. If their counter-entanglement is established, do not race them to the finish: disengage and reset.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -520,14 +520,14 @@
       {
         "action": "Counter-entanglement entry - thread your free leg around the attacker's exposed inside leg to enter your own ashi garami",
         "when_to_use": "When the attacker adjusts their position or loosens their leg control, exposing their inside leg",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Changes the dynamic from pure defense to a mutual leg attack exchange where both players have submission threats",
         "risk": "If the attacker has a strong heel grip already, attempting counter-entanglement may expose you to the finish during the transition"
       },
       {
         "action": "Spinning escape - rotate your entire body in the direction of the heel hook to relieve rotational pressure and extract your leg",
         "when_to_use": "When the attacker's cross configuration loosens or you feel their outside leg slide during a grip adjustment, and only before your heel turns. Once it turns, do not spin: tap at once",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Extracts your leg from the entanglement and allows recovery to guard position",
         "risk": "If timed poorly with the attacker's cross still tight, your spin feeds rotational force directly into the heel hook"
       }
@@ -539,7 +539,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Successfully extract your leg from the entanglement through spinning escape or leg clearing when the attacker's cross loosens. Immediately close your guard to prevent re-entry into leg attacks."
       },
       {

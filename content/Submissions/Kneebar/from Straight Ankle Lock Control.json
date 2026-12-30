@@ -126,7 +126,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -237,7 +237,7 @@
         "counter": "Opponent stands up explosively and attempts to stack or slam to break the control",
         "effectiveness": "Low",
         "your_response": "Do not hang your weight from the leg: when they stand, the knee straightens under you both. Keep the thigh grip and your knees closed without pushing your hips, and bring them down slowly. If they lift you or start to stack or slam, let the leg go.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -489,7 +489,7 @@
       {
         "action": "Free leg push and standing escape - use your free leg to push the attacker's hips away while standing up",
         "when_to_use": "When the attacker's leg triangle is incomplete and their hip connection to your knee is loose",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Creates enough distance to extract your leg entirely and recover to standing or top position",
         "risk": "Standing with a partially trapped leg can result in the attacker using your upward momentum against you"
       },
@@ -508,7 +508,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Use the free leg push and standing escape to create enough distance to extract your trapped leg completely, then recover to a top position where you can establish closed guard or begin passing"
       },
       {

@@ -129,7 +129,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 12,
         "nogi": 12
@@ -235,13 +235,13 @@
         "counter": "Turning toward the choking arm while hip escaping to slide hips to the mat",
         "effectiveness": "Medium",
         "your_response": "Drive the choking-side hook deeper to block their hip rotation and increase chest pressure to prevent the turn. If they create a partial angle, follow their rotation with your body to maintain back exposure and re-square your chest behind them before they complete the turn.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Stripping the bottom hook while defending neck to initiate back escape",
         "effectiveness": "Low",
         "your_response": "Immediately re-insert the cleared hook or transition to body triangle to restore lower body control. Their hands leaving neck defense to fight hooks creates a direct window to advance the choking arm deeper — punish the hook strip by threading the forearm under the now-exposed chin.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -518,14 +518,14 @@
       {
         "action": "Turn toward the choking arm while hip escaping to the mat — rotate your body to face the attacker while sliding hips to the floor",
         "when_to_use": "When the attacker's hooks are shallow or one hook is cleared, and you have managed to weaken the seat belt grip through hand fighting. Do not attempt this with both hooks deep.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Converts back control into a guard position where the choke threat is eliminated and you can work to recover a neutral or advantageous position",
         "risk": "If hooks remain deep, the turn stalls and you expose your neck at a worse angle. The attacker may transition to mount if they release hooks to follow your rotation. If the figure-four locks, tap."
       },
       {
         "action": "Strip the bottom hook while maintaining neck defense — use your legs to clear the attacker's lower hook to create hip mobility for escape",
         "when_to_use": "When the attacker is focused on upper body choke mechanics and their bottom hook is relatively shallow. Clearing the bottom hook enables hip escape sequences.",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Removes the lower body anchor that prevents hip rotation, enabling you to complete the turn and face the attacker for guard recovery",
         "risk": "Moving your hands to fight hooks exposes the neck to the choking arm. Only address hooks when neck defense is momentarily secure. If the figure-four locks, tap."
       }
@@ -537,7 +537,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Break or weaken the seat belt grip through systematic hand fighting, clear at least one hook using hip movement, then turn to face the attacker while pulling them into your closed guard. This fully eliminates the back control threat and puts you in a neutral guard position."
       },
       {

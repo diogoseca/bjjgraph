@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -193,7 +193,7 @@
         "counter": "Opponent strips both sleeve grips simultaneously during the threading attempt using explosive grip breaks",
         "effectiveness": "High",
         "your_response": "Immediately post feet on hips to maintain distance, hip escape to create angle, and re-establish grips or transition to feet-on-hips guard for recovery",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent circles laterally toward the threading side to flatten the lasso angle and prevent shin crossing",
@@ -414,7 +414,7 @@
       {
         "action": "Strip both sleeve grips simultaneously by posting hands on opponent's hips and driving backward with posture",
         "when_to_use": "When the bottom player commits both arms to pulling and their feet are transitioning off your hips during the threading setup phase",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Completely breaks the bottom player's grip system, leaving them in open guard without sleeve controls while you maintain top position with full passing initiative",
         "risk": "If the grip break fails, you may have compromised your own posture and arm positioning without gaining positional advantage"
       },
@@ -428,7 +428,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Time your grip break to coincide with the threading attempt when the bottom player has committed their leg to the transition and temporarily reduced their foot frames on your body. Strip both sleeve grips and immediately establish your own passing grips on their legs before they can recover controls."
       },
       {

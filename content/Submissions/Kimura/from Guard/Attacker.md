@@ -287,7 +287,7 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 |--------|----------|-------------|
 | Success | [[game-over]] | 60% |
 | Failure | [[Positions/Closed Guard]] | 25% |
-| Counter | [[Positions/Side Control]] | 15% |
+| Counter | [[Positions/Open Guard]] | 15% |
 
 
 </section>
@@ -300,9 +300,9 @@ The Kimura from Guard is a fundamental shoulder lock that can be applied from mu
 
 - **Grabbing their own belt, gi, or pants to prevent figure-four completion** (Effectiveness: High) - Your Response: Hold the lock still, peel their defensive grip open and stop the moment it opens, or transition to triangle choke, omoplata, or hip bump sweep while maintaining wrist control. The grip itself weakens their base for sweeping. → Leads to [[Positions/Closed Guard]]
 - **Rolling forward over their trapped shoulder to relieve pressure** (Effectiveness: Medium) - Your Response: Follow the roll with the grip closed but without turning the arm, and transition to mounted Kimura or take the back during their roll attempt. Alternatively, extend your legs and maintain the angle to prevent the roll from completing, then go on slowly once they lie still. → Leads to [[Positions/Closed Guard]]
-- **Posturing up and creating distance to pull the arm free** (Effectiveness: High) - Your Response: Use your legs to pull them back down while maintaining the figure-four grip. If they create significant distance, transition to hip bump sweep or use the Kimura grip to off-balance them forward into alternative attacks. → Leads to [[Positions/Side Control]]
+- **Posturing up and creating distance to pull the arm free** (Effectiveness: High) - Your Response: Use your legs to pull them back down while maintaining the figure-four grip. If they create significant distance, transition to hip bump sweep or use the Kimura grip to off-balance them forward into alternative attacks. → Leads to [[Positions/Open Guard]]
 - **Turning their thumb up and pointing the hand toward the ceiling (resisting internal rotation) to reduce shoulder pressure** (Effectiveness: Medium) - Your Response: Keep the lock closed and do not drive harder against the resistance: when it gives way, the whole turn lands on the shoulder. If they rigidly resist the internal rotation, transition to straight armbar or adjust your angle to reestablish the internal-rotation leverage behind their back. → Leads to [[Positions/Closed Guard]]
-- **Stacking forward and driving their shoulder toward the mat** (Effectiveness: Low) - Your Response: Use the stack momentum to sweep them over to side control or mount while keeping the Kimura grip closed without turning the arm. The forward stack actually helps you execute a reversal if you follow their momentum. → Leads to [[Positions/Side Control]]
+- **Stacking forward and driving their shoulder toward the mat** (Effectiveness: Low) - Your Response: Use the stack momentum to sweep them over to side control or mount while keeping the Kimura grip closed without turning the arm. The forward stack actually helps you execute a reversal if you follow their momentum. → Leads to [[Positions/Open Guard]]
 
 
 </section>

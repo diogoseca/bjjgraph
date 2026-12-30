@@ -170,7 +170,7 @@ const points = (page: Page, skip: number[] = []) => page.evaluate((skip) => {
   const P = (n: W) => ({ x: rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y: rect.top + a.H / 2 + (LY(n) - a.cam.cy) * s })
   const inView = (p: W) => p.x > 24 && p.y > 70 && p.x < innerWidth - 24 && p.y < innerHeight - 24
   const picks = (p: W) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: p.x, clientY: p.y }); return a._hover && a._hover.idx >= 0 ? a._hover.idx : -1 }
-  const owns = (p: W) => document.elementFromPoint(p.x, p.y) === a.canvas
+  const owns = (p: W) => a._onMap(document.elementFromPoint(p.x, p.y))
   // another place: a thumb's distance (24 px) from every control as well (v1.401.0, as map-cloze-look.spec.ts): the search icon
   // stands in the map's left column under the drawer button (the owner's lab "medal" #30), and a tap 9 px under it went to it
   // (Chromium's touch adjustment), so "the press landed on the map" failed at 390x631 for a place at (48, 115)
@@ -313,7 +313,7 @@ const ROLL: Moment[] = [
   } },
   { name: "between turns (your move travelling)", files: "Last rolls", go: async (page, j) => {
     await myMove(page, j); await j.advance(250)
-    expect(await page.evaluate(() => { const a = (window as W).__neural; return a.activeMove?.verb === "Attacking" && !!a.pulse && !a.pulse.done }), "premise: your move in flight").toBe(true)
+    expect(await page.evaluate(() => { const a = (window as W).__neural; return /^Att(ack|empt)ing$/.test(a.activeMove?.verb) && !!a.pulse && !a.pulse.done }), "premise: your move in flight").toBe(true)
   } },
   { name: "his turn", files: "Last rolls", go: async (page, j) => {
     await myMove(page, j)
@@ -357,7 +357,7 @@ const ROLL: Moment[] = [
 async function press(page: Page, touch: boolean, p: { x: number; y: number }) {
   await page.evaluate(() => {
     const w = window as W; w.__escDown = null
-    addEventListener("pointerdown", (e) => { const t = e.target as W; w.__escDown = t === w.__neural.canvas ? "canvas" : `${t?.tagName}.${String(t?.className || "").slice(0, 40)}` }, { capture: true, once: true })
+    addEventListener("pointerdown", (e) => { const t = e.target as W; w.__escDown = w.__neural._onMap(t) ? "canvas" : `${t?.tagName}.${String(t?.className || "").slice(0, 40)}` }, { capture: true, once: true })
   })
   if (touch) await page.touchscreen.tap(p.x, p.y); else await page.mouse.click(p.x, p.y)
   expect(await page.evaluate(() => (window as W).__escDown), `premise: the press at (${Math.round(p.x)}, ${Math.round(p.y)}) landed on the map`).toBe("canvas")

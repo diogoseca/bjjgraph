@@ -130,7 +130,7 @@ The position operates on the principle that the figure-four grip isolates the sh
 |--------|----------|-------------|
 | Success | [[game-over]] | 60% |
 | Failure | [[Positions/Closed Guard]] | 25% |
-| Counter | [[Positions/Side Control]] | 15% |
+| Counter | [[Positions/Open Guard]] | 15% |
 
 
 </section>

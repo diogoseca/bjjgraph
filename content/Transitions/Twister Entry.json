@@ -33,7 +33,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -163,7 +163,7 @@
         "counter": "Opponent sits through explosively toward your legs before the hook penetrates, turning to face you and recovering to half guard or closed guard",
         "effectiveness": "Medium",
         "your_response": "Follow their sit-through by driving your chest weight into them as they turn and immediately threatening the guillotine choke or front headlock from the new angle. If they complete the turn, you have the option to re-establish cross body ride by sprawling and circling to their back. Their sit-through momentum can also be redirected into a rolling back take.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent grabs their own far-side knee or ankle to prevent the figure-four from completing after the initial hook is threaded",
@@ -175,7 +175,7 @@
         "counter": "Opponent performs a granby roll as they feel the hook entering, using rotational momentum to clear the entanglement and recover guard",
         "effectiveness": "Medium",
         "your_response": "Ride the granby roll by maintaining chest contact and following their rotation with your body. During the roll, your hook often deepens naturally due to the rotational movement. Drive your weight into them as the roll completes to flatten them and secure the figure-four from the new angle. The granby actually accelerates your entry if you stay connected.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -405,7 +405,7 @@
       {
         "action": "Explosive sit-through toward the attacker's legs, turning your hips to face them and recovering to half guard before the hook anchors",
         "when_to_use": "When you feel the initial hook contact between your thighs but before it crosses your centerline and the figure-four begins",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You escape the turtle-bottom position entirely and recover to half guard where you have established defensive and offensive options against the now-top player",
         "risk": "Failed sit-through with partial hook insertion can accelerate the Twister entry if the attacker follows your rotation and the hook deepens during your turn"
       },
@@ -419,7 +419,7 @@
       {
         "action": "Turn into the attacker by rotating your entire body toward them, aligning your spine to eliminate rotation and working to insert a knee shield for half guard recovery",
         "when_to_use": "When the figure-four is locked and spinal rotation has begun — this is the last-resort escape before the position becomes fully consolidated",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Spinal rotation is neutralized by turning to face the attacker, and you recover to half guard or open guard where the Twister threat is eliminated",
         "risk": "Turning into the attacker while the figure-four is locked can expose your neck to guillotine or front headlock attacks from the new angle"
       }
@@ -430,7 +430,7 @@
         "how": "Prevent the hook from threading by clamping knees together early and maintaining tight turtle structure. If the initial hook enters but the figure-four is not yet locked, use explosive leg straightening to eject the single hook before it anchors. Combine knee clamping with backward hip drive to deny the attacker the threading angle they need. Success here returns the exchange to standard cross body ride where you have more defensive options available."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Execute an explosive sit-through toward the attacker's legs as soon as you recognize the Twister entry attempt, turning your hips to face them before the hook penetrates deep enough for the figure-four. Alternatively, if the figure-four is partially established, turn your entire body into the attacker to eliminate spinal rotation and work a knee shield between your bodies to establish half guard. Half guard recovery is the preferred outcome when the hook has already threaded, as it completely removes you from the Twister system and places you in a position with established offensive and defensive pathways."
       }
     ],

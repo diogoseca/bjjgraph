@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -161,7 +161,7 @@
         "counter": "Opponent attempts leg recovery by pulling knee to chest",
         "effectiveness": "Medium",
         "your_response": "Drive your knee across their thigh to pin it down while establishing knee on belly. Use your grip hand to push their recovering knee away or transition to leg weave control.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent sits up aggressively toward you during transition",
@@ -413,14 +413,14 @@
       {
         "action": "Frame on hip and recover knee to chest as opponent releases leg grip",
         "when_to_use": "The instant you feel the opponent's grip on your leg loosen or their weight shift forward, before the knee reaches your belly",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You pull your knee between your bodies and re-establish half guard with knee shield, returning to a manageable defensive position",
         "risk": "If too slow, your knee recovery gets pinned by their transitioning knee and you end up in knee on belly with your arm extended"
       },
       {
         "action": "Hip escape toward opponent's posting foot and insert knee shield",
         "when_to_use": "When the opponent's knee has begun its path to your belly but has not yet settled with full weight—you still have space to move your hips",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Your hip escape collapses their base on the posting foot side and your knee shield prevents the knee from advancing, recovering to half guard",
         "risk": "If your hip escape goes the wrong direction (away from posting foot), you create more space for their knee and may give up mount instead"
       },
@@ -441,7 +441,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Recover your trapped leg by pulling your knee to your chest the instant you feel the opponent's leg grip release. Combine with a hip escape toward their posting foot and insert your knee between your bodies to establish knee shield half guard. The grip switch window is your best opportunity because your opponent has temporarily abandoned leg control."
       },
       {

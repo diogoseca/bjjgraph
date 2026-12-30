@@ -23,7 +23,7 @@ export const boxes = (page: Page) => page.evaluate(() => {
  *  3x the pick's reach is brought under `p`. `only`: place one of these nodes (by index) and no other. Returns what is there, or null. */
 export const place = (page: Page, p: { x: number; y: number }, on: "canvas" | "x", bare = false, minLift = 0, only: number[] | null = null) => page.evaluate(([p, on, bare, minLift, only]) => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), here = a.nodes[a.currentPos], keep = { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw }
-  const sc = () => a.W / a.cam.vw, own = () => { const el = document.elementFromPoint(p.x, p.y); return on === "x" ? !!el?.closest("[data-land-close]") : el === a.canvas }
+  const sc = () => a.W / a.cam.vw, own = () => { const el = document.elementFromPoint(p.x, p.y); return on === "x" ? !!el?.closest("[data-land-close]") : a._onMap(el) }
   const at = (wx: number, wy: number) => { a.cam.cx = wx - (p.x - c.left - a.W / 2) / sc(); a.cam.cy = wy - (p.y - c.top - a.H / 2) / sc(); a.draw() }
   const drawnNear = (wx: number, wy: number, r: number, but = -1) => a.nodes.some((m: W) => m.idx !== but && a.rsAllowsIdx(m.idx) && Math.hypot(m.x - wx, a._LY(m) - wy) * sc() < r)
   if (bare) {
@@ -61,7 +61,7 @@ export async function tapAt(page: Page, j: J, p: { x: number; y: number }, r = 0
     w.__xt = null
     document.addEventListener("pointerdown", (e) => {
       const t = e.target as Element
-      if (w.__xt == null) w.__xt = { x: !!t.closest?.("[data-land-close]"), canvas: t === a.canvas, el: t.tagName + "." + String((t as W).className || "").slice(0, 24), type: e.pointerType, px: e.clientX, py: e.clientY }
+      if (w.__xt == null) w.__xt = { x: !!t.closest?.("[data-land-close]"), canvas: a._onMap(t), el: t.tagName + "." + String((t as W).className || "").slice(0, 24), type: e.pointerType, px: e.clientX, py: e.clientY }
     }, { capture: true, once: true })
     return (a.beats || []).length
   })

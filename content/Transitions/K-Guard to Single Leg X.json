@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -187,7 +187,7 @@
         "counter": "Opponent backsteps immediately upon recognizing hook reconfiguration, extracting trapped leg before SLX is established",
         "effectiveness": "High",
         "your_response": "Follow their backstep by maintaining ankle connection and transitioning to seated guard or De La Riva hook on their stepping leg. If you maintain any hook connection during the backstep, continue pursuing SLX on the new angle.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent drives heavy forward pressure to flatten hooks before you can complete the transition to SLX",
@@ -412,7 +412,7 @@
       {
         "action": "Backstep to clear trapped leg before SLX is established",
         "when_to_use": "When you recognize the early stages of hook reconfiguration and still have mobility in your trapped leg to step backward and clear the developing ankle wrap",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "You disengage from the leg entanglement entirely and establish open guard top position with passing opportunities",
         "risk": "If timed poorly, the backstep provides the exact space the bottom player needs to complete the SLX entry on your retreating leg"
       },
@@ -440,7 +440,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Time a backstep to coincide with the bottom player's hook release phase when their leg connection is weakest. Step your trapped leg backward and clear it completely from their developing wrap before they can tighten. Immediately establish distance and begin passing from the superior open guard top position."
       },
       {

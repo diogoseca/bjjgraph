@@ -143,7 +143,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 14,
         "nogi": 14
@@ -225,7 +225,7 @@
         "counter": "Arm extraction during the leg reconfiguration",
         "effectiveness": "Medium",
         "your_response": "If the opponent begins pulling their trapped arm free during the switch, immediately clamp your legs tight to trap the arm and consider transitioning to a back take or omoplata rather than forcing the inverted triangle with a loose arm. The arm extraction attempt often exposes the opponent's back.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Stacking and driving forward during hip rotation",
@@ -237,7 +237,7 @@
         "counter": "Turning away and attempting to spin out of the triangle",
         "effectiveness": "Medium",
         "your_response": "If the opponent turns away during the transition, follow their rotation without squeezing and consider whether the standard triangle angle has reopened. Their turning motion can sometimes realign them perfectly for the original choke, giving you two finishing angles to choose from based on their defensive direction.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -504,7 +504,7 @@
       {
         "action": "Arm extraction during leg reconfiguration",
         "when_to_use": "When the attacker's legs are in transition between standard and inverted figure-four and the arm trap is momentarily loose",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Freeing the trapped arm removes the bilateral compression mechanism, allowing you to posture up and escape to closed guard top",
         "risk": "The arm extraction attempt may expose your back if the attacker reads the movement and transitions to a back take"
       },
@@ -518,7 +518,7 @@
       {
         "action": "Circle toward the inverted side and pass",
         "when_to_use": "When the inverted lock is partially established but not yet fully tightened, walk your knees toward the side the attacker rotated to",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "Circling toward the inverted side reduces the choking angle and creates an opportunity to stack and pass through the weakened triangle",
         "risk": "Moving in the wrong direction can tighten the inverted angle and accelerate the submission. Once both sides of your neck are pressed, stop and tap."
       }
@@ -530,7 +530,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Exploit the transition window during the attacker's hip rotation by either extracting the trapped arm when the leg configuration is loose or posturing up before the inverted figure-four is locked, then settle into closed guard top with defensive posture established"
       }
     ],

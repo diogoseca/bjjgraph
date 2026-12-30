@@ -117,7 +117,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -193,7 +193,7 @@
         "counter": "Opponent sits back to half guard or closed guard during grip transition",
         "effectiveness": "Medium",
         "your_response": "If you still have the collar grip, maintain it and transition to a guillotine or front headlock attack as they sit through. If the grip is lost, accept the guard position and work your top game.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Opponent rolls toward the choking side to relieve pressure",
@@ -473,7 +473,7 @@
       {
         "action": "Aggressive sit-back to closed guard or half guard",
         "when_to_use": "When the collar grip is established and the attacker begins the walking arc—sitting back removes the opponent's ability to sprawl and walk, collapsing the choke mechanics",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Transition to guard position where the Clock Choke cannot be finished, though opponent may retain collar grip for other attacks",
         "risk": "Sitting back against a well-timed choke may accelerate the finish if the grip is already deep enough. One try; if both sides of your neck are pressed, tap"
       },
@@ -499,7 +499,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Sit back aggressively when you feel the collar grip being established, threading your legs into guard before the attacker can complete the walking arc. Accept the guard position as a significant improvement over being choked in turtle."
       },
       {

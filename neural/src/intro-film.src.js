@@ -1,71 +1,111 @@
-// "THE FILM", one of the introduction's three tellings (v1.430.0): app/intro-film.js, fetched only for its group. The first two steps play
-// by themselves between two dark bars, with captions; then the bars open and the controls are the player's; the needle swings in the
-// middle of the picture; the end has credits, with what the player really did. Everything the three share is intro.src.js, handed in as `T`.
+// THE FILM, the one telling of the introduction (v1.430.0; one of three until v1.436.5): app/intro-film.js, fetched for both groups that have a
+// story. It plays by itself between two dark bars, with captions; the bars open for the player's turn, and with the last words, what came of the move,
+// they are in the game, where the roll has brought them (v1.435.9). IT ASKS FOR A PRESS ONLY WHERE THERE IS SOMETHING TO CHOOSE (v1.436.5): the move,
+// and the side in the group `pick`; in `watch` the film says which side is theirs. When it begins, the steps, the camera and what is held back
+// is intro.src.js, handed in as `T`.
 const WORDS = {
   1: ["This is jiu-jitsu", "Dots are positions and moves. Lines connect them."],
-  2: ["You start here, on top", "Pulses out are your moves. Pulses in lead here."],
-  4: ["Your turn", "The left number says how often it works."],
-  5: ["Stop in the green, and it works", "", "Let it swing"],
-  6: ["Your first roll", "", "Keep playing"],
+  2: ["You start here", "Pulses out: your moves. Pulses in: ways to get here."],   // (not "on top": the side comes next)
+  watch: ["Every technique has two sides", "Top attacks, bottom defends. You start on top."],   // (true of the story's own place, Side Control)
+  pick: ["Every technique has two sides", "Top or bottom? Tap yours."],
+  4: ["Your turn", "Choose by Win %. It counts what comes after."],
+  5: ["Every move has a chance of success", "Yours grows as you learn."],   // (`techniqueBonus` and `positionBonus` in `moveChance`)
 };
+/** Step 4's two arrows: a number of the first card, what it says, and where its words begin, in px from the card's edge. */
+const MARKS = [[".ngodds", "How often this move works", 0, 116], ["[data-choice-win]", "How often you win the whole roll", 128, 140]];
 const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointer-events:auto;transform:scaleY(0);transition:transform .7s cubic-bezier(.3,.85,.35,1)}.ngf-shut .ngf-bar{transform:none}.ngi-calm .ngf-bar{transition:none}
 .ngf-top{top:0;height:13%;transform-origin:50% 0}.ngf-low{bottom:0;height:31%;transform-origin:50% 100%}.ngf-line{position:absolute;left:0;bottom:0;height:2px;width:100%;background:#e2c877;transform-origin:0 50%}
-.ngf-cap{position:absolute;left:28px;right:28px;top:calc(69% + 26px);text-align:center}.ngf-cap h2{font-size:25px;line-height:31px}.ngf-cap p{margin-top:8px!important;font-size:17.5px;line-height:26px}
-.ngf-go{margin-top:16px;height:46px;padding:0 24px;border:1.5px solid rgba(242,243,247,.55);border-radius:23px;background:none;color:#f2f3f7;font-size:16px;font-weight:700}
+.ngf-cap{position:absolute;left:24px;right:24px;top:calc(69% + 26px);text-align:center}.ngf-cap h2{font-size:25px;line-height:31px}.ngf-cap p{margin-top:8px!important;font-size:17.5px;line-height:26px}
 .ngf-turn{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center}.ngf-turn h2{font-size:32px;line-height:38px}.ngf-turn p{margin-top:6px!important;font-size:17px;line-height:25px;color:#e6e8f0!important}
-.ngf-end{position:absolute;inset:0;background:#07080c;pointer-events:auto;overflow:auto;text-align:center;padding:15vh 24px 24px}.ngf-end h2{font-size:31px;line-height:38px}
-.ngf-end dl{margin:30px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:13px 18px;font-size:16.5px;line-height:23px}.ngf-end dt{text-align:right;color:#a4aabc}.ngf-end dd{margin:0;text-align:left;font-weight:700}
-.ngf-end button{display:block;margin:6px auto 0;height:48px;padding:0 24px;border:0;border-radius:24px;background:none;color:#d6dae6;font-size:16px;font-weight:700}.ngf-end .ngf-play{margin-top:38px;background:#f2f3f7;color:#0c0d12}
-.ngf-pick{top:calc(69% + 8px)}.ngf-pick p{font-size:16px}.ngf-pick button+button{margin-right:0!important}
-@media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-cap .ngf-go{margin-top:14px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}
-.ngf-end h2{font-size:44px;line-height:52px}.ngf-end dl{font-size:20px;line-height:28px;gap:14px 26px}}
-@media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}`;
+.ngf-pick{top:calc(69% + 8px)}.ngf-pick p{font-size:17px}
+.ngf-marks{position:absolute;left:0;top:0;isolation:isolate}.ngf-marks p:before{content:"";position:absolute;inset:-3px -9px;z-index:-1;background:#1a1a2e;filter:blur(6px);border-radius:12px}.ngf-marks p{position:absolute;color:#f2f3f7!important;font-size:14px;line-height:18px;font-weight:600;text-wrap:balance}.ngf-marks svg{position:absolute;overflow:visible;fill:none;stroke:#e2c877;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+[data-choice-group]>div:first-child,[data-hand-close]{visibility:hidden!important}
+@media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}.ngf-pick{top:calc(76% + 14px)}}
+.ngf-tight{max-width:calc(100vw - 24px)}.ngf-turn.ngf-tight h2{font-size:26px;line-height:30px}.ngf-turn.ngf-tight p{margin-top:4px!important;font-size:15.5px;line-height:22px}
+@media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}
+@media (max-height:539px){.ngf-cap h2{font-size:min(25px,5.8vw,5.4vh);line-height:1.2}.ngf-cap p{margin-top:.6vh!important;font-size:min(17px,4.4vh);line-height:1.25}.ngf-pick{top:69%}#ng-intro .ngf-pick .ngi-side{margin-top:1.4vh}}
+@media (min-width:560px) and (max-height:539px){.ngf-cap{top:calc(69% + 18px)}.ngf-cap h2{font-size:min(28px,3.2vw)}.ngf-cap p{margin-top:4px!important;font-size:min(17px,2.6vw);line-height:1.4}.ngf-pick{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:16px;left:12px;right:12px}.ngf-pick div{grid-area:1/2/3}#ng-intro .ngf-pick .ngi-side{margin-top:0}}
+.ngf-near:before{inset:0 -30px -26px}.ngf-over{left:14px;right:auto;margin:0;text-align:left;max-width:calc(100vw - 118px)}.ngf-over:before{inset:-8px -20px -6px}`;
 
 export function tell(T) {
   const { root, app: a, phone } = T, style = T.style(CSS), make = (cls, html) => T.el("div", cls, html);
   const top = make("ngf-bar ngf-top", ""), low = make("ngf-bar ngf-low", '<i class="ngf-line"></i>'); root.prepend(top, low); T.undo.push(() => style.remove());
-  let cap = null;
+  let cap = null, marks = null;
   const bars = (shut) => { void root.offsetWidth; root.classList.toggle("ngf-shut", shut); return T.nap(shut ? 620 : 500); };
   const far = (n) => { low.firstChild.style.transform = `scaleX(${n / 6})`; };   // how far the film has come
-  const clear = async () => { const c = cap; cap = null; if (!c) return; c.classList.add("ngi-out"); await T.nap(240); c.remove(); };
-  /** One caption, by its words; `cls` is where it stands. The words come one after the other, the button last. */
+  const clear = async () => { const c = [cap, marks].filter(Boolean); cap = marks = null; if (!c.length) return; for (const e of c) e.classList.add("ngi-out"); await T.nap(240); for (const e of c) e.remove(); };
+  /** One caption, by its words; `cls` is where it stands. The words come one after the other, buttons last. A LINE BREAKS BETWEEN ITS SENTENCES AND
+   *  NOWHERE ELSE: each is a box of its own, and where a place's long name makes one wider than the screen the line is written smaller. */
   const put = (w, cls, two = "") => {
-    cap = make(cls, `<h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b}</p>`}${w.go && `<button type="button" class="ngf-go ngi-in ngi-in3">${w.go}</button>`}${two}`);
-    cap.setAttribute("data-words", ""); root.append(cap); T.tellAloud(w); return cap;
+    cap = make(cls, `<h2 class="ngi-in">${w.t}</h2>${w.b && `<p class="ngi-in ngi-in2">${w.b.replace(/([.?!]) /g, "$1\n").split("\n").map((s) => `<span>${s}</span>`).join(" ")}</p>`}${two}`);
+    cap.setAttribute("data-words", ""); root.append(cap); T.tellAloud(w);
+    const p = cap.querySelector("p"), k = p && cap.clientWidth / Math.max(...[...p.children].map((s) => s.offsetWidth)); if (p && k < 1) p.style.fontSize = parseFloat(getComputedStyle(p).fontSize) * k * 0.99 + "px";
+    return cap;
   };
   const caption = async (w, two) => { await clear(); return put(w, two ? "ngf-cap ngf-pick" : "ngf-cap", two); };
-  /** Under the hand's cards, on the map's own ground, so that no symbol stands behind a letter. */
-  const turn = (w) => {
-    const e = put(w, "ngf-turn ngi-ground"), h = e.offsetHeight, cards = T.parts("hand").flatMap((p) => [...p.querySelectorAll("[data-tech]")]).map((c) => c.getBoundingClientRect()).filter((r) => r.width && r.left < innerWidth);
-    e.style.top = Math.min(innerHeight - h - 24, Math.max(innerHeight * 0.2, ...cards.map((r) => r.bottom)) + (phone ? 30 : 40)) + "px";
+  const cards = () => T.parts("hand").flatMap((p) => [...p.querySelectorAll("[data-tech]")]).map((c) => c.getBoundingClientRect()).filter((r) => r.width && r.left < innerWidth && r.right > 0);
+  /** Under the hand's cards, on the map's own ground, so that no symbol stands behind a letter. `pointed`: the arrows stand between the two, and
+   *  where a short phone (390 x 631) has no room for both, the words are smaller. */
+  const turn = (w, pointed = false) => {
+    const e = put(w, "ngf-turn ngi-ground"), foot = Math.max(innerHeight * 0.2, ...cards().map((r) => r.bottom)), last = (m) => innerHeight - e.offsetHeight - m;
+    const tight = pointed && foot + 74 > last(24); e.classList.toggle("ngf-tight", tight); if (pointed) point(foot, last(tight ? 12 : 24)); if (tight && !marks) e.classList.remove("ngf-tight");
+    let y = Math.min(last(tight && marks ? 12 : 24), foot + (marks ? marks.foot + (tight ? 10 : 22) : phone ? 30 : 40));
+    // A LOW WINDOW: the words lie on no card, for its numbers are what they speak of. Smaller first, then the title alone; and where not even that has room under the cards (a phone
+    // held sideways), over them, beside Skip, where the page's own head is away: the cards stay where they are in every case, for they are the game's too. (Their dark ground
+    // begins at the words here, `ngf-near`: its soft edge, 14 px over them elsewhere, lay on the numbers)
+    const p = e.querySelector("p"), under = () => (y = (foot + innerHeight - e.offsetHeight) / 2) >= foot + 12;
+    if (y < foot + 14) { e.classList.add("ngf-tight", "ngf-near"); if (!under()) { p?.remove(); if (!under()) { e.classList.add("ngf-over"); if (p) e.append(p); if (p?.offsetHeight > 30) p.remove(); y = 10; } } }
+    e.style.top = y + "px";
+  };
+  /** TWO THIN ARROWS AT THE FIRST CARD'S NUMBERS, their words under it. They go with the row when it is moved. None at a number the card has not (a study has
+   *  no Win %), and none where the window has no room for them between the cards and the words (`last`). */
+  const point = (foot, last) => {
+    const card = (a._optionCards || []).find((c) => c.opt === T.firstCard())?.card, at = MARKS.map(([q]) => card?.querySelector(q)).map((e) => (/\d/.test(e?.textContent) ? e : null)), up = 16, tall = 36;
+    if (T.dumb || !at.some(Boolean) || foot + up + tall + 8 > last) return;
+    marks = make("ngf-marks ngi-in ngi-in2", at.map((e) => e && '<svg width="9"><path/></svg>').filter(Boolean).join("") + at.map((e, i) => e && `<p>${MARKS[i][1]}</p>`).filter(Boolean).join("")); marks.setAttribute("data-marks", ""); root.append(marks); marks.foot = up + tall;
+    const lines = marks.querySelectorAll("svg"), says = marks.querySelectorAll("p"), here = marks, two = at.map((e, i) => [e, MARKS[i]]).filter(([e]) => e);
+    const lay = () => {
+      if (!here.isConnected) return; const x0 = card.getBoundingClientRect().left;
+      two.forEach(([e, [, , x, w]], i) => {
+        const r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect(), y = b.bottom + 1, h = foot + up - 2 - y;
+        lines[i].style.cssText = `left:${b.left + b.width / 2 - 4.5}px;top:${y}px;height:${h}px`; lines[i].firstChild.setAttribute("d", `M4.5 0V${h}M.5 5L4.5 0l4 5`);
+        says[i].style.cssText = `left:${x0 + x}px;top:${foot + up}px;width:${w}px`;
+      });
+    };
+    lay(); addEventListener("scroll", lay, true); T.undo.push(() => removeEventListener("scroll", lay, true));
   };
   const edge = innerHeight * (phone || innerHeight < 720 ? 0.69 : 0.76);   // where the lower bar begins
+  // the place in the middle; on a narrow phone as far left of it as its name, 134 px right of the dot, needs to be whole
+  const mid = [Math.min(innerWidth * 0.5, innerWidth - 194), innerHeight * (phone ? 0.4 : 0.44)];
   return {
     frame: { l: 0, r: innerWidth, t: innerHeight * 0.13, b: edge }, low: edge + 26,
-    spot: () => ({ at: [innerWidth * 0.5, innerHeight * (phone ? 0.4 : 0.44)], vw: a.graphW * (phone ? 0.13 : 0.3) }),
+    spot: () => ({ at: mid, vw: a.graphW * (phone ? 0.13 : 0.3) }),
     async say(n) {
-      const w = T.line(WORDS[n]); far(n);
+      // the end is the game: no screen, and nothing to press away. (Told aloud by the reader's own line, which outlives the story's)
+      if (n === 6) {
+        far(6); if (!a.endZoom && !T.caught) T.back();
+        if (!T.out) await Promise.all([clear(), bars(false)]);   // (who has pressed a way out is in the game already)
+        return a._reader?.say("The introduction is over. The game is yours.");
+      }
+      const w = T.line(WORDS[n] || WORDS[T.group]); far(n);
       // a caption stays as long as it takes to read it twice, and a press anywhere goes on at once
-      if (n === 1) { await bars(true); await caption(w); await T.press(null, T.nap(4200, true)); }
-      if (n === 2) { await bars(true); await caption(w); await T.press(null, Promise.all([T.nap(5200, true), T.lights()])); await clear(); }
-      if (n === 3) { T.both(innerWidth * 0.5, innerHeight * (phone ? 0.4 : 0.44)); await bars(true); await T.pick(await caption(w, T.sides()), [], clear); T.home(); await bars(false); T.show("hand"); await T.nap(350); }
-      if (n === 4) { T.home(); await bars(false); turn(w); }
-      if (n === 5) { await bars(true); await caption(w); await T.press(cap.querySelector("button")); await clear(); }
-      if (n === 6) await credits(w);
+      if (n === 1) { await bars(true); await caption(w); await T.press(T.nap(4200, true)); }
+      if (n === 2) { await bars(true); await caption(w); await T.press(Promise.all([T.nap(5200, true), T.lights()])); await clear(); }
+      if (n === 3) {
+        T.both(...mid); await Promise.all([bars(true), T.rest()]);
+        if (T.asks) await T.pick(await caption(w, T.sides()), clear); else { await caption(w); await T.press(T.blink()); await Promise.all([clear(), T.undot()]); }
+      }
+      if (n === 4) turn(w, true);
+      if (n === 5) { await bars(true); await caption(w); await T.press(T.nap(4050, true)); await clear(); }
     },
+    /** The player's turn: one flight to the app's own framing of the place, the bars open, and then the cards, once. */
+    async hand(ready) { T.home(); await Promise.all([bars(false), T.rest()]); await ready(); T.show("hand"); },
     // between the player's turns the film runs on: the bars are shut, and what happens is told on the lower one
-    picked() { clear(); bars(true); },
-    async again() { await bars(false); turn(T.line(["Finish it", "Tap " + T.firstMove() + ", and the needle comes."])); },
-    async after(w) { T.into(); await bars(true); await caption(w); await T.press(null, T.nap(3200, true)); },
+    picked() { bars(true); return clear(); },
+    /** What came of it. Who is caught has the ways out before them, on the page the game goes on with, and may press one at once. */
+    async after(w) {
+      far(6); if (T.caught) { T.back(); await Promise.all([bars(false), T.rest()]); T.show("hand"); turn(w); T.ask(true); } else { T.into(); await bars(true); await caption(w); }
+      await T.press(T.nap(3200, true));
+    },
   };
-  async function credits(w) {
-    await clear(); await bars(false);
-    const rows = [["You started in", a.posFamily(a.nodes[T.seat].t)], ["Your side", T.side], ["Your move", T.taken],
-      ["The needle", T.hit == null ? "" : T.hit ? "in the green" : "past the green"], ["Your belt", a.beltWorn().id]].filter((r) => r[1]);
-    const e = make("ngf-end ngi-in", `<h2 class="ngi-in">${w.t}</h2><dl>${rows.map((r, i) => r.map((x, j) => `<d${j ? "d" : "t"} class="ngi-in" style="animation-delay:${0.2 + i * 0.16}s">${a.escHTML(x)}</d${j ? "d" : "t"}>`).join("")).join("")}</dl><button type="button" class="ngf-play ngi-in ngi-in3">${w.go}</button><button type="button" class="ngi-in ngi-in3">Create account</button>`);
-    e.setAttribute("data-words", ""); root.append(e); T.tellAloud({ t: w.t, b: rows.map((r) => r.join(": ")).join(". ") });
-    const [play, join] = e.querySelectorAll("button"); play.focus({ preventScroll: true });
-    join.onclick = () => T.join(play);
-    await T.press(play);
-  }
 }

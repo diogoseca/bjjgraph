@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "50-50 Guard/Bottom",
+      "to": "50-50 Guard/Top",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -184,7 +184,7 @@
         "counter": "Roll toward the attack - opponent rolls their body toward you, relieving pressure on the knee by aligning their leg with your extension force",
         "effectiveness": "Medium",
         "your_response": "Follow the roll with the leg trapped and no pressure from your hips. Their roll often exposes their back, creating back control opportunity. Alternatively, ride the roll and extend slowly from belly-down once both of you are still",
-        "targets_outcome": "50-50 Guard/Bottom"
+        "targets_outcome": "50-50 Guard/Top"
       },
       {
         "counter": "Grip fighting on ankle - opponent grabs their own ankle or your hands to prevent you from controlling their foot for the finish",
@@ -428,7 +428,7 @@
       {
         "action": "Roll toward the attacker - roll your body into the attacker to align your leg with their extension force, eliminating the hyperextension angle",
         "when_to_use": "When the attacker has already established strong leg triangle and fulcrum position, making knee bend alone insufficient to escape, but the leg is not yet straight",
-        "targets_outcome": "50-50 Guard/Bottom",
+        "targets_outcome": "50-50 Guard/Top",
         "if_successful": "You neutralize the hyperextension pressure and may scramble to a 50-50 configuration or standing position. The roll can also create back exposure for the attacker",
         "risk": "If the attacker follows the roll with a belly-down finish, you may end up in a worse position with gravity working against you. Commit fully or do not roll at all; if the leg is straight and will not bend again, tap"
       },
@@ -446,7 +446,7 @@
         "how": "Bend your knee immediately when you feel the attacker rotating perpendicular. Rotate your hip toward them to close the extension angle. Strip their ankle grip with your hands while using your free leg to push their hip away. Once your knee is bent past 90 degrees and the attacker cannot straighten it, you have returned to Backside 50-50 where you can re-establish knee-line control and restart your own offensive sequences."
       },
       {
-        "outcome": "50-50 Guard/Bottom",
+        "outcome": "50-50 Guard/Top",
         "how": "When the attacker has deep control and knee bend alone is insufficient, but the leg is not yet straight, roll your body toward them to neutralize the hyperextension angle. As you roll, use the momentum to scramble and face them, re-establishing the symmetrical 50-50 leg entanglement. While 50-50 Bottom is not ideal, it removes the immediate kneebar threat and provides counter-attacking opportunities through your own heel hook and sweep attempts."
       }
     ],

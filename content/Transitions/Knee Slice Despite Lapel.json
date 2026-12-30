@@ -37,7 +37,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -167,7 +167,7 @@
         "counter": "Opponent recovers quarter guard or half guard by trapping slicing leg",
         "effectiveness": "Low",
         "your_response": "Continue forward pressure from half guard position. The partial pass still represents significant advancement from lapel guard. Use standard half guard passing to complete from the improved position.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -449,7 +449,7 @@
       {
         "action": "Insert knee shield and recover to half guard",
         "when_to_use": "When the slice is already in progress and lapel reconfiguration or sit-up is no longer viable—your last line of defense before the pass completes",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You establish half guard with knee shield, which is a defensible position from which you can work standard half guard retention and sweeps",
         "risk": "Passer may use their momentum to smash through a weak knee shield and complete the pass to side control anyway"
       },
@@ -467,7 +467,7 @@
         "how": "Reconfigure your lapel grip immediately when you feel the clearing attempt, threading the fabric around a new anchor point on their body. Alternatively, sit up aggressively when they commit to the slice to force them to abandon the pass and address your back take threat. The goal is resetting the exchange with your lapel guard intact or improved."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "When the slice is already in motion and you cannot reconfigure or sit up, insert your inside knee across their hip line to establish knee shield half guard. Turn onto your side facing them, establish an underhook on the slicing side, and work standard half guard retention. This represents damage control—you conceded the lapel guard but prevented the full pass."
       }
     ],

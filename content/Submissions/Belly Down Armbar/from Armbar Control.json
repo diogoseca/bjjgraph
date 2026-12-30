@@ -118,7 +118,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -223,7 +223,7 @@
         "counter": "Opponent shrimps away and recovers closed guard during the transition",
         "effectiveness": "Low",
         "your_response": "If you feel the arm slipping, immediately abandon the belly-down attempt and return to standard armbar control. Re-establish hip proximity and leg control before attempting the transition again or switching to triangle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -503,7 +503,7 @@
       {
         "action": "Hip escape away and recover closed guard during the transition",
         "when_to_use": "When the attacker commits fully to the rotation and you cannot prevent it, use their movement commitment to create space for guard recovery",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Recovers to closed guard where the armbar threat is neutralized and you have established a safe defensive position",
         "risk": "Requires precise timing and sufficient hip mobility; if too slow, you end up in belly-down with your arm extended"
       }
@@ -519,7 +519,7 @@
         "how": "Prevent the belly-down rotation by sitting up and turning into the attacker during the transition window, forcing them back to standard armbar control where all standard defenses remain available"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Extract the trapped arm during the mid-rotation grip vulnerability and immediately recover to closed guard by pulling the attacker into your guard as they lose arm control"
       }
     ],

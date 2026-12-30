@@ -79,8 +79,8 @@ for (const [width, height, touch] of [[1280, 800, false], [390, 631, true]] as c
     await j.boot("/")
     await j.land("Mount Top")
     await handStands(j, page)
-    const first = await page.evaluate(() => (window as any).__neural._optList.find((o: any) => o.node.ty === "transitions").node.t)
-    for (const move of new Set<string>([first, "Consolidate Mount", "Mount to Knee on Belly"])) {
+    // (Gift Wrap by name: it was the first move of this hand until v1.436.0, where Consolidate Mount is)
+    for (const move of ["Gift Wrap", "Consolidate Mount", "Mount to Knee on Belly"]) {
       // the move works; to 1.6 s after its landing: which moves are lit, and how strongly each line's arrowheads are PAINTED
       const { hand, to, frames } = await walk(page, j, "Mount", "top", move, 1.6), seen = frames.filter((f) => f.land != null)
       const running = seen.flatMap((f) => f.heads.filter((w) => w.run)), end = seen.at(-1)!.heads, at1 = seen.find((f) => f.land! >= 1)!.heads, early = running.filter((w) => w.o > 0.02).length

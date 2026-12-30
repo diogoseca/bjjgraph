@@ -184,7 +184,9 @@ export function installEdgeLine(app) {
   // The time is the event's own: between two frames the map's clock stands at the last one, seconds behind the finger on a busy page. Kept of every press that
   // was a number's, also one that showed nothing because the map was moving already and carried the number off before the finger was lifted.
   // AND ITS CLICK IS THE NUMBER'S TOO (`took`): the click goes to the control the browser gave the finger to, whoever holds the pointer, so a number
-  // pressed beside "Your moves · Shown" hid the moves as well. (A key's click has no `detail`: it is the control's.)
+  // pressed beside "Your moves · Shown" hid the moves as well. (A key's click has no `detail`: it is the control's.) And so is a place's, for a
+  // place the map takes from a control (v1.436.11): one beside Search opened, and Search with it. Not while the map takes no press (`_mapWaits`): the click is all that tap can do then
+  // (both in touch-beside-control.spec.ts).
   // WHOSE THE PRESS IS the map's own pick says, here as at the lift (`_updateHover`): up to 28 px from a number. Asked of the number's box alone
   // (`under`), a finger 3 px beside it showed more map and hid the moves all the same.
   const el = app.wrapRef?.current;
@@ -193,7 +195,7 @@ export function installEdgeLine(app) {
     if (!app.cam || !app.nodes) return;   // (no map yet: the first press of a visit fetches this file, and the graph's data may still be on its way)
     const again = last && e.timeStamp - last.timeStamp < 500 && Math.hypot(e.clientX - last.clientX, e.clientY - last.clientY) < 28;
     down = again || number(app._pickAt(e.clientX, e.clientY)[0]); took = 0;
-    if (e.target !== el && e.target !== app.canvas && (again || app._mapTouch(e) >= 0)) { took = down; e.stopPropagation(); app._mapDown(e); }
+    if (e.target !== el && !app._onMap(e.target) && (again || app._mapTouch(e) >= 0)) { took = down || !app._mapWaits(e); e.stopPropagation(); app._mapDown(e); }
   }, true);
   app.requestFrame("edge");
 }

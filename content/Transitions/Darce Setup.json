@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Front Headlock/Bottom",
+      "to": "Front Headlock/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -167,7 +167,7 @@
         "counter": "Opponent posts hard with near arm and creates space",
         "effectiveness": "High",
         "your_response": "Circle toward their posted arm while maintaining head control, or attack the posted arm with kimura grip to restore control. Never allow them to create significant distance.",
-        "targets_outcome": "Front Headlock/Bottom"
+        "targets_outcome": "Front Headlock/Top"
       },
       {
         "counter": "Opponent turtles tighter and hides their neck",
@@ -401,14 +401,14 @@
       {
         "action": "Circle toward choking arm side and sit through to recover guard",
         "when_to_use": "When the opponent has begun threading but has not yet locked the figure-four grip",
-        "targets_outcome": "Front Headlock/Bottom",
+        "targets_outcome": "Front Headlock/Top",
         "if_successful": "Recovers guard position and eliminates the Darce threat entirely by changing the positional dynamic",
         "risk": "If you turn too slowly the opponent can follow your rotation and lock the grip during the transition establishing Darce Control"
       },
       {
         "action": "Explosive stand-up while controlling the opponent's choking arm at the wrist",
         "when_to_use": "When the opponent's weight shifts forward or their base narrows during the threading attempt",
-        "targets_outcome": "Front Headlock/Bottom",
+        "targets_outcome": "Front Headlock/Top",
         "if_successful": "Standing eliminates most of the opponent's leverage for the Darce and returns the exchange to neutral",
         "risk": "If the stand-up is incomplete the opponent can use your upward movement to sink the choke deeper with gravity assistance"
       }
@@ -419,7 +419,7 @@
         "how": "Extract your trapped arm early before threading begins by pumping your elbow outward and swimming it free then immediately work to recover posture and fight the front headlock using standard turtle defense or stand-up sequences"
       },
       {
-        "outcome": "Front Headlock/Bottom",
+        "outcome": "Front Headlock/Top",
         "how": "Circle toward the choking arm side and sit through to recover guard or execute an explosive stand-up during the opponent's threading attempt when their weight shifts forward and their base is momentarily compromised"
       }
     ],

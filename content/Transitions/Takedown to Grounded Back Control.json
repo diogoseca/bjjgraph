@@ -39,7 +39,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -166,7 +166,7 @@
         "counter": "Opponent explosively turns into you during the descent, attempting to recover facing position and establish guard",
         "effectiveness": "Medium",
         "your_response": "Follow the turn by maintaining harness grip and dropping your weight onto them. If they partially turn, transition to side control or front headlock rather than fighting to maintain back position against their momentum.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent reaches behind to grab your head or collar, using the grip to create a frame that prevents your descent or threatens a throw",
@@ -462,7 +462,7 @@
       {
         "action": "Explosively turn into the attacker during the descent, using their downward momentum to rotate and face them, fighting for underhook or clinch position",
         "when_to_use": "During the fall when the attacker's control is most compromised by the transition and they cannot maintain perfect chest-to-back alignment",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover facing position and establish guard, converting a back exposure into a guard position where you have defensive frames and submission threats",
         "risk": "If the turn is incomplete, you may end up in a worse position with the attacker maintaining partial back control while you have no defensive structure"
       },
@@ -484,7 +484,7 @@
         "how": "When the takedown becomes inevitable, take control of your own descent by dropping to your knees explosively before the attacker can dictate the landing angle. Immediately establish a tight defensive turtle with elbows glued to knees, chin tucked to chest, and rounded back. The key is arriving in turtle with your structural frame already intact, denying the attacker the side-landing they need for easy hook insertion. From turtle, you have multiple escape pathways including granby rolls, sit-throughs, and technical standups that are unavailable from flat back control."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "During the descent when the attacker's control is most compromised, commit to a full explosive turn toward the attacker. Use the momentum of the fall to rotate your shoulders and hips, fighting to face them before landing. As you turn, immediately establish frames on their shoulder and hip, then recover your legs into half guard position. This requires complete commitment to the turn - half-measures result in a worse scramble. Time the turn for the moment the attacker's weight shifts during the hip drop, as this is when their chest-to-back connection is weakest."
       }
     ],

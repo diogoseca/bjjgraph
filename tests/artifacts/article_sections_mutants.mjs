@@ -597,7 +597,7 @@ const mutants = [
   // hand settled) where they waited for the bar's fade (`barRests`). Its header's MB and MF, built alone from source on v1.390.0,
   // are rows here now, so the windows' kills can be run again, each at "a frame was drawn at rest": the band's max-height half a
   // pixel off every other layout, and `indexFade` without its change guard (removed, then set).
-  ['map-sleeps-mb-band-wobble', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, '"max-height": Math.max(44, bandEnd - bandTop)', '"max-height": Math.max(44, bandEnd - bandTop) + ((this.__mb = !this.__mb) ? 0.5 : 0)')],
+  ['map-sleeps-mb-band-wobble', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, '"max-height": Math.max(44, Math.min(end,', '"max-height": ((this.__mb = !this.__mb) ? 0.5 : 0) + Math.max(44, Math.min(end,')],
   ['map-sleeps-mf-fade-unguarded', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, 'fade ? c.dataset.tocFade != fade && (c.dataset.tocFade = fade) : delete c.dataset.tocFade;', 'delete c.dataset.tocFade; if (fade) c.dataset.tocFade = fade;')],
   // HIDESEC2 (owner, U131 b2): one control per claim of hidden-sections.spec.ts, each red at its own assertion.
   ['hidesec2-label-left', hidesec, 'every part closes.*390', s => replace(s, 's.card.hidden = !(held || closed && this.on(s.part)) || REFERENCE.test(this.path);', 's.card.hidden = !(held || closed) || REFERENCE.test(this.path);')],

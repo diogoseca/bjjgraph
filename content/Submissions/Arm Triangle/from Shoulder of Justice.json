@@ -122,7 +122,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 13,
         "nogi": 13
@@ -233,7 +233,7 @@
         "counter": "Opponent shrimps away and recovers closed guard during the transition",
         "effectiveness": "Low",
         "your_response": "If they recover guard before the grip is locked, disengage and work to pass the guard back to side control. If the arm triangle grip is already locked when they pull guard, maintain the grip and work to open their guard to resume walking to the finishing angle.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       }
     ],
     "common_errors": [
@@ -516,14 +516,14 @@
       {
         "action": "Bridge toward the trapped arm side and pull guard",
         "when_to_use": "When the arm triangle is partially locked but the attacker has not fully sealed with their hip and head on the mat",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Creates enough space to pull the attacker into your closed guard where the arm triangle angle is disrupted and chest compression eliminated",
         "risk": "A strong bridge against a well-positioned attacker may fail and waste energy"
       },
       {
         "action": "Walk feet toward attacker's hips and recover guard",
         "when_to_use": "When the attacker has locked the grip but is still adjusting their hip position and has not sealed the angle",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Disrupts the finishing mechanics by pulling the attacker back into guard where they cannot generate the chest compression needed to finish",
         "risk": "If the choke is already tight, movement may accelerate blood flow restriction"
       }
@@ -540,7 +540,7 @@
         "how": "Retract your far arm during the grip transition window before the head-and-arm lock is established. The attacker returns to Shoulder of Justice top position without the arm triangle, and you resume defending the jaw pressure with improved arm awareness."
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Bridge powerfully toward the trapped arm side while pulling the attacker into your closed guard. The guard position disrupts the finishing angle and removes the chest compression needed to complete the choke, buying time to work the arm free."
       }
     ],

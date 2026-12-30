@@ -38,7 +38,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -168,7 +168,7 @@
         "counter": "Dropping weight and driving forward to flatten guard player",
         "effectiveness": "Medium",
         "your_response": "Use their forward pressure to load a different sweep direction; transition to squid guard configuration if they commit heavily forward",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Stripping the lapel grip before sweep is loaded",
@@ -453,7 +453,7 @@
       {
         "action": "Face the attacker by turning toward them rather than away when you feel the sweep loading, accepting guard re-engagement over back exposure",
         "when_to_use": "Last resort when sweep is already loaded and back take is imminent—choose to give up the sweep points rather than concede back control",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You may concede sweep to mount but avoid the far more dangerous back control position; mount escape is more survivable than back defense",
         "risk": "Accepting the sweep means conceding points and ending in bottom mount, which carries its own submission dangers"
       }
@@ -464,7 +464,7 @@
         "how": "Strip the lapel configuration early through systematic grip breaking, targeting the attacker's gripping hand first then unwinding the fabric. Alternatively, free your controlled sleeve and post immediately to collapse the dilemma before it develops. Both approaches return you to a neutral guard passing scenario."
       },
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "If caught in the sweep, turn toward the attacker rather than away to prevent the back take, accepting half guard bottom as the recovery position. Use frames against their shoulder and hip during the sweep to insert a knee shield as you land, establishing half guard rather than conceding full mount or back control."
       }
     ],

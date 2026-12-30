@@ -127,7 +127,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Bottom",
+      "to": "Closed Guard/Top",
       "probability": {
         "gi": 18,
         "nogi": 18
@@ -226,7 +226,7 @@
         "counter": "Full guard pull by extracting trapped leg during grip transition",
         "effectiveness": "High",
         "your_response": "Minimize the grip transition window by releasing heel hook and securing foot control in one fluid motion. If they begin extracting, immediately re-clamp your triangle and return to heel hook hunting rather than forcing the calf slicer on a partially freed leg.",
-        "targets_outcome": "Closed Guard/Bottom"
+        "targets_outcome": "Closed Guard/Top"
       },
       {
         "counter": "Grip fighting to strip foot control before fold completes",
@@ -476,7 +476,7 @@
       {
         "action": "Full leg extraction and guard pull during grip transition",
         "when_to_use": "During the brief moment when attacker releases heel hook grip before securing foot control",
-        "targets_outcome": "Closed Guard/Bottom",
+        "targets_outcome": "Closed Guard/Top",
         "if_successful": "Completely escapes both the calf slicer and the Honey Hole position, recovering to closed guard",
         "risk": "Requires precise timing during a narrow window; if too late, attacker may have foot secured already"
       }
@@ -491,7 +491,7 @@
         "how": "Straighten your leg to prevent the fold and return to standard Honey Hole bottom defense where you can work established escape sequences against heel hook threats"
       },
       {
-        "outcome": "Closed Guard/Bottom",
+        "outcome": "Closed Guard/Top",
         "how": "Extract your trapped leg during the attacker's grip transition window and immediately close your guard before they can re-establish the Honey Hole entanglement"
       }
     ],

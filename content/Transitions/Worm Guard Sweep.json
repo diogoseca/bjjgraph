@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -177,13 +177,13 @@
         "counter": "Opponent strips the lapel wrap using two-on-one grip break, removing the mechanical connection",
         "effectiveness": "High",
         "your_response": "If the lapel is being stripped, immediately transition to an alternative guard position before losing all control. Switch to De La Riva guard, spider guard, or attempt a collar drag while you still have some residual control. Re-establishing worm guard from scratch is possible but the opponent will be more vigilant against the sweep.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent backsteps their trapped leg to escape the lapel wrap before the sweep is loaded",
         "effectiveness": "Medium",
         "your_response": "Follow the backstep with your hips, maintaining lapel tension throughout their movement. If they successfully extract the leg, immediately transition to De La Riva or collar sleeve guard using whatever grips remain. If the backstep is incomplete, the changed angle may actually create a better sweep angle on the other side.",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent drives forward aggressively with heavy smash pressure to flatten you before the sweep loads",
@@ -423,7 +423,7 @@
       {
         "action": "Strip the lapel wrap by extracting your trapped leg or using hand fighting to peel the lapel off your shin",
         "when_to_use": "When you have sufficient time to address the lapel before the sweep is committed, ideally during early setup phases",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Both the worm guard and the sweep threat are neutralized simultaneously, leaving you in an advantageous passing position against basic open guard",
         "risk": "Lapel stripping requires time and hand commitment. If the sweep fires during the strip, you may be caught mid-transition with compromised base"
       },
@@ -437,7 +437,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Strip the lapel wrap to neutralize both the worm guard and the sweep threat simultaneously. Focus your defensive energy on removing the lapel rather than only resisting the sweep force. Once the lapel is removed, the entire mechanical system collapses and you are in an advantageous open guard passing position."
       },
       {

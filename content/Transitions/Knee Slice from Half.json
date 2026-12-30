@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Deep Half Guard/Bottom",
+      "to": "Deep Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -163,7 +163,7 @@
         "counter": "Opponent locks a deep half guard as you attempt to extract your leg",
         "effectiveness": "High",
         "your_response": "Don't force the pass. Instead, address the deep half guard position first by establishing a whizzer on their underhook, driving your weight back, and working specific deep half guard passing techniques. Only return to the knee slice once you've escaped the deep half entanglement.",
-        "targets_outcome": "Deep Half Guard/Bottom"
+        "targets_outcome": "Deep Half Guard/Top"
       },
       {
         "counter": "Opponent grabs your slicing leg and prevents it from clearing",
@@ -473,7 +473,7 @@
       {
         "action": "Dive underneath opponent into deep half guard by getting your head below their hip line and establishing a deep underhook around their far leg, using their committed forward pressure against them",
         "when_to_use": "When opponent has established crossface and begun the knee slice motion - this is your emergency defense when early-stage prevention has failed",
-        "targets_outcome": "Deep Half Guard/Bottom",
+        "targets_outcome": "Deep Half Guard/Top",
         "if_successful": "You transition to deep half guard where you have powerful sweep options (waiter sweep, old school sweep) and the passer's knee slice is completely neutralized",
         "risk": "If the deep half entry is sloppy, opponent can sprawl and establish side control or trap you in a flattened position underneath them with no offensive options"
       },
@@ -491,7 +491,7 @@
         "how": "Deny the crossface early by framing on their bicep, win the underhook battle, and use your knee shield to push them back to neutral position. The strongest defensive sequence is to block the crossface with your forearm, swim for the underhook before they can secure theirs, and maintain constant knee shield pressure that prevents them from establishing the chest connection needed to flatten you."
       },
       {
-        "outcome": "Deep Half Guard/Bottom",
+        "outcome": "Deep Half Guard/Top",
         "how": "When the passer has established crossface and begun committing forward pressure for the slice, use their momentum by diving underneath their hips. Thread your head below their hip line, wrap your arm deep around their far thigh, and pull yourself fully underneath their center of gravity. Their committed forward pressure actually assists your entry. From deep half, you have powerful sweeping options that punish their earlier aggression."
       }
     ],

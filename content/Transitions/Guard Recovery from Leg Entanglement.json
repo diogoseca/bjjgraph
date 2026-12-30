@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Inside Ashi-Garami/Top",
+      "to": "Inside Ashi-Garami/Bottom",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -182,7 +182,7 @@
         "counter": "Opponent secures heel grip during extraction when foot becomes momentarily exposed",
         "effectiveness": "High",
         "your_response": "Stop all extraction movement immediately and return to step one — protect the heel by stripping the grip with both hands before continuing. Never continue extracting while the opponent has heel control, as this creates finishing opportunities for them.",
-        "targets_outcome": "Inside Ashi-Garami/Top"
+        "targets_outcome": "Inside Ashi-Garami/Bottom"
       },
       {
         "counter": "Opponent follows hip movement by scooting forward and re-establishes entanglement distance",
@@ -194,7 +194,7 @@
         "counter": "Opponent transitions to a different entanglement variant during your escape attempt",
         "effectiveness": "Medium",
         "your_response": "Pause and reassess the new configuration before continuing extraction. Each entanglement variant has different control elements — blindly continuing the recovery sequence for the wrong variant exposes you to different submission threats. Reset your defensive priorities for the new position.",
-        "targets_outcome": "Inside Ashi-Garami/Top"
+        "targets_outcome": "Inside Ashi-Garami/Bottom"
       }
     ],
     "common_errors": [
@@ -421,7 +421,7 @@
       {
         "action": "Advance to Inside Ashi-Garami by driving inside leg deeper and securing tighter heel control",
         "when_to_use": "When the opponent's extraction attempt creates a momentary opening in their defensive structure — their hands are occupied stripping hooks and cannot defend heel exposure",
-        "targets_outcome": "Inside Ashi-Garami/Top",
+        "targets_outcome": "Inside Ashi-Garami/Bottom",
         "if_successful": "Position advances to a more specific and dominant entanglement with clearer submission pathways and stronger control mechanics",
         "risk": "Aggressive advancement during opponent's active escape may create scramble opportunities if the transition is not clean"
       },
@@ -446,7 +446,7 @@
         "how": "Maintain heel control and re-pummel hooks immediately when stripped. Follow opponent's hip movement to prevent distance creation. Use submission threats to interrupt extraction sequences and force the opponent to restart their recovery from the beginning."
       },
       {
-        "outcome": "Inside Ashi-Garami/Top",
+        "outcome": "Inside Ashi-Garami/Bottom",
         "how": "Capitalize on openings created during the opponent's extraction attempt by advancing your inside leg deeper across their hip and securing a tighter entanglement configuration. When they focus on stripping one hook, use the opportunity to advance to Inside Ashi-Garami where your control and submission access improve significantly."
       }
     ],

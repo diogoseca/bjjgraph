@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -166,7 +166,7 @@
         "counter": "Opponent inserts knee shield as you transition to mount",
         "effectiveness": "High",
         "your_response": "Accept half guard position temporarily. Use your leg drag mechanics to smash the knee shield flat, then work standard half guard passing to mount.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       }
     ],
     "common_errors": [
@@ -414,7 +414,7 @@
       {
         "action": "Frame on attacker's shoulder and hip, then hip escape to insert knee shield and recover half guard",
         "when_to_use": "Before the attacker's knee slides behind your back—this is the highest-percentage defensive window when you still have space to create frames",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "You recover half guard with knee shield established, neutralizing the mount threat and returning to a position with offensive options",
         "risk": "If your frames are weak or poorly timed, the attacker clears them and completes the transition with increased pressure"
       },
@@ -442,7 +442,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Frame against the attacker's shoulder with your near arm and hip escape to create enough space to insert your knee between your bodies as a shield. Thread your bottom leg around their trapped leg to establish half guard entanglement before they can withdraw the leg and reposition. The key is inserting the knee shield before their front leg posts."
       },
       {

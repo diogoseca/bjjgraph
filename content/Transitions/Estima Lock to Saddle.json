@@ -29,7 +29,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Bottom",
+      "to": "Open Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -151,7 +151,7 @@
         "counter": "Opponent kicks free and posts their foot during backstep rotation",
         "effectiveness": "High",
         "your_response": "Accelerate the backstep and use your near-side hand to block their posting leg before it can establish a base. If they successfully post, immediately transition to leg drag passing rather than forcing the Saddle entry.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent straightens their leg and bridges during the transition window",
@@ -163,7 +163,7 @@
         "counter": "Opponent counter-rotates toward you and attempts to come on top",
         "effectiveness": "Medium",
         "your_response": "Use their rotation momentum to complete your backstep faster—their movement actually helps your transition. Immediately lock the triangle around their thigh before they can establish top position.",
-        "targets_outcome": "Open Guard/Bottom"
+        "targets_outcome": "Open Guard/Top"
       },
       {
         "counter": "Opponent sits up aggressively and frames on your hips during backstep",
@@ -395,7 +395,7 @@
       {
         "action": "Straighten your trapped leg explosively while counter-rotating your hips toward the attacker",
         "when_to_use": "When the attacker begins the backstep rotation and their inside leg starts threading between your legs—the straightened leg prevents their leg from passing through",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "The straightened leg and hip rotation create space that disrupts the backstep and may allow full leg extraction, recovering to open guard where you can reestablish defensive structure.",
         "risk": "Straightening the leg while the attacker still has footlock pressure can increase ankle stress—only use when the attacker has clearly abandoned the footlock grip"
       },
@@ -409,7 +409,7 @@
       {
         "action": "Counter-entangle by hooking the attacker's far leg with your free foot to prevent perpendicular alignment",
         "when_to_use": "When the backstep is partially completed but the triangle has not yet been locked—your hook prevents them from achieving the perpendicular angle needed for Saddle",
-        "targets_outcome": "Open Guard/Bottom",
+        "targets_outcome": "Open Guard/Top",
         "if_successful": "Creates a scramble situation where neither player has dominant leg control, allowing you to extract your trapped leg during the positional chaos and recover to open guard.",
         "risk": "Incorrect hooking can entangle your free leg as well, leaving both legs controlled and potentially creating a worse entanglement"
       }
@@ -420,7 +420,7 @@
         "how": "Block the backstep rotation by posting your free leg early, framing on the attacker's hips, and counter-rotating your hips toward them. This forces the attacker back into the Estima Lock position where you face only the single footlock threat rather than the multi-attack Saddle. From here, execute standard Estima Lock escape protocols."
       },
       {
-        "outcome": "Open Guard/Bottom",
+        "outcome": "Open Guard/Top",
         "how": "Straighten the trapped leg while the attacker is mid-backstep and their grip has transitioned away from the footlock. Combine the leg straightening with aggressive hip movement away from the attacker to extract your leg from the entanglement entirely. Once free, immediately establish distance with feet on hips and recompose your open guard structure."
       }
     ],

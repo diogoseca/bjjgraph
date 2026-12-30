@@ -126,7 +126,7 @@
       "result": "failure"
     },
     {
-      "to": "Closed Guard/Top",
+      "to": "Closed Guard/Bottom",
       "probability": {
         "gi": 17,
         "nogi": 17
@@ -214,7 +214,7 @@
         "counter": "Pull trapped arm free during lasso-to-omoplata transition",
         "effectiveness": "Medium",
         "your_response": "Maintain death grip on sleeve throughout the transition. If the arm begins escaping, immediately switch to triangle setup since the arm extraction creates space for your leg to reposition across their neck. Never release sleeve grip voluntarily during the transition phase.",
-        "targets_outcome": "Closed Guard/Top"
+        "targets_outcome": "Closed Guard/Bottom"
       },
       {
         "counter": "Clasp hands together to prevent shoulder rotation during finish",
@@ -508,7 +508,7 @@
       {
         "action": "Forward roll escape before attacker establishes hip control",
         "when_to_use": "Late stage—when the attacker has completed the leg transition and is sitting up but has not yet secured your far hip. Once your shoulder is under pressure, do not roll: tap",
-        "targets_outcome": "Closed Guard/Top",
+        "targets_outcome": "Closed Guard/Bottom",
         "if_successful": "You escape the omoplata and may end up in a scramble position or the opponent's closed guard",
         "risk": "If the attacker has already secured hip control, the roll will be blocked and you will have wasted energy in a failed escape attempt"
       },
@@ -527,7 +527,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Closed Guard/Top",
+        "outcome": "Closed Guard/Bottom",
         "how": "Execute the forward roll escape successfully when the attacker's hip control is incomplete and your shoulder is not under pressure, then immediately establish top position in the opponent's closed guard before they can re-engage the lasso"
       },
       {

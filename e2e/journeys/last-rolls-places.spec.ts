@@ -184,7 +184,7 @@ const named = (page: Page, key: string) => page.evaluate((k) => {
 const orbPoint = (page: Page, key: string) => page.evaluate((k) => {
   const a = (window as W).__neural, n = a.nodes[a.nodeForKey(k)], c = a.canvas.getBoundingClientRect(), sc = a.W / a.cam.vw
   const x = c.left + a.W / 2 + (n.x - a.cam.cx) * sc, y = c.top + a.H / 2 + (a._LY(n) - a.cam.cy) * sc
-  return { x, y, map: document.elementFromPoint(x, y) === a.canvas }
+  return { x, y, map: a._onMap(document.elementFromPoint(x, y)) }
 }, key)
 /** a point within 3 px of a place's own orb where the app's own hit test (`_updateHover`, the tap's) picks its OTHER half,
  *  the map under it; and how far apart the two halves are drawn. At 390 wide, at the look's framing, a pair is drawn on
@@ -195,7 +195,7 @@ const otherHalfPoint = (page: Page, key: string, own?: number) => page.evaluate(
   const apart = m ? Math.hypot(n.x - m.x, a._LY(n) - a._LY(m)) * sc : -1
   for (const [dx, dy] of [[0, -2], [0, 2], [-2, 0], [2, 0], [0, -3], [0, 3], [-3, 0], [3, 0], [2, -2], [-2, 2], [0, 0]]) {
     const x = x0 + dx, y = y0 + dy
-    if (document.elementFromPoint(x, y) !== a.canvas) continue
+    if (!a._onMap(document.elementFromPoint(x, y))) continue
     a._updateHover({ clientX: x, clientY: y, type: "pointerup", target: a.canvas })
     const h = a._hover ? (a._hover.idx as number) : -1
     a._hover = null
@@ -263,10 +263,13 @@ const theRoll = (page: Page) => page.evaluate(() => {
     url: location.pathname, explored: [...(a._exploredKeys || [])].length }
 })
 /** a point inside the visible map with a NODE under it that is not the shown place (the app's own hit test), nothing over it */
+// (and a finger's width from every control: a phone's browser gives a press a few px beside a button to the button. It did so 2 px beside
+// Search on v1.436.0's map, and does it 6 px beside the logo on any)
 const nodePoint = (page: Page, notKey: string) => page.evaluate((k) => {
+  const free = (x: number, y: number) => [[-16, 0], [16, 0], [0, -16], [0, 16], [-11, -11], [11, -11], [-11, 11], [11, 11]].every(([p, q]) => !document.elementFromPoint(x + p, y + q)?.closest("button, a, [role=button]"))
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect(), not = a.nodeForKey(k), notPi = a.nodes[not].pi
   for (let y = c.top + R.top + 12; y < c.top + R.top + R.height - 8; y += 9) for (let x = c.left + R.left + 12; x < c.left + R.left + R.width - 12; x += 11) {
-    if (document.elementFromPoint(x, y) !== a.canvas) continue
+    if (!a._onMap(document.elementFromPoint(x, y)) || !free(x, y)) continue
     a._updateHover({ clientX: x, clientY: y, type: "pointerup", target: a.canvas })
     const h = a._hover ? a._hover.idx : -1
     a._hover = null
@@ -279,9 +282,9 @@ const emptyMapPoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect()
   for (let y = c.top + 70; y < c.bottom - 40; y += 23) for (let x = c.left + 30; x < c.right - 30; x += 31) {
     const el = document.elementFromPoint(x, y)
-    if (el !== a.canvas && el !== a.wrapRef.current) continue
+    if (!a._onMap(el) && el !== a.wrapRef.current) continue
     // a finger's width clear of every control: a tap closer than that is the control's (the browser gives it the search button at 70 px down, v1.435.0)
-    if ([[-18, 0], [18, 0], [0, -18], [0, 18], [-13, -13], [13, -13], [-13, 13], [13, 13]].some(([dx, dy]) => { const o = document.elementFromPoint(x + dx, y + dy); return o !== a.canvas && o !== a.wrapRef.current })) continue
+    if ([[-18, 0], [18, 0], [0, -18], [0, 18], [-13, -13], [13, -13], [-13, 13], [13, 13]].some(([dx, dy]) => { const o = document.elementFromPoint(x + dx, y + dy); return !a._onMap(o) && o !== a.wrapRef.current })) continue
     a._updateHover({ clientX: x, clientY: y })
     const free = !a._hover || a._hover.idx < 0
     a._hover = null

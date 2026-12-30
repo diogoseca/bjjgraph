@@ -33,7 +33,7 @@ description: "Straight ankle lock control Bottom means securing ankle and leg be
     {
       "@type": "HowToStep",
       "name": "Execute Single Leg X Entry",
-      "text": "From this position, attempt Single Leg X Entry. This technique is attempted in 14% of exchanges from this position.",
+      "text": "From this position, attempt Single Leg X Entry. This technique is attempted in 13% of exchanges from this position.",
       "position": 3
     },
     {
@@ -50,8 +50,8 @@ description: "Straight ankle lock control Bottom means securing ankle and leg be
     },
     {
       "@type": "HowToStep",
-      "name": "Execute Ankle Lock Escape to Standing",
-      "text": "From this position, attempt Ankle Lock Escape to Standing. This technique is attempted in 10% of exchanges from this position.",
+      "name": "Execute Kneebar from Straight Ankle Lock Control",
+      "text": "From this position, attempt Kneebar from Straight Ankle Lock Control. This technique is attempted in 13% of exchanges from this position.",
       "position": 6
     }
   ],

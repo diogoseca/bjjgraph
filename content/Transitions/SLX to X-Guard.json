@@ -31,7 +31,7 @@
       "result": "failure"
     },
     {
-      "to": "Open Guard/Top",
+      "to": "Open Guard/Bottom",
       "probability": {
         "gi": 15,
         "nogi": 15
@@ -184,13 +184,13 @@
         "counter": "Opponent backsteps over the threading leg and begins a passing sequence while the bottom player is mid-transition",
         "effectiveness": "High",
         "your_response": "Immediately retract outside leg to recover hip frame and SLX structure, or follow the backstep with a hip turn to maintain guard connection and prevent the pass from completing",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       },
       {
         "counter": "Opponent strips the ankle grip and pushes the trapped knee free while attention is divided during the threading attempt",
         "effectiveness": "Medium",
         "your_response": "Re-establish grip immediately on their retreating leg or transition to butterfly guard using the momentum of their push, sitting up into a seated guard position with active hooks",
-        "targets_outcome": "Open Guard/Top"
+        "targets_outcome": "Open Guard/Bottom"
       }
     ],
     "common_errors": [
@@ -439,21 +439,21 @@
       {
         "action": "Backstep over the threading leg and initiate a passing sequence through the created opening",
         "when_to_use": "When the bottom player commits their outside leg fully to the threading motion, creating a momentary window where their guard structure is weakest",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Escapes the leg entanglement entirely and establishes a dominant passing position with the bottom player's guard compromised",
         "risk": "Failed backstep can result in deeper entanglement or back exposure if the bottom player follows the rotation with their hooks"
       },
       {
         "action": "Strip the ankle grip and extract the trapped leg while the bottom player's attention is divided during the transition",
         "when_to_use": "During the threading motion when the bottom player's focus is split between maintaining SLX control and establishing the new hook",
-        "targets_outcome": "Open Guard/Top",
+        "targets_outcome": "Open Guard/Bottom",
         "if_successful": "Complete escape from all leg entanglement, returning to open guard top where you can reset with full passing strategy options",
         "risk": "If the grip strip fails, energy is wasted and the bottom player may complete the X-Guard transition during your recovery"
       }
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Open Guard/Top",
+        "outcome": "Open Guard/Bottom",
         "how": "Capitalize on the bottom player's divided attention during the threading attempt by explosively extracting the trapped leg or backstepping past their guard. The moment they remove their outside foot from your hip, their distance management is at its weakest. Drive forward through this window to collapse their structure entirely, or backstep to escape the entanglement before they can re-establish hooks."
       },
       {

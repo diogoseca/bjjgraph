@@ -155,15 +155,15 @@ The position also serves an important pedagogical function in teaching fundament
 
 - **[[Transitions/X-Guard to Ashi Garami/Attacker|X-Guard to Ashi Garami]]** (13% of attempts)
 
-- **[[Transitions/Single Leg X Entry/Attacker|Single Leg X Entry]]** (14% of attempts)
+- **[[Transitions/Single Leg X Entry/Attacker|Single Leg X Entry]]** (13% of attempts)
 
 - **[[Transitions/Ankle Pick Sweep/Attacker|Ankle Pick Sweep]]** (11% of attempts)
 
 - **[[Transitions/Straight Footlock/Attacker|Straight Footlock]]** (19% of attempts)
 
-- **[[Transitions/Ankle Lock Escape to Standing/Attacker|Ankle Lock Escape to Standing]]** (10% of attempts)
-
 - **[[Submissions/Kneebar/from Straight Ankle Lock Control/Attacker|Kneebar from Straight Ankle Lock Control]]** (13% of attempts)
+
+- **[[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control/Attacker|Straight Ankle Lock from Straight Ankle Lock Control]]** (11% of attempts)
 
 
 ### Common Mistakes
@@ -226,7 +226,7 @@ The position also serves an important pedagogical function in teaching fundament
 
 - **[[Transitions/Ashi Garami Escape/Attacker|Ashi Garami Escape]]** (14% of attempts)
 
-- **[[Transitions/Counter Entry to Opponent's Leg/Attacker|Counter Entry to Opponent's Leg]]** (13% of attempts)
+- **[[Transitions/Counter Entry to Opponent's Leg/Attacker|Counter Entry to Opponent's Leg]]** (14% of attempts)
 
 - **[[Transitions/Hip Rotation Defense/Attacker|Hip Rotation Defense]]** (13% of attempts)
 
@@ -238,7 +238,7 @@ The position also serves an important pedagogical function in teaching fundament
 
 - **[[Transitions/Counter from Ankle Lock/Attacker|Counter from Ankle Lock]]** (10% of attempts)
 
-- **[[Submissions/Straight Ankle Lock/from Straight Ankle Lock Control/Attacker|Straight Ankle Lock from Straight Ankle Lock Control]]** (10% of attempts)
+- **[[Transitions/Ankle Lock Escape to Standing/Attacker|Ankle Lock Escape to Standing]]** (9% of attempts)
 
 
 ### Common Mistakes

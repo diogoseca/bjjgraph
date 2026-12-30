@@ -83,7 +83,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 20,
         "nogi": 20
@@ -219,7 +219,7 @@
         "counter": "Opponent straightens trapped arm and attempts to extract from figure-four grip",
         "effectiveness": "Medium",
         "your_response": "Maintain wrist control and immediately switch to armbar by swinging your leg over their face while keeping the wrist trapped. Their straightened arm actually facilitates the armbar transition. If armbar is not available, re-bend the arm and re-establish figure-four depth.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent bridges and rolls toward the Kimura side to relieve shoulder pressure and create scramble",
@@ -673,7 +673,7 @@
       {
         "action": "Straighten the trapped arm and pull through the opponent's figure-four grip to extract the arm completely",
         "when_to_use": "When the opponent's grip is shallow near your wrist rather than deep near your elbow, giving you sufficient leverage to straighten",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Extract arm completely and immediately recover guard position by inserting knee shield",
         "risk": "If the arm straightens but doesn't escape the figure-four, it becomes exposed to a straight armbar transition"
       },
@@ -692,7 +692,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Successfully extract the trapped arm by straightening through the figure-four grip or timing an escape during the attacker's angle transition, then immediately recover half guard by inserting a knee shield"
       }
     ],

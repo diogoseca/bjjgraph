@@ -30,7 +30,7 @@
       "result": "failure"
     },
     {
-      "to": "Half Guard/Bottom",
+      "to": "Half Guard/Top",
       "probability": {
         "gi": 10,
         "nogi": 10
@@ -181,7 +181,7 @@
         "counter": "Opponent shrimps explosively during the chest walk-up when hip connection is momentarily lighter",
         "effectiveness": "Medium",
         "your_response": "Drop hips immediately back to their hip line and re-consolidate standard side control. If they created significant space, transition to knee on belly rather than forcing the Shoulder of Justice. Their shrimp timing was correct, so you must re-establish control before attempting again.",
-        "targets_outcome": "Half Guard/Bottom"
+        "targets_outcome": "Half Guard/Top"
       },
       {
         "counter": "Opponent turns into you during the shoulder angle rotation to prevent jaw pressure establishment",
@@ -424,7 +424,7 @@
       {
         "action": "Time an explosive shrimp during the attacker's forward chest walk-up when their hips are lightest",
         "when_to_use": "During the transitional window when opponent is shifting weight forward and hip connection is momentarily reduced",
-        "targets_outcome": "Half Guard/Bottom",
+        "targets_outcome": "Half Guard/Top",
         "if_successful": "Creates enough space to insert a knee for half guard recovery, denying the Shoulder of Justice establishment entirely",
         "risk": "If mistimed, you waste energy and the opponent re-consolidates with even heavier hip pressure"
       },
@@ -445,7 +445,7 @@
     ],
     "favorable_outcomes": [
       {
-        "outcome": "Half Guard/Bottom",
+        "outcome": "Half Guard/Top",
         "how": "Time a shrimp escape during the attacker's chest walk-up when their hip connection lightens, and insert your near-side knee between their legs to establish half guard. This is the highest-percentage defensive outcome because the transition creates a brief window of reduced hip pressure."
       },
       {
