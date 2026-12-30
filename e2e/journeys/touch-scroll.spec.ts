@@ -244,6 +244,33 @@ test("the wheel over the map between the cards is the map's (a tablet with a tra
   expect((await cam(page)).top, "the article has not moved").toBe(was.top)
 })
 
+test.describe("on a wide touch screen, with the index beside the column", () => {
+  test.use({ viewport: { width: 1440, height: 900 }, isMobile: false })
+  // (a press on an entry takes the index away with the page, and for 0.6 s the map where it stood takes no press, `_mapWaits`: so no star there may, which has its press from the ground)
+  test("the second tap of two on an entry does not reach a star that stands where the index stood", async ({ page }) => {
+    const j = await ready(page, "/Positions/Mount"), c = await page.context().newCDPSession(page)
+    const p = await page.locator('[data-toc-type="card"] a').evaluate((e) => { const b = e.getBoundingClientRect(); return { x: b.left + 30, y: b.top + b.height / 2 } })
+    // each tap with the time it says it came: a slow machine cannot stretch the time between two
+    const tap = async (at: number) => {
+      await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [p], timestamp: at / 1000 })
+      await c.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [], timestamp: at / 1000 + 0.03 }); await j.readerLayoutSettled()   // (no frame of the map between two taps: the next one takes the star away)
+    }
+    const starHere = () => page.evaluate((p) => {
+      const star = document.querySelector(".ng-seat-star") as HTMLElement, b = star.getBoundingClientRect(), r = (window as W).__neural._reader
+      star.style.transform = `translate(${p.x - b.width / 2}px,${p.y - b.height / 2}px)`
+      return document.elementFromPoint(p.x, p.y) === r.ground && r.starAt({ clientX: p.x, clientY: p.y }) === star
+    }, p)
+    const menus = () => page.locator("[data-list-picker]").count(), t0 = Date.now()
+    await tap(t0)
+    expect(await starHere(), "premise: the index has gone, and a star stands under the finger").toBe(true)
+    await tap(t0 + 300)
+    expect([await menus(), await page.evaluate(() => location.pathname)], "300 ms after the first the second did nothing").toEqual([0, "/Positions/Mount"])
+    expect(await starHere(), "premise: the star stands there still").toBe(true)
+    await tap(t0 + 900)
+    expect(await menus(), "900 ms after it the star takes its tap, as ever").toBe(1)
+  })
+})
+
 test.describe("on a tablet", () => {
   test.use({ viewport: { width: 768, height: 1024 } })
   test("far down the article the margins beside it are still the map", async ({ page }) => {

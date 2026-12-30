@@ -1536,6 +1536,9 @@ export const controls = [
   // ...and only while it is on the page: a roll that starts takes the stars away, also from under a finger
   ['touchscroll-star-gone', 'touch-scroll.spec.ts', 'a star taken off the page while the finger lies on it',
     [['s.target===this.ground&&i?.isConnected&&i.click()', 's.target===this.ground&&i?.click()']], 'no menu came for a star that is gone', null, 'reader.js'],
+  // ...and not where the map takes no press just then: the second tap of two on an index entry, the index gone from under it
+  ['touchscroll-star-where-the-map-waits', 'touch-scroll.spec.ts', 'the second tap of two on an entry does not reach a star',
+    [['s.target===this.ground&&!this.app._mapWaits(s)?this.starAt(s):null', 's.target===this.ground?this.starAt(s):null']], '300 ms after the first the second did nothing', null, 'reader.js'],
   // before its first layout the ground has no size: the column itself would lie over the map
   ['touchscroll-column-before-its-ground', 'touch-scroll.spec.ts', 'the column takes the finger only once its ground is there, at /Positions/Mount',
     [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
