@@ -103,7 +103,7 @@ export function tell(T) {
       }
       const w = T.line(WORDS[n] || WORDS[T.group]), wait = (ms, soon) => { T.takes(ms); return T.press(soon || T.nap(ms, true)); };
       // a caption stays as long as it takes to read it twice, and a press anywhere goes on at once
-      if (n === 1) { await bars(true); await caption(w); await wait(4200); }
+      if (n === 1) { await bars(true); await caption(w); await wait(4200); clear(); }
       if (n === 2) { await bars(true); await caption(w); await wait(5200, Promise.all([T.nap(5200, true), T.lights()])); await clear(); }
       if (n === 3) {
         T.both(...mid); await Promise.all([bars(true), T.rest()]);

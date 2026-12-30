@@ -75,7 +75,7 @@ for (const [w, h, touch] of SIZES) test.describe(`${w}x${h}`, () => {
 
   for (const [way, is] of Object.entries(WAYS)) test(`a roll at ${w}: ${way}, and the zoom turns at most once`, async ({ page }) => {
     const j = journey(page); await j.boot("/"); await page.evaluate(look); await j.land("Side Control Top")
-    for (const side of ["top", "bottom"]) {
+    for (const side of is.ty === "submissions" ? ["top"] : ["top", "bottom"]) {   // (from the bottom of Side Control there is no attack)
       // (the opponent goes for a finish only from a seat that has one: the draws of a miss are tried in turn, until one of them leads there)
       let S: Sample[] = [], what = ""
       for (const miss of is.caught ? [0.95, 0.55, 0.75, 0.35] : [0]) {
@@ -101,7 +101,7 @@ const STORY = [
   [390, 691, "pick", "Bottom", "countered, to a place", 0.999, 0.95, 0.999], [390, 691, "watch", "Top", "countered, to a place", 0.999, 0.95, 0.999], [390, 691, "pick", "Bottom", "countered, to a finish", 0.999, 0.95, 0],
   [390, 691, "pick", "Bottom", "it works", 0.01, 0, 0.999], [390, 691, "watch", "Top", "missed, and the opponent escapes", 0.999, 0.001, 0.999],
   [1166, 790, "pick", "Top", "countered, to a place", 0.999, 0.95, 0.999], [1440, 900, "pick", "Top", "countered, to a place", 0.999, 0.95, 0.999], [1440, 900, "watch", "Top", "countered, to a finish", 0.999, 0.95, 0],
-  [1440, 900, "pick", "Bottom", "it works", 0.01, 0, 0.999],
+  [1440, 900, "pick", "Bottom", "it works", 0.01, 0, 0.999], [390, 691, "watch", "Top", "the finish works", 0.01, 0, 0.999],
 ] as const
 for (const [w, h, group, side, way, needle, outcome, finish] of STORY) test.describe("the introduction", () => {
   test.use({ viewport: { width: w, height: h }, hasTouch: w < 700, isMobile: w < 700 })
@@ -116,7 +116,8 @@ for (const [w, h, group, side, way, needle, outcome, finish] of STORY) test.desc
     await storyTitle(page, needle > 0.5 ? (finish ? /^Not this time$/ : /^They caught you$/) : /^(It worked|They tapped)/)
     // (to the end of the last words and what comes after them, where the story gives the camera back)
     await expect(page.locator("#ng-intro")).toHaveCount(0, { timeout: 30_000 }); await page.waitForTimeout(1500)
-    const S = (await page.evaluate(() => (window as W).__S)) as Sample[]
+    let S = (await page.evaluate(() => (window as W).__S)) as Sample[]
+    if (way === "the finish works") S = S.slice(0, S.findLastIndex((s) => s.story) + 1)   // (a roll that is won is followed by the next one at once, elsewhere)
     expect(S.some((s) => /Every move has a chance/.test(s.story)), "premise: the words of the chance stood over it").toBe(true)
     calm(S, `${group}, ${side}, ${way}`, { caught: needle > 0.5 && !finish, end: true })
   })

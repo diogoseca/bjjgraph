@@ -47,8 +47,9 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
     for (const k of [0, 1, 2, 4, 5]) {
       // the step goes on: its last words begin to leave, or the next step's mark begins (the story's own end, after the last)
       const mine = S.filter((s) => s.now === k && !s.waits), said = TITLES[k] ? S.findIndex((s) => s.title === TITLES[k]) : -1, leave = said >= 0 ? S.findIndex((s, i) => i > said && s.title !== TITLES[k]) : -1
-      const first = S.findIndex((s) => s.now > k), at = [leave, first].filter((i) => i > 0).map((i) => S[i].t), end = ends[k] = at.length ? Math.min(...at) : S.at(-1)!.t, full = S.find((s) => s.fills[k] > 0.985)!.t
-      expect(mine.length, `premise: step ${k + 1} was seen`).toBeGreaterThan(20); expect(Math.abs(end - full), `step ${k + 1}: ms between its full mark and its going on`).toBeLessThanOrEqual(150)
+      const first = S.findIndex((s) => s.now > k), at = [leave, first].filter((i) => i > 0).map((i) => S[i].t), end = ends[k] = at.length ? Math.min(...at) : S.at(-1)!.t, full = S.find((s) => s.fills[k] > 0.995)!.t
+      const near = S.filter((s) => Math.abs(s.t - end) < 700), frame = Math.max(...near.slice(1).map((s, i) => s.t - near[i].t))   // (a machine that draws ten frames a second sees it a frame late)
+      expect(mine.length, `premise: step ${k + 1} was seen`).toBeGreaterThan(20); expect(Math.abs(end - full), `step ${k + 1}: ms between its full mark and its going on, but for one frame of ${Math.round(frame)}`).toBeLessThanOrEqual(150 + frame)
       // A CLOCK: where nothing is left to guess, what is left of the mark is what is left of the time
       if (k === 4) continue; const last = mine.filter((s) => end - s.t < 2500 && end - s.t > 400), rate = last.map((s) => (1 - s.fills[k]) / (end - s.t))
       expect(last.length, "premise").toBeGreaterThan(10); expect(Math.max(...rate) / Math.min(...rate), `step ${k + 1}: it runs evenly`).toBeLessThan(1.35)
@@ -115,7 +116,7 @@ test.describe("on a phone", () => {
     await away(true); await page.waitForTimeout(100); const a = (await frames(page)).at(-1)!; await page.waitForTimeout(5000); const b = (await frames(page)).at(-1)!
     expect(b.title, "5 s later the same words stand").toBe("This is jiu-jitsu"); expect(b.fills[0], "...and the mark stands where it stood").toBeCloseTo(a.fills[0], 3); expect(a.fills[0], "premise: it was on its way").toBeGreaterThan(0.1); expect(a.fills[0]).toBeLessThan(0.95)
     await away(false); const t = await page.evaluate(() => performance.now()); await storyTitle(page, /^You start here$/)
-    const S = await frames(page), on = S.find((s) => s.t > t && s.now === 1)!, full = S.find((s) => s.fills[0] > 0.985)!; expect(on.t - t, "it goes on for what was left of it").toBeGreaterThan(600); expect(on.t - full.t, "...and full still means it goes on").toBeLessThanOrEqual(150)
+    const S = await frames(page), on = S.find((s) => s.t > t && s.now === 1)!, full = S.find((s) => s.fills[0] > 0.995)!; expect(on.t - t, "it goes on for what was left of it").toBeGreaterThan(600); expect(on.t - full.t, "...and full still means it goes on").toBeLessThanOrEqual(150)
   })
 
   test("with less motion nothing breathes, the marks fill all the same; and what is read out", async ({ page }) => {
@@ -124,7 +125,7 @@ test.describe("on a phone", () => {
     const S = await frames(page), first = S.filter((s) => s.now === 0).map((s) => s.fills[0]); expect(new Set(first.map((v) => v.toFixed(2))).size, "the first mark filled as time went by").toBeGreaterThan(20)
     // the marks are a picture of the time: hidden from who listens. The buttons have their names, and the line that tells the words stays
     expect(await page.evaluate(() => ({ marks: document.querySelector("#ng-intro .ngf-steps")!.getAttribute("aria-hidden"), read: document.querySelector("#ng-intro .ngi-sr")!.textContent }))).toEqual({ marks: "true", read: expect.stringContaining("Every technique has two sides") })
-    await expect(page.getByRole("button", { name: "Skip", exact: true })).toHaveCount(1); await page.locator(".ngi-side").first().click(); await storyTitle(page, /^Your turn$/)
+    await expect(page.getByRole("button", { name: "Skip the introduction", exact: true })).toHaveCount(1); await page.locator(".ngi-side").first().click(); await storyTitle(page, /^Your turn$/)
     expect(await page.evaluate(() => [...document.querySelectorAll("[data-tech]")].flatMap((e) => e.getAnimations()).filter((x) => (x.effect as KeyframeEffect).getKeyframes().some((k) => k.boxShadow)).length), "no card shines").toBe(0)
   })
 })

@@ -197,7 +197,6 @@ export class Intro {
       this.n = 5; const n = a.nodes[a._sweep.idx];
       this.takes(4900, 4500); await this.rest(); await t.say(5); this.up(""); this.takes(1080, 4000); this.queue.length = 0;
       const name = a.splitName(n.t).main, swung = this.beat("sweep_land"); this.now("You go for " + name); this.stand(false); this.hit = !!(await swung).inBand;
-      if (this.hit && n.ty === "submissions") a.holdCamera(1e5);   // a finish that works ends right here (the app draws back to the whole map)
       if (this.hit) { this.takes(500, 2000); this.now(`Your ${name} works`); } b = await this.beat(...ENDS, "caught");
     }
     const at = this.here(), to = at ? a.posFamily(at.t) : "";
@@ -407,7 +406,12 @@ export class Intro {
   }
   /** The story's own time, in ms. */
   clock() { return (this.gone || performance.now()) - this.away; }
-  heard(beat, props) { if (this.run) TAKES[beat] && this.takes(...TAKES[beat]); this.queue.push({ ...props, beat }); this.pump(); }
+  heard(beat, props) {
+    if (this.run && TAKES[beat]) this.takes(...TAKES[beat]);
+    // A FINISH THAT WORKS ENDS RIGHT HERE: held in this very moment, for the app ends the round in the next and draws back to the whole map
+    if (this.run && beat === "sweep_land" && props.inBand && this.here()?.ty === "submissions") this.app.holdCamera(1e5);
+    this.queue.push({ ...props, beat }); this.pump();
+  }
   /** The first of these beats from now on, those still in the queue included. */
   beat(...names) { return new Promise((ok) => { this.want = { names, ok }; this.pump(); }); }
   pump() {
@@ -429,11 +433,11 @@ export class Intro {
   /** From now on the step takes `ms`, and `more` after that, which is a guess (the opponent's answer, a flight of the camera). */
   takes(ms, more = 0) { this.due = this.clock() + ms; this.more = more; }
   /** FULL MEANS IT GOES ON. At every moment the mark fills by the share this moment is of what the step still takes. Where that is known to the end it is a clock, and full on time; where a guess is left it
-   *  slows down as it goes over it, and is never full before the step is. */
+   *  slows down as it goes over it, the more the longer it lasts, and is never full before the step is. */
   count() {
     let was = this.clock();
     const f = () => {
-      if (!this.on) return; requestAnimationFrame(f); const t = this.clock(), left = Math.max(0, this.due - t) + this.more;
+      if (!this.on) return; requestAnimationFrame(f); const t = this.clock(), over = t - this.due, left = over < 0 ? this.more - over : this.more && this.more + over;
       if (!this.waits) this.full = 1 - (1 - this.full) * left / (left + t - was || 1);
       was = t; this.teller?.marks(this.k, this.full, this.waits);
     }; f();

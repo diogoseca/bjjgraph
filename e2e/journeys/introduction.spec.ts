@@ -80,7 +80,7 @@ const inspect = () => {
 const SEEN = { word: "Skip", kept: true, tall: true, corner: true, quiet: true, letters: true, lost: [], on: [] }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
-  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, awayAt: "", going: false, two: [] as string[], needle: 0, won: 0, marks: 0, asked: [] as string[], never: [] as string[], cards: [] as string[], head: [] as string[], dots: [] as string[], flow: [] as any[], when: {} as Record<string, number>, skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], hand: null as any, last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null; const HAND = /^(Your turn|They caught you)$/   // where the story shows the cards
+  const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", ways: {} as Record<string, string>, room: 0, away: 0, awayAt: "", going: false, two: [] as string[], needle: 0, won: 0, marks: 0, asked: [] as string[], never: [] as string[], cards: [] as string[], head: [] as string[], dots: [] as string[], flow: [] as any[], when: {} as Record<string, number>, skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], hand: null as any, last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null; const HAND = /^(Your turn|They caught you)$/   // where the story shows the cards
   const note = (list: string[], text: string) => { if (list.length < 8 && !list.includes(text)) list.push(text) }
   const opacity = (e: Element | null): number => (e ? +getComputedStyle(e).opacity * opacity(e.parentElement) : 1), text = (e: Element) => (e.textContent || "").trim().replace(/\s+/g, " "); w.__title0 = () => { const e = [...document.querySelectorAll("#ng-intro [data-words]:not(.ngi-out) h2")].at(-1); return e ? text(e) : "" }; w.__title = w.__title0
   const cut = (e: Element | null): boolean => !!e && (getComputedStyle(e).clipPath === "inset(0px 0px 100%)" || cut(e.parentElement))
@@ -113,7 +113,8 @@ const watch = () => {
     const skip = root.querySelector(".ngi-skip"), b = skip?.getBoundingClientRect(); if (skip && b) { log.skips++; const on = document.elementFromPoint(b.left + b.width / 2, b.top + b.height / 2); if (on !== skip) note(log.skip, `${log.titles.at(-1)}: ${on?.outerHTML.slice(0, 70)}`) }
     // each step once, as it stands: its words at rest for a third of a second, and the map's names of a frame drawn since (at the needle, and under a phone's panel, it writes none)
     const says = w.__title0(), words = root.querySelector("[data-words]:not(.ngi-out)")
-    if (!says || stood?.says !== says || words!.getAnimations({ subtree: true }).some((q) => q.playState === "running")) { if (stood?.names) w.__names = null; stood = says ? { says, since: performance.now(), names: false } : null }
+    // (transitions left out: a side's button lights up and goes out for as long as it waits)
+    if (!says || stood?.says !== says || words!.getAnimations({ subtree: true }).some((q) => q.playState === "running" && !(q instanceof CSSTransition))) { if (stood?.names) w.__names = null; stood = says ? { says, since: performance.now(), names: false } : null }
     else if (!log.steps[says] && performance.now() - stood.since > 330) {
       if (!stood.names) { stood.names = true; w.__names = []; a.requestFrame("test") }
       else if (w.__names?.length || performance.now() - stood.since > 700) { log.steps[says] = w.__inspect(w.__names, HAND.test(says) ? "#reader-hand-body,.ng-optionrow" : ""); w.__names = null }
@@ -143,10 +144,13 @@ const watch = () => {
     if (p) { const s = a.W / a.cam.vw, x = (p.x - a.cam.cx) * s + a.W / 2, y = (p.y - a.cam.cy) * s + a.H / 2 + a.canvas.getBoundingClientRect().top; left = x > 0 && x < innerWidth && y > (root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0) && y < box(mine!).top ? null : left ?? a.now; if (left != null && a.now - left > log.away) { log.away = a.now - left; log.awayAt = [log.titles.at(-1), log.lines.at(-1), Math.round(x), Math.round(y), Math.round(s * 100) / 100].join(" | ") } } else left = null
     // how wide the picture is at the needle, and at its widest while a finish works
     if (a._sweep) log.needle = a.cam.vw; if (mine && / works$/.test(text(mine)) && a.nodes[a.currentPos]?.ty === "submissions") log.won = Math.max(log.won, a.cam.vw)
-    // the opponent's way, framed: every orb of it over the line and under what lies at the top
+    // the opponent's way: every place it goes through has been over the line and under what lies at the top while it was on its way (the picture is three times the rest at most and pans with
+    // the light where they lie further apart, v1.437.1: exchange-camera.spec.ts); and how far under the upper bar the one it leads to stands
     const c = a._chain; if (c?.opp != null && c.out == null && mine) {
       const s = a.W / a.cam.vw, y0 = a.canvas.getBoundingClientRect().top, top = Math.max(0, root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0), low = box(mine).top
-      const at = a._chainIdxs().map((i: number) => [(a.nodes[i].x - a.cam.cx) * s + a.W / 2, (a._LY(a.nodes[i]) - a.cam.cy) * s + a.H / 2 + y0]); log.room = Math.min(...at.map((q: number[]) => q[1] - top)); if (log.way !== "seen") log.way = at.every(([x, y]: number[]) => x > 0 && x < innerWidth && y > top && y < low) ? "seen" : JSON.stringify({ at: at.map((q: number[]) => q.map(Math.round)), top: Math.round(top), low: Math.round(low) })
+      const at = (i: number) => [(a.nodes[i].x - a.cam.cx) * s + a.W / 2, (a._LY(a.nodes[i]) - a.cam.cy) * s + a.H / 2 + y0], way = c.legs.filter((L: any) => L.who === "opp").flatMap((L: any) => [L.a, L.b]); log.room = at(way.at(-1))[1] - top
+      for (const i of way) { const [x, y] = at(i); if (x > 0 && x < innerWidth && y > top && y < low) log.ways[i] = ""; else log.ways[i] ??= `${a.nodes[i].t}: ${Math.round(x)}, ${Math.round(y)} of ${Math.round(top)} to ${Math.round(low)}` }
+      log.way = Object.values(log.ways).filter(Boolean).join(" | ") || "seen"
     }
   }
   requestAnimationFrame(look)
@@ -191,7 +195,7 @@ async function watched(page: Page, g: string, hit: boolean, from = 1, move = "fi
   expect(s.lines.filter((t: string) => t.split(/\s+/).length > 10 || / from |:/.test(t)), "...one short line at a time").toEqual([])
   expect(s.away, "the picture goes with the move: seconds its light was out of sight (" + s.awayAt + ")").toBeLessThan(0.8)
   if (hit && move === "finish") { expect(s.won, "premise: a finish worked").toBeGreaterThan(0); expect(s.won / s.needle, "a win is shown where it happens: the picture does not swing out and back").toBeLessThan(4) }   // (the last words' own picture is up to 2.5 times the needle's; a swing was 29)
-  if (!hit) expect(s.way, "the opponent's way is seen, over that line").toBe("seen")
+  if (!hit) expect(s.way, "the opponent's way is seen, every place of it, over that line").toBe("seen")
   expect(s.marks, "the map's edge has no marks while a story stands").toBe(0)
 }
 /** THE TWO SIDES, AND THE WAY FROM THERE TO THE MOVE. The dots have their lights in turn: watched, the upper with the first half of the line, the lower with the second, and the
@@ -317,10 +321,10 @@ async function endsInGame(page: Page, { press: away = true, won = false, study =
 const seat = (page: Page) => page.evaluate((lists) => { const a = (window as W).__neural, n = a.nodes[a.currentPos], hand = a._optList.filter((o: any) => !o.threat).map((o: any) => a.nodes[o.idx].t); return { id: n.id.split("/")[1], side: a.playerRole, orb: n.role, cards: hand.length > 3, theirs: hand.filter((t: string) => !lists[a.playerRole].includes(t)) } }, { top: movesOf("top"), bottom: movesOf("bottom") })
 const seated = (side: string) => ({ id: "Side-Control", side, orb: side, cards: true, theirs: [] })
 
-/** The two dots of the place and what lies over them, the two buttons, and whether anything of it looks chosen. */
+/** The two dots of the place and what lies over them, the two buttons, and whether anything of it looks chosen (their lights aside, which come and go in turn: introduction-steps.spec.ts). */
 const sides = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, n = a.nodes[a.currentPos], c = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, box = (e: Element) => { const r = e.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom, w: r.width, h: r.height } }
-  const btns = [...document.querySelectorAll("#ng-intro .ngi-side")], look = (e: Element) => { const q = getComputedStyle(e); return [q.color, q.backgroundColor, q.borderTopColor, q.borderTopWidth, q.outlineStyle, q.boxShadow, q.opacity].join(" | ") }, two = [n, a.nodes[n.pi]].sort((p: any) => (p.role === "top" ? -1 : 1))
+  const btns = [...document.querySelectorAll("#ng-intro .ngi-side")], look = (e: Element) => { const own = e as HTMLElement, was = own.className; own.style.transition = "none"; own.classList.remove("ngi-lit"); const q = getComputedStyle(e), is = [q.color, q.backgroundColor, q.borderTopColor, q.borderTopWidth, q.outlineStyle, q.boxShadow, q.opacity].join(" | "); own.className = was; own.style.transition = ""; return is }, two = [n, a.nodes[n.pi]].sort((p: any) => (p.role === "top" ? -1 : 1))
   const at = two.map((q: any) => [(q.x - a.cam.cx) * s + a.W / 2 + c.left, (a._LY(q) - a.cam.cy) * s + a.H / 2 + c.top]), dots = [...document.querySelectorAll("#ng-intro .ngi-dot")]
   // whose a press is at three points of each dot: its middle, and a third of the way to the other and from it
   const own = at.map(([x, y], i) => [0, -0.3, 0.3].map((k) => dots.indexOf(document.elementFromPoint(x, y + k * (at[1][1] - at[0][1]))?.closest(".ngi-dot") as Element) === i))
