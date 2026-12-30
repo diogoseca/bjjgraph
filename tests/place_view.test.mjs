@@ -36,7 +36,7 @@ const graphs = {};
 function stand([W, H], frame, install = true, log) {
   const a = new Component({}); graphs[frame] ||= (() => { const g = new Component({}); g._giMode = frame; g.settings = {}; g.props = {}; g.get = (_k, f) => f; g.ingest(JSON.parse(WIRE)); return g; })();
   Object.assign(a, graphs[frame], { W, H, dpr: 1, props: {}, settings: {}, beats: [], track() {}, _saveProgress() {}, get: (_k, f) => f, set() {}, anim: (_k, f) => f, _syncSeatStars() {}, _reducedMotion: () => !!a.calmly, requestFrame() {}, _hides: () => true, _giMode: frame,
-    ctx: context(log), _measCtx: context(), alpha: 1, now: 10, startTime: 0, focusIdx: -1, currentPos: null, playerRole: "top", paused: true, pulse: null, activeMove: null, optionIdxs: [], trail: [], ripples: [], _mdt: 1 / 60, _optionCards: [], _nm: null, _camPrev: null, _calm: null });
+    ctx: context(log), _measCtx: context(), alpha: 1, now: 10, startTime: 0, focusIdx: -1, currentPos: null, playerRole: "top", paused: true, pulse: null, activeMove: null, optionIdxs: [], trail: [], ripples: [], _mdt: 1 / 60, _optionCards: [], _nm: null, _camPrev: null, _dims: null });
   a.cam = { cx: a.gcx, cy: a.gcy, vw: a.graphW }; a._liftNow(); const b = a._readerBand().bottom;
   a.over = [B(10, 20, 44, 54), B(10, 66, 44, 100), B(W < 700 ? 0 : 60, b, W, H), ...(W >= 1350 && H > 500 ? [B(W - 224, 60, W - 24, H)] : [])]; a.b = b;
   a._nameBlocks = () => ({ blocks: a.over, l: 0, r: W, b: H, v: "" });
@@ -88,28 +88,28 @@ test("A MOVE ON ITS WAY and the shot ahead of it have the app's own camera", () 
 const kinds = (a, n) => { const out = new Set(deals(a, n)), into = new Set(); for (const p of [n, a.nodes[n.pi]]) for (const k of a.adj[p.idx]) if (!out.has(k) && k !== n.idx && k !== n.pi && a._way(k, n.idx) > 0) into.add(k);
   const other = a.nodes.map((q) => q.idx).filter((k) => a.rsAllowsIdx(k) && !out.has(k) && !into.has(k) && k !== n.idx && k !== n.pi && ![...out].some((o) => a.nodes[o].pi === k) && !a.adj[n.pi]?.includes(k)); return { out: [...out], into: [...into], other }; };
 test("AT A PLACE its moves are full, a way in is clearly weaker, the rest is a hint; no line and no shadow of the rest is as strong as before", () => {
-  const log = [], a = stand([1440, 900], "nogi", true, log), n = slug(a, PLACE); at(a, n); frames(a); const K = a._calm.K, k = kinds(a, n); assert.ok(k.into.length > 2 && k.other.length > 500, "premise");
-  assert.ok(k.out.every((i) => K[i] >= 1), "a move of yours"); assert.ok(K[n.idx] === 1 && K[n.pi] === 1, "the place"); assert.ok(k.into.every((i) => K[i] > 0.3 && K[i] < 0.5), "a way in: " + k.into.map((i) => K[i])); assert.ok(k.other.every((i) => K[i] > 0.1 && K[i] < 0.2), "the rest"); assert.ok(a._calm.line < 0.3);
+  const log = [], a = stand([1440, 900], "nogi", true, log), n = slug(a, PLACE); at(a, n); frames(a); const K = a._dims.K, k = kinds(a, n); assert.ok(k.into.length > 2 && k.other.length > 500, "premise");
+  assert.ok(k.out.every((i) => K[i] >= 1), "a move of yours"); assert.ok(K[n.idx] === 1 && K[n.pi] === 1, "the place"); assert.ok(k.into.every((i) => K[i] > 0.3 && K[i] < 0.5), "a way in: " + k.into.map((i) => K[i])); assert.ok(k.other.every((i) => K[i] > 0.1 && K[i] < 0.2), "the rest"); assert.ok(a._dims.line < 0.3);
   // and so it is drawn: the same frame with and without, ball for ball
-  const alpha = (s) => +/,\s*([\d.e-]+)\)$/.exec(s)?.[1], fills = () => { log.length = 0; a.draw(); return log.filter((o) => o.op === "fill" && typeof o.style === "string"); }, one = fills(), T = a._calm.T, on = a._lightOf; a._lightOf = () => 1; frames(a); const all = fills(); a._lightOf = on;
+  const alpha = (s) => +/,\s*([\d.e-]+)\)$/.exec(s)?.[1], fills = () => { log.length = 0; a.draw(); return log.filter((o) => o.op === "fill" && typeof o.style === "string"); }, one = fills(), T = a._dims.T, on = a._lightOf; a._lightOf = () => 1; frames(a); const all = fills(); a._lightOf = on;
   assert.ok(T); const sum = (z) => z.reduce((s, o) => s + (alpha(o.style) || 0), 0); assert.ok(sum(one) < 0.5 * sum(all), `the ink of a frame ${sum(all).toFixed(0)} -> ${sum(one).toFixed(0)}`);
 });
 test("THE DIMMING ENDS where the player looks around: the place out of the picture, the map from afar; and where something else lights the map", () => {
-  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE), full = () => a._calm.K.every((v) => v === 1) && a._calm.line > 0.99, dim = () => a._calm.K.some((v) => v < 0.2); at(a, n); frames(a); assert.ok(dim(), "premise"); const cam = { ...a.cam };
+  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE), full = () => a._dims.K.every((v) => v === 1) && a._dims.line > 0.99, dim = () => a._dims.K.some((v) => v < 0.2); at(a, n); frames(a); assert.ok(dim(), "premise"); const cam = { ...a.cam };
   a._mapHand = 1; a.cam.cx += a.cam.vw * 0.1; frames(a); assert.ok(dim(), "a little way off it holds");
   a.cam.cx += a.cam.vw * 1.2; frames(a); assert.ok(full(), "the place has left the picture"); Object.assign(a.cam, cam); frames(a); assert.ok(dim(), "and back at the place it is there again");
   a.cam.vw = a.graphW * 0.7; frames(a); assert.ok(full(), "the map from afar"); Object.assign(a.cam, cam); frames(a);
   for (const [k, v] of [["_focusIdxSet", new Set([1])], ["_dangerSet", new Set([1])], ["_pathDim", 1]]) { const was = a[k]; a[k] = v; frames(a); assert.ok(full(), k); a[k] = was; frames(a); assert.ok(dim()); }
 });
-test("NO PLACE, NO DIMMING: the whole map of the front page", () => { const a = stand([1440, 900], "nogi"); a.focusIdx = -1; a.cam = { cx: a.gcx, cy: a.gcy, vw: a.graphW * 1.3 }; frames(a); assert.ok(a._calm.K.every((v) => v === 1) && a._calm.line === 1); });
+test("NO PLACE, NO DIMMING: the whole map of the front page", () => { const a = stand([1440, 900], "nogi"); a.focusIdx = -1; a.cam = { cx: a.gcx, cy: a.gcy, vw: a.graphW * 1.3 }; frames(a); assert.ok(a._dims.K.every((v) => v === 1) && a._dims.line === 1); });
 test("WHAT IS PRESSED OR POINTED AT is never dim: the ball under the mouse at once, a move's whole path", () => {
-  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE); at(a, n); frames(a); const far = kinds(a, n).other.slice(0, 3); assert.ok(a._calm.K[far[0]] < 0.2, "premise");
-  a._hover = a.nodes[far[0]]; a.now += 1 / 60; a.draw(); assert.equal(a._calm.K[far[0]], 1, "the mouse"); a._hover = null; frames(a); assert.ok(a._calm.K[far[0]] < 0.2, "and away again");
-  a.pulse = { path: far, seg: 0, t: 0, dur: 1, done: false, pts: far.map((i) => a.nodes[i]) }; try { a.draw(); } catch {} assert.ok(far.every((i) => a._calm.K[i] === 1), "the path of a move"); a.pulse = null;
+  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE); at(a, n); frames(a); const far = kinds(a, n).other.slice(0, 3); assert.ok(a._dims.K[far[0]] < 0.2, "premise");
+  a._hover = a.nodes[far[0]]; a.now += 1 / 60; a.draw(); assert.equal(a._dims.K[far[0]], 1, "the mouse"); a._hover = null; frames(a); assert.ok(a._dims.K[far[0]] < 0.2, "and away again");
+  a.pulse = { path: far, seg: 0, t: 0, dur: 1, done: false, pts: far.map((i) => a.nodes[i]) }; try { a.draw(); } catch {} assert.ok(far.every((i) => a._dims.K[i] === 1), "the path of a move"); a.pulse = null;
 });
 test("THE DIMMING COMES AND GOES SOFTLY, at once with reduced motion, and then asks for no more frames", () => {
-  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE), live = []; a._live = (w) => { live.push(w); }; at(a, n); const k = kinds(a, n).other[0]; a._calm.K.fill(1); a._mdt = 1 / 60; a.now += 1 / 60; a._calm.wall = performance.now(); a.draw(); assert.ok(a._calm.K[k] > 0.7 && a._calm.K[k] < 1, "a step: " + a._calm.K[k]); assert.ok(live.includes("calm"), "asks for the next frame");
-  frames(a); live.length = 0; a.now += 1 / 60; a.draw(); assert.ok(!live.includes("calm"), "the map may sleep"); a._calm.K.fill(1); a.calmly = 1; a.now += 1 / 60; a.draw(); assert.ok(a._calm.K[k] < 0.2, "reduced motion: at once");
+  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE), live = []; a._live = (w) => { live.push(w); }; at(a, n); const k = kinds(a, n).other[0]; a._dims.K.fill(1); a._mdt = 1 / 60; a.now += 1 / 60; a._dims.wall = performance.now(); a.draw(); assert.ok(a._dims.K[k] > 0.7 && a._dims.K[k] < 1, "a step: " + a._dims.K[k]); assert.ok(live.includes("calm"), "asks for the next frame");
+  frames(a); live.length = 0; a.now += 1 / 60; a.draw(); assert.ok(!live.includes("calm"), "the map may sleep"); a._dims.K.fill(1); a.calmly = 1; a.now += 1 / 60; a.draw(); assert.ok(a._dims.K[k] < 0.2, "reduced motion: at once");
 });
 test("THE LEAST SIZES: the ball you stand on is never under its one size, a move of yours never under 5 px, on every screen; and the map has its own sizes back after the frame, also when it threw", () => {
   for (const [W, H] of SIZES) { const a = stand([W, H], "nogi"), n = slug(a, "back-control/top") , was = a.nodes.map((q) => [q.r, q.rSite]); at(a, n); frames(a, 2);
@@ -123,4 +123,10 @@ test("NO MARKS AT THE EDGE until a hand has moved the map; gone again at the nex
   const marks = (a) => new Set((a._pins || new Map()).values()).size, a = both(true), n = slug(a, "side-control/top"); at(a, n); frames(a); assert.ok(deals(a, n).length > 10, "premise: many moves out of sight");
   assert.equal(marks(a), 0, "at rest"); a._mapHand = 1; frames(a); assert.ok(marks(a) > 2, "after a hand: " + marks(a)); at(a, slug(a, "closed-guard/bottom")); frames(a); assert.equal(marks(a), 0, "at the next place");
   const b = both(false); at(b, slug(b, "side-control/top")); frames(b); assert.ok(marks(b) > 2, "without the file: " + marks(b));
+});
+test("ITS OWN WORDS: what this file writes on the app nobody else there writes. (Its table once had the name of the app's own count of quiet frames, `_calm`: the app set it to 0, every picture threw, and the map was empty)", () => {
+  const file = readFileSync(process.env.PLACE_VIEW_FILE ? resolve(process.env.PLACE_VIEW_FILE) : resolve(HERE, "../neural/src/place-view.src.js"), "utf8"), words = [...new Set([...file.matchAll(/\bapp\.(\w+) = /g)].map((m) => m[1]))];
+  // shared on purpose: a hand has moved the map (the app sets it), the context that measures (whoever comes first makes it), the hand's moves (lent for one question)
+  const shared = ["_mapHand", "_measCtx", "optionIdxs"], own = words.filter((w) => !shared.includes(w)); assert.ok(own.length >= 5 && shared.every((w) => words.includes(w)), "premise: " + words);
+  assert.deepEqual(own.filter((w) => new RegExp(`this\\.${w}\\s*(=[^=]|\\+\\+|--|[-+*/|&?]{1,2}=)|(\\+\\+|--)this\\.${w}\\b`).test(src)), []);
 });

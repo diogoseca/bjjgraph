@@ -634,7 +634,7 @@ Others: no mark.
 in the visible graph rect (`_viewRect`: beside the pane, below the announcer, above the highest
 showing row; also `frameNodes`), measured, before a landing's rows mount too.
 **A place is framed with its moves** (`place-view.src.js`), once per arrival, where most are named
-(`_planNames`), the row's first before all, never fewer than there. The rest is dim (`_calm`) while the place is in
+(`_planNames`), the row's first before all, never fewer than there. The rest is dim (`_dims`) while the place is in
 sight. Edge marks wait for a hand (`_mapHand`). Pinned by `place_view.test.mjs`, `place-view.spec.ts`.
 
 The camera has velocity (v1.219.0, `_camStep`): a new destination is an eased flight (out

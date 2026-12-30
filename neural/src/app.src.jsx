@@ -26786,7 +26786,7 @@ class Component extends DCLogic {
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
     const rsOk = this._rulesetMask();
     const cfg = this.cfg();
-    const A = this.alpha, calm = this._calm;   // (how strong each ball is: place-view.src.js)
+    const A = this.alpha, calm = this._dims;   // (how strong each ball is: place-view.src.js)
     // THE NAME'S ONE FADE IN (OPEN1; it was the v1.168.0 hand-off ramp, the canvas label fading in as the centre's copy
     // faded out): 0 before the state is named, easing to 1 over NG_ARRIVE_FADE, with the kicker's own fade. `_arriveLabelT`
     // is a stamp on the game clock; null (or any past arrival) reads as 1, so every non-arrival frame draws exactly what it

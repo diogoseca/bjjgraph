@@ -9,7 +9,7 @@
 // the candidates, and one that names fewer moves than it is never taken.
 //
 // A FILE OF ITS OWN, asked for beside the graph (app.src.jsx, boot). It hangs itself on the app it is given; the app's own part is four words in `draw()`
-// (`_calm`) and `_mapHand`, which a drag, a pinch and the wheel set. Where it does not come, the map is as it was without it. Where it comes late, the
+// (`_dims`) and `_mapHand`, which a drag, a pinch and the wheel set. Where it does not come, the map is as it was without it. Where it comes late, the
 // place that stands keeps the framing it has: nothing moves by itself.
 //
 // NO MARKS AT THE EDGE (edge-line.src.js) until a hand has moved the map; the next arrival takes them away again.
@@ -146,7 +146,7 @@ export function installPlaceView(app) {
    *  a move's path are never dimmed. */
   const calm = (LY, scale) => {
     const N = app.nodes.length, f = app.focusIdx, n = app.nodes[f], wall = performance.now(), game = (app.now || 0) * 1000;
-    let C = app._calm; if (C?.K.length !== N) C = app._calm = { K: new Float32Array(N).fill(1), line: 1, low: DIM[0], wall, game };
+    let C = app._dims; if (C?.K.length !== N) C = app._dims = { K: new Float32Array(N).fill(1), line: 1, low: DIM[0], wall, game };
     const dt = Math.max(wall - C.wall, game - C.game); C.wall = wall; C.game = game;
     if (!app.pulse || app.pulse.done) {   // (while a move travels it stays as it was: the place left may leave the picture)
       const x = n && (n.x - app.cam.cx) * scale + app.W / 2, y = n && (LY(n) - app.cam.cy) * scale + app.H / 2;
@@ -169,16 +169,16 @@ export function installPlaceView(app) {
   // ───── the least sizes ─────
   // A ball under its least size IS larger for the rest of the frame: its radius is LENT (as edge-line.src.js lends a place), so that its ring, its name
   // and its mark follow by the app's own measures, and given back at the frame's end, also when the frame threw.
-  const least = (n) => n.idx === app.focusIdx ? NG_SEAT / 1.28 : asked?.has(n.idx) || app._calm?.on && app._calm.out.has(n.idx) ? MOVE : 0;
+  const least = (n) => n.idx === app.focusIdx ? NG_SEAT / 1.28 : asked?.has(n.idx) || app._dims?.on && app._dims.out.has(n.idx) ? MOVE : 0;
   const half1 = app._nodeHalfW = (n, scale, k, q, bare) => {
     const R = drawing ? 0 : least(n) / k / scale;
     return half.call(app, R > n.r || R > n.rSite ? { idx: n.idx, ty: n.ty, z: n.z, rep: n.rep, r: Math.max(n.r, R), rSite: Math.max(n.rSite || 0, R) } : n, scale, k, q, bare);
   };
-  app._mapColor = (n, low) => { const c = color.call(app, n, low), u = drawing && low ? app._calm.K[n.idx] - 1 : 0; return u > 0 ? app.lerp3(c, W3, 0.4 * u) : c; };   // (a move of yours: fuller, and a little lighter)
+  app._mapColor = (n, low) => { const c = color.call(app, n, low), u = drawing && low ? app._dims.K[n.idx] - 1 : 0; return u > 0 ? app.lerp3(c, W3, 0.4 * u) : c; };   // (a move of yours: fuller, and a little lighter)
   app.draw = (...a) => {
     if (!app.nodes || !app.cam) return draw.apply(app, a);
     const scale = app.W / app.cam.vw, LY = app._liftNow(), lent = []; calm(LY, scale);
-    for (const i of new Set([app.focusIdx, ...(app._calm.out || [])])) { const n = app.nodes[i], R = n ? least(n) / app._nodeK / scale : 0; if (R > n?.r || R > n?.rSite) { lent.push([n, n.r, n.rSite]); n.r = Math.max(n.r, R); if (n.rSite) n.rSite = Math.max(n.rSite, R); } }
+    for (const i of new Set([app.focusIdx, ...(app._dims.out || [])])) { const n = app.nodes[i], R = n ? least(n) / app._nodeK / scale : 0; if (R > n?.r || R > n?.rSite) { lent.push([n, n.r, n.rSite]); n.r = Math.max(n.r, R); if (n.rSite) n.rSite = Math.max(n.rSite, R); } }
     drawing = 1;
     try { return draw.apply(app, a); } finally { drawing = 0; for (const [n, r, s] of lent) { n.r = r; n.rSite = s; } }
   };
