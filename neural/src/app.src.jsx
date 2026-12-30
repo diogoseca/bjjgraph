@@ -10428,6 +10428,9 @@ class Component extends DCLogic {
   _mapPlayer() { if (!this.deckShown) this.toggleExplorer(); }
   /** the map's play: Master the game, as the slab opens it (a session already under way is shown again) */
   _mapPlay() {
+    // (before the map's data its press is remembered, as the drawer's and the search's are: EARLY1, `openPane`. Until v1.437.0 it opened the drawer
+    // at once, and `ingest` then took the drawer for shut while it stood there: Esc did nothing, and nothing led on)
+    if (!Array.isArray(this.nodes)) return this._setEarlyOpen({ call: "play" });
     if (this._session?.practice && !this.deckShown) { this.deckReady = true; this.deckOpen = true; this.applyDeckVisibility(); }
     this.openPlanSession("due", undefined, "map");
   }
@@ -11302,6 +11305,7 @@ class Component extends DCLogic {
     if (p.page !== location.pathname || (this.deckShown && p.call !== "search")) return;
     if (p.call === "search") this.openSearchPane(p.via);
     else if (p.call === "logo") this.toggleExplorer();
+    else if (p.call === "play") this._mapPlay();
     else this.openPane(p.view);
   }
   // AN EMPTY QUERY ON A REFERENCE PAGE SHOWS THAT PAGE'S ENTRY, HOWEVER IT BECAME EMPTY (REFSEARCH-R1, the orchestrator's
@@ -11323,8 +11327,8 @@ class Component extends DCLogic {
   // back: a press that seems dead invites the second press that takes it back (the reader of #432, its note)
   _setEarlyOpen(p) {
     this._earlyOpen = p ? { ...p, page: location.pathname } : null;
-    for (const el of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search") || []) {
-      if (p && el.classList.contains(p.call === "search" ? "ng-search" : "ng-logo")) el.setAttribute("aria-busy", "true");
+    for (const el of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search,.ng-mapyou-play") || []) {
+      if (p && el.classList.contains({ search: "ng-search", play: "ng-mapyou-play" }[p.call] || "ng-logo")) el.setAttribute("aria-busy", "true");
       else el.removeAttribute("aria-busy");
     }
   }
