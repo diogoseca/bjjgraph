@@ -30,7 +30,7 @@ import { expect, test, type Browser, type Page } from "@playwright/test"
  */
 type W = Window & { __neural: any; [k: string]: any }
 const SIDE = "/Positions/Side-Control/Top", GUARD = "/Positions/Closed-Guard/Bottom"
-const BACK = "/Positions/Back-Control/Top"   // v1.435.0: the map is taller by 212 px on a phone, and of twenty places this one has a number of several right over the hand's switch
+const BACK = "/Positions/Back-Control/Top"   // (a number of several stands over the hand's switch here once the map is drawn aside: `drawnAside`)
 const SIZES = { "390x631": { width: 390, height: 631 }, "390x691": { width: 390, height: 691 }, "1280x800": { width: 1280, height: 800 },
   // (from 1350 px of free width on the article's index stands beside the cards: as tall as a card, and none)
   "1440x900": { width: 1440, height: 900 }, "1920x950": { width: 1920, height: 950 } } as const
@@ -189,10 +189,28 @@ for (const which of ["first", "last"] as const) test(`390x691: a second quick ta
   await asleep(page); expect(await board(), "SECOND TAP: the page, its place and its hand stay, and no roll has begun").toEqual(before)
 })
 
+/** the map drawn aside until a number of several stands over the hand's switch (v1.439.0: a place comes with its moves in sight, and no place's own framing
+ *  has one there). Looked for on the page's own camera, which is put back; then drawn there by the mouse, as a player does it */
+async function drawnAside(page: Page) {
+  const p = (await bare(page))!, at = await page.evaluate(({ x, y }) => {
+    const w = window as unknown as W, a = w.__neural, s = a.W / a.cam.vw, was = { ...a.cam }, t = a.now, q = document.querySelector("[data-hide-switch]")!.getBoundingClientRect()
+    let best: { dx: number; dy: number; d: number } | null = null, read = 0
+    for (const dy of [0, 30, 60, 90, 120, -30]) for (let i = 0; i <= 32; i++) {
+      const dx = (i % 2 ? 1 : -1) * Math.ceil(i / 2) * 7; if (x + dx < 4 || x + dx > a.W - 4 || y + dy < 4) continue
+      Object.assign(a.cam, { cx: was.cx - dx / s, cy: was.cy - dy / s }); for (let k = 0; k < 2; k++) { a.now += 1; a.draw() }
+      read++; const f = w.__edge(); if (f.bad.length) continue
+      for (const m of f.marks) if (m.id === 3 && m.n > 1) { const d = Math.hypot(Math.max(q.left - m.x, 0, m.x - q.right), Math.max(q.top - m.y, 0, m.y - q.bottom)); if (!best || d < best.d - 0.5) best = { dx, dy, d } }
+    }
+    Object.assign(a.cam, was); a.now = t; a.draw(); return { ...best, read }
+  }, p)
+  console.log(`[edge-line] drawn aside from ${JSON.stringify(p)}: ${JSON.stringify(at)}`); expect(at.d, `premise: a number of several right over the hand's switch (${at.read} places of the map read)`).toBeLessThan(16)
+  await page.mouse.move(p.x, p.y); await page.mouse.down(); await page.mouse.move(p.x + at.dx!, p.y + at.dy!, { steps: 6 }); await page.waitForTimeout(120); await page.mouse.up(); await asleep(page)
+}
+
 for (const where of ["on", "just beside"] as const) test(`390x691: a finger ${where} the number beside the hand's switch shows more map and leaves the switch alone, a second quick tap too`, async ({ browser }) => {
   // the browser gives a finger of 18 px there to "Shown", and its click with it, whoever holds the pointer: the number's press hid the moves as well.
   // A press up to 28 px from a number is the number's too, so its click is as well: a few px outside its box the switch still got it
-  const page = await open(browser, "390x691", BACK), cdp = await page.context().newCDPSession(page), from = await focus(page)
+  const page = await open(browser, "390x691", BACK), cdp = await page.context().newCDPSession(page); await drawnAside(page); const from = await focus(page)
   await page.evaluate(() => { const w = window as unknown as W; w.__to = []; for (const n of ["pointerdown", "click"]) document.addEventListener(n, (e) => w.__to.push(n + " " + !!(e.target as HTMLElement).closest?.("[data-hide-switch]")), true) })
   const at = await page.evaluate(() => { const r = document.querySelector("[data-hide-switch]")!.getBoundingClientRect(); return (r.left + r.right) / 2 })
   const m = (await now(page)).marks.filter((q) => q.id === 3 && q.n > 1).sort((p, q) => Math.abs(p.x - at) - Math.abs(q.x - at))[0]; expect(m, "premise: a number over the hand").toBeTruthy()

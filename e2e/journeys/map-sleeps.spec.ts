@@ -676,10 +676,15 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     expect(settled, "premise: the page's hand settles, the map asleep through a quiet second").toBeGreaterThanOrEqual(0)
     // a wrap of no size: every frame then finds the canvas the wrong size and calls `resize()`, which asks for a frame
     // (`requestFrame("resize")`) from inside the frame running, and returns (nothing to size)
+    // (the article's index fades each row by how much of its part is in view, 0.3 s, and a fade keeps the map awake, as it must: with the page
+    // away and back the rows go down and up again, and the last of it began 50 ms after the map had fallen asleep, between the two pictures)
+    const rows = () => page.evaluate(() => { const r = [...document.querySelectorAll<HTMLElement>(".ng-reader-toc-row")]; return r.map((e) => e.style.opacity + (e.getAnimations().length ? " on its way" : "")).join() })
+    const lit = await rows(); expect(lit, "premise: the index beside the page, its rows at rest").toMatch(/^[\d.]+(,[\d.]+)+$/)
     await page.evaluate(() => { (window as any).__neural.wrapRef.current.style.display = "none" })
     await asleep(page, 5_000)
     await staysAsleep(page, 1000)
     await page.evaluate(() => { (window as any).__neural.wrapRef.current.style.display = "" })
+    await expect.poll(rows, { message: "the index's rows are back as they were" }).toBe(lit)
     await asleep(page, 5_000)
     await fixedPoint(page)
   })
