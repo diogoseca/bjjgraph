@@ -72,6 +72,14 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
     await expect.poll(() => page.evaluate(() => [...document.querySelectorAll("[data-tech]")].some((e) => e.getAnimations().some((x) => (x.effect as KeyframeEffect).getKeyframes().some((k) => k.boxShadow)))), { message: "...and none once it is picked" }).toBe(false)
   })
 
+  nextInOnePlace()
+})
+// (short phones, where the last line of the words came to lie under it)
+for (const [w, h] of [[390, 631], [360, 560], [320, 568]] as const) test.describe(`${w}x${h}`, () => {
+  test.use({ viewport: { width: w, height: h }, hasTouch: true, isMobile: true })
+  nextInOnePlace()
+})
+function nextInOnePlace() {
   test("Next goes on at once, in one place for the thumb, and nothing moves when it comes", async ({ page }) => {
     await beginStory(page, "watch", { draws: DRAWS }); await watch(page); const seen: string[] = []
     for (const [now, then] of [[/^This is jiu-jitsu$/, /^You start here$/], [/^You start here$/, /two sides/], [/two sides/, /^Your turn$/]]) {
@@ -79,7 +87,7 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
       const it = await page.evaluate(() => {
         const e = document.querySelector<HTMLElement>(".ngi-next")!, b = e.getBoundingClientRect(), over: string[] = [], range = (q: Element) => { const r = document.createRange(); r.selectNodeContents(q); return r.getBoundingClientRect() }; let lost = 0, points = 0
         for (let x = b.left + b.height / 2; x < b.right - b.height / 2; x += 5) for (let y = b.top + 1; y < b.bottom; y += 5) { points++; if (document.elementFromPoint(x, y) !== e) lost++ }
-        for (const q of document.querySelectorAll("#ng-intro :is([data-words] :is(h2,p span),.ngi-skip,.ngf-steps)")) { const r = range(q); if (r.width && r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top) over.push(q.textContent || q.className) }
+        for (const q of document.querySelectorAll("#ng-intro :is([data-words] :is(h2,p span),.ngi-skip,.ngf-steps)")) { const r = range(q); if (r.width && r.left < b.right + 4 && r.right > b.left - 4 && r.top < b.bottom && r.bottom > b.top) over.push(q.textContent || q.className) }
         return { tall: b.height >= 44, inside: b.right <= innerWidth && b.bottom <= innerHeight, thumb: b.top > innerHeight * 0.75 && b.left > innerWidth / 2, points, lost, over }
       })
       expect(it.points, "premise").toBeGreaterThan(30); expect(it, "Next: large enough for a finger, low and to the right, nothing over it and it over nothing").toEqual({ tall: true, inside: true, thumb: true, points: it.points, lost: 0, over: [] })
@@ -88,7 +96,7 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
     const S = await frames(page), places = new Set(S.filter((s) => s.next).map((s) => String(s.next))); expect(seen.length).toBe(3); expect([...places].length, "one place, in every frame it can be pressed: " + [...places].join(" | ")).toBe(1)
     for (let i = 1; i < S.length; i++) if (!S[i - 1].next && S[i].next && S[i].words && S[i - 1].words && S[i].title === S[i - 1].title) expect(S[i].words!.slice(0, 1).concat(S[i].words![2]), "nothing moves when it comes").toEqual(S[i - 1].words!.slice(0, 1).concat(S[i - 1].words![2]))
   })
-})
+}
 
 test.describe("on a phone", () => {
   test.use({ viewport: { width: 390, height: 691 }, hasTouch: true, isMobile: true })

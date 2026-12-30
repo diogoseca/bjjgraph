@@ -30469,8 +30469,9 @@ Found by playing today's app: after a move that was countered the camera went ou
 | | before | now |
 |---|---|---|
 | the introduction | 147, out to 727, in to 93, out to 1114, in to 144, out to 224: six turns in 15 s | 147, out to 440, in to 147: one |
-| a roll | 147, out to 1117, in to 147 | 147, out to 440, in to 147 |
-| a roll at 1440x900 | 147, out to 502, in to 147 | 147, out to 440, in to 147 |
+| a roll, one move | 147, out to 1117, in to 147 | 147, out to 440, in to 147 |
+
+An ordinary roll could do the same: Side Control to North-South, countered, went out to 394, in to 147, out to 398, in to 201, out to 686 and in, five turns, and 1064 wide at the end at 1166x790.
 
 The move at the roll's zoom, the follow camera's own width while a light travels, the story's framing of the needle and its two releases, the opponent's whole chain at any width, the landing: each was right for its part. **Now one owner has the camera from the pressed card to the place it leads to** (`_shot`, app.src.jsx; `shot` and `compose`, reader.src.js). It has two phases: a picture, and home. The picture is as wide as it takes for the place, the move, the answer and where that leads, never closer than the roll's zoom, never wider than three times it, and it only ever widens; where the places lie further apart than that it pans, at the pace of the light and a moment ahead of it. At the place one ends up in it goes home, once. Of 1,019 dealt moves in 218 seats the place and the move fit in three times the rest in 93 % on a phone and 86 % at 1440, the opponent's answer with them in 60 % and 47 %: the rest pan. Lifters: a hand on the map, a lease, a catch (which frames its ways out itself, as before), a film, every way elsewhere. `_chainFrame`, `_chainBackTo` and `_execution.camera` are gone.
 

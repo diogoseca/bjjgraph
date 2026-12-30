@@ -76,11 +76,15 @@ for (const [w, h, touch] of SIZES) test.describe(`${w}x${h}`, () => {
   for (const [way, is] of Object.entries(WAYS)) test(`a roll at ${w}: ${way}, and the zoom turns at most once`, async ({ page }) => {
     const j = journey(page); await j.boot("/"); await page.evaluate(look); await j.land("Side Control Top")
     for (const side of ["top", "bottom"]) {
-      await page.evaluate((side) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId("side-control"), false, side) }, side)
-      await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && !a._camM?.flight }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
-      await j.advance(1500); for (const [tag, v] of Object.entries(is.draws)) await j.rig(tag, [...v])
-      const move = await press(page, is), what = `${side}, ${move}, ${way}`; expect(move, `premise: ${side} has a card of the kind`).toBeTruthy()
-      const S = await film(page)
+      // (the opponent goes for a finish only from a seat that has one: the draws of a miss are tried in turn, until one of them leads there)
+      let S: Sample[] = [], what = ""
+      for (const miss of is.caught ? [0.95, 0.55, 0.75, 0.35] : [0]) {
+        await page.evaluate((side) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId("side-control"), false, side) }, side)
+        await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && !a._camM?.flight }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
+        await j.advance(1500); for (const [tag, v] of Object.entries(is.draws)) await j.rig(tag, miss && tag === "outcome" ? Array(6).fill(miss) : [...v])
+        const move = await press(page, is); what = `${side}, ${move}, ${way}`; expect(move, `premise: ${side} has a card of the kind`).toBeTruthy()
+        S = await film(page); if (!is.caught || S.some((s) => s.caught)) break
+      }
       expect([S.some((s) => s.opp), S.some((s) => s.caught)], `premise, ${what}: it went that way`).toEqual([is.opp, is.caught])
       calm(S, what, is)
       if (!is.caught) continue
