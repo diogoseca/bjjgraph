@@ -203,7 +203,7 @@ test("the execution camera follows the technique, then the actual destination, a
   a.nodes = [{ idx: 0 }, { idx: 1 }, { idx: 2 }]; a.currentPos = 0;
   a.pairMid = (n) => ({ x: n.idx, y: 10 });
   a.rollCamTarget = (point, moving, idx) => ({ point, moving, idx });
-  a.startExecution({ idx: 1 });
+  a.startExecution({ idx: 1 }); a._shot = {};
   a.pulse = { path: [0, 1], done: false };
   assert.equal(a.executionCameraTarget().idx, 1);
   a._execution.result = true;
@@ -211,12 +211,13 @@ test("the execution camera follows the technique, then the actual destination, a
   assert.equal(a.executionCameraTarget().idx, 2);
   a.pulse.done = true; a.currentPos = 2;
   assert.equal(a.executionCameraTarget().idx, 2);
-  a.releaseCamera(); assert.equal(a._execution.camera, false);
+  a.releaseCamera(); assert.equal(a._shot, null, "a hand on the map ends the exchange's picture");
+  a._shot = {}; a.now = 1; a.holdCamera(); assert.equal(a._shot, null, "...and so does whoever else takes the camera");
 });
 
 test("reduced motion snaps the execution framing without changing the simulation", () => {
   const a = app();
-  a.startExecution({ idx: 1 });
+  a.startExecution({ idx: 1 }); a._shot = {};
   a.introDone = true; a.startTime = 0; a.now = 2; a.W = 900;
   a.cam = { cx: 0, cy: 0, vw: 1000, lvw: Math.log(1000) };
   a.camTarget = { cx: 0, cy: 0, vw: 1000 };
@@ -256,7 +257,7 @@ test("an escape picked inside the calm window keeps the catch framing after the 
   for (const calmHeld of [true, false]) {
     const a = cameraApp();
     a.startExecution({ idx: 1 });
-    a._execution.camera = false; a._execution.calmHeld = calmHeld;
+    a._execution.calmHeld = calmHeld;
     a._calmCatchUntil = 1; a.now = 5;              // the window ended while the escape travels
     a.updateCamera(.016);
     assert.deepEqual([a.camTarget.cx, a.camTarget.vw], calmHeld ? [0, 1000] : [40, 600],
@@ -349,14 +350,14 @@ test("a replay borrows and returns the live attempt's announcer and camera owner
   a.cam = { cx: 0, cy: 0, vw: 20, lvw: Math.log(20) }; a.camTarget = { ...a.cam };
   a._paneCameraTarget = (t) => t; a._reducedMotion = () => false;
   a.flare = a._suppressTray = a._renderReplayBar = a._clearReplayBar = a._refreshHistoryRows = () => {};
-  a.startExecution({ idx: 0 });
+  a.startExecution({ idx: 0 }); const shot = a._shot = {};
   a.executionEvent("You go for", "Live fixture", "info", "executing");
   const owner = a._execution;
   assert.equal(a.startReplay({ log: [] }), true);
-  assert.equal(a.paused, true); assert.equal(owner.camera, false);
+  assert.equal(a.paused, true); assert.equal(a._shot, null);
   assert.equal(a.evKickerRef.current.textContent, "Replay");
   assert.equal(a.stopReplay("test"), true);
-  assert.equal(a._execution, owner); assert.equal(owner.camera, true);
+  assert.equal(a._execution, owner); assert.equal(a._shot, shot);
   assert.equal(a.paused, false);
   assert.equal(a.evKickerRef.current.textContent, "You go for");
   a.setEvent("Unrelated", "late callback", "info");

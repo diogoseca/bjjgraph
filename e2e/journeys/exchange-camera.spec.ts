@@ -1,0 +1,119 @@
+import { test, expect, type Page } from "@playwright/test"
+import { journey } from "../dsl"
+import { beginStory, storyTitle } from "../fixtures/intro-story"
+
+/**
+ * FROM THE PRESSED CARD TO THE PLACE IT LEADS TO THE ZOOM TURNS AT MOST ONCE (v1.437.1): out, as far as the picture needs, then in. One owner has
+ * the camera for that stretch (`_shot`, app.src.jsx; the picture itself is `shot` and `compose`, reader.src.js). Found by playing: under the
+ * introduction a countered move on a phone went 147 → 727 → 93 → 1114 → 144 → 224 map units wide, six turns in 15 s, and in an ordinary
+ * roll out to 1117 of the map's 1724.
+ *
+ * WHAT IS MEASURED IS WHAT IS DRAWN: `cam`, after every step of the app's clock, never `camTarget` (CLAUDE.md §6.2). A turn is a change of direction by
+ * more than 4 %, so a spring that settles is none. Everything is in times the roll's own zoom (`graphW * ROLL_ZOOM`, `rest`).
+ *   · at most one turn, and it is a turn IN          · never wider than three times the rest (`NG_SHOT.max`), 5 % for a flight's swing
+ *   · never closer than one stands at rest           · the light that travels is on the screen (0.4 s at most out of it)
+ *   · and it ends at the roll's own framing of the place, but for who is caught, whose ways out the app frames itself
+ * Every draw that decides where an exchange goes is rigged, and that it went there is a premise.
+ */
+type W = any
+type Sample = { t: number; vw: number; head: boolean | null; at: number; opp: boolean; caught: boolean; story: string }
+
+/** One sample of what is drawn, in the page. */
+const look = () => {
+  const w = window as W
+  w.__look = (a: W) => {
+    const p = a.pulse && !a.pulse.done ? a.headPos() : null, z = a.W / a.cam.vw, x = p && (p.x - a.cam.cx) * z + a.W / 2, y = p && (p.y - a.cam.cy) * z + a.H / 2
+    return { t: a.now, vw: a.cam.vw / (a.graphW * a.ROLL_ZOOM), head: p && x > 0 && x < a.W && y > 0 && y < a.H, at: a.currentPos, opp: a._chain?.opp != null, caught: !!a._dangerSet, story: document.querySelector("#ng-intro [data-words]:not(.ngi-out)")?.textContent || "" }
+  }
+}
+/** The turns of the zoom: the widths at which it changes its direction. */
+function turns(S: Sample[]) {
+  const out: string[] = []; let lo = S[0].vw, hi = S[0].vw, way = 0
+  for (const { vw } of S) {
+    if (way >= 0) { hi = Math.max(hi, vw); if (vw < hi / 1.04) { if (way) out.push("in from " + hi.toFixed(2)); way = -1; lo = vw } }
+    if (way <= 0) { lo = Math.min(lo, vw); if (vw > lo * 1.04) { if (way) out.push("out from " + lo.toFixed(2)); way = 1; hi = vw } }
+  }
+  return out
+}
+function calm(S: Sample[], what: string, { caught = false, end = true } = {}) {
+  const until = caught ? S.findIndex((s) => s.caught) : S.length, mine = S.slice(0, until < 0 ? S.length : until), start = S[0].vw, t = turns(S)
+  expect(S.length, `premise, ${what}: the frames were looked at`).toBeGreaterThan(60)
+  expect(t.length, `${what}: the zoom turns at most once (${t.join(", ")})`).toBeLessThanOrEqual(1)
+  expect(t.filter((q) => /^out/.test(q)), `${what}: ...and that turn goes in`).toEqual([])
+  expect(Math.max(...mine.map((s) => s.vw)), `${what}: never the whole map, three times the rest at most`).toBeLessThanOrEqual(Math.max(3, start) * 1.05)
+  expect(Math.min(...S.map((s) => s.vw)), `${what}: never closer than one stands at rest`).toBeGreaterThanOrEqual(0.97)
+  let off = 0, most = 0, was = S[0].t; for (const s of S) { off = s.head === false ? off + s.t - was : 0; most = Math.max(most, off); was = s.t }
+  expect(S.some((s) => s.head != null), `premise, ${what}: a light travelled`).toBe(true); expect(most, `${what}: seconds the light was off the screen`).toBeLessThan(0.4)
+  if (end && !caught) expect(S.at(-1)!.vw, `${what}: it ends at the roll's own framing`).toBeLessThan(1.06)
+}
+/** The way of a move, by the draws. `ty`: what kind of card is pressed. */
+const WAYS = {
+  "countered, to a place": { draws: { resolve: [0.999], outcome: Array(6).fill(0.95), "opp-finish": [0.999], "opp-pick": [0] }, ty: "transitions", opp: true, caught: false },
+  "countered, to a finish": { draws: { resolve: [0.999], outcome: Array(6).fill(0.95), "opp-finish": [0], "opp-sub-pick": [0] }, ty: "transitions", opp: true, caught: true },
+  "it works": { draws: { resolve: [0], outcome: Array(6).fill(0) }, ty: "transitions", opp: false, caught: false },
+  "an attack is entered": { draws: { resolve: [0], outcome: Array(6).fill(0) }, ty: "submissions", opp: false, caught: false },
+} as const
+const SIZES = [[390, 691, true], [1166, 790, false], [1440, 900, false]] as const
+
+/** From the press on: every frame until the next hand has stood for 2.5 s. */
+const film = (page: Page) => page.evaluate(async () => {
+  const w = window as W, a = w.__neural, S: any[] = [w.__look(a)]; let stood = 0, begun = false
+  for (let i = 0; i < 900 && stood < 2.5; i++) {
+    a.advance(1000 / 30); S.push(w.__look(a)); if (i % 2) await new Promise((ok) => setTimeout(ok, 4)); begun ||= !!a._execution
+    const live = begun && !a._execution && !(a.pulse && !a.pulse.done) && (a._optionCards || []).some((c: any) => c.card?.isConnected && !c.opt.threat)
+    stood = live ? stood + 1 / 30 : 0
+  }
+  return S
+})
+const press = (page: Page, of: { ty?: string; action?: string }) => page.evaluate(({ ty, action }) => {
+  const a = (window as W).__neural, c = a._optionCards.find((c: any) => !c.opt.threat && c.opt.idx != null && (action ? c.opt.action === action : a.nodes[c.opt.idx].ty === ty)); if (!c) return null
+  a._optPick(c.opt); return a.nodes[c.opt.idx].t as string
+}, of)
+
+for (const [w, h, touch] of SIZES) test.describe(`${w}x${h}`, () => {
+  test.use({ viewport: { width: w, height: h }, hasTouch: touch, isMobile: touch })
+
+  for (const [way, is] of Object.entries(WAYS)) test(`a roll at ${w}: ${way}, and the zoom turns at most once`, async ({ page }) => {
+    const j = journey(page); await j.boot("/"); await page.evaluate(look); await j.land("Side Control Top")
+    for (const side of ["top", "bottom"]) {
+      await page.evaluate((side) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId("side-control"), false, side) }, side)
+      await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && !a._camM?.flight }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
+      await j.advance(1500); for (const [tag, v] of Object.entries(is.draws)) await j.rig(tag, [...v])
+      const move = await press(page, is), what = `${side}, ${move}, ${way}`; expect(move, `premise: ${side} has a card of the kind`).toBeTruthy()
+      const S = await film(page)
+      expect([S.some((s) => s.opp), S.some((s) => s.caught)], `premise, ${what}: it went that way`).toEqual([is.opp, is.caught])
+      calm(S, what, is)
+      if (!is.caught) continue
+      // ...and the way out: from the catch's own picture to the place it leads to
+      await j.rig("escape", [0]); await j.rig("resolve", [0]); expect(await press(page, { action: "escape" }), "premise: there is a way out").toBeTruthy()
+      const E = await film(page), t = turns(E); expect(E.at(-1)!.caught, "premise: out of it").toBe(false)
+      expect(t.length, `${what}, and out of it: the zoom turns at most once (${t.join(", ")})`).toBeLessThanOrEqual(1); expect(Math.min(...E.map((s) => s.vw)), "...and never closer than one stands").toBeGreaterThanOrEqual(0.97)
+    }
+  })
+})
+
+/** The story's own cases: the group, the side, and what the needle and the opponent draw (introduction.spec.ts's `OPP`). */
+const STORY = [
+  [390, 691, "pick", "Bottom", "countered, to a place", 0.999, 0.95, 0.999], [390, 691, "watch", "Top", "countered, to a place", 0.999, 0.95, 0.999], [390, 691, "pick", "Bottom", "countered, to a finish", 0.999, 0.95, 0],
+  [390, 691, "pick", "Bottom", "it works", 0.01, 0, 0.999], [390, 691, "watch", "Top", "missed, and the opponent escapes", 0.999, 0.001, 0.999],
+  [1166, 790, "pick", "Top", "countered, to a place", 0.999, 0.95, 0.999], [1440, 900, "pick", "Top", "countered, to a place", 0.999, 0.95, 0.999], [1440, 900, "watch", "Top", "countered, to a finish", 0.999, 0.95, 0],
+  [1440, 900, "pick", "Bottom", "it works", 0.01, 0, 0.999],
+] as const
+for (const [w, h, group, side, way, needle, outcome, finish] of STORY) test.describe("the introduction", () => {
+  test.use({ viewport: { width: w, height: h }, hasTouch: w < 700, isMobile: w < 700 })
+
+  test(`${group} at ${w}, ${side}: ${way}, and the zoom turns at most once`, async ({ page }) => {
+    await beginStory(page, group, { draws: { resolve: [needle, needle], outcome: Array(6).fill(outcome), "opp-finish": [finish, finish], "opp-sub-pick": [0, 0], "opp-pick": [0, 0] } })
+    await page.evaluate(look); await storyTitle(page, /two sides/); if (group === "pick") await page.locator(".ngi-side", { hasText: side }).click()
+    await storyTitle(page, /^Your turn$/)
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !a._camM?.flight }), { message: "premise: the hand stands" }).toBe(true); await page.waitForTimeout(600)
+    await page.evaluate(() => { const w = window as W; w.__S = [w.__look(w.__neural)]; w.__each.push((a: any) => w.__S.push(w.__look(a))) })
+    await page.locator("[data-choice-group=you] [data-tech] .ng-choice-title-button, [data-tech] .ng-choice-title-button").first().click()
+    await storyTitle(page, needle > 0.5 ? (finish ? /^Not this time$/ : /^They caught you$/) : /^(It worked|They tapped)/)
+    // (to the end of the last words and what comes after them, where the story gives the camera back)
+    await expect(page.locator("#ng-intro")).toHaveCount(0, { timeout: 30_000 }); await page.waitForTimeout(1500)
+    const S = (await page.evaluate(() => (window as W).__S)) as Sample[]
+    expect(S.some((s) => /Every move has a chance/.test(s.story)), "premise: the words of the chance stood over it").toBe(true)
+    calm(S, `${group}, ${side}, ${way}`, { caught: needle > 0.5 && !finish, end: true })
+  })
+})

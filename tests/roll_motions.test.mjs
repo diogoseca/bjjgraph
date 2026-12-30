@@ -228,7 +228,7 @@ function glows(f) {
 }
 /** standing at Mount, top, with the parts of an exchange that are no light put away */
 function exchange() {
-  const f = stand(), { a } = f; for (const k of ["setEvent", "executionEvent", "clearOptions", "_chainFrame", "_chainArticle", "_chainLine", "_chainBack", "flashFx", "_ensureGameplanRuntime", "requestFrame", "_live", "showCenter", "_endBoard", "ladderMove", "clearTimers", "applyDeckVisibility"]) a[k] = () => {};
+  const f = stand(), { a } = f; for (const k of ["setEvent", "executionEvent", "clearOptions", "_chainArticle", "_chainLine", "_chainBack", "flashFx", "_ensureGameplanRuntime", "requestFrame", "_live", "showCenter", "_endBoard", "ladderMove", "clearTimers", "applyDeckVisibility"]) a[k] = () => {};
   a.evRef = { current: null }; a.belts = {}; a.rollLog = []; a.maxMoves = 99; a.moveCount = 1; a.now = 20;
   return Object.assign(f, { run: clock(a), glow: glows(f), at: (t) => a.nodes.find((z) => z.ty === "positions" && z.t === t), move: a.optionsFor(f.n.idx).find((o) => o.node.ty === "transitions") });
 }

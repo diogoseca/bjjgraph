@@ -20,6 +20,10 @@ const bounded = (ms, p) => Promise.race([p, new Promise(r => setTimeout(r, ms, n
 const GAME_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const CONTENT = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i;
 const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
+// An exchange's picture (`shot`): the widest, in times the roll's own zoom (a whole exchange fits it in 6 of 10 on a phone and in half on a
+// computer; it took up to 24 times), the calm round the places (left, top, right, foot, in px: map-light.src.js's `NG_LIGHT.calm`), and how many
+// seconds it goes ahead of the light (what the camera's spring lags: 2 / 14, `trackW` in updateCamera)
+const NG_SHOT = { max: 3, calm: [34, 38, 34, 37], lead: 0.143 };
 const REFERENCE = /^\/(Principles|Learning|Systems)\//;
 const cleanPath = (path) => decodeURI(new URL(path, location.href).pathname).replace(/\.html$/, "").replace(/\/$/, "") || "/";
 // WALL2: the reader opens only an address that resolves to the site's own origin (a path such as `//host/x` does not)
@@ -1674,6 +1678,52 @@ class Reader {
   layout() {
     if (this.layoutFrame || this.app.__ngDestroyed) return;
     this.layoutFrame = requestAnimationFrame(() => { this.layoutFrame = 0; this.layoutNow(); });
+  }
+  /** THE PICTURE OF AN EXCHANGE (`_shot`, app.src.jsx): how wide, and where it looks. Read every frame, composed anew only when a light sets
+   *  off (`pulse.path`) or the window changes size.
+   *  HOW WIDE: every place of the exchange so far, if they fit; else those the light goes to now; never closer than the roll's own framing of
+   *  the place, never closer than it was, and never wider than `max`, for past that the places are dots.
+   *  WHERE: the least pan that brings them in. `views` = the picture with the light at each place of its way: that place always in it, then
+   *  what comes next, then where it came from, then the rest, each as far as the ones before it allow. While the light travels the picture
+   *  goes from one to the next at the light's own pace, a moment ahead of it (`lead`: what the camera's spring lags), so the light stays in it. */
+  shot(s) {
+    const a = this.app, p = a.pulse, size = a.W + "x" + a.H;
+    const fresh = !s.views || p && p.path !== s.path || s.size !== size;
+    if (fresh) { s.size = size; this.compose(s, p ? p.path : s.path || [a.currentPos]); }
+    s.ride = false;
+    const view = c => a._paneCameraTarget({ cx: c[0], cy: c[1], vw: s.w, _paneFraction: s.pane }), last = s.views.length - 1;
+    // the move played stands clear of everything that lies over the map, its name with it
+    const end = a._execution ? this.frameExecution(view(s.views[last]), a.nodes[a._exchangeAt()]) : view(s.views[last]);
+    if (!p || p.done || p.path !== s.path || p.seg >= last) return end;
+    const i = p.seg, from = view(a._execution ? s.near([p.path[i]], [end.cx, end.cy]) : s.views[i]), to = i + 1 < last ? view(s.views[i + 1]) : end;
+    if (from.cx === to.cx && from.cy === to.cy) return to;
+    // (the light waits 0.38 s before it sets out: `updateTravel`)
+    const sec = p.t + ((i || p.t ? 0 : Math.min(0, a.now - p.t0 - .38)) + NG_SHOT.lead) / a._legTime(p.path[i], p.path[i + 1], p.cap), e = a.ease(Math.max(0, Math.min(1, sec)));
+    s.ride = !fresh;
+    return { ...to, cx: from.cx + (to.cx - from.cx) * e, cy: from.cy + (to.cy - from.cy) * e };
+  }
+  compose(s, path) {
+    const a = this.app, n = a.nodes, W = a.W, H = a.H, R = a._viewRect({ band: true }), T = a.camTarget, ly = a._LY || (q => q.y), [L, U, E, D] = NG_SHOT.calm;
+    s.path = path; s.ids = [...new Set([...path, ...(s.ids || [])])];
+    // where the camera may stand at the width w to have every one of `ids` in the calm of the band, as it is drawn: both its dots, and their light
+    const stand = (ids, w) => ids.map(i => {
+      const q = n[i], m = a.pairMid(q), z = w / W, r = q.r * 1.28 * Math.max(.4, Math.min(1, w / (a.graphW * .5))), v = r + (q.pi >= 0 ? Math.abs(ly(q) - m.y) : 0), g = 8 * z;
+      return [m.x + (W / 2 - R.right) * z + Math.max(E * z, r + g), m.x + (W / 2 - R.left) * z - Math.max(L * z, r + g), m.y + (H / 2 - R.bottom) * z + Math.max(D * z, v + g), m.y + (H / 2 - R.top) * z - Math.max(U * z, v + g)];
+    });
+    const fits = (ids, w) => { const v = stand(ids, w), most = k => Math.max(...v.map(q => q[k])), least = k => Math.min(...v.map(q => q[k])); return most(0) <= least(1) && most(2) <= least(3); };
+    const rest = a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max = Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
+    const was = s.w || Math.max(rest, Math.min(max, a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
+    s.w = wide(s.ids); if (!fits(s.ids, s.w)) s.w = wide(path);
+    // as far as the ones before it allow: each narrows where the camera may stand, or draws it to its own side
+    s.near = (ids, at) => {
+      const c = [-1e9, 1e9, -1e9, 1e9], into = (v, k) => Math.max(c[k], Math.min(c[k + 1], v));
+      for (const [x0, x1, y0, y1] of stand(ids, s.w)) for (const [k, lo, hi] of [[0, x0, x1], [2, y0, y1]]) [c[k], c[k + 1]] = lo > hi ? [into((lo + hi) / 2, k), into((lo + hi) / 2, k)] : [into(lo, k), into(hi, k)];
+      return [into(at[0], 0), into(at[1], 2)];
+    };
+    // what stands in the middle of the band stays there while the picture widens
+    let at = [T.cx + ((R.left + R.right - W) / 2) * (T.vw - s.w) / W, T.cy + ((R.top + R.bottom - H) / 2) * (T.vw - s.w) / W];
+    s.pane = a._paneLayout().shift / W;
+    s.views = path.map((_, i) => at = s.near([...path.slice(i), ...path.slice(0, i).reverse(), ...s.ids], at));
   }
   frameExecution(target, node) {
     // D-322: a scrolled-to-top choice must keep its clicked rectangle. Fit the

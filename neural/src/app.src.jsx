@@ -152,7 +152,7 @@ const NG_LIGHT_IN_MS = 250, NG_LIGHT_OUT_MS = 400;
 //   settle   OPP1-R1 (the ruling): a reward notice held through his turn shows this long after the hand, or after his next
 //            exchange if he presses first
 const NG_SWEPT = 0.45;   // how long a roll's verdict stays on its gauge, in seconds
-const NG_CHAIN = { in: 0.25, out: 0.6, leg: 1.0, calm: [34, 38, 34, 37], dim: 0.22, back: 0.45, settle: 1.2 };
+const NG_CHAIN = { in: 0.25, out: 0.6, leg: 1.0, dim: 0.22, back: 0.45, settle: 1.2 };
 const NG_MAP_MARKS = { gold: { r: 240, g: 192, b: 90 }, goldA: 0.95, borderA: 0.87, line: 1, borderK: 0.32, borderMin: 1.2, borderMax: 2.2, inFrom: 2.4, inFull: 3.2 };
 // The videos row's fade, in units of the ONE token it is sized from: the card's side padding, measured
 // by `_dockLandFilm` (the end padding is 1 of the same unit). helmet.html `.ng-landfilm`.
@@ -770,7 +770,7 @@ class Component extends DCLogic {
   // the timer ends the hold too: its LIFTERS are this line and the timer's own. Pinned by e2e/journeys/restart-notice.spec.ts.
   clearTimers() {
     this._chainEnd(false);   // OPP1: every way elsewhere ends the opponent's chain (its lifters, `_chainOn`)
-    this._chainBackTo = null;
+    this._shot = null;
     if (this._rewardAfter != null) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
     // A LANDING'S LIGHTS THAT ARE STILL ON THEIR WAY (`ripples`; the light of the move that landed can take seconds, `_moveLands`) HURRY HOME
     // from where they are, in 0.3 s: at a press the last one is there as the next sets out from that place (0.38 s, the hold in
@@ -1106,7 +1106,7 @@ class Component extends DCLogic {
    * It ends at a pan, a pinch, the wheel or any other flight (`releaseCamera`), and, read every frame (`_shownRow`, through
    * `_lightOf`), the game resuming or its card or hover ending. NOT an orb the ruleset does not draw (finding 5, `rsAllowsIdx`, as `_czAt` and
    * `_sessionNodes` ask): a no-gi card on such a deck frames nothing and names nothing, and a look still on screen goes with
-   * the card it belonged to. Under reduced motion it is put there at once, as `_pullBack` and `_chainFrame` do (finding 6).
+   * the card it belonged to. Under reduced motion it is put there at once, as `_pullBack` does (finding 6).
    * `rid`: the Last rolls row it was shown from (S1-R1, `_shownNode`); `phone`: begun on a phone (S2-R1).
    */
   _lookAt(i, by, rid) {
@@ -5517,7 +5517,7 @@ class Component extends DCLogic {
    *  the hidden reader's band in free roam (measured 74..386 px of 900 at 1440x900: the map press's framing), and the map is
    *  the whole screen once the page has gone. Esc has shut the drawer first, so the box starts at 0; a drawer opened later
    *  moves the target by `_paneCameraTarget`, as for every target. From rest (`_cm`), over NG_ESC_PULL on the frame clock
-   *  (updateCamera); under reduced motion the camera is put on the final framing at once (the snap `_chainFrame` uses: a
+   *  (updateCamera); under reduced motion the camera is put on the final framing at once (the snap an exchange's picture uses: a
    *  flight of zero length handed the tracking spring a huge velocity, vw 147 → 31 million → 2241 over 3 s). `_pull`'s LIFTERS: its own deadline, and any
    *  press or key (`_pullStop`, from the window's two capture listeners), which leaves the camera where it is, at rest. A
    *  wheel or a pinch writes the camera and its target whole, and takes over by itself.
@@ -7754,7 +7754,7 @@ class Component extends DCLogic {
   holdCamera(sec) {
     this.requestFrame("camera");   // (SLEEP1) a deliberate flight wakes the map, whoever starts it (a fetch's answer, a share arrival)
     this._retireCamOpen(); this._camOpenManual = false;
-    if (this._execution) this._execution.camera = false;
+    this._shot = null;
     // PENDING (-1) when the frame clock does not exist yet. A share arrival is decoded during
     // ingest, which can be before the first frame — and `this.now` is not a page-relative zero in
     // production (it is the rAF timestamp), so "0 + 7" could be a deadline already in the past on
@@ -7774,7 +7774,7 @@ class Component extends DCLogic {
   }
   /** The user took the camera (pan/pinch/wheel) or asked to go elsewhere: drop the lease. */
   // (PUX1: and ends a look that outlives the hold, `_lookAt`: the camera released is the look let go)
-  releaseCamera() { this._camHoldUntil = null; this._camHoldTarget = null; this._calmCatchUntil = null; if (this._shown?.by) this._shown = null; if (this._execution) { this._execution.camera = false; this._execution.calmHeld = false; } }
+  releaseCamera() { this._camHoldUntil = null; this._camHoldTarget = null; this._calmCatchUntil = null; if (this._shown?.by) this._shown = null; this._shot = null; if (this._execution) this._execution.calmHeld = false; }
   // A CALM READING CATCH'S LEASE WINDOW (D-318 + DEVMV31-CAM, CI 48be3a910): the map's catch lease
   // timing without a captured target. Writer: the calm-arrival defense branch. Lifters: its own
   // expiry (camHoldSec of the frame clock), releaseCamera() (every deliberate camera or navigation
@@ -22161,7 +22161,7 @@ class Component extends DCLogic {
         focusIdx: this.focusIdx,
         camFocus: this.camFocus ? { x: this.camFocus.x, y: this.camFocus.y } : null,
         camTarget: this.camTarget ? { ...this.camTarget } : null,
-        execution: this._execution, executionCamera: this._execution && this._execution.camera,
+        shot: this._shot,
         ev: this._evSnapshot(),
       },
     };
@@ -22238,7 +22238,7 @@ class Component extends DCLogic {
     this.trail = R.keep.trail; this.focusIdx = R.keep.focusIdx;
     if (R.keep.camFocus) this.camFocus = R.keep.camFocus;
     this.releaseCamera();                              // the film's lease dies with the film
-    if (this._execution && this._execution === R.keep.execution) this._execution.camera = R.keep.executionCamera;
+    if (this._execution || this._chainOpen()) this._shot = R.keep.shot;   // the film took the camera; the exchange it stopped takes it back
     if (R.keep.camTarget && this.camTarget) Object.assign(this.camTarget, this._paneCameraTarget(R.keep.camTarget));
     this._restoreEvent(R.keep.ev);
     this._suppressTray(false);
@@ -22249,7 +22249,6 @@ class Component extends DCLogic {
       else this.setPaused(false);
     }
     this._replayBeat("roll_replay_end", { reason: reason || "stopped", step: Math.max(0, R.i), steps: R.steps.length });
-    if (this._chainOpen() && this._chain.opp != null) this._chainFrame();   // OPP1: the film took the camera; the chain takes it back
     this._refreshHistoryRows();
     return true;
   }
@@ -22846,6 +22845,7 @@ class Component extends DCLogic {
     // the ruleset changed while the move ran, and the place it lands in is not in the new one (`_dealAgain`): a new roll, and it says so
     if (this._stagedDefense == null && !this.rsAllowsIdx(this.currentPos)) { this._leaveGoneSeat(); return; }
     this._flushLandSkipDebt(); // a new arrival settles the previous landing's deferred verdict
+    this._shotHome(this.currentPos);
     // the hand comes sorted, with its numbers (`_waitForOdds`); a staged defence deals none yet
     if (this._stagedDefense == null && this._waitForOdds(first ? 0 : 1, () => this.enterLand(first, arriving, catchArrival))) return;
     this._readerWas = this._readerQueued; this._readerQueued = null; // the last landing's article request goes with it, and the pin that hangs on it (`_queueReader`)
@@ -23455,7 +23455,7 @@ class Component extends DCLogic {
   }
   startExecution(opt, card) {
     this.clearExecution();
-    this._execution = { idx: opt.idx, card, camera: true, result: false };
+    this._execution = { idx: opt.idx, card, result: false };
     if (this.holdChallengeReward) this.holdChallengeReward(); // D-326: no reward notice while the move executes
     this._rewardAfter = null;   // OPP1-R1: his press comes before the settle: this exchange holds the notice now
     this._bandBot = null; // the selected card, not the retired landing, now bounds the flight
@@ -23513,11 +23513,23 @@ class Component extends DCLogic {
     const ex = this._execution, p = this.pulse;
     return ex && !ex.result ? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
   }
+  // ══ FROM THE PRESSED CARD TO THE PLACE IT LEADS TO THE CAMERA HAS ONE OWNER (`_shot`, v1.437.1) ═════════════════════════
+  // The zoom turns once at most: out, as far as the picture needs, and in again at the place you end up in. Until then each part of an
+  // exchange framed itself (the move at the roll's zoom, the opponent's whole chain at any width, the landing), and a countered move on a
+  // phone went out to 7.6 times the roll's zoom and in again; under the introduction, which had three framings more, six turns in 15 s.
+  // `_shot` = { max, .. } from the commit (`enterAttempt`), or from the opponent's choice where none stands (`_chainOn`): the picture, whose places
+  // are those the light goes to; it is composed by the reader's file (`shot`), which only ever widens it, up to a limit, and then pans with
+  // the light. = { home, until, fast, max } from the place one ends up in (`_shotHome`): the roll's own framing of it, flown to without going
+  // wider than the picture may be (`ctx.ceil`).
+  // ITS LIFTERS (§6.5): `until`; `clearTimers` (every way elsewhere and the round's
+  // end); holdCamera and releaseCamera (whoever else takes the camera: a hand on the map, a
+  // look, a live catch, which frames its ways out itself, a film, which gives it back).
+  // e2e/journeys/exchange-camera.spec.ts counts the turns.
   executionCameraTarget() {
-    const idx = this._exchangeAt(), n = this.nodes[idx];
-    const target = this.rollCamTarget(this.pairMid(n), false, idx, true);
-    return this._reader ? this._reader.frameExecution(target, n) : target;
+    const idx = this._exchangeAt();
+    return this._reader ? this._reader.shot(this._shot) : this.rollCamTarget(this.pairMid(this.nodes[idx]), false, idx, true);
   }
+  _shotHome(home, fast) { if (this._shot && this._shot.home == null) this._shot = { home, fast, max: this._shot.max, until: this.now + 1.5 }; }
   sweepElapsed(sw) {
     const timer = sw.timer;
     // after() owns both production pause/resume and pumped test time. Reading its remaining
@@ -23543,6 +23555,7 @@ class Component extends DCLogic {
     this.releaseCamera();
     this.lastInteract = (this.now || 0) - 5;
     this.startExecution(opt, card);
+    this._shot = {};
     this._flushLandSkipDebt(); // committing ends the landing — an unasked question is a real skip now
     // committing past an open question is a FREE SKIP (v1.133.0, owner: "the clock only
     // punishes sitting there") — the beat still marks it for the cold-start funnel, but
@@ -24034,24 +24047,27 @@ class Component extends DCLogic {
   // ══ THE OPPONENT'S TURN, MADE READABLE (OPP1, v1.300.0) ════════════════════════════════════════════════════════════
   // From his failed attempt to the next moment he can act (a hand, the defence, the round's end) the map shows the whole
   // chain: where he stood, his move and where its miss left him, the opponent's move and where it lands (or the submission
-  // that catches him). Framed once when the opponent's choice completes it (`_chainFrame`), drawn with direction
+  // that catches him). Framed with the exchange it belongs to (`_shot`), drawn with direction
   // (`_drawChain`), named (the "chain" pass in `draw()`), lit (`_drawLight`'s one exception), said in one sentence (the
   // banner, `_chainLine`), the article stepped back (`_chainArticle`). Nothing stored; no draw added, removed or moved.
   // `this._chain` = { legs: [{a, b, who: "you"|"opp", res}], t0 (the miss, the frame clock), opp (the opponent's choice),
-  // out (its end), lease (the camera's) }.
+  // out (its end) }.
   // ITS LIFTERS (§6.5): `_chainEnd`, called by enterLand, enterDefense, endRound and clearTimers (every way elsewhere: a new
   // roll or restage, the roam, a reference page, a play from a row, the unmount). A film over it pauses the roll: the chain
   // draws nothing while `_replay` runs, and is framed again when the film stops (`stopReplay`).
   _chainOn(legs) {
     let c = this._chain;
     if (!c || c.out != null) {
-      c = this._chain = { legs: [], t0: this.now, opp: null, out: null, lease: null };
-      this._chainBackTo = null;
+      c = this._chain = { legs: [], t0: this.now, opp: null, out: null };
       this._chainSaid = null;   // the sentence starts with this chain (S3)
       this._ensureGameplanRuntime();   // the light's draw is the deferred bundle's (`ngLightDraw`): asked for at the miss
       this._chainArticle(true);
     }
     for (const L of legs) if (L.a !== L.b && L.a >= 0 && L.b >= 0 && this.nodes[L.a] && this.nodes[L.b]) c.legs.push(L);
+    if (legs[0].who === "opp") {
+      c.opp = this.now;
+      if ((!this._shot || this._shot.home != null) && !this.userActiveNow()) this._shot = {};   // (no move of yours began it, or a hand has let go of the map since)
+    }
     return c;
   }
   _chainOpen() { const c = this._chain; return !!c && !c.ended; }
@@ -24066,35 +24082,11 @@ class Component extends DCLogic {
     if (k > 0 && (kin < 1 || c.out != null)) this._live("chain");   // (SLEEP1) coming in or going out
     return k;
   }
-  /** ONE FRAMING FOR THE WHOLE CHAIN, taken when the opponent's choice completes it (the ruling 2: his own miss is seen up
-   *  close first, as the exchange's camera has it). Fitted in the calm area of the visible map, never closer than the
-   *  roll's zoom, and held by a lease until he can act (`_chainEnd` gives it back). No room, no glide (a phone turned to
-   *  landscape: map-light's rule). Under reduced motion the framing is set at once. */
-  // A RESIZE MID-TURN IS NOT FRAMED AGAIN (the reader of PR #461's note): from 1048 to 390 the chain is partly off the
-  // visible map for about 1 s, until the camera comes back at his last leg. Framing it again would take the cloze's band
-  // rule (`_czRect` in updateCamera), several lines, not one: left, as the orchestrator's note allows.
-  _chainFrame() {
-    const c = this._chain; if (!c) return;
-    if (c.opp == null) c.opp = this.now;
-    if (!this.canvas) return;   // no map drawn (a headless replay of the game: tests/mdp_corpus.test.mjs): nothing to frame
-    const idxs = this._chainIdxs(); if (!idxs.length) return;
-    const R = this._viewRect(), [l, t, r, b] = NG_CHAIN.calm;
-    const box = { left: R.left + l, top: R.top + t, width: R.width - l - r, height: R.height - t - b };
-    if (box.width < 48 || box.height < 48) return;
-    const fit = this._fitView(idxs, { box, padding: 1.1, minW: this.graphW * this.ROLL_ZOOM });
-    if (!fit) return;
-    this.releaseCamera();
-    this.camTarget = fit; this.holdCamera(30);
-    c.lease = this._camHoldUntil;
-    if (this._reducedMotion()) Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
-  }
-  /** He can act again (or the roll went elsewhere): the chain fades out, the camera is his again (its own lease only, never
-   *  one another hand took since), the article comes back, and a reward notice held through his turn is shown. */
+  /** He can act again (or the roll went elsewhere): the chain fades out, the article comes back, and a reward notice held through his turn is shown. */
   _chainEnd(settle = true) {
     const c = this._chain; if (!c || c.ended) return;
     c.ended = true;
     if (c.out == null) c.out = this.now;
-    if (c.lease != null && this._camHoldUntil === c.lease) this.releaseCamera();
     this._chainArticle?.(false);
     // OPP1-R1 (the orchestrator's ruling 3): a reward notice held through his turn shows once the hand has SETTLED,
     // NG_CHAIN.settle later, not at the same moment; if he presses first, his exchange holds it (startExecution, D-326)
@@ -24106,14 +24098,10 @@ class Component extends DCLogic {
   /** OPP1-R1 (the orchestrator's ruling 2): THE OPPONENT'S LAST LEG HAS ENDED. The camera goes back to the roll's zoom at
    *  the place he is left in, at NG_CHAIN.back's quick pace, so it is there when the hand's cards can be pressed (the hand
    *  comes 0.6 s after his travel: `opponentDefend`), not 1.0 to 1.5 s after (the reader of PR #461: 24.4x the roll's zoom
-   *  at 1048, 9.0x at 390, when the hand was dealt). The chain's lease is given back here, and the path and the light
-   *  fade on the same clock; the article and the notice wait for the hand (`_chainEnd`). */
+   *  at 1048, 9.0x at 390, when the hand was dealt). The path and the light fade on the same clock; the article and the notice wait for the hand (`_chainEnd`). */
   _chainBack(idx) {
     const c = this._chain; if (!c || c.ended || c.out != null) return;
-    c.out = this.now;
-    if (c.lease != null && this._camHoldUntil === c.lease) this.releaseCamera();
-    c.lease = null;
-    this._chainBackTo = { idx, until: this.now + 1.5 };
+    c.out = this.now; this._shotHome(idx, true);
   }
 
   /** DRAWN IN ORDER (v1.427.0): an arrow's tip is where the move is right now. A leg a running pulse is on grows at its head; his
@@ -24227,7 +24215,7 @@ class Component extends DCLogic {
     this.playerRole = sub.fromRole === "top" ? "bottom" : "top";
     const again = () => this.enterDefense(sub.idx, catchArrival);
     if (this.waitForSubmissionChoices(sub, again) || this._waitForOdds(0, again)) return;
-    this._chainEnd();   // OPP1: the drill starts here (after any wait for its choices, above): a moment he can act
+    this._shotHome(this.currentPos); this._chainEnd();   // OPP1: the drill starts here (after any wait for its choices, above): a moment he can act
     this._readerWas = this._readerQueued; this._readerQueued = null;   // a landing of its own (`_queueReader`)
     this._declineLandQ("defense"); // the rush owns the screen — the landing question stands down, free
     this.clearLandCard();
@@ -24284,8 +24272,8 @@ class Component extends DCLogic {
       // non-actionable copy of its card showing Executing and then the result (`executionCard`,
       // Phase 1); this one cleared the whole hand and showed nothing, on every escape, in every
       // submission you defend. It now takes the same stand-in, taken BEFORE the teardown that
-      // empties `_optionCards`. The catch keeps its own framing (`frameNodes`), so the stand-in
-      // does not take the camera, and its sentences go through `executionEvent`: the stand-in
+      // empties `_optionCards`. The catch keeps its own framing (`frameNodes`): an escape has no
+      // picture of its own (`_shot`), and its sentences go through `executionEvent`: the stand-in
       // owns the announcer until its result (setEvent's stamp), as an attempt's does.
       // Pinned by e2e/journeys/card-click-contract.spec.ts.
       const card = this.executionCard(opt);
@@ -24295,7 +24283,6 @@ class Component extends DCLogic {
       const continuedCatch = this._defensePressure ? this._catchProvenance() : null;
       this._optPick = null; this._optList = null; this._decision = null; this.clearTimers(); this.clearOptions();
       this.startExecution(opt, card);
-      this._execution.camera = false;
       this._execution.calmHeld = this._calmCatchHeld();   // decided at the pick, kept to the landing
       // ...AND THE PICK IS NOT A CAMERA GESTURE (v1.219.0, enterAttempt's v1.135.1 doctrine). The
       // click wrote `lastInteract`, and `userActiveNow()` held every automatic camera for 4s, so after
@@ -24427,7 +24414,6 @@ class Component extends DCLogic {
       this._pendingIntent = { actor: "opp", idx, via: state.idx, kind: "escape" };
       this._chainOn([{ a: state.idx, b: idx, who: "opp" }]);   // OPP1
       if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + this.choiceLabel(response), "bad");
-      this._chainFrame();   // after the sentence: its height is the visible map's top (`_viewRect`)
       this._askOnTheWay(idx);
       this.startTravel([state.idx, idx], () => {
         if (arrival.journey !== this._journeyId) return;
@@ -24452,7 +24438,6 @@ class Component extends DCLogic {
       const arrival = this._catchProvenance();
       this._chainOn([{ a: this.currentPos, b: def, who: "opp" }]);   // OPP1
       if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + this.nodes[def].t, "bad");
-      this._chainFrame();   // after the sentence: its height is the visible map's top (`_viewRect`)
       // his leg capped (NG_CHAIN.leg): the window the prefetch above relies on is the travel's 0.38 + 0.6 s least + 0.3 s
       this.startTravel([this.currentPos, def], () => this.after(0.3, () => this.enterDefense(def, arrival)), NG_CHAIN.leg);
       return;
@@ -24496,7 +24481,6 @@ class Component extends DCLogic {
     const path = [this.currentPos, def, actualDest];
     this._chainOn([{ a: path[0], b: def, who: "opp" }, { a: def, b: actualDest, who: "opp" }]);   // OPP1
     if (this._chainSaid) this._chainLine(this._chainSaid, "Opponent goes for " + defNode.t, "bad");
-    this._chainFrame();   // after the sentence: its height is the visible map's top (`_viewRect`)
     const arrival = this._catchProvenance();
     if (this.moveCount + 1 < this.maxMoves) this._askOnTheWay(actualDest);
     this.startTravel(path, () => {
@@ -24543,7 +24527,7 @@ class Component extends DCLogic {
    *  submission label offset below would otherwise be computed from whatever was focused before. */
   //  `ahead` (v1.219.0) composes into the band a landing WILL have (`_viewRect`), so the rows that
   //  mount when it lands find the node already clear of them: travel (`moving`) and an exchange
-  //  in flight (`executionCameraTarget`) always pass it.
+  //  in flight (`executionCameraTarget`, with no reader yet) always pass it.
   rollCamTarget(f, moving, nodeIdx, ahead) {
     let vw = moving
       ? Math.max(this.graphW * 0.3, this.graphR * 0.7)
@@ -24681,7 +24665,7 @@ class Component extends DCLogic {
     const W = this.W || 1200, H = this.H || 800;
     const pane = this._paneLayout();
     const horizontal = { left: pane.left, right: W, width: Math.max(1, W - pane.left) };
-    if (!this._refPage && !this._execution && !opts?.ahead) {
+    if (!this._refPage && (opts?.band || !this._execution && !opts?.ahead)) {   // (`band`: the picture of an exchange, composed for the band its landing has)
       // A BAND MEASURED FOR ANOTHER SIZE IS NOT THIS VIEW'S (S3-R1, the reader of PR #453, finding 3): the reader keeps its band
       // from its last layout, a frame after a resize, so on the frame between a phone turned to landscape and that layout the
       // look framed against the portrait band (186 px tall where the map is a 64 px strip) and pulled back some 11 times. The
@@ -25222,7 +25206,7 @@ class Component extends DCLogic {
     // ...and so does a calm reading catch's window (D-332 D2-S1), on the first frame with a clock
     if (this._calmCatchUntil === -1 && Number.isFinite(this.now)) this._calmCatchUntil = this.now + this.camHoldSec;
     let tgt = null;
-    const execution = this._execution && this._execution.camera && !this._replay;
+    const shot = !this._replay && this._shot, execution = !!shot && shot.home == null, home = shot && !execution && this._before(shot.until) ? shot : null;
     // A STAGED BOARD TRACKS ITS FRAMING UNTIL THE USER MOVES THE CAMERA THEMSELVES (v1.114.4).
     // `userActiveNow()` measures `now - lastInteract` on the GAME clock, and a staged board is
     // paused from birth — so `now` is frozen and one click latches "the user is active" FOREVER,
@@ -25271,7 +25255,7 @@ class Component extends DCLogic {
           this.startRoll(opening, true);   // the first roll's deal keeps a session the panel shows (EARLY1, `_sessionShown`)
         }
       }
-    } else if (this.userActiveNow() && !stagedIdle) {
+    } else if (!execution && this.userActiveNow() && !stagedIdle) {   // (a hand that moves the map ends an exchange's picture itself, `releaseCamera`)
       tgt = null;
     } else if (this.endZoom) {
       tgt = { cx: this.endCenter.x, cy: this.endCenter.y, vw: this.graphW * 1.55 };
@@ -25291,9 +25275,8 @@ class Component extends DCLogic {
         tgt = { cx: this.gcx + 9 * Math.sin(this.now * 0.07), cy: this.gcy + 7 * Math.cos(this.now * 0.06), vw: this.graphW * 1.02 * br };
       } else {
         // ONE framing function, so a click and the follow-cam cannot disagree (v1.103.2).
-        // OPP1-R1: after the opponent's last leg, the place he is left in, at rest (`_chainBack`)
-        const back = this._chainBackTo && this._before(this._chainBackTo.until) && this.nodes[this._chainBackTo.idx] ? this._chainBackTo : null;
-        tgt = back ? this.rollCamTarget(this.pairMid(this.nodes[back.idx]), false, back.idx) : this.rollCamTarget(this.camFocus, !!this.pulse);
+        // OPP1-R1: after the opponent's last leg, the place he is left in, at rest (`_shotHome`)
+        tgt = home ? this.rollCamTarget(this.pairMid(this.nodes[home.home]), false, home.home) : this.rollCamTarget(this.camFocus, !!this.pulse);
       }
     }
     // THE DIRECTED ARRIVAL moves the camera, the board and the heading, never the pick or enterLand
@@ -25333,11 +25316,11 @@ class Component extends DCLogic {
       const R = this._viewRect(), k = [this.W, this.H, R.left, R.top, R.width, R.height].map((v) => Math.round(v)).join();
       if (this._czRect !== k) { const was = this._czRect; this._czRect = k; if (was) this._gameplanRuntime?.ngClozeFrame?.(this); }
     } else this._czRect = null;
-    // An escape (camera false) picked inside a calm reading catch's lease window keeps its framing
+    // An escape picked inside a calm reading catch's lease window keeps its framing
     // through its whole travel, even past the window (`calmHeld`, latched at the pick).
-    if (this.introDone && this._execution && this._execution.camera === false && this._execution.calmHeld) tgt = null;
+    if (this.introDone && this._execution?.calmHeld) tgt = null;
     if (tgt) Object.assign(this.camTarget, this._paneCameraTarget(tgt));
-    if (tgt && (execution || openFrame?.snap || (this._chainBackTo && this._before(this._chainBackTo.until))) && this._reducedMotion()) {
+    if (tgt && (execution || openFrame?.snap || home?.fast) && this._reducedMotion()) {
       Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
       return;
     }
@@ -25362,8 +25345,8 @@ class Component extends DCLogic {
       ctx.trackW = 3; ctx.dur = () => clamp(this._arriveGlideUntil - 0.3 - this.now, 1.0, 4.0);
     } else if (execution) {
       // an exchange: the camera keeps up with the attempt (it used to ease at tau 0.28s)
-      ctx.trackW = 9; ctx.dur = (S) => clamp(0.35 + 0.15 * S, 0.45, 0.9);
-    } else if (this._chainBackTo && this._before(this._chainBackTo.until)) {
+      ctx.trackW = shot.ride ? 14 : 9; ctx.ride = shot.ride; ctx.dur = (S) => clamp(0.35 + 0.15 * S, 0.45, 0.9);
+    } else if (home?.fast) {
       // OPP1-R1: back from the chain's framing to the roll's zoom in NG_CHAIN.back, the exchange's quick pace, EXACTLY: the
       // zoom's own speed floor below (a flight's zoom never peaks above 3.2 log units a second) made it 1.57 s from
       // the widest framing at 1048 and 1.08 s at 390 (measured), past the hand; the ruling: shorten the glide, never hold
@@ -25395,6 +25378,7 @@ class Component extends DCLogic {
       }
       if (!R.band || fl) ctx.lift = { f: this.camFocus, n, top: this.paused ? R.top : 16, bottom: R.bottom, active: !R.band || !!fl?.band };
     }
+    ctx.ceil = (execution || home) && shot.max;
     if (openFrame?.pose && tgt) { ctx.pose = openFrame.pose; ctx.lift = null; }   // the directed path frames the band itself
     this._camStep(dt, ctx);
     if (directed && !once && this._camOpen === opening) {
@@ -25453,8 +25437,9 @@ class Component extends DCLogic {
     return Math.max(Math.min(30, Math.max(0, (bottom - top) / 2 - 8)),
       (Math.abs(ly - f.y) + (n ? n.r : 6) * nodeK * 1.6) * (this.W || 1200) / width);
   }
-  /** A flight's path from view a to view b as p -> view, p in [0, 1]; `S` is its arc length. */
-  _camPath(a, b, kind) {
+  /** A flight's path from view a to view b as p -> view, p in [0, 1]; `S` is its arc length, `z` how far the zoom goes, there and back.
+   *  `ceil`: an arc never shows more than this width (the peak of van Wijk's arc is a.w * cosh(r0): solved for rho). */
+  _camPath(a, b, kind, ceil) {
     if (kind === "pivot") {
       const lk = Math.log(b.w / a.w);
       if (Math.abs(lk) < 1e-3) return { S: this._camDist(a, b), at: (p) => ({ x: a.x + (b.x - a.x) * p, y: a.y + (b.y - a.y) * p, w: a.w * Math.exp(lk * p) }) };
@@ -25463,18 +25448,18 @@ class Component extends DCLogic {
       return { S: this._camDist(a, b), at: (p) => { const w = a.w * Math.exp(lk * p); return { x: sx - (sx - a.x) * w / a.w, y: sy - (sy - a.y) * w / a.w, w }; } };
     }
     // van Wijk & Nuij, "Smooth and efficient zooming and panning" (2003), as d3-interpolate's zoom
-    const rho = NG_CAM_RHO, rho2 = rho * rho, rho4 = rho2 * rho2;
-    const dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy;
+    const dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy, C = 1.02 * Math.max(ceil || Infinity, a.w, b.w);
+    const rho = Math.min(NG_CAM_RHO, Math.sqrt((Math.sqrt(C * C - a.w * a.w) + Math.sqrt(C * C - b.w * b.w)) / Math.sqrt(d2))), rho2 = rho * rho, rho4 = rho2 * rho2;
     if (d2 < 1e-12 * a.w * a.w) {
       const S = Math.log(b.w / a.w) / rho;
-      return { S: Math.abs(S), at: (p) => ({ x: a.x + p * dx, y: a.y + p * dy, w: a.w * Math.exp(rho * p * S) }) };
+      return { S: Math.abs(S), z: Math.abs(S) * rho, at: (p) => ({ x: a.x + p * dx, y: a.y + p * dy, w: a.w * Math.exp(rho * p * S) }) };
     }
     const d1 = Math.sqrt(d2);
     const b0 = (b.w * b.w - a.w * a.w + rho4 * d2) / (2 * a.w * rho2 * d1);
     const b1 = (b.w * b.w - a.w * a.w - rho4 * d2) / (2 * b.w * rho2 * d1);
     const r0 = Math.log(Math.sqrt(b0 * b0 + 1) - b0), r1 = Math.log(Math.sqrt(b1 * b1 + 1) - b1);
     const S = (r1 - r0) / rho, c0 = Math.cosh(r0), s0 = Math.sinh(r0);
-    return { S: Math.abs(S), at: (p) => {
+    return { S: Math.abs(S), z: Math.abs(r1 - r0), at: (p) => {
       const q = p * S, u = a.w / (rho2 * d1) * (c0 * Math.tanh(rho * q + r0) - s0);
       return { x: a.x + u * dx, y: a.y + u * dy, w: a.w * c0 / Math.cosh(rho * q + r0) };
     } };
@@ -25500,16 +25485,16 @@ class Component extends DCLogic {
     // A NEW DESTINATION: the target jumped (or this is the first frame), and it is not here yet.
     const jump = m.lastT ? this._camDist(m.lastT, TV) : Infinity;
     m.lastT = TV;
-    if (!ctx.pose && jump > NG_CAM_JUMP && this._camDist(base, TV) > NG_CAM_JUMP) {
+    if (!ctx.pose && !ctx.ride && jump > NG_CAM_JUMP && this._camDist(base, TV) > NG_CAM_JUMP) {   // (`ride`: a picture that pans with the light is followed, not flown to)
       const sx = (TV.x - base.x) / base.w * W + W / 2, sy = (TV.y - base.y) / base.w * W + H / 2;
       const kind = sx >= -0.25 * W && sx <= 1.25 * W && sy >= -0.25 * H && sy <= 1.25 * H ? "pivot" : "arc";
-      const S = this._camPath(base, TV, "arc").S;
+      const { S, z } = this._camPath(base, TV, "arc", ctx.ceil);
       // A narrow reading band can demand a much larger zoom than the old landing.
       // Preserve the path and easing, but give its log-zoom distance enough time:
       // sine easing peaks at pi/2; the arc's log-width slope is bounded by rho*S.
-      const zoomTravel = kind === "pivot" ? Math.abs(Math.log(TV.w / base.w)) : NG_CAM_RHO * S;
+      const zoomTravel = kind === "pivot" ? Math.abs(Math.log(TV.w / base.w)) : z;
       const dur = ctx.exact && ctx.dur ? ctx.dur(S) : Math.max(ctx.dur ? ctx.dur(S) : Math.max(0.6, Math.min(1.4, 0.5 + 0.25 * S)), Math.PI / 2 * zoomTravel / 3.2);
-      m.flight = { a: { ...base }, t: 0, dur, v0: { ...m.v }, kind,
+      m.flight = { a: { ...base }, t: 0, dur, v0: { ...m.v }, kind, ceil: ctx.ceil,
         goal: { x: TV.x, y: TV.y, l: Math.log(TV.w), vx: 0, vy: 0, vl: 0 } };
       this._camFlights = (this._camFlights || 0) + 1;
     }
@@ -25533,7 +25518,7 @@ class Component extends DCLogic {
       const GX = this._camSpring(G.x, G.vx, TV.x, 14, dt), GY = this._camSpring(G.y, G.vy, TV.y, 14, dt);
       const GL = this._camSpring(G.l, G.vl, Math.log(TV.w), 14, dt);
       G.x = GX[0]; G.vx = GX[1]; G.y = GY[0]; G.vy = GY[1]; G.l = GL[0]; G.vl = GL[1];
-      const P = this._camPath(fl.a, { x: G.x, y: G.y, w: Math.exp(G.l) }, fl.kind).at(e);
+      const P = this._camPath(fl.a, { x: G.x, y: G.y, w: Math.exp(G.l) }, fl.kind, fl.ceil).at(e);
       // the velocity the camera had when this flight began, carried and let go (t * e^(-t/0.18))
       const g = fl.t * Math.exp(-fl.t / 0.18);
       next = { x: P.x + fl.v0.x * g, y: P.y + fl.v0.y * g, w: P.w * Math.exp(fl.v0.l * g) };

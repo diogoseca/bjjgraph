@@ -144,10 +144,10 @@ test("the light's one exception (OPP1): the opponent's chain is lit over a runni
   assert.equal(frame(400), null, "the exception is the chain's alone: a shown place over a running roll is still never lit");
 });
 
-test("the chain's framing keeps the light's calm insets (NG_CHAIN.calm in app.src.jsx is NG_LIGHT.calm)", () => {
-  const src = readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), "../neural/src/app.src.jsx"), "utf8");
-  const m = /const NG_CHAIN = \{[^}]*calm: \[([^\]]+)\]/.exec(src);
-  assert.ok(m, "NG_CHAIN.calm is found");
+test("an exchange's picture keeps the light's calm insets (NG_SHOT.calm in reader.src.js is NG_LIGHT.calm)", () => {
+  const src = readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), "../neural/src/reader.src.js"), "utf8");
+  const m = /const NG_SHOT = \{[^}]*calm: \[([^\]]+)\]/.exec(src);
+  assert.ok(m, "NG_SHOT.calm is found");
   assert.deepEqual(m[1].split(",").map(Number), NG_LIGHT.calm);
 });
 
