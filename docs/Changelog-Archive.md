@@ -30402,4 +30402,4 @@ From a density of 1.5 Chromium moves the page ahead of the script, under it with
 
 **The gap** between your last card and the opponent's first was 12 px, 9 on a phone, where two cards are 9 apart. It is 18 on both.
 
-Tests: index-beside-moves.spec.ts, 20, of which 17 are red on v1.436.5 (the other three hold what stays); ten rows in neural_app_mutants.mjs, and two older rows given the minifier's new names.
+Tests: index-beside-moves.spec.ts, 20, of which 17 are red on v1.436.5, fifteen at their claim and the two of the way up at their premise, for nothing goes up there; the other three hold what stays. Ten rows in neural_app_mutants.mjs. Three older rows are mended to today's code. The map's player, told to step aside by the reader's own pass, no longer cuts the index short for one pass: the index is seated after he is asked (reading-media-placement.spec.ts, at 280 px).
