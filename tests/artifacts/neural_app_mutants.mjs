@@ -344,8 +344,9 @@ export const controls = [
     [['i=C&&o.timeStamp-C.timeStamp<500&&', 'i=0&&']], 'SECOND TAP', null, 'edge-line.js'],
   ['edge-click-goes-on', 'edge-line.spec.ts', "390x691: a finger on the number beside the hand.s switch",
     [['R&&o.detail&&(', '0&&(']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+  // (guarded twice since v1.436.11: a press the map takes keeps its click in any case, so both go here)
   ['edge-click-beside-goes-on', 'edge-line.spec.ts', "390x691: a finger just beside the number beside the hand.s switch",
-    [['j=i||E(t._pickAt(o.clientX,o.clientY)[0])', 'j=i||!t._pickAt(o.clientX,o.clientY)[1]&&E(t._pickAt(o.clientX,o.clientY)[0])']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+    [['j=i||E(t._pickAt(o.clientX,o.clientY)[0])', 'j=i||!t._pickAt(o.clientX,o.clientY)[1]&&E(t._pickAt(o.clientX,o.clientY)[0])'], ['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=j,o.stopPropagation()']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
   ['edge-under-a-button', 'edge-line.spec.ts', '390x691 /Positions/Side-Control/Top: one line',
     [[':l>12&&N(e)', ':0']], 'a number under', null, 'edge-line.js'],
   ['edge-not-packed-on-the-way', 'edge-line.spec.ts', '1280x800 /Positions/Side-Control/Top: one line',
@@ -1564,10 +1565,10 @@ export const controls = [
     [['this.starDown=!t._mapWaits?.(s)&&s.target.star', 'this.starDown=s.target.star']], '300 ms after the first the second did nothing', null, 'reader.js'],
   // a place in the finger's reach beside a control has the whole press, the click too
   ['touchscroll-place-and-search-both', 'touch-beside-control.spec.ts', 'a place 6 px beside Search takes its own tap',
-    [['(j=i||!t._mapWaits(o),o.stopPropagation()', '(j=i,o.stopPropagation()']], 'the place is opened, and only it', null, 'edge-line.js'],
+    [['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=j,o.stopPropagation()']], 'the place is opened, and only it', null, 'edge-line.js'],
   // ...but not while the map takes no press: the click is all that tap can do then
   ['touchscroll-place-while-the-map-waits', 'touch-beside-control.spec.ts', 'a place 6 px beside Search leaves the tap to Search',
-    [['(j=i||!t._mapWaits(o),o.stopPropagation()', '(j=1,o.stopPropagation()']], 'the search opens, and the place does not', null, 'edge-line.js'],
+    [['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=1,o.stopPropagation()']], 'the search opens, and the place does not', null, 'edge-line.js'],
   // before its first layout the ground has no size: the column itself would lie over the map
   ['touchscroll-column-before-its-ground', 'touch-scroll.spec.ts', 'the column takes the finger only once its ground is there, at /Positions/Mount',
     [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
