@@ -108,13 +108,8 @@ only its message, 5 s (bold name, Settings link, Undo; press rule in `reader.src
 width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92); 12px below search,
 34px rows, each its own box (U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
 
-**How a section closes, three looks (v1.438.0, `sections-look.src.js`).** `original` is the one above and what everybody gets. In `accordion` a closed
-part leaves its head, name and arrow: a press anywhere on it opens it, the head stays under the finger, no message comes, and the browser's search, a
-link and print still reach the text. `new` is `accordion`, and a closed head says in one line what is inside (`section-line.src.js`, from the
-section's own text); up to 640 px a row of the sections' names stays at the top and jumps, and a kind nobody has closed or opened starts closed unless
-it is one of `STARTS_OPEN` (what one reads through, and the injury risks), which stores nothing. Chosen by `?sections=original|accordion|new` on any
-page (`auto` gives it back) or in Settings → Articles; kept in the browser (`bjj_sections`) and in the account's setting `articleSections`, the later
-wins. Which kinds are closed is `readerSection.*` in all three. `NG_SECTIONS_WINNER` is the test's switch: `today`, off.
+**Three looks** (`sections-look.src.js`; `?sections=` or Settings): `original`, the above; `accordion`, a closed part keeps its
+head; `new`, the head says what is inside, a phone has a row of names. Test off (`NG_SECTIONS_WINNER`).
 
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
 unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); no win bar (WINBAR3). `landFilm/Card/Hand` store
@@ -607,8 +602,7 @@ The survey's visible position/transition/submission halves: gi 242/2,050/580, no
 All have decks and shared knowledge. Resolved heuristic entries (both halves):
 Fireman's Carry, Counter Entry to Opponent's Leg, 100% Sweep. All use strength; no allowlist.
 
-**Mastery gold (switch retired v1.280.0).** **Turn what you know gold** left Settings; the key
-`masteryGold` stays stored and synced and nothing reads it for paint. Knowledge shows as the marks
+**Mastery gold.** The key `masteryGold` stays stored and synced; nothing reads it for paint. Knowledge shows as the marks
 (`NG_MAP_MARKS`, above). `_answered` keys the half's own deck:
 `ngWireDeckName(node) + "|" + capitalized(node.role)`, never the played seat; manifest counts work unhydrated.
 
@@ -731,13 +725,12 @@ still-open pane or replay. Reading holds play until a move or landing-card answe
 On a phone the pane is an 88vw drawer and **is** the screen; closing it shows the graph, keeps a list lit
 and gives a replay's film the clock. Focus name 22.5px if it fits, else 18 (U261).
 
-**A left swipe closes the drawer** (v1.242.0). The tab pager (v1.147.0, v1.151.1) went with the
-tabs; a horizontal-dominant touch drag toward the left edge closes the drawer instead, a vertical drag
-belongs to the scroller, a drag begun inside a horizontal scroller is that scroller's, and a second
+**A left swipe closes the drawer**: a mostly horizontal touch drag to the left; a vertical drag
+belongs to the scroller, one begun in a horizontal scroller is that scroller's, and a second
 finger makes it a pinch. A study surface keeps the gesture: the full-screen deck pages its cards with
-it, and an inline deck, a Practice session or a cold study ignores it, so a swipe never closes the
-drawer on a session it would throw away (`_paneStudyActive`). A swipe is never a tap: a capture-phase
-suppressor eats the click the browser synthesises at the end of one.
+it, and an inline deck, a Practice session or a cold study ignores it, for closing would
+throw it away (`_paneStudyActive`). A swipe is never a tap: a capture-phase suppressor eats the click
+synthesised at its end.
 
 **Explore** starts open; its six category sections start collapsed. Every fold persists in
 `exploreOpenSections`, including `Your lists` (absent means closed). Search (`searchRank`) precedes sections. Your lists follows Path with the shared three-rung indent. Opening the drawer
