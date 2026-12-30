@@ -146,6 +146,12 @@ const M = [
   ["stillthere", "intro", "Settings shows it with the opponent Off", "who has just arrived in a submission", "[at?.idx, at?.pi].includes(this.seat)", "at?.posId === PLACE"],
   ["neverstill", "intro", STAYED, "still is said where they have not left the place", "[at?.idx, at?.pi].includes(this.seat)", "0"],
   ["laidover", "intro", WATCH, "nothing of the story is left", "this.over(name, (was) => (...x) => this.quiet", "((n, make) => { a[n] = make(a[n]); })(name, (was) => (...x) => this.quiet"],
+  // the win chance that comes after the words, v1.436.13. (Of the two things that keep an arrow from coming after the pick, the hand that is gone and the step that is over,
+  // each alone is enough: a row for one of them would be a survivor, so the row takes both.)
+  ["latearrow", "intro-film", "watch, 1440x900: a win chance", "two arrows, each at its own number", "{ eye.disconnect(); sheet(late, first); }", "{ eye.disconnect(); }"],
+  ["latemoves", "intro-film", "watch, 390x631: a win chance", "nothing else has moved", "{ eye.disconnect(); sheet(late, first); }", '{ eye.disconnect(); sheet(late, first); cap.style.top = parseFloat(cap.style.top) + 1 + "px"; }'],
+  ["keptnumber", "intro-film", "watch, 1440x900: a win chance", "each still at its number", "const lay = () => {\n        const at = which.map(number);", "const at = which.map(number), lay = () => {\n       "],
+  ["latepick", "intro-film", "pick, 1440x900: a move picked", "no arrow after the pick", "if (marks !== first) eye.disconnect(); else if (late.every(number)) {", "{"],
   // Skip is a button one sees, v1.435.9
   ["edgeless", "intro", WATCH, "Skip is a button one sees", "border:1.5px solid rgba(242,243,247,.55);border-radius:22px", "border:0;border-radius:22px"],
   ["skiplow", "intro", WATCH, "Skip is a button one sees", "top:10px;height:44px", "top:10px;height:36px"],
