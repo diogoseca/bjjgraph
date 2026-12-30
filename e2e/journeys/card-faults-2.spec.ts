@@ -81,7 +81,7 @@ const firstCard = (page: Page) => page.evaluate(() => {
 /** the next press's first half on the map itself: a finger near a control is given to the control by the browser, and a page still laying
  *  itself out can come under a mouse. A press that never reached the map would leave the roll alone whatever the rule says */
 const onTheMap = async (page: Page, down: () => Promise<void>) => {
-  await page.evaluate(() => { const w = window as W; w.__reached = null; document.addEventListener("pointerdown", (e) => { const t = e.target as Element; w.__reached = w.__neural.wrapRef.current.contains(t) && (w.__neural._onMap(t) || !t.closest("[data-reader],button,a")) || `not the map: ${t.tagName}.${t.getAttribute("class")} at ${Math.round(e.clientX)}, ${Math.round(e.clientY)}` }, { once: true, capture: true }) })
+  await page.evaluate(() => { const w = window as W; w.__reached = null; document.addEventListener("pointerdown", (e) => { const t = e.target as Element; w.__reached = w.__neural.wrapRef.current.contains(t) && (w.__neural._onMap(t) || !t.closest("[data-reader],button,a")) || `not the map: ${t.outerHTML.slice(0, 90)} ${JSON.stringify(t.getBoundingClientRect())} at ${Math.round(e.clientX)}, ${Math.round(e.clientY)}` }, { once: true, capture: true }) })
   await down()
   expect(await page.evaluate(() => (window as W).__reached), "premise: the press reached the map").toBe(true)
 }
@@ -93,11 +93,11 @@ const boxOf = async (page: Page, part: "_landEl"): Promise<Box> => page.evaluate
 /** where the hand's row lies (with cards in it, or held hidden) */
 const rowBox = (page: Page): Promise<Box> => page.evaluate(() => { const r = (window as W).__neural.optionsRef.current.getBoundingClientRect(); return { l: r.left, t: r.top, r: r.right, b: r.bottom } })
 /** a point of the bare map, 14 px clear of every node and of every control; `beside` some boxes, or `within` one: for a mouse 4 px clear and 16 below
- *  the box's top (an empty row is a strip of 16 px at the hand's top edge); for a `finger` 14 px clear, or the browser gives it to the control near it.
+ *  the box's top (an empty row is a strip of 16 px at the hand's top edge); for a `finger` 14 px clear all round, or the browser gives it to the control near it.
  *  A number on the map's edge is not bare map: a press there shows more map and closes nothing (one stood where the scrolled pane's test
  *  presses, and was never met while the patch's banner lay over it) */
 const bare = (page: Page, o: { within?: Box; beside?: Box[]; finger?: boolean } = {}) => page.evaluate(({ within: I, beside: O, finger }) => {
-  const a = (window as W).__neural, was = a._hover, d = I && !finger ? 4 : 14, ring = [[0, 0], [d, 0], [-d, 0], [0, d], [0, -d]], q = I ? 5 : 13
+  const a = (window as W).__neural, was = a._hover, d = I && !finger ? 4 : 14, e = finger ? 10 : 0, ring = [[0, 0], [d, 0], [-d, 0], [0, d], [0, -d], [e, e], [e, -e], [-e, e], [-e, -e]].slice(0, finger ? 9 : 5), q = I ? 5 : 13
   const lies = (x: number, y: number, b: Box, by: number) => x >= b.l - by && x <= b.r + by && y >= b.t - by && y <= b.b + by
   try {
     for (let y = I ? Math.ceil(I.t) + (finger ? 6 : 16) : 46; y < (I ? I.b - 6 : innerHeight - 30); y += q) for (let x = innerWidth - 24; x >= 20; x -= q)
