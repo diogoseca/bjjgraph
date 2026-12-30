@@ -346,7 +346,7 @@ test.describe("a tablet under a finger", () => {
     await open(page); const m = await middle(page); await OUT["a dot"](page, true)
     // (the close is the tap's own, on its lift: here by the page's own hand, so that the tap may land wherever the button will stand)
     await page.evaluate(() => addEventListener("pointerup", () => { const w = window as W; w.__neural._closePage(); w.__closed = document.querySelector("#ng-open[data-on]") != null }, { capture: true, once: true }))
-    await press(page, m, true); await stands(page); expect(await page.evaluate(() => (window as W).__closed), "premise: it stood there before the click").toBe(true); await page.waitForTimeout(900)
+    await press(page, m, true); await stands(page, "the tap closed the page and pressed nothing: the opening stands"); expect(await page.evaluate(() => (window as W).__closed), "premise: it stood there before the click").toBe(true); await page.waitForTimeout(900)
     expect(await rolls(page), "no roll").toEqual([]); expect(await state(page)).toMatchObject({ path: "/", up: true })
   })
 })
