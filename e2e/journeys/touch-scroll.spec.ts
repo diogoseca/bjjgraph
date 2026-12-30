@@ -131,6 +131,22 @@ test("a tap on a place between the cards opens that place, and the column does n
   expect(await keyboard(page), "the column has not taken the keyboard").toBe("nothing")
 })
 
+// (before its first layout the ground has no size, and what took the finger over the whole map would be the column itself)
+for (const path of ["/", "/Positions/Mount"]) test(`the column takes the finger only once its ground is there, at ${path}`, async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as W; w.__bare = []; w.__looks = 0
+    const look = () => {
+      const r = document.querySelector(".ng-reader"), g = r?.querySelector(".ng-reader-ground")
+      if (!r || getComputedStyle(r).pointerEvents === "none") return
+      w.__looks++; if (!g || g.getBoundingClientRect().height < 80) w.__bare.push(Math.round(performance.now()))
+    }
+    new MutationObserver(look).observe(document, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "class", "data-takes-touch"] })
+  })
+  const j = journey(page); await j.boot(path); await j.advance(2500); await j.readerLayoutSettled()
+  expect(await page.evaluate(() => (window as W).__looks), "premise: the column takes the finger, and was looked at").toBeGreaterThan(3)
+  expect(await page.evaluate(() => (window as W).__bare), "the column never took the finger with no ground under it").toEqual([])
+})
+
 /** what lies under the column's ground and would take a press there, were the ground not over it (the map itself left out), read every 6 px of the window */
 const under = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, root = document.querySelector(".ng-reader")!, found = new Set<string>()
@@ -173,7 +189,7 @@ test("a tap on the star between the cards is the star's: its menu opens, and the
   })
   expect(at, "premise: a star stands between the cards").not.toBeNull()
   const was = await cam(page), here = await page.evaluate(() => (window as W).__neural.currentPos)
-  // a finger has a width, and by it the browser may give the touch to the star itself; Playwright's own tap has none, and is the ground's
+  // a finger has a width, and beside a small control the browser moves its touch by it; Playwright's own tap has none
   const c = await page.context().newCDPSession(page)
   for (const wide of [12, 0]) {
     if (wide) {

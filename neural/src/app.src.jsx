@@ -26022,7 +26022,7 @@ class Component extends DCLogic {
   _mapTouch(e) {
     // before the map exists (the canvas takes a press before ingest) there is no camera to pick with: no map touch, as the
     // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
-    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || !this._onMap(document.elementFromPoint(e.clientX, e.clientY)) || this._reader?.starAt?.(e)) return -1;
+    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || !this._onMap(document.elementFromPoint(e.clientX, e.clientY))) return -1;
     const i = this._pickAt(e.clientX, e.clientY)[0];
     return i >= 0 && this._pressSelects(i) ? i : -1;
   }
@@ -26163,6 +26163,11 @@ class Component extends DCLogic {
       const eng = () => this._engage();
       for (const ev of ["pointerdown", "pointermove", "keydown"])
         this._on(document, ev, eng, { once: true, capture: true });
+      // A PRESS ON THE READING COLUMN'S GROUND (`ground`, reader.src.js) TAKES THE KEYBOARD FROM WHATEVER HAD IT, as one on the map does, and never
+      // gives it to the column, its nearest focusable parent, which would be reading. HERE, because it has to be heard first: a story keeps every
+      // press to itself at the window (intro.src.js), and listens there before the reader's own file is in (712 ms and 1071 ms on a phone's first
+      // page). Set by that file the rule never ran, the browser moved the keyboard all the same, and the column had it when the story was over.
+      this._on(window, "mousedown", (e) => { if (e.target === this._reader?.ground) { e.preventDefault(); document.activeElement?.blur(); } }, { capture: true });
       // A LATE ROW TAKES NO TAP (OPEN2): a landing that ended before its rows were placed leaves
       // them refusing presses until they are, asked at the press itself (in test mode no frame runs between presses)
       // ...and THE CLICK OF A PRESS THAT BEGAN WHILE THE HAND WAS HELD (`_handHeld`, G0) plays and answers nothing: a finger's click

@@ -289,11 +289,6 @@ export async function installReader(app) {
   const on = (target, type, fn, opts) => target.addEventListener(type, fn, { ...(typeof opts === "boolean" ? { capture: opts } : opts), signal: life.signal });
   on(document, "keydown", () => { byKey = true; }, true);
   on(document, "pointerdown", () => { byKey = false; }, true);
-  // A PRESS ON THE COLUMN'S GROUND TAKES THE KEYBOARD FROM WHATEVER HAD IT, as one on the map does, and never gives it to the column (its nearest
-  // focusable parent), which would be reading. Heard at the window, before a story that keeps every press to itself there (intro.src.js): the
-  // browser moves the keyboard all the same, and the column had it when the story was over. Never on the ground: the browser gives a near miss of a
-  // small control to the control only while what was hit has no listener of its own (touch-beside-control.spec.ts).
-  on(window, "mousedown", (event) => { if (event.target === reader.ground) { event.preventDefault(); document.activeElement?.blur(); } }, true);
   // THE SECTION AN ADDRESS ASKED FOR (`askedSect`, layoutNow) is held until the player's first own input, wherever it is, and then never again (v1.435.8, `freeSect`): a wheel, a
   // finger, a key, a press on the map or a card.
   // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
@@ -364,7 +359,8 @@ class Reader {
     // itself takes presses: a finger on the article's text moved nothing, and once the moves and the video (layers of their own, which it does
     // scroll by) had left the screen the page stood still. SO ON A TOUCH SCREEN THE COLUMN TAKES PRESSES (reading.css, `pointer: coarse`), and
     // what lies under its cards is `ground`, whose presses are the map's: a tap, a drag, a pinch, the wheel (`_onMap`, app.src.jsx; nothing here
-    // reads them, `gameInput`). Not a layer of its own for the text: whether such a layer is kept is Safari's to decide, not ours.
+    // reads them, `gameInput`; whom it takes the keyboard from: `attachInput`, at the window. No listener on the ground itself: the browser
+    // gives a near miss of a small control to the control only while what was hit has none, touch-beside-control.spec.ts). Not a layer of its own for the text: whether such a layer is kept is Safari's to decide, not ours.
     // A mouse is as it was. (From the first layout on: `takesTouch`, written there.)
     this.ground = element("div", { class: "ng-reader-ground", "aria-hidden": "true" });
     // Clicking question text gives subsequent keys to the game, rather than
@@ -375,7 +371,7 @@ class Reader {
     this.root.append(this.ground, this.game, this.articleEl);
     // THE STAR BESIDE A PLACE'S NAME STANDS ON THE MAP, SO UNDER THIS COLUMN (`_syncSeatStars`: plane 3, the column's is 5), and the ground would
     // take its press. It hands it on: the map does not hear it begin, as it does not where nothing lies over the star (`attachInput`), and the
-    // click is the star's. (Where the browser gave the finger to the star by itself, the map leaves it there: `_mapTouch` asks `starAt` too.)
+    // click is the star's. (The browser never gives the finger to the star by itself there, as it does beside a small control: 15 touches, 0 to 24 px wide, 0 to 20 px off its middle.)
     // The star that was PRESSED is clicked, not the one a flight of the camera has brought under the finger since: that press was the map's (`downOn`'s rule).
     // The one control there: touch-scroll.spec.ts reads the window for another.
     let star = null;

@@ -1519,20 +1519,18 @@ export const controls = [
   ['touchscroll-wheel-is-reading', 'touch-scroll.spec.ts', 'the wheel over the map between the cards',
     [['[this.game,this.ground,', '[this.game,']], 'the map is pulled smaller', null, 'reader.js'],
   ['touchscroll-ground-takes-the-keyboard', 'touch-scroll.spec.ts', 'a tap on a place between the cards',
-    [['l.target===t.ground&&(l.preventDefault(),document.activeElement?.blur())', '0']], 'the column has not taken the keyboard', null, 'reader.js'],
-  // (a story keeps every press to itself at the window: heard any later, the rule never runs, and the column has the keys when the story is over)
+    [['S.target===this._reader?.ground&&(S.preventDefault(),document.activeElement?.blur())', '0']], 'the column has not taken the keyboard'],
+  // (a story keeps every press to itself at the window: heard any later, by place or by time (reader.js loads after the story), the rule never runs, and the column has the keys when the story is over)
   ['touchscroll-keyboard-after-a-story', 'introduction.spec.ts', 'on a phone pick: a newcomer goes from the landing',
-    [['f(window,"mousedown",l=>{l.target===t.ground', 'f(document,"mousedown",l=>{l.target===t.ground']], "the keys are the page's, as after a Skip", null, 'reader.js'],
-  // the star stands on the map, under the column: its press is handed on, and where the browser gave it the finger by itself the map leaves it there
+    [['this._on(window,"mousedown",S=>{S.target===this._reader?.ground', 'this._on(document,"mousedown",S=>{S.target===this._reader?.ground']], "the keys are the page's, as after a Skip"],
+  // the star stands on the map, under the column: its press is handed on, once, and only to the star that was pressed
   ['touchscroll-star-not-handed-on', 'seat-star.spec.ts', "390x631 touch, a fresh visitor a press on the seat's star opens the list menu",
     [['s.target===this.ground&&i?.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
   ['touchscroll-star-not-the-pressed-one', 'touch-scroll.spec.ts', 'a star that comes under a finger which pressed a place',
     [['s.target===this.ground&&i?.click()', 's.target===this.ground&&this.starAt(s)?.click()']], 'the star has not been clicked', null, 'reader.js'],
-  ['touchscroll-map-takes-the-star-too', 'touch-scroll.spec.ts', 'a tap on the star between the cards',
-    [['||this._reader?.starAt?.(e)', '']], '12 px wide: the map has not heard the tap'],
   // before its first layout the ground has no size: the column itself would lie over the map
-  ['touchscroll-column-before-its-ground', 'opening-once.spec.ts', 'the outline, the front page, phone IN PLACE: from the first paint',
-    [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'IN PLACE: no frame without them', null, 'reader.js'],
+  ['touchscroll-column-before-its-ground', 'touch-scroll.spec.ts', 'the column takes the finger only once its ground is there, at /Positions/Mount',
+    [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
   ['touchscroll-ground-scrolls-away', 'touch-scroll.spec.ts', 'on a tablet far down the article',
     [['display:block;position:sticky;top:0', 'display:block;position:relative;top:0']], "bare map is seen inside the column's box", null, 'reading.css'],
 ]
