@@ -815,7 +815,7 @@ test("on a narrow phone the clamp holds the orb off the edge, and the name still
     await bootContent(page, j, at)
     await settle(page, j)
     const g = await nameWhole(page, `${width}px, ${at}`, moves), min = await page.evaluate(() => (window as any).__neural.NG_LABEL_LEFT_MIN)
-    expect(min, "the owner's number").toBe(50)
+    expect(min, "the margin asked for").toBe(50)
     expect(g.ball.l, `${width}px: the orb keeps its margin (edge at ${Math.round(g.ball.l)}, floor ${min})`).toBeGreaterThanOrEqual(min - 0.5)
   }
 })
