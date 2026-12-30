@@ -8,6 +8,7 @@
 // hiding the map and hiding the game's feedback went with them (his call).
 import { ngIntroMet } from "./intro-draw.src.js";
 import { SectionsLook } from "./sections-look.src.js";
+import { sectionLine } from "./section-line.src.js";
 import { ngIntroWanted } from "./intro-ask.src.js";
 import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps, NG_EDGE_MS } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
@@ -44,9 +45,12 @@ export const SECTION_TYPES = [
   ["assessment", "Self-assessment"], ["progress", "Progress markers"], ["integration", "Position integration"],
   ["sources", "Sources"], ["course", "Course"], ["related", "Related"], ["additional", "Additional reading"],
 ];
-export function sectionShown(app, type) {
-  return app.get("readerSection." + type, true) !== false;
+export function sectionShown(app, type, open = true) {
+  return app.get("readerSection." + type, open) !== false;
 }
+// v1.438.0, the look `new` on a phone: a kind nobody here has closed or opened starts closed, its line saying what is inside, unless it is one of these:
+// what one reads through, and what may hurt somebody. Asked, never stored.
+const STARTS_OPEN = /^(videos|aka|confused|definition|overview|principles|safety)$/;
 // Group aliases by their semantic type; identity aliases below ship each name only once.
 const SECTION_IDS = Object.fromEntries(Object.entries({
   "videos": "film-study official-preview",
@@ -300,7 +304,7 @@ export async function installReader(app) {
   // THE SECTION AN ADDRESS ASKED FOR (`askedSect`, layoutNow) is held until the player's first own input, wherever it is, and then never again (v1.435.8, `freeSect`): a wheel, a
   // finger, a key, a press on the map or a card.
   // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
-  on(reader.root, "scroll", () => reader.giveBack(), { passive: true });
+  on(reader.root, "scroll", () => { reader.giveBack(); reader.spy(); }, { passive: true });
   for (const type of ["wheel", "pointerdown", "keydown"]) on(window, type, () => reader.freeSect(), { capture: true, passive: true });
   // A WHEEL IN THE STRIP BETWEEN TWO CARDS IS THE PAGE'S (v1.438.0): the map shows in it, 16 px between the moves and what stands under them, and a
   // mouse there met the map: the page stood still under the pointer and the map was pulled smaller. The browser scrolls only what the pointer meets,
@@ -830,6 +834,7 @@ class Reader {
     if (at < 0) at = this.sections.length;
     const next = this.sections[at], card = this.tile(group, this.sections.length + 1, at), section = this.sections[at];
     this.body.insertBefore(card, next?.card || null);
+    this.jumpRow();
     const row = this.tocRow(section), after = this.sections.slice(at + 1).find(s => s.row)?.row;
     this.contents?.insertBefore(row, after || null);
     this.syncSections();
@@ -1023,7 +1028,7 @@ class Reader {
     // section (the section's own ✕ and label do), and "Section settings" is gone from it.
     for (const section of this.readingOrder(!!node)) if (!section.more) contents.append(this.tocRow(section));
     // U131 b2 retired U25 a's "Hidden sections" disclosure: a closed section stays where it is, hidden (syncSections).
-    this.articleEl.append(body);
+    this.articleEl.append(body); this.jumpRow();
     // METER1: the wall names the page as the index does (its heading here is the one a reader can see: the head's h1 is hidden),
     // and a page that has just spent one of the last new pages says how many are left, once, above its first tile. Either is the
     // body's first block, full width, and `sortColumns` starts it under the stage, as it starts a first tile (`meterEl`).
@@ -1038,6 +1043,7 @@ class Reader {
   /** The look an article is drawn in, asked once an article, so that nothing changes under a reader. */
   dress() {
     this.root.dataset.sections = this.app._sectionsLook.look(); this.folds = this.root.dataset.sections !== "original";
+    this.lines = this.root.dataset.sections === "new"; this.tail = this.lines && window.innerWidth <= 640;
     this.found = new Set(); this.findable = "onbeforematch" in this.root; if (this.room) this.room.style.height = 0;
   }
   splitSections(body) {
@@ -1166,6 +1172,8 @@ class Reader {
     toggle.append(...folds ? [element("span", { class: "ng-section-x", "aria-hidden": "true" })] : faces(group.type, group.title)); heading.append(element("span", { class: "ng-section-title" }, group.title), toggle);
     // (the button says the section's name itself; said by both, a screen reader would read the heading twice)
     if (folds) { heading.dataset.fold = ""; heading.firstChild.ariaHidden = "true"; }
+    const sum = this.lines && !group.more && element("span", { class: "ng-section-sum", id: id + "-sum", "aria-hidden": "true", hidden: "" });
+    if (sum) { heading.append(sum); toggle.setAttribute("aria-describedby", sum.id); }
     const content = element("div", { class: "ng-section-body", id: id + "-body" });
     // found by the browser's search: open for this visit, and no choice of the reader's
     if (folds) listen(content, "beforematch", () => { this.found.add(group.type); this.sync(); this.layoutNow(); });
@@ -1191,7 +1199,7 @@ class Reader {
     if (walled) toggle.remove();
     if (!group.more) { card.setAttribute("aria-labelledby", heading.id); card.append(heading); }
     card.append(content);
-    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control, walled });
+    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control, walled, sum });
     this.tileSizer.observe(card);
     return card;
   }
@@ -1224,7 +1232,29 @@ class Reader {
     const root = this.root, h = this.room?.offsetHeight; if (!h) return;
     const need = Math.max(0, Math.ceil(root.scrollTop + root.clientHeight - root.scrollHeight + h)); if (need < h) this.room.style.height = need + "px";
   }
-  toggleSection(type, shown = !sectionShown(this.app, type)) {
+  // THE ROW OF THE SECTIONS' NAMES (`new`, on a phone, where there is no index): it stays at the pane's top while one reads, lights the section being read
+  // and follows it. A press on a name goes there and opens it if it is closed. A video on a game page is no section of the row: it stands over the
+  // article. reading.css shows it up to 640px.
+  jumpRow() {
+    this.jump?.remove(); this.jump = this.lit = null; if (!this.lines || !this.sections.length) return;
+    const strip = element("div", { class: "ng-jump-in" });
+    for (const s of this.sections) if (!s.more && !s.walled && !s.control) strip.append(s.chip = button(s.title, () => {
+      if (!this.shown(s)) { this.toggleSection(s.type, true); this.layoutNow(); }
+      this.root.scrollTop += rect(s.card).top - rect(this.jump).bottom - 6; s.toggle.focus({ preventScroll: true });
+    }, { "data-jump": s.type }));
+    this.jump = element("nav", { class: "ng-jump", "aria-label": "Sections of this page" });
+    this.jump.append(strip, button("", () => { this.root.scrollTop = 0; }, { "data-jump-top": "", "aria-label": "To the top of the page" }));
+    this.body.before(this.jump); this.syncSections(); this.spy();
+  }
+  spy() {
+    if (!this.jump?.offsetHeight) return;
+    const line = rect(this.jump).bottom + 12, now = this.sections.filter(s => s.chip && rect(s.card).height && rect(s.card).top <= line).pop()?.chip;
+    if (now === this.lit) return;
+    this.lit?.removeAttribute("aria-current"); this.lit = now; if (!now) return;
+    now.setAttribute("aria-current", "true");
+    const strip = now.parentElement; strip.scrollLeft = Math.max(Math.min(strip.scrollLeft, now.offsetLeft - 16), now.offsetLeft + now.offsetWidth + 16 - strip.clientWidth);
+  }
+  toggleSection(type, shown = !this.shown({ type })) {
     // D-354 N2: reopening Videos is the player's own input, so it settles a pinned landing as a grade
     // does; while pinned, the home the close hid stayed hidden (D-352's sticky rule) until the parts settled.
     if (shown && type === "videos") this.app._readerGraded();
@@ -1250,6 +1280,8 @@ class Reader {
         const folds = this.folds;
         if (folds && this.findable) { if (shown) body.removeAttribute("hidden"); else body.setAttribute("hidden", "until-found"); } else body.hidden = body.inert = !shown;
         s.card.hidden = !shown && !held && (!folds || !!s.more);
+        s.chip?.toggleAttribute("data-closed", !shown);
+        if (s.sum) { if (!shown && !s.sum.textContent) s.sum.textContent = s.control ? "" : sectionLine(s.type, this.sections.filter(x => x.type === s.type).map(x => x.body)); s.sum.hidden = shown || !s.sum.textContent; }
         if (s.type !== "videos") s.row?.setAttribute("data-collapsed", String(!shown));
         if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {
           s.toggle.setAttribute("aria-expanded", String(shown)); s.toggle.setAttribute("aria-label", (folds ? "" : shown ? "Hide " : "Show ") + s.title);
@@ -1538,7 +1570,7 @@ class Reader {
   // background tap" was its second clause, `_landAway`; a press on the map closes the whole page now, so the clause is gone.)
   partClosed(s) { return !this.shown(s); }
   // A tile's or a part's look: its preference, but a tile that holds the edge's wall always shows (WALL2, `tile`).
-  shown(s) { return s.part ? this.on(s.part) : s.walled || this.found?.has(s.type) || sectionShown(this.app, s.type); }
+  shown(s) { return s.part ? this.on(s.part) : s.walled || this.found?.has(s.type) || sectionShown(this.app, s.type, !this.tail || STARTS_OPEN.test(s.type)); }
   paintPart(s) {
     const closed = this.partClosed(s);
     s.row?.setAttribute("data-collapsed", String(closed));

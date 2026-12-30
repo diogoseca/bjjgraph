@@ -7,6 +7,9 @@ import { journey } from "../dsl"
  *   accordion  1. the address: taken in, gone from the bar with no entry of its own, kept   2. a press on a head, wherever on it, closes the section to that head and opens it
  *              again; the head stands still, also at the page's very end; no message   3. what was put away before is closed with its head, and gone again in `original`
  *              4. by key   5. closed text is found by the browser's search, reached by a link, and printed   6. moves, question and video leave a head too
+ *   new        the accordion, and   7. on a phone, for a kind nobody has closed or opened: what one reads through starts open, what one looks things up in starts closed, and
+ *              nothing is stored of it; what is stored counts, both ways; the injury risks always start open; a computer starts with all of it open   8. a closed head says in
+ *              one line what is inside, from the section's own text   9. on a phone a row of the sections' names stays at the top: it says where one is, and jumps
  */
 type W = any
 const PLACE = "/Positions/Mount/Top", SIZES = [{ width: 390, height: 664, touch: true }, { width: 1440, height: 900, touch: false }] as const
@@ -114,5 +117,49 @@ for (const { width, height, touch } of SIZES) test.describe(`accordion, ${width}
       if (part === "card") expect(await page.evaluate(() => Math.round(Math.min(...[...document.querySelectorAll(".ng-section-card")].map((c) => c.getBoundingClientRect()).filter((r) => r.height).map((r) => r.top)) - document.querySelector("#reader-card")!.getBoundingClientRect().bottom)), "as far from the first section as the sections are from each other").toBe(width < 600 ? 18 : 24)
       expect(await page.locator("[data-hidesec-notice]").count(), "no message").toBe(0); await tap(page, `#reader-${part} [data-game-open]`, touch); await j.readerLayoutSettled(); await expect(head, `${name} is back`).toBeHidden()
     }
+  })
+})
+
+const states = (page: Page) => page.evaluate(() => Object.fromEntries([...document.querySelectorAll<HTMLElement>(".ng-section-card:not([hidden])")].filter((c) => c.querySelector("h2")?.checkVisibility()).map((c) => [c.dataset.sectionType!, c.querySelector("h2 button")!.getAttribute("aria-expanded") === "true"])))
+/** the line of a closed head: its words, whether it is one line inside its card, and whether the button is described by it */
+const line = (page: Page, type: string) => page.evaluate((s) => {
+  const c = document.querySelector(s) as HTMLElement, l = c.querySelector(".ng-section-sum") as HTMLElement | null, b = c.querySelector("h2 button")!; if (!l || !l.checkVisibility()) return null
+  const r = l.getBoundingClientRect(), k = c.getBoundingClientRect(); return { words: l.textContent, oneLine: r.height > 10 && r.height < 24, inside: r.left >= k.left && r.right <= k.right && r.bottom <= k.bottom, last: k.bottom - r.bottom < 16, described: b.getAttribute("aria-describedby") === l.id && !!l.id }
+}, card(type))
+const LONG_TAIL = ["options", "mistakes", "statistics", "prerequisites", "training", "related"], READ = ["aka", "confused", "definition", "overview", "principles"]
+
+for (const { width, height, touch } of SIZES) test.describe(`new, ${width}x${height}`, () => {
+  test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch }); const phone = width <= 640
+
+  test("7. what starts open, and what somebody has chosen counts over it", async ({ page }) => {
+    const j = await open(page, "new"), at = await states(page); expect(Object.keys(at).sort(), "premise: the page's sections").toEqual(expect.arrayContaining([...LONG_TAIL, ...READ]))
+    for (const t of READ) expect(at[t], `${t} is read through`).toBe(true)
+    for (const t of LONG_TAIL) { expect(at[t], `${t} is looked up`).toBe(!phone); expect(await stored(page, t), `${t}: nothing is stored of a start`).toBe(null) }
+    await j.boot(PLACE + "?sections=new", { initialState: { v: 2, settings: { "readerSection.principles": false, "readerSection.mistakes": true } } }); await ready(page, j)
+    expect(await states(page), "closed by choice, open by choice").toMatchObject({ principles: false, mistakes: true, training: !phone })
+    await next(page, j, "/Submissions/Rear-Naked-Choke/from-Back-Control"); expect(await states(page), "the injury risks").toMatchObject({ safety: true })
+  })
+
+  test("8. a closed head says in one line what is inside, an open one does not", async ({ page }) => {
+    const settings = Object.fromEntries([...LONG_TAIL, ...READ].map((t) => ["readerSection." + t, false])), j = journey(page); await j.boot(PLACE + "?sections=new", { initialState: { v: 2, settings } }); await ready(page, j)
+    const says: Record<string, RegExp> = { statistics: /^Retention 78% · Advancement 70% · Submission 65%$/, training: /^4 drills · Mount Maintenance Against Progressive Resistance, /, mistakes: /^7 mistakes · (?!1\.)\S/, prerequisites: /^5 points · Understanding of base maintenance/, principles: /^7 principles · Heavy hips with light hands/,
+      related: /^8 links · High Mount, /, aka: /^2 names · Full Mount, Tate Shiho Gatame$/, overview: /^The top Mount position represents the pinnacle [^.]*\.$/, options: /^\d+ moves · Follow hips and re-center, / }
+    for (const [type, words] of Object.entries(says)) { const l = await line(page, type); expect(l, type).toMatchObject({ oneLine: true, inside: true, last: true, described: true }); expect(l!.words, type).toMatch(words) }
+    await j.scrollTo(card("mistakes") + ">h2", { touch, air: 200 }); await press(page, "mistakes", 0.5, touch); await j.readerLayoutSettled(); expect(await line(page, "mistakes"), "open: its text is there to read").toBe(null)
+  })
+
+  test("9. on a phone a row of the sections' names stays at the top, says where one is, and jumps", async ({ page }) => {
+    const j = await open(page, "new"), row = page.locator(".ng-jump"); if (!phone) return expect(row, "a computer has its index").toBeHidden()
+    const names = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ng-section-card:not([hidden])")].map((c) => c.querySelector("h2 .ng-section-title")).filter((t) => t?.checkVisibility()).map((t) => t!.textContent)); expect(names.length).toBeGreaterThan(8)
+    expect(await page.locator(".ng-jump [data-jump]").allTextContents(), "every section, in the page's order").toEqual(names)
+    const at = () => page.evaluate(() => { const n = document.querySelector(".ng-jump")!, r = n.getBoundingClientRect(), lit = n.querySelector<HTMLElement>("[aria-current]"), l = lit?.getBoundingClientRect(), top = (window as W).__neural._reader.root.getBoundingClientRect().top; return { top: Math.round(r.top - top), height: Math.round(r.height), lit: lit?.dataset.jump ?? null, seen: !!l && l.left >= r.left && l.right <= r.right, over: n.contains(document.elementFromPoint(r.left + r.width * 0.6, r.top + r.height / 2)) } })
+    await j.scrollTo(card("principles") + ">h2", { touch, air: 90 }); await j.readerLayoutSettled(); await expect.poll(at, "it stands at the top, over the text, and lights the one being read").toMatchObject({ top: 0, height: 44, seen: true, over: true })
+    await j.scrollTo(card("principles") + " li:last-child", { touch, air: 90 }); await expect.poll(async () => (await at()).lit).toBe("principles")
+    // a press on the name of a closed section, far to the right of the row: opened, and its head right under the row
+    const chip = page.locator('.ng-jump [data-jump="training"]'); await chip.evaluate((e) => { e.parentElement!.scrollLeft = (e as HTMLElement).offsetLeft - 80 }); expect(await chip.getAttribute("data-closed"), "premise: closed, and the row says so").toBe("")
+    await tap(page, '.ng-jump [data-jump="training"]', touch); await j.readerLayoutSettled(); expect(await look(page, "training")).toMatchObject({ says: "true", text: true })
+    const gap = await page.evaluate((s) => document.querySelector(s)!.getBoundingClientRect().top - document.querySelector(".ng-jump")!.getBoundingClientRect().bottom, card("training")); expect(gap, "right under the row").toBeGreaterThanOrEqual(0); expect(gap).toBeLessThan(14)
+    await expect.poll(async () => (await at()).lit).toBe("training"); expect(await chip.getAttribute("data-closed")).toBe(null)
+    await tap(page, ".ng-jump [data-jump-top]", touch); await expect.poll(() => page.evaluate(() => (window as W).__neural._reader.root.scrollTop), { message: "the arrow goes to the top" }).toBe(0)
   })
 })
