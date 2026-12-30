@@ -599,7 +599,7 @@ The survey's visible position/transition/submission halves: gi 242/2,050/580, no
 All have decks and shared knowledge. Resolved heuristic entries (both halves):
 Fireman's Carry, Counter Entry to Opponent's Leg, 100% Sweep. All use strength; no allowlist.
 
-**Mastery gold (switch retired v1.280.0).** **Turn what you know gold** left Settings; the key
+**Mastery gold.** **Turn what you know gold** left Settings; the key
 `masteryGold` stays stored and synced and nothing reads it for paint. Knowledge shows as the marks
 (`NG_MAP_MARKS`, above). `_answered` keys the half's own deck:
 `ngWireDeckName(node) + "|" + capitalized(node.role)`, never the played seat; manifest counts work unhydrated.
@@ -616,15 +616,15 @@ Pinned by `tests/mastery_gold.test.mjs`.
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
 `graphName` never bakes in role.
 
-**Direction (v1.417.0).** From your place, lights run out on ways out, in on ways in (over 12: the
+**Direction.** From your place, lights run out on ways out, in on ways in (over 12: the
 busiest per 15°), more where likelier; after 45 s idle or under reduced motion, still
 arrowheads. None elsewhere, or while a move travels.
 
-**What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
+**What is lit.** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
 **Out of sight** (`edge-line.src.js`) dealt moves stand where lines leave; touching ones, a number.
-Others: no mark.
+Others: no mark. Scrolling moves none; a half-covered name fades.
 
 ---
 

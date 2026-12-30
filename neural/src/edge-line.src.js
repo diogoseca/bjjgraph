@@ -40,10 +40,23 @@
 // 5. Under a hand a mark slides along its line (14 a second) and is packed again on the way, in the order they will stand in, so none
 //    touches another in any frame. (Packed in the order they were in, two that had to change places pushed each other for ever, and the
 //    map never slept.) Reduced motion: it is there at once.
+//
+// THE MAP STANDS STILL WHILE THE PAGE SLIDES OVER IT (v1.437.1; found by pressing today's app). "Where the cards stand" had one answer, where they are in
+// this frame, so a page scrolled pushed every dot it covered out beside itself, one step after the other, names changed sides, and on a computer both came to stand
+// under the article's index like more of its lines. Now everything that is drawn asks `rest`: the boxes over the map AS THE PAGE STANDS AT ITS TOP, the live ones and
+// the way it is scrolled (nothing measured twice, nothing kept from one frame to the next). The cards cover what they cover.
+//   Moves the map as ever: a drag, a zoom, the window's size, the drawer, a landing, another page, a part or a section put away or opened, a video or a hand that
+//   comes late: all of them change the page at its top. A page that comes scrolled (Back, an address with a section) finds the map as it is at its top:
+//   its scroll asks for this file, where no hand has been shown to ask (reader.src.js).
+//   Goes with the page though it hangs outside the column: the hand's ✕.
+//   Read where it is NOW: what covers a NAME, for no name is seen in pieces (`cut`): one that a card, a line of the page's text or its index covers in part, the place's
+//   own with its role and its star or a move's, is let go whole in a fifth of a second and comes back when nothing does; its claim stands, so no other name moves, and
+//   dots and rings are simply covered. A pointed name looks for its free side; a light goes out. The cards, for the lights on the ways: they rest while the page lies over
+//   the place. And the press: a dot under the page takes none (`_pickAt`).
 export function installEdgeLine(app) {
   if (app._edge || app.__ngDestroyed) return;
-  const { draw, _drawLight: light, _nameBlocks: blocks, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover } = app;
-  let lent = [], place, nb, down, last, took, when = 0; const BIG = 24;
+  const { draw, _drawLight: light, _nameBlocks: blocks, _planNames: plan, _hides: hides, _nodeHalfW: half, _pickAt: pick, _pressSelects: selects, _updateHover: hover, _syncSeatStars: stars } = app;
+  let lent = [], place, nb, told, names, write, down, last, took, when = 0; const BIG = 24, eye = { get now() { return app.now; } };
   app._pins = new Map(); app._marks = [];
   const number = (k) => { const m = app._pins.get(k); return m?.of[1] ? m : null; };
   // A held dot IS on its edge for the rest of the frame (the place's lines, its orb, its name, the light on it): its place is LENT, and
@@ -54,13 +67,29 @@ export function installEdgeLine(app) {
   const lend = (LY) => { for (const [k, m] of app._pins) { const n = app.nodes[k], { x, y, z, h, r, rep, rSite } = n; lent.push(n); n.was = { x, y, z, h, r, rep, rSite, pin: 0, was: 0 }; n.x = m.wx; n.y += m.wy - LY(n); n.rep = true; n.rSite = n.r = Math.min(r, m.r0); n.pin = !m.of[1] ? 1 : m.k === k ? 2 : 3; } };
   const back = () => { for (const n of lent) Object.assign(n, n.was); lent = []; };
 
+  // the boxes over the map as the page stands at its top. `cv`, the corner a box is measured from, goes with it: `_hides` reads the parts of a control from there.
+  // Beside them, marked `now` and nothing to the marks and the planned names, each part of the page where it is: 1 what the lights heed too (the index, and a card that
+  // has come as high as the place), 2 the rest; `all`: it covers with all of its box, as a line of text does
+  const rest = () => {
+    const r = blocks.call(app), R = app._readerEl, y = R?.scrollTop, n = app.cam && app._LY && app.nodes?.[app.focusIdx], at = app._reader?.indexAt;
+    if (y) for (const b of [...r.blocks]) {
+      const i = b.el === app._readerTocEl && at, up = i ? i[0] - b.cv.top - b.t : y;
+      if (!i && b.el !== app._handCloseEl && !R.contains(b.el)) continue;   // (the hand's ✕ hangs on the row, beside the column: `_dockHandClose`)
+      r.blocks.push({ ...b, all: i || b.b - b.t < 60, now: i || n && b.t < (app._LY(n) - app.cam.cy) * app.W / app.cam.vw + app.H / 2 ? 1 : 2 });
+      b.t += up; b.b += up; if (i) b.b = Math.min(b.b, i[1] - b.cv.top); b.cv = { left: b.cv.left, top: b.cv.top - up };
+    }
+    return r;
+  };
+  // NO NAME IN PIECES: does the page cover any part of `q`, with 6 px of air? By a part that paints (`_hides`, on a memory of its own: the boxes at rest have the app's), or
+  // by a line of text: the index, a part as low as one, and the first 32 px of any, where the row of moves has its heading
+  const cut = (q, i) => { const o = { l: q.l - 6, r: q.r + 6, t: q.t - 6, b: q.b + 6 }; return nb.blocks.some((b) => b.now && o.l < b.r && o.r > b.l && o.t < b.b && o.b > b.t && (b.all || o.t < b.t + 32 || hides.call(eye, b, o, i, true))); };
   const line = (LY, sc, f) => {
     const { W, H, cam, _camOpen: dop, _lastPosCand: U, _pins: was } = app, me = app.nodes[f], pins = app._pins = new Map(), p0 = place;
     place = 0;
     // held while nothing else moves the eye: not while a move or the opening flies, over a film or the opponent's turn. (A phone's open
     // drawer covers the whole map)
     if (!me || f !== app.focusIdx || !app.adj || app.deckShown && app.isMobile() || app.pulse && !app.pulse.done || dop && !dop.cancelled || app._replay || app._chain) return pins;
-    nb = blocks.call(app);
+    nb ||= rest();
     const px = (n) => [(n.x - cam.cx) * sc + W / 2, (LY(n) - cam.cy) * sc + H / 2], P = place = px(me), kp = app._nodeK * sc, l = app._paneLayout(true).left, K = [], rows = [];
     P[2] = f;
     // the place's own name is known once it is written: a place just come to holds its dots from its second frame
@@ -71,14 +100,14 @@ export function installEdgeLine(app) {
     if (U) for (const q of [U.usual, U.mirror]) box(q, P[0] - p0[0], P[1] - p0[1]);
     if (nb.you) box(nb.you);
     let x0 = W, x1 = l, t = H, big = 0;
-    for (const b of nb.blocks) if (b.r > l + 1) {   // (not the drawer itself)
+    for (const b of nb.blocks) if (b.r > l + 1 && !b.now) {   // (not the drawer itself)
       const h = b.b - b.t;
       if (h > 60 && app._readerEl?.contains(b.el)) { x0 = Math.min(x0, b.l); x1 = Math.max(x1, b.r); t = Math.min(t, b.t - 11); } else if (h > 12) box(b);
     }
     if (t >= H || x0 - l < 60) x0 = l;
     if (t >= H || W - x1 < 60) x1 = W;
     t = Math.min(t, H);
-    if (t < 60) { t = 0; K.push([x0, -9, x1, 9]); }   // the page scrolled up over the map: no edge there
+    if (t < 60) { t = 0; K.push([x0, -9, x1, 9]); }   // a page that covers the map at its top: no edge there
     const out = ([x, y]) => x < l || x > W || y < 0 || y > (x > x0 && x < x1 ? t : H);
     ball(P, me.r * kp + 8); if (me.pi >= 0) ball(px(app.nodes[me.pi]), me.r * kp);
     for (const k of app.adj[f]) {
@@ -132,11 +161,25 @@ export function installEdgeLine(app) {
     return pins.size ? (function* () { for (const l of app.links) if (!(l[0] === f && pins.has(l[1]) || l[1] === f && pins.has(l[0]))) yield l; lend(LY); })() : app.links;
   };
   // (the controls over the map are measured once a frame, for the marks and the names alike; between two frames anew: a menu may have opened)
-  app._nameBlocks = () => nb || blocks.call(app);
+  app._nameBlocks = () => nb || rest();
+  app._hides = (q, ...a) => !q.now && hides.call(app, q, ...a);
+  app._planNames = (...a) => { const A = a.pop(); return plan.call(app, ...a, { ...A, blocks: A.blocks.filter((b) => !b.now) }); };
+  // (the names are written by then: the lights heed no card below the place but where it stands at the top)
+  app._syncSeatStars = (S) => { if (nb) nb.blocks = nb.blocks.filter((b) => b.now !== 2); stars.call(app, told ? S.map((s) => ({ ...s, alpha: s.alpha * (told.get("star" + s.idx) ?? 0) })) : S); };
   app._nodeHalfW = (n, sc, k, lod, bare) => half.call(app, n, sc, k, lod, bare || n.pin);   // (a mark wears no rings)
   app.draw = function () {
-    app._marks = [];
-    try { draw.apply(app, arguments); } finally { back(); when = app.now; nb = 0; }
+    const { ctx } = app; app._marks = []; names = app._lastNameBoxes || []; write = ctx.fillText;
+    // How much of each label is written, known from the frame before: the map stands still while the page slides. One that was not there then, or has moved on, is asked by its own ink
+    if (app._readerEl?.scrollTop || told) {
+      nb = rest(); const off = new Set(names.filter((q) => cut(q, q.w + q.i)).map((q) => q.g)), was = told, step = app._reducedMotion() ? 1 : Math.min(0.05, app.now - when) / 0.2; told = new Map();
+      for (const q of names) { const k = q.w + q.i, to = off.has(q.g) ? 0 : 1, a = was ? was.get(k) ?? to : 1; told.set(k, q.a = a + Math.max(-step, Math.min(step, to - a))); if (q.a !== to) app._live("names"); }
+      if (!app._readerEl?.scrollTop && names.every((q) => q.a > 0.999)) told = 0;
+      if (told) ctx.fillText = (s, x, y) => {
+        const m = ctx.measureText(s), g = ctx.globalAlpha, q = names.find((q) => q.w !== "star" && x > q.l - 4 && x < q.r && y > q.t && y < q.b + 9), a = q ? q.a : +!cut({ l: x - m.actualBoundingBoxLeft, r: x + m.actualBoundingBoxRight, t: y - m.actualBoundingBoxAscent, b: y + m.actualBoundingBoxDescent }, s);
+        if (a) { ctx.globalAlpha = g * a; write.call(ctx, s, x, y); ctx.globalAlpha = g; }
+      };
+    }
+    try { draw.apply(app, arguments); } finally { back(); when = app.now; nb = 0; if (told) ctx.fillText = write; }
     app._lastNameBoxes = app._lastNameBoxes?.filter((q) => q.w !== "mark");
   };
   // the numbers, flush with their edge (the end beyond it is off the screen, or under the card), filled in your side's colour. They are the map's, so they are drawn before the light, whose layer lies over all of it and under
@@ -148,18 +191,23 @@ export function installEdgeLine(app) {
       ctx.lineWidth = 20; ctx.strokeStyle = app.rgba(app._mapColor(app.nodes[app.focusIdx]), 1); ctx.fillStyle = "#12162a";
       for (const m of marks) if (m.of[1]) {
         const h = (m.r - m.l) / 2 - 10, { i, c, n } = m.e;
-        ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); ctx.fillText(m.of.length, m.x, m.y + 1);
+        ctx.beginPath(); ctx.moveTo(i ? m.x - h : c, m.y); ctx.lineTo(i ? m.x + h : m.x + n * h, m.y); ctx.stroke(); write.call(ctx, m.of.length, m.x, m.y + 1);   // (a number is a dot: a card just covers it)
       }
       ctx.restore();
     }
     back(); light.call(app, ctx, F); lend(F.LY);
   };
 
-  // A PRESS picks a mark where it is drawn, and all of a number takes it, whatever dot lies under it.
+  // A PRESS picks a mark where it is drawn, and all of a number takes it, whatever dot lies under it. Under the page, scrolled over it, a dot takes none: a
+  // press beside the card that covers its middle is one on the bare map (28 px reach in under the card), but on what still shows of it
   const under = (cx, cy) => { const r = app.canvas.getBoundingClientRect(), x = cx - r.left, y = cy - r.top; return app._marks.find((q) => q.of[1] && x > q.l && x < q.r && y > q.t && y < q.b); };
   app._pickAt = (cx, cy) => {
     const m = under(cx, cy); if (m) return [m.k, 0];
-    lend(app._LY); try { return pick.call(app, cx, cy); } finally { back(); }
+    lend(app._LY); try {
+      const p = pick.call(app, cx, cy), n = app.nodes[p[0]], { cam, W, H } = app, k = W / cam.vw, r = app.canvas.getBoundingClientRect();
+      const e = n && app._readerEl?.scrollTop && document.elementFromPoint(r.left + (n.x - cam.cx) * k + W / 2, r.top + (app._LY(n) - cam.cy) * k + H / 2);
+      return e && !app._onMap(e) && Math.sqrt(p[1]) * k > app._nodeHalfW(n, k, app._nodeK, app._lodK, 1) ? [-1, p[1]] : p;
+    } finally { back(); }
   };
   app._pressSelects = (i) => selects.call(app, i) || !!number(i);
   // a number is no node: nothing lights, and a press there shows more map
