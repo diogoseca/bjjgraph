@@ -10,6 +10,8 @@ import { pressStart } from "../front-page"
 type W = any
 const PHONE = { width: 390, height: 691, touch: true }, PC = { width: 1440, height: 900, touch: false }
 const PLACE = "/Positions/Closed-Guard/Top"
+/** across the picture: where the place stands, and the outermost of its moves on either side */
+const span = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, k = a.W / a.cam.vw, x = (n: W) => (n.x - a.cam.cx) * k + a.W / 2, all = a.optionIdxs.map((i: W) => x(a.nodes[i])); return { at: x(a.nodes[a.focusIdx]), l: Math.min(...all), r: Math.max(...all) } })
 type Opts = { path?: string; file?: "never" | Promise<unknown>; settle?: boolean }
 
 async function open(page: Page, { path = PLACE, file, settle = true }: Opts = {}) {
@@ -34,9 +36,9 @@ const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neu
   return { place: n.id, names: (a._lastOptLabels || []).length, marks: new Set((a._pins || new Map()).values()).size, rest: K ? Math.max(...far.map((q: W) => K[q.idx])) : 1, least: K ? Math.min(...[...own].filter((i: W) => i >= 0 && a._dims.out?.has(i)).map((i: W) => K[i])) : 1, seat: [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2], cam: [a.cam.cx, a.cam.cy, a.cam.vw] as number[] } })
 /** px of the screen between two cameras */
 const apart = (p: number[], q: number[], w: number) => Math.hypot(p[0] - q[0], p[1] - q[1]) * w / q[2] + Math.abs(p[2] / q[2] - 1) * w / 2
-/** a real drag over the bare map, from where nothing lies under the hand */
+/** a real drag over the bare map, from where nothing lies under the hand, nor a control within a finger's width: the browser hands a touch beside one to it (the star at the place's name) */
 async function drag(page: Page, dx: number, dy: number, touch: boolean) {
-  const p = await page.evaluate(([dx, dy]) => { const a = (window as W).__neural, k = a.W / a.cam.vw, all = a.nodes.map((n: W) => [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2]); for (let y = 120; y < innerHeight - 40; y += 14) for (let x = 90; x < innerWidth - 20; x += 14) if (x + dx > 4 && x + dx < innerWidth - 4 && y + dy > 4 && a._onMap(document.elementFromPoint(x, y)) && all.every(([u, v]: number[]) => Math.hypot(u - x, v - y) > 24)) return { x, y }; return null }, [dx, dy]); expect(p, "premise: a bare spot of the map").not.toBeNull()
+  const p = await page.evaluate(([dx, dy]) => { const a = (window as W).__neural, k = a.W / a.cam.vw, all = a.nodes.map((n: W) => [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2]); for (let y = 120; y < innerHeight - 40; y += 14) for (let x = 90; x < innerWidth - 20; x += 14) if (x + dx > 4 && x + dx < innerWidth - 4 && y + dy > 4 && [[0, 0], [28, 0], [-28, 0], [0, 28], [0, -28]].every(([u, v]) => a._onMap(document.elementFromPoint(x + u, y + v)) && !document.elementFromPoint(x + u, y + v)?.closest("[role=button],button,a")) && all.every(([u, v]: number[]) => Math.hypot(u - x, v - y) > 24)) return { x, y }; return null }, [dx, dy]); expect(p, "premise: a bare spot of the map").not.toBeNull()
   if (!touch) { await page.mouse.move(p!.x, p!.y); await page.mouse.down(); await page.mouse.move(p!.x + dx / 2, p!.y + dy / 2, { steps: 4 }); await page.mouse.move(p!.x + dx, p!.y + dy, { steps: 4 }); return page.mouse.up() }
   const c = await page.context().newCDPSession(page), t = (type: string, k: number) => c.send("Input.dispatchTouchEvent", { type, touchPoints: type === "touchEnd" ? [] : [{ x: p!.x + dx * k, y: p!.y + dy * k }] } as W)
   await t("touchStart", 0); for (let i = 1; i <= 8; i++) { await t("touchMove", i / 8); await page.waitForTimeout(16) } await page.waitForTimeout(120); await t("touchEnd", 1)
@@ -60,7 +62,9 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
 
   test("HAND: the marks at the edge come when a hand moves the map, and are gone at the next place", async ({ page }) => {
     await open(page); const rest = await seen(page); expect(rest.marks, "NO MARKS at rest").toBe(0); expect(rest.least, "your moves are full").toBeGreaterThanOrEqual(1)
-    await drag(page, s.touch ? -60 : -120, 0, s.touch); await asleep(page); const moved = await seen(page); expect(apart(moved.cam, rest.cam, s.width), "premise: the map followed the hand").toBeGreaterThan(30); expect(moved.marks, "MARKS after a hand").toBeGreaterThan(0); expect(moved.rest, "and the place still has its map").toBeLessThan(0.2)
+    // (so far that a move of the place is out of the picture, and the place itself stays in it; on a phone some are out from the start)
+    const was = await span(page), by = [60, -60, -(was.l + 24), s.width - was.r + 24].find((d) => Math.abs(d) >= 40 && was.at + d > 30 && was.at + d < s.width - 30 && (was.l + d < -4 || was.r + d > s.width + 4))!; expect(by, "premise: there is such a drag").toBeDefined()
+    await drag(page, by, 0, s.touch); await asleep(page); const now = await span(page); expect(Math.max(-now.l, now.r - s.width), "premise: a move of the place is out of the picture").toBeGreaterThan(0); const moved = await seen(page); expect(apart(moved.cam, rest.cam, s.width), "premise: the map followed the hand").toBeGreaterThan(30); expect(moved.marks, "MARKS after a hand").toBeGreaterThan(0); expect(moved.rest, "and the place still has its map").toBeLessThan(0.2)
     await page.locator("[data-tech]:not([disabled])").first().click(); await expect.poll(async () => (await seen(page)).place, { message: "premise: the player goes on", timeout: 60_000 }).not.toBe(rest.place)
     await expect.poll(async () => (await seen(page)).marks, { message: "GONE at the next place" }).toBe(0)
   })
