@@ -366,9 +366,11 @@ export class Intro {
   async undot() { const two = this.pads || []; this.pads = null; for (const e of two) e.classList.add("ngi-gone"); if (two.length) await this.nap(240); for (const e of two) e.remove(); }
   /** `watch`: the upper dot blinks with the first half of the line, the lower with the second, and then the upper, theirs, stays lit. */
   async blink() {
-    this.dots(); await this.nap(600, true);
-    for (const i of [0, 1]) if (this.calm) { this.lit(i); await this.nap(1500, true); } else for (let k = 0; k < 2; k++) { this.lit(i); await this.nap(480, true); this.lit(); await this.nap(270, true); }
-    this.lit(0); await this.nap(2450, true);
+    // (by the clock, not by a sum of waits: a slow phone ends each of them late, and ten made the step 2.5 s longer than its mark)
+    const t0 = this.clock(), to = (ms) => this.nap(Math.max(0, t0 + ms - this.clock()), true); let at = 600;
+    this.dots(); await to(at);
+    for (const i of [0, 1]) if (this.calm) { this.lit(i); await to(at += 1500); } else for (let k = 0; k < 2; k++) { this.lit(i); await to(at += 480); this.lit(); await to(at += 270); }
+    this.lit(0); await to(at + 2450);
   }
   /** `pick`: both dots blink, in turn, until one of them or its button (in the words `e`) is pressed. NOTHING LOOKS CHOSEN BEFOREHAND: the keys are on the
    *  words, from where Tab reaches the upper button first. THE CHOICE IS REAL: the other side is a roll of its own there, with that side's hand; who

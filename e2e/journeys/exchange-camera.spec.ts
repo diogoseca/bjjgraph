@@ -80,9 +80,9 @@ for (const [w, h, touch] of SIZES) test.describe(`${w}x${h}`, () => {
   for (const [way, is] of Object.entries(WAYS)) test(`a roll at ${w}: ${way}, and the zoom turns at most once`, async ({ page }) => {
     const j = journey(page); await j.boot("/"); await page.evaluate(look); await j.land("Side Control Top")
     for (const side of is.ty === "submissions" ? ["top"] : ["top", "bottom"]) {   // (from the bottom of Side Control there is no attack)
-      // (the opponent goes for a finish only from a seat that has one: after a miss in Closed Guard they have, from either side, where the move just fails or where it is
-      // countered; in Side Control never from below. The draws of a miss are tried in turn, until one of them leads there)
-      const place = is.caught ? "closed-guard" : "side-control"
+      // (the opponent goes for a finish only from a seat that has one. After a miss they have: against the top in Closed Guard, against the bottom in Side Control,
+      // which is what the graph says of every move there. The draws of a miss are tried in turn, until one of them leads there)
+      const place = is.caught && side === "top" ? "closed-guard" : "side-control"
       let S: Sample[] = [], what = ""
       for (const miss of is.caught ? [0.95, 0.55, 0.75, 0.35] : [0]) {
         await page.evaluate(([place, side]) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId(place), false, side) }, [place, side])
