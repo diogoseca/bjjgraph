@@ -117,7 +117,7 @@ export function installPlaceView(app) {
       for (const f of S.sort((a, c) => c.top - a.top)) {
         const low = best.plain; if (asks > (low ? 4 * ASK : ASK) || !low && f.top <= best.score) break;
         if (!judge(f, B, ctx)) continue;   // (one whose name would not stand is refused before anybody is asked)
-        asks++; const g = f.n < floor.n ? laid(f, B, ctx) : f; if (g.n >= floor.n && g.w >= floor.w - 0.5 && (low || g.score > best.score)) best = g;
+        asks++; if (f.n >= floor.n && f.w >= floor.w - 0.5 && (low || f.score > best.score)) best = f;
       }
       if (best.n >= Math.min(3, ks.length)) break;
     }

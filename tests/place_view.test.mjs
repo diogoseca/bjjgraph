@@ -9,7 +9,10 @@
 //   the dimming: the rest, a way in, or the lines at full strength · not drawn · kept when the place has left the picture, from afar, under a lit set, in
 //     danger · the ball under the mouse, or a move's path, dim · at once · softly under reduced motion · frames asked for for ever, or never
 //   the sizes: none for the seat, none for a move · kept after the frame, or after one that threw
+//   today's sizes: the larger balls whatever they cost · today's only where a move is lost, or only where a name is cut · a framing that names fewer, or that
+//     cuts the name, accepted · larger balls where nothing is framed · today's picture drawn with the larger balls
 //   the marks: there at once · never where the file did not come · a hand remembered at the next place
+//   the place's own name (in app.src.jsx): cut by the rounding of its room · written to 12 px from the window's edge where it is placed to 4
 // NOT RED, by the data alone: no room kept from balls beyond the picture's edge (the frame does; at no side of today's graph does it change a name).
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
@@ -101,17 +104,20 @@ test("ON A PHONE the place keeps the app's own margin to the left edge, and its 
     assert.ok(moved > 200 && near > 3 && gave > 3, `premise: places at the margin (${near} of ${moved}; ${gave} where it gives way)`); assert.ok(same > 0 && same < 90, `premise: ${same} as they were`); if (process.env.PLACE_VIEW_SAY) console.log(`${size}: ${moved} framed, ${same} as they were`);
   }
 });
-test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the letters are, no place names fewer of its moves on a phone, and no name of a place or a move that stood whole is cut", () => {
+test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the letters are, no place names fewer of its moves on a phone, and the name of no place and of no move is written shorter", () => {
   // (the letters of the page are not those of this file, and how much room is left is a matter of some px: Half Guard, bottom, named 4 for 5 at 390x691 and "50-50 Guard to
   // Outside Ashi" lost its last word, both in the browser alone. Today's framing stood there, and under it the new sizes)
-  const whole = (a, n) => a._lastPairLabel?.main === a.graphName(n), fewer = [], cut = []; let sides = 0, long = 0;
-  try { for (WIDE of [0.5, 0.52, 0.54, 0.57, 0.6, 0.63]) for (const H of [691, 844]) {
+  const whole = (a, n) => a._lastPairLabel?.main === a.graphName(n), said = (a, n) => whole(a, n) ? 99 : a._lastPairLabel?.main?.length || 0, fewer = [], cut = []; let sides = 0, long = 0;
+  try { for (WIDE of [0.5, 0.52, 0.54, 0.55, 0.57, 0.6, 0.63]) for (const H of [691, 844]) {
     const old = stand([390, H], "nogi", false), now = stand([390, H], "nogi");
-    for (const n of places(old)) { const p = at(old, n), w = whole(old, n), q = at(now, now.nodes[n.idx]); sides++; if (q.named.length < p.named.length) fewer.push(`${WIDE} ${H} ${say(n)}: ${q.named.length}, was ${p.named.length}`); if (w && !whole(now, now.nodes[n.idx])) cut.push(`${WIDE} ${H} ${say(n)}`); }
-    for (const n of old.nodes.filter((n) => n.ty !== "positions" && old.rsAllowsIdx(n.idx)).sort((p, q) => old._labelWidthPx(q) - old._labelWidthPx(p)).slice(0, 90)) { at(old, n); const w = whole(old, n); at(now, now.nodes[n.idx]); long += w; if (w && !whole(now, now.nodes[n.idx])) cut.push(`${WIDE} ${H} ${n.id}`); }
-  } } finally { WIDE = 0.55; }
+    for (const n of places(old)) { const p = at(old, n), w = said(old, n), q = at(now, now.nodes[n.idx]); sides++; if (q.named.length < p.named.length) fewer.push(`${WIDE} ${H} ${say(n)}: ${q.named.length}, was ${p.named.length}`); if (said(now, now.nodes[n.idx]) < w) cut.push(`${WIDE} ${H} ${say(n)}`); }
+    for (const n of old.nodes.filter((n) => n.ty !== "positions" && old.rsAllowsIdx(n.idx)).sort((p, q) => old._labelWidthPx(q) - old._labelWidthPx(p)).slice(0, 150)) { at(old, n); const w = said(old, n); at(now, now.nodes[n.idx]); long += w === 99; if (said(now, now.nodes[n.idx]) < w) cut.push(`${WIDE} ${H} ${n.id}`); }
+  }
+    // ...and one that is cut today, but whole with the balls of today's size, is written whole
+    WIDE = 0.6; const a = stand([390, 691], "nogi"), b = stand([390, 691], "nogi", false), n = a.nodes.find((n) => a.graphName(n) === "Closed Guard to Overhook Guard"); at(a, n); at(b, b.nodes[n.idx]); assert.deepEqual([whole(b, b.nodes[n.idx]), whole(a, n)], [false, true], "a long name with room is whole");
+  } finally { WIDE = 0.55; }
   if (process.env.PLACE_VIEW_SAY) console.log(`sides ${sides}, long names whole today ${long}; fewer ${fewer.length}: ${fewer.slice(0, 12).join(" · ")} | cut ${cut.length}: ${cut.slice(0, 12).join(" · ")}`);
-  assert.ok(sides > 2000 && long > 100, `premise: ${sides} sides, ${long} long names whole today`); assert.deepEqual(fewer, [], "fewer moves named"); assert.deepEqual(cut, [], "names cut");
+  assert.ok(sides > 2000 && long > 100, `premise: ${sides} sides, ${long} long names whole today`); assert.deepEqual(fewer, [], "fewer moves named"); assert.deepEqual(cut, [], "names cut, or cut shorter");
 });
 
 test("A FILM has the app's own camera, and the place that is live keeps its framing under it", () => {
