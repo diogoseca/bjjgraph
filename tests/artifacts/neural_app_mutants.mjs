@@ -1658,6 +1658,12 @@ export const controls = [
     [['.w||Math.max(b,Math.min(k,i.cam.vw))', '.no||b']], 'the zoom turns at most once', null, 'reader.js'],
   ['exchange-camera-flies-over-the-map', 'exchange-camera.spec.ts', 'a roll at 1440: countered, to a place',
     [['1.02*Math.max(i||1/0,t.w,e.w)', '1/0']], 'three times the rest at most'],
+  ['exchange-camera-holds-still-beside-the-drawer', 'roll-execution.spec.ts', 'pane true; reduced motion false',
+    [['&&!h&&!d&&!a&&(r=null)', '&&!h&&!d&&(r=null)']], 'the move stands beside the drawer, not under it'],
+  ['exchange-camera-blind-to-the-drawer', 'roll-execution.spec.ts', 'pane true; reduced motion false',
+    [['Math.round(e._paneLayout(!0).left)].join("x")', '0].join("x")']], 'the move stands beside the drawer, not under it', null, 'reader.js'],
+  ['exchange-camera-in-a-hurry', 'cards-at-the-verdict.spec.ts', '390x631.*three quick presses',
+    [['.72*Math.hypot(this.camTarget.cx', '0*Math.hypot(this.camTarget.cx']], "the camera's longest way in 0.04 s"],
   // ...the introduction's steps: a clock one can trust, and Next (`count`, `takes`, `press`)
   ['steps-full-too-early', 'introduction-steps.spec.ts', '390x691.*full means it goes on',
     [['this.more=e}count()', 'this.more=0}count()']], 'ms between its full mark and its going on', null, 'intro.js'],

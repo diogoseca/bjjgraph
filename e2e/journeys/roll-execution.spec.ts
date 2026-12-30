@@ -364,7 +364,7 @@ for (const reduced of [false, true]) {
     expect(paint.labels.some((p: any) => p.text === paint.name), 'the actual frame paints the executing name').toBe(true);
     expect(paint.orbs).toHaveLength(2);
     expect(paint.intersections, 'the full painted pair and label clear every occupied rectangle').toEqual([]);
-    expect(point.x).toBeGreaterThan(point.left); expect(point.x).toBeLessThan(point.width)
+    expect(point.x, 'the move stands beside the drawer, not under it').toBeGreaterThan(point.left); expect(point.x).toBeLessThan(point.width)
     // The above-card bound holds where the band can hold the reserved pair box:
     // the orbs plus role and qualifier rows at either naming anchor, with 12px
     // clearances (the premise frameExecution states; the clearance above is the claim).
