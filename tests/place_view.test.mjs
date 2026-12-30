@@ -9,6 +9,7 @@
 //   the dimming: the rest, a way in, or the lines at full strength · not drawn · kept when the place has left the picture, from afar, under a lit set, in
 //     danger · the ball under the mouse, or a move's path, dim · at once · softly under reduced motion · frames asked for for ever, or never
 //   the sizes: none for the seat, none for a move · kept after the frame, or after one that threw
+//   the names' order: another one for any name more, for the last digit of the same sum, or never, though today names more by some deal of the cards · the place's own name cut to the room of a frame in flight
 //   today's sizes: the larger balls whatever they cost · today's only where a move is lost, or only where a name is cut · a framing that names fewer, or that
 //     cuts the name, accepted · larger balls where nothing is framed · today's picture drawn with the larger balls
 //   the marks: there at once · never where the file did not come · a hand remembered at the next place
@@ -48,8 +49,8 @@ function stand([W, H], frame, install = true, log) {
 }
 const deals = (a, n) => [...new Set((a._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.idx))].filter((k) => a.nodes[k] && k !== n.pi && a.rsAllowsIdx(k));
 /** `n` stood on: the camera at rest where the app wants it, and drawn there */
-function at(a, n) {
-  Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, playerRole: n.role === "bottom" ? "bottom" : "top" }); const ks = deals(a, n);
+function at(a, n, ks = deals(a, n)) {
+  Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, playerRole: n.role === "bottom" ? "bottom" : "top" });
   Object.assign(a, { optionIdxs: ks, _nm: null, _camPrev: null, _lastOptLabels: null });
   for (let i = 0; i < 2; i++) { Object.assign(a.cam, a.rollCamTarget(a.pairMid(n), false, n.idx)); a._liftNow(); }
   // (two frames: in the first the camera has just come from elsewhere, and a name in flight is whole whatever room it has, `_fitText`. Read there, no name was ever cut)
@@ -90,18 +91,17 @@ test("THE SAME PLACE, THE SAME PICTURE, however its moves are dealt (the order i
 });
 test("ON A PHONE the place keeps the app's own margin to the left edge, and its name is cut nowhere that it could stand whole", () => {
   for (const size of [[390, 691], [320, 568]]) {
-    const a = stand(size, "nogi"), wide = a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).sort((p, q) => a._labelWidthPx(q) - a._labelWidthPx(p)).slice(0, 60), old = stand(size, "nogi", false); let near = 0, moved = 0, gave = 0, same = 0;
+    const a = stand(size, "nogi"), wide = a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).sort((p, q) => a._labelWidthPx(q) - a._labelWidthPx(p)).slice(0, 60), old = stand(size, "nogi", false); let near = 0, moved = 0, same = 0;
     for (const n of [...places(a), ...wide]) {
       at(a, n);
       // (a page with no move to frame, and a place where the larger balls would cost a name, stand as they do without this file: the camera and the ball, to a hundredth of a unit)
       if (a._placeView(n)?.plain ?? 1) { at(old, old.nodes[n.idx]); const has = (b) => [b.cam.cx, b.cam.cy, b.cam.vw, b._nodeHalfW(b.nodes[n.idx], b.W / b.cam.vw, b._nodeK, b._lodK, true)]; has(a).forEach((v, i) => assert.ok(Math.abs(v - has(old)[i]) < 0.01, `${say(n)}: ${has(a)} for ${has(old)}`)); same++; continue; }
-      const s = a.W / a.cam.vw, m = a.pairMid(n), x = (m.x - a.cam.cx) * s + a.W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, own = Component.prototype._nodeHalfW.call(a, n, s, a._nodeK, a._lodK, true) * 1.28; const h = a._nodeHalfW(n, s, a._nodeK, a._lodK) + 23, whole = a._labelWidthPx(n), needs = a.W - 1 - h - whole - r;
-      // (less of it only where a long name stands whole by that: at 16 px it is cut, or the margin holds)
-      const gives = needs >= 16 && needs < a.NG_LABEL_LEFT_MIN, least = gives ? needs : a.NG_LABEL_LEFT_MIN; gave += gives; assert.ok(x - own >= least - 1, `${say(n)}: ${(x - own).toFixed(1)} of ${least.toFixed(1)}`); near += x - r < a.NG_LABEL_LEFT_MIN + 8; moved++;
+      const s = a.W / a.cam.vw, m = a.pairMid(n), x = (m.x - a.cam.cx) * s + a.W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, own = Component.prototype._nodeHalfW.call(a, n, s, a._nodeK, a._lodK, true) * 1.28; const h = a._nodeHalfW(n, s, a._nodeK, a._lodK) + 23, whole = a._labelWidthPx(n), least = a.NG_LABEL_LEFT_MIN;
+      assert.ok(x - own >= least - 1, `${say(n)}: ${(x - own).toFixed(1)} of ${least.toFixed(1)}`); near += x - r < a.NG_LABEL_LEFT_MIN + 8; moved++;
       // (the room on the better side, against what the name asks for and what there is from the margin: r is the focus mark, 11 and 12 the name's air)
       const room = Math.max(a.W - x - h, x - h), most = a.W - least - r - h; assert.ok(room >= Math.min(whole, most) - 1.5, `${say(n)}: ${room.toFixed(0)} px for a name of ${whole.toFixed(0)}, ${most.toFixed(0)} to be had`);
     }
-    assert.ok(moved > 200 && near > 3 && gave > 3, `premise: places at the margin (${near} of ${moved}; ${gave} where it gives way)`); assert.ok(same > 0 && same < 90, `premise: ${same} as they were`); if (process.env.PLACE_VIEW_SAY) console.log(`${size}: ${moved} framed, ${same} as they were`);
+    assert.ok(moved > 200 && near > 3, `premise: places at the margin (${near} of ${moved})`); assert.ok(same > 0 && same < 90, `premise: ${same} as they were`); if (process.env.PLACE_VIEW_SAY) console.log(`${size}: ${moved} framed, ${same} as they were`);
   }
 });
 test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the letters are, no place names fewer of its moves on a phone, and the name of no place and of no move is written shorter", () => {
@@ -118,6 +118,27 @@ test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the le
   } finally { WIDE = 0.55; }
   if (process.env.PLACE_VIEW_SAY) console.log(`sides ${sides}, long names whole today ${long}; fewer ${fewer.length}: ${fewer.slice(0, 12).join(" · ")} | cut ${cut.length}: ${cut.slice(0, 12).join(" · ")}`);
   assert.ok(sides > 2000 && long > 100, `premise: ${sides} sides, ${long} long names whole today`); assert.deepEqual(fewer, [], "fewer moves named"); assert.deepEqual(cut, [], "names cut, or cut shorter");
+});
+
+// (today's count: the most it names however its cards lie, for they are dealt anew for every roll)
+const today = (old, m) => { const ks = deals(old, m), y = (k) => old.nodes[k].y, x = (k) => old.nodes[k].x; return Math.max(...[ks, [...ks].reverse(), ks.toSorted((p, q) => y(p) - y(q)), ks.toSorted((p, q) => x(p) - x(q))].map((row) => at(old, m, row).named.length)); };
+for (const size of [[390, 691], [390, 631], [1440, 900]]) test(`${size.join("x")}: THE LIKELIEST MOVES COME FIRST: the names take their room in another order only where that names what is played more, or where the place would name fewer than today, however its cards lie`, () => {
+  const a = stand(size, "nogi"), old = stand(size, "nogi", false), lost = [], fewer = []; let other = 0;
+  for (const n of places(a)) {
+    const r = at(a, n), v = a._placeView(n), by = v.by, was = today(old, old.nodes[n.idx]); if (r.named.length < was) fewer.push(`${say(n)} ${r.named.length}, was ${was}`); if (!by) continue; other++;
+    v.by = undefined; a._nm = null; frames(a, 2, 1); v.by = by; const first = r.seen.filter((k) => a._lastOptLabels?.includes(k)); if (first.length < was) continue;
+    const gone = v.ks.slice(0, 3).filter((k) => first.includes(k) && !r.named.includes(k)); if (gone.length) lost.push(`${say(n)}: ${gone.map((k) => a.graphName(a.nodes[k]))}, for ${r.named.filter((k) => !first.includes(k)).map((k) => `the ${v.ks.indexOf(k) + 1}th`)}`);
+  }
+  assert.ok(other > 0 && other < 20, `premise: a few places take another order (${other})`); assert.deepEqual(lost, [], "a move of the three likeliest gives its name up for less likely ones"); assert.deepEqual(fewer, [], "a place names fewer than today does by some deal of its cards");
+});
+
+test("IN FLIGHT the place's name is whole in every frame, whatever stands beside it on the way", () => {
+  const a = stand([390, 691], "nogi"), all = places(a), cut = []; let read = 0;
+  for (let j = 0; j + 1 < all.length; j += 3) {
+    at(a, all[j]); const c = { ...a.cam }, n = all[(j * 7 + 1) % all.length]; Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, playerRole: n.role === "bottom" ? "bottom" : "top", optionIdxs: deals(a, n), _nm: null }); const to = a.rollCamTarget(a.pairMid(n), false, n.idx);
+    for (let i = 1; i <= 12; i++) { const u = i / 12, e = u * u * (3 - 2 * u); Object.assign(a.cam, { cx: c.cx + (to.cx - c.cx) * e, cy: c.cy + (to.cy - c.cy) * e, vw: c.vw * (to.vw / c.vw) ** e }); frames(a, 1, 1 / 30); const s = a._lastPairLabel?.main; if (!s) continue; read++; if (s !== a.graphName(n)) cut.push(`${say(n)}, ${i} of 12: ${s}`); }
+  }
+  assert.ok(read > 300, `premise: names read on the way (${read})`); assert.deepEqual(cut, []);
 });
 
 test("A LINE THAT SAYS NOTHING takes no room from the names: the app's message line is let go when it is emptied, and there again with its next word", () => {

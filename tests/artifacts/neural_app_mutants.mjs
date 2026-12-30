@@ -1664,8 +1664,6 @@ export const controls = [
   ['place-pressed-stays-dim', 'place-view.spec.ts', '390x691 PRESS:',
     [['w[r]=1,I&&(w[I.idx]=1)', '']], 'PRESSED: full', null, 'place-view.js'],
   // (what its neighbours found, v1.439.0: the name on its way to where the place will stand, the pen its names are measured with, a film, the size of its letters)
-  ['place-name-cut-on-its-way', 'introduction.spec.ts', 'on a phone the other side and a move that is countered',
-    [['Y&&H&&(e===t.graphName(t.nodes[t.focusIdx])||', '!1&&(e===t.graphName(t.nodes[t.focusIdx])||']], 'the map calls it by one name, in every frame', null, 'place-view.js'],
   ['place-name-changes-sides-on-its-way', 'opening-camera.spec.ts', "390x844: a restart's one name from the pick to rest",
     [['Y?Y.left?s-e:o:void 0', 'void 0']], 'TRAVEL: the name never jumps', null, 'place-view.js'],
   ['place-names-measured-on-another-line', 'map-names.spec.ts', 'map names 1440x900 no two names closer than',
@@ -1674,8 +1672,8 @@ export const controls = [
     [['if(t._replay)return;', '']], 'it covers no control but the hand the film itself put away', null, 'place-view.js'],
   ['place-letters-by-the-lent-ball', 'phone-name-fit.spec.ts', 'the widest names a phone draws at 22.5px',
     [['e&&(o.r=e[1]);', '']], 'is drawn at 22.5px', null, 'place-view.js'],
-  ['place-margin-before-the-name', 'phone-name-fit.spec.ts', 'the widest names a phone draws at 22.5px',
-    [['i=l-13-w-S-I;return S+(i>=k&&i<v?i:v)', 'i=l-13-w-S-I;return S+v']], 'is drawn whole', null, 'place-view.js'],
+  ['place-under-the-notice', 'opponent-turn-chain.spec.ts', 'the reward notice held through his turn shows 1.2 s after the hand',
+    [['{right:"auto",left:t._paneLayout(!0).left+76+"px"}', '{}']], "the notice does not cover the seat's name", null, 'place-view.js'],
   ['opening-dead-without-its-file', 'front-page-waits.spec.ts', 'NO FILE: the roll starts by itself',
     [['this._introHold=l=>l<gr,import(this._appAsset(r?"intro.js":"opening.js"))', 'this._introHold=l=>!0,import(this._appAsset(r?"intro.js":"opening.js"))']], 'the hand comes'],
 ]

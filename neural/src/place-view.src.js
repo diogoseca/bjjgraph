@@ -73,7 +73,7 @@ export function installPlaceView(app) {
   const judge = (f, B, ctx) => {
     const { W } = app, { x, y, z, old } = f, Y = z.you[0].r * 1.28, h = air(z), T = B.tag(z.you[0].dy), put = (m) => ({ ...m, sx: x + m.dx, sy: y + m.dy });
     const right = W - x - h - 12, w = T.w > right && T.w <= x - h - 12 ? T.w : Math.min(T.w, Math.max(60, right)), sides = [x + h, x - h - w], fits = (l) => { const c = { l, r: l + w, t: y + T.top, b: y + T.foot }; return l >= B.edge + 4 && c.r <= W - 4 && c.t >= 4 && !B.blocks.some((q) => hit(c, q, 3)); };
-    const l = sides.find(fits) ?? (old ? sides[0] : -1e4); if (!old && (l < B.l || l + w > B.r || w < Math.min(T.w, W - h - 12 - B.from(Y, h, T.w)))) return;
+    const l = sides.find(fits) ?? (old ? sides[0] : -1e4); if (!old && (l < B.l || l + w > B.r || w < Math.min(T.w, W - h - 12 - Y - B.from))) return;
     const own = { l, r: l + Math.min(w, T.ink[2]), t: y + T.ink[0], b: y + T.ink[1] }, star = { l: l + T.star[0], r: l + T.star[1], t: y + T.star[2], b: y + T.star[3] };
     // (as the frame has it: a name for every ball of which some shows, room kept from every ball, also from those beyond the edge; worth something
     // only where the ball's middle is in sight)
@@ -89,23 +89,24 @@ export function installPlaceView(app) {
     f.left = l < x; f.w = w; f.score = M.reduce((v, m) => v + (seen(m) && names.has(m.i) && ++f.n, worth(m.j)) * (hit(ball(m.sx, m.sy, m.r), own, 0) ? -0.15 : !seen(m) ? 0 : names.has(m.i) ? 1 : 0.35), -f.cost); f.all = [ball(x, y, Y), own, star, ...M.map((m) => ball(m.sx, m.sy, m.r)), ...names.values()];
     return f;
   };
-  /** `f` with its names laid in the order that has room for the most of them: the likeliest move first, or from the top down, or from left to right (by likelihood alone
-   *  Half Guard, bottom, named one move fewer on a phone than it does as its cards lie). Never as the cards lie: they are dealt anew for every roll. */
-  const laid = (f, B, ctx) => [(a, b) => a.sy - b.sy, (a, b) => a.sx - b.sx].reduce((g, by) => { const q = judge({ ...f, by }, B, ctx); return q && q.n > g.n ? q : g; }, f);
+  /** `f` with its names laid the likeliest move first; or from the top down, or from left to right, where that names more, up to `least` of them (by likelihood alone
+   *  Half Guard, bottom, named one move fewer on a phone than it does as its cards lie), and past that only where what it names is played more: Standing Position, top,
+   *  gave its second likeliest move for the 21st and the 25th. Never as the cards lie: they are dealt anew for every roll. */
+  const laid = (f, B, ctx, least = 99) => [(a, b) => a.sy - b.sy, (a, b) => a.sx - b.sx].reduce((g, by) => { const q = judge({ ...f, by }, B, ctx); return q && (g.n < least ? q.n > g.n : q.n >= least && q.score > g.score + 0.01) ? q : g; }, f);
   /** THE FRAMING of `n` that names the most, the likeliest moves counting most. `old`: the app's own. */
   const find = (n, ks, old, B, pane) => {
     const { W, H, graphW } = app, mob = app.isMobile(), ctx = app._measCtx || (app._measCtx = document.createElement("canvas").getContext("2d")), near = W / graphW / (mob ? VIEW.nearPhone : VIEW.near);
     // today's framing, as it is drawn with the least sizes, and as it was drawn before them. Where the larger balls would cost it a name, or a word of the
     // place's own, it keeps the sizes of before as well (`plain`): nothing that stood whole is lost to them. The floor for all the others
-    // (`from`: the farthest left the place may stand, `h` its half with the name's air. On a phone it keeps the app's own margin there, as it always did,
-    // NG_LABEL_LEFT_MIN; less of it only where the name stands whole by that. A name is cut only where it would be from there as well)
-    B.from = (Y, h, w) => { const l = B.l + 8, keep = Math.max(l, mob ? app.NG_LABEL_LEFT_MIN : 0), free = W - 13 - h - Y - w; return Y + (free >= l && free < keep ? free : keep); };
+    // (`from`: the farthest left the place may stand. On a phone it keeps the app's own margin there, as it always did, NG_LABEL_LEFT_MIN. A name is cut only
+    // where it would be from there as well)
+    B.from = Math.max(B.l + 8, mob ? app.NG_LABEL_LEFT_MIN : 0);
     B.tag = tag(n, ctx); const s0 = W / old.vw, [was, floor] = [0, 1].map((plain) => { const z = zoom(n, ks, s0, plain); return laid(judge({ old: 1, plain, z, cost: 0.4, x: (z.P.x - old.cx - (old._paneFraction || 0) * old.vw) * s0 + W / 2 + pane.shift, y: (z.P.y - old.cy) * s0 + H / 2 }, B, ctx), B, ctx); });
     let best = was.n < floor.n || was.w < floor.w - 0.5 ? floor : was;
     for (const lim of [VIEW.split, VIEW.few]) {
       const far = Math.min(near, Math.max(lim, W / graphW / VIEW.far)), S = [], N = 8;
       for (let i = 0; i <= N; i++) {
-        const z = zoom(n, ks, near * (far / near) ** (i / N)), Y = z.you[0].r * 1.28, T = B.tag(z.you[0].dy), from = B.from(Y, air(z), T.w);
+        const z = zoom(n, ks, near * (far / near) ** (i / N)), Y = z.you[0].r * 1.28, T = B.tag(z.you[0].dy), from = B.from + Y;
         for (let u = 0; u <= 10; u++) for (let v = 0; v <= 6; v++) {
           const x = from + (B.r - Y - 8 - from) * u / 10, y = B.t - T.top + (B.b - B.t + T.top - T.foot) * v / 6, free = (c, m) => !B.blocks.some((q) => hit(c, q, m));
           if (!free(ball(x, y, Y), 6)) continue;
@@ -126,10 +127,10 @@ export function installPlaceView(app) {
     const A = best.all, e = (k, m) => m(...A.map((c) => c[k])), dx = (B.l + B.r - e("l", Math.min) - e("r", Math.max)) / 2, dy = (B.t + B.b - e("t", Math.min) - e("b", Math.max)) / 2;
     // (and asked again there: at another edge the place's name may take its other side)
     for (const g of [1, 0.75, 0.5, 0.25]) {
-      const f = judge({ ...best, x: Math.max(B.from(best.z.you[0].r * 1.28, air(best.z), B.tag(0).w), best.x + dx * g), y: best.y + dy * g }, B, ctx);
-      if (f && f.n >= best.n && f.score > best.score - 0.05 && !f.all.some((c) => B.blocks.some((q) => hit(c, q, 6)))) return laid(f, B, ctx);
+      const f = judge({ ...best, x: Math.max(B.from + best.z.you[0].r * 1.28, best.x + dx * g), y: best.y + dy * g }, B, ctx);
+      if (f && f.n >= best.n && f.score > best.score - 0.05 && !f.all.some((c) => B.blocks.some((q) => hit(c, q, 6)))) return laid(f, B, ctx, floor.n);
     }
-    return laid(best, B, ctx);
+    return laid(best, B, ctx, floor.n);
   };
   /** FRAMED ONCE and kept until the player goes somewhere else: cards that sort themselves, a question, a file that comes late, a scroll or the drawer
    *  frame nothing anew (the drawer pushes the map aside, as ever). A window of another size does. */
@@ -192,6 +193,14 @@ export function installPlaceView(app) {
   const half1 = app._nodeHalfW = (n, scale, k, q, bare) => {
     const R = drawing ? 0 : least(n) / k / scale;
     return half.call(app, R > n.r || R > n.rSite ? { idx: n.idx, ty: n.ty, z: n.z, rep: n.rep, r: Math.max(n.r, R), rSite: Math.max(n.rSite || 0, R) } : n, scale, k, q, bare);
+  };
+  // THE NOTICE OF A REWARD stands at the top right of a wide window, where the place may stand now as well (opponent-turn-chain.spec.ts): it takes the left then,
+  // beside the two buttons
+  const notice = app.showNextChallengeReward;
+  app.showNextChallengeReward = () => {
+    notice.call(app); const el = app._challengeRewardEl, f = app.focusIdx; if (!el || app.isMobile()) return;
+    const r = el.getBoundingClientRect(), c = app.canvas.getBoundingClientRect(), q = { l: r.left - c.left, r: r.right - c.left, t: r.top - c.top, b: r.bottom - c.top };
+    if (app._lastNameBoxes?.some((b) => (b.i === f || b.i === app.nodes[f]?.pi) && hit(b, q, 12))) Object.assign(el.style, { right: "auto", left: app._paneLayout(true).left + 76 + "px" });
   };
   // The names of the moves take their room in the order they were framed in, not as the cards lie: cards that sort themselves changed which names stood there
   app._planNames = (pass, ctx, cands, ...q) => plan.call(app, pass, ctx, pass === "move" && kept.has(app.focusIdx) ? [...cands].sort(kept.get(app.focusIdx).by || ((a, b) => rank(app.nodes[app.focusIdx])(a.i, b.i))) : cands, ...q);
