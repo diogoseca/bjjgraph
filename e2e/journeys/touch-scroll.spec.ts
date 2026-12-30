@@ -142,7 +142,10 @@ for (const path of ["/", "/Positions/Mount"]) test(`the column takes the finger 
     }
     new MutationObserver(look).observe(document, { childList: true, subtree: true, attributes: true, attributeFilter: ["style", "class", "data-takes-touch"] })
   })
-  const j = journey(page); await j.boot(path); await j.advance(2500); await j.readerLayoutSettled()
+  const j = journey(page); await j.boot(path); await j.advance(2500)
+  // (at "/" nothing of the boot waits for the reader: its file comes by the network's clock, not by the pumped one, and a quick machine was here first)
+  await expect.poll(async () => { await j.advance(50); return page.evaluate(() => !!(window as W).__neural._reader) }, { message: "the reader's file has come", timeout: 30_000 }).toBe(true)
+  await j.readerLayoutSettled()
   expect(await page.evaluate(() => (window as W).__looks), "premise: the column takes the finger, and was looked at").toBeGreaterThan(3)
   expect(await page.evaluate(() => (window as W).__bare), "the column never took the finger with no ground under it").toEqual([])
 })
