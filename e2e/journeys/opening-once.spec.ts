@@ -181,7 +181,9 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`${path
 
   test("reduced motion: no flight, and the board comes once", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" })
-    const r = await open(page, path), F = r.frames.filter((f) => f.cam && f.cam.a > 0.02), z = F[F.length - 1]
+    const r = await open(page, path); let F = r.frames.filter((f) => f.cam && f.cam.a > 0.02); const z = F[F.length - 1]
+    // (the front page's map stands at rest until the press, front-page-waits.spec.ts: those frames, all alike, and then the cut; none in between)
+    if (path === "/") F = F.slice(F.findIndex((f) => f.cam!.vw !== F[0].cam!.vw || f.cam!.cx !== F[0].cam!.cx))
     comesOnce(r)
     expect(F.length, "premise: the map was seen").toBeGreaterThan(40)
     expect(F.filter((f) => Math.abs(f.cam!.vw / z.cam!.vw - 1) > 0.001 || Math.hypot(f.cam!.cx - z.cam!.cx, f.cam!.cy - z.cam!.cy) > 0.002 * z.cam!.vw).map((f) => [f.t, Math.round(f.cam!.vw)]).slice(0, 4), "CALM: the camera stands at its rest on every frame that shows the map").toEqual([])

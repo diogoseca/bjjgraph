@@ -22,7 +22,7 @@
 const SECONDS = 8;
 /** The map's own measures in graph widths: how high it is, and where its middle lies beside the graph's (`gcx`, `gcy`): the page's outline of it is laid
  *  with them before the graph is here. tests/opening_waits.test.mjs measures them again. */
-export const NG_MAP_BOX = { h: 0.5485, x: -0.1014, y: -0.0096 };
+const NG_MAP_BOX = { h: 0.5485, x: -0.1014, y: -0.0096 };
 /** Where the resting map stands: under the top row, above the button, beside an open drawer. */
 export const ngOpenRoom = (W, H, left = 0) => ({ left, top: 64, width: W - left, height: Math.max(1, H - 200), padding: 1.12 });
 /** THE PAGE'S OWN OUTLINE OF THE MAP (source/quartz/opening.inline.ts: a square, 2.3 graph widths to its side, the graph's middle in its own), laid where
@@ -78,6 +78,7 @@ export function ngFront(app, ready) {
     if (app.introDone || location.pathname !== "/" || app._readerIntent || app._staged != null) show(false);
     else {
       stood = app.now; app._roam = true; app.setPaused(true); app._bareMap(); app._drawAhead();   // (the first hand's win chances are summed meanwhile)
+      app._refPage = false;   // (an app mounted again on this entry, as by a sign-in, says it is a reference page: `_seedFromUrl`)
       app._writeUrl(location.href, { ngMap: true }, true);
       if (app.alpha < 0.1) rest(true); else app._pullBack();   // (this file came after the map: it is already on its way in)
       if (!told) app.track("neural_opening_shown", told = {});
