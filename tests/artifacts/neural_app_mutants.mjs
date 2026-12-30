@@ -1564,7 +1564,10 @@ export const controls = [
     [['this.starDown=!t._mapWaits?.(s)&&s.target.star', 'this.starDown=s.target.star']], '300 ms after the first the second did nothing', null, 'reader.js'],
   // a place in the finger's reach beside a control has the whole press, the click too
   ['touchscroll-place-and-search-both', 'touch-beside-control.spec.ts', 'a place 6 px beside Search takes its own tap',
-    [['(j=1,o.stopPropagation()', '(j=0,o.stopPropagation()']], 'the place is opened, and only it', null, 'edge-line.js'],
+    [['(j=i||!t._mapWaits(o),o.stopPropagation()', '(j=i,o.stopPropagation()']], 'the place is opened, and only it', null, 'edge-line.js'],
+  // ...but not while the map takes no press: the click is all that tap can do then
+  ['touchscroll-place-while-the-map-waits', 'touch-beside-control.spec.ts', 'a place 6 px beside Search leaves the tap to Search',
+    [['(j=i||!t._mapWaits(o),o.stopPropagation()', '(j=1,o.stopPropagation()']], 'the search opens, and the place does not', null, 'edge-line.js'],
   // before its first layout the ground has no size: the column itself would lie over the map
   ['touchscroll-column-before-its-ground', 'touch-scroll.spec.ts', 'the column takes the finger only once its ground is there, at /Positions/Mount',
     [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],

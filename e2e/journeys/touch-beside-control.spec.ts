@@ -83,6 +83,23 @@ test("a place 6 px beside Search takes its own tap, and the search does not open
   expect(await page.evaluate(() => { const a = (window as W).__neural; return { at: a.nodes[a.currentPos].id, search: !!a.deckShown } }), "the place is opened, and only it").toEqual({ at: at!.id, search: false })
 })
 
+// (for half a second after "Answer for Points" the map takes no press, `_mapWaits`. The place took Search's click there all the same, and the tap did nothing)
+test("a place 6 px beside Search leaves the tap to Search while the map takes no press", async ({ page }) => {
+  const j = journey(page)
+  await heldPage(page, j)
+  await page.evaluate(() => { const t = performance.now(); performance.now = () => t })   // the page's clock stands: the half second cannot run out here
+  const go = await page.locator("[data-land-ask-go]").evaluate((e) => { const b = e.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2 } })
+  await page.touchscreen.tap(go.x, go.y); await j.readerLayoutSettled()
+  const p = await page.evaluate(() => { const b = document.querySelector(".ng-search")!.getBoundingClientRect(); return { x: b.right + 6, y: (b.top + b.bottom) / 2 } })
+  const at = await place(page, p, "canvas")
+  expect(at, "premise: a place is drawn there, on the map").not.toBeNull()
+  expect(await page.evaluate((i) => { const a = (window as W).__neural; return [a._pressSelects(i), a._landTapGuard("land")] }, at!.idx), "premise: a press would open the place, and the map takes none just now").toEqual([true, true])
+  const was = await page.evaluate(() => { const a = (window as W).__neural; return a.nodes[a.currentPos].id })
+  const r = await tapAt(page, j, p, 14)
+  expect([r.down.canvas, r.down.x], "premise: the browser gave the finger to a control").toEqual([false, false])
+  expect(await page.evaluate(() => { const a = (window as W).__neural; return { at: a.nodes[a.currentPos].id, search: !!a.deckShown } }), "the search opens, and the place does not").toEqual({ at: was, search: true })
+})
+
 test("a node 1 or 5 px beside the question card's ✕ takes its own tap: the node is staged, the ✕ does not fire", async ({ page }) => {
   const j = journey(page)
   // the place drawn 34 px or more off its stored point (zoomed in), so a pick on the stored point cannot name it (X3)
