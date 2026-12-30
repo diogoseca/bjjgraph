@@ -24,7 +24,8 @@ const Component = new Function("DCLogic", "React", `${knowledgeSource}\n${src}\n
 const { installPlaceView, NG_SEAT } = await import(pathToFileURL(process.env.PLACE_VIEW_FILE ? resolve(process.env.PLACE_VIEW_FILE) : resolve(HERE, "../neural/src/place-view.src.js")));
 globalThis.cancelAnimationFrame ??= () => {};
 /** letters by the size of their font, about as wide as the page's own two families are */
-const size = (font, s) => { const px = +/([\d.]+)px/.exec(font || "")?.[1] || 12, w = String(s).length * px * 0.55; return { width: w, actualBoundingBoxLeft: 0, actualBoundingBoxRight: w, actualBoundingBoxAscent: px * 0.74, actualBoundingBoxDescent: px * 0.22, fontBoundingBoxAscent: px * 0.9, fontBoundingBoxDescent: px * 0.25 }; };
+let WIDE = 0.55;
+const size = (font, s) => { const px = +/([\d.]+)px/.exec(font || "")?.[1] || 12, w = String(s).length * px * WIDE; return { width: w, actualBoundingBoxLeft: 0, actualBoundingBoxRight: w, actualBoundingBoxAscent: px * 0.74, actualBoundingBoxDescent: px * 0.22, fontBoundingBoxAscent: px * 0.9, fontBoundingBoxDescent: px * 0.25 }; };
 /** a context that measures; `log`: and keeps what was filled, stroked and written */
 const context = (log) => { let path = []; const no = () => {}, g = { addColorStop: no }, own = { createLinearGradient: () => g, createRadialGradient: () => g };
   if (log) Object.assign(own, { beginPath: () => { path = []; }, moveTo: (x, y) => path.push([x, y]), lineTo: (x, y) => path.push([x, y]), arc: (x, y, r) => path.push([x, y, r]) });
@@ -85,17 +86,33 @@ test("THE SAME PLACE, THE SAME PICTURE, however its moves are dealt (the order i
 });
 test("ON A PHONE the place keeps the app's own margin to the left edge, and its name is cut nowhere that it could stand whole", () => {
   for (const size of [[390, 691], [320, 568]]) {
-    const a = stand(size, "nogi"), wide = a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).sort((p, q) => a._labelWidthPx(q) - a._labelWidthPx(p)).slice(0, 60); let near = 0, moved = 0, gave = 0;
+    const a = stand(size, "nogi"), wide = a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).sort((p, q) => a._labelWidthPx(q) - a._labelWidthPx(p)).slice(0, 60), old = stand(size, "nogi", false); let near = 0, moved = 0, gave = 0, same = 0;
     for (const n of [...places(a), ...wide]) {
-      at(a, n); const s = a.W / a.cam.vw, m = a.pairMid(n), x = (m.x - a.cam.cx) * s + a.W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, own = Component.prototype._nodeHalfW.call(a, n, s, a._nodeK, a._lodK, true) * 1.28; const h = a._nodeHalfW(n, s, a._nodeK, a._lodK) + 23, whole = a._labelWidthPx(n), needs = a.W - 1 - h - whole - r;
+      at(a, n);
+      // (a page with no move to frame, and a place where the larger balls would cost a name, stand as they do without this file: the camera and the ball, to a hundredth of a unit)
+      if (a._placeView(n)?.plain ?? 1) { at(old, old.nodes[n.idx]); const has = (b) => [b.cam.cx, b.cam.cy, b.cam.vw, b._nodeHalfW(b.nodes[n.idx], b.W / b.cam.vw, b._nodeK, b._lodK, true)]; has(a).forEach((v, i) => assert.ok(Math.abs(v - has(old)[i]) < 0.01, `${say(n)}: ${has(a)} for ${has(old)}`)); same++; continue; }
+      const s = a.W / a.cam.vw, m = a.pairMid(n), x = (m.x - a.cam.cx) * s + a.W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, own = Component.prototype._nodeHalfW.call(a, n, s, a._nodeK, a._lodK, true) * 1.28; const h = a._nodeHalfW(n, s, a._nodeK, a._lodK) + 23, whole = a._labelWidthPx(n), needs = a.W - 1 - h - whole - r;
       // (less of it only where a long name stands whole by that: at 16 px it is cut, or the margin holds)
       const gives = needs >= 16 && needs < a.NG_LABEL_LEFT_MIN, least = gives ? needs : a.NG_LABEL_LEFT_MIN; gave += gives; assert.ok(x - own >= least - 1, `${say(n)}: ${(x - own).toFixed(1)} of ${least.toFixed(1)}`); near += x - r < a.NG_LABEL_LEFT_MIN + 8; moved++;
       // (the room on the better side, against what the name asks for and what there is from the margin: r is the focus mark, 11 and 12 the name's air)
       const room = Math.max(a.W - x - h, x - h), most = a.W - least - r - h; assert.ok(room >= Math.min(whole, most) - 1.5, `${say(n)}: ${room.toFixed(0)} px for a name of ${whole.toFixed(0)}, ${most.toFixed(0)} to be had`);
     }
-    assert.ok(moved > 260 && near > 3 && gave > 3, `premise: places at the margin (${near} of ${moved}; ${gave} where it gives way)`);
+    assert.ok(moved > 200 && near > 3 && gave > 3, `premise: places at the margin (${near} of ${moved}; ${gave} where it gives way)`); assert.ok(same > 0 && same < 90, `premise: ${same} as they were`); if (process.env.PLACE_VIEW_SAY) console.log(`${size}: ${moved} framed, ${same} as they were`);
   }
 });
+test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the letters are, no place names fewer of its moves on a phone, and no name of a place or a move that stood whole is cut", () => {
+  // (the letters of the page are not those of this file, and how much room is left is a matter of some px: Half Guard, bottom, named 4 for 5 at 390x691 and "50-50 Guard to
+  // Outside Ashi" lost its last word, both in the browser alone. Today's framing stood there, and under it the new sizes)
+  const whole = (a, n) => a._lastPairLabel?.main === a.graphName(n), fewer = [], cut = []; let sides = 0, long = 0;
+  try { for (WIDE of [0.5, 0.52, 0.54, 0.57, 0.6, 0.63]) for (const H of [691, 844]) {
+    const old = stand([390, H], "nogi", false), now = stand([390, H], "nogi");
+    for (const n of places(old)) { const p = at(old, n), w = whole(old, n), q = at(now, now.nodes[n.idx]); sides++; if (q.named.length < p.named.length) fewer.push(`${WIDE} ${H} ${say(n)}: ${q.named.length}, was ${p.named.length}`); if (w && !whole(now, now.nodes[n.idx])) cut.push(`${WIDE} ${H} ${say(n)}`); }
+    for (const n of old.nodes.filter((n) => n.ty !== "positions" && old.rsAllowsIdx(n.idx)).sort((p, q) => old._labelWidthPx(q) - old._labelWidthPx(p)).slice(0, 90)) { at(old, n); const w = whole(old, n); at(now, now.nodes[n.idx]); long += w; if (w && !whole(now, now.nodes[n.idx])) cut.push(`${WIDE} ${H} ${n.id}`); }
+  } } finally { WIDE = 0.55; }
+  if (process.env.PLACE_VIEW_SAY) console.log(`sides ${sides}, long names whole today ${long}; fewer ${fewer.length}: ${fewer.slice(0, 12).join(" · ")} | cut ${cut.length}: ${cut.slice(0, 12).join(" · ")}`);
+  assert.ok(sides > 2000 && long > 100, `premise: ${sides} sides, ${long} long names whole today`); assert.deepEqual(fewer, [], "fewer moves named"); assert.deepEqual(cut, [], "names cut");
+});
+
 test("A FILM has the app's own camera, and the place that is live keeps its framing under it", () => {
   const a = stand([390, 691], "nogi"), b = stand([390, 691], "nogi", false), n = slug(a, PLACE), m = slug(a, "mount/top"); at(a, n); const live = { ...a.rollCamTarget(a.pairMid(n), false, n.idx) };
   a._replay = { }; a.focusIdx = b.focusIdx = m.idx; Object.assign(b.cam, a.cam); b._liftNow(); a._liftNow(); assert.deepEqual({ ...a.rollCamTarget(a.pairMid(m), false, m.idx) }, { ...b.rollCamTarget(b.pairMid(m), false, m.idx) }, "the film");

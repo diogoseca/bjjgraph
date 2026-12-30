@@ -721,7 +721,14 @@ test.describe("the cache of what hides an orb (CACHE414, 1440x900)", () => {
     test.setTimeout(240_000)
     await seat(page, "Standing Position Top", "top", undefined, false)
     expect(await page.evaluate(() => !!(window as W).__neural._edge), "premise: the map without its edge line").toBe(false)
-    await pullBack(page, 2, await camOf(page))   // (v1.439.0: a framed place keeps its moves clear of the controls)
+    // (v1.439.0: a framed place keeps its moves clear of the controls. Pulled back until one of them lies in a control's box, or there is nothing to ask)
+    const cam = await camOf(page); let asks = 0
+    for (const f of [2, 3, 2.5, 3.5, 4, 1.6]) {
+      await pullBack(page, f, cam)
+      asks = await page.evaluate(() => { const a = (window as W).__neural, proto = Object.getPrototypeOf(a); let n = 0; a._hides = function (...x: W[]) { n++; return proto._hides.apply(this, x) }; try { a.advance(17) } finally { delete a._hides } return n })
+      if (asks) break
+    }
+    expect(asks, "premise: an orb lies in a control's box at one of these distances").toBeGreaterThan(0)
     const r = await page.evaluate(() => {
       const a = (window as W).__neural, proto = Object.getPrototypeOf(a)
       let inH = false, n = 0, calls = 0
