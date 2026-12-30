@@ -1919,10 +1919,14 @@ class Component extends DCLogic {
     { const k = NG_LEGAL_PAGE.exec(location.pathname); if (k) { this._legalHold = true; this.openLegal(k[1], { arrival: true, hash: location.hash }); } }
     // THE INTRODUCTION (v1.430.0): asked for beside the graph, so that a newcomer's first landing on the front page is the story's own
     // place. `_introHold` is asked by updateCamera when it is ready to choose that place. For this file the opening waits no longer than it
-    // may take by itself, and the visit then has none; `ngIntroFirst` lays its own over it, with its own limit, and lets go.
-    if (location.pathname === "/" && ngIntroWanted(this)) {
+    // may take by itself, and the visit then has none; `ngFront` lays its own over it, with its own limit, and lets go.
+    // EVERYBODY ELSE MEETS THE MAP AT REST, and a button that fills in eight seconds (v1.437.0, opening.src.js): the same request, the same limit, so a
+    // file that does not come leaves the roll that starts by itself, as before. "Start rolling when I open the app" (Settings, Rolling) asks for
+    // neither; in test mode it stands on by default, so a journey that boots there has its roll at once.
+    const story = ngIntroWanted(this);
+    if (location.pathname === "/" && (story || !this.get("rollOnOpen", this.isTest()))) {
       this._introHold = (t) => t < NG_CAM_OPEN_PICK;
-      import(this._appAsset("intro.js")).then((m) => m.ngIntroFirst(this)).catch(() => {});
+      import(this._appAsset(story ? "intro.js" : "opening.js")).then((m) => m.ngFront(this)).catch(() => {});
     }
     let data = null, graphBytes = null;
     this._loadHandOdds();   // beside the graph, so that the first hand can be dealt sorted
@@ -22594,7 +22598,7 @@ class Component extends DCLogic {
     const kept = !!keepShownSession && this._studyShown();   // EARLY1; the quiz in the open drawer too (v1.425.4)
     if (!kept) this._cancelCheckpoint(); // and never a stale checkpoint quiz
     this._combo = 0; this._landPending = false; this._updateComboChip(); // momentum is per-MATCH: a new roll starts cold
-    this.track("neural_roll_started", {});
+    this.track("neural_roll_started", { by: opening?.by });   // (the front page's first roll: "auto", by itself; "button" or "clock", opening.src.js)
     // the roll that just ended becomes a PAST roll here — archive, clear, repaint (_closeRoll)
     this._closeRoll();
     this._roam = false; // any fresh roll leaves free roam
@@ -24868,7 +24872,7 @@ class Component extends DCLogic {
       || this.currentPos != null || this.camHeld()) return null;
     this._openBoot = true;   // this boot's intro hands over on the opening's clock (NG_CAM_OPEN_PICK), even once the token is gone
     this._drawAhead();
-    return (this._camOpen = { pick: null, cancelled: false });
+    return (this._camOpen = { pick: null, cancelled: false, by: "auto" });
   }
   /** The reader is seating a place's own page (`rollFromPosition`) while its opening is under way: the seat is part of it, and ends
    *  nothing of it. The app's own mark, never the reader's: the build renames the reader's own fields (READER_ONLY_PROPS). */
@@ -24910,7 +24914,7 @@ class Component extends DCLogic {
    *  draw the same curve; `_camStep` only records it. Everything the board and the heading need
    *  (the rise's progress, the node's remaining rise, the old node's descent) is left on `op`. */
   _openingPose(op) {
-    const W = this.W || 1200, H = this.H || 800, t = this.now;
+    const W = this.W || 1200, H = this.H || 800, t = this.now, { x = this.gcx, y = this.gcy } = op;   // (the middle of its zoom: the graph's, or where the map rested, opening.src.js)
     const lstar = Math.log(this.graphW * this.ROLL_ZOOM);   // the landing width before there is a node
     const sm = (x) => { x = Math.max(0, Math.min(1, x)); return x * x * x * (x * (x * 6 - 15) + 10); };
     if (op.t0 == null && !op.restart) {   // a first opening's first frame: a place's own page knows its place, the front page draws it soon (updateCamera)
@@ -24926,7 +24930,7 @@ class Component extends DCLogic {
     if (lost > 0) { op.t0 += lost; if (op.land) { op.pick += lost; op.land += lost; if (this._arriveLabelT) this._arriveLabelT += lost; } }
     // the whole map comes slowly closer about its centre until there is a place; then one zoom of NG_CAM_OPEN_LAND, from that speed
     const Lp = op.L0 - NG_CAM_OPEN_V0 * (op.L0 - lstar) / NG_CAM_OPEN_LAND * ((op.pick ?? t) - op.t0);
-    if (op.pick == null) return { x: this.gcx, y: this.gcy, w: Math.exp(Lp) };
+    if (op.pick == null) return { x, y, w: Math.exp(Lp) };
     op.land ??= op.pick + NG_CAM_OPEN_LAND;
     // the node named at the pick stays the subject even if the landing canonicalises the seat; a page's, once seated, is the one it lights
     const at = op.url && this.focusIdx >= 0 ? this.focusIdx : op.idx ?? (op.idx = this.currentPos), n = this.nodes && this.nodes[at]; if (!n) return null;
@@ -24952,7 +24956,7 @@ class Component extends DCLogic {
     if (!op.restart) {
       // THE FIRST OPENING (NG_CAM_OPEN_GLIDE). The place goes from where the zoom about the centre has it to its landing point,
       // smootherstep: at 0 it is that zoom, speed and all; from the glide's end it IS the landing point, whatever the width
-      const k = sm((t - op.pick) / NG_CAM_OPEN_GLIDE), l = lstar + k * (G.l - lstar), w = Math.exp(Lp + (l - Lp) * ngOpenZoom((t - op.pick) / NG_CAM_OPEN_LAND, NG_CAM_OPEN_V0, NG_CAM_OPEN_UP)), C = scr(q, { x: this.gcx, y: this.gcy, w });
+      const k = sm((t - op.pick) / NG_CAM_OPEN_GLIDE), l = lstar + k * (G.l - lstar), w = Math.exp(Lp + (l - Lp) * ngOpenZoom((t - op.pick) / NG_CAM_OPEN_LAND, NG_CAM_OPEN_V0, NG_CAM_OPEN_UP)), C = scr(q, { x, y, w });
       return { x: q.x - (C.x + (P1.x - C.x) * k - W / 2) * w / W, y: q.y - (C.y + (P1.y - C.y) * k - H / 2) * w / W, w };
     }
     if (!op.ov) this._openRestartPath(op);

@@ -2,6 +2,7 @@ import { test, expect, type Page } from "@playwright/test"
 import { readFileSync } from "node:fs"
 import { journey, collectConsoleErrors } from "../dsl"
 import { openChoiceVideo } from "../fixtures/video-cards"
+import { pressStart } from "../front-page"
 
 /**
  * THE INTRODUCTION IN THE BROWSER (v1.430.0): neural/src/intro.src.js and its one telling, the film (intro-film.src.js), which two groups of the
@@ -718,7 +719,7 @@ test.describe("at a desk", () => {
     for (const [path, g] of [["/", "today"], ["/Positions/Mount/Top", "watch"]] as const) {
       await page.addInitScript((u) => { localStorage.clear();   // here, not before leaving the last page: an app saves its progress as it goes
         const w = window as W, q: any = (w.posthog = []); q.capture = (...a: any[]) => q.push(["capture", ...a]); q.register = () => {}; w.__NG_INTRO__ = true; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], onboarding: [u] } }, U[g])
-      await page.goto(path); await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn"]); expect(await key(page)).toMatchObject({ g }); await expect(page.locator("[data-intro-offer]")).toHaveCount(g === "today" ? 0 : 1)
+      await page.goto(path); await expect.poll(() => sent(page), { timeout: 60_000 }).toEqual(["drawn"]); if (g === "today") await pressStart(page); expect(await key(page)).toMatchObject({ g }); await expect(page.locator("[data-intro-offer]")).toHaveCount(g === "today" ? 0 : 1)
       expect(await page.evaluate(() => (window as W).__neural.isTest()), "premise: not in test mode").toBe(false)
       // the window opens as map-sleeps' does (`restsFor`): asleep, no wake of its own ahead, and the hand settled: its win chances and films each wake the map as they come
       await page.waitForFunction(() => { const a = (window as W).__neural; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 && !/\u2026$/.test(document.querySelector("[data-choice-value-status]")?.textContent || "")

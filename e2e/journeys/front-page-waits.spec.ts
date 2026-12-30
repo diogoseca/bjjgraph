@@ -1,0 +1,223 @@
+import { expect, test, type Page } from "@playwright/test"
+
+/**
+ * THE FRONT PAGE WAITS (v1.437.0): neural/src/opening.src.js. "/" shows the whole map at rest and one button, which fills in eight seconds; then
+ * the roll starts. The front page used to throw a visitor into a roll before they could look around.
+ *
+ * HOW THESE RUN: AS A VISITOR'S PAGE. No test mode (there the setting "Start rolling when I open the app" stands on by default, so every journey of
+ * the DSL begins as it always did, and is blind to this): a plain `page.goto("/")`, the app's own frame loop, real time, the first roll's draws
+ * pinned by the production rig (`__NEURAL_RIG`), the network hermetic. A journey elsewhere that opens "/" like this and wants a hand presses the
+ * button (`pressStart`, e2e/press-start.ts). THE CLOCK IS THE BUTTON'S FILL, one Web Animation, so a test moves it on instead of waiting (`at`);
+ * CLOCK alone waits its eight seconds, by the wall.
+ */
+type W = any
+const PHONE = { width: 390, height: 631, touch: true }, TALL = { width: 390, height: 691, touch: true }, PC = { width: 1440, height: 900, touch: false }
+const on = (s: typeof PC) => ({ viewport: { width: s.width, height: s.height }, hasTouch: s.touch, isMobile: s.touch })
+const GO = "#ng-open button"
+type Opts = { settings?: Record<string, unknown>; file?: "never" | number; path?: string; intro?: number; wait?: boolean }
+
+const broken: string[] = []
+test.beforeEach(({ page }) => { broken.length = 0; page.on("pageerror", (e) => broken.push(e.stack || String(e))) })
+test.afterEach(() => expect(broken, "no script of the page has failed").toEqual([]))   // (an error in the opening's own frame leaves a page that looks right and answers nothing)
+
+/** The front page, asked for as a visitor asks. `file`: opening.js never comes, or that many ms late. Resolves once the opening stands (not with `wait: false`). */
+async function open(page: Page, { settings, file, path = "/", intro, wait = true }: Opts = {}) {
+  const asked: string[] = []; page.on("request", (r) => { const m = /\/app\/(opening|intro(?:-\w+)?)\.js(\?|$)/.exec(r.url()); if (m) asked.push(m[1]) })
+  await page.addInitScript(({ settings, intro }) => {
+    const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], ...(intro == null ? {} : { onboarding: [intro] }) }; if (intro != null) w.__NG_INTRO__ = true
+    if (settings && !localStorage.getItem("bjj-neural-owner:guest:progress")) localStorage.setItem("bjj-neural-owner:guest:progress", JSON.stringify({ format: "bjj-progress-owner-v1", owner: { kind: "guest" }, blob: { v: 2, settings, settingsAt: Object.fromEntries(Object.keys(settings).map((k) => [k, 100])), updatedAt: 100 }, savedAt: 0 }))
+    const q: W = (w.posthog = []); q.capture = (...a: W[]) => q.push(["capture", ...a])   // (an array: a keyed build's loader takes it over, traps-playwright.md §6.4)
+    // each frame: the camera, once the app has drawn; read by FLIGHT and LOOK
+    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr?.drawn) S.push({ cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, on: !!document.querySelector("#ng-open[data-on]") }); requestAnimationFrame(look) }; requestAnimationFrame(look)
+  }, { settings, intro })
+  await page.route("**/*", async (r) => {
+    const u = r.request().url()
+    if (/\/app\/opening\.js/.test(u) && file) { if (file === "never") return r.abort(); await new Promise((ok) => setTimeout(ok, file)) }
+    if (/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.continue().catch(() => {})
+    return /fonts\.(googleapis|gstatic)\.com/.test(u) ? r.fulfill({ status: 200, contentType: "text/css", body: "" }) : r.abort()
+  })
+  await page.goto(path, { waitUntil: "commit" })
+  if (wait) { await stands(page); await expect.poll(() => clock(page), { message: "premise: the clock runs" }).toBeGreaterThan(0) }
+  return asked
+}
+const stands = (page: Page, what = "the opening stands, its map with it") => expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!document.querySelector("#ng-open[data-on]") && a?.nodes?.length > 1000 && a.alpha === 1 }), { message: what, timeout: 60_000 }).toBe(true)
+const fill = "document.querySelector('#ng-open i').getAnimations()[0]"
+const clock = (page: Page): Promise<number> => page.evaluate(`${fill}?.currentTime ?? -1`) as Promise<number>
+const at = (page: Page, ms: number) => page.evaluate(`void (${fill}.currentTime = ${ms})`)
+const line = (page: Page) => page.evaluate(() => document.querySelector("#ng-open p")!.textContent)
+const sent = (page: Page): Promise<W[]> => page.evaluate(() => [...(window as W).posthog].filter((c) => c[0] === "capture" && /^neural_(opening|roll_started)/.test(c[1])).map((c) => [c[1].replace("neural_", ""), ...(c[2]?.by ? [c[2].by] : [])]))
+const rolls = async (page: Page) => (await sent(page)).filter((e) => e[0] === "roll_started").map((e) => e[1])
+const state = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; return { path: location.pathname, place: a.currentPos == null ? null : a.nodes[a.currentPos].t, staged: a._staged ?? null, paused: !!a.paused, up: !!document.querySelector("#ng-open[data-on]") } })
+const middle = async (page: Page) => { const b = (await page.locator(GO).boundingBox())!; return { x: b.x + b.width / 2, y: b.y + b.height / 2 } }
+const press = (page: Page, p: { x: number; y: number }, touch: boolean) => touch ? page.touchscreen.tap(p.x, p.y) : page.mouse.click(p.x, p.y)
+const hand = (page: Page) => expect(page.locator("[data-tech]").first(), "the hand comes").toBeVisible({ timeout: 45_000 })
+/** a point of the map with nothing near it, or a dot, both clear of the button */
+const spot = (page: Page, dot: boolean) => page.evaluate((dot) => {
+  const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), all = a.nodes.filter((n: W) => n.rep !== false && a.rsAllowsIdx(n.idx)).map((n: W) => { const p = a.pairMid(n), k = a.W / a.cam.vw; return { n, x: (p.x - a.cam.cx) * k + a.W / 2 + c.left, y: (p.y - a.cam.cy) * k + a.H / 2 + c.top } })
+  if (dot) { const q = all.filter((d: W) => d.n.ty === "positions" && d.y > 90 && d.y < innerHeight - 190 && a._onMap(document.elementFromPoint(d.x, d.y))).sort((p: W, r: W) => r.n.siteDeg - p.n.siteDeg)[0]; return { x: q.x, y: q.y } }
+  let best = { x: 0, y: 0, d: 0 }; for (let x = 12; x < innerWidth - 12; x += 12) for (let y = 70; y < innerHeight - 190; y += 12) { if (!a._onMap(document.elementFromPoint(x, y))) continue; const d = Math.min(...all.map((q: W) => Math.hypot(q.x - x, q.y - y))); if (d > best.d) best = { x, y, d } }
+  return best
+}, dot)
+
+for (const s of [PHONE, TALL, PC]) test.describe(`${s.width}x${s.height}`, () => {
+  test.use(on(s))
+  const Tap = s.touch ? "Tap" : "Click"
+
+  test("LOOK: the whole map at rest from its first picture, one button and one line, and nothing begins", async ({ page }) => {
+    await open(page)
+    expect(await page.locator(GO).innerText()).toBe("Start rolling")
+    expect(await line(page)).toMatch(new RegExp(`^Starts in [5-8] s\\. ${Tap} anywhere to look around first\\.$`))
+    const f = await page.evaluate((go) => {
+      const w = window as W, a = w.__neural, c = a.canvas.getBoundingClientRect(), b = document.querySelector(go)!.getBoundingClientRect(), p = document.querySelector("#ng-open p")!.getBoundingClientRect(), k = a.W / a.cam.vw
+      const dots = a.nodes.filter((n: W) => n.rep !== false && a.rsAllowsIdx(n.idx)).map((n: W) => a.pairMid(n)).map((q: W) => [(q.x - a.cam.cx) * k + a.W / 2 + c.left, (q.y - a.cam.cy) * k + a.H / 2 + c.top])
+      const hit = [[0.5, 0.5], [0.06, 0.5], [0.94, 0.5], [0.5, 0.06], [0.5, 0.94]].filter(([u, v]) => (document.elementFromPoint(b.left + u * b.width, b.top + v * b.height) as W)?.closest(go)).length
+      return { cams: w.__cams, n: dots.length, out: dots.filter(([x, y]: number[]) => x < 0 || x > innerWidth || y < 40 || y > b.top).length, wide: (Math.max(...dots.map((d: number[]) => d[0])) - Math.min(...dots.map((d: number[]) => d[0]))) / innerWidth,
+        high: (Math.max(...dots.map((d: number[]) => d[1])) - Math.min(...dots.map((d: number[]) => d[1]))) / innerHeight, b: { h: b.height, off: b.left + b.width / 2 - innerWidth / 2, low: innerHeight - b.bottom }, p: { l: p.left, r: innerWidth - p.right, t: p.top - b.bottom, low: innerHeight - p.bottom }, hit,
+        live: document.querySelector("#ng-open")!.closest("[aria-live],[role=status],[role=alert]") || document.querySelector("#ng-open [aria-live],#ng-open [role=status],#ng-open [role=alert]") }
+    }, GO)
+    expect(f.n, "premise: the map's places").toBeGreaterThan(500); expect(f.out, "every place is in sight, under the top row and above the button").toBe(0)
+    expect(Math.max(f.wide, f.high), "...and the map fills the room it has").toBeGreaterThan(0.6)
+    expect([...new Set(f.cams.map((c: W) => [c.cx, c.cy, c.vw].map((v) => Math.round(v * 100)).join()))].length, `AT REST: one camera on all ${f.cams.length} frames drawn`).toBe(1)
+    expect(f.hit, "the button is under a finger at its middle and its four edges").toBe(5); expect(f.b.h).toBeGreaterThanOrEqual(44); expect(Math.abs(f.b.off), "bottom centre").toBeLessThan(1); expect(f.b.low).toBeLessThan(90)
+    expect(f.p.t, "the line stands under it").toBeGreaterThan(4); expect(Math.min(f.p.l, f.p.r, f.p.low), "...whole").toBeGreaterThan(4)
+    expect(f.live, "a screen reader is not read the seconds").toBeNull()
+    expect(await state(page)).toMatchObject({ path: "/", place: null, staged: null, paused: true }); expect(await page.locator("[data-tech]").count()).toBe(0)
+    // ONE PLAY MARK: the small one beside the player starts today's session; while the button stands it wears another sign, and it is there for a press as before
+    const small = page.locator(".ng-mapyou-play"), sign = () => small.locator("path").getAttribute("d"), name = await small.getAttribute("aria-label"), was = await sign()
+    expect(name).toContain("today's session"); await expect(small).toBeVisible(); expect(was, "one play mark while the button stands").not.toMatch(/^M8 5/)
+    expect(await sent(page)).toEqual([["opening_shown"]])
+    await press(page, await middle(page), s.touch); await hand(page); expect(await sign(), "in the roll it is the play mark again").toMatch(/^M8 5/); expect(await small.getAttribute("aria-label")).toBe(name)
+  })
+
+  test("PRESS: the button starts the roll as it always began, once, and Back leads to the opening, Forward to the place", async ({ page }) => {
+    await open(page); const rest = await page.evaluate(() => { const c = (window as W).__cams.at(-1); return [c.cx, c.cy, c.vw] }), m = await middle(page)
+    await press(page, m, s.touch); await page.waitForTimeout(60); await press(page, m, s.touch)   // two quick presses
+    await hand(page); expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "button"]])
+    const there = await state(page); expect(there).toMatchObject({ paused: false, up: false }); expect(there.path).toMatch(/^\/Positions\//)
+    // FLIGHT: it begins where the map rested: no picture is a jump (the middle of the resting map, px from one frame to the next, over the first third of the zoom)
+    const jumps = await page.evaluate((rest) => { const w = window as W, C = w.__cams, from = C.findIndex((c: W) => !c.on), W = innerWidth, H = innerHeight, p = (c: W) => [(rest[0] - c.cx) * W / c.vw, (rest[1] - c.cy) * W / c.vw], z = C.slice(Math.max(0, from - 3)).filter((c: W) => c.vw > rest[2] * 0.75)
+      return { n: z.length, most: Math.max(...z.slice(1).map((c: W, i: number) => Math.hypot(p(c)[0] - p(z[i])[0], p(c)[1] - p(z[i])[1]))) / Math.min(W, H) } }, rest)
+    expect(jumps.n, "premise: the flight was seen").toBeGreaterThan(4); expect(jumps.most, "FLIGHT: no jump (share of the window's short side)").toBeLessThan(0.06)
+    await page.goBack(); await stands(page, "Back: the opening again")
+    expect(await state(page)).toMatchObject({ path: "/", place: null, paused: true, up: true }); expect(await line(page), "...its clock over").toBe(`or ${Tap.toLowerCase()} any dot to look around`)
+    await expect.poll(() => page.evaluate((r) => { const c = (window as W).__neural.cam; return Math.hypot(c.cx - r[0], c.cy - r[1]) / r[2] + Math.abs(c.vw / r[2] - 1) }, rest), { message: "...and its map where it rested" }).toBeLessThan(0.01)
+    await page.goForward(); await expect.poll(async () => (await state(page)).path).toBe(there.path); await expect(page.locator("#ng-open[data-on]")).toHaveCount(0)
+    expect(await rolls(page), "neither step draws a new roll by itself").toHaveLength(1)
+  })
+
+  test("DOT: a press on a dot opens its page and starts nothing, and Back leads to the opening", async ({ page }) => {
+    await open(page); await press(page, await spot(page, true), s.touch)
+    await expect.poll(async () => (await state(page)).path, { message: "its page" }).toMatch(/^\/Positions\//); expect(await state(page)).toMatchObject({ paused: true, up: false }); expect(await rolls(page)).toEqual([])
+    await page.goBack(); await stands(page, "Back: the opening again"); await page.waitForTimeout(400); expect(await state(page)).toMatchObject({ path: "/", up: true }); expect(await rolls(page)).toEqual([])
+  })
+})
+
+// WHAT ENDS THE CLOCK, FOR GOOD: the act comes with half a second to go, and more than that second later nothing has begun
+type Act = [string, (page: Page, touch: boolean) => Promise<unknown>]
+const drag = async (page: Page, from: { x: number; y: number }, touch: boolean) => {
+  if (!touch) { await page.mouse.move(from.x, from.y); await page.mouse.down(); for (let i = 1; i <= 6; i++) await page.mouse.move(from.x - 15 * i, from.y - 20 * i); await page.mouse.up(); return }
+  const cdp = await page.context().newCDPSession(page), send = (type: string, x: number, y: number) => cdp.send("Input.dispatchTouchEvent", { type: type as W, touchPoints: type === "touchEnd" ? [] : [{ x, y }] })
+  await send("touchStart", from.x, from.y); for (let i = 1; i <= 6; i++) await send("touchMove", from.x - 15 * i, from.y - 20 * i); await send("touchEnd", 0, 0)
+}
+const ACTS: Act[] = [
+  ["a press on the bare map", async (p, t) => press(p, await spot(p, false), t)],
+  ["a drag of the map", async (p, t) => drag(p, await spot(p, false), t)],
+  ["a drag that begins on the button", async (p, t) => drag(p, await middle(p), t)],
+  ["a key", (p) => p.keyboard.press("Shift")],
+  ["the focus on the button", (p) => p.locator(GO).focus()],
+  ["the drawer", (p) => p.evaluate(() => (window as W).__neural.openPane())],   // (opened by the app itself: a press on its own button is a press)
+]
+for (const s of [PHONE, PC]) test.describe(`ENDS ${s.width}x${s.height}`, () => {
+  test.use(on(s))
+  for (const [what, act] of [...ACTS, ...(s.touch ? [] : [["the wheel", async (p) => { const q = await spot(p, false); await p.mouse.move(q.x, q.y); await p.mouse.wheel(0, 40) }] as Act])]) test(what, async ({ page }) => {
+    await open(page); await at(page, 7500); await act(page, s.touch); await page.waitForTimeout(1300)
+    expect(await rolls(page), "no roll begins").toEqual([]); expect(await state(page)).toMatchObject({ path: "/", place: null, up: true })
+    expect(await line(page)).toBe(`or ${s.touch ? "tap" : "click"} any dot to look around`); await expect(page.locator(GO), "the button stays").toBeVisible()
+    if (what === "the drawer") return void expect(await page.evaluate(() => (window as W).__neural.deckShown), "premise: the drawer stands open").toBe(true)
+    await press(page, await middle(page), s.touch); await hand(page); expect(await rolls(page), "...and still starts it").toEqual(["button"])
+  })
+})
+
+test.describe("the clock", () => {
+  test.use(on(PHONE))
+  test("CLOCK: eight seconds by the wall from the map's standing, told in words and by the fill, then the roll, once", async ({ page }) => {
+    await page.addInitScript(() => { const w = window as W, L: W[] = (w.__told = []); const look = () => { const a = w.__neural, p = document.querySelector("#ng-open[data-on] p")?.textContent, i = document.querySelector("#ng-open i"); if (p && a?.nodes?.length && p !== L.at(-1)?.p) L.push({ p, t: performance.now(), wide: new DOMMatrix(getComputedStyle(i!).transform).a }); if (a?.currentPos != null && !w.__began) w.__began = performance.now(); requestAnimationFrame(look) }; requestAnimationFrame(look) })
+    await open(page); await expect.poll(() => rolls(page), { timeout: 15_000 }).toEqual(["clock"]); await hand(page)
+    const { told, began } = await page.evaluate(() => ({ told: (window as W).__told, began: (window as W).__began })), secs = told.filter((l: W) => /^Starts in/.test(l.p)), n = secs.map((l: W) => +/\d+/.exec(l.p)![0])
+    expect(n, "every second in its turn").toEqual([8, 7, 6, 5, 4, 3, 2, 1]); const took = (began - secs[0].t) / 1000; expect(took, `eight seconds (${took.toFixed(2)})`).toBeGreaterThan(7.7); expect(took).toBeLessThan(9.2)
+    expect(secs.every((l: W) => Math.abs(l.wide - (8 - +/\d+/.exec(l.p)![0]) / 8) < 0.08), `the fill keeps step: ${secs.map((l: W) => l.wide.toFixed(2))}`).toBe(true)
+    expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "clock"]])
+  })
+
+  test("AT ONCE: a press in the very moment the clock ends is one roll", async ({ page }) => {
+    await open(page); const m = await middle(page)
+    await at(page, 7990); await press(page, m, true); await hand(page); await page.waitForTimeout(600); expect(await rolls(page)).toHaveLength(1)
+  })
+
+  test("OUT OF SIGHT it stands still, and goes on with the page", async ({ page }) => {
+    await open(page); const hide = (v: boolean) => page.evaluate((v) => { Object.defineProperty(document, "hidden", { configurable: true, get: () => v }); Object.defineProperty(document, "visibilityState", { configurable: true, get: () => (v ? "hidden" : "visible") }); document.dispatchEvent(new Event("visibilitychange")) }, v)
+    await at(page, 7000); await hide(true); const was = await clock(page); await page.waitForTimeout(1500); expect(await clock(page), "out of sight the clock stands").toBe(was); expect(await rolls(page)).toEqual([])
+    await hide(false); await expect.poll(() => rolls(page)).toEqual(["clock"])
+  })
+
+  test("CALM: under reduced motion nothing runs and nothing fills, the seconds count in words, and the roll begins", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" }); await open(page)
+    const look = () => page.evaluate(() => ({ lit: document.querySelector("#ng-open span")!.getAnimations({ subtree: true }).length, fill: document.querySelector("#ng-open i")!.checkVisibility(), p: document.querySelector("#ng-open p")!.textContent }))
+    const one = await look(); await page.waitForTimeout(1600); const two = await look()
+    expect([one.lit, two.lit, one.fill, two.fill]).toEqual([0, 0, false, false]); expect(one.p).toMatch(/^Starts in \d s\./); expect(two.p).not.toBe(one.p)
+    await at(page, 7900); await expect.poll(() => rolls(page)).toEqual(["clock"]); await hand(page)
+  })
+
+  test("LIGHTS run over the map from place to place while it rests, the map asleep under them; none once a hand has moved it, and none in the roll", async ({ page }) => {
+    await open(page)
+    /** the lights in sight, each with its place on the screen and what it is farthest from: a dot of the map at both its ends (px) */
+    const lit = () => page.evaluate(() => { const b = document.querySelector("#ng-open button")!.getBoundingClientRect(); return [...document.querySelectorAll("#ng-open em")].filter((e) => e.checkVisibility() && +getComputedStyle(e).opacity > 0.2).map((e) => { const r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, b: b.top } }) })
+    await expect.poll(async () => (await lit()).length, { message: "lights" }).toBeGreaterThan(2); const all = await lit()
+    expect(all.filter((l) => l.x < 0 || l.x > 390 || l.y < 40 || l.y > l.b), "over the map, never over the button").toEqual([])
+    const ends = await page.evaluate(() => { const a = (window as W).__neural, k = a.W / a.cam.vw, c = a.canvas.getBoundingClientRect(), dots = a.nodes.map((n: W) => a.pairMid(n)).map((p: W) => [(p.x - a.cam.cx) * k + a.W / 2 + c.left, (p.y - a.cam.cy) * k + a.H / 2 + c.top])
+      return [...document.querySelectorAll("#ng-open em")].flatMap((e) => e.getAnimations()).flatMap((an) => (an.effect as KeyframeEffect).getKeyframes().filter((f) => f.transform && /translate/.test(String(f.transform))).map((f) => { const m = new DOMMatrix(String(f.transform)); return Math.min(...dots.map((d: number[]) => Math.hypot(d[0] - m.e, d[1] - m.f))) })) })
+    expect(ends.length, "premise: their ways were read").toBeGreaterThan(8); expect(Math.max(...ends), "every light runs from dot to dot").toBeLessThan(1)
+    // THE MAP SLEEPS under them and under the seconds: three seconds with no wake of its own ahead (as map-sleeps.spec.ts opens its windows), the clock running
+    await at(page, 0); await page.waitForFunction(() => { const a = (window as W).__neural; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 }, undefined, { timeout: 20_000 }); await at(page, 0)
+    const fr = () => page.evaluate(() => { const f = (window as W).__neural._fr; return { drawn: f.drawn, woke: { ...f.woke }, p: document.querySelector("#ng-open p")!.textContent } }), was = await fr(); await page.waitForTimeout(3000); const is = await fr()
+    expect((await lit()).length, "...they still run").toBeGreaterThan(0); expect(is.p, "premise: the seconds went on").not.toBe(was.p)
+    expect(is.drawn, `THE MAP SLEEPS under them (woke before ${JSON.stringify(was.woke)}, after ${JSON.stringify(is.woke)})`).toBe(was.drawn); await page.keyboard.press("Shift")
+    await drag(page, await spot(page, false), true); await expect.poll(async () => (await lit()).length, { message: "the map moved by hand: none" }).toBe(0)
+    await press(page, await middle(page), true); await hand(page); expect(await page.locator("#ng-open").evaluate((e) => getComputedStyle(e).opacity)).toBe("0"); expect(await lit()).toEqual([])
+  })
+})
+
+test.describe("the later file, the setting, the start and the introduction", () => {
+  test.use(on(PHONE))
+  test("NO FILE: the roll starts by itself as it always did", async ({ page }) => {
+    await open(page, { file: "never", wait: false }); await hand(page); expect(await sent(page)).toEqual([["roll_started", "auto"]])
+  })
+  test("A LATE FILE: the roll has begun by itself, the file takes nothing away, and is there for the way back", async ({ page }) => {
+    await open(page, { file: 9000, wait: false }); await hand(page); expect(await sent(page)).toEqual([["roll_started", "auto"]]); const was = await state(page)
+    await expect.poll(() => page.locator("#ng-open").count(), { message: "it has come", timeout: 20_000 }).toBe(1); await page.waitForTimeout(300)
+    expect(await state(page)).toEqual({ ...was, up: false }); expect(await rolls(page)).toEqual(["auto"])
+  })
+  test("A SLOW FILE, inside the opening's own second: the opening, and no roll by itself", async ({ page }) => {
+    await open(page, { file: 700 }); expect(await rolls(page)).toEqual([]); expect(await sent(page)).toEqual([["opening_shown"]])
+  })
+  test("THE SETTING on: the roll starts at once, and the file is never asked for; its row is in Settings, off by default", async ({ page }) => {
+    const asked = await open(page, { settings: { rollOnOpen: true }, wait: false }); await hand(page); await page.waitForTimeout(500); expect(asked).toEqual([]); expect(await sent(page)).toEqual([["roll_started", "auto"]])
+    await page.evaluate(() => { const a = (window as W).__neural; a.set("rollOnOpen", false); a.openSettings("rolling") })
+    const row = page.locator(".ng-set-row", { hasText: "Start rolling when I open the app" }); await expect(row).toBeVisible({ timeout: 20_000 })
+    await row.getByRole("button", { name: "On", exact: true }).click()
+    await expect.poll(() => page.evaluate(() => (window as W).__neural.get("rollOnOpen", false))).toBe(true)
+  })
+  for (const [from, says, place] of [["standing", "Start rolling from standing", /Standing Position/], ["weak", "Start rolling at a weak spot", /./]] as const) test(`START FROM ${from}: the button says so, and does so`, async ({ page }) => {
+    await open(page, { settings: { startFrom: from } }); expect(await page.locator(GO).innerText()).toBe(says)
+    await press(page, await middle(page), true); await hand(page); expect((await state(page)).place).toMatch(place); expect(await rolls(page)).toEqual(["button"])
+  })
+  test("THE INTRODUCTION: whom it draws no story for gets the opening, and is counted as before; a story comes instead of it", async ({ page, browser }) => {
+    const drawn = (p: Page) => p.evaluate(() => [...(window as W).posthog].filter((c) => c[1] === "neural_onboarding_drawn").map((c) => c[2].group))
+    const asked = await open(page, { intro: 0.1 }); await expect.poll(() => drawn(page)).toEqual(["today"]); expect(asked).toEqual(["intro", "opening"]); expect(await sent(page)).toEqual([["opening_shown"]])
+    const other = await (await browser.newContext(on(PHONE))).newPage(), got = await open(other, { intro: 0.6, wait: false }); await expect(other.locator("#ng-intro")).toBeVisible({ timeout: 60_000 }); expect(got).toEqual(["intro", "intro-film"]); expect(await other.locator("#ng-open").count()).toBe(0); await other.context().close()
+  })
+  test("KEYS: the button is there at once, Tab ends the clock, Enter starts the roll", async ({ page }) => {
+    await open(page); await at(page, 7000); await page.locator(GO).focus(); await page.waitForTimeout(1300); expect(await rolls(page)).toEqual([]); await expect(page.getByRole("button", { name: "Start rolling", exact: true })).toBeFocused()
+    await page.keyboard.press("Enter"); await hand(page); expect(await rolls(page)).toEqual(["button"])
+  })
+})

@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 import { createHash } from "node:crypto"
 import { handNumbersIn, journey } from "../dsl"
+import { pressStart } from "../front-page"
 
 /**
  * THE HAND COMES SORTED, AND NO CARD EVER CHANGES ITS PLACE BY ITSELF.
@@ -73,6 +74,7 @@ async function open(page: Page, hold: Hold = {}) {
   if (hold.file === "never") await page.route("**/app/hand-odds.js*", (r) => r.abort())
   if (hold.slow) await (await page.context().newCDPSession(page)).send("Emulation.setCPUThrottlingRate", { rate: hold.slow })
   await page.goto("/", { waitUntil: "commit" })
+  await pressStart(page)
   await expect.poll(() => page.evaluate(() => ((window as W).__hands || []).length > 0 && !(window as W).__neural._camOpen), { message: "the first hand comes", timeout: 60_000, intervals: [100] }).toBe(true)
   return { free }
 }

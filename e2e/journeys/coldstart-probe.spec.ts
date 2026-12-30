@@ -2,6 +2,7 @@ import { test, expect } from "@playwright/test";
 import { writeFileSync, mkdirSync } from "node:fs";
 import { resolve } from "node:path";
 import { journey } from "../dsl";
+import { pressStart } from "../front-page";
 
 /**
  * COLD-START PROBES — measurement instruments, not gates. OPT-IN only:
@@ -219,6 +220,7 @@ test("probe: unrigged throttled cold-load timeline", async ({
     uploadThroughput: (3 * 1024 * 1024) / 8,
   });
   await page.goto("/?coldprobe=1", { waitUntil: "commit" });
+  await pressStart(page);
   const timeline: any[] = [];
   for (let i = 0; i < 140; i++) {
     const s = await page

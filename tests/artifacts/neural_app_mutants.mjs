@@ -1574,6 +1574,23 @@ export const controls = [
     [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
   ['touchscroll-ground-scrolls-away', 'touch-scroll.spec.ts', 'on a tablet far down the article',
     [['display:block;position:sticky;top:0', 'display:block;position:relative;top:0']], "bare map is seen inside the column's box", null, 'reading.css'],
+  // THE FRONT PAGE WAITS (v1.437.0): what ends the clock, the one roll, the way back, the flight, and no dead page without its file
+  ['opening-clock-goes-on', 'front-page-waits.spec.ts', 'ENDS 390x631 a drag of the map',
+    [['{b=w.hidden=!0,f.pause()}', '{w.hidden=!0}']], 'no roll begins', null, 'opening.js'],
+  ['opening-clock-deaf-to-keys', 'front-page-waits.spec.ts', 'ENDS 1440x900 a key',
+    [['"touchstart","wheel","keydown"]', '"touchstart","wheel"]']], 'no roll begins', null, 'opening.js'],
+  ['opening-clock-beside-a-drawer', 'front-page-waits.spec.ts', 'ENDS 390x631 the drawer',
+    [['t.deckOpen||t.modalRef.current?.style.display==="flex"', '0']], 'no roll begins', null, 'opening.js'],
+  ['opening-clock-out-of-sight', 'front-page-waits.spec.ts', 'OUT OF SIGHT it stands still',
+    [['b||d==null||document.hidden?', 'b||d==null?']], 'out of sight the clock stands', null, 'opening.js'],
+  ['opening-second-press-waits-for-back', 'front-page-waits.spec.ts', '390x631 PRESS:',
+    [['a&&(m(),u=e)};f.onfinish=()=>', 'm(),u=e};f.onfinish=()=>']], 'Back: the opening again', null, 'opening.js'],
+  ['opening-flight-from-the-middle', 'front-page-waits.spec.ts', '1440x900 PRESS:',
+    [['{by:u,x:e+(t.camTarget._paneFraction||0)*n,y:o}', '{by:u}']], 'FLIGHT: no jump', null, 'opening.js'],
+  ['opening-two-play-marks', 'front-page-waits.spec.ts', '390x631 LOOK:',
+    [['a?"M4 8h11v12H4zM8 8V4h11v12h-4":G', 'G']], 'one play mark while the button stands', null, 'opening.js'],
+  ['opening-dead-without-its-file', 'front-page-waits.spec.ts', 'NO FILE: the roll starts by itself',
+    [['this._introHold=l=>l<gr,import(this._appAsset(r?"intro.js":"opening.js"))', 'this._introHold=l=>!0,import(this._appAsset(r?"intro.js":"opening.js"))']], 'the hand comes'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
