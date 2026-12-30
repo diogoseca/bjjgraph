@@ -1663,6 +1663,8 @@ export const controls = [
     [['this.more=e}count()', 'this.more=0}count()']], 'ms between its full mark and its going on', null, 'intro.js'],
   ['steps-two-at-one-press', 'introduction-steps.spec.ts', 'one press is one step',
     [['this.clock()-this.went>400&&this.go?.()', 'this.go?.()']], 'does not take the next words away', null, 'intro.js'],
+  ['steps-next-by-a-click-alone', 'introduction-steps.spec.ts', 'right after a flick of the map',
+    [['"mouse"!==t.pointerType&&', '!1&&']], 'a tap right after a flick goes on', null, 'intro.js'],
   ['steps-run-in-the-background', 'introduction-steps.spec.ts', 'a page in the background',
     [['sleep(t){if(t===!!this.gone)return;', 'sleep(t){return;']], '5 s later the same words stand', null, 'intro.js'],
   ['steps-next-at-a-choice', 'introduction-steps.spec.ts', '390x691.*where a choice stands',

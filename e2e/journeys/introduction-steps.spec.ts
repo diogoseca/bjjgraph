@@ -9,6 +9,7 @@ import { TITLE, beginStory, storyTitle } from "../fixtures/intro-story"
  *   2  a step that waits for the player claims no time: its mark breathes, there is no Next, and what one can press is what moves
  *   3  Next goes on at once, stands in one place, and nothing else moves when it comes   4  one press is one step   5  a page in the background: all of it stands still
  *   6  with less motion nothing breathes, and the marks fill all the same   7  what is read out
+ *   8  a tap on Next right after a flick of the map goes on too, though the browser sends no click for it (front-page-waits.spec.ts, FLICK)
  */
 type W = any
 type Frame = { t: number; fills: number[]; now: number; waits: boolean; title: string; going: boolean; next: number[] | null; words: number[] | null }
@@ -108,6 +109,19 @@ test.describe("on a phone", () => {
     await page.evaluate(async () => { const b = document.querySelector<HTMLElement>(".ngi-next")!; b.click(); for (let i = 0; i < 40; i++) { await new Promise((ok) => setTimeout(ok, 10)); if (b.classList.contains("ngi-on")) break } (window as W).__after = document.querySelector("#ng-intro [data-words]:not(.ngi-out) h2")?.textContent; b.click() })
     expect(await page.evaluate(() => (window as W).__after), "premise: the second press came when the next words stood already").toBe("You start here")
     await page.waitForTimeout(900); expect(await page.locator(TITLE).last().textContent(), "a second press right after the first does not take the next words away").toBe("You start here"); await next(page).click(); await storyTitle(page, /two sides/)
+  })
+
+  if (w < 700) test("a tap on Next right after a flick of the map goes on, one step", async ({ page }) => {
+    await beginStory(page, "watch", { draws: DRAWS }); await watch(page); await storyTitle(page, /^This is jiu-jitsu$/); await expect(next(page)).toBeVisible()
+    await page.evaluate(() => addEventListener("click", () => { (window as W).__clicks = ((window as W).__clicks || 0) + 1 }, true))
+    const b = (await next(page).boundingBox())!, cdp = await page.context().newCDPSession(page); let t = Date.now() / 1000 - 0.05   // (its own times, 4 ms apart: as fast a flick on every machine)
+    const send = (type: string, x: number, y: number) => cdp.send("Input.dispatchTouchEvent", { type: type as W, timestamp: (t += 0.004), touchPoints: type === "touchEnd" ? [] : [{ x, y }] })
+    await send("touchStart", w / 2, h * 0.4); for (let i = 1; i <= 6; i++) await send("touchMove", w / 2 - 15 * i, h * 0.4 - 20 * i); await send("touchEnd", 0, 0)
+    await send("touchStart", b.x + b.width / 2, b.y + b.height / 2); const far = (await frames(page)).at(-1)!; await send("touchEnd", 0, 0)
+    expect([far.title, far.fills[0] < 0.7], "premise: the step would not have gone on by itself yet").toEqual(["This is jiu-jitsu", true])
+    await expect.poll(() => page.evaluate(() => document.querySelector("#ng-intro .ngi-next")!.classList.contains("ngi-on")), { message: "a tap right after a flick goes on", timeout: 900 }).toBe(false)
+    await storyTitle(page, /^You start here$/); await page.waitForTimeout(700); expect(await page.locator(TITLE).last().textContent(), "one step, not two").toBe("You start here")
+    test.info().annotations.push({ type: "clicks the browser sent", description: String(await page.evaluate(() => (window as W).__clicks || 0)) })
   })
 
   test("a page in the background: the words, the wait and the mark stand still, and go on from there", async ({ page }) => {

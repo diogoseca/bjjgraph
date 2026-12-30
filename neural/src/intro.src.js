@@ -35,7 +35,7 @@ const CSS = `#ng-intro{position:fixed;inset:0;z-index:97;pointer-events:none;col
 #ng-intro h2{margin:0;color:#f6f7fb;font-weight:700;letter-spacing:-.012em;text-wrap:balance}#ng-intro p{margin:0;color:#ced2de}#ng-intro p>span{display:inline-block;white-space:nowrap}
 #ng-intro :focus-visible{outline:2px solid #e2c877;outline-offset:4px}#ng-intro [data-words]:focus{outline:0}
 .ngi-skip{position:absolute;right:6px;top:10px;height:44px;padding:0 16px;border:0;background:radial-gradient(closest-side,rgba(7,8,12,.8) 40%,rgba(7,8,12,0));color:#ced2de;font-size:15px;font-weight:600;z-index:9}
-.ngi-next{position:absolute;right:max(12px,calc(50vw - 460px));bottom:calc(18px + env(safe-area-inset-bottom));min-width:92px;height:46px;padding:0 24px;border:0;border-radius:23px;background:#e2c877;color:#14151c;font-size:16px;font-weight:700;z-index:9;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.ngi-next.ngi-on{opacity:1;visibility:visible}.ngi-next.ngi-dim{opacity:.3;visibility:visible}.ngi-calm .ngi-next{transition:none}
+.ngi-next{position:absolute;right:max(12px,calc(50vw - 460px));bottom:calc(18px + env(safe-area-inset-bottom));min-width:92px;height:46px;padding:0 24px;border:0;border-radius:23px;background:#e2c877;color:#14151c;font-size:16px;font-weight:700;box-shadow:0 12px 34px #0009;z-index:9;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.ngi-next.ngi-on{opacity:1;visibility:visible}.ngi-next.ngi-dim{opacity:.3;visibility:visible}.ngi-calm .ngi-next{transition:none}
 .ngi-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .ngi-ground{position:relative}.ngi-ground:before{content:"";position:absolute;inset:-14px -30px -26px;background:#1a1a2e;filter:blur(12px);border-radius:26px;z-index:-1;animation:ngiCame .5s ease-out both}
 .ngi-in{animation:ngiIn .52s cubic-bezier(.2,.75,.25,1) both}.ngi-in2{animation-delay:.09s}.ngi-in3{animation-delay:.42s}@keyframes ngiIn{from{opacity:0;transform:translateY(14px)}}
@@ -232,6 +232,9 @@ export class Intro {
     const live = this.live = el("p", "ngi-sr"), skip = this.skip = el("button", "ngi-skip", "Skip"); live.setAttribute("aria-live", "polite");   // in the tree before the first words, or they are often missed
     skip.type = "button"; skip.setAttribute("aria-label", "Skip the introduction"); skip.onclick = () => this.leave("skip");
     const next = this.next = el("button", "ngi-next", "Next"); next.type = "button"; next.onclick = () => this.pressed();
+    // A FINGER'S LIFT IS A PRESS TOO: for half a second or more after a fast flick of the map the browser sends no click for the next tap, wherever `touch-action` is `none`
+    // (v1.437.0, opening.src.js). The click that follows as a rule comes within the 400 ms in which a second press does nothing (`pressed`)
+    next.onpointerup = (e) => { if (e.pointerType !== "mouse" && next.contains(document.elementFromPoint(e.clientX, e.clientY))) this.pressed(); };
     root.append(skip, next, live); (a.__ngRoot || document.body).append(root); this.hides = this.style("");
     this.undo.push(() => { root.remove(); style.remove(); this.hides.remove(); a._reader?.layout(); });
     a._reader?.layoutNow();   // asked for on an article, whose newcomer has a line above the cards: not under a story (reader.src.js)
