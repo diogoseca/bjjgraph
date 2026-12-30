@@ -1876,14 +1876,16 @@ class Reader {
       // a tile's text is 468px, 70 characters of the body text at its measured 6.68px each (Plus Jakarta Sans, 16px), and at 600px the
       // deck's outside arrows have exactly their 52px. Each keeps its own phone width under the cap, so a phone is unchanged. The cap
       // also keeps the grid under 660px, so the article is one column and the stage stacks until 1,024px, where nothing changes.
-      const cap = free.width < 1024 && 496;
       // U110 a: the Moves row shares the column's edges wherever the stacked box binds, from 600px free (the cap), so on a
       // phone-sized screen from 600 to 640px too. Under 600px a phone keeps its full-width tray.
       const flush = this.trayFlush = W > 640 || free.width >= 600;
+      // v1.436.12: and only there does the cap bind. Under 600px free the row runs from 12px and off the window, and a column kept at 496 stood
+      // narrower than the row over it (32 to 528 under 12 to 552 at 559): there every part is the window less the row's 12px sides, up to 599.
+      const cap = free.width < 1024 && (flush ? 496 : 600);
       // WIDTH4 (owner, 2026-11-12 18:18, on a phone: "it still doesnt look as wide as the choices row and as other sections in the
-      // article"): under 600px free the grid takes the Moves row's width, the viewport less the row's own 12px gutters, under the same
-      // cap, so on a phone the moves, the question, the film and the article's tiles share one box (12-378 at 390), and where the cap
-      // binds (528 to 599px) the question, the film and the tiles share U110 a's 496px box. WAS: the viewport less 64 (32-358 at 390,
+      // article"): under 600px free the grid takes the Moves row's width, the viewport less the row's own 12px gutters,
+      // so on a phone the moves, the question, the film and the article's tiles share one box (12-378 at 390, 12-547 at 559;
+      // from 521 to 599px the 496px cap still bound them until v1.436.12). WAS: the viewport less 64 (32-358 at 390,
       // 20px inside the moves on each side). The 24 is the phone stylesheet's `.ng-optionrow:not([data-flush])` padding, 12px a side,
       // as a constant: reading it costs 55B the deferred set does not have. card-section.spec.ts measures the row's content box and the
       // face against each other at 390 and 360, so the two cannot part silently.

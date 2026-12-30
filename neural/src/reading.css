@@ -223,6 +223,9 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 .ng-reader-dormant [data-land-clock-track] { visibility:hidden; }
 @media(max-width:640px) { .ng-reader { --reader-unit:14px; } }
 @media(max-width:599px) { .ng-reader [data-reader-body] { --gap:calc(var(--section-gap)*3); } .ng-section-card { border-radius:16px; } }
+/* v1.436.12: where the column takes the row's width past 496px (`cap`, reader.src.js), the text fills its card as on a small phone:
+   about 60 characters a line at 559. In 46ch it stood 63px in from the row's edge. */
+@media(min-width:521px) and (max-width:599px) { .ng-section-body article { max-width:none; } }
 @media(prefers-reduced-motion:reduce) { .ng-reader,.ng-reader-article *,.ng-reader-toc-row { scroll-behavior:auto!important;animation:none!important;transition:none!important; } }
 .ng-section-body .ng-section-provenance { color:#b6c5df;font-size:12px;margin:0 0 8px; }
 .ng-section-body .film-clip>p:empty { display:none; }

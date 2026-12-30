@@ -1513,6 +1513,11 @@ export const controls = [
   ['index-twice-for-good', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['t.timeStamp-e.t<600', 't.timeStamp-e.t<6e5']], '700 ms after it a press there closes the page', null, 'reader.js'],
   ['threats-air-as-before', 'index-beside-moves.spec.ts', 'AIR 1440: a place', [['display:flex;gap:18px;align-items:flex-end;', 'display:flex;gap:12px;align-items:flex-end;']], '18 px between yours and theirs'],
   ['threats-air-as-before-on-a-phone', 'index-beside-moves.spec.ts', 'AIR 390: a place', [], '18 px between yours and theirs', [['.ng-optionrow{padding-top:10px!important;', '.ng-optionrow{gap:9px!important;padding-top:10px!important;']]],
+  // v1.436.12: from 521 to 599px the column under the row of moves is as wide as the row, and its text as wide as its card
+  ['phone-column-kept-at-496', 'stacked-width.spec.ts', 'under 600px the video, the question and every section',
+    [['h.width<1024&&(Q?496:600)', 'h.width<1024&&496']], 'the video begins where the row does', null, 'reader.js'],
+  ['phone-column-text-kept-at-46ch', 'stacked-width.spec.ts', 'under 600px the video, the question and every section',
+    [['.ng-section-body article{max-width:none}', '.ng-section-body article{}']], "every section's text has 14px on both sides", null, 'reading.css'],
   // v1.436.11 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
   ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
     [['!!p._onMap&&!!this.coarse?.matches', '!1']], 'a position: no scroller lets the finger through', null, 'reader.js'],
