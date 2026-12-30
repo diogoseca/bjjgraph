@@ -5,15 +5,19 @@ import { heldReward, journey } from "../dsl"
  * TOCR1 (owner, 2026-12-17: "move the toc right pls"). The article's contents list (`.ng-reader-toc`, the reader's index) stood in
  * the grid's LEFT margin, 24px inside the free area, its top 12px under the drawer button and search (U9 b, UXLAB #88). It now stands
  * in the RIGHT margin, 24px inside the window's right edge, with the same top, width, rows, eyes, fade and scrolling. The grid keeps
- * its two equal margins, so nothing else on the page moves. Its foot on the right is the legend (its key's place, and the win bar's
- * until WINBAR3 retired the bar: `.ng-legend[data-map-foot]`); the reward notice, which stood over the list's heading in the top right corner for its 4.8 s, steps
- * left of it while it shows (`--toc-clear`). Where the margin is narrower than the list (under 1,350px of free width, or 500px of
+ * its two equal margins, so nothing else on the page moves. The reward notice, which stood over the list's heading in the top right corner
+ * for its 4.8 s, steps left of it while the two would touch (`--toc-clear`).
+ * v1.436.10: at rest the list begins on the moves' line and goes up with the page to that same top (index-beside-moves.spec.ts has that, and the
+ * notice's corner while the list is down). Here it is held beside whatever stands there, at each place it takes. GONE with it: "its foot
+ * over the legend". The legend's key shows on the map alone, where no list stands, and its empty box cut the list short; the list ends
+ * 12px over the window's foot, or over the reader's end where a share cue stands in the corner.
+ * Where the margin is narrower than the list (under 1,350px of free width, or 500px of
  * height) the list stays hidden, as it did on the left: at 1280x720 and 1024x768, and at 1440x900 with the drawer open.
  *
  * THE CLAIMS, on Mount's top page with its real article, by mouse:
  *  - 1440x900 and 1440x560, drawer shut; 1920x1080, drawer open: the list's box is right of the column (the article, the question,
- *    the Moves row and the film, 12px clear), 24px inside the window's right edge, inside the window, 200px wide, its top 12px under
- *    the drawer button and search where they show (at the reader's own top beside the open drawer), its foot 12px over the legend;
+ *    the Moves row and the film, 12px clear), 24px inside the window's right edge, inside the window, 200px wide, its top on the moves' line,
+ *    12px under the drawer button and search once the page is up (at the reader's own top beside the open drawer), its foot 12px over the window's;
  *  - nothing covers it: the topmost element at points along its four edges and over each row is the list's own (`elementFromPoint`),
  *    on arrival, with the question open (its card, its arrows and its close button), and with a reward notice up; and it covers
  *    nothing: the column's close buttons and arrows, the reward notice and its ✕ answer their own points;
@@ -21,18 +25,14 @@ import { heldReward, journey } from "../dsl"
  *    by its own ✕ shows its eye on its row, whose press opens it again;
  *  - 1280x720 and 1024x768 (shut and open), 1440x900 open: hidden, the notice in its 20px corner;
  *  - a phone (390x844): hidden; the list's name, id and place in the page (the wrap's child, after the reader) unchanged.
- *  - a share cue in the corner (1440x560): the legend steps up over it, and the list's foot follows (the legend's writer asks for
- *    the reader's layout every frame before it steps, and that layout runs on the next frame, so it reads the step).
+ *  - a share cue in the corner (1440x560): the reader ends over it, and the list's foot follows.
  * MUTANTS (each built alone and served, red here by name after a clean control; the build back byte-identical after):
  *  M1 the list left where it was (`lead` back to the free area's left + 24) → "the list's box is right of the column";
- *  M2 the legend not the foot (`data-map-foot` off it) → "its foot 12px or more over the legend" (1440x560);
+ *  (M2, the legend not the foot, went with its claim in v1.436.10)
  *  M3 the notice back in its corner (`right: 20px`) → "the notice stands left of the list";
  *  M4 the top read only over the list's own x (the controls' column filter kept) → "the same top";
  *  tocr1-film-next-over-index (tests/artifacts/neural_app_mutants.mjs, the served stylesheet): the film's More videos arrow pushed
  *    32px out of the column, over the list → "data-film-next is clear of the list and answers its own point on arrival".
- * NON-KILL, not coverage: an explicit `_reader.layout()` beside the legend's step in `updateUiShift` was dropped and the cue test
- * stayed green: the writer already asks for the layout earlier in the same frame (`_layoutLandHorizontal`), so the call was
- * redundant and is not shipped. The cue test pins the foot following the legend, not which call lays it out.
  */
 
 type Box = { left: number; top: number; right: number; bottom: number }
@@ -62,7 +62,7 @@ const openDrawer = async (page: Page, j: ReturnType<typeof journey>) => {
   await settle(j)
 }
 
-/** the list, the column, the controls round it and the legend, as the page has them */
+/** the list, the column and the controls round it, as the page has them */
 const geo = (page: Page) => page.evaluate(() => {
   const a = (window as any).__neural, r = a._reader, t = a._readerTocEl as HTMLElement
   const R = (el: Element | null | undefined): Box | null => {
@@ -76,7 +76,7 @@ const geo = (page: Page) => page.evaluate(() => {
     W: innerWidth, H: innerHeight, deck: !!a.deckShown, shown: !t.hidden && getComputedStyle(t).display !== "none",
     toc: R(t), rows: t.querySelectorAll(".ng-reader-toc-row").length, top: r.root.getBoundingClientRect().top,
     column: col.length ? { left: Math.min(...col.map((b) => b.left)), right: Math.max(...col.map((b) => b.right)) } : null,
-    search: tops.length ? Math.max(...tops.map((b) => b.bottom)) : null, legend: R(document.querySelector(".ng-legend")),
+    search: tops.length ? Math.max(...tops.map((b) => b.bottom)) : null, row: a._handShown() ? R(a.optionsRef.current)?.top ?? null : null,
     notice: R(document.querySelector(".ng-challenge-reward")), clear: document.querySelector(".ng-challenge-reward") ? getComputedStyle(document.querySelector(".ng-challenge-reward")!).right : null,
     place: { nav: t.tagName, id: t.id, label: t.getAttribute("aria-label"), parentIsWrap: t.parentElement === a.wrapRef.current,
       inReader: r.root.contains(t), afterReader: !!(r.root.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING) },
@@ -113,7 +113,7 @@ const controls = (page: Page) => page.evaluate((sel) => {
   })
 }, CONTROLS)
 
-/** the list where it shows: the right margin, the same top, its foot over the legend, nothing over it and over nothing */
+/** the list where it shows: the right margin, on the moves' line or up at its top, its foot over the window's, nothing over it and over nothing */
 async function besideTheColumn(page: Page, at: string) {
   const g = await geo(page)
   expect(g.shown, `premise: the list shows ${at}`).toBe(true)
@@ -122,9 +122,11 @@ async function besideTheColumn(page: Page, at: string) {
   expect(g.W - t.right, `24px inside the window's right edge ${at}`).toBeCloseTo(24, 0)
   expect([t.top >= 0, t.bottom <= g.H], `inside the window ${at}`).toEqual([true, true])
   expect(t.right - t.left, `200px wide ${at}`).toBeCloseTo(200, 0)
-  // the same top: 12px under the drawer button and search where they show; beside the open drawer (which hides both), the reader's top
-  expect(t.top, `the same top: 12px under the drawer button and search, or the reader's own top ${at}`).toBeCloseTo(g.search != null ? g.search + 12 : g.top, 0)
-  if (g.legend && g.legend.left < t.right && g.legend.right > t.left) expect(g.legend.top - t.bottom, `its foot 12px or more over the legend ${at} ${JSON.stringify(g)}`).toBeGreaterThanOrEqual(12 - 0.5)
+  // the same top: 12px under the drawer button and search where they show; beside the open drawer (which hides both), the reader's top;
+  // and lower, with the moves, while their row stands lower (WAS: that top at every scroll, whatever stood under the map)
+  const top = g.search != null ? g.search + 12 : g.top
+  expect(t.top, `the same top: with the moves' row, then 12px under the drawer button and search, or the reader's own top ${at} ${JSON.stringify(g)}`).toBeCloseTo(g.row != null ? Math.max(top, g.row + 10) : top, 0)
+  expect(g.H - t.bottom, `its foot 12px or more over the window's ${at} ${JSON.stringify(g)}`).toBeGreaterThanOrEqual(12 - 0.5)
   const c = await covered(page)
   expect(c.points, `premise: points sampled ${at}`).toBeGreaterThan(40)
   expect(c.theirs, `nothing covers the list ${at}`).toEqual([])
@@ -183,7 +185,11 @@ test.describe("1440x900, every row", () => {
         if (!await inView(ids[i])) break
       }
       expect(await inView(ids[i]), `premise: row ${i} (${ids[i]})'s section is out of view before the press`).toBe(false)
-      const at = await page.locator(".ng-reader-toc-row a").nth(i).evaluate((a) => { const g = document.createRange(); g.selectNodeContents(a); const b = g.getClientRects()[0]; return [b.left + 4, (b.top + b.bottom) / 2] })
+      // (at rest the list shows what is left under its line: the row is brought into the list's own view, as a wheel over it brings it)
+      const at = await page.locator(".ng-reader-toc-row a").nth(i).evaluate((a) => { a.scrollIntoView({ block: "nearest" }); const g = document.createRange(); g.selectNodeContents(a); const b = g.getClientRects()[0]; return [b.left + 4, (b.top + b.bottom) / 2] })
+      // (at a reader's pace: this walk brings row after row to one spot of the list by script, and two presses on one spot within 0.6 s are one,
+      // index-beside-moves.spec.ts TWICE)
+      if (i) await page.waitForTimeout(620)
       await page.mouse.click(at[0], at[1]); await settle(j)
       expect(await inView(ids[i]), `row ${i} (${ids[i]}) navigates: a press on its words brings its section into view`).toBe(true)
     }
@@ -243,17 +249,17 @@ test.describe("a phone, 390x844", () => {
 
 test.describe("1440x560, a share cue in the corner", () => {
   test.use({ viewport: { width: 1440, height: 560 } })
-  // The legend steps up over a share cue (updateUiShift, the legend's one writer), and the list's foot follows it: the writer lays the
-  // reader out when it moves the legend (TOCR1). A stale link's cue stands in for any cue (`_renderShareCue`, the cue's one writer).
-  test("TOCR1: a share cue shows in the corner, the legend steps up over it, and the list's foot follows the legend", async ({ page }) => {
+  // The reader ends over a share cue (`_readerReserve`), and the list's foot 12px over that (WAS: over the legend, which steps up over
+  // the cue). A stale link's cue stands in for any cue (`_renderShareCue`, the cue's one writer).
+  test("TOCR1: a share cue shows in the corner, and the list's foot stands over it", async ({ page }) => {
     const j = await realPage(page, "/Positions/Mount/Top")
     const before = await besideTheColumn(page, "before the cue")
     await page.evaluate(() => { const a = (window as any).__neural; a._shareCue = { kind: "stale" }; a._renderShareCue() })
     await expect(page.locator(".ng-sharecue"), "premise: the cue shows in the corner").toBeVisible()
     await settle(j); await settle(j)
     const g = await besideTheColumn(page, "with the cue")
-    expect(g.legend!.top, `premise: the legend stepped up over the cue ${JSON.stringify({ before: before.legend, after: g.legend })}`).toBeLessThan(before.legend!.top - 20)
+    expect(g.toc!.bottom, `the list's foot steps up ${JSON.stringify({ before: before.toc, after: g.toc })}`).toBeLessThan(before.toc!.bottom - 20)
     const cue = await page.locator(".ng-sharecue").evaluate((e) => { const b = e.getBoundingClientRect(); return { left: b.left, top: b.top, right: b.right, bottom: b.bottom } })
-    expect(g.toc!.bottom, "the list ends over the cue too").toBeLessThanOrEqual(cue.top)
+    expect(g.toc!.bottom, "and over the cue").toBeLessThanOrEqual(cue.top - 12)
   })
 })

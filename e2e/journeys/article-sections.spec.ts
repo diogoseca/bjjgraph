@@ -371,7 +371,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1366, height: 768
       await expect(page.locator('[data-toc-type=principles]'), 'the index shows the section closed').toHaveAttribute('data-collapsed', 'true')
       await expect(page.locator('[data-toc-type=principles] .ng-section-eye'), 'with its eye').toBeVisible()
       await page.locator(READY).evaluate(e => { e.scrollTop = 0 })
-      await j.clickByMouse('[data-toc-type=principles] a', 'the index row reopens the closed section')
+      await j.pressIndex('principles', 'the index row reopens the closed section')
       await expect(header).toBeFocused()
       await expect(message, 'and its message goes with it').toHaveCount(0)
     }
@@ -455,7 +455,7 @@ test('current node stays centred while the native article crosses it at every wi
     expect(Math.abs(board.center - width / 2), width + 'px centred visible composition').toBeLessThan(2)
     expect(Math.max(...board.labels.map(r => r.bottom), ...board.orbs.map(r => r.bottom))).toBeLessThan(board.firstTop)
     expect(board.intersections, width + 'px map: ' + JSON.stringify(board)).toEqual([])
-    if (width >= 1350) await j.clickByMouse('[data-toc-type=overview] a')
+    if (width >= 1350) await j.pressIndex('overview')
     else {
       await page.locator('[data-reader-body]').focus()
       await page.keyboard.press('PageDown')
@@ -564,7 +564,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
           return part === 'card' ? !a._landEl : getComputedStyle(a.optionsRef.current).visibility === 'hidden'
         }, part)).toBe(true)
         await page.locator(READY).evaluate(e => { e.scrollTop = 0 })
-        await j.clickByMouse(`[data-toc-type="${part}"] a`, `reopen ${part} from its index row`)
+        await j.pressIndex(part, `reopen ${part} from its index row`)
         await expect(label).toBeHidden()
         if (part === 'card') await expect(page.locator('[data-landcard]'), 'the Questions row restores a visible card').toBeVisible()
         continue
@@ -611,7 +611,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     const other = await page.evaluate(() => {
       const a = (window as any).__neural, n = a.nodes[a.nodes[a.focusIdx].pi], scale = a.W / a.cam.vw
       const x = a.W / 2 + (n.x - a.cam.cx) * scale, y = a.H / 2 + (a._LY(n) - a.cam.cy) * scale
-      return { x, y, canvas: document.elementFromPoint(x, y) === a.canvasRef.current }
+      return { x, y, canvas: a._onMap(document.elementFromPoint(x, y)) }
     })
     expect(other.canvas, 'the real other half is reachable above the first section').toBe(true)
     await page.mouse.click(other.x, other.y)
@@ -696,10 +696,15 @@ for (const theme of ['light', 'dark'] as const) {
     for (const ratio of contrast.ratios) expect(ratio).toBeGreaterThanOrEqual(7)
     // STALE CONTRACT (D-355, U11): on a desktop a closed section leaves no placeholder, so its index row
     // reopens it and focuses its header; Space on that header still toggles it.
-    await j.clickByMouse('[data-toc-type=principles] a', 'the index row reopens the closed section')
+    await j.pressIndex('principles', 'the index row reopens the closed section')
     await expect(page.locator('[data-section-toggle=principles]')).toBeFocused()
     await expect(page.locator('[data-section-type=principles]')).toHaveAttribute('data-collapsed', 'false')
-    expect((await page.locator('.ng-reader-toc').boundingBox())!.y).toBe(surface.top)
+    await j.readerLayoutSettled()   // the index follows the page a frame later
+    // WAS "at the top it had at rest" (one place for the whole page). v1.436.10: at rest it stands on the moves' line, and the page gone to the
+    // section has taken it up to its place under the search.
+    const under = await page.evaluate(() => Math.max(...['.ng-logo', '.ng-search'].map(s => document.querySelector(s)!.getBoundingClientRect().bottom)) + 12)
+    expect(surface.top, 'at rest the index stands lower, with the moves').toBeGreaterThan(under + 100)
+    expect((await page.locator('.ng-reader-toc').boundingBox())!.y, 'the page gone to the section, it stands under the search').toBe(under)
     await page.keyboard.press('Space')
     await expect(page.locator('[data-section-type=principles]')).toHaveAttribute('data-collapsed', 'true')
     await expect(page.locator('[data-toc-type=principles] a')).toHaveCSS('color', contrast.labelColor)
@@ -710,7 +715,7 @@ for (const theme of ['light', 'dark'] as const) {
     const point = await page.evaluate(() => {
       const a = (window as any).__neural
       for (let y = 150; y < innerHeight - 100; y += 50) for (let x = 20; x < 300; x += 50) {
-        if (document.elementFromPoint(x, y) === a.canvas) return { x, y }
+        if (a._onMap(document.elementFromPoint(x, y))) return { x, y }
       }
       throw Error('No exposed canvas for the input positive control')
     })

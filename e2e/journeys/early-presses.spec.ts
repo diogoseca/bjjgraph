@@ -431,7 +431,7 @@ test.describe("the map, 1440x900", () => {
           if (f && (n.pi === a.focusIdx || n.pi === f.pi || n.pairId === f.id || n.id === f.pairId)) continue   // the board's own pair
           const x = a.W / 2 + (n.x - a.cam.cx) * k, y = a.H / 2 + (a._LY(n) - a.cam.cy) * k
           if (x < 8 || y < 8 || x > innerWidth - 8 || y > innerHeight - 8) continue
-          if (document.elementFromPoint(x, y) === a.canvasRef.current) out.push({ idx: n.idx, x, y })
+          if (a._onMap(document.elementFromPoint(x, y))) out.push({ idx: n.idx, x, y })
         }
         return out
       })

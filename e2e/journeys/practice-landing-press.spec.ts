@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { barTakes, journey } from "../dsl"
+import { pressStart } from "../front-page"
 
 /** A PLAN LANDING NEVER TAKES A CONTROL FROM UNDER THE PLAYER (PLAN3, v1.399.2; restated for v1.400.0's card, M4; since v1.424.4
  * the card itself stays too). Practice opens on its first card before its value is priced (PUX1, PLAN2; this player owes two
@@ -93,6 +94,7 @@ async function boot(page: Page) {
     return route.abort()
   })
   await page.goto("/", { waitUntil: "domcontentloaded" })
+  await pressStart(page)
   await expect(page.locator("[data-tech]").first()).toBeVisible({ timeout: 45_000 })
   await expect.poll(() => page.evaluate(() => {
     const a = (window as W).__neural

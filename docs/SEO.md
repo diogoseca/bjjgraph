@@ -178,6 +178,16 @@ browser under remote control, and not for a file or an answer that did not arriv
 To find the place: check out the commit whose `package.json` has that version, run `npm run dev:neural:app`, and open the file of
 that name in `neural/dist/` at the line and column. Method names survive the build. No source map is built or served.
 
+### An article's sections (v1.436.12)
+
+| Event | Trigger |
+|-------|---------|
+| `neural_section_seen` | Once a visit (a load of the page), the first time an article's sections stand in the window for a second: 60 px of them, the first one's head. By a scroll, or at once where they are on the first screen |
+
+It carries `node_type` (`positions`, `transitions`, `submissions`, `principles`, `learning` or `systems`) and nothing else: no place, no
+address, no scroll depth. Counted by browser and day it says how many people get as far as the text. A legal page sends none. Written in
+`seeSection` (`neural/src/reader.src.js`); pinned by `e2e/journeys/section-seen.spec.ts`.
+
 ### Deliberate exploration
 
 `_trackExplore()` observes explicit navigation inputs, before focus changes. Each accepted
@@ -240,19 +250,21 @@ drawer shut, the Path open), and a page closed before it lands send nothing. Pin
 
 ### The introduction (v1.430.0)
 
-A device nobody has played on is given one of four openings, once, by chance and in equal parts: `today` (the app as it is, no
-introduction), `light`, `film` or `map`. The group stands in the device's own key `bjj_onboarding` (`neural/src/intro-draw.src.js`).
-The opening of `today` waits for the same small file (`intro.js`) as that of the other three, so compare the four groups with each other,
-and not `today` with the weeks before the test.
+A device nobody has played on is given one of three openings, once, by chance and in equal parts: `today` (the app as it is, no
+introduction), `watch` or `pick`. Both of these tell the same short film; in `pick` the visitor also picks the side they stand on.
+The group stands in the device's own key `bjj_onboarding` (`neural/src/intro-draw.src.js`). The opening of `today` waits for the same
+small file (`intro.js`) as that of the other two, so compare the three groups with each other, and not `today` with the weeks before the
+test. **The three belong together from v1.436.5 on.** Until then a device drew `today`, `light`, `film` or `map`: a device that holds one of
+the last three is over and sends none of these events again, and `today` was drawn before too, so take its draws by `app_version` as well.
 
 | Event | When |
 |-------|------|
 | `neural_onboarding_drawn` | Once per device, when the group is drawn: on the front page when the app is ready to choose its first place, before anything of a story shows; on an article with the line. `loaded`: the library was there already; false means the event waited in the page's queue |
-| `neural_onboarding_step` | Once per step passed, with `step` (1 to 6). **From v1.430.3 on step 3 is the choice of a side** and carries `side` (`top` or `bottom`); until v1.430.2 it was a question answered. Compare groups within one of the two, by `app_version` |
+| `neural_onboarding_step` | Once per step passed, with `step` (1 to 6). **From v1.430.3 on step 3 is the choice of a side** and carries `side` (`top` or `bottom`); until v1.430.2 it was a question answered. In `watch` nobody picks, and the side is always `top`. Compare groups within one of the two, by `app_version` |
 | `neural_onboarding_left` | Once per device at most, with `step` (where) and `why`: `skip`, `closed` (the page was left, and the next one may go on with it), `failed` (its file did not load, or the introduction broke), `late` (its file missed the opening, so this visit had no introduction), `busy` (its file came when the visitor had begun something of their own: they saw no introduction) or `resized` (a phone was turned or a window made small in the middle, and it ended). A device that is `failed`, `late` or `busy` stays in its group when groups are compared. `closed` can be followed by more steps and by `done`, and a later `skip` is then not told: let `done` win |
 | `neural_onboarding_done` | The sixth step was passed |
 
-All four carry `group` and `how`: `auto` (the front page began it) or `asked` (the line "Show me how it works" on an article was offered). The
+All four events carry `group` and `how`: `auto` (the front page began it) or `asked` (the line "Show me how it works" on an article was offered). The
 two are never to be added up. After `drawn` every other event of that page carries `onboarding` and `onboarding_how`, and every event
 sent while the introduction stands carries `in_story: true`, none after it. **Which device is in which group is read from its `drawn`,
 and only from draws with `loaded: true`:** an event waiting in a page's queue is lost with the page, and how often that happens depends on

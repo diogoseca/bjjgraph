@@ -59,7 +59,7 @@ async function dealt(page: Page, j: J, side: string, again = false) {   // (`aga
 }
 /** Pressed where the map itself is on top. */
 async function press(page: Page, touch: boolean, x: number, y: number) {
-  expect(await page.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y) as W; return e === (window as W).__neural.canvas ? "the map" : e?.outerHTML.slice(0, 200) }, [x, y]),
+  expect(await page.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y) as W; return (window as W).__neural._onMap(e) ? "the map" : e?.outerHTML.slice(0, 200) }, [x, y]),
     `premise: on top at (${x.toFixed(0)}, ${y.toFixed(0)})`).toBe("the map")
   if (touch) await page.touchscreen.tap(x, y); else await page.mouse.click(x, y)
 }

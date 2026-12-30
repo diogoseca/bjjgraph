@@ -71,6 +71,71 @@ test("U110 a: at 1,024px the columns begin and the cap ends", async ({ page }) =
   expect(m.grid![1] - m.grid![0], "the grid is wider than the stacked cap").toBeGreaterThan(496)
 })
 
+/* v1.436.12, UNDER 600px: there the row of moves runs from 12px and off the window, and everything under it is the window less those 12px a side. The
+ * 496px cap still bound the column from 521px on: at 559 the video, the question and the sections stood at 32 to 528 under a row that begins at 12.
+ *   1. at 559x829 the video, every section, a section's message and the question taken up are 12 to 547, the line over the moves begins where their title
+ *      does, and a section's text has the card's own 14px on both sides;
+ *   2. the band is 521 to 599, and below and above it nothing moved: 390 and 520, 600 and 700, each by its own figures.
+ * The question's line has a phone's place in both (its words under the moves' title, 1px out on the left, and 9px short of the edge): as at 390.
+ * The DSL stubs the web fonts, and 46ch of the fallback face is 409px, of the real one 552: only the first is ever a limit at these widths, so the text
+ * half of claim 1 is what a player sees whose fonts are not in, or are blocked. Mutants: the rows `phone-column-*` of neural_app_mutants.mjs. */
+async function phone(page: Page) {
+  const j = journey(page)
+  await j.boot(PATH, { keepTutorial: true, beforeNavigate: async () => { await page.route("**/static/neural/content/*.json", r => r.continue()) } })
+  await expect(page.locator("[data-land-ask-go]")).toBeVisible()
+  await expect(page.locator("[data-land-film]"), "the real film is served").toBeVisible()
+  await j.advance(3000); await j.readerLayoutSettled()
+  return j
+}
+const column = (page: Page) => page.evaluate(() => {
+  const a = (window as any).__neural, r = a._reader, row = a.optionsRef.current as HTMLElement
+  const edges = (e: Element | null | undefined) => { if (!e || !e.getClientRects().length) return null; const q = e.getBoundingClientRect(); return [Math.round(q.left), Math.round(q.right)] }
+  const cards = [...r.body.children].filter((e: Element) => e.getClientRects().length && e.getBoundingClientRect().height > 20) as HTMLElement[]
+  const texts = cards.map(c => c.querySelector(".ng-section-body article")).filter((e): e is Element => !!e && e.getClientRects().length > 0 && !e.querySelector("tr>:nth-child(4)"))
+  const title = document.createRange(); title.selectNodeContents(row.querySelector('[data-choice-group="you"] > div')!.firstChild!)
+  const all = (list: Element[]) => [...new Set(list.map(e => String(edges(e))))]
+  return { flush: r.trayFlush, first: edges(row.querySelector("[data-tech]"))![0], title: Math.round(title.getBoundingClientRect().left), line: edges(document.querySelector(".ng-start-line"))?.[0],
+    film: edges(a._landFilmEl), asks: a._landEl.hasAttribute("data-land-ask"), question: edges(a._landEl), sections: cards.length, section: all(cards), texts: texts.length, text: all(texts),
+    message: edges(document.querySelector('[data-hidesec-notice]')) }
+})
+
+test.describe("559x829", () => {
+  test.use({ viewport: { width: 559, height: 829 }, hasTouch: true, isMobile: true })
+  test("under 600px the video, the question and every section are as wide as the row of moves, and the text fills its card", async ({ page }) => {
+    const j = await phone(page), m = await column(page), box = [12, 547]
+    expect([m.flush, m.first], "premise: the row runs from 12px and off the window").toEqual([false, 12])
+    expect(m.sections > 3 && m.texts > 3, `premise: the article is there (${m.sections} sections, ${m.texts} texts)`).toBe(true)
+    expect(m.film, "the video begins where the row does and ends 12px before the window").toEqual(box)
+    expect(m.section, "...and so does every section").toEqual([String(box)])
+    expect(m.text, "every section's text has 14px on both sides").toEqual([String([26, 533])])
+    expect(m.line, "the line over the moves begins where their title does").toBe(m.title)
+    expect([m.asks, m.question], "the question's line has a phone's place").toEqual([true, [11, 538]])
+    const type = await page.evaluate(() => ([...document.querySelectorAll("[data-reader-body] > .ng-section-card")] as HTMLElement[]).find(e => e.getBoundingClientRect().height > 48)!.dataset.sectionType!)
+    await j.scrollTo(`[data-section-toggle="${type}"]`, { touch: true }); await page.locator(`[data-section-toggle="${type}"]`).tap()
+    await expect(page.locator("[data-hidesec-notice]"), "premise: the section is away, its message in its place").toBeVisible()
+    expect((await column(page)).message, "the message of a section put away").toEqual(box)
+    await j.scrollTo("[data-land-ask-go]", { touch: true }); await page.locator("[data-land-ask-go]").tap()
+    await expect(page.locator("[data-land-ask-go]")).toHaveCount(0); await j.readerLayoutSettled()
+    const open = await column(page)
+    expect([open.asks, open.question, open.film], "the question taken up, and the video over it").toEqual([false, box, box])
+  })
+})
+// [window, what the band does to it, the column, the question's line]: its two ends, and four windows outside it
+for (const [width, height, wide, box, line] of [[521, 829, true, [12, 509], [11, 500]], [599, 829, true, [12, 587], [11, 578]],
+  [390, 691, false, [12, 378], [11, 369]], [520, 829, false, [12, 508], [11, 499]], [600, 829, false, [52, 548], [51, 547]], [700, 829, false, [102, 598], [101, 597]]] as [number, number, boolean, number[], number[]][])
+  test.describe(`${width}x${height}`, () => {
+    test.use({ viewport: { width, height }, hasTouch: true, isMobile: true })
+    test(wide ? `the wider column at its ${width === 521 ? "first" : "last"} width (${width}px)` : `outside 521 to 599px the column stands where it stood (${width}px)`, async ({ page }) => {
+      await phone(page); const m = await column(page)
+      expect([m.flush, m.first], "the row").toEqual([width >= 600, box[0]])
+      expect([m.film, m.section, m.question], "the video, every section and the question's line").toEqual([box, [String(box)], line])
+      const [l, r] = m.text[0].split(",").map(Number)
+      if (wide || width === 390) expect(m.text, "the text fills its card").toEqual([String([box[0] + 14, box[1] - 14])])
+      // 46ch of the fallback face (above), in the middle of the card
+      else expect(m.text.length === 1 && Math.abs(r - l - 409) <= 1 && Math.abs(l + r - width) <= 1, `the text keeps its 46 characters, centred (${m.text})`).toBe(true)
+    })
+  })
+
 // Red-proof (v1.252.0, tests/artifacts/article_sections_mutants.mjs on the served reader.js, each against a green baseline):
 //   u110-cap-lost ........... no cap at all, 768px ............. killed: the question is capped at 496px
 //   u110-card-uncapped ...... the card's 560px back, 768px ...... killed: the question is capped at 496px (RETIRED v1.263.1 with its
@@ -84,6 +149,4 @@ test("U110 a: at 1,024px the columns begin and the cap ends", async ({ page }) =
 //   (u110-close-on-article-edge, v1.252.1, retired with the article's ✕ in v1.253.0)
 // At 900px the grid's control fails one step earlier, at "under 1,024px the stage stacks": an uncapped grid is wide enough for
 // the columns, which is the cap's other job.
-// No surviving controls. NOT COVERED: widths under 600px (#346's review, finding 5). From 528 to 599 the cap already binds the film and
-// the asking card (496px) while the open card's section is the phone's Moves row (CARDWIDTH; card-section.spec.ts pins it at 574), so
-// they are not one box there and nothing here pins that range; under 528 every box keeps its phone width.
+// No surviving controls. (Widths under 600px were not covered until v1.436.12: the two tests over this list, and card-section.spec.ts at 574 and 599.)

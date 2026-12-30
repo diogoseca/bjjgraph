@@ -274,7 +274,7 @@ for (const reduced of [false, true]) {
       await j.readerLayoutSettled();
     } else if (scrolled) {
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible();
-      await j.clickByMouse('[data-toc-type="overview"] a');
+      await j.pressIndex('overview');   // the index begins with the moves (v1.436.10): at rest this entry waits inside its list
       await j.readerLayoutSettled();
       const scroll = await page.evaluate(name => {
         const a = (window as any).__neural, root = a._reader.root;
@@ -378,11 +378,11 @@ for (const reduced of [false, true]) {
     // Keep the real graph-pan/lease claim even when the old vertical band is
     // empty. Both ends must hit canvas in the remaining two-dimensional space.
     const drag = await page.evaluate(({ left, width }) => {
-      const canvas = (window as any).__neural.canvasRef.current;
+      const a = (window as any).__neural;
       for (const fy of [.5, .65, .35, .2, .8]) for (const fx of [.8, .5, .2]) {
         const x = left + (width - left) * fx, y = innerHeight * fy;
-        if (document.elementFromPoint(x, y) === canvas
-          && document.elementFromPoint(x - 60, y + 25) === canvas) return { x, y };
+        if (a._onMap(document.elementFromPoint(x, y))
+          && a._onMap(document.elementFromPoint(x - 60, y + 25))) return { x, y };
       }
       return null;
     }, point)

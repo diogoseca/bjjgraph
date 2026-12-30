@@ -257,7 +257,7 @@ const hold = (page: Page) => page.evaluate(() => { const a = (window as W).__neu
 const scrolled = (page: Page) => page.evaluate(() => Math.round((window as W).__neural._reader.root.scrollTop))
 /** a spot of the article's own words, no link under it */
 const text = (page: Page) => page.evaluate(() => { for (let y = 200; y < innerHeight - 90; y += 12) for (let x = innerWidth < 500 ? 60 : 480; x < innerWidth - 40; x += 40) { const e = document.elementFromPoint(x, y); if (e?.closest("[data-reader-body] p,[data-reader-body] li") && !e.closest("a,button")) return { x, y } } throw Error("no words there") })
-const map = (page: Page) => page.evaluate(() => { const c = (window as W).__neural.canvas; for (let y = innerHeight - 40; y > 80; y -= 20) for (let x = innerWidth - 8; x > 40; x -= 20) if (document.elementFromPoint(x, y) === c) return { x, y }; return null })
+const map = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; for (let y = innerHeight - 40; y > 80; y -= 20) for (let x = innerWidth - 8; x > 40; x -= 20) if (a._onMap(document.elementFromPoint(x, y))) return { x, y }; return null })
 const INPUTS: Record<string, [boolean, number, (page: Page) => Promise<unknown>]> = {
   "a wheel": [false, 120, async (page) => { const at = await text(page); await page.mouse.move(at.x, at.y); await page.mouse.wheel(0, 120) }],
   "a wheel there and back": [false, 0, async (page) => { const at = await text(page), was = await scrolled(page); await page.mouse.move(at.x, at.y); await page.mouse.wheel(0, 120); await expect.poll(() => scrolled(page)).toBe(was + 120); await page.mouse.wheel(0, -120); await expect.poll(() => scrolled(page)).toBe(was) }],
@@ -586,6 +586,17 @@ const put = (page: Page, j: ReturnType<typeof journey>): [keyof typeof NONE, () 
   ["theatre", async () => { await page.evaluate(() => (window as W).__neural.advance(3000)); await page.locator(FILM_PLAY).first().scrollIntoViewIfNeeded(); await j.readerLayoutSettled(); await j.clickByMouse(FILM_PLAY, "a film's play") }],
 ]
 const FILMS = async (page: Page) => { await page.route("**/static/neural/content/*.json", (r) => r.continue()) }
+
+// The drawer holds a roll that runs, and shut by the player it lets the roll go on: a lesson and a challenge are won by that ("Resume after studying"). Back takes the player away,
+// so nothing goes on: a step shut the drawer while it still held the roll, and both were stored for a press nobody made.
+for (const [what, at] of [["a place", MOUNT], ["a category's page that is slow", "/Positions"], ["the closed map", "/"]]) test(`the drawer open over a roll that runs, and Back onto ${what}: the roll does not go on, and no lesson is won by it`, async ({ page }) => {
+  const j = journey(page); await j.boot(at === "/" ? MOUNT : at, { initialState: { v: 2, settings: { dangerAnimation: false }, settingsAt: {} } })
+  if (at === "/") { await up(page, MOUNT); await page.evaluate(() => (window as W).__neural._closePage()); await shut(page) }
+  await played(page, j, "a move under way"); expect(await page.evaluate(() => { const a = (window as W).__left, ran = !a.paused; a.openPane("explore"); a._flushSave(); return [ran, a.deckShown, a.paused, a._paneAutoPaused] }), "premise: the roll ran, and the drawer is open and holds it").toEqual([true, true, true, true])
+  const before = await kept(page), let_ = at === "/Positions" ? await heldBack(page, at) : () => {}; await page.goBack(); await arrived(page, at); if (at === MOUNT) await up(page, MOUNT); await page.waitForTimeout(500)
+  expect(await page.evaluate(() => { const a = (window as W).__left; a._flushSave(); return a.beats.filter((b: W) => b.beat === "pane_resumed").length }), "the roll does not go on").toBe(0)
+  const after = await kept(page); expect(after.all, "what is stored is what was").toEqual(before.all); expect(after.rolls - before.rolls, "the roll is filed, once").toBe(1); let_()
+})
 
 test("what stands over the page goes with the step: a dialog, a list's menu, the drawer, a question, a film's theatre", async ({ page }) => {
   const j = journey(page); await j.boot(MOUNT, { beforeNavigate: () => FILMS(page) }); await up(page, MOUNT); await link(page, j, /^\/Positions\/(?!Mount)/)

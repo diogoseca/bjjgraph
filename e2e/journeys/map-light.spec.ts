@@ -170,9 +170,9 @@ const emptyMapPoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect()
   for (let y = c.top + 70; y < c.bottom - 40; y += 23) for (let x = c.left + 30; x < c.right - 30; x += 31) {
     const el = document.elementFromPoint(x, y)
-    if (el !== a.canvas && el !== a.wrapRef.current) continue
+    if (!a._onMap(el) && el !== a.wrapRef.current) continue
     // a finger's width clear of every control: a tap closer than that is the control's (the browser gives it the search button at 70 px down, v1.435.0)
-    if ([[-18, 0], [18, 0], [0, -18], [0, 18], [-13, -13], [13, -13], [-13, 13], [13, 13]].some(([dx, dy]) => { const o = document.elementFromPoint(x + dx, y + dy); return o !== a.canvas && o !== a.wrapRef.current })) continue
+    if ([[-18, 0], [18, 0], [0, -18], [0, 18], [-13, -13], [13, -13], [-13, 13], [13, 13]].some(([dx, dy]) => { const o = document.elementFromPoint(x + dx, y + dy); return !a._onMap(o) && o !== a.wrapRef.current })) continue
     a._updateHover({ clientX: x, clientY: y })
     const free = !a._hover || a._hover.idx < 0
     a._hover = null
@@ -296,7 +296,7 @@ const census = (page: Page) => page.evaluate(() => {
   const visible = hand.map((i) => {
     const o = at(a.nodes[i]), on = o.x >= 0 && o.x <= a.W && o.y >= 0 && o.y <= a.H
     const el = on ? document.elementFromPoint(cr.left + o.x, cr.top + o.y) : null
-    return { i, t: a.nodes[i].t as string, seen: !!el && (el === a.canvas || el === a.wrapRef.current), lit: lt.has(i) }
+    return { i, t: a.nodes[i].t as string, seen: !!el && (a._onMap(el) || el === a.wrapRef.current), lit: lt.has(i) }
   }).filter((r) => r.seen)
   const marks = L.marks.map((m: W) => { const p = px(lit.ctx, m.x, m.y), q = px(ctl.ctx, m.x, m.y); return { i: m.i, over: Math.max(...p.map((v, k) => v - (0.6 * q[k] + 0.4 * [7, 8, 16][k]))) } })
   return { place: L.place, gi: a._giMode as string, hand: hand.length, visible: visible.length, dark: visible.filter((r) => !r.lit).map((r) => r.t),

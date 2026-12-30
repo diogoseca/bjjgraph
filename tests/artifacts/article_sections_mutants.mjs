@@ -540,7 +540,7 @@ const mutants = [
   // stops reading): there is no row restore.
   ['index-reveal-lost', 'index-reveal.spec.ts', 'an article tile', s => replace(s, 'if (section.part) this.toggle(section.part); else this.toggleSection(section.type, true);', '')],
   ['video-title-plural', 'reading-contract.spec.ts', 'cannot repaint the opposite seat', s => replace(s, '["videos", "Video"], ["aka"', '["videos", "Videos"], ["aka"')],
-  ['u110-cap-lost', 'stacked-width.spec.ts', 'stacked at 768px', s => replace(s, 'const cap = free.width < 1024 && 496;', 'const cap = 0;')],
+  ['u110-cap-lost', 'stacked-width.spec.ts', 'stacked at 768px', s => replace(s, 'const cap = free.width < 1024 && (flush ? 496 : 600);', 'const cap = 0;')],
   // u110-card-uncapped RETIRED in v1.263.1 with its target (CARDWIDTH): the open face has no cap of its own any more, it is the
   // grid's box (capped, u110-grid-uncapped) less its two arrow lanes, which stacked-width.spec.ts pins as [32, 32].
   ['u110-film-uncapped', 'stacked-width.spec.ts', 'stacked at 900px', s => replace(s, 'this.filmLayout(cap ? Math.min(free.width, cap + 32) : free.width,', 'this.filmLayout(free.width,')],
@@ -567,14 +567,15 @@ const mutants = [
   ['cardwidth-b-lost', 'card-section.spec.ts', 'outside the face \\(768x1024', s => replace(s, 'const arrowLanes = arrows && (column || flush && free.width - grid < 88) ? 64 : 0;', 'const arrowLanes = arrows ? 64 : 0;')],
   ['cardwidth-b-in-columns', 'card-section.spec.ts', 'in their lanes \\(1024x768', s => replace(s, 'const arrowLanes = arrows && (column || flush && free.width - grid < 88) ? 64 : 0;', 'const arrowLanes = arrows && flush && free.width - grid < 88 ? 64 : 0;')],
   ['cardwidth-b-margin-too-strict', 'card-section.spec.ts', 'outside the face \\(600x760', s => replace(s, 'const arrowLanes = arrows && (column || flush && free.width - grid < 88) ? 64 : 0;', 'const arrowLanes = arrows && (column || flush && free.width - grid < 120) ? 64 : 0;')],
-  // NON-KILL under WIDTH4 (v1.265.0), recorded: at 599px the cap binds on both sides of the reader's flush switch, so the box is the
-  // same either way; the switch a player sees is the stylesheet's phone query (width4-switch-media-early, tests/artifacts/neural_app_mutants.mjs).
-  ['cardwidth-b-starts-early', 'card-section.spec.ts', 'at its edges \\(599x760', s => replace(s, 'this.trayFlush = W > 640 || free.width >= 600', 'this.trayFlush = W > 640 || free.width >= 590')],
+  // (A NON-KILL from v1.265.0 to v1.436.11: the cap bound at 599px on both sides of the reader's flush switch, one box either way. Since v1.436.12
+  // the column there is the row's own, 12 to 587, and stacked-width.spec.ts sees it. Under WIDTH4 the stylesheet's phone query is
+  // width4-switch-media-early's, tests/artifacts/neural_app_mutants.mjs.)
+  ['cardwidth-b-starts-early', 'stacked-width.spec.ts', 'at its last width \\(599px\\)', s => replace(s, 'this.trayFlush = W > 640 || free.width >= 600', 'this.trayFlush = W > 640 || free.width >= 590')],
   ['cardwidth-column-offset-lost', 'card-section.spec.ts', 'section spans.*1440x900', s => replace(s, 'if (column) cardX = free.center - grid / 2 + arrowLanes / 2;', 'if (column) cardX = free.center - grid / 2;')],
   ['cardwidth-nodeck-old', 'card-section.spec.ts', 'no deck.*390x844', s => replace(s, ' : asking ? Math.min(cap || 520, free.width - 32)', ' : asking || !arrows ? Math.min(cap || 520, free.width - 32)')],
   ['cardwidth-nodeck-column-old', 'card-section.spec.ts', 'no deck.*1440x900', s => replace(s, 'column ? asking ? tease : column - arrowLanes :', 'column ? asking ? tease : column - 52 :')],
   // #346's review, finding 6: stacked, the article's ✕ ends on the column's right edge.
-  ['u110-cap-past-columns', 'stacked-width.spec.ts', 'at 1,024px the columns begin', s => replace(s, 'const cap = free.width < 1024 && 496;', 'const cap = free.width < 1100 && 496;')],
+  ['u110-cap-past-columns', 'stacked-width.spec.ts', 'at 1,024px the columns begin', s => replace(s, 'const cap = free.width < 1024 && (flush ? 496 : 600);', 'const cap = free.width < 1100 && (flush ? 496 : 600);')],
   // v1.254.0: a reader button's pointer click counts only if its own pointerdown was on it, so the click ending a background tap on
   // touch cannot land on the Questions label that took the card's place and reopen the card.
   // #331's review (R1), v1.254.1: Retry reopens the address as asked, its #section included.
@@ -597,7 +598,7 @@ const mutants = [
   // hand settled) where they waited for the bar's fade (`barRests`). Its header's MB and MF, built alone from source on v1.390.0,
   // are rows here now, so the windows' kills can be run again, each at "a frame was drawn at rest": the band's max-height half a
   // pixel off every other layout, and `indexFade` without its change guard (removed, then set).
-  ['map-sleeps-mb-band-wobble', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, '"max-height": Math.max(44, bandEnd - bandTop)', '"max-height": Math.max(44, bandEnd - bandTop) + ((this.__mb = !this.__mb) ? 0.5 : 0)')],
+  ['map-sleeps-mb-band-wobble', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, '"max-height": Math.max(44, Math.min(end,', '"max-height": ((this.__mb = !this.__mb) ? 0.5 : 0) + Math.max(44, Math.min(end,')],
   ['map-sleeps-mf-fade-unguarded', 'map-sleeps.spec.ts', 'an article and its index on screen', s => replace(s, 'fade ? c.dataset.tocFade != fade && (c.dataset.tocFade = fade) : delete c.dataset.tocFade;', 'delete c.dataset.tocFade; if (fade) c.dataset.tocFade = fade;')],
   // HIDESEC2 (owner, U131 b2): one control per claim of hidden-sections.spec.ts, each red at its own assertion.
   ['hidesec2-label-left', hidesec, 'every part closes.*390', s => replace(s, 's.card.hidden = !(held || closed && this.on(s.part)) || REFERENCE.test(this.path);', 's.card.hidden = !(held || closed) || REFERENCE.test(this.path);')],

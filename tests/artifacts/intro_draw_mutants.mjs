@@ -7,12 +7,12 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 const ROOT = resolve(import.meta.dirname, "../.."), FILE = "neural/src/intro-draw.src.js", TEST = "tests/intro_draw.test.mjs";
 const src = readFileSync(join(ROOT, FILE), "utf8");
-const TESTS = 29;
+const TESTS = 30;
 // [name, the test that must be red, old, new, the file if it is not the draw itself]
 const ASK = "neural/src/intro-ask.src.js";
 const M = [
-  ["shares: a quarter more for one group", 1, "* NG_INTRO_GROUPS.length)]", "* 5) % 4]"],
-  ["shares: the last group is never drawn", 1, "* NG_INTRO_GROUPS.length)]", "* 3)]"],
+  ["shares: twice as much for one group", 1, "* NG_INTRO_GROUPS.length)]", "* 4) % 3]"],
+  ["shares: the last group is never drawn", 1, "* NG_INTRO_GROUPS.length)]", "* 2)]"],
   ["drawn again on every page", 2, "if (this.page.over || this.read() || !ngIntroNewcomer", "if (this.page.over || !ngIntroNewcomer"],
   ["two tabs: no lock", 2, 'if (typeof locks?.request !== "function") return take();', "return take();"],
   ["a refused lock draws nothing", 2, "return ran ? null : take();", "return null;"],
@@ -61,7 +61,7 @@ const M = [
   ["the end: a loser goes on", 10, "(this.winner && v.g !== this.winner) || ", ""],
   ["the end: the winner's rest is counted", 10, "return !this.winner && (v.c === 2", "return (v.c === 2"],
   ["a store that forgets is drawn on every visit", 12, "if (this.read()?.g !== g) return null;", ""],
-  ["a cleared key is written again", 12, "const v = this.read(), e = v && change(v);", 'const v = this.read() || { g: "film", how: "auto", s: 0, c: 1 }, e = change(v);'],
+  ["a cleared key is written again", 12, "const v = this.read(), e = v && change(v);", 'const v = this.read() || { g: "watch", how: "auto", s: 0, c: 1 }, e = change(v);'],
   ["a damaged key is drawn over", 12, '{ g: "", how: "", s: 0, d: 1 }', "null"],
   ["nonsense steps are taken", 12, "Number.isInteger(v.s) && v.s >= 0 && v.s <= NG_INTRO_STEPS", "true"],
   ["a player who never asked meets it later", 13, "(v.b ? ngIntroAccount(this.app, this.store, search) || v.p !== played(this.app) : !ngIntroNewcomer(this.app, this.store, search))", "ngIntroAccount(this.app, this.store, search)"],
@@ -133,6 +133,10 @@ const M = [
   ["a place seen is play", 28, "app.flow, app.lists]", "app.flow, app.lists, app._exploredKeys?.size]"],
   ["an empty progress is another one than none", 28, ".map((x) => x || {})", ""],
   ["the key grows after the draw", 26, ".padStart(7, \"0\")", ".padStart(7 + (app._zz = (app._zz || 0) + 1), \"0\")"],
+  ["a telling that has left the test goes on", 30, 'NG_INTRO_GROUPS = ["today", "watch", "pick"]', 'NG_INTRO_GROUPS = ["today", "watch", "pick", "map"]'],
+  ["a device with an old name stays open", 30, "if (shut !== raw) this.store.setItem(NG_INTRO_KEY, shut); return null; }", "return null; }"],
+  ["a device with an old name is told", 30, "if (shut !== raw) this.store.setItem(NG_INTRO_KEY, shut); return null; }", 'if (shut !== raw) { this.store.setItem(NG_INTRO_KEY, shut); this.app.track("neural_onboarding_left", { group: "map", step: 1, why: "failed", how: "auto" }); } return null; }'],
+  ["a device with an old name forgets what it held", 30, "this.store.setItem(NG_INTRO_KEY, shut); return null; }", "this.write(v); return null; }"],
   ["the word comes only with the story", 26, ", p: played(this.app) };", " };"],
 ];
 const base = mkdtempSync(join(process.env.TMPDIR || tmpdir(), "intro-draw-"));

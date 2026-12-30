@@ -187,7 +187,7 @@ for (const size of SIZES) {
           for (let i = 0; i < a.nodes.length; i++) {
             const n = a.nodes[i]; if (n.ty !== "positions" || i === a.currentPos) continue
             const x = q.left + a.W / 2 + (n.x - a.cam.cx) * z, y = q.top + a.H / 2 + (a._LY(n) - a.cam.cy) * z
-            if (x < 20 || x > a.W - 20 || y < 80 || y > a.H - 20 || document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
+            if (x < 20 || x > a.W - 20 || y < 80 || y > a.H - 20 || !(window as any).__neural._onMap(document.elementFromPoint(x, y))) continue
             a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y }); if (a._hover?.idx === i) return { x, y, i }
           }
           return null

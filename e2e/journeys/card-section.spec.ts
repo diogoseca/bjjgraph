@@ -16,8 +16,8 @@ import { journey } from "../dsl"
  * 44px target): the face IS the section, and each target abuts it from outside, the glyph the same 16px from the face. With no deck,
  * the face alone spans the section either way. (reader.src.js, `arrowLanes`; helmet.html, `.ng-landnav`.)
  * WIDTH4 (owner, 2026-11-12 18:18, "on mobile it still doesnt look as wide as the choices row and as other sections in the article"),
- * p5: on a phone (under 600px free) the face is the whole section, the grid's box, which there is the Moves row's own content box up to
- * the 496px cap, and the film and the article's sections share it; the arrows stand INSIDE the face, each target over its 44px side
+ * p5: on a phone (under 600px free) the face is the whole section, the grid's box, which there is the Moves row's own content box
+ * (v1.436.12: up to 599px; a 496px cap bound it from 521px on), and the film and the article's sections share it; the arrows stand INSIDE the face, each target over its 44px side
  * padding and reaching 12px past its edge, the answers clear of both. Mode "phone" below; "lanes" is now the columns only.
  * WIDTH5 (the owner's U154 e, 13 Nov 2026: "make sure the left and right arrows are centered in the left available and right available
  * space inside the card. it seems well positioned in p2 but not in p5"): on a phone each glyph stands in the middle of the space free on
@@ -47,18 +47,18 @@ import { journey } from "../dsl"
 
 // `mode` is the claim: where the arrows stand at this size. "phone" (WIDTH4, p5): inside the face's own side padding, the face the
 // whole section; "outside" (WIDTH2, U152 b): tight outside the face, which is the section; "lanes": in a 32px lane each side of the
-// face inside its column. `rowWide`: the stacked cap does not bind, so the section is the Moves row's own content box.
+// face inside its column.
 const SIZES = [
-  { width: 390, height: 844, touch: true, mode: "phone", rowWide: true },
-  { width: 390, height: 631, touch: true, mode: "phone", rowWide: true },
-  { width: 360, height: 740, touch: true, mode: "phone", rowWide: true },
-  { width: 574, height: 760, touch: false, mode: "phone", rowWide: false },
-  { width: 599, height: 760, touch: false, mode: "phone", rowWide: false },
-  { width: 600, height: 760, touch: false, mode: "outside", rowWide: false },
-  { width: 768, height: 1024, touch: false, mode: "outside", rowWide: false },
-  { width: 1023, height: 768, touch: false, mode: "outside", rowWide: false },
-  { width: 1024, height: 768, touch: false, mode: "lanes", rowWide: false },
-  { width: 1440, height: 900, touch: false, mode: "lanes", rowWide: false },
+  { width: 390, height: 844, touch: true, mode: "phone" },
+  { width: 390, height: 631, touch: true, mode: "phone" },
+  { width: 360, height: 740, touch: true, mode: "phone" },
+  { width: 574, height: 760, touch: false, mode: "phone" },
+  { width: 599, height: 760, touch: false, mode: "phone" },
+  { width: 600, height: 760, touch: false, mode: "outside" },
+  { width: 768, height: 1024, touch: false, mode: "outside" },
+  { width: 1023, height: 768, touch: false, mode: "outside" },
+  { width: 1024, height: 768, touch: false, mode: "lanes" },
+  { width: 1440, height: 900, touch: false, mode: "lanes" },
 ] as const
 
 const realChunks = async (page: Page) => { await page.route("**/static/neural/content/*.json", r => r.continue()) }
@@ -136,9 +136,9 @@ for (const size of SIZES) {
       }
       if (size.mode === "outside") expect(Math.min(s.l, g.W - s.r), `premise: each margin beside the section holds a 44px target (${s.l} / ${g.W - s.r})`).toBeGreaterThanOrEqual(44)
       if (size.mode === "phone") {
-        // WIDTH4 (owner, 2026-11-12 18:18): on a phone the face, the film and the article's sections share one box, and where the cap
-        // does not bind it is the Moves row's own content box.
-        if (size.rowWide) expect([s.l - g.rowContent.l, s.r - g.rowContent.r].map(r), `the section is the Moves row's box (${s.l}..${s.r} / ${g.rowContent.l}..${g.rowContent.r})`).toEqual([0, 0])
+        // WIDTH4 (owner, 2026-11-12 18:18): on a phone the face, the film and the article's sections share one box, the Moves row's own
+        // content box (v1.436.12: at every width under 600px free; from 521px on the 496px cap had still bound it).
+        expect([s.l - g.rowContent.l, s.r - g.rowContent.r].map(r), `the section is the Moves row's box (${s.l}..${s.r} / ${g.rowContent.l}..${g.rowContent.r})`).toEqual([0, 0])
         expect(g.film && [g.film.l - f!.l, g.film.r - f!.r].map(r), `the film shares the face's two edges (${g.film?.l}..${g.film?.r})`).toEqual([0, 0])
         expect(g.firstSection && [g.firstSection.l - f!.l, g.firstSection.r - f!.r].map(r), `the article's first section shares the face's two edges (${g.firstSection?.l}..${g.firstSection?.r})`).toEqual([0, 0])
       }
@@ -247,7 +247,7 @@ for (const size of SIZES) {
 //   width4-film-phone-lost ......... the film back to filmLayout's, 360x740 . killed: the film shares the face's two edges (16..344)
 //   width4-padding-lost ............ the face's 44px padding gone, 390x631 .. killed: an answer runs under neither arrow
 //   width4-arrows-outside-on-phone . the phone arrow rule gone, 390x844 ..... killed: Previous is on screen
-//   width4-switch-media-early ...... the phone query at 589px, 599x760 ..... killed: Previous stands 32px inside the face
+//   width4-switch-media-early ...... the phone query at 589px, 599x760 ..... killed: Previous is on screen (v1.436.12: the card at the window's edge)
 //   width4-asking-padded ........... the padding on the asking line too ..... killed in article-order.spec.ts: the line starts at the label
 //   cardwidth-b-starts-early ....... NON-KILL under WIDTH4, equivalent: at 599px the cap binds on both sides of the reader's switch
 // WIDTH5 (v1.265.0, the owner's U154 e, 13 Nov 2026), under the build lock on a private tree, each against a green baseline:

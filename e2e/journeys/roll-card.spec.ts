@@ -533,7 +533,7 @@ test("tapping a transition navigates to it — URL, focus and a standard staged 
         // The flashcard can cover a node inside these viewport bounds. A real
         // graph tap must reach the canvas, not a question or answer above it.
         const hit = document.elementFromPoint(sx, sy)
-        if (hit !== a.canvas && hit !== a.wrapRef.current) continue
+        if (!a._onMap(hit) && hit !== a.wrapRef.current) continue
         return { sx, sy, t: n.t, ty: n.ty, idx: n.idx }
       }
     }
@@ -683,7 +683,7 @@ test("one press on the bare map closes the card and the hand at once (free roam)
       for (let y = 100; y < a.H - 100; y += 40) {
         for (let x = 100; x < a.W - 100; x += 40) {
           const hit = document.elementFromPoint(x, y)
-          if (hit !== a.canvas && hit !== a.wrapRef.current) continue
+          if (!a._onMap(hit) && hit !== a.wrapRef.current) continue
           a._updateHover({ clientX: x, clientY: y })
           if (!a._hover) return { x, y }
         }
@@ -702,7 +702,7 @@ test("one press on the bare map closes the card and the hand at once (free roam)
       const x = rect.left + (n.x - a.cam.cx) * scale + a.W / 2
       const y = rect.top + (a._LY(n) - a.cam.cy) * scale + a.H / 2
       const hit = document.elementFromPoint(x, y)
-      return { x, y, reachable: hit === a.canvas || hit === a.wrapRef.current }
+      return { x, y, reachable: a._onMap(hit) || hit === a.wrapRef.current }
     })
     expect(point.reachable, "the current node is reachable by mouse").toBe(true)
     await page.mouse.click(point.x, point.y)

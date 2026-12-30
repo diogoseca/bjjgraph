@@ -468,7 +468,7 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
         if (n.rep === false || mine.has(n.idx) || mine.has(n.pi) || !a.rsAllowsIdx(n.idx)) continue
         const p = a.pairMid(n), x = c.left + a.W / 2 + (p.x - a.cam.cx) * sc, y = c.top + a.H / 2 + (p.y - a.cam.cy) * sc
         if (x < c.left + R.left + 60 || x > c.left + R.left + R.width - 60 || y < c.top + R.top + 60 || y > c.top + R.top + R.height - 60) continue
-        if (document.elementFromPoint(x, y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(x, y))) continue
         a._updateHover({ clientX: x, clientY: y }); const h = a._hover && a._hover.idx; a._hover = null
         if (h != null && h >= 0 && !mine.has(h)) return { x, y, id: n.id }
       }
@@ -506,7 +506,7 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
     const p = await page.evaluate(() => {
       const a = (window as W).__neural, c = a.canvas.getBoundingClientRect()
       for (let y = 300; y < innerHeight - 200; y += 17) for (let x = a.sbOffset() + 200; x < innerWidth - 80; x += 23) {
-        if (document.elementFromPoint(x, y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(x, y))) continue
         a._updateHover({ clientX: x, clientY: y }); const h = a._hover && a._hover.idx >= 0; a._hover = null
         if (!h) return { x, y }
       }

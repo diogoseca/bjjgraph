@@ -411,8 +411,8 @@ const nodePoint = (page: Page, idx: number) => page.evaluate((idx) => {
   const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + ((a._LY ? a._LY(n) : n.y) - a.cam.cy) * s
   try {
     a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
-    const picked = a._hover?.idx, top = document.elementFromPoint(x, y)?.tagName
-    return { x: Math.round(x), y: Math.round(y), ok: picked === idx && top === "CANVAS" && x > 0 && y > 0 && x < innerWidth && y < innerHeight }
+    const picked = a._hover?.idx, at = document.elementFromPoint(x, y), top = a._onMap(at) ? "the map" : at?.tagName
+    return { x: Math.round(x), y: Math.round(y), ok: picked === idx && top === "the map" && x > 0 && y > 0 && x < innerWidth && y < innerHeight }
   } finally { a._hover = was }
 }, idx)
 /** A place of another site the player can press on the map: drawn on screen, the canvas owns the point, the app's picker
@@ -424,7 +424,7 @@ const pressablePlace = (page: Page) => page.evaluate(() => {
     for (const want of ["positions", "dealt"]) for (const n of a.nodes) {
       if (!n || (want === "positions" ? n.ty !== "positions" || n.rep === false : !dealt.has(n.idx)) || a.siteIdOf(n.id) === here || !a.rsAllows(n)) continue
       const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + ((a._LY ? a._LY(n) : n.y) - a.cam.cy) * s
-      if (x < 24 || y < 24 || x > innerWidth - 24 || y > innerHeight - 24 || document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
+      if (x < 24 || y < 24 || x > innerWidth - 24 || y > innerHeight - 24 || !(window as any).__neural._onMap(document.elementFromPoint(x, y))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (a._hover?.idx === n.idx) return { idx: n.idx, site: "/" + a._pageSlug(a.siteIdOf(n.id)), x: Math.round(x), y: Math.round(y) }
     }

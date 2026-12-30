@@ -30362,3 +30362,106 @@ Found by pressing today's app. From Mount to Reverse Mount and Back, the page of
 ## v1.435.9 — The film of the introduction ends in the game, and Skip is a button one sees (29 Dec 2026)
 
 Found by pressing today's app. **The film** had a last screen of credits to press away: now its bars open on the cards. Step 6 and "done" count as before. A roll that was won has its next one at once. **The page** is laid out before a story gives it back (`back`, `_fold`): the hand stood 71 px too high for a frame on a phone, 212 at 1440. **Skip** has a light edge, 44 px, and the map's names keep clear of it. **The list of contents** hangs beside the reader, so `PARTS` had missed it; no test was wider than 1280 px. `introduction.spec.ts` now looks at every step (`inspect`): 11 of 14 tests red on the version before. First download as it was, later files smaller.
+
+## v1.436.4 — The opponent's threats do not look like your moves (29 Dec 2026)
+
+Found by playing today's game. Applying a Kimura you had one move, "Finish", and beside it four cards of the opponent that looked the same: the same ground, the same strong text, and a lower edge in blue, the colour of your own side.
+
+**Theirs stand back, in every row.** A veil lies over a threat's whole card, its picture too, so the map does not show through. Its lower edge is the red of the words "Opponent threats": an edge and no outline, because an outline in this row means the card you point at or are asked. The pointer, a finger or the keyboard's focus lifts the veil from that one card, at once. A card of yours is as it was, and so are the ways out when you are caught: they are yours.
+
+**Still to be read.** Measured on the cards' own pixels, a threat's title goes from 14.2 to 1 down to 5.2, and nothing on the card is under that. A veil alone would have taken the small labels and the red and blue of the numbers to about 3 to 1, so at rest all its texts are one light grey, and the numbers have their colours again under the pointer. (A red Win number stood at 3.9 before, with no veil.)
+
+**One move of your own** is headed "Your move", with nothing beside it. It read "Your moves · Shown  Sorted …", cut off at the width of one card, about an order that one card cannot have. With moves put away it reads "Your move · Hidden", and that word brings them back as ever.
+
+**A press on a threat** does what it did: nothing is played and nothing is lost, wherever on the card it lands. Its film's button opens the film, and a card that is face down turns up.
+
+**Tests.** `e2e/journeys/threats-step-back.spec.ts`, on a phone and a computer, reads each card from its own picture; rows `threat-*` and `one-move-*`. `submission-choices` told two threats apart by the colour of their lower edge, and reads it off their Win numbers now. A threat without a film is no stop of the keyboard, as before: it has nothing to press.
+
+## v1.436.5 — The introduction is one film for two groups, and asks only for what there is to choose (29 Dec 2026)
+
+Found by playing today's introduction: it asked for up to eight presses, most of them only to go on. **The test** has three groups now: `today` (none), `watch` and `pick`. Both tell the same film; in `watch` it says which side is yours, in `pick` you press a dot or its button. The other press is the move: a finish follows its attack, the chance runs and the game begins by itself. **The two other tellings left**, their files with them; a device that holds an old name is over, without an event. **Step 4** points at the first card's two numbers; who is caught sees the ways out. Between the side and the move every part comes once (`flows`, looked at in every frame). **Your own move** that is no submission is "Attempting" on the map, not "Attacking".
+
+## v1.436.6 — The introduction in low windows, and with the moves put away (29 Dec 2026)
+
+Found by playing the introduction. **Held sideways** (844x390), Top and Bottom of `pick` stood below the screen: under 540 px they stand beside the words, on a narrow phone under smaller ones, whole from 320 px up. **"Your turn"** lay over the numbers it speaks of in every window under 610 px. Now it is written smaller, then the title stands alone, then both stand over the cards, beside Skip; the cards never move for it. **Moves put away** are shown for the length of a story, by an answer laid over `get`: the setting is never written. **"You are still in"** asks for the place, not for `posId`, which a submission shares with the place it is from. Tests: ten low windows, the numbers read from the picture with and without the words; fourteen rows.
+
+## v1.436.9 — A step wins no lesson, and a question that stands stays on the screen (30 Dec 2026)
+
+Two leftovers of the steps of v1.435.8 and of late files, found by reading and by pressing the app.
+
+**Back with the drawer open over a running roll** ticked off "Resume after studying", in the lessons and in the challenges, for a press nobody made. The drawer holds a roll that runs and lets it go on when it shuts; `_step` shut it first and left the roll after, so for an instant the roll went on and `pane_resumed` was counted. Now the roll is left first and then the drawer shut, the order `_readArticle` always had.
+
+**With the moves put away, a question being read went out of the screen** for up to 0.8 s when a card file came late. A card waits 0.8 s for its film and then shows without it. A late file draws the landing's card anew, and the wait was remembered by card, so it began again with every file. `renderLandCard` hands the wait on to the card it draws anew: once for a landing, over or not. With the moves on the table the article's pin already kept the question up.
+
+**Not mended, and why.** Quick steps onto a page that is the router's and slow (`/privacy`, a category): the next step makes the browser drop the page's `fetch`, and the router's own `.catch` loads that whole page anew, so the last press is lost. It is in `navigate()` of `source/quartz/components/scripts/spa.inline.ts`; the app hears the step before that and cannot keep the fetch. At the time of the `.catch` the address is still the dropped page's, so a comparison of addresses there would not be enough.
+
+**Tests.** `back-keeps-app.spec.ts`: the drawer open over a move under way, and Back onto a place, a category's slow page and the closed map, with all that is stored compared. `late-film.spec.ts`: a question looked at in every frame while a card file comes, on a computer and a phone, the moves on the table and put away. Rows `back-drawer-wins-a-lesson`, `back-drawer-shut-before-the-roll` and `late-question-waits-again`.
+
+## v1.436.10 — The index begins with the moves; more air before the opponent's threats (30 Dec 2026)
+
+**The index** hung from the search at the top of the window whatever stood under the map: at rest its entries stood beside the map, none beside what they name. Now its title is on the line of "Your moves" and its first entry beside the heads of the cards (1440x900: 624, was 118), and it goes up with the page to the place it had. With the moves put away it keeps that line, where the page's first thing stands then. A page without a map above it is as it was. What is left under the line (264 px at every window height) scrolls inside it, with the fade it had.
+
+**It goes up in two ways, each on the screens it is right on.** Filmed from the frames the browser showed, the page scrolled 480 px down and up twice, the index against the row, frames in which the two part by more than 2 px:
+
+| screen density | tied to the scroll (CSS) | the page's own pass |
+|---|---|---|
+| 1 | 11 of 76, up to 76 px | 0 of 79 |
+| 2 | 0 of 89 | 52 of 79, up to 252 px |
+
+From a density of 1.5 Chromium moves the page ahead of the script, under it with the script's frame. So the tie holds from 1.5 on and the pass under it: 0 of 335 frames at 1, 1.25, 1.5 and 2. A browser without scroll timelines has the pass at every density. The journeys read the page from inside, where the two always agree: none of them sees such a frame. What it costs: 720 px down and up, 57 to 67 browser layouts where there were 27 to 32, 9 to 10 ms in all against 7, the frame times the same, no pass more.
+
+**The second press of two.** While the index stood still, a second press on the same spot met the same entry and did no harm (but for a low window: "Video", pressed twice far down the page, met the map with the second and lost the page, 6 of 6). Now a press on an entry moves the page and the index with it: at 1440x900, from rest, "Questions" or "Related" pressed twice within 150, 300 or 500 ms met the map with the second, by mouse and by finger, and a press there closes the page; in a low window (1440x520) it met another entry and ended in the wrong section. Now, for 0.6 s after a press in the index, the place it stood in takes no press for the map (`indexLeft`, asked where "Answer for Points" had its own half second already, `_mapWaits`), and another entry come under the same spot takes none. A press on the map anywhere else, and there after the 0.6 s, closes the page as ever.
+
+**The legend is no foot of the index any more** (`data-map-foot`): its key shows on the map alone, where no index stands, and its empty box took 94 of the 264 px. Gone with it: "the legend never meets the index" (legend-search.spec.ts) and "its foot 12px or more over the legend" (toc-right.spec.ts, with mutant M2 and a non-kill about the legend's step); the foot is held over the window's end instead, and over a share cue. belt-avatar.spec.ts counts the boxes that carry the mark: the player's alone now. **The reward notice** keeps its corner while the index is down and steps left of it once it is up.
+
+**The gap** between your last card and the opponent's first was 12 px, 9 on a phone, where two cards are 9 apart. It is 18 on both.
+
+Tests: index-beside-moves.spec.ts, 25; of the first 20, 17 are red on v1.436.5, fifteen at their claim and the two of the way up at their premise, for nothing goes up there; the other three hold what stays. The five of the double press: four were red on this change as it stood before, at their claim; the fifth holds what stays. Fourteen rows in neural_app_mutants.mjs. Three older rows are mended to today's code. The map's player, told to step aside by the reader's own pass, no longer cuts the index short for one pass: the index is seated after he is asked (reading-media-placement.spec.ts, at 280 px).
+
+**A press on the index in a test** goes through one step now, `pressIndex` (e2e/dsl.ts): the page at rest, a wheel over the index where the entry waits outside its window (roll-execution.spec.ts, "Overview"), then the press. A test that set the page to the top and pressed in the same breath measured the entry, the index came down a frame later, and the press fell on the map and closed the page (article-sections.spec.ts, D-338, once on GitHub). An index only LATE does not show it: the press then still meets the entry where it was. It takes one that moves as the pointer arrives; every test that presses the index was run on such an app.
+
+**A test that trusted to luck**, met on the way and not of this change: list-door.spec.ts 13 held one of the three files that build the drawer's list again and took the other two for landed. One landing between Save and the next read turned its premise red; made to happen, it is red on v1.436.5 too. All three are held now, and the other two land first.
+
+## v1.436.11 — On an iPhone the article scrolls (30 Dec 2026)
+
+Issue 583: the article moved a little and then stood still. **The cause.** The reading column let presses through itself (`pointer-events: none`, since v1.228.0), so that the map between its cards can be pressed, and an iPhone's Safari gives a swipe to a scroller only if the scroller itself takes presses. A finger on a part with a layer of its own (the moves, a video) still scrolled it; one on the text did nothing, so the page went as far as the first swipes took those parts off the screen. Chromium scrolls either way: no test had seen it. **The mend.** On a touch screen the column takes the finger, and `.ng-reader-ground` lies under its cards and hands what it hears to the map: a tap, a drag, a pinch, as before (`_onMap`). With a mouse nothing changed. The same line had kept a finger from selecting the article's text: a long press on a word of it selects the word now (six of six in the iPhone simulator, none of six before).
+
+**Neither the layer nor the column answers a press itself.** A finger is wide, and the browser gives one that comes down a few pixels beside a small control to the control, but only while what it really meets is no press target nearer than something that holds them both. Over the canvas that is the app's wrap. With a click listener on the column, or a tab stop, it was the column, and a finger beside the star or Search pressed the bare map: the page closed, and a roll under way was over. So the column's listeners stand on its parts (head, game, article), and on a touch screen it is no tab stop. With that the keyboard needs no rule of its own either, after a tap on the map or after a story.
+
+**What else a layer over the map has to look after**: the star beside a place's name stands on the map, so under that layer. Each star has its place on the layer, over itself and as large (`stars()`, reader.src.js): the browser meets it there, beside it too, and its click is the star's. It has a button's role, for Safari: on an iPhone that clicks a control at once, and on any other element it waits 32 ms after the lift and, if anything appears meanwhile, takes the tap for a pointer passing over and sends no click (in its simulator 7 taps of 9 on a bare element opened the star's menu, against 9 of 9 on the star's own button). Only of the star that was pressed, not one the camera has brought under the finger since; a star that goes takes its place with it; and none where the map takes no press just then (`_mapWaits`). Before its first layout the layer has no size, and the column itself would lie over the map, so it takes the finger from then on. And a place in the finger's reach beside Search has the whole press now: it opened, and the search opened with it (`took`, edge-line.src.js; so before this version too). While the map takes no press (`_mapWaits`) the tap is Search's.
+
+**Tests.** `e2e/journeys/touch-scroll.spec.ts` reads from the page that no scroller lets the finger through itself (articles, moves, question, drawer, Settings), that nothing but the map and its stars lies under the new layer (four articles, a landing, its question, a catch), what a finger and a wheel do on the map between the cards, and, in four windows, that a finger 6 px beside any control outside the column has the owner it has with no column there, also with a roll under way; rows `touchscroll-*`. The touch tests ask the app where the map is (`_onMap`), no longer for the canvas.
+
+## v1.436.12 — The article's cards are as wide as the row of moves (30 Dec 2026)
+
+Found by looking at today's app: in a window of 521 to 599 px the row of moves began at 12 px and ran off the window, and everything under it stood in a narrower box in the middle, 32 to 528 at 559. The 496 px cap of v1.252.0 (U110 a) is for windows where the row itself stands on that box, from 600 px of free width; under them it began to bind at 521. **Now it binds only there** (`cap`, reader.src.js): on a phone's page the video, the question taken up, every section and a hidden part's message are the window less 12 px a side, 12 to 547 at 559, up to 599. The question's line keeps the place it has at 390, its words under the title of the moves, and the line over the moves ("You are on the bottom. Tap a move to play it.") begins where that title does there too; it stood 20 px further in.
+
+The text of a section fills its card. In the body's own face the 46 characters of `max-width:46ch` are 552 px, more than any card under 600 px has, so there only the card had to grow: at 559 px a line holds a median of 59 characters, 53 before. In the fallback face (the web fonts blocked, or not in yet) 46ch is 409 px and stood 63 px inside the row's edge; from 521 to 599 px that stop is off (reading.css).
+
+**What did not move**: every box of the page and its length are the same before and after at 390x631, 390x691, 430x932, 460, 520, 600, 640, 700, 768x1024, 1024x768 and 1440x900. The step at 599/600, where the row goes onto the column's edges, was there before and is larger now: 575 px of column at 599, 496 at 600.
+
+Tests: stacked-width.spec.ts at 559x829, both ends of the band and four windows outside it; card-section.spec.ts asks the row's own box at 574 and 599 now. Red on v1.436.11 at their claims. Rows `phone-column-*`; `cardwidth-b-starts-early`, a recorded non-kill since v1.265.0, has a test that sees it.
+
+**An event with it**: `neural_section_seen`, once a visit, when an article's sections have stood in the window for a second. It holds the kind of page and nothing else, and says how many browsers a day get as far as the text (docs/SEO.md). A second, because a page draws its article before its moves and its video, which then come in above it: such a passing glimpse counts nobody. It is in the reader's own file, no byte of the first download. Test: section-seen.spec.ts, red without it; rows `section-seen-*`.
+
+## v1.437.0 — The front page waits (30 Dec 2026)
+
+The front page threw a visitor into a roll before they could look around: a second of map, then a place and a hand nobody had asked for. Now "/" shows the whole map at rest from its first picture, small lights running over it, and one button, "Start rolling", with a line under it: "Starts in 8 s. Tap anywhere to look around first." The button fills in those eight seconds, then the roll starts as it always did.
+
+**What ends the clock, for as long as the page lives**: a touch, a click, a drag, the wheel, a key, the focus on the button, a drawer or a box that opens. The button stays, and the line says "or tap any dot to look around". A press on a dot opens its page and starts nothing. Back, Esc and a press on the bare map lead to this opening, not to a new draw. The clock runs only while the page is in sight, and it is the button's own fill, one Web Animation: what is seen filling and what starts the roll cannot come apart. Under reduced motion there are no lights and no fill, and the seconds go on in words. A screen reader has the button at once and is not read the seconds.
+
+**One row in Settings, Rolling**: "Start rolling when I open the app" (`rollOnOpen`, off) is the opening as it was. The introduction comes before all this: a newcomer it has a story for gets the story; the group without one (`today`) gets this, and is drawn at the moment it always was.
+
+**Two play marks side by side.** The small round one beside the player starts today's session. While the opening stands it wears two cards instead of the triangle, with the same press and the same name; in the roll it is the triangle again.
+
+**A file of its own**, `opening.js`, asked for on "/" alone, beside the graph. The first file holds the decision and its limit: it waits for that file no longer than the opening may take by itself (1.5 s), so where the file does not come, or fails, the roll starts as before. It is never a dead page. The first file had 349 bytes left under its line, so three pieces that stood there twice were folded first, each held by a test that was green on both copies (`tests/said_once.test.mjs`).
+
+**The flight** of the first opening zooms about the graph's middle, where the app's first picture had the camera. The resting map stands beside that, and the picture stepped 47 px on a phone and 105 px on a computer as the flight began; now it zooms about where the map rests (`_openingPose`).
+
+**A tap right after a flick.** For half a second or more after a fast flick of the map the browser sends no click for the next tap: it takes it for the end of the flick, on a page with nothing of ours too, wherever `touch-action` is `none`. The finger's down and up still come, so "Start rolling" answers to the lift as well, where the finger lifts over it.
+
+**The lights cost no picture of the map.** They are twelve small dots the browser moves by itself, from a place over one of its moves to where that move leads, and the seconds are written into the text that is there: the map sleeps under both.
+
+**What is counted**: `neural_opening_shown`, once in a page's life, and `by` on `neural_roll_started`: `button`, `clock`, or `auto` where the app started by itself.
+
+**Tests.** `e2e/journeys/front-page-waits.spec.ts` opens "/" as a visitor does, on two phones and a computer; one test waits the eight seconds by the wall, the others move the clock. In test mode the setting stands on, so a journey that boots through the DSL has its roll at once, and none waits; the eleven that open "/" by themselves say which they want (`e2e/front-page.ts`: a press, or the setting). `tests/opening_waits.test.mjs` measures the page's own outline against the map it gives way to.

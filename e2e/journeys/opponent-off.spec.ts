@@ -1,7 +1,7 @@
 import { expect, test, type Page } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import { journey } from "../dsl";
+import { handShown, journey } from "../dsl";
 
 /**
  * THE OPPONENT'S "OFF" IS A STUDY (OFF1, v1.302.0; the owner's U218 b, 25 Nov 2026: "Two choices: Normal · Off (new)").
@@ -129,6 +129,9 @@ async function defenderSeat(page: Page, j: ReturnType<typeof journey>) {
 const escapeSel = (label: string) => `[data-choice-action="escape"] [data-choice-execute][aria-label^="${label.replace(/"/g, '\\"')}."] .ng-choice-title-button`;
 async function pressEscape(page: Page, j: ReturnType<typeof journey>, label: string, touch: boolean) {
   await expect(page.locator(escapeSel(label)), `premise: one escape card is named ${label}`).toHaveCount(1);
+  // `defenderSeat` stops at the deal, and the page keeps a new hand hidden while the seat's article file comes (0.8 s at most): on a busy
+  // machine the press met the map (v1.436.4; with that file 0.7 s late, 4 of 4).
+  await handShown(page, "Escape: " + label);
   await press(page, j, escapeSel(label), touch, "Escape: " + label);
 }
 const flowRead = (page: Page) => page.evaluate(() => { const a = (window as any).__neural; return { ver: a._flowVer || 0, flow: JSON.stringify(a.flow || {}) }; });

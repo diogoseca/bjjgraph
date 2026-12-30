@@ -304,7 +304,7 @@ const bareMap = (page: Page, box: { left: number, top: number, width: number, he
   const a = (window as any).__neural, was = a._hover
   try {
     for (let y = b.top + 4; y < b.top + b.height - 4; y += 7) for (let x = b.left + b.width - 6; x > b.left + 6; x -= 13) {
-      if (document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
+      if (!(window as any).__neural._onMap(document.elementFromPoint(x, y))) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (!a._hover || a._hover.idx < 0) return [Math.round(x), Math.round(y)] as [number, number]
     }
@@ -345,7 +345,7 @@ for (const vp of VIEWPORTS) test.describe(`${vp.width} roam`, () => {
     const node = await page.evaluate(() => {
       const a = (window as any).__neural, n = a.nodes[a.currentPos], r = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, was = a._hover
       const x = r.left + a.W / 2 + (n.x - a.cam.cx) * s, y = r.top + a.H / 2 + ((a._LY ? a._LY(n) : n.y) - a.cam.cy) * s
-      try { a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y }); return { x: Math.round(x), y: Math.round(y), ok: a._hover?.idx === n.idx && document.elementFromPoint(x, y)?.tagName === "CANVAS" } }
+      try { a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y }); return { x: Math.round(x), y: Math.round(y), ok: a._hover?.idx === n.idx && (window as any).__neural._onMap(document.elementFromPoint(x, y)) } }
       finally { a._hover = was }
     })
     expect(node.ok, "premise: the node free roam left is drawn and pressable").toBe(true)

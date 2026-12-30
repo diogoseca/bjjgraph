@@ -82,17 +82,17 @@ principles (open in place; an icon opens a tab), setup/recognition, options, saf
 safety guide just before it, S1 a: risks and Go slow, U112 a); 6px gaps; a reference page: safety, mistakes. A position reads: Also known as, Often confused with, Position definition (a faint eyebrow), principles, Decisions, safety, mistakes, Statistics (both with a Beta pill), How it works, prerequisites, training, Related. Learning/System Sources stays last; missing groups are omitted. Hubs include the full Top/Attacker guide; role pages add only
 shared hub safety. **U100 a:** Transitions, Submissions, any width: a tile per Training phase. Failed loads offer Retry.
 
-**The desktop article: two columns.** Above 660px of grid, on
-every article, each open section in reading order goes to the column that is shorter now, and a draw goes left.
+**The desktop article: two columns.** Above 660px of grid each open
+section in reading order goes to the column that is shorter now, a draw left.
 `layoutNow` reads real heights and names the side (`data-right`); floats place it, so the DOM never moves: head tops down the page,
 Tab and the index are one order. With the index shown (from 1,350px free, U97 b) the grid is centred 12px clear of it, sharing both edges with
-the choices row; narrower it is centred, at most 902px. **U110 a:** under 1,024px free, all that
-stacks is one centred box, at most 496px. **U65 b: tiles end at their own
+the choices row, whose line it begins on; narrower it is centred, at most 902px. **U110 a:** under 1,024px free, all that
+stacks is one centred box: 496px, under 600 the row's. **U65 b: tiles end at their own
 content.** The only gap is below the shorter column at the article's end, where the map shows and the reader grid owns input. Closing a tile reflows only what follows it. **The map's share** (`NG_SPACE`,
 `_fold`, `fold.spec.ts`): the window but the moves and the video's name; it reads the window alone, so nothing moves when a question
 opens. In a live catch (to its end, `_caught`) or a story the question stands right under the moves and the map ends at half a desktop's window, or
 `NG_LIVE_ANSWER_ROOM` above its bottom, never under 144px (U90 a, U99 b); under 500px of height too, with 64px of map. **U90 note:** the asking line runs from the "Your moves" label to the grid's end. **U101 b, U103 a:** a position's How it works opens short, a hub on both text sections; Read more opens the rest in place, one way. Each tile's
-text is a centred 46ch column, except an article holding a wide table.
+text is a centred 46ch column, except a wide table's.
 The media slot is outside the prose measure. Reader, legend end above the share cue;
 the account badge lives in the drawer. When the grid's width changes (Explore
 opening, a resize) and the article has scrolled above the reader's top, `layoutNow` keeps the text block nearest the
@@ -329,12 +329,11 @@ warm-upgrade attempt per deck. Seeing the answer permanently prevents that upgra
 after Space hides it or paging brings it back.
 
 **Danger animation**, beside Answer time in Rolling, uses boolean `dangerAnimation`
-(default `true`). Off removes pulsing edges and card warnings, retaining static catch status,
-countdown and mechanics. Reduced motion also stops frame-driven glow without changing
+(default `true`). Off removes pulsing edges and card warnings; static catch status,
+countdown and mechanics stay. Reduced motion also stops frame-driven glow without changing
 the saved key.
 U36: a catch starts with one full-strength double beat in 1 second, then one
-softer double beat every 30 seconds (peaks .4 and .296 opacity). The question clock cannot
-accelerate it. Reduced motion keeps a static .144-opacity cue. Sound/volume still govern
+softer every 30 seconds, whatever the question clock says. Reduced motion keeps a static cue. Sound/volume govern
 caught and expiry cues; no heartbeat audio loops.
 
 ### The pair label (v1.135.0; compact qualified stack v1.173.2)
@@ -371,8 +370,8 @@ compares only stamped values (EDGE desc → odds desc → attempt% desc → name
 never as 0). A grade moves the numbers, never the order of a tray in reach. A ruleset switched in Settings
 deals the hand again; a place it lacks: a new roll on close.
 
-Choice cards show a direct title, approved video, immediate chance and Win chance; the shortcut
-sits inside the same category shape used on the map. A threat card's colour is your win chance.
+Choice cards show a direct title, approved video, own chance and Win chance; the shortcut sits
+in the map's category shape. A threat's card is veiled, its edge red. One move reads "Your move".
 
 U47 d + U52 b: a landing, attempt or catch arrives **asking** — no card at all, only its question as a
 quiet line **immediately after the Your moves row** (`_landAsk`, `[data-land-ask]`; on a stacked
@@ -512,25 +511,19 @@ ships one block (`evLam = [2]`); **"Winning vs not losing" is retired** (owner) 
 `lossAversion` key is never read (CLAUDE.md §6.6).
 
 **Where the roll starts** is a user setting (Settings → Rolling, above Uniform; v1.165.0, third
-pill unlocked v1.166.0): Standing · Anywhere (default — the historical draw: first-impression
-bias, then uniform) · **My weak spots** — each roll opens on a spot FLOW says your game leaks
-from, where a spot is a **position + seat pair, never a position alone** (owner, 2026-09-02).
-`_weakStates` maps each `weakSpots().ranked` deck — the SAME list the pane's "N weak spots"
-prints, never a second ranking — to `(posId, role)`: a position deck by its key's own suffix, a
-technique deck by `fromPositionId` + `fromRole` with a `|Defender` deck flipping the seat. It
-keeps the first 8 places of the list, whatever their tier (U248),
-dedupes on `posId + "/" + role` so two cracks in one state do not double its weight, and
-publishes the window as `_lastWeakWindow` for the specs. `_weakStart` then takes ONE
-`rng("start-pos")` draw, inverse-CDF weighted by FLOW gain — the biggest leak opens most often,
-never every time — and `startRoll` overrides `playerRole` with the spot's own seat (the role draw
-is still consumed, so draw counts are identical in every mode). `startFrom()` is the one reader;
-`startRoll` consults it after the `rigStart` rail and before the first-impression branch, still
-consuming ONE `start-pos` value per roll. An empty window (no ranking, or nothing maps into the
-playable pool) and a wire with no playable standing-position both fall back to the ordinary draw
-and emit `start_from_fallback {want, have}`. The Settings note under "My weak spots" names the
-live spot — the crack, its seat, and where the roll opens — from the same window, and the opening
-toast reads "Your weak spot: &lt;crack&gt;". Pinned by `e2e/journeys/start-from.spec.ts`
-(10 journeys).
+pill unlocked v1.166.0): Standing · Anywhere (default: first-impression bias, then uniform) ·
+**My weak spots**: each roll opens on a spot FLOW says your game leaks
+from, a **position + seat pair, never a position alone** (owner, 2026-09-02).
+`_weakStates` maps each `weakSpots().ranked` deck, the SAME list the pane's "N weak spots"
+prints, to `(posId, role)` (a `|Defender` deck flips the seat). It
+keeps the first 8 places, whatever their tier (U248), once each,
+as `_lastWeakWindow` for the specs. `_weakStart` takes ONE
+`rng("start-pos")` draw weighted by FLOW gain, and `startRoll` gives you the spot's own seat (the
+role draw is still consumed: draw counts are identical in every mode). `startFrom()` is the one
+reader, after the `rigStart` rail and before the first-impression branch. An empty window and a
+wire with no playable standing-position fall back to the ordinary draw
+and emit `start_from_fallback {want, have}`. The Settings note names the
+live spot, and the opening toast reads "Your weak spot: &lt;crack&gt;". Pinned by `e2e/journeys/start-from.spec.ts`.
 
 **Honesty.** EDGE describes the corpus's opponent: `opponentDefend` never reads
 `attemptProbability` (from standing, no-gi, P(I finish) 0.35 vs the corpus's 0.72;
@@ -652,6 +645,11 @@ on the drawn silhouette.
 **Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in the first
 frame; words: only reduced motion, high contrast.
 **A covered map is not drawn** (`_mapCovered`: a box over the page, no open panel); all else runs.
+**The front page waits** (`opening.src.js`): "/" shows the whole map at rest under small lights, and a button that fills
+in eight seconds; then, or at its press, the first roll starts. A press, wheel, key or drawer ends the clock; a dot opens its page; Back and Esc lead back here. Hidden, the clock stands. No file within 1.5 s: the
+roll starts by itself, as with "Start rolling when I open the app" (Rolling settings, `rollOnOpen`; on in test mode).
+`neural_opening_shown` once a visit; `neural_roll_started` has `by`: `button`, `clock`, `auto`. Pinned by
+`front-page-waits.spec.ts`; a journey that opens "/" as a visitor takes `e2e/front-page.ts`.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the
 pick, landing at rest. **The first opening turns about its place** ("/" and a place's own page): the whole
 map glides once, unlit, till its place stands where it ends (0.9 s), then lights, named; only the
@@ -665,9 +663,9 @@ asked again as they show. A pan, pinch or drag takes the camera until the next m
 or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
 `tests/camera_opening.test.mjs`.
 
-**The introduction** (`intro*.src.js`) is the first landing on three in four new devices:
-six steps, a side, a move; the film ends in the game. The opening waits 1.5 s, then has none. The roll stands while words do;
-Skip or Esc ends it; left halfway, it resumes. An article: one line. Pinned by `introduction.spec.ts`.
+**The introduction** (`intro*.src.js`) is the first landing on 2 in 3 new devices:
+a film of six steps, a move; one group picks its side; the game. The third meets the map at rest. The opening waits 1.5 s, then has none. The roll stands while words do;
+Skip or Esc ends it; left, it resumes. An article: one line. Pinned by `introduction.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

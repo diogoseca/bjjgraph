@@ -56,9 +56,9 @@ export const controls = [
   ['back-map-mark-unread', 'back-keeps-app.spec.ts', 'computer a page closed to the bare map',
     [['let l=history.state?.ngMap,h=this._routed', 'let l=0,h=this._routed']], 'Forward'],
   ['back-map-stays-lit', 'back-keeps-app.spec.ts', 'from a page of ideas Back',
-    [['(l||h)&&(this._leaveRollForReference(),this.clearFocus())', '(l||h)&&this._leaveRollForReference()']], 'the map alone, nothing lit'],
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),this.clearFocus())', '(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1))']], 'the map alone, nothing lit'],
   ['back-session-kept', 'back-keeps-app.spec.ts', 'a practice card open in the drawer',
-    [['(l||h)&&(this._leaveRollForReference(),this.clearFocus())', '(l||h)&&this.clearFocus()']], "the drawer opened again leaves the address the map's"],
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this.setDeckOpen(!1),']], "the drawer opened again leaves the address the map's"],
   // (a step handed to the router: what the player left is over then, not when the router's page has come)
   ['back-left-game-runs-on', 'back-keeps-app.spec.ts', 'the game that was left, phone (caught|a move under way)',
     [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the game that was left does nothing more'],
@@ -68,15 +68,21 @@ export const controls = [
     [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'no game begins on the page that was left'],
   // (two ends stop the walk, the drawer's close and the roll's: without both, as when the hand-over came before them)
   ['back-left-walk', 'back-keeps-app.spec.ts', 'practice, and Back onto',
-    [['this.setDeckOpen(!1),this._legalPushNext', 'this._routed||this.setDeckOpen(!1),this._legalPushNext'], ['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
+    [['(l||h)&&(this._leaveRollForReference(),', 'l&&(this._leaveRollForReference(),']], 'the walk has nothing to go to'],
   ['back-dialog-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
-    [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closePlayConfirm(),this.setDeckOpen(!1),this._legalPushNext']], 'the dialog goes with the step'],
+    [['this.closePlayConfirm(),this.closeModalIfOpen(),this._legalPushNext', 'this.closePlayConfirm(),this._legalPushNext']], 'the dialog goes with the step'],
   ['back-question-stays', 'back-keeps-app.spec.ts', 'what stands over the page',
-    [['this.closePlayConfirm(),this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext']], 'the sheet goes with the step'],
+    [['this.closePlayConfirm(),this.closeModalIfOpen(),this._legalPushNext', 'this.closeModalIfOpen(),this._legalPushNext']], 'the sheet goes with the step'],
   ['back-drawer-stays', 'back-keeps-app.spec.ts', 'nor does it stay over the closed map',
-    [['this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext', 'this.closeModalIfOpen(),this._legalPushNext']], 'the drawer does not stay over the map'],
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this._leaveRollForReference(),']], 'the drawer does not stay over the map'],
+  // (a drawer that holds a roll, shut before the roll is left, lets it go on for an instant: a lesson and a challenge won by nobody. First the call as
+  // it stood, for a page this app opens itself; then the order where the step ends the roll, for the closed map and the router's pages)
+  ['back-drawer-wins-a-lesson', 'back-keeps-app.spec.ts', 'the drawer open over a roll that runs, and Back onto a place',
+    [['this.closeModalIfOpen(),this._legalPushNext', 'this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext']], 'the roll does not go on'],
+  ['back-drawer-shut-before-the-roll', 'back-keeps-app.spec.ts', 'the drawer open over a roll that runs, and Back onto the closed map',
+    [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this.setDeckOpen(!1),this._leaveRollForReference(),']], 'the roll does not go on'],
   ['back-legal-entry', 'back-keeps-app.spec.ts', "a legal page.s box goes",
-    [['this.setDeckOpen(!1),this._legalPushNext=!1;', 'this.setDeckOpen(!1);']], "a roll's next landing adds no entry"],
+    [['this.closeModalIfOpen(),this._legalPushNext=!1;', 'this.closeModalIfOpen();']], "a roll's next landing adds no entry"],
   ['back-answered-twice', 'back-keeps-app.spec.ts', "today.s router: the app.s answer",
     [['"popstate",()=>{o||this._step(),o=!1}', '"popstate",()=>{this._step(),o=!1}']], 'one answer, and the roll filed'],
   ['back-older-router-unheard', 'back-keeps-app.spec.ts', 'a router that asks nobody',
@@ -117,7 +123,7 @@ export const controls = [
   ['section-let-go-while-a-card-is-built', 'back-keeps-app.spec.ts', 'a section.s address at .*the moves and the video come in',
     [['?.offsetWidth&&(d=this.', '?.offsetWidth&&this.app._landEl?.dataset.readerPending!==""&&(d=this.']], 'no pass took it from there', null, 'reader.js'],
   ['section-held-over-the-next-page', 'back-keeps-app.spec.ts', 'the page a step brings after a section nobody touched',
-    [['this.root.scrollTop=this._=this.M=0', 'this.root.scrollTop=this._=0']], 'the next page stands at its top', null, 'reader.js'],
+    [['this.root.scrollTop=this._=this.T=0', 'this.root.scrollTop=this._=0']], 'the next page stands at its top', null, 'reader.js'],
   ['section-held-against-a-wheel', 'back-keeps-app.spec.ts', 'a wheel whose scroll a pass of the layout comes before',
     [['["wheel","pointerdown","keydown"]', '["pointerdown","keydown"]']], "the player's own scroll stands", null, 'reader.js'],
   ['section-held-against-a-press', 'back-keeps-app.spec.ts', 'a press on the (article.s card|map) ends',
@@ -127,7 +133,7 @@ export const controls = [
   ['section-held-against-the-bar', 'back-keeps-app.spec.ts', 'the bar ends a section',
     [['.scrollTop!==this.', '.scrollTop===!this.']], 'nothing scrolls the page after it', null, 'reader.js'],
   ['section-comes-back-with-the-pane', 'back-keeps-app.spec.ts', 'a key ends a section',
-    [['{this.M&&(this.M=this.B=0)}', '{this.M=0}']], 'nor as the pane opens', null, 'reader.js'],
+    [['{this.T&&(this.T=this.B=0)}', '{this.T=0}']], 'nor as the pane opens', null, 'reader.js'],
   ['back-listener-a-step', 'page-listeners.spec.ts', 'twelve steps the app answers',
     [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl(),this._on(document,"click",()=>{}),this._closeRoll();let l=history.state']], 'the same listeners at the same places'],
   // THE VERDICT ENDS THE EXCHANGE (v1.433.0): the cards of the place you land in come as the needle stops, and the light travels on over them.
@@ -216,6 +222,8 @@ export const controls = [
     [['(o||m&&(!this.flashcards', '(m&&(!this.flashcards']], "and the question's row in its own, in one size"],
   ['late-pin-measures-a-folded-film', 'late-film.spec.ts', '390x631 a landing held in its film.s first layout',
     [['&&!(s()>t.mh)', '&&!(s()>(t.mh??=s()))']], 'every pass after it shows the same film in the same place', null, 'reader.js'],
+  ['late-question-waits-again', 'late-film.spec.ts', '390x631 a question that stands .*put away',
+    [['&&(this._filmHold.card=', '&&!1&&(this._filmHold.card=']], 'it was on the screen in every frame'],
   ['late-film-told-by-the-article', 'late-film.spec.ts', '390x631 a move.s landing whose article opens after',
     [['=t?.pub&&t!==this.', '=!1&&t?.pub&&t!==this.']], 'its film is shown over the last place\'s article', null, 'reader.js'],
   ['late-film-not-asked-again', 'late-film.spec.ts', '390x631 a film of the place you left',
@@ -336,8 +344,9 @@ export const controls = [
     [['i=C&&o.timeStamp-C.timeStamp<500&&', 'i=0&&']], 'SECOND TAP', null, 'edge-line.js'],
   ['edge-click-goes-on', 'edge-line.spec.ts', "390x691: a finger on the number beside the hand.s switch",
     [['R&&o.detail&&(', '0&&(']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+  // (guarded twice since v1.436.11: a press the map takes keeps its click in any case, so both go here)
   ['edge-click-beside-goes-on', 'edge-line.spec.ts', "390x691: a finger just beside the number beside the hand.s switch",
-    [['j=i||E(t._pickAt(o.clientX,o.clientY)[0])', 'j=i||!t._pickAt(o.clientX,o.clientY)[1]&&E(t._pickAt(o.clientX,o.clientY)[0])']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+    [['j=i||E(t._pickAt(o.clientX,o.clientY)[0])', 'j=i||!t._pickAt(o.clientX,o.clientY)[1]&&E(t._pickAt(o.clientX,o.clientY)[0])'], ['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=j,o.stopPropagation()']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
   ['edge-under-a-button', 'edge-line.spec.ts', '390x691 /Positions/Side-Control/Top: one line',
     [[':l>12&&N(e)', ':0']], 'a number under', null, 'edge-line.js'],
   ['edge-not-packed-on-the-way', 'edge-line.spec.ts', '1280x800 /Positions/Side-Control/Top: one line',
@@ -581,10 +590,10 @@ export const controls = [
     'runs under neither arrow', [['[data-landcard].ng-landcard.ng-land-deck:not([data-land-ask]){padding-left:44px!important;padding-right:44px!important}', '[data-landcard].ng-landcard.ng-land-deck:not([data-land-ask]){padding-left:12px!important;padding-right:12px!important}']]],
   ['width4-arrows-outside-on-phone', 'card-section.spec.ts', 'at its edges \\(390x844', [],
     'Previous is on screen', [['.ng-landnav [data-land-prev]{right:auto;left:-12px}', '.ng-landnav [data-land-prev]{}']]],
-  // The phone/tablet switch at 600px is the stylesheet's own query (the reader's flush switch is equivalent there: at 599 the cap binds
-  // on both sides of it, so cardwidth-b-starts-early is a recorded non-kill under WIDTH4).
+  // The phone/tablet switch at 600px, the stylesheet's half (the reader's is cardwidth-b-starts-early, article_sections_mutants.mjs). Since v1.436.12
+  // the card at 599 is 12px from the window's edge, so an arrow outside it is off the screen, as at 390; until then it stood in a margin of 51px.
   ['width4-switch-media-early', 'card-section.spec.ts', 'at its edges \\(599x760', [],
-    'Previous stands 32px inside the face', [['@media(max-width:599px){[data-landcard]', '@media(max-width:589px){[data-landcard]']]],
+    'Previous is on screen', [['@media(max-width:599px){[data-landcard]', '@media(max-width:589px){[data-landcard]']]],
   // WIDTH5 (the owner's U154 e, 13 Nov 2026): each phone glyph in the middle of the free space on its side inside the face. Each row moves
   // one glyph 4px, or puts back the lane's 6px ride p5 shipped with (the build he saw), at one phone size each.
   ['width5-glyph-4px', 'card-section.spec.ts', 'at its edges \\(390x631', [],
@@ -1451,7 +1460,7 @@ export const controls = [
     [['&&!i._defensePressure&&!i._studyRoll&&!document', '&&!i._studyRoll&&!document']], 'a live catch has no line', null, 'reader.js'],
   ['first-line-in-a-study', 'first-line.spec.ts', 'not in a study',
     [['&&!i._studyRoll&&!document', '&&!document']], 'a study has no line', null, 'reader.js'],
-  ['first-line-in-a-story', 'first-line.spec.ts', 'not in a story: light',
+  ['first-line-in-a-story', 'first-line.spec.ts', 'not in a story: watch',
     [['&&!document.getElementById("ng-intro")', '']], 'neither the line nor its badge', null, 'reader.js'],
   ['first-line-old-badge', 'first-line.spec.ts', '1440x900 a new device reads one line',
     [['this._startHere?"Start here":"Suggested"', '"Suggested"']], 'one badge, its new word'],
@@ -1474,6 +1483,130 @@ export const controls = [
   // the reader asked for something of its own before it is there (opening-rows-wait.spec.ts, W4)
   ['reader-asked-before-it-is-there', 'opening-rows-wait.spec.ts', 'W4 the reader is refused.*1440, /\\)',
     [['if(this._reader?.interacting){this._declineLandQ', 'if(this._reader.interacting){this._declineLandQ']], 'the page stands without its reader'],
+  // the opponent's threats do not look like your moves (threats-step-back.spec.ts); the stylesheet's rows first
+  ['threat-no-veil', 'threats-step-back.spec.ts', 'computer one move of yours', [], 'its strongest text stands back', [['background:#12141f73;pointer-events:none', 'pointer-events:none']]],
+  ['threat-veil-too-thick', 'threats-step-back.spec.ts', 'phone one move of yours', [], 'its weakest text', [['#12141f73', '#12141f99']]],
+  ['threat-numbers-keep-their-colour', 'threats-step-back.spec.ts', 'computer one move of yours', [], 'its weakest text', [[':is(span:not(.ng-choice-shape),strong){color:#eef1f6!important}', ':is(span:not(.ng-choice-shape)){color:#eef1f6!important}']]],
+  ['threat-back-too-loud', 'threats-step-back.spec.ts', 'computer moves put away', [], "the shape on a card's back is as faint as it was", [[':is(span:not(.ng-choice-shape),strong)', ':is(span,strong)']]],
+  ['threat-edge-of-yours', 'threats-step-back.spec.ts', 'phone one move of yours', [], 'its lower edge is red', [['.ng-choice-card[data-opponent-threat] .ngbar{background:#ef8585}', '']]],
+  ['threat-veil-on-yours', 'threats-step-back.spec.ts', 'computer caught', [], 'yours,: at its full strength', [['.ng-choice-card[data-opponent-threat]:not(:hover,:focus-within,[data-revealed]):after', '.ng-choice-card:not(:hover,:focus-within,[data-revealed]):after']]],
+  ['threat-never-clear', 'threats-step-back.spec.ts', 'phone one move of yours', [], 'CLEAR: the threat under the pointer', [['[data-opponent-threat]:not(:hover,:focus-within,[data-revealed]):after', '[data-opponent-threat]:not(:focus-within,[data-revealed]):after']]],
+  ['threat-veil-deaf-to-the-keyboard', 'threats-step-back.spec.ts', 'computer one move of yours', [], "CLEAR: the threat with the keyboard's focus", [['[data-opponent-threat]:not(:hover,:focus-within,[data-revealed]):after', '[data-opponent-threat]:not(:hover,[data-revealed]):after']]],
+  ['threat-press-plays', 'threats-step-back.spec.ts', 'computer one move of yours', [['!t||t.threat||this._filmTheater', '!t||this._filmTheater'], ['s||r.threat||this._againGo', 's||this._againGo']], 'NOTHING: a press on a threat'],
+  ['one-move-says-sorted', 'threats-step-back.spec.ts', 'phone one move of yours', [['r[1]?"Sorted by win chance":""', '"Sorted by win chance"']], 'ONE: the line above your one move'],
+  ['one-move-says-shown', 'threats-step-back.spec.ts', 'phone one move of yours', [['this._choiceDealt.size>1?"":"none"', 'this._choiceDealt.size>0?"":"none"']], 'ONE: the line above your one move'],
+  ['one-move-in-the-plural', 'threats-step-back.spec.ts', 'phone one move of yours', [['e[1]?"Your moves":"Your move"', '"Your moves"']], 'ONE: the line above your one move'],
+  ['one-move-no-way-back', 'threats-step-back.spec.ts', 'computer moves put away', [['this._hideMoves()||this._choiceDealt.size>1', 'this._choiceDealt.size>1']], 'ONE: with moves put away'],
+  // the index begins with the moves and goes up with the page; the air before the opponent's threats (index-beside-moves.spec.ts)
+  ['index-from-the-top', 'index-beside-moves.spec.ts', 'LEVEL 1440x900', [['y=E+j+10,', 'y=0,']], 'the index begins with the row', null, 'reader.js'],
+  ['index-over-the-legend', 'index-beside-moves.spec.ts', 'LEVEL 1440x900', [['class="ng-legend"', 'class="ng-legend" data-map-foot="1"']], "it ends 12 px over the window's foot"],
+  ['index-past-the-search', 'index-beside-moves.spec.ts', 'UP: .*own pass', [['Math.max(0,Math.round(L-t.scrollTop))', 'Math.round(L-t.scrollTop)']], 'it stands under the search', null, 'reader.js'],
+  ['index-short-once-up', 'index-beside-moves.spec.ts', 'UP: .*own pass', [['"--up":L,transform:"translateY("+S+"px)","max-height":Math.max(44,Math.min(B,...m("[data-map-foot]","top",0))-12-x-S)', '"--up":L,transform:"translateY("+S+"px)","max-height":Math.max(44,Math.min(B,...m("[data-map-foot]","top",0))-12-x-L)']], 'under the search every entry is seen', null, 'reader.js'],
+  ['index-tied-to-another-way', 'index-beside-moves.spec.ts', 'UP: .*tied to its scroll', [['"--up":L,', '"--up":L-40,']], 'no frame parts it from the row', null, 'reader.js'],
+  ['index-only-beside-a-row', 'index-beside-moves.spec.ts', 'NONE: with the moves put away', [['y=E+j+10,I&&X(', 'this.app._handShown()&&(y=E+j+10),I&&X(']], 'its title is level with the message', null, 'reader.js'],
+  ['index-moves-the-notice-at-rest', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', 'n.hidden?']], 'where it stands without an index', null, 'reader.js'],
+  ['index-under-the-notice', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', '!0?']], 'the two do not touch', null, 'reader.js'],
+  // the second press of two on one spot of the index (v1.436.10): the map's half, another entry's half, only where the index stood, only for 0.6 s
+  ['index-twice-to-the-map', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['||this._reader?.indexLeft(t)}', '}']], 'ms after the first the second did nothing'],
+  ['index-twice-to-an-entry', 'index-beside-moves.spec.ts', '1440x520, mouse.*the second meets another entry', [['if(this.indexLeft(h)&&b!=w.link&&', 'if(!1&&b!=w.link&&']], 'ms after the first the second did nothing', null, 'reader.js'],
+  ['index-twice-takes-the-whole-map', 'index-beside-moves.spec.ts', 'a press on the map elsewhere closes the page', [['t.timeStamp-e.t<600&&t.clientX>=i.left&&t.clientX<=i.right&&t.clientY>=i.top&&t.clientY<=i.bottom', 't.timeStamp-e.t<600']], '300 ms after a press in the index', null, 'reader.js'],
+  ['index-twice-for-good', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['t.timeStamp-e.t<600', 't.timeStamp-e.t<6e5']], '700 ms after it a press there closes the page', null, 'reader.js'],
+  ['threats-air-as-before', 'index-beside-moves.spec.ts', 'AIR 1440: a place', [['display:flex;gap:18px;align-items:flex-end;', 'display:flex;gap:12px;align-items:flex-end;']], '18 px between yours and theirs'],
+  ['threats-air-as-before-on-a-phone', 'index-beside-moves.spec.ts', 'AIR 390: a place', [], '18 px between yours and theirs', [['.ng-optionrow{padding-top:10px!important;', '.ng-optionrow{gap:9px!important;padding-top:10px!important;']]],
+  // v1.436.12: from 521 to 599px the column under the row of moves is as wide as the row, and its text as wide as its card
+  ['phone-column-kept-at-496', 'stacked-width.spec.ts', 'under 600px the video, the question and every section',
+    [['h.width<1024&&(Q?496:600)', 'h.width<1024&&496']], 'the video begins where the row does', null, 'reader.js'],
+  ['phone-column-text-kept-at-46ch', 'stacked-width.spec.ts', 'under 600px the video, the question and every section',
+    [['.ng-section-body article{max-width:none}', '.ng-section-body article{}']], "every section's text has 14px on both sides", null, 'reading.css'],
+  // ...and who gets as far as an article's sections is counted once a visit (`seeSection`)
+  ['section-seen-every-time', 'section-seen.spec.ts', "390x691 a place's sections count once a visit",
+    [['Me=!0,this.seeing.disconnect(),this.app.track("neural_section_seen"', 'this.app.track("neural_section_seen"']], 'once a visit', null, 'reader.js'],
+  ['section-seen-under-the-screen', 'section-seen.spec.ts', "390x691 a place's sections count once a visit",
+    [['{root:this.root,rootMargin:"0px 0px -60px"}', '{root:this.root,rootMargin:"0px 0px 4000px"}']], 'nothing while they are', null, 'reader.js'],
+  ['section-seen-of-places-only', 'section-seen.spec.ts', 'a page of ideas, whose sections are in view at once',
+    [['Submissions|Principles|Learning|Systems)\\//.exec', 'Submissions)\\//.exec']], 'one, by its own kind', null, 'reader.js'],
+  // v1.436.11 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
+  ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
+    [['!!p._onMap&&!!this.coarse?.matches', '!1']], 'a position: no scroller lets the finger through', null, 'reader.js'],
+  ['touchscroll-ground-dead', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
+    [['if(!v&&!this._onMap(_.target)){for(let S of', 'if(!v){for(let S of']], 'the map went with the finger, across'],
+  ['touchscroll-ground-pans-the-article', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
+    [['overflow:clip;touch-action:none', 'overflow:clip']], 'the article has not moved', null, 'reading.css'],
+  // what the column's parts hear, the column does not: heard there, a press or the wheel on the ground is reading too...
+  ['touchscroll-ground-is-reading', 'touch-scroll.spec.ts', 'in a roll a finger on the map between the cards',
+    [['this.articleEl])for(let i of["wheel"', 'this.articleEl,this.root])for(let i of["wheel"']], 'nobody has begun to read', null, 'reader.js'],
+  ['touchscroll-wheel-is-reading', 'touch-scroll.spec.ts', 'the wheel over the map between the cards',
+    [['this.articleEl])for(let i of["wheel"', 'this.articleEl,this.root])for(let i of["wheel"']], 'the map is pulled smaller', null, 'reader.js'],
+  // ...and a column that answers a press itself, by a listener or as a tab stop, keeps the finger that came down beside the star or Search
+  ['touchscroll-column-hears-the-click', 'touch-scroll.spec.ts', 'beside a control over the map, 390x691',
+    [['this.articleEl])I(s,"click"', 'this.articleEl,this.root])I(s,"click"']], 'fingers are', null, 'reader.js'],
+  ['touchscroll-column-is-a-tab-stop', 'touch-scroll.spec.ts', 'beside a control over the map, 768x1024',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'fingers are', null, 'reader.js'],
+  // (the star does not hang on that: its place on the ground is nearer than the column. Without the place no finger finds the star at all)
+  ['touchscroll-ends-a-roll-beside-the-star', 'touch-scroll.spec.ts', 'a finger 6 px right of the star opens it',
+    [['s=e.hasAttribute("data-takes-touch")?[', 's=!1?[']], 'the roll goes on where it was', null, 'reader.js'],
+  ['touchscroll-ends-a-roll-beside-search', 'touch-scroll.spec.ts', 'a finger 6 px below Search opens it',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'the roll goes on where it was', null, 'reader.js'],
+  ['touchscroll-ground-takes-the-keyboard', 'touch-scroll.spec.ts', 'a tap on a place between the cards',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'the column has not taken the keyboard', null, 'reader.js'],
+  // (a story keeps every press to itself at the window: the column may be no tab stop then either, or it has the keys when the story is over)
+  ['touchscroll-keyboard-after-a-story', 'introduction.spec.ts', 'on a phone pick: a newcomer goes from the landing',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], "the keys are the page's, as after a Skip", null, 'reader.js'],
+  // the star stands on the map, under the column: it has its place on the ground, over itself, wherever it goes and only while it is there
+  ['touchscroll-star-not-handed-on', 'seat-star.spec.ts', "390x631 touch, a fresh visitor a press on the seat's star opens the list menu",
+    [['this.starDown===i&&i.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
+  ['touchscroll-star-place-astray', 'touch-scroll.spec.ts', "nothing lies under the column's ground but the map and its stars",
+    [[';border-radius:${i.style.borderRadius};transform:${i.style.transform}`', ';border-radius:${i.style.borderRadius}`']], 'a control a finger can no longer reach', null, 'reader.js'],
+  ['touchscroll-star-place-waits-for-a-frame', 'touch-scroll.spec.ts', 'the star has its place as soon as the column takes the finger',
+    [['ot&&this.stars(),', '']], 'the column has just taken the finger', null, 'reader.js'],
+  ['touchscroll-star-place-goes-with-the-column', 'touch-scroll.spec.ts', 'the star has its place as soon as the column takes the finger',
+    [['`top:${-parseFloat(e.style.top)}px;', '`top:-72px;']], 'the column has gone down, the star has not', null, 'reader.js'],
+  // ...and it is a control to Safari, which would lose some of its taps otherwise
+  ['touchscroll-star-place-no-control', 'touch-scroll.spec.ts', "the star's place is a control to Safari",
+    [['{role:"button","data-star-for"', '{"data-star-for"']], 'Safari sends its click at once', null, 'reader.js'],
+  // ...the pointer over that place is over the star: a hovered pair keeps it
+  ['touchscroll-star-lost-under-the-mouse', 'touch-scroll.spec.ts', 'a mouse goes from a pair to its star',
+    [['closest?.("[data-seat-star],[data-star-for]")', 'closest?.("[data-seat-star]")']], 'its star is still there under the mouse'],
+  // ...only the star that was pressed is clicked, and none that a roll has taken away from under the finger
+  ['touchscroll-star-not-the-pressed-one', 'touch-scroll.spec.ts', 'a star that comes under a finger which pressed a place',
+    [['this.starDown===i&&i.click()', 'i.click()']], 'the star has not been clicked', null, 'reader.js'],
+  ['touchscroll-star-gone', 'touch-scroll.spec.ts', 'a star taken off the page while the finger lies on it',
+    [['s.includes(i.star)||i.remove()', '0']], 'no menu came for a star that is gone', null, 'reader.js'],
+  // ...and not where the map takes no press just then: the second tap of two on an index entry, the index gone from under it
+  ['touchscroll-star-where-the-map-waits', 'touch-scroll.spec.ts', 'the second tap of two on an entry does not reach a star',
+    [['this.starDown=!t._mapWaits?.(s)&&s.target.star', 'this.starDown=s.target.star']], '300 ms after the first the second did nothing', null, 'reader.js'],
+  // a place in the finger's reach beside a control has the whole press, the click too
+  ['touchscroll-place-and-search-both', 'touch-beside-control.spec.ts', 'a place 6 px beside Search takes its own tap',
+    [['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=j,o.stopPropagation()']], 'the place is opened, and only it', null, 'edge-line.js'],
+  // ...but not while the map takes no press: the click is all that tap can do then
+  ['touchscroll-place-while-the-map-waits', 'touch-beside-control.spec.ts', 'a place 6 px beside Search leaves the tap to Search',
+    [['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=1,o.stopPropagation()']], 'the search opens, and the place does not', null, 'edge-line.js'],
+  // before its first layout the ground has no size: the column itself would lie over the map
+  ['touchscroll-column-before-its-ground', 'touch-scroll.spec.ts', 'the column takes the finger only once its ground is there, at /Positions/Mount',
+    [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
+  ['touchscroll-ground-scrolls-away', 'touch-scroll.spec.ts', 'on a tablet far down the article',
+    [['display:block;position:sticky;top:0', 'display:block;position:relative;top:0']], "bare map is seen inside the column's box", null, 'reading.css'],
+  // THE FRONT PAGE WAITS (v1.437.0): what ends the clock, the one roll, the way back, the flight, and no dead page without its file
+  ['opening-clock-goes-on', 'front-page-waits.spec.ts', 'ENDS 390x631 a drag of the map',
+    [['{b=w.hidden=!0,f.pause()}', '{w.hidden=!0}']], 'no roll begins', null, 'opening.js'],
+  ['opening-clock-deaf-to-keys', 'front-page-waits.spec.ts', 'ENDS 1440x900 a key',
+    [['"touchstart","wheel","keydown"]', '"touchstart","wheel"]']], 'no roll begins', null, 'opening.js'],
+  ['opening-clock-beside-a-drawer', 'front-page-waits.spec.ts', 'ENDS 390x631 the drawer',
+    [['t.deckOpen||t.modalRef.current?.style.display==="flex"', '0']], 'no roll begins', null, 'opening.js'],
+  ['opening-clock-out-of-sight', 'front-page-waits.spec.ts', 'OUT OF SIGHT it stands still',
+    [['b||d==null||document.hidden?', 'b||d==null?']], 'out of sight the clock stands', null, 'opening.js'],
+  ['opening-second-press-waits-for-back', 'front-page-waits.spec.ts', '390x631 PRESS:',
+    [['a&&(m(),u=e)};f.onfinish=()=>', 'm(),u=e};f.onfinish=()=>']], 'Back: nothing begins by itself', null, 'opening.js'],
+  ['opening-flight-from-the-middle', 'front-page-waits.spec.ts', '1440x900 PRESS:',
+    [['{by:u,x:e+(t.camTarget._paneFraction||0)*n,y:o}', '{by:u}']], 'FLIGHT: no jump', null, 'opening.js'],
+  ['opening-two-play-marks', 'front-page-waits.spec.ts', '390x631 LOOK:',
+    [['a?"M4 8h11v12H4zM8 8V4h11v12h-4":G', 'G']], 'one play mark while the button stands', null, 'opening.js'],
+  ['opening-tap-after-a-flick-lost', 'front-page-waits.spec.ts', 'FLICK: the button starts the roll',
+    [['e.pointerType!=="mouse"&&d.contains(', '!1&&d.contains(']], 'a tap right after a flick starts the roll', null, 'opening.js'],
+  ['opening-lift-beside-the-button', 'front-page-waits.spec.ts', 'SLIDE: a finger that comes down',
+    [['d.contains(document.elementFromPoint(e.clientX,e.clientY))&&', '']], 'a finger lifted beside the button starts nothing', null, 'opening.js'],
+  ['opening-dead-without-its-file', 'front-page-waits.spec.ts', 'NO FILE: the roll starts by itself',
+    [['this._introHold=l=>l<gr,import(this._appAsset(r?"intro.js":"opening.js"))', 'this._introHold=l=>!0,import(this._appAsset(r?"intro.js":"opening.js"))']], 'the hand comes'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
@@ -1483,7 +1616,7 @@ export const ownWords = message => {
   return said.split(/\n\s*(?=expect\()/)[0]
 }
 /** the app with a row's edits made, and the stylesheet with its own; throws when one matches nothing, or more than one place */
-export const mutate = ([name, , , edits, , cssEdits], source, css) => {
+export const mutate = ([name, , , edits, , cssEdits, late], source, css) => {
   const css1 = (text, [from, to]) => {
     if (text.split(from).length !== 2) throw Error('the stylesheet target matches ' + (text.split(from).length - 1) + ' places: ' + from)
     return text.replace(from, () => to)
@@ -1493,7 +1626,8 @@ export const mutate = ([name, , , edits, , cssEdits], source, css) => {
     // D-354: a mutant that does not parse never boots; its run waited out the 240s timeout, orphaned
     // the private server, and every later baseline read red on the busy port. Refuse it here instead.
     // (a late file is an ES module: its one closing `export {…}` is no part of a script)
-    if (edits.length) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
+    // (...and a late STYLESHEET, reading.css, is no script at all: v1.436.11)
+    if (edits.length && !late?.endsWith('.css')) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
     return { app: mutant, css: cssEdits ? cssEdits.reduce(css1, css) : null }
   } catch (e) { throw Error(name + ': ' + e.message) }
 }
@@ -1536,7 +1670,7 @@ function run() {
     for (const [name, spec, grep, edits, claim, cssEdits, late] of controls.filter(([n]) => !only || only.test(n))) {
       const base = baseline(spec, grep)
       if (cssEdits && !cssOriginal) throw Error(name + ': a stylesheet control needs NEURAL_MUTANT_CSS')
-      const target = fileOf(late), { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits], files.get(target).toString(), cssOriginal?.toString())
+      const target = fileOf(late), { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits, late], files.get(target).toString(), cssOriginal?.toString())
       if (css) writeFileSync(cssPath, css)
       writeFileSync(target, mutant)
       const report = resolve(out, name + '.json')

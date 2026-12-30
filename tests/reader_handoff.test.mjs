@@ -118,7 +118,7 @@ function fixture(adopted = true) {
   r.root.getBoundingClientRect = () => ({ top: +parseFloat(r.root.style.top), bottom: 750 });
   r.game = node({ height: adopted ? "626.75px" : "0px" });
   r.game.getBoundingClientRect = () => ({ top: parseFloat(r.root.style.top) - r.root.scrollTop, height: parseFloat(r.game.style.height) });
-  r.articleEl = node(); r.mediaHome = node(); r.sections = [];
+  r.articleEl = node(); r.mediaHome = node(); r.ground = node(); r.sections = [];
   r.articleEl.getBoundingClientRect = () => ({ left: 12, right: 378, width: 366 });
   // D-338: the closed-part labels, Moves first; an open part hides its label.
   // v1.253.0 (#354's round-7 review): every layout pass paints a part's label, row and aria from one answer, so each carries its toggle.

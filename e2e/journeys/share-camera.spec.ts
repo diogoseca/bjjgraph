@@ -142,7 +142,7 @@ const canvasPoint = (page: Page) =>
     for (const y of [150, 190, 230, 270, 310, 120, 100]) {
       for (const x of [370, 350, 195, 120, 270, 60, 330]) {
         const at = document.elementFromPoint(x, y);
-        if (at && at.tagName === "CANVAS") return { x, y };
+        if ((window as any).__neural._onMap(at)) return { x, y };
       }
     }
     return null;
@@ -314,8 +314,8 @@ test("a drag hands the camera straight back to the user — the app never fights
   const from = await canvasPoint(page);
   expect(from, "a point where the graph itself is hit-testable").not.toBeNull();
   await page.mouse.move(from!.x, from!.y);
-  expect(await page.evaluate(p => document.elementFromPoint(p.x, p.y)?.tagName, from!),
-    "the measured canvas point still owns pointerdown after hover").toBe("CANVAS");
+  expect(await page.evaluate(p => (window as any).__neural._onMap(document.elementFromPoint(p.x, p.y)), from!),
+    "the measured point of the map still owns pointerdown after hover").toBe(true);
   await page.mouse.down();
   for (let i = 1; i <= 6; i++) await page.mouse.move(from!.x - i * 18, from!.y + i * 8);
   await page.mouse.up();

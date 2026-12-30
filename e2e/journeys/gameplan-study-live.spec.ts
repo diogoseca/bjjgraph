@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { verifySharedCoreArtifact, isSharedCoreRequest, type SharedCoreArtifact } from '../fixtures/game-worker-core';
 import { journey, masterListSeam } from '../dsl';
+import { pressStart } from '../front-page';
 
 let sharedCore: SharedCoreArtifact;
 
@@ -68,6 +69,7 @@ async function boot(page: Page) {
     return route.abort();
   });
   await page.goto('/', { waitUntil: 'domcontentloaded' });
+  await pressStart(page);
   await expect(page.locator('[data-tech]').first()).toBeVisible({ timeout: 45_000 });
   await expect.poll(() => page.evaluate(() => {
     const a = (window as any).__neural;

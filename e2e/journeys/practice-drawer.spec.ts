@@ -142,7 +142,7 @@ test("PD2: 1440×900 each card's technique is flown to the free map beside the d
     const key = s.keys[s.idx], m = a._seatMember(i, key.endsWith("|Bottom") ? "bottom" : "top"), p = a.pairMid(a.nodes[m]), t = a.rollCamTarget(p, false, m), kt = a.W / t.vw;
     const off = Math.round(Math.hypot((p.x - t.cx) * kt - (p.x - a.cam.cx) * k, (p.y - t.cy) * kt - (p.y - a.cam.cy) * k));
     return { key, idx: s.idx, x, y, W: innerWidth, H: innerHeight, right: Math.round(d.right), off,
-      map: !!top && top === a.canvasRef.current, ringed: a._lastSessionRings ? a._lastSessionRings.set : null, m, node: i };   // (RINGS1: the frame's own set)
+      map: !!top && a._onMap(top), ringed: a._lastSessionRings ? a._lastSessionRings.set : null, m, node: i };   // (RINGS1: the frame's own set)
   });
   const seen: number[] = [];
   for (const step of [0, 1]) {

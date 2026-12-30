@@ -133,6 +133,8 @@ function faces(type, title) {
 // Thirty and eleven call sites; the bundle shortens locals but keeps a property name whole, and the deferred cap is exact.
 const rect = el => el?.getBoundingClientRect();
 const listen = (el, ...args) => el.addEventListener(...args);
+// `neural_section_seen` has been sent (`seeSection`). This file is loaded once a page load, so once a visit, whatever the app does with its reader.
+let sectionSeen = false;
 function element(tag, attrs = {}, text = "") {
   const node = document.createElement(tag);
   for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
@@ -354,13 +356,31 @@ class Reader {
     const slug = document.body.dataset.slug;
     if (slug && document.querySelector("article")) this.cache.set(cleanPath("/" + slug), this.extract(document));
     this.root = app._readerEl = element("section", { class: "ng-reader", "aria-label": "Reading", "data-reader": "", tabindex: "-1" });
-    this.root.style.pointerEvents = "none";
+    // WHO TAKES A PRESS IN THE COLUMN (v1.436.11, issue 583). The map is seen, and pressed, between the column's cards, so the column let every
+    // press through (`pointer-events: none`) and its parts took theirs back. An iPhone's Safari gives a swipe to a scroller only if the scroller
+    // itself takes presses: a finger on the article's text moved nothing, and once the moves and the video (layers of their own, which it does
+    // scroll by) had left the screen the page stood still. SO ON A TOUCH SCREEN THE COLUMN TAKES PRESSES (`data-takes-touch`, written by the
+    // layout, from the first one on), and what lies under its cards is `ground`, whose presses are the map's: a tap, a drag, a pinch, the wheel
+    // (`_onMap`, app.src.jsx). Not a layer of its own for the text: whether such a layer is kept is Safari's to decide, not ours. A mouse is as it was.
+    // NEITHER THE GROUND NOR THE COLUMN ANSWERS A PRESS ITSELF. A finger is wide, and the browser gives one that comes down a few pixels beside a
+    // small control to the control, but only while what it really hit is no press target nearer than something that holds them both. Over the
+    // canvas that is the wrap. With a click listener on the column, or a tab stop, it was the column: a finger beside the star or Search pressed the
+    // bare map, the page closed and a roll under way was over. So the column's listeners are on its PARTS (below), never on it, and on a touch
+    // screen it is no tab stop (the layout; it was the article's text and the game that took the keyboard anyway): touch-scroll.spec.ts.
+    // (That is Chromium. An iPhone gives the PRESS to the finger's own point always and only the CLICK to a control near it, measured in its
+    // simulator, 30 Dec 2026: there a finger 4 to 8 px beside Search presses the bare map and opens the search, with this ground as without it.
+    // With a listener on the column the click was lost as well.)
+    this.ground = element("div", { class: "ng-reader-ground", "aria-hidden": "true" });
+    this.coarse = matchMedia("(pointer:coarse)");
     // Clicking question text gives subsequent keys to the game, rather than
     // the reading root's native document-key path.
     this.game = element("div", { class: "ng-reader-game", tabindex: "-1" });
     this.mediaHome = element("div", { class: "ng-reader-media-home", "data-land-media-slot": "" });
     this.articleEl = element("div", { class: "ng-reader-article" });
-    this.root.append(this.game, this.articleEl);
+    this.root.append(this.ground, this.game, this.articleEl);
+    // whose star the press under way began on (`stars`): only that one is clicked, not one the camera has brought under the finger since, and none
+    // where the map takes no press just now (`_mapWaits`: a hand is coming there, the index has just left)
+    app._on(app.wrapRef.current, "pointerdown", (event) => { this.starDown = !app._mapWaits?.(event) && event.target.star; }, true);
     // These controls exist before any article fetch finishes. A late title or
     // prose response must not insert a new toolbar above a live answer.
     // D-338 removed Focus on reading and Browse (the logo opens the same Explore pane).
@@ -386,8 +406,9 @@ class Reader {
     // hears the first sentence too (a region inserted with its text is often missed).
     this.live = element("div", { role: "status", class: "ng-sr-only" });
     app.wrapRef.current.append(this.live);
-    for (const type of ["wheel", "touchstart", "pointerdown", "focusin"]) {
-      listen(this.root, type, (event) => {
+    // (on the column's parts, never on the column: `ground`, above. The head stands in one of the two, or beside them)
+    for (const part of [this.head, this.game, this.articleEl]) for (const type of ["wheel", "touchstart", "pointerdown", "focusin"]) {
+      listen(part, type, (event) => {
         // Paging can replace the target before this event bubbles. Its original
         // path still identifies game input, even after that target is detached.
         // The Videos section lives in the game flow (D-338) but is reading, not play.
@@ -413,7 +434,7 @@ class Reader {
     // G2 for the article (v1.435.0): a question taken up scrolls into view, the article with it, so the second click of a double click on "Answer for
     // Points" lies on the text beside or under the card, and a link there took the player away from the question just opened. It waits as the map does.
     listen(this.articleEl, "click", (event) => { if (app._landTapGuard("land")) { event.preventDefault(); event.stopPropagation(); } }, true);
-    listen(this.root, "click", (event) => this.link(event));
+    for (const part of [this.head, this.game, this.articleEl]) listen(part, "click", (event) => this.link(event));
     // The reader's place survives the browser's clamp. When the scrollport grows for a moment (the
     // pane opening moves the bottom reservation) the shorter maximum clamps scrollTop to the new end;
     // that scroll is not the reader's, so the place is kept and layoutNow restores it once the
@@ -437,6 +458,42 @@ class Reader {
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
   gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAct && path.includes(this.meterAct); }
+  /** THE STAR BESIDE A PLACE'S NAME STANDS ON THE MAP, SO UNDER THIS COLUMN (plane 3, the column's is 5), and under its ground no finger finds it. So each
+   *  star has its place ON the ground, over itself and as large, and under the cards as the star is: the browser meets it there, a few pixels beside
+   *  it too, and its click is the star's. The app calls this whenever it has placed its stars (`_syncSeatStars`), the layout when the column moved.
+   *  (`star`: read by the press, in the constructor. A star that is gone takes its place with it, also from under a finger.)
+   *  `role: button` IS FOR SAFARI, not for a reader (the ground is aria-hidden, and the star itself is the button the keys and a screen reader find).
+   *  On an iPhone it clicks a form control, or what has a control's role, at once; on any other element it waits 32 ms and watches the page, and if
+   *  anything appears meanwhile it takes the tap for a pointer passing over and sends no click (`nodeTriggersFastPath`, WebKit's WebPageCocoa.mm).
+   *  Not a `<button>`: that would take the keyboard at a press, and be met by every rule for the column's buttons. */
+  stars() {
+    const { ground, root } = this, stars = root.hasAttribute("data-takes-touch") ? [...this.app._seatStarButtons?.values() || []] : [];
+    for (const at of [...ground.children]) if (!stars.includes(at.star)) at.remove();
+    for (const star of stars) {
+      let at = [...ground.children].find((el) => el.star === star);
+      if (!at) {
+        ground.append(at = element("i", { role: "button", "data-star-for": star.dataset.seatStar })); at.star = star;
+        listen(at, "click", () => { if (this.starDown === star) star.click(); });
+      }
+      const css = `top:${-parseFloat(root.style.top)}px;width:${star.style.width};height:${star.style.height};border-radius:${star.style.borderRadius};transform:${star.style.transform}`;
+      if (at.css !== css) at.style.cssText = at.css = css;
+    }
+  }
+  /** WHO GETS AS FAR AS AN ARTICLE'S SECTIONS (v1.436.12): `neural_section_seen`, once a visit, with the kind of page and nothing else (docs/SEO.md).
+   *  Seen is: 60px of them, the first one's head, in the reader's window for a second. The second because a page draws its article before its moves and
+   *  its video, which then stand over it and push it under the first screen: that counts nobody. It is this file's own, no byte of the first download. */
+  seeSection() {
+    const type = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\//.exec(this.path)?.[1].toLowerCase();
+    this.seeing?.disconnect(); clearTimeout(this.seen);
+    if (sectionSeen || !type || !window.IntersectionObserver) return;
+    this.seeing = new IntersectionObserver(all => {
+      clearTimeout(this.seen);
+      if (all.pop().isIntersecting) this.seen = setTimeout(() => {
+        sectionSeen = true; this.seeing.disconnect(); this.app.track("neural_section_seen", { node_type: type });
+      }, 1000);
+    }, { root: this.root, rootMargin: "0px 0px -60px" });
+    this.seeing.observe(this.body);
+  }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -553,6 +610,7 @@ class Reader {
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
       this.layoutNow();
+      this.seeSection();
       if (url.hash) {
         // v1.435.8: THE SECTION AN ADDRESS ASKED FOR IS HELD WHERE IT WAS BROUGHT (`layoutNow`). The page goes there first; its moves, its question and its video come in
         // above it a second or three later and took it down by 479 to 876px, by a link to a section of another page and by a step onto one. It is a piece of the
@@ -898,7 +956,16 @@ class Reader {
     // Ambient state (z:6), outside the native scrollport. Its inline hit surface
     // is named separately in attachInput: pointerdown must not capture the wrap.
     contents.style.pointerEvents = "auto";
-    listen(contents, "click", event => this.link(event));
+    // THE SECOND PRESS OF TWO ON ONE SPOT IS THE FIRST ONE'S (v1.436.10). A press on an entry moves the page, and the index with it, in the same
+    // moment: what comes under a pointer that has not moved is the map, where a press closes the page, or another entry (the list
+    // scrolls inside itself too, `syncIndex`). The index stood still until now, so the second press met the entry of the first. So for 0.6 s after a press in it (`pressed`) the place the index has just left takes no
+    // press for the map (`indexLeft`, which `_mapWaits` asks), and another entry come under the same spot takes none either.
+    listen(contents, "click", event => {
+      const p = this.pressed, link = event.target.closest("a");
+      if (this.indexLeft(event) && link != p.link && Math.hypot(event.clientX - p.x, event.clientY - p.y) < 24) { event.preventDefault(); event.stopPropagation(); return; }
+      if (event.detail) this.pressed = { t: event.timeStamp, x: event.clientX, y: event.clientY, link, box: rect(contents) };   // (a key's press has no spot)
+      this.link(event);
+    });
     listen(contents, "scroll", () => this.indexFade(), { passive: true });
     for (const type of ["wheel", "touchstart", "focusin"]) listen(contents, type, event => {
       this.readingInteraction(); event.stopPropagation();
@@ -1576,6 +1643,11 @@ class Reader {
     }
     if (best && best !== this.indexBest) { this.indexBest = best; c.scrollTop = best.offsetTop - c.clientHeight / 2 + best.clientHeight / 2; }
   }
+  /** Is this press where the index stood when it was pressed, 0.6 s ago or less? (`pressed`; the events' own clock, which a busy page does not stretch) */
+  indexLeft(e) {
+    const p = this.pressed, b = p?.box;
+    return !!b && e.timeStamp - p.t < 600 && e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom;
+  }
   // UXLAB #88: the index scrolls with no scrollbar, so an edge fades only while there is more of it that way: "t" above, "b" below
   // (reading.css). Read on the index's own scroll and after each layout of its band; it writes one attribute and nothing else.
   indexFade() {
@@ -1754,7 +1826,7 @@ class Reader {
     // DASH-R4: locals for repeated element reads pay for the review fixes because the bundle shortens
     // locals but keeps property names whole. These elements are set once, in the constructor.
     const root = this.root, art = this.articleEl, game = this.game, home = this.mediaHome, toc = this.contents, tools = this.tools;
-    let keep, was;
+    let keep, was, seat, rest = 0;
     const style = (el, key, value, priority = "") => {
       // One numeric-to-px boundary keeps all geometry writes and their equality
       // guard identical, without repeating the unit conversion at every call.
@@ -1822,14 +1894,16 @@ class Reader {
       // a tile's text is 468px, 70 characters of the body text at its measured 6.68px each (Plus Jakarta Sans, 16px), and at 600px the
       // deck's outside arrows have exactly their 52px. Each keeps its own phone width under the cap, so a phone is unchanged. The cap
       // also keeps the grid under 660px, so the article is one column and the stage stacks until 1,024px, where nothing changes.
-      const cap = free.width < 1024 && 496;
       // U110 a: the Moves row shares the column's edges wherever the stacked box binds, from 600px free (the cap), so on a
       // phone-sized screen from 600 to 640px too. Under 600px a phone keeps its full-width tray.
       const flush = this.trayFlush = W > 640 || free.width >= 600;
+      // v1.436.12: and only there does the cap bind. Under 600px free the row runs from 12px and off the window, and a column kept at 496 stood
+      // narrower than the row over it (32 to 528 under 12 to 552 at 559): there every part is the window less the row's 12px sides, up to 599.
+      const cap = free.width < 1024 && (flush ? 496 : 600);
       // WIDTH4 (owner, 2026-11-12 18:18, on a phone: "it still doesnt look as wide as the choices row and as other sections in the
-      // article"): under 600px free the grid takes the Moves row's width, the viewport less the row's own 12px gutters, under the same
-      // cap, so on a phone the moves, the question, the film and the article's tiles share one box (12-378 at 390), and where the cap
-      // binds (528 to 599px) the question, the film and the tiles share U110 a's 496px box. WAS: the viewport less 64 (32-358 at 390,
+      // article"): under 600px free the grid takes the Moves row's width, the viewport less the row's own 12px gutters,
+      // so on a phone the moves, the question, the film and the article's tiles share one box (12-378 at 390, 12-547 at 559;
+      // from 521 to 599px the 496px cap still bound them until v1.436.12). WAS: the viewport less 64 (32-358 at 390,
       // 20px inside the moves on each side). The 24 is the phone stylesheet's `.ng-optionrow:not([data-flush])` padding, 12px a side,
       // as a constant: reading it costs 55B the deferred set does not have. card-section.spec.ts measures the row's content box and the
       // face against each other at 390 and 360, so the two cannot part silently.
@@ -1846,6 +1920,13 @@ class Reader {
       // With the shelf retired (U114 a) nothing else reserves the bottom: the article runs to the fold (owner, 2026-11-09).
       const end = H - (chrome?.bottomReserve ?? a._readerReserve(lane));
       for (const [key, value] of Object.entries({ left: 0, top, width: W, height: Math.max(80, end - top) })) style(root, key, value);
+      // the ground is as large as the window onto the column and stays there (sticky): it takes no room of its own
+      style(this.ground, "height", Math.max(80, end - top)); style(this.ground, "margin-bottom", -Math.max(80, end - top));
+      // ...and only now may the column take the finger: before its ground has a size it would lie over the map itself, and the map be dead. An app
+      // from before v1.436.11 cannot tell the ground from the column: there the column never takes it, and all is as it was
+      const touch = !!a._onMap && !!this.coarse?.matches;
+      if (touch !== root.hasAttribute("data-takes-touch")) { root.toggleAttribute("data-takes-touch", touch); if (touch) root.removeAttribute("tabindex"); else root.tabIndex = -1; }
+      if (touch) this.stars();
       // Contents never participates in the column's width or centre calculation.
       style(art, "width", Math.min(680, free.width - 24));
       style(art, "margin-left", Math.max(12, free.center - parseFloat(art.style.width) / 2));
@@ -1910,19 +1991,20 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band, 12px under the lowest control at the
-        // top of the map's left column (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
-        // (`[data-map-foot]`: the map's own controls in a corner join by carrying the attribute, and call `_reader.layout()` when they
-        // show, hide or move). TOCR1 (2026-12-17): on the RIGHT it keeps that top ("the same top"): the drawer button and search are
-        // read wherever the index stands, when painted (the drawer, open, hides both, and the band then starts at the reader's own
-        // top, as it did on the left beside the open drawer). Its foot is the right corner's control: the legend (`.ng-legend`: its
-        // key's place, its box kept whether the key shows or not; WINBAR3 took the win bar from under it), which steps up over a share cue (updateUiShift,
-        // its one writer, which asks for this layout through `_layoutLandHorizontal` before it steps the legend; the layout runs on
-        // the next animation frame, so it reads the step: an explicit call after the step changed nothing, TOCR1's mutant M5).
-        // Only a foot control that is painted and stands over the index's x-range counts (the bottom-left player no longer does);
-        // with none, the band runs from its top to the reader's end. The rows scroll inside the band (reading.css: no scrollbar,
-        // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
-        // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
+        // THE INDEX BEGINS WHERE THE PAGE BEGINS UNDER THE MAP (v1.436.10; before it hung from the search whatever stood below, UXLAB #88). At rest
+        // its title is on the line of the moves' title (`rest`, the row's own place and 10px, said by `placeHand`, with a row or without
+        // one: the first thing under the map stands there then). It goes up with the page and stays 12px under the lowest control at the top of
+        // the map's left column (the drawer button and search), read wherever the index stands, when painted: the open drawer hides both, and
+        // the index then stops at the reader's own top. A page without a map above it (`reference`) has no row: it stands up there from the start.
+        // TOCR1 (2026-12-17): on the RIGHT, 24px inside the window's edge. Its foot is 12px over the reader's end, which a share cue in that corner
+        // raises (`_readerReserve`), or over a control of the map in its own column (`[data-map-foot]`: a control in a corner joins by
+        // carrying the attribute, and calls `_reader.layout()` when it shows, hides or moves). The legend is none: its key shows on
+        // the map alone, never beside an index, and its empty box took 94px of the 264 there are at rest. The rows scroll inside the band
+        // (reading.css: no scrollbar, a fade at an edge only while there is more that way, `indexFade`).
+        // HOW IT GOES UP: by the transform written here, in the pass each scroll asks for already, and on a dense screen by reading.css, which ties
+        // the way it has to go (`--up`) to the page's own scroll and wins over the transform: why two, and what was measured, there. The room under it
+        // changes on the way. Whole pixels: a fraction reads back as another string, and a settled page would be written to in every pass.
+        // THE ONE WRITER of the index's inline geometry is `seat`, and it writes last, after the held line has put the page back.
         // A control TOLD to step aside (`data-crowd`, the map's player) is gone from the column at once: its `visibility` turns
         // hidden only 0.2 s later (helmet.html's fade), so the pass its toggle asks for still saw it and a later pass moved the
         // band, a write in a settled page (SIDE2, v1.409.0: reading-media-placement.spec.ts at 390, "without … resize loops",
@@ -1931,20 +2013,22 @@ class Reader {
           const r = rect(el);
           return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];
         });
-        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
-        for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
-        // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) would stand over the index's heading and
-        // first rows, so while the index shows the notice steps left of it, its right edge on the grid's (the index's 12px clearance).
-        // The notice reads `--toc-clear` from the host it is appended to; hidden, the index clears it and the notice keeps its 20px.
-        style(a.__ngRoot || document.body, "--toc-clear", toc.hidden ? "" : free.left + free.width - lead + 12);
-        this.indexFade();
+        seat = () => {
+          const stop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), up = Math.max(0, Math.round(rest - stop)), now = Math.max(0, Math.round(up - root.scrollTop));
+          for (const [key, value] of Object.entries({ left: lead, right: "auto", top: stop, "--up": up, transform: "translateY(" + now + "px)", "max-height": Math.max(44, Math.min(end, ...column("[data-map-foot]", "top", 0)) - 12 - stop - now) })) style(toc, key, value);
+          // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) steps left of the index, its right edge on the
+          // grid's (the index's 12px clearance), while the two would touch: the notice ends at 162px, a long name's at 180.
+          // It reads `--toc-clear` from the host it is appended to; without it the notice keeps its 20px.
+          style(a.__ngRoot || document.body, "--toc-clear", toc.hidden || stop + now > 192 ? "" : free.left + free.width - lead + 12);
+          this.syncIndex(); this.indexFade();
+        };
       }
       root.toggleAttribute("data-reference", reference);
       for (const s of [...this.gameSections, this.sections.find(s => s.type === "videos")]) if (s) this.paintPart(s);
       this.nodeBand = reference ? null : a._readerBand(top);
       this.nodeBandAt = a.W + "x" + a.H;   // the size it was laid out for (S3-R1: `_viewRect` reads no other size's band)
       const band = this.nodeBand?.height || 0;
-      if (reference) { this.restoreGame(); this.syncIndex(); return; }
+      if (reference) { this.restoreGame(); return; }
       const card = a._landEl, row = a.optionsRef.current, showCard = card && this.on("card"), showHand = row && a._handShown();
       const deck = !!card?.classList.contains("ng-land-deck");
       // U52 b: an asking question is a quiet line with no outside arrows to clear, so it takes the column's width.
@@ -2099,6 +2183,7 @@ class Reader {
           // Never where an open card had pushed them: a missed one goes with a single X, and they stayed 303px down, under bare map, with Undo under the window.
           if (a._caught?.()) { if (asking) this.caughtY = y - band; else if (!a._layerOn("card")) y = band + (this.caughtY ?? y - band); }
           const rowTop = handoff?.rowTop ?? y;
+          rest = top + rowTop + 10;   // the index's line (`seat`), a row there or not
           if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);
           const line = this.startHere(handHeight > 99 && headHeight < 9, row);   // 3px in, as the row's title is; tools in the page's head stand in its place
           if (line) position(line, free.center - grid / 2 + 3, rowTop + 10 - rect(line).height);
@@ -2216,7 +2301,6 @@ class Reader {
       // outside arrows have a final rectangle. Keyboard/clock ask the same flag.
       if (hold <= 0) card?.removeAttribute("data-reader-pending");
       for (const [el] of this.gameHomes) if (!el.isConnected) { this.resize.unobserve(el); this.gameHomes.delete(el); }
-      this.syncIndex();
       // the map's player asks, in this pass, whether the card or its arrows now take his corner (SIDE2, v1.409.0): the pass that
       // places them decides, not the map's next frame (card-section.spec.ts at 1024x768; mutant crowd-reader). A change there asks
       // for one more pass (`layout()`, a frame later), which finds it settled.
@@ -2231,6 +2315,7 @@ class Reader {
       // anchor a block starting within the reader instead, retaining the rounded correction.
       if (keep) { this.held = keep; root.scrollTop += Math.round(rect(keep).top - was); this.heldAt = this.placeTop = root.scrollTop; }
       this.laying = false;
+      seat?.();
     }
   }
   // U104: l and r are how far the stage's taller first-row cell reaches past the shorter one, so each column carries on under its own cell.
@@ -2267,7 +2352,7 @@ class Reader {
     for (const n of this.noticeMap.values()) clearTimeout(n.timer);
     this.live?.remove();
     this.place(this.mediaOrigin); this.restoreGame();
-    this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.root.remove(); this.contents?.remove();
+    this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.seeing?.disconnect(); clearTimeout(this.seen); this.root.remove(); this.contents?.remove();
     this.app._readerTocEl = null;
     (this.app.__ngRoot || document.body).style.removeProperty("--toc-clear");   // TOCR1: the reward notice back in its corner
     document.removeEventListener("pointerup", this.selectionEnd);
