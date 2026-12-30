@@ -267,7 +267,7 @@ const elsewhere = (page: Page, from = "/") => expect.poll(async () => (await sta
 const read = async (page: Page) => { await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._readerIntent && a._reader?.root.dataset.readerReady === "true" }), { message: "premise: its page is read", timeout: 20_000 }).toBe(true); await page.waitForTimeout(300) }
 const OUT: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
   "a search": async (p, t) => { await tap(p, ".ng-search", t); await p.waitForTimeout(400); await p.keyboard.type("armbar from mount"); await p.waitForTimeout(500); await p.keyboard.press("Enter"); await elsewhere(p); await read(p) },
-  "a dot": async (p, t) => { await press(p, await spot(p, true), t); await elsewhere(p); await p.waitForTimeout(900) },
+  "a dot": async (p, t) => { await press(p, await spot(p, true), t); await elsewhere(p); await hand(p); await p.waitForTimeout(600) },
   "a link": async (p, t) => {
     await OUT["a dot"](p, t); const was = (await state(p)).path
     await p.evaluate(() => { const a = [...document.querySelectorAll<HTMLAnchorElement>("#neural-root [data-reader] a[href]")].find((e) => /^\/(Positions|Transitions|Submissions)\/./.test(new URL(e.href).pathname) && !new URL(e.href).pathname.startsWith(location.pathname.split("/").slice(0, 3).join("/")) && e.checkVisibility())!; a.dataset.on = "link"; a.scrollIntoView({ block: "center" }) })
@@ -319,8 +319,8 @@ test.describe("a practice begun on the front page", () => {
     await page.waitForTimeout(500); await page.goBack({ waitUntil: "commit" }).catch(() => {}); await expect.poll(() => page.url(), { message: "one Back leaves the site" }).toBe("about:blank")
   })
   test("BEGUN WHILE THE MAP LOADS: with its drawer closed there is a way on", async ({ page }) => {
-    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await tap(page, ".ng-mapyou-play", true); await page.waitForTimeout(300); come()
-    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.nodes && (window as W).__neural.deckShown), { message: "premise: its drawer stands over the map", timeout: 40_000 }).toBe(true); await page.waitForTimeout(2500); await page.keyboard.press("Escape")
+    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await tap(page, ".ng-mapyou-play", true); await page.waitForTimeout(300); await expect(page.locator(".ng-mapyou-play"), "the press shows").toHaveAttribute("aria-busy", "true"); come()
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.nodes && (window as W).__neural.practiceOpen()), { message: "pressed before the map is there, it opens with it", timeout: 40_000 }).toBe(true); await page.waitForTimeout(2500); await page.keyboard.press("Escape")
     await expect.poll(async () => (await state(page)).up || (await page.locator("[data-tech]").count()) > 0, { message: "the button, or a roll that runs", timeout: 15_000 }).toBe(true)
     if ((await state(page)).up) { await press(page, await middle(page), true); await hand(page) }
   })
@@ -368,15 +368,16 @@ test.describe("a roll begins from the opening on the screen, and from nothing el
   })
   test("...AND TAKEN BACK by whatever is pressed after it", async ({ page }) => {
     let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await press(page, await middle(page), true); await page.waitForTimeout(200); await press(page, { x: 200, y: 260 }, true); await page.waitForTimeout(200)
-    expect(await page.locator(GO).innerText()).toBe("Start rolling"); expect(await line(page), "no promise of dots that are not there").toBe("The map is still loading")
+    expect(await page.locator(GO).innerText(), "the button says what is true").toBe("Start rolling"); expect(await line(page), "no promise of dots that are not there").toBe("The map is still loading")
     come(); await stands(page); await page.waitForTimeout(2200); expect(await rolls(page), "the later press is the player's word").toEqual([]); expect(await line(page)).toBe("or tap any dot to look around")
   })
   for (const [what, sel] of [["Search", ".ng-search"], ["the sidebar's button", ".ng-logo"], ["the player", ".ng-mapyou-me"]]) test(`FOCUS set on ${what} by assistive software, with no key: the clock is over`, async ({ page }) => {
     await open(page); await at(page, 7400); await page.evaluate((s) => { const e = document.querySelector<HTMLElement>(s)!; (e.matches("button,a,[tabindex]") ? e : e.querySelector<HTMLElement>("button,a,[tabindex]")!).focus() }, sel); expect(await page.evaluate(() => document.activeElement !== document.body), "premise: focused").toBe(true)
-    await page.waitForTimeout(1300); expect(await rolls(page)).toEqual([]); expect(await line(page)).toBe("or tap any dot to look around")
+    await page.waitForTimeout(1300); expect(await rolls(page), "no roll begins").toEqual([]); expect(await line(page)).toBe("or tap any dot to look around")
   })
   test("A PAGE ASKED FOR AND NOT YET THERE, then the button: the press is the player's last word, and a hand comes", async ({ page }) => {
     await open(page); let come!: () => void; const wait = new Promise<void>((ok) => { come = ok }); await page.route(/\/(Positions|Transitions|Submissions)\//, async (r) => { await wait; await r.continue().catch(() => {}) })
+    // (a page the app has no title for yet: its address waits for it, and the front page stands under the reader's empty ground until then)
     await page.evaluate(() => { void (window as W).__neural._readArticle("/Submissions/Armbar-from-Mount", true, true) }); await page.waitForTimeout(600); expect(await state(page), "premise: still here, its page on its way").toMatchObject({ path: "/", up: true })
     await press(page, await middle(page), true); await hand(page); expect(await state(page)).toMatchObject({ paused: false, up: false }); const at1 = (await state(page)).path; come(); await page.waitForTimeout(1500); expect((await state(page)).path, "the page it left does not come after it").toBe(at1)
   })
