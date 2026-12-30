@@ -646,8 +646,8 @@ on the drawn silhouette.
 frame; words: only reduced motion, high contrast.
 **A covered map is not drawn** (`_mapCovered`: a box over the page, no open panel); all else runs.
 **The front page waits** (`opening.src.js`): "/" shows the whole map at rest under small lights, and a button that fills
-in eight seconds; then, or at its press, the first roll starts. A press, wheel, key or drawer ends the clock; a dot opens its page; Back and Esc lead back here. Hidden, the clock stands. No file within 1.5 s: the
-roll starts by itself, as with "Start rolling when I open the app" (Rolling settings, `rollOnOpen`; on in test mode).
+in eight seconds; then, or at its press, the first roll starts. Press, wheel, key, focus or drawer ends the clock; a dot opens its page; every way back, a practice's too, leads here. Hidden, it stands. No file in 1.5 s: the
+roll starts by itself, as with "Start rolling when I open the app" (Settings, `rollOnOpen`; on in test mode).
 `neural_opening_shown` once a visit; `neural_roll_started` has `by`: `button`, `clock`, `auto`. Pinned by
 `front-page-waits.spec.ts`; a journey that opens "/" as a visitor takes `e2e/front-page.ts`.
 **The opening and every staged restart are directed** (`_openingPose`, `NG_CAM_OPEN_*`): one zoom, 2.4 s from the

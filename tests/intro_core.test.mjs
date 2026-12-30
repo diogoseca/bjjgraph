@@ -205,5 +205,10 @@ test("11. the front page waits: `today` gets the map at rest and is drawn at its
   // the visit after it: the introduction is over, and the map rests again
   const w2 = waits(), again = d.page({ app: w2 }); await tick(20); await again.done; assert.deepEqual([w2.asked, __rest.length, d.sent], [["opening.js"], 1, ["drawn"]]);
   for (const rng of [0.6, 0.9]) { const e = device(), v = waits(), s = e.page({ rng, app: v }); await tick(5); s.frame(1); await tick(20); assert.deepEqual([v.asked.includes("opening.js"), e.sent], [false, ["drawn"]], "a story comes instead of it"); }
+  // a name nobody knows in the address: the map waits as for everybody, and nobody is drawn; a story left in the middle stays as it was
+  for (const look of ["nonsense", "film", ""]) for (const key of [null, { g: "watch", how: "auto", s: 3, b: 1, r: 1, c: 2, l: 0, d: 0, p: "0000000" }]) {
+    const x = device(), v = waits(); if (key) x.store.setItem(KEY, JSON.stringify(key)); await x.page({ look, app: v }).done;
+    assert.deepEqual([v.asked, __rest.length, x.sent, x.store.getItem(KEY)], [["opening.js"], 1, [], key && JSON.stringify(key)], JSON.stringify(look) + ": as with no name at all, and no roll by itself");
+  }
   const n = device(), gone = n.page({ rng: 0.1, app: waits("throw new Error('gone')") }); await tick(20); assert.equal(gone.frame(0.4), null); await tick(20); await gone.done; assert.deepEqual([n.sent, gone.frame(0.5)], [["drawn"], 0.5], "no such file: the roll starts by itself");
 });

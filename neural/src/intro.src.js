@@ -77,8 +77,9 @@ const busy = (app) => !!(app._refPage || app._sharedIncoming || app._staged != n
 export async function ngFront(app) {
   const line = el("p", "", "Setting up your first roll\u2026"), look = new URLSearchParams(location.search).get("onboarding");
   let word, over; const free = () => { app._introHold = null; clearTimeout(word); line.remove(); };
-  if (app.__ngDestroyed || look != null && !NG_INTRO_GROUPS.includes(look)) return free();
-  const dev = new IntroDevice(app, { look }), left = dev.since(), g = dev.coming(left);
+  if (app.__ngDestroyed) return free();
+  // (a name in the address that is none of the groups': no story, nobody drawn, and the map waits as for everybody, v1.437.0)
+  const known = look == null || NG_INTRO_GROUPS.includes(look), dev = new IntroDevice(app, { look }), left = known && dev.since(), g = known && dev.coming(left);
   const atOnce = app.get("rollOnOpen", app.isTest()), rest = (ready) => import(app._appAsset("opening.js")).then((m) => m.ngFront(app, ready));
   if (app.introDone || !g && atOnce) return free();
   if (!g) return rest().catch(free);
