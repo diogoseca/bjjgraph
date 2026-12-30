@@ -70,9 +70,10 @@ export function installEdgeLine(app) {
   // the boxes over the map as the page stands at its top. `cv`, the corner a box is measured from, goes with it: `_hides` reads the parts of a control from there.
   // Beside them, marked `now` and nothing to the marks and the planned names, each part of the page where it is: 1 what the lights heed too (the index, and a card that
   // has come as high as the place), 2 the rest; `all`: it covers with all of its box, as a line of text does
+  // While a move is played all of it is as it stands now: the camera frames that move in what is free of the page there (`frameExecution`), so its name is placed there too
   const rest = () => {
     const r = blocks.call(app), R = app._readerEl, y = R?.scrollTop, n = app.cam && app._LY && app.nodes?.[app.focusIdx], at = app._reader?.indexAt;
-    if (y) for (const b of [...r.blocks]) {
+    if (y && !app._execution) for (const b of [...r.blocks]) {
       const i = b.el === app._readerTocEl && at, up = i ? i[0] - b.cv.top - b.t : y;
       if (!i && b.el !== app._handCloseEl && !R.contains(b.el)) continue;   // (the hand's ✕ hangs on the row, beside the column: `_dockHandClose`)
       r.blocks.push({ ...b, all: i || b.b - b.t < 60, now: i || n && b.t < (app._LY(n) - app.cam.cy) * app.W / app.cam.vw + app.H / 2 ? 1 : 2 });

@@ -30504,9 +30504,11 @@ The front page threw a visitor into a roll before they could look around: a seco
 
 **What else still asks where the page is.** A name under the pointer looks for its free side, as before. The lights on the ways rest while the page lies over the place, as before. And a dot under the page takes no press: beside the card that covers it, a press is one on the bare map.
 
+**While a move is played** the whole map asks for the page as it is, as before: its camera frames that move in what the page leaves free there. Its name placed for the page at its top went under the very card that was pressed (a phone, the page 240 px down; `roll-execution.spec.ts` found it, before the merge).
+
 **Two things that would have been missed.** The ✕ of the moves hangs beside the column, not in it, so it stayed where it was drawn while its row went up: on a phone it took the place of a name and moved a dot. It goes with the page now. And a page opened at a section shows no hand, so nothing had asked for the edge line's file until the first press or key: such a page stood without its marks. Its scroll asks for the file now; nothing is loaded that was not before, only sooner on such a page.
 
-**What it costs.** Nothing in the first download; 2,068 bytes in the files that come later (edge-line.js 2,000, about half of it for the names, and reader.js 68). A scroll wakes the map no more than before: 45 to 66 frames for the same way down and up, 46 to 67 on v1.436.13, and the same time for each; on a phone it sleeps sooner after it.
+**What it costs.** Nothing in the first download; 2,083 bytes in the files that come later (edge-line.js 2,015, about half of it for the names, and reader.js 68). A scroll wakes the map no more than before: 45 to 66 frames for the same way down and up, 46 to 67 on v1.436.13, and the same time for each; on a phone it sleeps sooner after it.
 
 Tests: e2e/journeys/map-stands-still.spec.ts holds every frame of a scroll by wheel and by finger, to the end and back, to the frame at the top: each linked dot, each number, each text the map writes, the star, within 1 px; at five sizes, on places, a move and a finish, and with a question taken up, the moves or the sections put away, the drawer open, the map dragged and zoomed, a roll in play. All 25 were red on v1.436.13 at their claims. Two more places at two sizes are looked at every 40 px of a scroll: no name in pieces, none half there, and none gone that nothing covers. The rule without a browser: tests/edge_line.test.mjs. Rows `still-*` in neural_app_mutants.mjs.
 

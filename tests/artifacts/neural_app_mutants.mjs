@@ -378,6 +378,9 @@ export const controls = [
     [['&&Math.sqrt(n[1])*y>t._nodeHalfW(s,y,t._nodeK,t._lodK,1)?', '&&0?']], 'a press finds no dot that is under it', null, 'edge-line.js'],
   ['still-only-after-a-press', 'map-stands-still.spec.ts', 'a page that comes scrolled',
     [['t.scrollTop&&this.app._ensureBeltArt?.()', '0']], 'there without a press', null, 'reader.js'],
+  // (while a move is played the page is asked as it is, as its camera asks it)
+  ['still-a-played-move-asks-the-top', 'roll-execution.spec.ts', 'at 390x631 a pick with the reader scrolled 0-290px',
+    [['if(r&&!t._execution)for(', 'if(r)for(']], 'the pick paints the executing pair on screen', null, 'edge-line.js'],
   // WHAT YOU CAN PLAY FROM HERE IS WHAT IS LIT (v1.427.1, `_plays`): every listed move lit again, dealt or not. (Seven more of the source,
   // on every half: the header of tests/lit_moves.test.mjs.)
   ['lit-the-whole-list', 'lit-moves.spec.ts', '390x631 Triangle Escape Position, bottom: the lines lit',

@@ -27,10 +27,10 @@
 //     where it was: forgotten, or kept only when it showed more map · the half second for ever, on the map's clock, or anywhere on the map ·
 //     a control under the finger hears the second tap, gets its click, or loses a key's or its own next one · a link there is followed ·
 //     asked before the map is there · past the wheel's limit · not twice the map · away from its dots · not held
-//   the page scrolled (v1.437.1, all 20 RED on 30 Dec after a clean control): the edges, or the names' places, read from the cards as they are now · the hand's ✕ left behind ·
+//   the page scrolled (v1.437.1, all 21 RED on 30 Dec after a clean control): the edges, or the names' places, read from the cards as they are now · the hand's ✕ left behind ·
 //     the index taken where it is · the boxes of the first scrolled frame kept · asked before the map is there · a name under a card not let go, or its star kept, or only
 //     the line of it that is covered let go · the heading over the moves, or the index, covering nothing, or the heading from the very top of its row · a name let go under the empty part of a row · at once, or at once
-//     after a sleep, or slowly under reduced motion · the map not kept awake for it, or for ever · the pointer's name asking the page at its top · a number let go as a name is
+//     after a sleep, or slowly under reduced motion · the map not kept awake for it, or for ever · the pointer's name, or a played move's, asking the page at its top · a number let go as a name is
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -450,6 +450,19 @@ test("the page scrolled: a name the article's index passes over is not written w
     a.to(0); assert.deepEqual(drawn(f), rest, `${size} ${slug}: the page at its top again`);
   }
   assert.ok(aside > 0, "premise: the index passes over a name somewhere"); assert.deepEqual(bad, []);
+});
+test("the page scrolled: while a move is played its names are placed for the page as it stands now, as its camera is, and written", () => {
+  // (`_nm`: the app's plan lets a name that is written keep its spot, so every picture here is planned from nothing, once the marks have slid to their places)
+  let moved = 0; const bad = [], fresh = (q) => { q.a._nm = null; return drawn(q); }, names = (r) => r.text.filter((t) => !/^\d+$/.test(t[0]));
+  for (const [slug, role] of [...PLACES, ["outside-ashi-garami", "top"]]) for (const y of [150, 240, 400]) {
+    const [W, H, cards] = page("390x691"), f = slide(slug, role, [W, H, cards]), { a } = f; a.optionIdxs = a.optionsFor(f.n.idx, role).map((o) => o.idx); fresh(f); const rest = fresh(f);
+    // the same page, but laid out there, with nothing scrolled: where the names stand if nobody asks for its top
+    const g = slide(slug, role, [W, H, cards.map((b) => ({ ...b, t: b.t - y, b: b.b - y }))]); g.a.cam = { ...a.cam }; g.a.optionIdxs = a.optionIdxs; for (const q of [f, g]) q.a._execution = { idx: a.optionIdxs[0] };
+    a.to(y); fresh(f); fresh(g); const now = names(fresh(f)), want = names(fresh(g));
+    if (JSON.stringify(want) !== JSON.stringify(names(rest))) moved++; if (JSON.stringify(now) !== JSON.stringify(want)) bad.push(`${slug} at ${y} px: ${now.length} names for ${want.length}, or elsewhere`);
+    a._execution = null; a.to(0); assert.deepEqual(fresh(f), rest, `${slug}: the move over and the page at its top again`);
+  }
+  assert.ok(moved > 5, `premise: ${moved} pages whose names stand elsewhere there`); assert.deepEqual(bad, []);
 });
 test("the page scrolled: what changes the page itself moves the map all the same: a part put away above it", () => {
   for (const y of [150, 900]) {
