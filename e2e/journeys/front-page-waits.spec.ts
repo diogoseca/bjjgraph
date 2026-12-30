@@ -14,14 +14,14 @@ type W = any
 const PHONE = { width: 390, height: 631, touch: true }, TALL = { width: 390, height: 691, touch: true }, PC = { width: 1440, height: 900, touch: false }
 const on = (s: typeof PC) => ({ viewport: { width: s.width, height: s.height }, hasTouch: s.touch, isMobile: s.touch })
 const GO = "#ng-open button"
-type Opts = { settings?: Record<string, unknown>; file?: "never" | number | Promise<unknown>; graph?: Promise<unknown>; path?: string; intro?: number; wait?: boolean }
+type Opts = { settings?: Record<string, unknown>; file?: "never" | number | Promise<unknown>; graph?: Promise<unknown>; weights?: number; path?: string; intro?: number; wait?: boolean }
 
 const broken: string[] = []
 test.beforeEach(({ page }) => { broken.length = 0; page.on("pageerror", (e) => broken.push(e.stack || String(e))) })
 test.afterEach(() => expect(broken, "no script of the page has failed").toEqual([]))   // (an error in the opening's own frame leaves a page that looks right and answers nothing)
 
-/** The front page, asked for as a visitor asks. `file`: opening.js never comes, or that many ms late; `graph`: the map's data waits for that. Resolves once the opening stands (not with `wait: false`). */
-async function open(page: Page, { settings, file, graph, path = "/", intro, wait = true }: Opts = {}) {
+/** The front page, asked for as a visitor asks. `file`: opening.js never comes, or that many ms late; `graph`: the map's data waits for that; `weights`: the table a first place is drawn by, that many ms late. Resolves once the opening stands (not with `wait: false`). */
+async function open(page: Page, { settings, file, graph, weights, path = "/", intro, wait = true }: Opts = {}) {
   const asked: string[] = []; page.on("request", (r) => { const m = /\/app\/(opening|intro(?:-\w+)?)\.js(\?|$)/.exec(r.url()); if (m) asked.push(m[1]) })
   await page.addInitScript(({ settings, intro }) => {
     const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], ...(intro == null ? {} : { onboarding: [intro] }) }; if (intro != null) w.__NG_INTRO__ = true
@@ -34,6 +34,7 @@ async function open(page: Page, { settings, file, graph, path = "/", intro, wait
     const u = r.request().url()
     if (/\/app\/opening\.js/.test(u) && file) { if (file === "never") return r.abort(); await (typeof file === "number" ? new Promise((ok) => setTimeout(ok, file)) : file) }
     if (graph && /\/graph-data\.json/.test(u)) await graph
+    if (weights && /\/curriculum\.json/.test(u)) await new Promise((ok) => setTimeout(ok, weights))   // (here, not by a route of the test's own: the last one made has the first word)
     if (/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.continue().catch(() => {})
     return /fonts\.(googleapis|gstatic)\.com/.test(u) ? r.fulfill({ status: 200, contentType: "text/css", body: "" }) : r.abort()
   })
@@ -356,8 +357,7 @@ test.describe("a roll begins from the opening on the screen, and from nothing el
     await at(page, 7900); await expect.poll(() => rolls(page), { message: "a full button starts the roll" }).toEqual(["clock"]); await hand(page); expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "clock"]])
   })
   test("A WORD LEFT OVER: pressed while the start still waits, then a dot: that page opens, and Back starts nothing by itself", async ({ page }) => {
-    await page.route("**/curriculum.json", async (r) => { await new Promise((ok) => setTimeout(ok, 20_000)); await r.continue().catch(() => {}) })
-    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await press(page, await middle(page), true); come()
+    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), weights: 20_000, wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await press(page, await middle(page), true); come()
     await page.waitForFunction(() => (window as W).__neural?.nodes?.length > 1000 && (window as W).__neural.introDone, undefined, { timeout: 40_000, polling: 16 }); await press(page, await spot(page, true), true); await elsewhere(page)
     await page.waitForTimeout(600); await page.goBack({ waitUntil: "commit" }); await stands(page); await page.waitForTimeout(2000); expect(await rolls(page), "nothing begins by itself").toEqual([]); expect(await state(page)).toMatchObject({ path: "/", up: true })
   })
