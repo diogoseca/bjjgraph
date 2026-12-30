@@ -145,7 +145,7 @@ for (const [w, h, touch] of [[1440, 900, false], [1048, 773, false], [390, 631, 
         expect(f.head && inside(f.head, f.band), `the light is in the visible map (${JSON.stringify({ head: f.head, band: f.band })})`).toBe(true);
         for (const L of f.chain.legs) if (L.who === "opp") for (const [i, x, y] of [[L.a, L.x1, L.y1], [L.b, L.x2, L.y2]]) seen.set(i, !!seen.get(i) || inside({ x, y }, f.band));
       }
-      expect(seen.size, "premise: the opponent's way has its three places").toBeGreaterThanOrEqual(3);
+      expect(seen.size, "premise: the opponent's way has its two places (the move fails, and they stay)").toBe(2);
       expect([...seen].filter(([, v]) => !v), "every place of the opponent's way has been in the visible map").toEqual([]);
       const last = frames[frames.length - 1];
       expect(last.held, "the camera is his again when he can act").toBe(false);

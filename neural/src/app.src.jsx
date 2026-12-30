@@ -25294,7 +25294,9 @@ class Component extends DCLogic {
     // card top of 366, the node 5px INSIDE the card, permanently. A board that has never played
     // therefore keeps tracking — and the moment the user pans (`userActiveNow`), takes a lease,
     // or presses play, every one of the guards around this line takes the camera back.
-    if (this.introDone && this.paused && !stagedIdle && !openFrame) tgt = null;   // (a place's own page flies before its reader has seated it)
+    // ...and except an exchange's picture (`_shot`, v1.437.2): nothing in it moves while the game stands, but the drawer that stopped it may cover the move, and
+    // the picture is composed again for the room beside it. A hand, a look or a film has ended or taken it before this line (its lifters)
+    if (this.introDone && this.paused && !stagedIdle && !openFrame && !execution) tgt = null;   // (a place's own page flies before its reader has seated it)
     // …and a live focus lease outranks every AUTOMATIC retarget there is — follow, overview, the
     // end-of-round zoom. This is the line the whole camera-ownership fix comes down to: without
     // it the follow-cam re-aims camTarget at the current roll node on the very next frame and the
@@ -25338,7 +25340,9 @@ class Component extends DCLogic {
       ctx.trackW = 3; ctx.dur = () => clamp(this._arriveGlideUntil - 0.3 - this.now, 1.0, 4.0);
     } else if (execution) {
       // an exchange: the camera keeps up with the attempt (it used to ease at tau 0.28s)
-      ctx.trackW = shot.ride ? 14 : 9; ctx.ride = shot.ride; ctx.dur = (S) => clamp(0.35 + 0.15 * S, 0.45, 0.9);
+      // (a card pressed while the camera is on its way home from the last picture: the next one can lie a whole view away, and 0.45 s for that was a jerk of
+      // 0.13 views in 0.04 s on a phone. The way sets the time: 0.72 s a view, about 0.09 at its quickest)
+      ctx.trackW = shot.ride ? 14 : 9; ctx.ride = shot.ride; ctx.dur = (S) => Math.max(clamp(0.35 + 0.15 * S, 0.45, 0.9), Math.min(1.2, 0.72 * Math.hypot(this.camTarget.cx - this.cam.cx, this.camTarget.cy - this.cam.cy) / this.camTarget.vw));
     } else if (home?.fast) {
       // OPP1-R1: back from the chain's framing to the roll's zoom in NG_CHAIN.back, the exchange's quick pace, EXACTLY: the
       // zoom's own speed floor below (a flight's zoom never peaks above 3.2 log units a second) made it 1.57 s from
