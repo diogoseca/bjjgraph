@@ -148,8 +148,7 @@ for (const [path, width, fixture] of [
     await expect(page.locator('[data-section-type=videos] .ng-section-body')).toBeHidden()
     const indexLink = page.locator('[data-toc-type=videos] [data-section-link]')
     if (await indexLink.isVisible()) {
-      await indexLink.scrollIntoViewIfNeeded()
-      await j.clickByMouse('[data-toc-type=videos] [data-section-link]', 'reopen Videos through the visible index')
+      await j.pressIndex('videos', 'reopen Videos through the visible index')
     } else {
       // WAS (U25 a): opened "Hidden sections" and pressed the same Videos control there. NOW (U131 b2): the Video tile holds its
       // message in its place, and its Undo reopens the same section.

@@ -26043,7 +26043,9 @@ class Component extends DCLogic {
   //    "Answer for Points" stands right of the open card, so the second click of a double click met the bare map and closed the
   //    page with the question. The map only: a move pressed in the row inside that half second plays, as it always did.
   _handHeld() { const r = this.optionsRef.current; return !!(r?.hasAttribute("data-reader-pending") && r.querySelector("[data-tech]")); }
-  _mapWaits(e) { return this._onHand(e) || this._landTapGuard("land"); }
+  //  · THE INDEX WAS JUST PRESSED (v1.436.10): it has gone up or down with the page, and the second press of a double one met the map where it
+  //    had stood (reader.src.js, `indexLeft`).
+  _mapWaits(e) { return this._onHand(e) || this._landTapGuard("land") || this._reader?.indexLeft(e); }
   /** A landing waits, and lays its cards by itself when it is over. Not one whose choices could not load: that one waits for Retry. */
   _cardsComing() { return !!this._waitingSubmission && !this._waitingSubmission.failed; }
   /** Where the hand stands, kept as it is cleared: the next one is laid in the same box (to the pixel at 390x631 and 1280x800, for hands of

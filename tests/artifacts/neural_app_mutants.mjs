@@ -1505,6 +1505,11 @@ export const controls = [
   ['index-only-beside-a-row', 'index-beside-moves.spec.ts', 'NONE: with the moves put away', [['y=E+j+10,I&&X(', 'this.app._handShown()&&(y=E+j+10),I&&X(']], 'its title is level with the message', null, 'reader.js'],
   ['index-moves-the-notice-at-rest', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', 'n.hidden?']], 'where it stands without an index', null, 'reader.js'],
   ['index-under-the-notice', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', '!0?']], 'the two do not touch', null, 'reader.js'],
+  // the second press of two on one spot of the index (v1.436.10): the map's half, another entry's half, only where the index stood, only for 0.6 s
+  ['index-twice-to-the-map', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['||this._reader?.indexLeft(t)}', '}']], 'ms after the first the second did nothing'],
+  ['index-twice-to-an-entry', 'index-beside-moves.spec.ts', '1440x520, mouse.*the second meets another entry', [['if(this.indexLeft(h)&&b!=w.link&&', 'if(!1&&b!=w.link&&']], 'ms after the first the second did nothing', null, 'reader.js'],
+  ['index-twice-takes-the-whole-map', 'index-beside-moves.spec.ts', 'a press on the map elsewhere closes the page', [['t.timeStamp-e.t<600&&t.clientX>=i.left&&t.clientX<=i.right&&t.clientY>=i.top&&t.clientY<=i.bottom', 't.timeStamp-e.t<600']], '300 ms after a press in the index', null, 'reader.js'],
+  ['index-twice-for-good', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['t.timeStamp-e.t<600', 't.timeStamp-e.t<6e5']], '700 ms after it a press there closes the page', null, 'reader.js'],
   ['threats-air-as-before', 'index-beside-moves.spec.ts', 'AIR 1440: a place', [['display:flex;gap:18px;align-items:flex-end;', 'display:flex;gap:12px;align-items:flex-end;']], '18 px between yours and theirs'],
   ['threats-air-as-before-on-a-phone', 'index-beside-moves.spec.ts', 'AIR 390: a place', [], '18 px between yours and theirs', [['.ng-optionrow{padding-top:10px!important;', '.ng-optionrow{gap:9px!important;padding-top:10px!important;']]],
   // v1.436.11 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
