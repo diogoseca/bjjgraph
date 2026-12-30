@@ -605,7 +605,7 @@ renderSettings() {
       // once; which kinds are closed is the boxes' below, and stays as it is.
       const L = this._sectionsLook;
       if (L) {
-        const r = words(el("div", "ng-set-row side stack"), "How sections close", "Original: the cross takes a section away. Accordion: its name stays, and a press opens it again. New: the name also says what is inside, and on a phone the lists start closed.");
+        const r = words(el("div", "ng-set-row side stack"), "How sections close", "Original: the cross takes it away. Accordion: its name stays, and a press opens it. New: the name says what is inside, and on a phone the lists start closed.");
         const s = el("div", "ng-set-seg ng-set-ctl"), now = L.look(); s.setAttribute("data-sections-look", "");
         for (const [name, v] of [["Original", "original"], ["Accordion", "accordion"], ["New", "new"]]) { const b = this.segBtn(name, now === v, false, () => { L.choose(v, "settings"); this._reader?.relook(); this.renderSettings(); }); b.setAttribute("aria-pressed", now === v); s.appendChild(b); }
         r.appendChild(s); sec.appendChild(r);

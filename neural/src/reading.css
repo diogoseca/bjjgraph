@@ -102,10 +102,10 @@
 .ng-reader-room { clear:both; }
 /* `new`: a closed head's one line (section-line.src.js) under its name, and on a phone the row of the sections' names, 44px, at the pane's top. The map's
    own search floats over the pane's top left corner, so the names begin right of it. */
-.ng-section-card>h2:has(>.ng-section-sum:not([hidden])) { flex-wrap:wrap;padding-bottom:12px; }
+.ng-section-card>h2[data-sum] { flex-wrap:wrap;padding-bottom:12px; }
 .ng-section-sum { order:1;flex:0 0 100%;box-sizing:border-box;margin:2px -38px 0 0;overflow:hidden;color:#b4bdd3;font:500 13px/18px "Plus Jakarta Sans",sans-serif;text-align:center;text-overflow:ellipsis;white-space:nowrap; }
-.ng-section-card>h2:has(>.ng-section-sum:not([hidden])) .ng-section-title { flex-basis:60%;min-height:32px; }
-.ng-reader h2[data-fold]:has(>.ng-section-sum:not([hidden])) .ng-section-x { top:10px; }
+.ng-section-card>h2[data-sum] .ng-section-title { flex-basis:60%;min-height:32px; }
+.ng-reader h2[data-sum] .ng-section-x { top:10px; }
 .ng-jump { display:none; }
 @media(max-width:640px) {
   .ng-jump { position:sticky;top:0;z-index:7;display:flex;height:44px;margin:0 -12px 10px;background:#0e1220f7;border-bottom:1px solid #232c44;pointer-events:auto; }

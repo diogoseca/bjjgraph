@@ -1048,8 +1048,8 @@ class Reader {
   }
   /** The look an article is drawn in, asked once an article, so that nothing changes under a reader. */
   dress() {
-    this.root.dataset.sections = this.app._sectionsLook.look(); this.folds = this.root.dataset.sections !== "original";
-    this.lines = this.root.dataset.sections === "new"; this.tail = this.lines && window.innerWidth <= 640;
+    const look = this.root.dataset.sections = this.app._sectionsLook.look();
+    this.folds = look !== "original"; this.lines = look === "new"; this.tail = this.lines && innerWidth <= 640;
     this.found = new Set(); this.findable = "onbeforematch" in this.root; if (this.room) this.room.style.height = 0;
   }
   /** Another look chosen in the dashboard: the article behind it is drawn again at once, and the section that fills most of the screen stays where it stood. */
@@ -1057,9 +1057,9 @@ class Reader {
     const root = this.root, was = this.sections;
     if (!this.last || !this.body?.isConnected || this.metered?.wall || root.dataset.readerReady !== "true") return;
     const box = rect(root), seen = s => { const r = rect(s.card); return Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top); };
-    const i = root.scrollTop > 0 ? was.reduce((best, s, n) => seen(s) > (best < 0 ? 0 : seen(was[best])) ? n : best, -1) : -1, at = i < 0 ? 0 : rect(was[i].card).top;
+    const most = root.scrollTop > 0 && [...was].sort((a, b) => seen(b) - seen(a))[0], at = most && rect(most.card).top;
     this.render(...this.last); this.sync(); this.layoutNow();
-    const now = i < 0 ? null : this.sections.slice(i).find(s => rect(s.card).height);
+    const now = most && this.sections.slice(was.indexOf(most)).find(s => rect(s.card).height);
     if (now) { root.scrollTop += rect(now.card).top - at; this.placeTop = root.scrollTop; }
   }
   splitSections(body) {
@@ -1297,7 +1297,7 @@ class Reader {
         if (folds && this.findable) { if (shown) body.removeAttribute("hidden"); else body.setAttribute("hidden", "until-found"); } else body.hidden = body.inert = !shown;
         s.card.hidden = !shown && !held && (!folds || !!s.more);
         s.chip?.toggleAttribute("data-closed", !shown);
-        if (s.sum) { if (!shown && !s.sum.textContent) s.sum.textContent = s.control ? "" : sectionLine(s.type, this.sections.filter(x => x.type === s.type).map(x => x.body)); s.sum.hidden = shown || !s.sum.textContent; }
+        if (s.sum) { if (!shown && !s.sum.textContent) s.sum.textContent = s.control ? "" : sectionLine(s.type, this.sections.filter(x => x.type === s.type).map(x => x.body)); s.sum.parentElement.toggleAttribute("data-sum", !(s.sum.hidden = shown || !s.sum.textContent)); }
         if (s.type !== "videos") s.row?.setAttribute("data-collapsed", String(!shown));
         if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {
           s.toggle.setAttribute("aria-expanded", String(shown)); s.toggle.setAttribute("aria-label", (folds ? "" : shown ? "Hide " : "Show ") + s.title);
