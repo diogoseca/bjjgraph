@@ -12,9 +12,12 @@ const PHONE = { width: 390, height: 691, touch: true }, PC = { width: 1440, heig
 const PLACE = "/Positions/Closed-Guard/Top"
 /** across the picture: where the place stands, and the outermost of its moves on either side */
 const span = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, k = a.W / a.cam.vw, x = (n: W) => (n.x - a.cam.cx) * k + a.W / 2, all = a.optionIdxs.map((i: W) => x(a.nodes[i])); return { at: x(a.nodes[a.focusIdx]), l: Math.min(...all), r: Math.max(...all) } })
-type Opts = { path?: string; file?: "never" | Promise<unknown>; settle?: boolean }
+/** more moves than any picture holds: which of them stand in it depends on the order of the cards. Framed anew after the sort, the computer's map went 139 px here;
+ *  the phone's did not move with this hand, so the mutant row looks at the computer */
+const MANY = "/Positions/Closed-Guard/Bottom"
+type Opts = { path?: string; file?: "never" | Promise<unknown>; odds?: Promise<unknown>; settle?: boolean }
 
-async function open(page: Page, { path = PLACE, file, settle = true }: Opts = {}) {
+async function open(page: Page, { path = PLACE, file, odds, settle = true }: Opts = {}) {
   await page.addInitScript(() => {
     const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
     const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw]); requestAnimationFrame(look) }; requestAnimationFrame(look)
@@ -22,6 +25,7 @@ async function open(page: Page, { path = PLACE, file, settle = true }: Opts = {}
   await page.route("**/*", async (r) => {
     const u = r.request().url()
     if (/\/app\/place-view\.js/.test(u) && file) { if (file === "never") return r.abort(); await file }
+    if (/\/app\/hand-odds\.js/.test(u) && odds) await odds   // (the win chances, which a hand is sorted by)
     if (/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.continue().catch(() => {})
     return /fonts\.(googleapis|gstatic)\.com/.test(u) ? r.fulfill({ status: 200, contentType: "text/css", body: "" }) : r.abort()
   })
@@ -34,6 +38,8 @@ const asleep = (page: Page) => expect.poll(() => page.evaluate(() => { const w =
 const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, K = a._dims?.K, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, own = new Set([n.idx, n.pi, ...(a.optionIdxs || [])])
   const far = a.nodes.filter((q: W) => a.rsAllowsIdx(q.idx) && !own.has(q.idx) && !a.adj[n.idx].includes(q.idx) && !a.adj[n.pi]?.includes(q.idx) && ![...own].some((o: W) => a.nodes[o]?.pi === q.idx))
   return { place: n.id, names: (a._lastOptLabels || []).length, marks: new Set((a._pins || new Map()).values()).size, rest: K ? Math.max(...far.map((q: W) => K[q.idx])) : 1, least: K ? Math.min(...[...own].filter((i: W) => i >= 0 && a._dims.out?.has(i)).map((i: W) => K[i])) : 1, seat: [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2], cam: [a.cam.cx, a.cam.cy, a.cam.vw] as number[] } })
+/** where the camera goes for the place, asked now */
+const goes = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], t = a.rollCamTarget(a.pairMid(n), false, n.idx); return [t.cx, t.cy, t.vw] as number[] })
 /** px of the screen between two cameras */
 const apart = (p: number[], q: number[], w: number) => Math.hypot(p[0] - q[0], p[1] - q[1]) * w / q[2] + Math.abs(p[2] / q[2] - 1) * w / 2
 /** a real drag over the bare map, from where nothing lies under the hand, nor a control within a finger's width: the browser hands a touch beside one to it (the star at the place's name) */
@@ -54,7 +60,7 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
     await open(page, { path: "/", settle: false }); await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!document.querySelector("#ng-open[data-on]") && a?.alpha === 1 && !!a._placeView }), { message: "the front page waits, the file is there", timeout: 60_000 }).toBe(true)
     expect(await page.evaluate(() => { const c = (window as W).__neural._dims; return c ? [c.on, Math.min(...c.K)] : null }), "WHOLE MAP: the waiting map is dimmed nowhere").toEqual([false, 1])
     await pressStart(page); await rests(page); await page.waitForTimeout(1500); const end = await seen(page)
-    const want = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], t = a.rollCamTarget(a.pairMid(n), false, n.idx); return [t.cx, t.cy, t.vw] }); expect(apart(end.cam, want, s.width), "it stands where the place is framed").toBeLessThan(1)
+    expect(apart(end.cam, await goes(page), s.width), "it stands where the place is framed").toBeLessThan(1)
     // ONE FLIGHT: once it has come within 2 px of where it ends it never leaves again, and it was never on its way back out
     const way = (await page.evaluate(() => (window as W).__cams)).map(([, ...c]: number[]) => apart(c, end.cam, s.width)), first = way.findIndex((d: number) => d < 2); expect(first, "premise: the flight was seen").toBeGreaterThan(5)
     expect(Math.max(...way.slice(first)), "NO SECOND CORRECTION").toBeLessThan(2.5); expect(end.marks, "NO MARKS at the edge").toBe(0); expect(end.rest, "the rest is a hint").toBeLessThan(0.2)
@@ -65,8 +71,27 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
     // (so far that a move of the place is out of the picture, and the place itself stays in it; on a phone some are out from the start)
     const was = await span(page), by = [60, -60, -(was.l + 24), s.width - was.r + 24].find((d) => Math.abs(d) >= 40 && was.at + d > 30 && was.at + d < s.width - 30 && (was.l + d < -4 || was.r + d > s.width + 4))!; expect(by, "premise: there is such a drag").toBeDefined()
     await drag(page, by, 0, s.touch); await asleep(page); const now = await span(page); expect(Math.max(-now.l, now.r - s.width), "premise: a move of the place is out of the picture").toBeGreaterThan(0); const moved = await seen(page); expect(apart(moved.cam, rest.cam, s.width), "premise: the map followed the hand").toBeGreaterThan(30); expect(moved.marks, "MARKS after a hand").toBeGreaterThan(0); expect(moved.rest, "and the place still has its map").toBeLessThan(0.2)
-    await page.locator("[data-tech]:not([disabled])").first().click(); await expect.poll(async () => (await seen(page)).place, { message: "premise: the player goes on", timeout: 60_000 }).not.toBe(rest.place)
-    await expect.poll(async () => (await seen(page)).marks, { message: "GONE at the next place" }).toBe(0)
+    // (on a computer by the move played; on a phone, where the next place may have all its moves in the picture and so could have no mark, by a roll from a place that has not)
+    if (s.touch) await page.evaluate(() => { const a = (window as W).__neural; a.stageRollAt(a.nodes.findIndex((n: W) => n.id === "Positions/Half-Guard"), "top") }); else await page.locator("[data-tech]:not([disabled])").first().click()
+    await expect.poll(async () => (await seen(page)).place, { message: "premise: the player goes on", timeout: 60_000 }).not.toBe(rest.place); await expect(page.locator("[data-tech]").first()).toBeVisible({ timeout: 30_000 })
+    if (s.touch) await expect.poll(async () => { const w = await span(page); return Math.max(-w.l, w.r - s.width) }, { message: "premise: some of its moves are out of the picture too" }).toBeGreaterThan(0)
+    await asleep(page); expect((await seen(page)).marks, "GONE at the next place").toBe(0)
+  })
+
+  test("FRAMED ONCE: a hand that is sorted on the table changes its cards' places, and moves no map", async ({ page }) => {
+    let come = () => {}; const odds = new Promise<void>((ok) => { come = ok }); await open(page, { path: MANY, odds }); const rest = await seen(page)
+    const order = () => page.evaluate(() => (window as W).__neural._optionCards.filter((c: W) => !c.opt.threat).map((c: W) => c.opt.idx)), was = await order(); come()
+    await page.locator("[data-choice-value-press][data-act=sort]").click({ timeout: 30_000 }); await expect(page.locator("[data-choice-value-status]").first()).toHaveText("Sorted by win chance", { timeout: 20_000 })
+    expect((await order()).slice(0, 5), "premise: other cards come first now").not.toEqual(was.slice(0, 5)); await page.waitForTimeout(1200); await asleep(page)
+    expect(apart((await seen(page)).cam, rest.cam, s.width), "premise: at rest").toBeLessThan(0.5)
+    // (the press holds the camera for some seconds, so a map that has not moved says little: where it goes when it is next asked is the claim)
+    expect(apart(await goes(page), rest.cam, s.width), "FRAMED ONCE: the map stands").toBeLessThan(0.5)
+  })
+
+  test("WHOLE MAP: back on the waiting front page after a roll, nothing of the map is dim", async ({ page }) => {
+    const up = () => page.evaluate(() => { const a = (window as W).__neural; return !!document.querySelector("#ng-open[data-on]") && a?.alpha === 1 && !!a._placeView }), least = () => page.evaluate(() => Math.min(...(window as W).__neural._dims.K))
+    await open(page, { path: "/", settle: false }); await expect.poll(up, { timeout: 60_000 }).toBe(true); await pressStart(page); await rests(page); expect(await least(), "premise: dim at the place").toBeLessThan(0.2)
+    await page.goBack(); await expect.poll(up, { message: "the front page waits again", timeout: 30_000 }).toBe(true); await expect.poll(least, { message: "WHOLE MAP after a place" }).toBe(1); await asleep(page); expect(await least(), "WHOLE MAP after a place").toBe(1)
   })
 
   test("LOOK AROUND: the whole map is there again once the place has left the picture, and dims again at the place", async ({ page }) => {
@@ -75,6 +100,14 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
     await expect.poll(() => page.evaluate(() => Math.min(...(window as W).__neural._dims.K)), { message: "FULL again" }).toBe(1); await asleep(page)
     for (let i = 0; i < 12; i++) { const { seat } = await seen(page); if (seat[0] > s.width * 0.3) break; await drag(page, s.touch ? 230 : 700, 0, s.touch) } expect((await seen(page)).seat[0], "premise: the place is in the picture again").toBeGreaterThan(0)
     await expect.poll(async () => (await seen(page)).rest, { message: "DIM at the place again" }).toBeLessThan(0.2)
+  })
+
+  if (!s.touch) test("FROM AFAR: zoomed out by hand the whole map is there, with the place still in the picture", async ({ page }) => {
+    await open(page); const { seat, rest } = await seen(page); expect(rest, "premise: dim").toBeLessThan(0.2); await page.mouse.move(seat[0], seat[1])
+    const wide = () => page.evaluate(() => { const a = (window as W).__neural; return a.cam.vw / a.graphW })
+    for (let i = 0; i < 40 && await wide() < 0.8; i++) { await page.mouse.wheel(0, 240); await page.waitForTimeout(60) } await asleep(page); expect(await wide(), "premise: zoomed out").toBeGreaterThan(0.65)
+    const now = (await seen(page)).seat; expect(now[0] > 0 && now[0] < s.width && now[1] > 0 && now[1] < s.height, "premise: the place is in the picture").toBe(true)
+    await expect.poll(() => page.evaluate(() => Math.min(...(window as W).__neural._dims.K)), { message: "FULL from afar" }).toBe(1)
   })
 
   test("PRESS: a dim ball is found by a press, and its page opens with it full", async ({ page }) => {
