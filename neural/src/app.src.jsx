@@ -26508,8 +26508,8 @@ class Component extends DCLogic {
   //   1. what the player is ACTING ON (the card under the pointer, the card holding keyboard focus, a card turned up by
   //      touch; every "point" node): 24 places, and as a last resort across another orb. Named unless every place is on a
   //      name claimed before it, under a control or off the map.
-  //   2. the names WRITTEN LAST TIME, in the row's order, each at its old place first: they keep it down to 3 px of air.
-  //   3. the rest, in the row's order (the cards left to right, as the player reads them, `draw()`), with 6 px of air,
+  //   2. the names WRITTEN LAST TIME, in the order given, each at its old place first: they keep it down to 3 px of air.
+  //   3. the rest, in the order given (the row's, left to right, `draw()`; at a framed place the likeliest first, place-view.src.js), with 6 px of air,
   //      and only a move whose orb stands 6 px clear of every other dealt orb (3 px to keep a name): a name must belong to
   //      ONE orb (the designer's rule 5, practice-r6 section 4).
   // A DECISION PER CAMERA STATE, NOT A RE-DEAL EVERY FRAME (the brief's "names must not blink while the camera eases"): a

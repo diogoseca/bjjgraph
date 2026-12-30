@@ -30496,7 +30496,7 @@ The front page threw a visitor into a roll before they could look around: a seco
 
 ## v1.439.0 — A place stands on the map with its own moves (30 Dec 2026)
 
-The camera had one distance for every place and every screen, and never asked where the moves lie. At Closed Guard from the top, on a laptop, none of its seven moves stood on the free part of the map; half of all moves had no name there. Now a place is framed as you come to it so that its moves stand there with their names: above the cards, beside the index, off the two buttons, the first cards of the row before the others.
+The camera had one distance for every place and every screen, and never asked where the moves lie. At Closed Guard from the top, on a laptop, none of its seven moves stood on the free part of the map; half of all moves had no name there. Now a place is framed as you come to it so that its moves stand there with their names: above the cards, beside the index, off the two buttons, the moves played most from there before the others.
 
 **Framed once.** What happens at a place moves nothing: the cards are dealt, they sort themselves, a question covers them, a hand has moved the map. Another place, another ruleset or a window of another size is framed anew. The flight from the waiting front page ends in this framing, and nothing corrects it afterwards.
 
@@ -30509,3 +30509,11 @@ The camera had one distance for every place and every screen, and never asked wh
 **A file of its own**, `place-view.js`, asked for beside the graph. It hangs itself on the app, as the edge's marks do; the first file holds only the strengths `draw()` multiplies by. Where it does not come, the map is the one there was; where it comes late, the place that stands keeps its framing.
 
 **A long name takes its other side.** Beside a place near the right edge the name used to be cut, though the left was free. It is cut now only where neither side holds it.
+
+**The same place, the same picture.** The framing went by the hand's order at first. A hand is dealt in a new order for every roll, so a place stood up to 99 px elsewhere on a phone when one came back to it. Now it goes by how often each move is played from the place, and so do the names on the map: cards that sort themselves used to change which names stood there. (Names had gone by the row until then; `map-names.spec.ts` asks for the one order now.)
+
+**The name on its way.** The place's name is measured against the room beside it as each frame has it, and the framing leaves that room where the map comes to rest. On the way there it was cut ("Side Cont…"), changed sides (71 px in one frame) or was missing. While the camera moves by itself the name is whole, on the side where it will stand (`_flyName`).
+
+**What the tests around it found**, beside those two: names drawn next to the room kept for them (the pen that measured them first stood on another baseline, and the app keeps a name's size from the first time); a long name at 18 px on a phone where 22.5 fit (the letters went by the ball the frame lends, not by the place's own); a map that stayed awake while the mouse rested on a dim ball; a film's bar over the place's star at 390x631 (a film has the app's own camera now). On a phone the place keeps the old margin of 50 px to the left edge; it costs no name.
+
+**Tests said anew.** Some thirty asked for the one framing there was: the place in the middle of the band, at a tenth of the deepest zoom. `e2e/place-framing.ts` says what they protect: the place and its name whole in the free map, its moves there by name. Those about something else (how a pair under the mouse is named, a press beside a control) bring the map to their case themselves.
