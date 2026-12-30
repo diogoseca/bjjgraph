@@ -96,6 +96,7 @@ const POSTSCRIPT = "/postscript.js"
 // ONE PATTERN PER LINE, for the same reason `check_payload_budget.py`'s DEFERRED tuple is:
 // the next branch that defers an artifact adds a line here rather than rewriting this one.
 const BANNED_ON_BOOT = [
+  /\/static\/neural\/graph-data\.json(\?|$)/,   // v1.438.1: the full graph; the app has its own copy in app/ and asks for this one only where that does not come
   /\/systems-index\.json(\?|$)/,
   /\/content\/system-records\//,
   /\/flashcards\.json(\?|$)/,

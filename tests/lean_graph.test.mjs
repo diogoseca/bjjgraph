@@ -10,7 +10,8 @@
 // tests/game_study_sources.test.mjs; that an ordinary start never asks for the full one: e2e/journeys/lean-graph.spec.ts.
 // MUTANTS, each red here: the reader turns no sign, takes a null for a zero, writes over a pair that is there, or does nothing; the emitter
 // shortens a pair that is no opposite, or leaves -0; the numbers keep their .0; `ingest` does not call the reader, or calls it after the split; the
-// gate passes a missing copy, an older one, one with a node changed, one with nothing said once; a hand's sum knows one hash alone.
+// gate passes a missing copy, an older one, one with a node changed, one with nothing said once; a hand's sum knows one hash alone; the gate's step
+// taken out of ci-validate.yml, softened, given a condition, or set before the file is written (the other workflows: scripts/check_build_chains.py).
 import test from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync, spawnSync } from "node:child_process";
@@ -92,4 +93,11 @@ test("the gate builds the full file again from every copy of the lean one, and s
   const tab = wire(); tab.toTab = tab.toTab.slice(1); red("something beside the nodes", () => put(copies[0], JSON.stringify(tab)));
   red("nothing said once", () => copies.forEach((c) => put(c, full))); red("no built site", () => {}, ["--built"]);
   good(); put("source/public/static/neural/graph-data.json", full); put("source/public/static/neural/app/graph-data.json", text); assert.equal(run("--built")[0], 0, run("--built")[1]);
+});
+
+/** the lines of a workflow's step, its name and all it says, comments left out; `at`: where it stands among the steps */
+const step = (yml, name) => { const all = yml.split(/\n(?= {6}- )/).slice(1), at = all.findIndex((s) => s.startsWith("      - name: " + name + "\n")); return { at, lines: (all[at] || "").split("\n").map((l) => l.trim()).filter((l) => l && !l.startsWith("#")) }; };
+test("ci-validate runs the gate, as a step of its own that nothing softens, once both files are written", () => {
+  const yml = read(".github/workflows/ci-validate.yml"), name = "The lean graph gives the full one back", emit = step(yml, "Emit the neural payload (input to the unit suites and the MC gate)"), gate = step(yml, name);
+  assert.ok(emit.at > 0, "premise: the step that writes them"); assert.deepEqual(gate.lines, ["- name: " + name, "run: node scripts/check_lean_graph.mjs"]); assert.ok(gate.at > emit.at, "after it");
 });

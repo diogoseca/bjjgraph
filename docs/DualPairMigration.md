@@ -282,9 +282,9 @@ front-end that no longer exists. The app looked broken. Two fixes, both permanen
    deployed artifact stays byte-identical by construction. A missing file answers 404 with the
    command that makes it.
 2. **A prototype flag never breaks the app** — a dual payload that will not load now degrades to
-   the standard graph with a named console warning (`app.src.jsx`, the graph fetch). NB the bare
-   `fetch("graph-data.json"` literal there is rewritten by `build.mjs` to prefix
-   `__NEURAL_DATA_BASE` and must survive verbatim, or the build throws by design.
+   the standard graph with a named console warning (`app.src.jsx`, the graph fetch). The app asks for
+   its own copy first, `app/graph-data.json`, then for this full file (v1.438.1), both under
+   `_dataBase()`.
 
 Run it: `npm run prototype:dual`, then **restart** the dev server (`npm run serve` — a running
 server predates the new route), then `/?dual=iso`. Verified end-to-end in a real browser:

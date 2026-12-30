@@ -30517,6 +30517,10 @@ The files that come later grow by 404 bytes unpacked: the plan's study knows bot
 
 **Two files, two hashes.** The app takes the hash of the bytes it fetched and compares it with the graph its win chances were built from. The build binds both: the full file's stays the graph's name, in the mechanics and in every receipt, and the hand's sum (`NG_ODDS_GRAPH`) and the plan's study take the live graph under either one and under no third. The study's worker reads the lean file by its own hash and byte count, so opening a study asks for nothing the page has not fetched already.
 
+**To know.** Where the lean file does not come and the app has taken the full one, the plan's study says that it is unavailable: its worker asks for the lean file alone. No figure is wrong, and the next page with the lean file has its study again.
+
+**What held the graph back held one address.** Nine tests of the first picture keep the graph away to look at what stands before it, by a pattern that ended at the old folder; the lean file came past it. The pattern takes both now. The gate of the first download names the full file as one that no first visit may fetch, so a return to it stops a deploy, and a test holds the lean gate's step in `ci-validate.yml` in its place.
+
 **Where the lean file does not come**, the full one is asked for on the next try, 0.4 s later, and the two take turns through the five tries there always were. The same map and the same win chances stand then.
 
 **The budget.** The full file is neither first download nor later file now, so the payload gate weighs it in a class of its own (`KEPT`: this one name, with its own ceiling, and red without the lean file beside it). What keeps that honest is `e2e/journeys/lean-graph.spec.ts`: an ordinary visit, on "/" and on a place's own page, asks for the lean file once and never for the full one.

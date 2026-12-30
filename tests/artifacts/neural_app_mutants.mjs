@@ -1650,6 +1650,8 @@ export const controls = [
   // THE APP'S OWN COPY OF THE GRAPH (v1.438.1): asked for first and alone, the full one where it does not come
   ['lean-full-first', 'lean-graph.spec.ts', 'an ordinary visit asks for the lean graph once',
     [['(l&1?"":"app/")', '(l&1?"app/":"")']], 'the front page asks for the lean graph, once, and for no other'],
+  ['lean-full-first-at-the-gate', 'payload-first-hand.spec.ts', 'a first-time visitor reaches a playable hand',   // (the one the deploy runs)
+    [['(l&1?"":"app/")', '(l&1?"app/":"")']], 'a monolith payload is back on the boot path'],
   ['lean-no-way-back', 'lean-graph.spec.ts', 'where the lean graph does not come',
     [['(l&1?"":"app/")', '"app/"']], 'the app knows which file it has'],
 ]
