@@ -632,10 +632,13 @@ test.describe("the one name at 390x631 (OPEN1)", () => {
       const a = (window as any).__neural, card = a.optionsRef.current?.querySelector("[data-tech]") as HTMLElement | null, n = a.nodes[a.currentPos];
       const c = card?.getBoundingClientRect(), star = document.querySelector(`[data-seat-star="${n.idx}"],[data-seat-star="${n.pi}"]`) as HTMLElement | null, sr = star?.getBoundingClientRect();
       const hit = (r: DOMRect | undefined, el: HTMLElement | null) => { if (!r || !el) return null; const t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2); return !!t && (t === el || el.contains(t)); };
-      return { card: hit(c, card), star: hit(sr, star), starO: star ? +getComputedStyle(star).opacity : null };
+      return { card: hit(c, card), star: sr && { x: sr.left + sr.width / 2, y: sr.top + sr.height / 2 }, starO: star ? +getComputedStyle(star).opacity : null };
     });
     expect(rest.card, "HIT: at rest a Moves card is hit at its middle").toBe(true);
-    expect(rest.star, "HIT: ...and the label's seat star is back, and hit at its middle").toBe(true);
+    // (the star's by a tap: on a touch screen the reading column's ground lies over the map, and so over the star, and hands the tap on, v1.436.11)
+    expect(rest.star, "HIT: ...and the label's seat star is back").toBeTruthy();
+    await page.touchscreen.tap(rest.star!.x, rest.star!.y);
+    await expect(page.locator("[data-list-picker]"), "HIT: ...and a tap at its middle opens its menu").toHaveCount(1);
   });
 });
 

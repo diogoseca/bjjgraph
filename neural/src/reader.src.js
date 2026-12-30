@@ -372,11 +372,11 @@ class Reader {
     // THE STAR BESIDE A PLACE'S NAME STANDS ON THE MAP, SO UNDER THIS COLUMN (`_syncSeatStars`: plane 3, the column's is 5), and the ground would
     // take its press. It hands it on: the map does not hear it begin, as it does not where nothing lies over the star (`attachInput`), and the
     // click is the star's. (The browser never gives the finger to the star by itself there, as it does beside a small control: 15 touches, 0 to 24 px wide, 0 to 20 px off its middle.)
-    // The star that was PRESSED is clicked, not the one a flight of the camera has brought under the finger since: that press was the map's (`downOn`'s rule).
+    // The star that was PRESSED is clicked, not the one a flight of the camera has brought under the finger since: that press was the map's (`downOn`'s rule); and only while it is still on the page (a roll that starts takes the stars away from under a finger).
     // The one control there: touch-scroll.spec.ts reads the window for another.
     let star = null;
     listen(this.root, "pointerdown", (event) => { star = event.target === this.ground ? this.starAt(event) : null; if (star) event.stopPropagation(); });
-    listen(this.root, "click", (event) => { if (event.target === this.ground) star?.click(); star = null; });
+    listen(this.root, "click", (event) => { if (event.target === this.ground) star?.isConnected && star.click(); star = null; });
     // These controls exist before any article fetch finishes. A late title or
     // prose response must not insert a new toolbar above a live answer.
     // D-338 removed Focus on reading and Browse (the logo opens the same Explore pane).

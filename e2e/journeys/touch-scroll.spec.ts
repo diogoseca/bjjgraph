@@ -219,6 +219,24 @@ test("a star that comes under a finger which pressed a place is not pressed too"
   expect(await page.evaluate(() => (window as W).__stars), "the star has not been clicked").toBe(0)
 })
 
+// (a roll that starts, or a drawer that opens, takes the stars off the page, also from under a finger: a menu would hang on nothing)
+test("a star taken off the page while the finger lies on it is not pressed", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount"), c = await page.context().newCDPSession(page)
+  const p = await page.evaluate(() => {
+    const a = (window as W).__neural, r = document.querySelector(".ng-reader")!.getBoundingClientRect()
+    return [...document.querySelectorAll(".ng-seat-star")].map((e) => e.getBoundingClientRect()).map((b) => ({ x: b.x + b.width / 2, y: b.y + b.height / 2 }))
+      .find((p) => p.y > r.top && p.y < r.bottom && a._onMap(document.elementFromPoint(p.x, p.y))) || null
+  })
+  expect(p, "premise: a star stands between the cards").not.toBeNull()
+  await touch(c, "touchStart", [p!.x, p!.y])
+  expect(await page.evaluate(() => { (window as W).__neural._syncSeatStars([]); return document.querySelectorAll(".ng-seat-star").length }), "premise: the star is gone").toBe(0)
+  await page.evaluate(() => { (window as W).__menus = 0; new MutationObserver(() => { (window as W).__menus += document.querySelectorAll("[data-list-picker]").length }).observe(document, { childList: true, subtree: true }); (window as W).__clicks = 0; addEventListener("click", () => { (window as W).__clicks++ }, true) })
+  await touch(c, "touchEnd")
+  await expect.poll(() => page.evaluate(() => (window as W).__clicks), "premise: the lift is a click").toBeGreaterThan(0)
+  await j.advance(400)
+  expect(await page.evaluate(() => (window as W).__menus), "no menu came for a star that is gone").toBe(0)
+})
+
 test("the wheel over the map between the cards is the map's (a tablet with a trackpad)", async ({ page }) => {
   const j = await ready(page, "/Positions/Mount"), p = await ground(page), was = await cam(page)
   await page.mouse.move(p.x, p.y); await page.mouse.wheel(0, 240); await j.advance(300)

@@ -1525,9 +1525,12 @@ export const controls = [
     [['this._on(window,"mousedown",S=>{S.target===this._reader?.ground', 'this._on(document,"mousedown",S=>{S.target===this._reader?.ground']], "the keys are the page's, as after a Skip"],
   // the star stands on the map, under the column: its press is handed on, once, and only to the star that was pressed
   ['touchscroll-star-not-handed-on', 'seat-star.spec.ts', "390x631 touch, a fresh visitor a press on the seat's star opens the list menu",
-    [['s.target===this.ground&&i?.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
+    [['s.target===this.ground&&i?.isConnected&&i.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
   ['touchscroll-star-not-the-pressed-one', 'touch-scroll.spec.ts', 'a star that comes under a finger which pressed a place',
-    [['s.target===this.ground&&i?.click()', 's.target===this.ground&&this.starAt(s)?.click()']], 'the star has not been clicked', null, 'reader.js'],
+    [['s.target===this.ground&&i?.isConnected&&i.click()', 's.target===this.ground&&this.starAt(s)?.click()']], 'the star has not been clicked', null, 'reader.js'],
+  // ...and only while it is on the page: a roll that starts takes the stars away, also from under a finger
+  ['touchscroll-star-gone', 'touch-scroll.spec.ts', 'a star taken off the page while the finger lies on it',
+    [['s.target===this.ground&&i?.isConnected&&i.click()', 's.target===this.ground&&i?.click()']], 'no menu came for a star that is gone', null, 'reader.js'],
   // before its first layout the ground has no size: the column itself would lie over the map
   ['touchscroll-column-before-its-ground', 'touch-scroll.spec.ts', 'the column takes the finger only once its ground is there, at /Positions/Mount',
     [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
