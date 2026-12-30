@@ -1516,6 +1516,8 @@ export const controls = [
     [['z-index:-1;touch-action:none', 'z-index:-1']], 'the article has not moved', null, 'reading.css'],
   ['touchscroll-ground-is-reading', 'touch-scroll.spec.ts', 'in a roll a finger on the map between the cards',
     [['[this.game,this.ground,', '[this.game,']], 'nobody has begun to read', null, 'reader.js'],
+  ['touchscroll-wheel-is-reading', 'touch-scroll.spec.ts', 'the wheel over the map between the cards',
+    [['[this.game,this.ground,', '[this.game,']], 'the map is pulled smaller', null, 'reader.js'],
   ['touchscroll-ground-takes-the-keyboard', 'touch-scroll.spec.ts', 'a tap on a place between the cards',
     [['l.target===t.ground&&(l.preventDefault(),document.activeElement?.blur())', '0']], 'the column has not taken the keyboard', null, 'reader.js'],
   // (a story keeps every press to itself at the window: heard any later, the rule never runs, and the column has the keys when the story is over)
@@ -1523,7 +1525,9 @@ export const controls = [
     [['f(window,"mousedown",l=>{l.target===t.ground', 'f(document,"mousedown",l=>{l.target===t.ground']], "the keys are the page's, as after a Skip", null, 'reader.js'],
   // the star stands on the map, under the column: its press is handed on, and where the browser gave it the finger by itself the map leaves it there
   ['touchscroll-star-not-handed-on', 'seat-star.spec.ts', "390x631 touch, a fresh visitor a press on the seat's star opens the list menu",
-    [['i.target===this.ground&&this.starAt(i)?.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
+    [['s.target===this.ground&&i?.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
+  ['touchscroll-star-not-the-pressed-one', 'touch-scroll.spec.ts', 'a star that comes under a finger which pressed a place',
+    [['s.target===this.ground&&i?.click()', 's.target===this.ground&&this.starAt(s)?.click()']], 'the star has not been clicked', null, 'reader.js'],
   ['touchscroll-map-takes-the-star-too', 'touch-scroll.spec.ts', 'a tap on the star between the cards',
     [['||this._reader?.starAt?.(e)', '']], '12 px wide: the map has not heard the tap'],
   // before its first layout the ground has no size: the column itself would lie over the map
