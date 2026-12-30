@@ -129,7 +129,7 @@ test("the roll settles ON the node, and the node names the state it is", async (
     }
   })
 
-  // a TENTH of the deepest read zoom (graphW * 0.0085) — the owner's number, and since v1.439.0 the zoom of a
+  // a TENTH of the deepest read zoom (graphW * 0.0085), and since v1.439.0 the zoom of a
   // place without its framing only (a late file, a film): with it a place stands as near as its moves' names allow
   expect(m.rollZoom, "ROLL_ZOOM is a tenth of the deepest read zoom").toBeCloseTo(0.085, 4)
   const p = await expectPlaced(page, "and the camera actually settles on the place with its moves")
