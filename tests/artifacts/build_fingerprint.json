@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "de4151094d1c8f00823a714a7595a2f05308128e",
+   "git_head": "bbeb71d9ae0a35e119b3f484ea30aab6cede8d16",
    "inputs": {
-    "tree": "0d4c17f41ef925373b84450d092a826e871fe297"
+    "tree": "84f8f76e98116297580c6958b3042448b9db850f"
    },
    "package_version": "1.437.1",
    "rows_from": "neural/dist",
@@ -84,8 +84,8 @@
     "sha256": "9213eccf0a1c46d5f6be3369dcd149e7aefa513c9f8b3a271701ebd92110a5f0"
    },
    "static/neural/app/edge-line.js": {
-    "bytes": 7862,
-    "sha256": "31427712285b3d24a55a4059d3e7700c73537859daa26819a56c62200ff268f7"
+    "bytes": 7877,
+    "sha256": "b176dcb20227c6b46ae2834b1d8bfba1d4a6d6e5ab5e484f9770b8d16bb40871"
    },
    "static/neural/app/errors.js": {
     "bytes": 375,
