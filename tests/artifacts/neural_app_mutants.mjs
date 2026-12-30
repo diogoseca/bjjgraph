@@ -1648,7 +1648,7 @@ export const controls = [
   // A place framed with its own moves (v1.439.0). Which framing names what, on every side of both rulesets, is tests/place_view.test.mjs, without a browser;
   // these aim at place-view.js, the late file, and at what the page does with it.
   ['place-framed-at-every-reckoning', 'place-view.spec.ts', '1440x900 FRAMED ONCE:',
-    [['if(d?.key!==f){let _=d&&d.esc===i?d.ks:Z(o);', 'if(!0){let _=Z(o);']], 'FRAMED ONCE: the map stands', null, 'place-view.js'],
+    [['if(d?.key!==f){let _=d&&d.esc===i?d.ks:Z(o);', 'if(!0){let _=Z(o);']], 'ONE RECKONING: none after the first', null, 'place-view.js'],
   ['place-framed-by-a-late-file', 'place-view.spec.ts', '390x691 FILE:',
     [['D=t.focusIdx,X=t.camTarget&&D>=0?D:-1', 'D=t.focusIdx,X=-1']], 'LATE: the map stands', null, 'place-view.js'],
   ['place-marks-without-a-hand', 'place-view.spec.ts', '390x691 HAND:',

@@ -31,16 +31,17 @@ const ASK = 16;
 
 export function installPlaceView(app) {
   if (app._placeView || app.__ngDestroyed) return;
-  const { draw, rollCamTarget: frame, _nodeHalfW: half, _mapColor: color } = app, kept = new Map(), W3 = { r: 255, g: 255, b: 255 };
-  let at = app.focusIdx, late = app.camTarget && at >= 0 ? at : -1, asked, drawing;
+  const { draw, rollCamTarget: frame, _nodeHalfW: half, _mapColor: color, _fitText: fit, nameFontPx: font } = app, kept = new Map(), W3 = { r: 255, g: 255, b: 255 };
+  let lent = [], at = app.focusIdx, late = app.camTarget && at >= 0 ? at : -1, asked, drawing;
 
-  /** The ways out of `n`, in the order that counts: a place's own moves as its cards lie (as they are dealt, before there are cards), the
-   *  escapes of a catch, and where a move can lead, the likeliest first. */
+  /** The ways out of `n`, the likeliest first: a place's own moves (its cards', and as they will be dealt before there are cards), the escapes of a catch, and
+   *  where a move can lead. NEVER IN THE ORDER OF THE DEAL: it is drawn anew for every roll, and the same place then stood elsewhere on the screen each time
+   *  (99 px on a phone, front-page-waits.spec.ts, THE SAME PLACE). */
   const ways = (n) => {
     const place = n.ty === "positions", cards = app.currentPos === n.idx && place ? (app._optionCards || []).filter((c) => !c.opt.threat).map((c) => c.opt.action === "escape" ? c.opt.res : c.opt.idx) : [];
     const ks = cards.length ? cards : place ? (app._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.idx)
-      : [...app.adj[n.idx]].filter((k) => app._way(n.idx, k) > 0).sort((a, b) => app._way(n.idx, b) - app._way(n.idx, a));
-    return [...new Set(ks)].filter((k) => app.nodes[k] && k !== n.pi && app.rsAllowsIdx(k));
+      : [...app.adj[n.idx]].filter((k) => app._way(n.idx, k) > 0);
+    return [...new Set(ks)].filter((k) => app.nodes[k] && k !== n.pi && app.rsAllowsIdx(k)).sort((a, b) => app._way(n.idx, b) - app._way(n.idx, a) || a - b);
   };
 
   // ───── the framing ─────
@@ -70,31 +71,35 @@ export function installPlaceView(app) {
   const judge = (f, B, ctx) => {
     const { W } = app, { x, y, z, old } = f, Y = z.you[0].r * 1.28, h = Math.max(...z.you.map((m) => m.hw)) + 11, T = B.tag(z.you[0].dy), put = (m) => ({ ...m, sx: x + m.dx, sy: y + m.dy });
     const right = W - x - h - 12, w = T.w > right && T.w <= x - h - 12 ? T.w : Math.min(T.w, Math.max(60, right)), sides = [x + h, x - h - w], fits = (l) => { const c = { l, r: l + w, t: y + T.top, b: y + T.foot }; return l >= B.edge + 4 && c.r <= W - 4 && c.t >= 4 && !B.blocks.some((q) => hit(c, q, 3)); };
-    const l = sides.find(fits) ?? (old ? sides[0] : -1e4); if (!old && (l < B.l || l + w > B.r || w < Math.min(T.w, 0.7 * (W - B.edge)))) return;
+    const l = sides.find(fits) ?? (old ? sides[0] : -1e4); if (!old && (l < B.l || l + w > B.r || w < Math.min(T.w, W - h - 12 - B.from(Y)))) return;
     const own = { l, r: l + Math.min(w, T.ink[2]), t: y + T.ink[0], b: y + T.ink[1] }, star = { l: l + T.star[0], r: l + T.star[1], t: y + T.star[2], b: y + T.star[3] };
     // (as the frame has it: a name for every ball of which some shows, room kept from every ball, also from those beyond the edge; worth something
     // only where the ball's middle is in sight)
     const P = z.M.map(put), orbs = [...z.you.map(put), ...P].map((m, j) => ({ i: m.i, x: m.sx, y: m.sy, r: m.r, reach: (j ? m.r : Y + 1) + 2 }));
     const M = P.filter((m, j) => { m.j = j; const c = ball(m.sx, m.sy, m.r), l = Math.max(0, c.l), t = Math.max(0, c.t), r = Math.min(W, c.r), b = Math.min(app.H, c.b); return c.r > B.edge && l < r && t < b && !B.blocks.some((q) => l >= q.l && r <= q.r && t >= q.t && b <= q.b); });
     if (app._nm) delete app._nm.view;
-    ctx.font = "600 12px 'Plus Jakarta Sans', sans-serif";
-    const plan = app._planNames("view", ctx, M, [own, star], orbs, "", true, { l: B.edge, r: W, b: app.H, blocks: B.blocks, v: 0 });
+    // (the pen as the frame has it, the line its letters stand on too: the app keeps a name's size from the first time it is asked, and drew the names of a place
+    // framed before its first frame beside where it had made room for them, map-names.spec.ts)
+    ctx.font = "600 12px 'Plus Jakarta Sans', sans-serif"; ctx.textBaseline = "bottom";
+    const plan = app._planNames("view", ctx, M, [own, star], orbs, "", true, { l: B.edge, r: W, b: app.H, blocks: B.blocks, v: 0 }); ctx.textBaseline = "alphabetic";
     const seen = (m) => m.sx > B.edge && m.sx < W && m.sy > 0 && m.sy < B.blocks[0].t; f.n = 0;
-    f.score = M.reduce((v, m) => v + (seen(m) && plan.has(m.i) && ++f.n, worth(m.j)) * (hit(ball(m.sx, m.sy, m.r), own, 0) ? -0.15 : !seen(m) ? 0 : plan.has(m.i) ? 1 : 0.35), -f.cost); f.all = [ball(x, y, Y), own, star, ...M.map((m) => ball(m.sx, m.sy, m.r)), ...plan.values()];
+    f.left = l < x; f.score = M.reduce((v, m) => v + (seen(m) && plan.has(m.i) && ++f.n, worth(m.j)) * (hit(ball(m.sx, m.sy, m.r), own, 0) ? -0.15 : !seen(m) ? 0 : plan.has(m.i) ? 1 : 0.35), -f.cost); f.all = [ball(x, y, Y), own, star, ...M.map((m) => ball(m.sx, m.sy, m.r)), ...plan.values()];
     return f;
   };
-  /** THE FRAMING of `n` that names the most, the first cards of the row counting most. `old`: the app's own. */
+  /** THE FRAMING of `n` that names the most, the likeliest moves counting most. `old`: the app's own. */
   const find = (n, ks, old, B, pane) => {
     const { W, H, graphW } = app, mob = app.isMobile(), ctx = app._measCtx || (app._measCtx = document.createElement("canvas").getContext("2d")), near = W / graphW / (mob ? VIEW.nearPhone : VIEW.near);
     // today's framing, as it is drawn with the least sizes, and how many it names as it was drawn before them: the floor for all the others
-    B.tag = tag(n, ctx); const s0 = W / old.vw, [was, floor] = [0, 1].map((bare) => { const z = zoom(n, ks, s0, bare); return judge({ old: 1, z, cost: 0.4, x: (z.P.x - old.cx - (old._paneFraction || 0) * old.vw) * s0 + W / 2 + pane.shift, y: (z.P.y - old.cy) * s0 + H / 2 }, B, ctx); });
+    // (`from`: the farthest left the place may stand. On a phone it keeps the app's own margin there, as it always did: NG_LABEL_LEFT_MIN. A name is cut only where
+    // it would be from there as well)
+    B.from = (Y) => Y + Math.max(B.l + 8, mob ? app.NG_LABEL_LEFT_MIN : 0); B.tag = tag(n, ctx); const s0 = W / old.vw, [was, floor] = [0, 1].map((bare) => { const z = zoom(n, ks, s0, bare); return judge({ old: 1, z, cost: 0.4, x: (z.P.x - old.cx - (old._paneFraction || 0) * old.vw) * s0 + W / 2 + pane.shift, y: (z.P.y - old.cy) * s0 + H / 2 }, B, ctx); });
     let best = was;
     for (const lim of [VIEW.split, VIEW.few]) {
       const far = Math.min(near, Math.max(lim, W / graphW / VIEW.far)), S = [], N = 8;
       for (let i = 0; i <= N; i++) {
-        const z = zoom(n, ks, near * (far / near) ** (i / N)), Y = z.you[0].r * 1.28, T = B.tag(z.you[0].dy);
+        const z = zoom(n, ks, near * (far / near) ** (i / N)), Y = z.you[0].r * 1.28, T = B.tag(z.you[0].dy), from = B.from(Y);
         for (let u = 0; u <= 10; u++) for (let v = 0; v <= 6; v++) {
-          const x = B.l + Y + 8 + (B.r - B.l - 2 * Y - 16) * u / 10, y = B.t - T.top + (B.b - B.t + T.top - T.foot) * v / 6, free = (c, m) => !B.blocks.some((q) => hit(c, q, m));
+          const x = from + (B.r - Y - 8 - from) * u / 10, y = B.t - T.top + (B.b - B.t + T.top - T.foot) * v / 6, free = (c, m) => !B.blocks.some((q) => hit(c, q, m));
           if (!free(ball(x, y, Y), 6)) continue;
           const cost = 0.55 * i / N + 0.25 * Math.hypot((u - 4) / 10, (v - 3) / 6);
           S.push({ z, x, y, cost, top: z.M.reduce((t, m, j) => { const c = ball(x + m.dx, y + m.dy, m.r); return t + (c.l > B.l && c.r < B.r && c.t > B.t && c.b < B.b && free(c, 2) && worth(j)); }, -cost) });
@@ -112,7 +117,7 @@ export function installPlaceView(app) {
     const A = best.all, e = (k, m) => m(...A.map((c) => c[k])), dx = (B.l + B.r - e("l", Math.min) - e("r", Math.max)) / 2, dy = (B.t + B.b - e("t", Math.min) - e("b", Math.max)) / 2;
     // (and asked again there: at another edge the place's name may take its other side)
     for (const g of [1, 0.75, 0.5, 0.25]) {
-      const f = judge({ ...best, x: best.x + dx * g, y: best.y + dy * g }, B, ctx);
+      const f = judge({ ...best, x: Math.max(B.from(best.z.you[0].r * 1.28), best.x + dx * g), y: best.y + dy * g }, B, ctx);
       if (f && f.n >= best.n && f.score > best.score - 0.05 && !f.all.some((c) => B.blocks.some((q) => hit(c, q, 6)))) return f;
     }
     return best;
@@ -120,6 +125,7 @@ export function installPlaceView(app) {
   /** FRAMED ONCE and kept until the player goes somewhere else: cards that sort themselves, a question, a file that comes late, a scroll or the drawer
    *  frame nothing anew (the drawer pushes the map aside, as ever). A window of another size does. */
   app._placeView = (n, old) => {
+    if (app._replay) return;   // (a film shows rolls that are over: no hand to frame, and its bar lies over the map's foot, where this could put the place)
     if (at !== app.focusIdx) { at = app.focusIdx; late = -1; app._mapHand = 0; for (const k of kept.keys()) if (k !== n.idx) kept.delete(k); }
     if (n.idx === late || !app.adj || !app.cam) return;
     const { W, H } = app, R = app._readerBand(), esc = app.currentPos === n.idx && app._optionCards?.[0]?.opt.action === "escape", key = [W, R.bottom, app._giMode, esc].join();
@@ -131,7 +137,7 @@ export function installPlaceView(app) {
       // the side the place's name takes; the air is in `l`, `r` and `b`
       const blocks = [{ l: 0, r: W, t: R.bottom, b: H }, ...app._nameBlocks().blocks.filter((q) => q.l < l + 40 && q.r < l + 90 && q.b < 130)], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
       const f = find(n, ks, old, { l: l + side, t: 40, r: W - (index ? 240 : side), b: R.bottom - 6, blocks, edge: l }, pane);
-      kept.set(n.idx, v = { key, esc, ks, n: f.n, at: { cx: f.z.P.x - (f.x - W / 2) / f.z.s, cy: f.z.P.y - (f.y - H / 2) / f.z.s, vw: W / f.z.s, _paneFraction: pane.shift / W } });
+      kept.set(n.idx, v = { key, esc, ks, n: f.n, left: f.left, at: { cx: f.z.P.x - (f.x - W / 2) / f.z.s, cy: f.z.P.y - (f.y - H / 2) / f.z.s, vw: W / f.z.s, _paneFraction: pane.shift / W } });
     }
     return v;
   };
@@ -160,10 +166,12 @@ export function installPlaceView(app) {
         T[f] = 1; if (pr) T[pr.idx] = 1;
       }
     }
-    const r = app._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), { K } = C, T = C.on && C.T, L = T ? DIM[2] : 1; C.line += (L - C.line) * r; let far = Math.abs(L - C.line);
-    for (let i = 0; i < N; i++) { const t = T ? T[i] : 1, d = t - K[i]; if (d) { K[i] = Math.abs(d) < 0.01 ? t : K[i] + d * r; far = Math.max(far, Math.abs(t - K[i])); } }
+    // (what is pointed at, and a move's path, is on its way to full, and there: dimmed again in every frame and set back at its end, it kept the map awake. And
+    // both the balls and the lines arrive: what comes ever nearer is another picture an hour later)
+    const r = app._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), { K } = C, T = C.on && C.T, L = T ? DIM[2] : 1, l = L - C.line, full = [app._hover?.idx, ...(app.pulse?.path || [])]; C.line = Math.abs(l) < 0.01 ? L : C.line + l * r; let far = Math.abs(L - C.line);
+    for (let i = 0; i < N; i++) { const t = !T ? 1 : T[i] < 1 && full.includes(i) ? 1 : T[i], d = t - K[i]; if (d) { K[i] = Math.abs(d) < 0.01 ? t : K[i] + d * r; far = Math.max(far, Math.abs(t - K[i])); } }
     if (far > 0.004) app._live("calm");
-    for (const i of [app._hover?.idx, ...(app.pulse?.path || [])]) if (i >= 0 && K[i] < 1) K[i] = 1;
+    for (const i of full) if (i >= 0 && K[i] < 1) K[i] = 1;
   };
 
   // ───── the least sizes ─────
@@ -175,11 +183,21 @@ export function installPlaceView(app) {
     return half.call(app, R > n.r || R > n.rSite ? { idx: n.idx, ty: n.ty, z: n.z, rep: n.rep, r: Math.max(n.r, R), rSite: Math.max(n.rSite || 0, R) } : n, scale, k, q, bare);
   };
   app._mapColor = (n, low) => { const c = color.call(app, n, low), u = drawing && low ? app._dims.K[n.idx] - 1 : 0; return u > 0 ? app.lerp3(c, W3, 0.4 * u) : c; };   // (a move of yours: fuller, and a little lighter)
+  // (the size of a name's letters is the place's own, not that of the ball it is lent: 18 px were drawn where 22.5 fit, phone-name-fit.spec.ts)
+  app.nameFontPx = (n) => { const q = lent.find(([m]) => m === n), r = n?.r; if (q) n.r = q[1]; try { return font.call(app, n); } finally { if (q) n.r = r; } };
+  // THE NAME IN FLIGHT. The place's name is measured against the room beside it as the frame has it, and the framing leaves that room where the map comes to
+  // REST: on the way there the place crosses a stretch where neither side holds it, and the name was cut ("Side Cont…"), changed sides or was gone for some
+  // frames. While the camera moves by itself the name is whole, and on the side where it will stand
+  let eye = [0, 0, 1], fly;
+  app._flyName = (right, w, left) => fly ? fly.left ? left - w : right : undefined;
+  app._fitText = (ctx, t, w) => fly && drawing && (t === app.graphName(app.nodes[app.focusIdx]) || t === app.splitName(app.nodes[app.focusIdx].t).from) ? t : fit.call(app, ctx, t, w);
   app.draw = (...a) => {
     if (!app.nodes || !app.cam) return draw.apply(app, a);
-    const scale = app.W / app.cam.vw, LY = app._liftNow(), lent = []; calm(LY, scale);
+    const { cx, cy, vw } = app.cam, went = Math.hypot(cx - eye[0], cy - eye[1]) / vw + Math.abs(eye[2] / vw - 1); eye = [cx, cy, vw];
+    fly = went * app.W > 0.05 && !app._mapHand && kept.get(app.focusIdx);
+    const scale = app.W / app.cam.vw, LY = app._liftNow(); lent = []; calm(LY, scale);
     for (const i of new Set([app.focusIdx, ...(app._dims.out || [])])) { const n = app.nodes[i], R = n ? least(n) / app._nodeK / scale : 0; if (R > n?.r || R > n?.rSite) { lent.push([n, n.r, n.rSite]); n.r = Math.max(n.r, R); if (n.rSite) n.rSite = Math.max(n.rSite, R); } }
     drawing = 1;
-    try { return draw.apply(app, a); } finally { drawing = 0; for (const [n, r, s] of lent) { n.r = r; n.rSite = s; } }
+    try { return draw.apply(app, a); } finally { drawing = 0; for (const [n, r, s] of lent) { n.r = r; n.rSite = s; } lent = []; }
   };
 }

@@ -12,8 +12,7 @@ const PHONE = { width: 390, height: 691, touch: true }, PC = { width: 1440, heig
 const PLACE = "/Positions/Closed-Guard/Top"
 /** across the picture: where the place stands, and the outermost of its moves on either side */
 const span = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, k = a.W / a.cam.vw, x = (n: W) => (n.x - a.cam.cx) * k + a.W / 2, all = a.optionIdxs.map((i: W) => x(a.nodes[i])); return { at: x(a.nodes[a.focusIdx]), l: Math.min(...all), r: Math.max(...all) } })
-/** more moves than any picture holds: which of them stand in it depends on the order of the cards. Framed anew after the sort, the computer's map went 139 px here;
- *  the phone's did not move with this hand, so the mutant row looks at the computer */
+/** more moves than any picture holds, and not dealt in the order they are sorted in */
 const MANY = "/Positions/Closed-Guard/Bottom"
 type Opts = { path?: string; file?: "never" | Promise<unknown>; odds?: Promise<unknown>; settle?: boolean }
 
@@ -80,12 +79,15 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
 
   test("FRAMED ONCE: a hand that is sorted on the table changes its cards' places, and moves no map", async ({ page }) => {
     let come = () => {}; const odds = new Promise<void>((ok) => { come = ok }); await open(page, { path: MANY, odds }); const rest = await seen(page)
+    // (each reckoning asks the map's own planner of names, pass "view": 4 ms and more here, in every frame it is asked for)
+    await page.evaluate(() => { const w = window as W, a = w.__neural, plan = a._planNames; w.__asks = 0; a._planNames = function (pass: string, ...q: W[]) { if (pass === "view") w.__asks++; return plan.call(this, pass, ...q) } })
     const order = () => page.evaluate(() => (window as W).__neural._optionCards.filter((c: W) => !c.opt.threat).map((c: W) => c.opt.idx)), was = await order(); come()
     await page.locator("[data-choice-value-press][data-act=sort]").click({ timeout: 30_000 }); await expect(page.locator("[data-choice-value-status]").first()).toHaveText("Sorted by win chance", { timeout: 20_000 })
     expect((await order()).slice(0, 5), "premise: other cards come first now").not.toEqual(was.slice(0, 5)); await page.waitForTimeout(1200); await asleep(page)
     expect(apart((await seen(page)).cam, rest.cam, s.width), "FRAMED ONCE: the map stands").toBeLessThan(0.5)
     // (the press may hold the camera for some seconds: so also where it goes when it is next asked)
     expect(apart(await goes(page), rest.cam, s.width), "FRAMED ONCE: ...and would go nowhere else").toBeLessThan(0.5)
+    expect(await page.evaluate(() => (window as W).__asks), "ONE RECKONING: none after the first").toBe(0)
   })
 
   test("WHOLE MAP: back on the waiting front page after a roll, nothing of the map is dim", async ({ page }) => {

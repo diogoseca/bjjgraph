@@ -27728,8 +27728,8 @@ class Component extends DCLogic {
         const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = focused ? focusRoleF(1) : "700 11px " + dfam + ", sans-serif";
         const gw = Math.max(wid(fN, nm), wid(fQ, qual), widRole(fS, sub, focused) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
         // the position's own group is placed (POSNAME): its usual side, the mirror, or not this frame (`true`: named, nothing
-        // else stands in for it); the pointer's group mirrors once as before (`side`)
-        const ox = focused ? place(sx + hw2 + 11, gw > W - sx - hw2 - 23 && gw <= sx - hw2 - 23 ? gw : Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
+        // else stands in for it); the pointer's group mirrors once as before (`side`). While the camera flies to a framing: `_flyName`, place-view.src.js
+        const ox = focused ? this._flyName?.(sx + hw2 + 11, gw, sx - hw2 - 11) ?? place(sx + hw2 + 11, gw > W - sx - hw2 - 23 && gw <= sx - hw2 - 23 ? gw : Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
         if (!focused && onYou(ox, ox + gw, gt, gb)) this._nameOnYou = true;
         const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
