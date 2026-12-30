@@ -69,6 +69,8 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
     await open(page); expect((await seen(page)).rest, "premise: dim").toBeLessThan(0.2)
     for (let i = 0; i < 12; i++) { const { seat } = await seen(page); if (seat[0] < -10) break; await drag(page, s.touch ? -230 : -700, 0, s.touch) } expect((await seen(page)).seat[0], "premise: the place is out of the picture").toBeLessThan(0)
     await expect.poll(() => page.evaluate(() => Math.min(...(window as W).__neural._dims.K)), { message: "FULL again" }).toBe(1); await asleep(page)
+    for (let i = 0; i < 12; i++) { const { seat } = await seen(page); if (seat[0] > s.width * 0.3) break; await drag(page, s.touch ? 230 : 700, 0, s.touch) } expect((await seen(page)).seat[0], "premise: the place is in the picture again").toBeGreaterThan(0)
+    await expect.poll(async () => (await seen(page)).rest, { message: "DIM at the place again" }).toBeLessThan(0.2)
   })
 
   test("PRESS: a dim ball is found by a press, and its page opens with it full", async ({ page }) => {
