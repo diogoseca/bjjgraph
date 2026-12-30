@@ -1658,8 +1658,9 @@ export const controls = [
     [['1.02*Math.max(i||1/0,t.w,e.w)', '1/0']], 'three times what the roll does at most'],
   ['exchange-camera-holds-still-beside-the-drawer', 'roll-execution.spec.ts', 'pane true; reduced motion false',
     [['&&!h&&!d&&!a&&(r=null)', '&&!h&&!d&&(r=null)']], 'the move stands beside the drawer, not under it'],
+  // (the new place's point with the old one's size: the size alone holds the old place, which harms nothing)
   ['exchange-camera-lift-of-another-place', 'exchange-camera.spec.ts', 'pick at 390, Bottom: countered, to a place',
-    [['_=l?l.home:g?g.seg>=g.path.length-1?g.path[g.path.length-1]:-1:this.focusIdx', '_=this.focusIdx'], ['k=l?this.pairMid(x):this.camFocus', 'k=this.camFocus']], 'where the light goes never leaves the strip again'],   // (the new place's point with the old one's size: the size alone holds the old place, which harms nothing)
+    [['_=l?l.home:g?g.seg>=g.path.length-1?g.path[g.path.length-1]:-1:this.focusIdx', '_=this.focusIdx'], ['k=l?this.pairMid(x):this.camFocus', 'k=this.camFocus']], 'where the light goes never leaves the strip again'],
   ['exchange-camera-picture-not-kept', 'exchange-camera.spec.ts', 'pick at 1440, Top: countered, to a place',
     [[':t.end||o(t.views[a])', ':o(t.views[a])']], 'goes straight to where it will stand', null, 'reader.js'],
   ['exchange-camera-in-a-hurry', 'cards-at-the-verdict.spec.ts', '390x631.*three quick presses',
