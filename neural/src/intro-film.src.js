@@ -58,21 +58,31 @@ export function tell(T) {
     e.style.top = y + "px";
   };
   /** TWO THIN ARROWS AT THE FIRST CARD'S NUMBERS, their words under it. They go with the row when it is moved. None at a number the card has not (a study has
-   *  no Win %), and none where the window has no room for them between the cards and the words (`last`). */
+   *  no Win %), and none where the window has no room for them between the cards and the words (`last`).
+   *  THE WIN CHANCE COMES FROM A WORKER OF ITS OWN, and on a slow device after these words, which send the player to it (v1.436.13; until then its arrow never
+   *  came). Its arrow comes as soon as it is there, on a sheet of its own inside the first, with which it goes: the room was kept, and nothing that stands moves. Not once a card is picked (the hand
+   *  is gone, so `number` finds none) or the step is over (`marks`). The app writes a card's numbers anew as a whole: each is looked for again, never kept. */
   const point = (foot, last) => {
-    const card = (a._optionCards || []).find((c) => c.opt === T.firstCard())?.card, at = MARKS.map(([q]) => card?.querySelector(q)).map((e) => (/\d/.test(e?.textContent) ? e : null)), up = 16, tall = 36;
-    if (T.dumb || !at.some(Boolean) || foot + up + tall + 8 > last) return;
-    marks = make("ngf-marks ngi-in ngi-in2", at.map((e) => e && '<svg width="9"><path/></svg>').filter(Boolean).join("") + at.map((e, i) => e && `<p>${MARKS[i][1]}</p>`).filter(Boolean).join("")); marks.setAttribute("data-marks", ""); root.append(marks); marks.foot = up + tall;
-    const lines = marks.querySelectorAll("svg"), says = marks.querySelectorAll("p"), here = marks, two = at.map((e, i) => [e, MARKS[i]]).filter(([e]) => e);
-    const lay = () => {
-      if (!here.isConnected) return; const x0 = card.getBoundingClientRect().left;
-      two.forEach(([e, [, , x, w]], i) => {
-        const r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect(), y = b.bottom + 1, h = foot + up - 2 - y;
-        lines[i].style.cssText = `left:${b.left + b.width / 2 - 4.5}px;top:${y}px;height:${h}px`; lines[i].firstChild.setAttribute("d", `M4.5 0V${h}M.5 5L4.5 0l4 5`);
-        says[i].style.cssText = `left:${x0 + x}px;top:${foot + up}px;width:${w}px`;
-      });
+    const card = () => (a._optionCards || []).find((c) => c.opt === T.firstCard())?.card, up = 16, tall = 36;
+    const number = ([q]) => { const e = card()?.querySelector(q); return /\d/.test(e?.textContent) ? e : null; };
+    const sheet = (which, on) => {
+      const here = make("ngf-marks ngi-in ngi-in2", which.map(() => '<svg width="9"><path/></svg>').join("") + which.map((m) => `<p>${m[1]}</p>`).join("")), lines = here.querySelectorAll("svg"), says = here.querySelectorAll("p");
+      on.append(here);
+      const lay = () => {
+        const at = which.map(number); if (!here.isConnected || !at.every(Boolean)) return; const x0 = card().getBoundingClientRect().left;
+        at.forEach((e, i) => {
+          const r = document.createRange(); r.selectNodeContents(e); const b = r.getBoundingClientRect(), y = b.bottom + 1, h = foot + up - 2 - y, [, , x, w] = which[i];
+          lines[i].style.cssText = `left:${b.left + b.width / 2 - 4.5}px;top:${y}px;height:${h}px`; lines[i].firstChild.setAttribute("d", `M4.5 0V${h}M.5 5L4.5 0l4 5`);
+          says[i].style.cssText = `left:${x0 + x}px;top:${foot + up}px;width:${w}px`;
+        });
+      };
+      lay(); addEventListener("scroll", lay, true); T.undo.push(() => removeEventListener("scroll", lay, true)); return here;
     };
-    lay(); addEventListener("scroll", lay, true); T.undo.push(() => removeEventListener("scroll", lay, true));
+    const now = MARKS.filter(number), late = MARKS.filter((m) => !number(m) && card()?.querySelector(m[0]));
+    if (T.dumb || !now.length || foot + up + tall + 8 > last) return;
+    const first = marks = sheet(now, root); first.setAttribute("data-marks", ""); first.foot = up + tall; if (!late.length) return;
+    const eye = new MutationObserver(() => { if (marks !== first) eye.disconnect(); else if (late.every(number)) { eye.disconnect(); sheet(late, first); } });
+    eye.observe(card(), { childList: true, characterData: true, subtree: true }); T.undo.push(() => eye.disconnect());
   };
   const edge = innerHeight * (phone || innerHeight < 720 ? 0.69 : 0.76);   // where the lower bar begins
   // the place in the middle; on a narrow phone as far left of it as its name, 134 px right of the dot, needs to be whole

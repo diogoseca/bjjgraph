@@ -178,6 +178,20 @@ browser under remote control, and not for a file or an answer that did not arriv
 To find the place: check out the commit whose `package.json` has that version, run `npm run dev:neural:app`, and open the file of
 that name in `neural/dist/` at the line and column. Method names survive the build. No source map is built or served.
 
+### Answers
+
+| Event | Trigger |
+|-------|---------|
+| `neural_answer_given` | Once for each answer somebody gives to a question of the cards, right or wrong, the first or a later one (v1.436.13): in a roll, against a finish, in the study deck, in a practice run |
+| `neural_card_answered` | **Less than its name says:** a right answer that earns the card's first credit on that page. A wrong answer sends none, nor does a card known already and answered again |
+| `neural_move_recalled` | A hidden move's Yes, or its No. Only a move known already whose day has come offers a No: who does not know a new one sends nothing |
+| `neural_cloze_done` | The blanks of one place in Master the game, once they are confirmed |
+
+`neural_answer_given` carries `correct` and nothing else: no card, no text. A question whose clock runs out, one put away and an answer
+only looked at send none. An answer given before the reader's file is there is sent once it is, so its time can be a little late, and it is lost
+when the page closes first. To ask whether somebody answered anything, take it with the last two; before v1.436.13 only right answers can be
+counted. Pinned by `e2e/journeys/answer-given.spec.ts`; `neural_cloze_done` by `tests/progress_owner.integration.test.mjs`.
+
 ### An article's sections (v1.436.12)
 
 | Event | Trigger |
