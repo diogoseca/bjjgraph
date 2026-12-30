@@ -206,6 +206,20 @@ test("a tap on the star between the cards is the star's: its menu opens, and the
   expect(await page.evaluate(() => [(window as W).__neural.currentPos, !!document.querySelector('[data-reader][data-reader-ready="true"]')]), "the page is still open where it was").toEqual([here, true])
 })
 
+// (Safari on an iPhone clicks a control at once. On any other element it waits 32 ms after the lift and watches the page: does anything appear meanwhile,
+// it takes the tap for a pointer passing over and sends no click at all. In its simulator 3 taps of 11 on a bare element there opened nothing, 0 of 20 on
+// the star's own button; no other browser shows it, so the cause is read here. And it must not become what a `<button>` is besides: a place for the keys)
+test("the star's place is a control to Safari, and nothing to the keyboard", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount")
+  const place = () => page.evaluate(() => { const e = document.querySelector("[data-star-for]")!, b = e.getBoundingClientRect(); return { role: e.getAttribute("role"), tab: (e as HTMLElement).tabIndex, hidden: !!e.closest('[aria-hidden="true"]'), x: b.x + b.width / 2, y: b.y + b.height / 2 } })
+  const p = await place()
+  expect(p.role, "Safari sends its click at once").toBe("button")
+  expect([p.tab, p.hidden], "no stop for the Tab key, and nothing a screen reader finds twice").toEqual([-1, true])
+  await page.touchscreen.tap(p.x, p.y); await j.advance(300)
+  await expect(page.locator("[data-list-picker]"), "its menu is open").toHaveCount(1)
+  expect(await page.evaluate(() => !!document.activeElement?.closest(".ng-reader")), "the press has not left the keyboard in the column").toBe(false)
+})
+
 // (the camera flies while a finger lies on the map, and the star with it: only the star that was pressed is clicked, or one tap opens the place and the star's menu)
 test("a star that comes under a finger which pressed a place is not pressed too", async ({ page }) => {
   await ready(page, "/Positions/Mount"); const p = await ground(page, true), c = await page.context().newCDPSession(page)

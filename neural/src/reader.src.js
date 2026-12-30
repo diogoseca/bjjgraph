@@ -459,14 +459,18 @@ class Reader {
   /** THE STAR BESIDE A PLACE'S NAME STANDS ON THE MAP, SO UNDER THIS COLUMN (plane 3, the column's is 5), and under its ground no finger finds it. So each
    *  star has its place ON the ground, over itself and as large, and under the cards as the star is: the browser meets it there, a few pixels beside
    *  it too, and its click is the star's. The app calls this whenever it has placed its stars (`_syncSeatStars`), the layout when the column moved.
-   *  (`star`: read by the press, in the constructor. A star that is gone takes its place with it, also from under a finger.) */
+   *  (`star`: read by the press, in the constructor. A star that is gone takes its place with it, also from under a finger.)
+   *  `role: button` IS FOR SAFARI, not for a reader (the ground is aria-hidden, and the star itself is the button the keys and a screen reader find).
+   *  On an iPhone it clicks a form control, or what has a control's role, at once; on any other element it waits 32 ms and watches the page, and if
+   *  anything appears meanwhile it takes the tap for a pointer passing over and sends no click (`nodeTriggersFastPath`, WebKit's WebPageCocoa.mm).
+   *  Not a `<button>`: that would take the keyboard at a press, and be met by every rule for the column's buttons. */
   stars() {
     const { ground, root } = this, stars = root.hasAttribute("data-takes-touch") ? [...this.app._seatStarButtons?.values() || []] : [];
     for (const at of [...ground.children]) if (!stars.includes(at.star)) at.remove();
     for (const star of stars) {
       let at = [...ground.children].find((el) => el.star === star);
       if (!at) {
-        ground.append(at = element("i", { "data-star-for": star.dataset.seatStar })); at.star = star;
+        ground.append(at = element("i", { role: "button", "data-star-for": star.dataset.seatStar })); at.star = star;
         listen(at, "click", () => { if (this.starDown === star) star.click(); });
       }
       const css = `top:${-parseFloat(root.style.top)}px;width:${star.style.width};height:${star.style.height};border-radius:${star.style.borderRadius};transform:${star.style.transform}`;

@@ -1548,6 +1548,9 @@ export const controls = [
     [['ot&&this.stars(),', '']], 'the column has just taken the finger', null, 'reader.js'],
   ['touchscroll-star-place-goes-with-the-column', 'touch-scroll.spec.ts', 'the star has its place as soon as the column takes the finger',
     [['`top:${-parseFloat(e.style.top)}px;', '`top:-72px;']], 'the column has gone down, the star has not', null, 'reader.js'],
+  // ...and it is a control to Safari, which would lose some of its taps otherwise
+  ['touchscroll-star-place-no-control', 'touch-scroll.spec.ts', "the star's place is a control to Safari",
+    [['{role:"button","data-star-for"', '{"data-star-for"']], 'Safari sends its click at once', null, 'reader.js'],
   // ...the pointer over that place is over the star: a hovered pair keeps it
   ['touchscroll-star-lost-under-the-mouse', 'touch-scroll.spec.ts', 'a mouse goes from a pair to its star',
     [['closest?.("[data-seat-star],[data-star-for]")', 'closest?.("[data-seat-star]")']], 'its star is still there under the mouse'],
