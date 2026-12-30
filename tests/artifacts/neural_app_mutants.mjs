@@ -688,7 +688,7 @@ export const controls = [
   // WINBAR-F (the independent reader of PR #576, finding 1): the retired Feedback control's saved "off" read again, in its two shapes:
   // the toast hidden while it is off (as the reader's `ng-reader-no-feedback` did until v1.253.0), and nothing said at all.
   ['winbarf-feedback-hidden', 'land-layers.spec.ts', 'for the retired controls strands nobody',
-    [['a&&(a.style.opacity="1")}_evStepBelowControls', 'a&&(a.style.opacity="1",a.style.visibility=this.get("landFeedback",!0)?"":"hidden")}_evStepBelowControls']],
+    [['a&&(a.style.opacity=+!!(e||t))}_evStepBelowControls', 'a&&(a.style.opacity=+!!(e||t),a.style.visibility=this.get("landFeedback",!0)?"":"hidden")}_evStepBelowControls']],
     "the move's toast is on screen"],
   ['winbarf-feedback-unsaid', 'land-layers.spec.ts', 'for the retired controls strands nobody',
     [['i!==this._execution&&!this._replay)return;this._replay||(this._evExecution=i||null)', 'i!==this._execution&&!this._replay||!this.get("landFeedback",!0))return;this._replay||(this._evExecution=i||null)']],

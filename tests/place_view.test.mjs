@@ -120,6 +120,12 @@ test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the le
   assert.ok(sides > 2000 && long > 100, `premise: ${sides} sides, ${long} long names whole today`); assert.deepEqual(fewer, [], "fewer moves named"); assert.deepEqual(cut, [], "names cut, or cut shorter");
 });
 
+test("A LINE THAT SAYS NOTHING takes no room from the names: the app's message line is let go when it is emptied, and there again with its next word", () => {
+  // (at the top of a phone it stood 262 px wide and empty: a page opened by its address starts with an empty word. The map keeps names off whatever is not faded
+  // out, `_nameBlocks`, and Half Guard, bottom, named one move fewer than the framing had counted)
+  const part = () => ({ style: {}, textContent: "", innerHTML: "" }), a = Object.assign(new Component({}), { evRef: { current: part() }, evTextRef: { current: part() }, evKickerRef: { current: part() } }), line = () => String(a.evRef.current.style.opacity);
+  a.setEvent("", "Mount", "muted"); assert.equal(line(), "1", "it speaks"); a.setEvent("", "", "muted"); assert.equal(line(), "0", "emptied"); a.setEvent("Your turn", "", "muted"); assert.equal(line(), "1", "a heading alone is a word too");
+});
 test("A FILM has the app's own camera, and the place that is live keeps its framing under it", () => {
   const a = stand([390, 691], "nogi"), b = stand([390, 691], "nogi", false), n = slug(a, PLACE), m = slug(a, "mount/top"); at(a, n); const live = { ...a.rollCamTarget(a.pairMid(n), false, n.idx) };
   a._replay = { }; a.focusIdx = b.focusIdx = m.idx; Object.assign(b.cam, a.cam); b._liftNow(); a._liftNow(); assert.deepEqual({ ...a.rollCamTarget(a.pairMid(m), false, m.idx) }, { ...b.rollCamTarget(b.pairMid(m), false, m.idx) }, "the film");

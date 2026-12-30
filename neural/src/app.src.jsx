@@ -3176,7 +3176,7 @@ class Component extends DCLogic {
       if (t.style && t.style.paddingTop) t.style.paddingTop = "";   // a whole sentence's step (below) is that sentence's only
       if (whole) this._evStepBelowControls(t, k);
     }
-    if (box) box.style.opacity = "1";
+    if (box) box.style.opacity = +!!(kicker || text);   // (emptied, it is let go: at full strength an empty line kept the map's names off the top of a phone, `_nameBlocks`)
   }
   // A WHOLE SENTENCE IS WIDE (v1.262.0). A node's name is short and centred; "Your practice from before you signed in is
   // saved" is not, and at 390 its first line (x 48-342, y 49-66) sat on the phone's top-left "Open the sidebar" and
