@@ -31,17 +31,18 @@ const ASK = 16;
 
 export function installPlaceView(app) {
   if (app._placeView || app.__ngDestroyed) return;
-  const { draw, rollCamTarget: frame, _nodeHalfW: half, _mapColor: color, _fitText: fit, nameFontPx: font } = app, kept = new Map(), W3 = { r: 255, g: 255, b: 255 };
+  const { draw, rollCamTarget: frame, _nodeHalfW: half, _mapColor: color, _fitText: fit, nameFontPx: font, _planNames: plan } = app, kept = new Map(), W3 = { r: 255, g: 255, b: 255 };
   let lent = [], at = app.focusIdx, late = app.camTarget && at >= 0 ? at : -1, asked, drawing;
 
   /** The ways out of `n`, the likeliest first: a place's own moves (its cards', and as they will be dealt before there are cards), the escapes of a catch, and
    *  where a move can lead. NEVER IN THE ORDER OF THE DEAL: it is drawn anew for every roll, and the same place then stood elsewhere on the screen each time
    *  (99 px on a phone, front-page-waits.spec.ts, THE SAME PLACE). */
+  const rank = (n) => (a, b) => app._way(n.idx, b) - app._way(n.idx, a) || a - b;
   const ways = (n) => {
     const place = n.ty === "positions", cards = app.currentPos === n.idx && place ? (app._optionCards || []).filter((c) => !c.opt.threat).map((c) => c.opt.action === "escape" ? c.opt.res : c.opt.idx) : [];
     const ks = cards.length ? cards : place ? (app._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.idx)
       : [...app.adj[n.idx]].filter((k) => app._way(n.idx, k) > 0);
-    return [...new Set(ks)].filter((k) => app.nodes[k] && k !== n.pi && app.rsAllowsIdx(k)).sort((a, b) => app._way(n.idx, b) - app._way(n.idx, a) || a - b);
+    return [...new Set(ks)].filter((k) => app.nodes[k] && k !== n.pi && app.rsAllowsIdx(k)).sort(rank(n));
   };
 
   // ───── the framing ─────
@@ -81,9 +82,9 @@ export function installPlaceView(app) {
     // (the pen as the frame has it, the line its letters stand on too: the app keeps a name's size from the first time it is asked, and drew the names of a place
     // framed before its first frame beside where it had made room for them, map-names.spec.ts)
     ctx.font = "600 12px 'Plus Jakarta Sans', sans-serif"; ctx.textBaseline = "bottom";
-    const plan = app._planNames("view", ctx, M, [own, star], orbs, "", true, { l: B.edge, r: W, b: app.H, blocks: B.blocks, v: 0 }); ctx.textBaseline = "alphabetic";
+    const names = app._planNames("view", ctx, M, [own, star], orbs, "", true, { l: B.edge, r: W, b: app.H, blocks: B.blocks, v: 0 }); ctx.textBaseline = "alphabetic";
     const seen = (m) => m.sx > B.edge && m.sx < W && m.sy > 0 && m.sy < B.blocks[0].t; f.n = 0;
-    f.left = l < x; f.score = M.reduce((v, m) => v + (seen(m) && plan.has(m.i) && ++f.n, worth(m.j)) * (hit(ball(m.sx, m.sy, m.r), own, 0) ? -0.15 : !seen(m) ? 0 : plan.has(m.i) ? 1 : 0.35), -f.cost); f.all = [ball(x, y, Y), own, star, ...M.map((m) => ball(m.sx, m.sy, m.r)), ...plan.values()];
+    f.left = l < x; f.score = M.reduce((v, m) => v + (seen(m) && names.has(m.i) && ++f.n, worth(m.j)) * (hit(ball(m.sx, m.sy, m.r), own, 0) ? -0.15 : !seen(m) ? 0 : names.has(m.i) ? 1 : 0.35), -f.cost); f.all = [ball(x, y, Y), own, star, ...M.map((m) => ball(m.sx, m.sy, m.r)), ...names.values()];
     return f;
   };
   /** THE FRAMING of `n` that names the most, the likeliest moves counting most. `old`: the app's own. */
@@ -182,6 +183,8 @@ export function installPlaceView(app) {
     const R = drawing ? 0 : least(n) / k / scale;
     return half.call(app, R > n.r || R > n.rSite ? { idx: n.idx, ty: n.ty, z: n.z, rep: n.rep, r: Math.max(n.r, R), rSite: Math.max(n.rSite || 0, R) } : n, scale, k, q, bare);
   };
+  // The names of the moves take their room in the order they were framed in, not as the cards lie: cards that sort themselves changed which names stood there
+  app._planNames = (pass, ctx, cands, ...q) => plan.call(app, pass, ctx, pass === "move" && kept.has(app.focusIdx) ? [...cands].sort((a, b) => rank(app.nodes[app.focusIdx])(a.i, b.i)) : cands, ...q);
   app._mapColor = (n, low) => { const c = color.call(app, n, low), u = drawing && low ? app._dims.K[n.idx] - 1 : 0; return u > 0 ? app.lerp3(c, W3, 0.4 * u) : c; };   // (a move of yours: fuller, and a little lighter)
   // (the size of a name's letters is the place's own, not that of the ball it is lent: 18 px were drawn where 22.5 fit, phone-name-fit.spec.ts)
   app.nameFontPx = (n) => { const q = lent.find(([m]) => m === n), r = n?.r; if (q) n.r = q[1]; try { return font.call(app, n); } finally { if (q) n.r = r; } };

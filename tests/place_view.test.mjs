@@ -74,6 +74,31 @@ test("FRAMED ONCE: nothing that happens at a place moves its framing; another pl
   const m = slug(a, "mount/top"); at(a, m); assert.ok(asked.n > after, "another place is framed"); const then = asked.n; at(a, m); assert.equal(asked.n, then, "once");
   at(a, n); a.W = 1232; a.H = 748; const small = want(); assert.notDeepEqual(small, first, "a window of another size is framed anew"); assert.deepEqual(want(), small);
 });
+test("THE SAME PLACE, THE SAME PICTURE, however its moves are dealt (the order is drawn anew for every roll), and the same names as the cards lie another way", () => {
+  for (const size of [[1440, 900], [390, 691]]) {
+    const a = stand(size, "nogi"), b = stand(size, "nogi"), deal = b._dealtOpts; b._dealtOpts = function (...q) { const o = deal.apply(this, q); return o && [...o].reverse(); }; let turned = 0;
+    for (const n of places(a).filter((_, i) => i % 5 === 0)) {
+      const p = at(a, n), q = at(b, b.nodes[n.idx]); turned += p.ks.length > 1 && p.ks[0] !== q.ks[0]; assert.deepEqual({ ...b.camTarget, ...b.rollCamTarget(b.pairMid(n), false, n.idx) }, { ...a.camTarget, ...a.rollCamTarget(a.pairMid(n), false, n.idx) }, say(n)); assert.deepEqual(q.named.sort(), p.named.sort(), say(n) + ": names");
+    }
+    assert.ok(turned > 30, "premise: another order (" + turned + ")");
+  }
+});
+test("ON A PHONE the place keeps the app's own margin to the left edge, and its name is cut nowhere that it could stand whole", () => {
+  for (const size of [[390, 691], [320, 568]]) {
+    const a = stand(size, "nogi"), wide = a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).sort((p, q) => a._labelWidthPx(q) - a._labelWidthPx(p)).slice(0, 60); let near = 0, moved = 0;
+    for (const n of [...places(a), ...wide]) {
+      at(a, n); const s = a.W / a.cam.vw, m = a.pairMid(n), x = (m.x - a.cam.cx) * s + a.W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, own = Component.prototype._nodeHalfW.call(a, n, s, a._nodeK, a._lodK, true) * 1.28; assert.ok(x - own >= a.NG_LABEL_LEFT_MIN - 1, `${say(n)}: ${(x - own).toFixed(1)}`); near += x - r < a.NG_LABEL_LEFT_MIN + 8; moved++;
+      // (the room on the better side, against what the name asks for and what there is from the margin: r is the focus mark, 11 and 12 the name's air)
+      const h = a._nodeHalfW(n, s, a._nodeK, a._lodK) + 23, whole = a._labelWidthPx(n), room = Math.max(a.W - x - h, x - h), most = a.W - a.NG_LABEL_LEFT_MIN - r - h; assert.ok(room >= Math.min(whole, most) - 1.5, `${say(n)}: ${room.toFixed(0)} px for a name of ${whole.toFixed(0)}, ${most.toFixed(0)} to be had`);
+    }
+    assert.ok(moved > 260 && near > 3, `premise: places at the margin (${near} of ${moved})`);
+  }
+});
+test("A FILM has the app's own camera, and the place that is live keeps its framing under it", () => {
+  const a = stand([390, 691], "nogi"), b = stand([390, 691], "nogi", false), n = slug(a, PLACE), m = slug(a, "mount/top"); at(a, n); const live = { ...a.rollCamTarget(a.pairMid(n), false, n.idx) };
+  a._replay = { }; a.focusIdx = b.focusIdx = m.idx; Object.assign(b.cam, a.cam); b._liftNow(); a._liftNow(); assert.deepEqual({ ...a.rollCamTarget(a.pairMid(m), false, m.idx) }, { ...b.rollCamTarget(b.pairMid(m), false, m.idx) }, "the film");
+  a._replay = null; a.focusIdx = n.idx; assert.deepEqual({ ...a.rollCamTarget(a.pairMid(n), false, n.idx) }, live, "and after it");
+});
 test("A FILE THAT COMES LATE leaves the place that stands as it is, and frames the next one", () => {
   const a = stand([1440, 900], "nogi", false), n = slug(a, PLACE); at(a, n); a.camTarget = a.rollCamTarget(a.pairMid(n), false, n.idx); const was = { ...a.camTarget };
   installPlaceView(a); assert.deepEqual({ ...a.rollCamTarget(a.pairMid(n), false, n.idx) }, was, "nothing moves by itself");
