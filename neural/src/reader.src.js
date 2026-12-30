@@ -1046,6 +1046,16 @@ class Reader {
     this.lines = this.root.dataset.sections === "new"; this.tail = this.lines && window.innerWidth <= 640;
     this.found = new Set(); this.findable = "onbeforematch" in this.root; if (this.room) this.room.style.height = 0;
   }
+  /** Another look chosen in the dashboard: the article behind it is drawn again at once, and the section that fills most of the screen stays where it stood. */
+  relook() {
+    const root = this.root, was = this.sections;
+    if (!this.last || !this.body?.isConnected || this.metered?.wall || root.dataset.readerReady !== "true") return;
+    const box = rect(root), seen = s => { const r = rect(s.card); return Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top); };
+    const i = root.scrollTop > 0 ? was.reduce((best, s, n) => seen(s) > (best < 0 ? 0 : seen(was[best])) ? n : best, -1) : -1, at = i < 0 ? 0 : rect(was[i].card).top;
+    this.render(...this.last); this.sync(); this.layoutNow();
+    const now = i < 0 ? null : this.sections.slice(i).find(s => rect(s.card).height);
+    if (now) { root.scrollTop += rect(now.card).top - at; this.placeTop = root.scrollTop; }
+  }
   splitSections(body) {
     this.dress();
     const path = this.path, parts = [], position = /^\/Positions\//.test(path);

@@ -598,18 +598,28 @@ renderSettings() {
       // where no reader has been built yet it also writes `landFilm`, as the retired "Videos during play" row did then
       // (HIDESEC2; no key is added, §6.6). Turning it back on is the player's own input, so it settles a pinned landing (D-354 N2,
       // #372's review D2), as the section's own reopen does.
+      // HOW THEY CLOSE (v1.438.0, sections-look.src.js): the same choice an address makes, for whoever looks for it here. The page behind follows at
+      // once; which kinds are closed is the boxes' below, and stays as it is.
+      const L = this._sectionsLook;
+      if (L) {
+        const r = words(el("div", "ng-set-row side stack"), "How sections close", "Original: the cross takes a section away. Accordion: its name stays, and a press opens it again. New: the name also says what is inside, and on a phone the lists start closed.");
+        const s = el("div", "ng-set-seg ng-set-ctl"), now = L.look(); s.setAttribute("data-sections-look", "");
+        for (const [name, v] of [["Original", "original"], ["Accordion", "accordion"], ["New", "new"]]) { const b = this.segBtn(name, now === v, false, () => { L.choose(v); this._reader?.relook(); this.renderSettings(); }); b.setAttribute("aria-pressed", now === v); s.appendChild(b); }
+        r.appendChild(s); sec.appendChild(r);
+      }
       const grid = el("div", "ng-set-arts");
       grid.setAttribute("data-section-settings", "");
       for (const [type, title] of SECTION_TYPES) {
         const row = document.createElement("label"), input = document.createElement("input");
         const video = type === "videos", film = video && !this._reader;
         input.type = "checkbox";
-        input.checked = sectionShown(this, type) && (!film || this.get("landFilm", true) !== false);
+        input.checked = (this._reader?.shown?.({ type }) ?? sectionShown(this, type)) && (!film || this.get("landFilm", true) !== false);
         if (video) { const t = el("span"); t.append(document.createTextNode(title)); t.appendChild(el("span")).textContent = "also the film during a roll"; row.append(t); }
         else row.append(document.createTextNode(title));
         input.setAttribute("data-section-setting", type); input.setAttribute("aria-label", "Show " + title);
         input.addEventListener("change", () => {
           if (video && input.checked) this._readerGraded();
+          this._reader?.found?.delete(type);
           this.set("readerSection." + type, input.checked);
           if (film) { this.set("landFilm", input.checked); this._applyLayers(); }
           this._reader?.sync();

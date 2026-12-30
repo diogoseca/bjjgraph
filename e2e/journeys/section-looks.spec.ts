@@ -10,6 +10,8 @@ import { journey } from "../dsl"
  *   new        the accordion, and   7. on a phone, for a kind nobody has closed or opened: what one reads through starts open, what one looks things up in starts closed, and
  *              nothing is stored of it; what is stored counts, both ways; the injury risks always start open; a computer starts with all of it open   8. a closed head says in
  *              one line what is inside, from the section's own text   9. on a phone a row of the sections' names stays at the top: it says where one is, and jumps
+ *   dashboard  10. the same choice is a row beside the sections' boxes: the page behind follows at once, at the section one was reading, the choice is kept, and which
+ *              kinds are closed is not touched; a box says what the page shows, also of a list that starts closed
  */
 type W = any
 const PLACE = "/Positions/Mount/Top", SIZES = [{ width: 390, height: 664, touch: true }, { width: 1440, height: 900, touch: false }] as const
@@ -161,5 +163,26 @@ for (const { width, height, touch } of SIZES) test.describe(`new, ${width}x${hei
     const gap = await page.evaluate((s) => document.querySelector(s)!.getBoundingClientRect().top - document.querySelector(".ng-jump")!.getBoundingClientRect().bottom, card("training")); expect(gap, "right under the row").toBeGreaterThanOrEqual(0); expect(gap).toBeLessThan(14)
     await expect.poll(async () => (await at()).lit).toBe("training"); expect(await chip.getAttribute("data-closed")).toBe(null)
     await tap(page, ".ng-jump [data-jump-top]", touch); await expect.poll(() => page.evaluate(() => (window as W).__neural._reader.root.scrollTop), { message: "the arrow goes to the top" }).toBe(0)
+  })
+})
+
+for (const { width, height, touch } of SIZES) test.describe(`dashboard, ${width}x${height}`, () => {
+  test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch }); const phone = width <= 640
+
+  test("10. the look is chosen beside the sections' boxes, and the page behind follows at once", async ({ page }) => {
+    const j = journey(page); await j.boot(PLACE, { initialState: { v: 2, settings: { "readerSection.definition": false } } }); await ready(page, j)
+    const way = () => page.evaluate(() => (document.querySelector(".ng-reader") as HTMLElement).dataset.sections), top = (type: string) => page.evaluate((s) => document.querySelector(s)!.getBoundingClientRect().top, card(type))
+    /** the section that fills most of the screen */
+    const most = () => page.evaluate(() => { const box = (window as W).__neural._reader.root.getBoundingClientRect(); return [...document.querySelectorAll<HTMLElement>(".ng-section-card:not([hidden])")].map((c) => { const r = c.getBoundingClientRect(); return { type: c.dataset.sectionType!, px: Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top) } }).sort((a, b) => b.px - a.px)[0].type })
+    const pick = async (name: string) => { const b = page.locator("[data-sections-look] button", { hasText: name }); await b.scrollIntoViewIfNeeded(); const r = (await b.boundingBox())!; await (touch ? page.touchscreen.tap(r.x + r.width / 2, r.y + r.height / 2) : page.mouse.click(r.x + r.width / 2, r.y + r.height / 2)); await expect(b).toHaveAttribute("aria-pressed", "true") }
+    const settings = () => page.evaluate(() => (window as W).__neural.openSettings("reading"))
+    expect(await look(page, "definition"), "premise: today's look, one section away").toMatchObject({ seen: false }); await j.scrollTo(card("principles") + ">h2", { touch, air: 120 }); await j.readerLayoutSettled(); const read = await most(), at = await top(read); if (phone) expect(read, "premise").toBe("principles")
+    await settings(); await expect(page.locator("[data-sections-look] button"), "one row, three looks").toHaveText(["Original", "Accordion", "New"]); await expect(page.locator("[data-sections-look] [aria-pressed=true]")).toHaveText("Original")
+    await pick("Accordion"); expect(await way(), "at once, behind the dashboard").toBe("accordion"); expect(await look(page, "definition"), "the section that was away is a closed head").toMatchObject({ seen: true, says: "false", text: false })
+    expect(Math.abs(await top(read) - at), "the section one was reading stays where it stood").toBeLessThan(2); expect(await stored(page, "definition"), "which kinds are closed is not touched").toBe(false); expect(await stored(page, "training")).toBe(null)
+    await pick("New"); expect(await way()).toBe("new"); const box = page.locator('[data-section-setting="training"]'); expect(await box.isChecked(), "a box says what the page shows").toBe(!phone); await expect(page.locator('[data-section-setting="definition"]')).not.toBeChecked()
+    if (phone) { await box.scrollIntoViewIfNeeded(); await box.tap(); await expect(box).toBeChecked(); expect(await stored(page, "training")).toBe(true); expect((await states(page)).training, "and opens it").toBe(true) }
+    await next(page, j, "/Positions/Mount/Bottom"); expect(await way(), "kept").toBe("new")
+    await settings(); await pick("Original"); expect(await way()).toBe("original"); expect(await look(page, "definition")).toMatchObject({ seen: false })
   })
 })
