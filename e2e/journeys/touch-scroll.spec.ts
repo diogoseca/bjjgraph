@@ -97,8 +97,8 @@ test("in a roll a finger on the map between the cards is not reading: the roll g
   await touch(c, "touchStart", [p.x, p.y])
   for (let i = 1; i <= 4; i++) await touch(c, "touchMove", [p.x + 10 * i, p.y])
   await touch(c, "touchEnd")
-  expect((was.cx - (await cam(page)).cx) * was.scale, "the map went with the finger").toBeCloseTo(40, 0)
   expect(await state(), "nobody has begun to read").toEqual({ rolling: true, reading: false, asked: true })
+  expect((was.cx - (await cam(page)).cx) * was.scale, "the map went with the finger").toBeCloseTo(40, 0)
 })
 
 test("two fingers on the map between the cards pull it larger", async ({ page }) => {
