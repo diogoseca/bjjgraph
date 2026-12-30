@@ -88,7 +88,7 @@
        on the very spot of the drawer foot's own avatar (left 12, its disc's top 96 px up since v1.409.0), and the play above it at the height of
        the foot's play. The avatar opens the drawer; the play opens Master the game (`openPlanSession("due")`). The box is the
        corner's seat: `data-map-foot` (v1.401.0) is the reading index's seam (it ended 12 px above it; since TOCR1 the index stands
-       in the right margin, over the legend's seam, so it no longer meets this one); `data-crowd` hides both
+       in the right margin and no longer meets this one); `data-crowd` hides both
        while something else takes the corner (`_paintMapYou`, every frame, from measured rects), and the drawer hides them as it
        hides the logo. The avatar is the foot's markup, its disc first; the belt is drawn into it once the deferred drawing lands
        (`_ensureBeltArt`, `_paintYou`), as the foot's is. -->
@@ -125,7 +125,7 @@
        else on screen moving (owner: the card and the choices "should be a little bit
        tighter but not go on top of the row that says Your options"). The cards' hover
        lift is 2px and the title clears them, so 8 is still headroom under `overflow-y:hidden`. -->
-  <div ref="{{ optionsRef }}" class="ng-optionrow" style="position:absolute;bottom:84px;left:0;right:0;z-index:4;pointer-events:none;display:flex;gap:12px;align-items:flex-end;justify-content:safe center;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding:8px 24px 8px;-webkit-overflow-scrolling:touch;"></div>
+  <div ref="{{ optionsRef }}" class="ng-optionrow" style="position:absolute;bottom:84px;left:0;right:0;z-index:4;pointer-events:none;display:flex;gap:18px;align-items:flex-end;justify-content:safe center;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding:8px 24px 8px;-webkit-overflow-scrolling:touch;"></div>
   <!-- (the "see more →" hint that docked above the tray, v1.123.0, was DELETED in v1.171.1 — owner) -->
 
   <!-- SHARE CUE (v1.99.0) — a standalone conditional control in the thumb band. The
@@ -207,10 +207,9 @@
   <!-- legend (bottom right, right-aligned: UXLAB #35; the bottom-left is the player's). Its key shows for its first seconds on the
        page and is then gone for the visit (`updateUiShift`, its one writer; helmet.html `.ng-legendkey[data-gone]`). WINBAR3 (owner,
        2026-12-22: "Retire the bar entirely ... The Win % on each move card stays"): the Win/Lose bar that stood under the key is
-       gone, element, styles and writer; the state's own Win % is on the suggested move card and the film's seat row. It stands above a share cue in its corner (the writer sets `bottom`; 30px is its own). TOCR1: it is
-       the reading index's foot on the right (`data-map-foot`: the index ends 12 px above its box, which both keep shown or not; the
-       writer's frame lays the reader out after it steps, reader.src.js `layoutNow`). -->
-  <div class="ng-legend" data-map-foot="1" style="position:absolute;bottom:30px;right:38px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;pointer-events:none;">
+       gone, element, styles and writer; the state's own Win % is on the suggested move card and the film's seat row. It stands above a share cue in its corner (the writer sets `bottom`; 30px is its own). It is
+       no foot of the reading index (v1.436.10): its key shows on the map alone, where no index stands. -->
+  <div class="ng-legend" style="position:absolute;bottom:30px;right:38px;z-index:1;display:flex;flex-direction:column;align-items:flex-end;pointer-events:none;">
     <div ref="{{ legendRef }}" class="ng-legendkey" style="display:flex;flex-direction:column;align-items:flex-end;gap:11px;opacity:0;transition:opacity .6s ease;">
       <div style="display:flex;align-items:center;gap:11px;">
         <span style="width:13px;height:13px;border-radius:50%;background:#c9d2e3;"></span>

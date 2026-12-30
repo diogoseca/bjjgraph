@@ -169,10 +169,22 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 .ng-reader [data-reader-media] [data-film-close] { display:none!important; }
 .ng-reader [data-reader-media-slot] { margin-bottom:12px; }
 .ng-reader [data-reader-media-slot]:empty { display:none; }
-/* UXLAB #88, #91 (owner, 2026-12-04): the index is a band between the map's search and the controls at its foot (reader.src.js, the
+/* UXLAB #88, #91 (owner, 2026-12-04): the index is a band from the moves' line, or the map's search once the page is scrolled, to the window's foot (reader.src.js, the
    band's one writer). Its rows scroll inside it with no scrollbar; an edge fades only while there is more that way (`indexFade`). */
 .ng-reader-toc { position:fixed;z-index:6;width:200px;box-sizing:border-box;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y;cursor:auto;background:none;border:0;box-shadow:none;padding:0 0 5px;color:#d6def0;font:13px/1.4 "Plus Jakarta Sans",sans-serif;text-shadow:1px 0 #111726,-1px 0 #111726,0 1px #111726,0 -1px #111726; }
 .ng-reader-toc::-webkit-scrollbar { display:none; }
+/* v1.436.10: at rest it stands on the moves' line, `--up` lower than its place under the search, and goes up with the page. TWO WAYS, EACH ON THE
+   SCREENS IT IS RIGHT ON, measured from the frames the browser showed (a screencast, a scroll of 480px down and up twice, the index against
+   the row). From a density of 1.5 Chromium moves the page on a thread of its own, ahead of the script: tied to that scroll here, 0 of 89 frames
+   part the two, while the pass's transform (`seat`, reader.src.js) trailed in 52 of 79, by up to 252px. Under it the page moves with the
+   script's own frame: there the pass is exact (0 of 79) and this tie trailed in 11 of 76. So a browser without scroll timelines has the pass at
+   every density. No journey sees such a frame: they read the page from inside, where the two always agree. Film it again before changing this. */
+@supports (animation-timeline:scroll()) { @media (min-resolution:1.5dppx) {
+  body { timeline-scope:--ng-page; }
+  .ng-reader { scroll-timeline:--ng-page; }
+  .ng-reader-toc { animation:ng-toc-up linear both;animation-timeline:--ng-page;animation-range:0 var(--up); }
+} }
+@keyframes ng-toc-up { from { transform:translateY(var(--up)); } to { transform:translateY(0); } }
 /* one mask, its two ends set by the attribute's letters ("t", "b", "tb"): 22px at the top, 28px at the foot, none where 0 */
 .ng-reader-toc[data-toc-fade] { --f:linear-gradient(#0000,#000 var(--t,0px),#000 calc(100% - var(--b,0px)),#0000);-webkit-mask-image:var(--f);mask-image:var(--f); }
 [data-toc-fade*=t] { --t:22px; }

@@ -123,7 +123,7 @@ export const controls = [
   ['section-let-go-while-a-card-is-built', 'back-keeps-app.spec.ts', 'a section.s address at .*the moves and the video come in',
     [['?.offsetWidth&&(d=this.', '?.offsetWidth&&this.app._landEl?.dataset.readerPending!==""&&(d=this.']], 'no pass took it from there', null, 'reader.js'],
   ['section-held-over-the-next-page', 'back-keeps-app.spec.ts', 'the page a step brings after a section nobody touched',
-    [['this.root.scrollTop=this._=this.M=0', 'this.root.scrollTop=this._=0']], 'the next page stands at its top', null, 'reader.js'],
+    [['this.root.scrollTop=this._=this.T=0', 'this.root.scrollTop=this._=0']], 'the next page stands at its top', null, 'reader.js'],
   ['section-held-against-a-wheel', 'back-keeps-app.spec.ts', 'a wheel whose scroll a pass of the layout comes before',
     [['["wheel","pointerdown","keydown"]', '["pointerdown","keydown"]']], "the player's own scroll stands", null, 'reader.js'],
   ['section-held-against-a-press', 'back-keeps-app.spec.ts', 'a press on the (article.s card|map) ends',
@@ -133,7 +133,7 @@ export const controls = [
   ['section-held-against-the-bar', 'back-keeps-app.spec.ts', 'the bar ends a section',
     [['.scrollTop!==this.', '.scrollTop===!this.']], 'nothing scrolls the page after it', null, 'reader.js'],
   ['section-comes-back-with-the-pane', 'back-keeps-app.spec.ts', 'a key ends a section',
-    [['{this.M&&(this.M=this.B=0)}', '{this.M=0}']], 'nor as the pane opens', null, 'reader.js'],
+    [['{this.T&&(this.T=this.B=0)}', '{this.T=0}']], 'nor as the pane opens', null, 'reader.js'],
   ['back-listener-a-step', 'page-listeners.spec.ts', 'twelve steps the app answers',
     [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl(),this._on(document,"click",()=>{}),this._closeRoll();let l=history.state']], 'the same listeners at the same places'],
   // THE VERDICT ENDS THE EXCHANGE (v1.433.0): the cards of the place you land in come as the needle stops, and the light travels on over them.
@@ -1496,6 +1496,22 @@ export const controls = [
   ['one-move-says-shown', 'threats-step-back.spec.ts', 'phone one move of yours', [['this._choiceDealt.size>1?"":"none"', 'this._choiceDealt.size>0?"":"none"']], 'ONE: the line above your one move'],
   ['one-move-in-the-plural', 'threats-step-back.spec.ts', 'phone one move of yours', [['e[1]?"Your moves":"Your move"', '"Your moves"']], 'ONE: the line above your one move'],
   ['one-move-no-way-back', 'threats-step-back.spec.ts', 'computer moves put away', [['this._hideMoves()||this._choiceDealt.size>1', 'this._choiceDealt.size>1']], 'ONE: with moves put away'],
+  // the index begins with the moves and goes up with the page; the air before the opponent's threats (index-beside-moves.spec.ts)
+  ['index-from-the-top', 'index-beside-moves.spec.ts', 'LEVEL 1440x900', [['y=E+j+10,', 'y=0,']], 'the index begins with the row', null, 'reader.js'],
+  ['index-over-the-legend', 'index-beside-moves.spec.ts', 'LEVEL 1440x900', [['class="ng-legend"', 'class="ng-legend" data-map-foot="1"']], "it ends 12 px over the window's foot"],
+  ['index-past-the-search', 'index-beside-moves.spec.ts', 'UP: .*own pass', [['Math.max(0,Math.round(L-t.scrollTop))', 'Math.round(L-t.scrollTop)']], 'it stands under the search', null, 'reader.js'],
+  ['index-short-once-up', 'index-beside-moves.spec.ts', 'UP: .*own pass', [['"--up":L,transform:"translateY("+S+"px)","max-height":Math.max(44,Math.min(B,...m("[data-map-foot]","top",0))-12-x-S)', '"--up":L,transform:"translateY("+S+"px)","max-height":Math.max(44,Math.min(B,...m("[data-map-foot]","top",0))-12-x-L)']], 'under the search every entry is seen', null, 'reader.js'],
+  ['index-tied-to-another-way', 'index-beside-moves.spec.ts', 'UP: .*tied to its scroll', [['"--up":L,', '"--up":L-40,']], 'no frame parts it from the row', null, 'reader.js'],
+  ['index-only-beside-a-row', 'index-beside-moves.spec.ts', 'NONE: with the moves put away', [['y=E+j+10,I&&X(', 'this.app._handShown()&&(y=E+j+10),I&&X(']], 'its title is level with the message', null, 'reader.js'],
+  ['index-moves-the-notice-at-rest', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', 'n.hidden?']], 'where it stands without an index', null, 'reader.js'],
+  ['index-under-the-notice', 'index-beside-moves.spec.ts', 'NOTICE', [['n.hidden||x+S>192?', '!0?']], 'the two do not touch', null, 'reader.js'],
+  // the second press of two on one spot of the index (v1.436.10): the map's half, another entry's half, only where the index stood, only for 0.6 s
+  ['index-twice-to-the-map', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['||this._reader?.indexLeft(t)}', '}']], 'ms after the first the second did nothing'],
+  ['index-twice-to-an-entry', 'index-beside-moves.spec.ts', '1440x520, mouse.*the second meets another entry', [['if(this.indexLeft(h)&&b!=w.link&&', 'if(!1&&b!=w.link&&']], 'ms after the first the second did nothing', null, 'reader.js'],
+  ['index-twice-takes-the-whole-map', 'index-beside-moves.spec.ts', 'a press on the map elsewhere closes the page', [['t.timeStamp-e.t<600&&t.clientX>=i.left&&t.clientX<=i.right&&t.clientY>=i.top&&t.clientY<=i.bottom', 't.timeStamp-e.t<600']], '300 ms after a press in the index', null, 'reader.js'],
+  ['index-twice-for-good', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['t.timeStamp-e.t<600', 't.timeStamp-e.t<6e5']], '700 ms after it a press there closes the page', null, 'reader.js'],
+  ['threats-air-as-before', 'index-beside-moves.spec.ts', 'AIR 1440: a place', [['display:flex;gap:18px;align-items:flex-end;', 'display:flex;gap:12px;align-items:flex-end;']], '18 px between yours and theirs'],
+  ['threats-air-as-before-on-a-phone', 'index-beside-moves.spec.ts', 'AIR 390: a place', [], '18 px between yours and theirs', [['.ng-optionrow{padding-top:10px!important;', '.ng-optionrow{gap:9px!important;padding-top:10px!important;']]],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

@@ -898,7 +898,16 @@ class Reader {
     // Ambient state (z:6), outside the native scrollport. Its inline hit surface
     // is named separately in attachInput: pointerdown must not capture the wrap.
     contents.style.pointerEvents = "auto";
-    listen(contents, "click", event => this.link(event));
+    // THE SECOND PRESS OF TWO ON ONE SPOT IS THE FIRST ONE'S (v1.436.10). A press on an entry moves the page, and the index with it, in the same
+    // moment: what comes under a pointer that has not moved is the map, where a press closes the page, or another entry (the list
+    // scrolls inside itself too, `syncIndex`). The index stood still until now, so the second press met the entry of the first. So for 0.6 s after a press in it (`pressed`) the place the index has just left takes no
+    // press for the map (`indexLeft`, which `_mapWaits` asks), and another entry come under the same spot takes none either.
+    listen(contents, "click", event => {
+      const p = this.pressed, link = event.target.closest("a");
+      if (this.indexLeft(event) && link != p.link && Math.hypot(event.clientX - p.x, event.clientY - p.y) < 24) { event.preventDefault(); event.stopPropagation(); return; }
+      if (event.detail) this.pressed = { t: event.timeStamp, x: event.clientX, y: event.clientY, link, box: rect(contents) };   // (a key's press has no spot)
+      this.link(event);
+    });
     listen(contents, "scroll", () => this.indexFade(), { passive: true });
     for (const type of ["wheel", "touchstart", "focusin"]) listen(contents, type, event => {
       this.readingInteraction(); event.stopPropagation();
@@ -1576,6 +1585,11 @@ class Reader {
     }
     if (best && best !== this.indexBest) { this.indexBest = best; c.scrollTop = best.offsetTop - c.clientHeight / 2 + best.clientHeight / 2; }
   }
+  /** Is this press where the index stood when it was pressed, 0.6 s ago or less? (`pressed`; the events' own clock, which a busy page does not stretch) */
+  indexLeft(e) {
+    const p = this.pressed, b = p?.box;
+    return !!b && e.timeStamp - p.t < 600 && e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom;
+  }
   // UXLAB #88: the index scrolls with no scrollbar, so an edge fades only while there is more of it that way: "t" above, "b" below
   // (reading.css). Read on the index's own scroll and after each layout of its band; it writes one attribute and nothing else.
   indexFade() {
@@ -1754,7 +1768,7 @@ class Reader {
     // DASH-R4: locals for repeated element reads pay for the review fixes because the bundle shortens
     // locals but keeps property names whole. These elements are set once, in the constructor.
     const root = this.root, art = this.articleEl, game = this.game, home = this.mediaHome, toc = this.contents, tools = this.tools;
-    let keep, was;
+    let keep, was, seat, rest = 0;
     const style = (el, key, value, priority = "") => {
       // One numeric-to-px boundary keeps all geometry writes and their equality
       // guard identical, without repeating the unit conversion at every call.
@@ -1910,19 +1924,20 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        // UXLAB #88 (owner, 2026-12-04: "TOC fits between search and play"): the index is a band, 12px under the lowest control at the
-        // top of the map's left column (the sidebar button and search, `.ng-logo`/`.ng-search`) and 12px over the highest at its foot
-        // (`[data-map-foot]`: the map's own controls in a corner join by carrying the attribute, and call `_reader.layout()` when they
-        // show, hide or move). TOCR1 (2026-12-17): on the RIGHT it keeps that top ("the same top"): the drawer button and search are
-        // read wherever the index stands, when painted (the drawer, open, hides both, and the band then starts at the reader's own
-        // top, as it did on the left beside the open drawer). Its foot is the right corner's control: the legend (`.ng-legend`: its
-        // key's place, its box kept whether the key shows or not; WINBAR3 took the win bar from under it), which steps up over a share cue (updateUiShift,
-        // its one writer, which asks for this layout through `_layoutLandHorizontal` before it steps the legend; the layout runs on
-        // the next animation frame, so it reads the step: an explicit call after the step changed nothing, TOCR1's mutant M5).
-        // Only a foot control that is painted and stands over the index's x-range counts (the bottom-left player no longer does);
-        // with none, the band runs from its top to the reader's end. The rows scroll inside the band (reading.css: no scrollbar,
-        // a fade at an edge only while there is more that way, `indexFade`). THE ONE WRITER of the index's inline geometry is this
-        // block: the lab's mock-up fought it from outside every 600ms and the index jumped each second.
+        // THE INDEX BEGINS WHERE THE PAGE BEGINS UNDER THE MAP (v1.436.10; before it hung from the search whatever stood below, UXLAB #88). At rest
+        // its title is on the line of the moves' title (`rest`, the row's own place and 10px, said by `placeHand`, with a row or without
+        // one: the first thing under the map stands there then). It goes up with the page and stays 12px under the lowest control at the top of
+        // the map's left column (the drawer button and search), read wherever the index stands, when painted: the open drawer hides both, and
+        // the index then stops at the reader's own top. A page without a map above it (`reference`) has no row: it stands up there from the start.
+        // TOCR1 (2026-12-17): on the RIGHT, 24px inside the window's edge. Its foot is 12px over the reader's end, which a share cue in that corner
+        // raises (`_readerReserve`), or over a control of the map in its own column (`[data-map-foot]`: a control in a corner joins by
+        // carrying the attribute, and calls `_reader.layout()` when it shows, hides or moves). The legend is none: its key shows on
+        // the map alone, never beside an index, and its empty box took 94px of the 264 there are at rest. The rows scroll inside the band
+        // (reading.css: no scrollbar, a fade at an edge only while there is more that way, `indexFade`).
+        // HOW IT GOES UP: by the transform written here, in the pass each scroll asks for already, and on a dense screen by reading.css, which ties
+        // the way it has to go (`--up`) to the page's own scroll and wins over the transform: why two, and what was measured, there. The room under it
+        // changes on the way. Whole pixels: a fraction reads back as another string, and a settled page would be written to in every pass.
+        // THE ONE WRITER of the index's inline geometry is `seat`, and it writes last, after the held line has put the page back.
         // A control TOLD to step aside (`data-crowd`, the map's player) is gone from the column at once: its `visibility` turns
         // hidden only 0.2 s later (helmet.html's fade), so the pass its toggle asks for still saw it and a later pass moved the
         // band, a write in a settled page (SIDE2, v1.409.0: reading-media-placement.spec.ts at 390, "without … resize loops",
@@ -1931,20 +1946,22 @@ class Reader {
           const r = rect(el);
           return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];
         });
-        const bandTop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), bandEnd = Math.min(end, ...column("[data-map-foot]", "top", -12));
-        for (const [key, value] of Object.entries({ left: lead, right: "auto", top: bandTop, "max-height": Math.max(44, bandEnd - bandTop) })) style(toc, key, value);
-        // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) would stand over the index's heading and
-        // first rows, so while the index shows the notice steps left of it, its right edge on the grid's (the index's 12px clearance).
-        // The notice reads `--toc-clear` from the host it is appended to; hidden, the index clears it and the notice keeps its 20px.
-        style(a.__ngRoot || document.body, "--toc-clear", toc.hidden ? "" : free.left + free.width - lead + 12);
-        this.indexFade();
+        seat = () => {
+          const stop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), up = Math.max(0, Math.round(rest - stop)), now = Math.max(0, Math.round(up - root.scrollTop));
+          for (const [key, value] of Object.entries({ left: lead, right: "auto", top: stop, "--up": up, transform: "translateY(" + now + "px)", "max-height": Math.max(44, Math.min(end, ...column("[data-map-foot]", "top", 0)) - 12 - stop - now) })) style(toc, key, value);
+          // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) steps left of the index, its right edge on the
+          // grid's (the index's 12px clearance), while the two would touch: the notice ends at 162px, a long name's at 180.
+          // It reads `--toc-clear` from the host it is appended to; without it the notice keeps its 20px.
+          style(a.__ngRoot || document.body, "--toc-clear", toc.hidden || stop + now > 192 ? "" : free.left + free.width - lead + 12);
+          this.syncIndex(); this.indexFade();
+        };
       }
       root.toggleAttribute("data-reference", reference);
       for (const s of [...this.gameSections, this.sections.find(s => s.type === "videos")]) if (s) this.paintPart(s);
       this.nodeBand = reference ? null : a._readerBand(top);
       this.nodeBandAt = a.W + "x" + a.H;   // the size it was laid out for (S3-R1: `_viewRect` reads no other size's band)
       const band = this.nodeBand?.height || 0;
-      if (reference) { this.restoreGame(); this.syncIndex(); return; }
+      if (reference) { this.restoreGame(); return; }
       const card = a._landEl, row = a.optionsRef.current, showCard = card && this.on("card"), showHand = row && a._handShown();
       const deck = !!card?.classList.contains("ng-land-deck");
       // U52 b: an asking question is a quiet line with no outside arrows to clear, so it takes the column's width.
@@ -2099,6 +2116,7 @@ class Reader {
           // Never where an open card had pushed them: a missed one goes with a single X, and they stayed 303px down, under bare map, with Undo under the window.
           if (a._caught?.()) { if (asking) this.caughtY = y - band; else if (!a._layerOn("card")) y = band + (this.caughtY ?? y - band); }
           const rowTop = handoff?.rowTop ?? y;
+          rest = top + rowTop + 10;   // the index's line (`seat`), a row there or not
           if (row) position(row, rowLeft, rowTop, flush ? grid + free.left : W);
           const line = this.startHere(handHeight > 99 && headHeight < 9, row);   // 3px in, as the row's title is; tools in the page's head stand in its place
           if (line) position(line, free.center - grid / 2 + 3, rowTop + 10 - rect(line).height);
@@ -2216,7 +2234,6 @@ class Reader {
       // outside arrows have a final rectangle. Keyboard/clock ask the same flag.
       if (hold <= 0) card?.removeAttribute("data-reader-pending");
       for (const [el] of this.gameHomes) if (!el.isConnected) { this.resize.unobserve(el); this.gameHomes.delete(el); }
-      this.syncIndex();
       // the map's player asks, in this pass, whether the card or its arrows now take his corner (SIDE2, v1.409.0): the pass that
       // places them decides, not the map's next frame (card-section.spec.ts at 1024x768; mutant crowd-reader). A change there asks
       // for one more pass (`layout()`, a frame later), which finds it settled.
@@ -2231,6 +2248,7 @@ class Reader {
       // anchor a block starting within the reader instead, retaining the rounded correction.
       if (keep) { this.held = keep; root.scrollTop += Math.round(rect(keep).top - was); this.heldAt = this.placeTop = root.scrollTop; }
       this.laying = false;
+      seat?.();
     }
   }
   // U104: l and r are how far the stage's taller first-row cell reaches past the shorter one, so each column carries on under its own cell.

@@ -274,7 +274,7 @@ for (const reduced of [false, true]) {
       await j.readerLayoutSettled();
     } else if (scrolled) {
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible();
-      await j.clickByMouse('[data-toc-type="overview"] a');
+      await j.pressIndex('overview');   // the index begins with the moves (v1.436.10): at rest this entry waits inside its list
       await j.readerLayoutSettled();
       const scroll = await page.evaluate(name => {
         const a = (window as any).__neural, root = a._reader.root;
