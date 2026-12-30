@@ -771,7 +771,7 @@ class Component extends DCLogic {
   clearTimers() {
     this._chainEnd(false);   // OPP1: every way elsewhere ends the opponent's chain (its lifters, `_chainOn`)
     this._chainBackTo = null;
-    if (this._rewardAfter != null) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
+    if (this._rewardAfter != null) { this._rewardAfter = null; this._rewardSoon(); }
     // A LANDING'S LIGHTS THAT ARE STILL ON THEIR WAY (`ripples`; the light of the move that landed can take seconds, `_moveLands`) HURRY HOME
     // from where they are, in 0.3 s: at a press the last one is there as the next sets out from that place (0.38 s, the hold in
     // `updateTravel`). One light after the other, none cut off, none left lying (v1.433.0)
@@ -3395,7 +3395,7 @@ class Component extends DCLogic {
       // A hand that ended closes its move's theater quietly (`_closeChoiceWatch(false)`): no pause restored, no focus.
       if (!quiet) { restore = onClose; if (source.isConnected) source.focus({ preventScroll: true }); }
       // D-326's release, the same microtask as clearExecution's: the held notice gets its full time now.
-      if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward());
+      this._rewardSoon();
     }
     if (card._loop) { clearInterval(card._loop); card._loop = null; }
     if (card._player) { try { card._player.destroy(); } catch (e) {} card._player = null; }
@@ -5397,8 +5397,8 @@ class Component extends DCLogic {
     job();
     if (n >= 0 && !at.isConnected && document.activeElement === document.body) list.querySelectorAll(sel)[n]?.focus({ preventScroll: true });
   }
-  // member graph nodes, resolved once per concept against the ingested id index (systemNodeIdxs
-  // is the same shape one payload over — a concept lights the techniques its author linked).
+  // member graph nodes of a concept or a System (`systemNodeIdxs`), resolved once per item against the ingested id index:
+  // it lights, and points the camera at, the techniques its author linked.
   conceptNodeIdxs(c) {
     if (!c) return [];
     if (!c._idxs) {
@@ -11887,21 +11887,7 @@ class Component extends DCLogic {
     for (const s of this.systems) if (s && s.id) this._systemsById[s.id] = s;
     this._afterPress(() => { if (this.deckShown && this._viewMode === "explore") this._renderPaneBody(); }); // payload can land after the pane is already up
   }
-  // member graph nodes, resolved once per system against the ingested id index
-  systemNodeIdxs(s) {
-    if (!s) return [];
-    if (!s._idxs) {
-      const out = [];
-      for (const id of (Array.isArray(s.nodes) ? s.nodes : [])) {
-        const i = this._idIndex ? this._idIndex.get(id) : null;
-        // a system's roster is authored gi-first; lighting a member the ruleset removed would
-        // point the camera at an orb that is not drawn. Released per-system by `setGiMode`.
-        if (i != null && this.nodes[i] && this.rsAllows(this.nodes[i]) && out.indexOf(i) < 0) out.push(i);
-      }
-      s._idxs = out;
-    }
-    return s._idxs;
-  }
+  systemNodeIdxs(s) { return this.conceptNodeIdxs(s); }
   async openSystem(id, retry = false) {
     if (this.__ngDestroyed) return null;
     // Reading can already own the graph highlight. A newly opened study pane
@@ -15603,11 +15589,13 @@ class Component extends DCLogic {
     if (!this._sessionShown()) this._sessionNodes = null;
     this._beltTest = null;   // a capstone left by the close is cancelled cleanly, no attempt and no belt (CAP1, `rollFromPosition`)
   }
+  /** The next reward's notice, in a microtask: whatever begins in the same breath can still hold it. */
+  _rewardSoon() { if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); }
   /** `_rewardBare`'s lifter on a roll beginning (`startRoll`, `rollFromPosition`): the held notice shows, its full time. */
   _noticesBack() {
     if (!this._rewardBare) return;
     this._rewardBare = false;
-    if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward());
+    this._rewardSoon();
   }
   _enterRoam() {
     if (this._roam) return;
@@ -19100,8 +19088,12 @@ class Component extends DCLogic {
     if (this._residencyHold) this._residencyHold.dirty = true;
     else this._gameValueChanged("option-odds");
     if (this._defendSub != null) { this.refreshEscapeOdds(); return; } // defense window: the tray holds ESCAPE cards
+    this._paintThreatOdds();
+  }
+  /** The numbers on the opponent's cards; a player's own belong to the stamped choice view (`paintChoiceValues`). */
+  _paintThreatOdds() {
     for (const oc of (this._optionCards || [])) {
-      if (!oc.opt.threat) continue; // player immediate values belong to the stamped choice view
+      if (!oc.opt.threat) continue;
       const el = oc.card.querySelector(".ngodds"); if (!el) continue;
       const chance = this.choiceChance(oc.opt), pct = chance == null ? null : Math.round(chance * 100);
       el.textContent = pct == null ? "—" : String(pct);
@@ -21508,14 +21500,7 @@ class Component extends DCLogic {
   refreshEscapeOdds() {
     this._gameValueChanged("escape-odds");
     if (this._defendSub == null) return;
-    for (const oc of (this._optionCards || [])) {
-      if (!oc.opt.threat) continue;
-      const el = oc.card.querySelector(".ngodds"); if (!el) continue;
-      const chance = this.choiceChance(oc.opt), pct = chance == null ? null : Math.round(chance * 100);
-      el.textContent = pct == null ? "—" : String(pct);
-      el.style.color = this.choiceOddsColor(pct, oc.opt.threat);
-      this._paintEdge(oc);
-    }
+    this._paintThreatOdds();
   }
   pickFirstEscape() { const p = this._optPick, l = this._optList; if (p && l && l.length) p(l[0]); }
 
@@ -23493,7 +23478,7 @@ class Component extends DCLogic {
     this._execution = null;
     // D-326: the held reward shows once the move lands. A microtask, so a
     // startExecution that clears its predecessor keeps holding it.
-    if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward());
+    this._rewardSoon();
     this._sweep = null;
     this._bandBot = null;
     if (ex.card) ex.card.remove();
@@ -24099,7 +24084,7 @@ class Component extends DCLogic {
     // OPP1-R1 (the orchestrator's ruling 3): a reward notice held through his turn shows once the hand has SETTLED,
     // NG_CHAIN.settle later, not at the same moment; if he presses first, his exchange holds it (startExecution, D-326)
     // and it shows after that exchange. A way elsewhere (`clearTimers`, `settle` false) shows it at once, as before.
-    if (!settle) { this._rewardAfter = null; if (this.showNextChallengeReward) queueMicrotask(() => this._challengeRewardActive || this.showNextChallengeReward()); return; }
+    if (!settle) { this._rewardAfter = null; this._rewardSoon(); return; }
     this._rewardAfter = this.now + NG_CHAIN.settle;
     this.after(NG_CHAIN.settle, () => { this._rewardAfter = null; if (this.showNextChallengeReward && !this._challengeRewardActive) this.showNextChallengeReward(); });
   }
