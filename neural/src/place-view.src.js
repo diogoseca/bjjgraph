@@ -170,9 +170,10 @@ export function installPlaceView(app) {
       }
     }
     // (what is pointed at, and a move's path, is on its way to full, and there: dimmed again in every frame and set back at its end, it kept the map awake. And
-    // both the balls and the lines arrive: what comes ever nearer is another picture an hour later)
-    const r = app._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), { K } = C, T = C.on && C.T, L = T ? DIM[2] : 1, l = L - C.line, full = [app._hover?.idx, ...(app.pulse?.path || [])]; C.line = Math.abs(l) < 0.01 ? L : C.line + l * r; let far = Math.abs(L - C.line);
-    for (let i = 0; i < N; i++) { const t = !T ? 1 : T[i] < 1 && full.includes(i) ? 1 : T[i], d = t - K[i]; if (d) { K[i] = Math.abs(d) < 0.01 ? t : K[i] + d * r; far = Math.max(far, Math.abs(t - K[i])); } }
+    // both the balls and the lines arrive, by what THIS frame draws: what comes ever nearer is another picture an hour later, and with 0.004 to go the map of a
+    // slow machine slept a frame before the last)
+    const r = app._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), { K } = C, T = C.on && C.T, L = T ? DIM[2] : 1, to = (v, t) => (v += (t - v) * r, Math.abs(t - v) < 0.01 ? t : v), full = [app._hover?.idx, ...(app.pulse?.path || [])]; C.line = to(C.line, L); let far = Math.abs(L - C.line);
+    for (let i = 0; i < N; i++) { const t = !T ? 1 : T[i] < 1 && full.includes(i) ? 1 : T[i]; if (K[i] !== t) { K[i] = to(K[i], t); far = Math.max(far, Math.abs(t - K[i])); } }
     if (far > 0.004) app._live("calm");
     for (const i of full) if (i >= 0 && K[i] < 1) K[i] = 1;
   };

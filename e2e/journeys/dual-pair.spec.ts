@@ -578,7 +578,7 @@ test("hovering any pair names it once, on the midline, with the role on the hove
       return fill.call(this, x, y, width, height)
     }
     proto.fillText = function (value: string, x: number, y: number, ...args: any[]) {
-      if (this === w.__neural?.ctx) (w.__pairPaint ||= []).push({ text: value, y: this.getTransform().transformPoint({ x, y }).y / (devicePixelRatio || 1) })
+      if (this === w.__neural?.ctx) { const at = this.getTransform().transformPoint({ x, y }), d = devicePixelRatio || 1; (w.__pairPaint ||= []).push({ text: value, x: at.x / d, y: at.y / d }) }
       return (text as any).call(this, value, x, y, ...args)
     }
   })
@@ -650,7 +650,9 @@ test("hovering any pair names it once, on the midline, with the role on the hove
   expect(drawn.ys, `the hovered pair's name is drawn exactly once (${JSON.stringify(drawn)})`).toHaveLength(1)
   expect(Math.abs(drawn.ys[0] - drawn.nameY), "on the published midline, not off the hovered orb").toBeLessThan(2)
   const draws = (idx: number) => page.evaluate((i: number) => {
-    const w = window as any, a = w.__neural, L = a._lastPairLabel, main = a.graphName(a.nodes[i]), ps = w.__pairPaint || []
+    // (v1.439.0: the place writes its own side in the same word, "BOTTOM" beside "BOTTOM", when both stand on the screen: that one, in the box of the place's name, is not this pair's)
+    const w = window as any, a = w.__neural, L = a._lastPairLabel, main = a.graphName(a.nodes[i]), own = (a._lastNameBoxes || []).find((b: any) => b.w === "position")
+    const ps = (w.__pairPaint || []).filter((p: any) => !(own && p.x > own.l - 24 && p.x < own.r && p.y > own.t - 4 && p.y < own.b + 24))
     return { sub: L?.sub, nameYs: ps.filter((p: any) => p.text === main).map((p: any) => p.y), subYs: ps.filter((p: any) => L && p.text === L.sub).map((p: any) => p.y) }
   }, idx)
   const upDraw = await draws(c.upper.idx)
@@ -770,8 +772,8 @@ test("zoomed out, a pair is one site again and the group stands down", async ({ 
  * bias ("every name hanging off a node runs left-to-right FROM it") which nothing here overturns.
  */
 /** what a phone shows of the place it stands at: its written name against the width the name asks for */
-const nameWhole = async (page: Page, where: string) => {
-  const p = await expectPlaced(page, where)
+const nameWhole = async (page: Page, where: string, moves = 3) => {
+  const p = await expectPlaced(page, where, { moves })
   const asks = await page.evaluate(() => { const a: any = (window as any).__neural; return a._labelWidthPx(a.nodes[a.focusIdx]) as number })
   return { ...p, asks, written: p.name.r - p.name.l }
 }
@@ -790,7 +792,7 @@ test("the phone frames the orb AND its name", async ({ page }) => {
   await page.goto("/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard")
   await bootContent(page, j, "/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard")
   await settle(page, j)
-  const w = await nameWhole(page, "the widest name at 390")
+  const w = await nameWhole(page, "the widest name at 390", 2)   // (three moves in all, and a name that takes the width of the screen)
   expect(w.asks, "this is the widest position label in the corpus").toBeGreaterThan(200)
 })
 
@@ -808,11 +810,11 @@ test("on a narrow phone the clamp holds the orb off the edge, and the name still
   page,
 }) => {
   const j = journey(page)
-  for (const width of [320, 360, 390]) for (const at of [AT, "/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard"]) {
+  for (const width of [320, 360, 390]) for (const [at, moves] of [[AT, 3], ["/Positions/De-La-Riva-Guard/Reverse-De-La-Riva-Guard", 2]] as const) {
     await page.setViewportSize({ width, height: 780 })
     await bootContent(page, j, at)
     await settle(page, j)
-    const g = await nameWhole(page, `${width}px, ${at}`), min = await page.evaluate(() => (window as any).__neural.NG_LABEL_LEFT_MIN)
+    const g = await nameWhole(page, `${width}px, ${at}`, moves), min = await page.evaluate(() => (window as any).__neural.NG_LABEL_LEFT_MIN)
     expect(min, "the owner's number").toBe(50)
     expect(g.ball.l, `${width}px: the orb keeps its margin (edge at ${Math.round(g.ball.l)}, floor ${min})`).toBeGreaterThanOrEqual(min - 0.5)
   }

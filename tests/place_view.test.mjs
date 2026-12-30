@@ -138,6 +138,16 @@ test("THE DIMMING COMES AND GOES SOFTLY, at once with reduced motion, and then a
   const a = stand([1440, 900], "nogi"), n = slug(a, PLACE), live = []; a._live = (w) => { live.push(w); }; at(a, n); const k = kinds(a, n).other[0]; a._dims.K.fill(1); a._mdt = 1 / 60; a.now += 1 / 60; a._dims.wall = performance.now(); a.draw(); assert.ok(a._dims.K[k] > 0.7 && a._dims.K[k] < 1, "a step: " + a._dims.K[k]); assert.ok(live.includes("calm"), "asks for the next frame");
   frames(a); live.length = 0; a.now += 1 / 60; a.draw(); assert.ok(!live.includes("calm"), "the map may sleep"); a._dims.K.fill(1); a.calmly = 1; a.now += 1 / 60; a.draw(); assert.ok(a._dims.K[k] < 0.2, "reduced motion: at once");
 });
+test("THE PICTURE THE MAP SLEEPS ON is the last one: a frame drawn after it, however slow the machine was, changes no strength (map-sleeps.spec.ts, on a slow runner)", () => {
+  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE), live = []; a._live = (w) => { live.push(w); }; at(a, n); const bad = []; let slept = 0;
+  for (let ms = 16; ms <= 1000; ms += 7) for (const from of [1, 0]) {
+    frames(a); a._dims.K.fill(from); a._dims.line = from; let i = 0;
+    do { live.length = 0; a.now += ms / 1000; a.draw(); } while (live.includes("calm") && ++i < 400);
+    assert.ok(i < 400, `${ms} ms a frame: it falls asleep`); slept++; const K = [...a._dims.K], line = a._dims.line; a.now += 1; a.draw();
+    const off = Math.max(Math.abs(line - a._dims.line), ...K.map((v, k) => Math.abs(v - a._dims.K[k]))); if (off > 1e-6) bad.push(`${ms} ms from ${from}: ${off.toFixed(4)}`);
+  }
+  assert.ok(slept > 250, "premise"); assert.deepEqual(bad, [], "strengths that still changed after the last frame that was asked for");
+});
 test("THE LEAST SIZES: the ball you stand on is never under its one size, a move of yours never under 5 px, on every screen; and the map has its own sizes back after the frame, also when it threw", () => {
   for (const [W, H] of SIZES) { const a = stand([W, H], "nogi"), n = slug(a, "back-control/top") , was = a.nodes.map((q) => [q.r, q.rSite]); at(a, n); frames(a, 2);
     const s = a.W / a.cam.vw, seen = []; const half = a._nodeHalfW; let R; const arrive = a._liftNow; assert.ok(NG_SEAT >= 10 && NG_SEAT <= 14);
