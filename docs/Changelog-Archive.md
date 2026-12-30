@@ -30446,6 +30446,8 @@ The front page threw a visitor into a roll before they could look around: a seco
 
 **The flight** of the first opening zooms about the graph's middle, where the app's first picture had the camera. The resting map stands beside that, and the picture stepped 47 px on a phone and 105 px on a computer as the flight began; now it zooms about where the map rests (`_openingPose`).
 
+**A tap right after a flick.** For half a second or more after a fast flick of the map the browser sends no click for the next tap: it takes it for the end of the flick, on a page with nothing of ours too, wherever `touch-action` is `none`. The finger's down and up still come, so "Start rolling" answers to the lift as well, where the finger lifts over it.
+
 **The lights cost no picture of the map.** They are twelve small dots the browser moves by itself, from a place over one of its moves to where that move leads, and the seconds are written into the text that is there: the map sleeps under both.
 
 **What is counted**: `neural_opening_shown`, once in a page's life, and `by` on `neural_roll_started`: `button`, `clock`, or `auto` where the app started by itself.

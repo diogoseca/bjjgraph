@@ -1589,6 +1589,10 @@ export const controls = [
     [['{by:u,x:e+(t.camTarget._paneFraction||0)*n,y:o}', '{by:u}']], 'FLIGHT: no jump', null, 'opening.js'],
   ['opening-two-play-marks', 'front-page-waits.spec.ts', '390x631 LOOK:',
     [['a?"M4 8h11v12H4zM8 8V4h11v12h-4":G', 'G']], 'one play mark while the button stands', null, 'opening.js'],
+  ['opening-tap-after-a-flick-lost', 'front-page-waits.spec.ts', 'FLICK: the button starts the roll',
+    [['e.pointerType!=="mouse"&&d.contains(', '!1&&d.contains(']], 'a tap right after a flick starts the roll', null, 'opening.js'],
+  ['opening-lift-beside-the-button', 'front-page-waits.spec.ts', 'SLIDE: a finger that comes down',
+    [['d.contains(document.elementFromPoint(e.clientX,e.clientY))&&', '']], 'a finger lifted beside the button starts nothing', null, 'opening.js'],
   ['opening-dead-without-its-file', 'front-page-waits.spec.ts', 'NO FILE: the roll starts by itself',
     [['this._introHold=l=>l<gr,import(this._appAsset(r?"intro.js":"opening.js"))', 'this._introHold=l=>!0,import(this._appAsset(r?"intro.js":"opening.js"))']], 'the hand comes'],
 ]

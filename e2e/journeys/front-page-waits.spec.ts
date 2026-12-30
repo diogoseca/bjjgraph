@@ -118,7 +118,8 @@ type P = { x: number; y: number }
 type Act = [string, (page: Page, touch: boolean, bare: P, button: P) => Promise<unknown>]
 const drag = async (page: Page, from: { x: number; y: number }, touch: boolean) => {
   if (!touch) { await page.mouse.move(from.x, from.y); await page.mouse.down(); for (let i = 1; i <= 6; i++) await page.mouse.move(from.x - 15 * i, from.y - 20 * i); await page.mouse.up(); return }
-  const cdp = await page.context().newCDPSession(page), send = (type: string, x: number, y: number) => cdp.send("Input.dispatchTouchEvent", { type: type as W, touchPoints: type === "touchEnd" ? [] : [{ x, y }] })
+  const cdp = await page.context().newCDPSession(page); let t = Date.now() / 1000 - 0.03   // (its own times, 4 ms apart: as fast a flick on every machine)
+  const send = (type: string, x: number, y: number) => cdp.send("Input.dispatchTouchEvent", { type: type as W, timestamp: (t += 0.004), touchPoints: type === "touchEnd" ? [] : [{ x, y }] })
   await send("touchStart", from.x, from.y); for (let i = 1; i <= 6; i++) await send("touchMove", from.x - 15 * i, from.y - 20 * i); await send("touchEnd", 0, 0)
 }
 const ACTS: Act[] = [
@@ -186,8 +187,23 @@ test.describe("the clock", () => {
     expect((await lit()).length, "...they still run").toBeGreaterThan(0); expect(is.p, "premise: the seconds went on").not.toBe(was.p)
     expect(is.drawn, `THE MAP SLEEPS under them (woke before ${JSON.stringify(was.woke)}, after ${JSON.stringify(is.woke)})`).toBe(was.drawn); await page.keyboard.press("Shift")
     await drag(page, await spot(page, false), true); await expect.poll(async () => (await lit()).length, { message: "the map moved by hand: none" }).toBe(0)
-    await page.waitForTimeout(500)   // (a touch within 0.2 s of a fast flick is the browser's: it stops the flick, on any control, and sends no click)
     await press(page, await middle(page), true); await hand(page); expect(await page.locator("#ng-open").evaluate((e) => getComputedStyle(e).opacity)).toBe("0"); expect(await lit()).toEqual([])
+  })
+})
+
+test.describe("a tap right after a flick of the map", () => {
+  test.use(on(PHONE))
+  // Where a page keeps a finger's moves for itself (`touch-action: none`, the map), the browser takes a tap up to half a second or more after a fast
+  // flick for the end of that flick and sends no click, on a page with nothing of ours too. The lift itself always comes: the button answers to it.
+  test("FLICK: the button starts the roll, once", async ({ page }) => {
+    await open(page); const m = await middle(page), bare = await spot(page, false)
+    await page.evaluate(() => addEventListener("click", () => { (window as W).__clicks = ((window as W).__clicks || 0) + 1 }, true))
+    await drag(page, bare, true); await press(page, m, true)
+    await expect.poll(() => rolls(page), { message: "a tap right after a flick starts the roll", timeout: 8000 }).toEqual(["button"]); await hand(page); expect(await rolls(page)).toEqual(["button"])
+    test.info().annotations.push({ type: "clicks the browser sent", description: String(await page.evaluate(() => (window as W).__clicks || 0)) })
+  })
+  test("SLIDE: a finger that comes down on the button and lifts beside it starts nothing", async ({ page }) => {
+    await open(page); await drag(page, await middle(page), true); await page.waitForTimeout(900); expect(await rolls(page), "a finger lifted beside the button starts nothing").toEqual([]); expect(await state(page)).toMatchObject({ path: "/", up: true })
   })
 })
 

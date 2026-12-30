@@ -18,7 +18,7 @@
 // WHAT IS SENT: neural_opening_shown, once in a page's life; `by` on neural_roll_started: "button" or "clock" from here, "auto" where the app
 // started it by itself (the setting, or this file missing; `_firstOpening`). A press on a dot starts no roll: it is counted as a place opened, as anywhere.
 //
-// EVERY BYTE HERE IS ON THE WAY TO THE FIRST PICTURE (payload-first-hand.spec.ts counts it): 2,500 of gzip at most.
+// EVERY BYTE HERE IS ON THE WAY TO THE FIRST PICTURE (payload-first-hand.spec.ts counts it): some 2,850 of gzip, a fifth of it the style, a tenth the lights.
 const SECONDS = 8;
 /** The map's own measures in graph widths: how high it is, and where its middle lies beside the graph's (`gcx`, `gcy`): the page's outline of it is laid
  *  with them before the graph is here. tests/opening_waits.test.mjs measures them again. */
@@ -138,6 +138,9 @@ export function ngFront(app, ready) {
   // It keeps its press from the map: attachInput captures every pointer that reaches the wrap, and the click would be the wrap's (traps-neural.md §6.1)
   go.onpointerdown = (e) => e.stopPropagation();
   go.onclick = () => start("button");
+  // A FINGER'S LIFT STARTS IT TOO: for half a second or more after a fast flick of the map the browser takes the next tap for the end of that flick and sends
+  // no click (wherever `touch-action` is `none`, as on the map); down and up still come. The click that follows as a rule is the same word again (`start`)
+  go.onpointerup = (e) => { if (e.pointerType !== "mouse" && go.contains(document.elementFromPoint(e.clientX, e.clientY))) start("button"); };
   go.onfocus = end;   // (assistive software moves the focus without a key)
   app.wrapRef.current.append(root);
 
