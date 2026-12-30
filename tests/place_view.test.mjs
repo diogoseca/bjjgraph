@@ -85,13 +85,15 @@ test("THE SAME PLACE, THE SAME PICTURE, however its moves are dealt (the order i
 });
 test("ON A PHONE the place keeps the app's own margin to the left edge, and its name is cut nowhere that it could stand whole", () => {
   for (const size of [[390, 691], [320, 568]]) {
-    const a = stand(size, "nogi"), wide = a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).sort((p, q) => a._labelWidthPx(q) - a._labelWidthPx(p)).slice(0, 60); let near = 0, moved = 0;
+    const a = stand(size, "nogi"), wide = a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).sort((p, q) => a._labelWidthPx(q) - a._labelWidthPx(p)).slice(0, 60); let near = 0, moved = 0, gave = 0;
     for (const n of [...places(a), ...wide]) {
-      at(a, n); const s = a.W / a.cam.vw, m = a.pairMid(n), x = (m.x - a.cam.cx) * s + a.W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, own = Component.prototype._nodeHalfW.call(a, n, s, a._nodeK, a._lodK, true) * 1.28; assert.ok(x - own >= a.NG_LABEL_LEFT_MIN - 1, `${say(n)}: ${(x - own).toFixed(1)}`); near += x - r < a.NG_LABEL_LEFT_MIN + 8; moved++;
+      at(a, n); const s = a.W / a.cam.vw, m = a.pairMid(n), x = (m.x - a.cam.cx) * s + a.W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, own = Component.prototype._nodeHalfW.call(a, n, s, a._nodeK, a._lodK, true) * 1.28; const h = a._nodeHalfW(n, s, a._nodeK, a._lodK) + 23, whole = a._labelWidthPx(n), needs = a.W - 1 - h - whole - r;
+      // (less of it only where a long name stands whole by that: at 16 px it is cut, or the margin holds)
+      const gives = needs >= 16 && needs < a.NG_LABEL_LEFT_MIN, least = gives ? needs : a.NG_LABEL_LEFT_MIN; gave += gives; assert.ok(x - own >= least - 1, `${say(n)}: ${(x - own).toFixed(1)} of ${least.toFixed(1)}`); near += x - r < a.NG_LABEL_LEFT_MIN + 8; moved++;
       // (the room on the better side, against what the name asks for and what there is from the margin: r is the focus mark, 11 and 12 the name's air)
-      const h = a._nodeHalfW(n, s, a._nodeK, a._lodK) + 23, whole = a._labelWidthPx(n), room = Math.max(a.W - x - h, x - h), most = a.W - a.NG_LABEL_LEFT_MIN - r - h; assert.ok(room >= Math.min(whole, most) - 1.5, `${say(n)}: ${room.toFixed(0)} px for a name of ${whole.toFixed(0)}, ${most.toFixed(0)} to be had`);
+      const room = Math.max(a.W - x - h, x - h), most = a.W - least - r - h; assert.ok(room >= Math.min(whole, most) - 1.5, `${say(n)}: ${room.toFixed(0)} px for a name of ${whole.toFixed(0)}, ${most.toFixed(0)} to be had`);
     }
-    assert.ok(moved > 260 && near > 3, `premise: places at the margin (${near} of ${moved})`);
+    assert.ok(moved > 260 && near > 3 && gave > 3, `premise: places at the margin (${near} of ${moved}; ${gave} where it gives way)`);
   }
 });
 test("A FILM has the app's own camera, and the place that is live keeps its framing under it", () => {

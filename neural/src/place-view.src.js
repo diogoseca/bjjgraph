@@ -68,11 +68,12 @@ export function installPlaceView(app) {
         star: [c.width + 15 - star, c.width + 15 + star, role - 4 - star, role - 4 + star] };
     };
   };
+  const air = (z) => Math.max(...z.you.map((m) => m.hw)) + 11;
   /** What the app would name of framing `f`, and what that is worth; nothing where the place's own name would not stand whole and free. */
   const judge = (f, B, ctx) => {
-    const { W } = app, { x, y, z, old } = f, Y = z.you[0].r * 1.28, h = Math.max(...z.you.map((m) => m.hw)) + 11, T = B.tag(z.you[0].dy), put = (m) => ({ ...m, sx: x + m.dx, sy: y + m.dy });
+    const { W } = app, { x, y, z, old } = f, Y = z.you[0].r * 1.28, h = air(z), T = B.tag(z.you[0].dy), put = (m) => ({ ...m, sx: x + m.dx, sy: y + m.dy });
     const right = W - x - h - 12, w = T.w > right && T.w <= x - h - 12 ? T.w : Math.min(T.w, Math.max(60, right)), sides = [x + h, x - h - w], fits = (l) => { const c = { l, r: l + w, t: y + T.top, b: y + T.foot }; return l >= B.edge + 4 && c.r <= W - 4 && c.t >= 4 && !B.blocks.some((q) => hit(c, q, 3)); };
-    const l = sides.find(fits) ?? (old ? sides[0] : -1e4); if (!old && (l < B.l || l + w > B.r || w < Math.min(T.w, W - h - 12 - B.from(Y)))) return;
+    const l = sides.find(fits) ?? (old ? sides[0] : -1e4); if (!old && (l < B.l || l + w > B.r || w < Math.min(T.w, W - h - 12 - B.from(Y, h, T.w)))) return;
     const own = { l, r: l + Math.min(w, T.ink[2]), t: y + T.ink[0], b: y + T.ink[1] }, star = { l: l + T.star[0], r: l + T.star[1], t: y + T.star[2], b: y + T.star[3] };
     // (as the frame has it: a name for every ball of which some shows, room kept from every ball, also from those beyond the edge; worth something
     // only where the ball's middle is in sight)
@@ -91,14 +92,15 @@ export function installPlaceView(app) {
   const find = (n, ks, old, B, pane) => {
     const { W, H, graphW } = app, mob = app.isMobile(), ctx = app._measCtx || (app._measCtx = document.createElement("canvas").getContext("2d")), near = W / graphW / (mob ? VIEW.nearPhone : VIEW.near);
     // today's framing, as it is drawn with the least sizes, and how many it names as it was drawn before them: the floor for all the others
-    // (`from`: the farthest left the place may stand. On a phone it keeps the app's own margin there, as it always did: NG_LABEL_LEFT_MIN. A name is cut only where
-    // it would be from there as well)
-    B.from = (Y) => Y + Math.max(B.l + 8, mob ? app.NG_LABEL_LEFT_MIN : 0); B.tag = tag(n, ctx); const s0 = W / old.vw, [was, floor] = [0, 1].map((bare) => { const z = zoom(n, ks, s0, bare); return judge({ old: 1, z, cost: 0.4, x: (z.P.x - old.cx - (old._paneFraction || 0) * old.vw) * s0 + W / 2 + pane.shift, y: (z.P.y - old.cy) * s0 + H / 2 }, B, ctx); });
+    // (`from`: the farthest left the place may stand, `h` its half with the name's air. On a phone it keeps the app's own margin there, as it always did,
+    // NG_LABEL_LEFT_MIN; less of it only where the name stands whole by that. A name is cut only where it would be from there as well)
+    B.from = (Y, h, w) => { const l = B.l + 8, keep = Math.max(l, mob ? app.NG_LABEL_LEFT_MIN : 0), free = W - 13 - h - Y - w; return Y + (free >= l && free < keep ? free : keep); };
+    B.tag = tag(n, ctx); const s0 = W / old.vw, [was, floor] = [0, 1].map((bare) => { const z = zoom(n, ks, s0, bare); return judge({ old: 1, z, cost: 0.4, x: (z.P.x - old.cx - (old._paneFraction || 0) * old.vw) * s0 + W / 2 + pane.shift, y: (z.P.y - old.cy) * s0 + H / 2 }, B, ctx); });
     let best = was;
     for (const lim of [VIEW.split, VIEW.few]) {
       const far = Math.min(near, Math.max(lim, W / graphW / VIEW.far)), S = [], N = 8;
       for (let i = 0; i <= N; i++) {
-        const z = zoom(n, ks, near * (far / near) ** (i / N)), Y = z.you[0].r * 1.28, T = B.tag(z.you[0].dy), from = B.from(Y);
+        const z = zoom(n, ks, near * (far / near) ** (i / N)), Y = z.you[0].r * 1.28, T = B.tag(z.you[0].dy), from = B.from(Y, air(z), T.w);
         for (let u = 0; u <= 10; u++) for (let v = 0; v <= 6; v++) {
           const x = from + (B.r - Y - 8 - from) * u / 10, y = B.t - T.top + (B.b - B.t + T.top - T.foot) * v / 6, free = (c, m) => !B.blocks.some((q) => hit(c, q, m));
           if (!free(ball(x, y, Y), 6)) continue;
@@ -118,7 +120,7 @@ export function installPlaceView(app) {
     const A = best.all, e = (k, m) => m(...A.map((c) => c[k])), dx = (B.l + B.r - e("l", Math.min) - e("r", Math.max)) / 2, dy = (B.t + B.b - e("t", Math.min) - e("b", Math.max)) / 2;
     // (and asked again there: at another edge the place's name may take its other side)
     for (const g of [1, 0.75, 0.5, 0.25]) {
-      const f = judge({ ...best, x: Math.max(B.from(best.z.you[0].r * 1.28), best.x + dx * g), y: best.y + dy * g }, B, ctx);
+      const f = judge({ ...best, x: Math.max(B.from(best.z.you[0].r * 1.28, air(best.z), B.tag(0).w), best.x + dx * g), y: best.y + dy * g }, B, ctx);
       if (f && f.n >= best.n && f.score > best.score - 0.05 && !f.all.some((c) => B.blocks.some((q) => hit(c, q, 6)))) return f;
     }
     return best;

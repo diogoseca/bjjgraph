@@ -441,7 +441,7 @@ test.describe("1440x900, a hovered pair's star and a resize", () => {
   })
 
   test("a hovered pair's menu over the SEAT's name: the seat's name is not written under it, and the menu stays", async ({ page }) => {
-    const j = await arrive(page)
+    const j = await arrive(page); await near(page, j)
     const { o: hit, sel } = await pressPairWhere(j, page, (p) => p.hidesSeat, "hides the seat's name")
     await settle(j, page, 2000)
     await expect(page.locator("[data-list-picker]"), "the pair's menu is still open two seconds after the press").toBeVisible()
