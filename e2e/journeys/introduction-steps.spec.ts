@@ -51,9 +51,9 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
       const first = S.findIndex((s) => s.now > k), at = [leave, first].filter((i) => i > 0).map((i) => S[i].t), end = ends[k] = at.length ? Math.min(...at) : S.at(-1)!.t, full = S.find((s) => s.fills[k] > 0.995)!.t
       const near = S.filter((s) => Math.abs(s.t - end) < 700), frame = Math.max(...near.slice(1).map((s, i) => s.t - near[i].t))   // (a machine that draws ten frames a second sees it a frame late)
       expect(mine.length, `premise: step ${k + 1} was seen`).toBeGreaterThan(20); expect(Math.abs(end - full), `step ${k + 1}: ms between its full mark and its going on, but for one frame of ${Math.round(frame)}`).toBeLessThanOrEqual(150 + frame)
-      // A CLOCK: where nothing is left to guess, what is left of the mark is what is left of the time
-      if (k === 4) continue; const last = mine.filter((s) => end - s.t < 2500 && end - s.t > 400), rate = last.map((s) => (1 - s.fills[k]) / (end - s.t))
-      expect(last.length, "premise").toBeGreaterThan(10); expect(Math.max(...rate) / Math.min(...rate), `step ${k + 1}: it runs evenly`).toBeLessThan(1.35)
+      // A CLOCK: where nothing is left to guess the mark goes at one pace, looked at half a second at a time (never by its distance to the end, which a slow machine sees a frame late)
+      if (k === 4) continue; const last = mine.filter((s) => end - s.t < 2500 && end - s.t > 400), pace = [0, 1, 2, 3].map((q) => { const p = last.slice(Math.floor(q * (last.length - 1) / 4), Math.floor((q + 1) * (last.length - 1) / 4) + 1); return (p.at(-1)!.fills[k] - p[0].fills[k]) / (p.at(-1)!.t - p[0].t) })
+      expect(last.length, "premise").toBeGreaterThan(10); expect(Math.max(...pace) / Math.min(...pace), `step ${k + 1}: it runs evenly (${pace.map((v) => (v * 1000).toFixed(3))} a second)`).toBeLessThan(1.35)
     }
     // while the move plays and is answered there are no words to go on from for seconds, and time is seen to pass all the while
     const plays = S.filter((s) => s.now === 4); let still = 0, most = 0; for (let i = 1; i < plays.length; i++) { still = plays[i].fills[4] - plays[i - 1].fills[4] > 1e-5 ? 0 : still + plays[i].t - plays[i - 1].t; most = Math.max(most, still) }
@@ -111,7 +111,8 @@ test.describe("on a phone", () => {
     await page.waitForTimeout(900); expect(await page.locator(TITLE).last().textContent(), "a second press right after the first does not take the next words away").toBe("You start here"); await next(page).click(); await storyTitle(page, /two sides/)
   })
 
-  if (w < 700) test("a tap on Next right after a flick of the map goes on, one step", async ({ page }) => {
+  test("a tap on Next right after a flick of the map goes on, one step", async ({ page }) => {
+    const { width: w, height: h } = page.viewportSize()!
     await beginStory(page, "watch", { draws: DRAWS }); await watch(page); await storyTitle(page, /^This is jiu-jitsu$/); await expect(next(page)).toBeVisible()
     await page.evaluate(() => addEventListener("click", () => { (window as W).__clicks = ((window as W).__clicks || 0) + 1 }, true))
     const b = (await next(page).boundingBox())!, cdp = await page.context().newCDPSession(page); let t = Date.now() / 1000 - 0.05   // (its own times, 4 ms apart: as fast a flick on every machine)

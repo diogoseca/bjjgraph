@@ -62,8 +62,9 @@ const CALM2 = "Arrows out: your moves. Arrows in: ways to get here.";
 /** ms: how long the front page's opening waits for the story's file once it is ready itself. */
 const LATE = 1500;
 /** What a move takes from one of the app's beats on, in ms: known, and a guess after it (`takes`): it failed, and then the opponent's answer, to a place or to a catch.
- *  Measured to the next step over eight ends of a move (v1.437.2): 4,150 to 8,330 after a miss, 3,100 to 3,780 after the opponent's move, 1,840 to 2,210 after an attack. */
-const TAKES = { impact_fail: [1300, 4200], opponent_move: [2600, 1100], opponent_attack: [1300, 900] };
+ *  Measured to the next step over eight ends of a move, twice (v1.437.2): 4,150 to 6,170 after a miss, 6,920 to 8,470 where that was a finish (`missed`), 3,100 to 3,900
+ *  after the opponent's move, 1,820 to 2,210 after an attack. */
+const TAKES = { impact_fail: [1300, 4200], missed: [4600, 3600], opponent_move: [2600, 1300], opponent_attack: [1300, 900] };
 const real = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const el = (tag, cls, html = "") => { const e = document.createElement(tag); e.className = cls; e.innerHTML = html; return e; };
 
@@ -420,7 +421,7 @@ export class Intro {
   /** The story's own time, in ms. */
   clock() { return (this.gone || performance.now()) - this.away; }
   heard(beat, props) {
-    if (this.run && TAKES[beat]) this.takes(...TAKES[beat]);
+    if (this.run && TAKES[beat]) this.takes(...TAKES[beat === "impact_fail" && this.here()?.ty === "submissions" ? "missed" : beat]);
     // A FINISH THAT WORKS ENDS RIGHT HERE: held in this very moment, for the app ends the round in the next and draws back to the whole map
     if (this.run && beat === "sweep_land" && props.inBand && this.here()?.ty === "submissions") this.app.holdCamera(1e5);
     this.queue.push({ ...props, beat }); this.pump();
@@ -446,12 +447,13 @@ export class Intro {
   /** From now on the step takes `ms`, and `more` after that, which is a guess (the opponent's answer, a flight of the camera). */
   takes(ms, more = 0) { this.due = this.clock() + ms; this.more = more; }
   /** FULL MEANS IT GOES ON. At every moment the mark fills by the share this moment is of what the step still takes. Where that is known to the end it is a clock, and full on time; where a guess is left it
-   *  slows down as it goes over it, the more the longer it lasts, and is never full before the step is. */
+   *  slows down as it goes over it, the more the longer it lasts, and has a thirtieth of its length left for the part that is known again: never full before the step is. */
   count() {
     let was = this.clock();
     const f = () => {
       if (!this.on) return; requestAnimationFrame(f); const t = this.clock(), over = t - this.due, left = over < 0 ? this.more - over : this.more && this.more + over;
-      if (!this.waits) this.full = 1 - (1 - this.full) * left / (left + t - was || 1);
+      const top = this.more ? 0.97 : 1;
+      if (!this.waits) this.full = Math.max(this.full, top - (top - this.full) * left / (left + t - was || 1));
       was = t; this.teller?.marks(this.k, this.full, this.waits);
     }; f();
   }

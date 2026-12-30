@@ -1745,6 +1745,9 @@ class Reader {
     // Reserve the role and qualifier rows at either naming anchor (seat/pair).
     const box = { left: Math.min(...orbs.map(r => r.left)), right: Math.max(...orbs.map(r => r.right)) + 11 + Math.max(80, a._labelWidthPx(node)),
       top: Math.min(...orbs.map(r => r.top), p.y - 36, midY - 36), bottom: Math.max(...orbs.map(r => r.bottom), p.y + 40, midY + 40) };
+    // ...and the ring of its chance (v1.437.2), which the needle goes all the way round: as wide as draw() has it, 44 to 72 px, and its line. Where there is no room
+    // for all of it (a phone on its side) the pair and the name come first
+    const R = Math.min(72, Math.max(44, 22 * scale)) + 4, ringed = { left: Math.min(box.left, p.x - R), right: Math.max(box.right, p.x + R), top: Math.min(box.top, p.y - R), bottom: Math.max(box.bottom, p.y + R) };
     const root = rect(this.root), occupied = [];
     const visible = el => {
       if (!el?.isConnected) return null;
@@ -1766,9 +1769,9 @@ class Reader {
     const left = a._paneLayout().left + 12, right = W - 12;
     // D-326: a phone's centred reduced-motion stand-in leaves 96px a side, which
     // fits the reserved box only at a 4px clearance. Painted pixels still never touch.
-    const search = (within, reserved) => {
+    const plain = box, search = (within, reserved) => {
       const taken = reserved ? [...occupied, reserved] : occupied;
-      for (const gap of [12, 4]) {
+      for (const box of [ringed, plain]) for (const gap of [12, 4]) {
         const xs = [0, left - box.left, right - box.right], ys = [0, 12 - box.top, H - 12 - box.bottom];
         for (const r of taken) { xs.push(r.left - gap - box.right, r.right + gap - box.left); ys.push(r.top - gap - box.bottom, r.bottom + gap - box.top); }
         if (band) ys.push(toast.bottom + 1 - p.y, card.top - 1 - p.y);
@@ -1795,7 +1798,8 @@ class Reader {
     // now. With no free spot anywhere the pair falls back to the band (D9-N3 (iii), the floor), counted.
     // The painted pair never intersects an occupied rectangle (roll-execution's phone sweep, reader scroll
     // 0-290px at 390x844 and 390x631).
-    const nodeBand = this.nodeBand || null, col = rect(this.articleEl);
+    // (the band as it is to be seen: a story has the map between its own bars, `_viewRect`, intro.src.js)
+    const nodeBand = this.nodeBand ? a._viewRect({ band: true }) : null, col = rect(this.articleEl);
     const free = nodeBand && (search(nodeBand) || col.width && search(null, { left: col.left, right: col.right, top: nodeBand.bottom, bottom: H })) || search(null);
     if (free) return free;
     // U52 b: D-370's free space was the landing card's slot, emptied for the execution. An asking question is a

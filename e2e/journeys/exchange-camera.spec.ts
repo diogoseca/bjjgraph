@@ -12,18 +12,21 @@ import { beginStory, storyTitle } from "../fixtures/intro-story"
  * more than 4 %, so a spring that settles is none. Everything is in times the roll's own zoom (`graphW * ROLL_ZOOM`, `rest`).
  *   · at most one turn, and it is a turn IN          · never wider than three times the rest (`NG_SHOT.max`), 5 % for a flight's swing
  *   · never closer than one stands at rest           · the light that travels is on the screen (0.4 s at most out of it)
+ *   · the ring of the chance is all in the map that is to be seen, for as long as its needle runs: the introduction speaks of it
  *   · and it ends at the roll's own framing of the place, but for who is caught, whose ways out the app frames itself
  * Every draw that decides where an exchange goes is rigged, and that it went there is a premise.
  */
 type W = any
-type Sample = { t: number; vw: number; head: boolean | null; at: number; opp: boolean; caught: boolean; story: string }
+type Sample = { ring: number | null; t: number; vw: number; head: boolean | null; at: number; opp: boolean; caught: boolean; story: string }
 
 /** One sample of what is drawn, in the page. */
 const look = () => {
   const w = window as W
   w.__look = (a: W) => {
     const p = a.pulse && !a.pulse.done ? a.headPos() : null, z = a.W / a.cam.vw, x = p && (p.x - a.cam.cx) * z + a.W / 2, y = p && (p.y - a.cam.cy) * z + a.H / 2
-    return { t: a.now, vw: a.cam.vw / (a.graphW * a.ROLL_ZOOM), head: p && x > 0 && x < a.W && y > 0 && y < a.H, at: a.currentPos, opp: a._chain?.opp != null, caught: !!a._dangerSet, story: document.querySelector("#ng-intro [data-words]:not(.ngi-out)")?.textContent || "" }
+    // the ring of the chance while its needle runs: px from it to the nearest edge of the map that is to be seen (its radius is draw()'s: 22 of the map's units, 44 px at least, 72 at most)
+    const n = a._sweep && a.nodes[a._sweep.idx], R = Math.min(72, Math.max(44, 22 * z)), v = n && a._viewRect({ band: true }), rx = n && (n.x - a.cam.cx) * z + a.W / 2, ry = n && (a._LY(n) - a.cam.cy) * z + a.H / 2
+    return { ring: n ? Math.round(Math.min(rx - R - v.left, v.right - rx - R, ry - R - v.top, v.bottom - ry - R)) : null, t: a.now, vw: a.cam.vw / (a.graphW * a.ROLL_ZOOM), head: p && x > 0 && x < a.W && y > 0 && y < a.H, at: a.currentPos, opp: a._chain?.opp != null, caught: !!a._dangerSet, story: document.querySelector("#ng-intro [data-words]:not(.ngi-out)")?.textContent || "" }
   }
 }
 /** The turns of the zoom: the widths at which it changes its direction. */
@@ -35,13 +38,14 @@ function turns(S: Sample[]) {
   }
   return out
 }
-function calm(S: Sample[], what: string, { caught = false, end = true } = {}) {
+function calm(S: Sample[], what: string, { caught = false, end = true, needle = true } = {}) {
   const until = caught ? S.findIndex((s) => s.caught) : S.length, mine = S.slice(0, until < 0 ? S.length : until), start = S[0].vw, t = turns(S)
   expect(S.length, `premise, ${what}: the frames were looked at`).toBeGreaterThan(60)
   expect(t.length, `${what}: the zoom turns at most once (${t.join(", ")})`).toBeLessThanOrEqual(1)
   expect(t.filter((q) => /^out/.test(q)), `${what}: ...and that turn goes in`).toEqual([])
   expect(Math.max(...mine.map((s) => s.vw)), `${what}: never the whole map, three times the rest at most`).toBeLessThanOrEqual(Math.max(3, start) * 1.05)
   expect(Math.min(...S.map((s) => s.vw)), `${what}: never closer than one stands at rest`).toBeGreaterThanOrEqual(0.97)
+  const rings = S.map((s) => s.ring).filter((v) => v != null); if (needle) expect(rings.length, `premise, ${what}: the needle ran`).toBeGreaterThan(10); expect(Math.min(0, ...rings), `${what}: the ring of the chance is never cut off, px over the edge`).toBe(0)
   let off = 0, most = 0, was = S[0].t; for (const s of S) { off = s.head === false ? off + s.t - was : 0; most = Math.max(most, off); was = s.t }
   expect(S.some((s) => s.head != null), `premise, ${what}: a light travelled`).toBe(true); expect(most, `${what}: seconds the light was off the screen`).toBeLessThan(0.4)
   if (end && !caught) expect(S.at(-1)!.vw, `${what}: it ends at the roll's own framing`).toBeLessThan(1.06)
@@ -76,17 +80,19 @@ for (const [w, h, touch] of SIZES) test.describe(`${w}x${h}`, () => {
   for (const [way, is] of Object.entries(WAYS)) test(`a roll at ${w}: ${way}, and the zoom turns at most once`, async ({ page }) => {
     const j = journey(page); await j.boot("/"); await page.evaluate(look); await j.land("Side Control Top")
     for (const side of is.ty === "submissions" ? ["top"] : ["top", "bottom"]) {   // (from the bottom of Side Control there is no attack)
-      // (the opponent goes for a finish only from a seat that has one: the draws of a miss are tried in turn, until one of them leads there)
+      // (the opponent goes for a finish only from a seat that has one: after a miss in Closed Guard they have, from either side, where the move just fails or where it is
+      // countered; in Side Control never from below. The draws of a miss are tried in turn, until one of them leads there)
+      const place = is.caught ? "closed-guard" : "side-control"
       let S: Sample[] = [], what = ""
       for (const miss of is.caught ? [0.95, 0.55, 0.75, 0.35] : [0]) {
-        await page.evaluate((side) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId("side-control"), false, side) }, side)
+        await page.evaluate(([place, side]) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId(place), false, side) }, [place, side])
         await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && !a._camM?.flight }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
         await j.advance(1500); for (const [tag, v] of Object.entries(is.draws)) await j.rig(tag, miss && tag === "outcome" ? Array(6).fill(miss) : [...v])
         const move = await press(page, is); what = `${side}, ${move}, ${way}`; expect(move, `premise: ${side} has a card of the kind`).toBeTruthy()
         S = await film(page); if (!is.caught || S.some((s) => s.caught)) break
       }
       expect([S.some((s) => s.opp), S.some((s) => s.caught)], `premise, ${what}: it went that way`).toEqual([is.opp, is.caught])
-      calm(S, what, is)
+      calm(S, what, { ...is, needle: is.ty === "transitions" })   // (an attack is entered without a needle)
       if (!is.caught) continue
       // ...and the way out: from the catch's own picture to the place it leads to
       await j.rig("escape", [0]); await j.rig("resolve", [0]); expect(await press(page, { action: "escape" }), "premise: there is a way out").toBeTruthy()
