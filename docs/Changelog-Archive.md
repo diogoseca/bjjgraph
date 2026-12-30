@@ -30493,3 +30493,34 @@ The front page threw a visitor into a roll before they could look around: a seco
 **Tests.** `e2e/journeys/front-page-waits.spec.ts` opens "/" as a visitor does, on two phones and a computer; one test waits the eight seconds by the wall and one the lights' thirty, the others move the clock. In test mode the setting stands on, so a journey that boots through the DSL has its roll at once, and none waits; the eleven that open "/" by themselves say which they want (`e2e/front-page.ts`: a press, or the setting). `tests/opening_waits.test.mjs` measures the page's own outline against the map it gives way to.
 
 **A test of v1.436.11 mended with it.** "The column takes the finger only once its ground is there, at /" (`e2e/journeys/touch-scroll.spec.ts`) asked for the reader's layout without waiting for the reader's file, which comes by the network's clock while the test pumps its own: 2 of 40 runs red, before this change and with it. It waits for the file now; with that file held back 0.8 s the old wording was red 4 of 4 and the new one green 4 of 4.
+
+## v1.438.1 — The app fetches a graph that says nothing twice (30 Dec 2026)
+
+Room in the first download, with nothing moved to a later moment. `graph-data.json` said two things twice, so the app now has a copy of its own that does not: `app/graph-data.json`, under the same last name, in the app's folder. The full file is what it was, byte for byte, at its address: the scripts, the solver, the digest and every app of before read it, and none of them knows of the lean one.
+
+**What was said twice.** Every node carries its strength as a pair, attacker and defender on a technique, top and bottom on a position. On all 1,298 techniques the second number is the first with its sign turned; on none of the 133 positions. The lean file says such a pair as one number under a new key, `sa`, and `ngWireStrength` makes the pair again in `ingest`, before anything reads it. The emitter decides pair by pair, not by kind: the exact opposite alone is shortened, any other pair stands in full. And 1,669 whole numbers were written as Python writes a float, 40.0 for 40; in the lean file a whole number is written whole.
+
+| packed (gzip 9) | before | after | |
+|---|---|---|---|
+| the graph the app fetches | 102,453 | 99,249 | -3,204 |
+| neural.js | 259,510 | 259,569 | +59 |
+| hand-odds.js, which knows both files | 6,857 | 6,927 | +70 |
+| the first download, whole | 403,568 | 400,493 | -3,075 |
+
+The files that come later grow by 404 bytes unpacked: the plan's study knows both files too.
+
+**Why a second file and not a new shape for the first.** That was built first, and measured: an app of before the deploy, meeting the new shape, would have guessed 2,592 of its 2,862 strengths by the name (`dominance`), 1,806 of them on the wrong side, and shown the colours of the wrong player until the page was loaded again. It would have taken a page whose loading stands astride the deploy, or a tab brought back with its data dropped; and it would have said nothing. With two addresses neither app can meet the other's file.
+
+**Made, never written.** The lean file is made from the full file's own text in the step that writes that one (`lean_graph`, scripts/_wire_links.py). `scripts/check_lean_graph.mjs` builds the full one again from it with the app's own reader and compares every node and everything beside them; a copy that is missing, older, changed in one value, or shortened nowhere is red. It runs in ci-validate, on every PR's own build and in both deploys, and the build of the bundles asks the same before it binds the two files to each other.
+
+**Zero, null and none stay three things.** A node without a strength gets none from the reader: the app then guesses one, as it always did, so a strength lost on the way would show as a believable colour and not as an error. The reader returns how many pairs it made, and the gate and the tests fail on none.
+
+**Two files, two hashes.** The app takes the hash of the bytes it fetched and compares it with the graph its win chances were built from. The build binds both: the full file's stays the graph's name, in the mechanics and in every receipt, and the hand's sum (`NG_ODDS_GRAPH`) and the plan's study take the live graph under either one and under no third. The study's worker reads the lean file by its own hash and byte count, so opening a study asks for nothing the page has not fetched already.
+
+**Where the lean file does not come**, the full one is asked for on the next try, 0.4 s later, and the two take turns through the five tries there always were. The same map and the same win chances stand then.
+
+**The budget.** The full file is neither first download nor later file now, so the payload gate weighs it in a class of its own (`KEPT`: this one name, with its own ceiling, and red without the lean file beside it). What keeps that honest is `e2e/journeys/lean-graph.spec.ts`: an ordinary visit, on "/" and on a place's own page, asks for the lean file once and never for the full one.
+
+**No figure moved.** 218 hands (106 with the gi, 112 without), 103,521 figures of the hand's sum and of the solver behind it, before and after, in full: the same to the last digit. The solver's own tables are made from the full file both times, as on the site. What differs is the sign of three zeros, two strengths and one height on the map: "minus nothing" is 0 in the lean file.
+
+**The trap that stays.** A script that is handed the lean file says nothing. `_mdp_mechanics.py` looks for `s`, finds none and takes its guess, and every hand comes out a little different and looks right: seen in the first measurement for this entry, whose tables had been made from the lean file. Every script opens the full address.
