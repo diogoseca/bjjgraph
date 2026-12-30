@@ -158,6 +158,9 @@ test("nothing lies under the column's ground but the map and its stars", async (
   expect(stars, "premise: a star was seen under it").toBeGreaterThan(0)
   await j.boot("/"); await j.land("Mount Top"); await j.advance(100); await only("a roll's landing")
   await j.openQuestion(); await j.advance(600); await only("its question taken up")
+  await ready(page, "/Positions/Half-Guard/Bottom"); await j.hydrateAll()
+  await page.evaluate(() => { const a = (window as W).__neural; a.aiSkill = 0.13; a.maxMoves = 11; for (const [tag, v] of Object.entries({ resolve: [0.999], outcome: [0], "opp-finish": [0], "opp-sub-pick": [0.75], "opp-pick": [0], escape: [0] })) a.rig(tag, v) })
+  await j.pick("Half Guard to Back Take"); await j.advanceUntil("caught", 40_000); await expect(page.locator("[data-tech]").first()).toBeVisible(); await only("caught")
 })
 
 test("a tap on the star between the cards is the star's: its menu opens, and the map hears nothing", async ({ page }) => {
@@ -170,12 +173,41 @@ test("a tap on the star between the cards is the star's: its menu opens, and the
   })
   expect(at, "premise: a star stands between the cards").not.toBeNull()
   const was = await cam(page), here = await page.evaluate(() => (window as W).__neural.currentPos)
-  await page.touchscreen.tap(at!.x, at!.y); await j.advance(600)
-  await expect(page.locator("[data-list-picker]"), "the star's menu is open").toHaveCount(1)
-  expect(await cam(page), "the map has not heard the tap").toEqual(was)
-  await page.touchscreen.tap(at!.x, at!.y); await j.advance(600)
-  await expect(page.locator("[data-list-picker]"), "a second tap opens it again").toHaveCount(1)
+  // a finger has a width, and by it the browser may give the touch to the star itself; Playwright's own tap has none, and is the ground's
+  const c = await page.context().newCDPSession(page)
+  for (const wide of [12, 0]) {
+    if (wide) {
+      await c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [{ x: at!.x, y: at!.y, id: 1, radiusX: wide, radiusY: wide, force: 1 }] })
+      await touch(c, "touchEnd")
+    } else await page.touchscreen.tap(at!.x, at!.y)
+    await j.advance(600)
+    await expect(page.locator("[data-list-picker]"), `${wide} px wide: the star's menu is open`).toHaveCount(1)
+    expect(await cam(page), `${wide} px wide: the map has not heard the tap`).toEqual(was)
+    await page.evaluate(() => (window as W).__neural.closeListPicker())
+  }
   expect(await page.evaluate(() => [(window as W).__neural.currentPos, !!document.querySelector('[data-reader][data-reader-ready="true"]')]), "the page is still open where it was").toEqual([here, true])
+})
+
+// (the camera flies while a finger lies on the map, and the star with it: only the star that was pressed is clicked, or one tap opens the place and the star's menu)
+test("a star that comes under a finger which pressed a place is not pressed too", async ({ page }) => {
+  await ready(page, "/Positions/Mount"); const p = await ground(page, true), c = await page.context().newCDPSession(page)
+  await page.evaluate(() => { (window as W).__stars = 0; addEventListener("click", (e) => { if ((e.target as Element).closest?.("[data-seat-star]")) (window as W).__stars++ }, true) })
+  await touch(c, "touchStart", [p.x, p.y])
+  expect(await page.evaluate((p) => {
+    const star = document.querySelector(".ng-seat-star") as HTMLElement, b = star.getBoundingClientRect()
+    star.style.transform = `translate(${p.x - b.width / 2}px,${p.y - b.height / 2}px)`
+    return document.elementsFromPoint(p.x, p.y).some((e) => e.closest(".ng-seat-star"))
+  }, p), "premise: the star lies under the finger now").toBe(true)
+  await touch(c, "touchEnd")
+  await expect.poll(() => page.evaluate(() => location.pathname), "the place is opened").not.toBe("/Positions/Mount")
+  expect(await page.evaluate(() => (window as W).__stars), "the star has not been clicked").toBe(0)
+})
+
+test("the wheel over the map between the cards is the map's (a tablet with a trackpad)", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount"), p = await ground(page), was = await cam(page)
+  await page.mouse.move(p.x, p.y); await page.mouse.wheel(0, 240); await j.advance(300)
+  await expect.poll(async () => (await cam(page)).vw / was.vw, "the map is pulled smaller").toBeGreaterThan(1.2)
+  expect((await cam(page)).top, "the article has not moved").toBe(was.top)
 })
 
 test.describe("on a tablet", () => {

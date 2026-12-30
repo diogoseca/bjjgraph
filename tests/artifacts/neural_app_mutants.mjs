@@ -1506,7 +1506,7 @@ export const controls = [
   ['touchscroll-star-not-handed-on', 'seat-star.spec.ts', "390x631 touch, a fresh visitor a press on the seat's star opens the list menu",
     [['i.target===this.ground&&this.starAt(i)?.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
   ['touchscroll-map-takes-the-star-too', 'touch-scroll.spec.ts', 'a tap on the star between the cards',
-    [['||this._reader?.starAt?.(e)', '']], 'the map has not heard the tap'],
+    [['||this._reader?.starAt?.(e)', '']], '12 px wide: the map has not heard the tap'],
   // before its first layout the ground has no size: the column itself would lie over the map
   ['touchscroll-column-before-its-ground', 'opening-once.spec.ts', 'the outline, the front page, phone IN PLACE: from the first paint',
     [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'IN PLACE: no frame without them', null, 'reader.js'],
