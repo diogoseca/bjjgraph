@@ -56,8 +56,9 @@ const hand = (page: Page) => expect(page.locator("[data-tech]").first(), "the ha
 const spot = (page: Page, dot: boolean) => page.evaluate((dot) => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), all = a.nodes.filter((n: W) => n.rep !== false && a.rsAllowsIdx(n.idx)).map((n: W) => { const p = a.pairMid(n), k = a.W / a.cam.vw; return { n, x: (p.x - a.cam.cx) * k + a.W / 2 + c.left, y: (p.y - a.cam.cy) * k + a.H / 2 + c.top } })
   if (dot) { const q = all.filter((d: W) => d.n.ty === "positions" && d.y > 90 && d.y < innerHeight - 190 && a._onMap(document.elementFromPoint(d.x, d.y))).sort((p: W, r: W) => r.n.siteDeg - p.n.siteDeg)[0]; return { x: q.x, y: q.y } }
-  let best = { x: 0, y: 0, d: 0 }; for (let x = 12; x < innerWidth - 12; x += 12) for (let y = 70; y < innerHeight - 190; y += 12) { if (!a._onMap(document.elementFromPoint(x, y))) continue; const d = Math.min(...all.map((q: W) => Math.hypot(q.x - x, q.y - y))); if (d > best.d) best = { x, y, d } }
-  return best
+  const at: W[] = [], was = a._hover; for (let x = 24; x < innerWidth - 24; x += 12) for (let y = 70; y < innerHeight - 190; y += 12) if (a._onMap(document.elementFromPoint(x, y))) at.push({ x, y, d: Math.min(...all.map((q: W) => Math.hypot(q.x - x, q.y - y))) })
+  // (by the app's own picker: a move's name is pressed as its ball is)
+  try { const p = at.sort((q, r) => r.d - q.d).find((q) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: q.x, clientY: q.y }); return !(a._hover?.idx >= 0) }); if (!p) throw new Error("no bare point of the map"); return { x: p.x, y: p.y } } finally { a._hover = was }
 }, dot)
 
 for (const s of [PHONE, TALL, PC]) test.describe(`${s.width}x${s.height}`, () => {
@@ -277,7 +278,8 @@ const OUT: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
 }
 const HOME: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
   Back: (p) => p.goBack({ waitUntil: "commit" }), Forward: (p) => p.goForward({ waitUntil: "commit" }), Esc: (p) => p.keyboard.press("Escape"),
-  "a press on the map": async (p, t) => press(p, await spot(p, false), t), "the logo": (p, t) => tap(p, ".ng-logo", t),
+  // (a search leaves a phone's drawer open over its page: the strip of map beside it closes the drawer, as ever, and the next press is the map's)
+  "a press on the map": async (p, t) => { const over = () => p.evaluate((t) => t && (window as W).__neural.deckShown, t); if (await over()) { await press(p, { x: p.viewportSize()!.width - 14, y: 300 }, t); await expect.poll(over, { message: "premise: the drawer closed" }).toBe(false); await p.waitForTimeout(600) } await press(p, await spot(p, false), t) }, "the logo": (p, t) => tap(p, ".ng-logo", t),
 }
 /** out, then the ways back; `pc`: on a computer too */
 const TABLE: [string, string[], boolean?][] = [
@@ -293,7 +295,7 @@ for (const s of [PHONE, PC]) test.describe(`WAY BACK ${s.width}x${s.height}`, ()
     await open(page); await OUT[out](page, s.touch)
     for (const w of ways) { await HOME[w](page, s.touch); await page.waitForTimeout(w === ways.at(-1) ? 0 : 900) }
     await stands(page, "the opening stands again"); await page.waitForTimeout(500)
-    const n = (await rolls(page)).length; expect(await state(page), "it waits, and nothing begins by itself").toMatchObject({ path: "/", place: null, staged: null, paused: true, up: true })
+    const n = (await rolls(page)).length; expect(await state(page), "it waits, and nothing begins by itself").toMatchObject({ path: "/", paused: true, up: true }); expect(await page.locator("[data-tech]").count(), "no hand").toBe(0)
     expect(n, "premise: the rolls begun until here").toBe(out === "a roll" ? 1 : 0); expect(await line(page), "its clock over").toBe(`or ${s.touch ? "tap" : "click"} any dot to look around`)
     await press(page, await middle(page), s.touch)
     await expect(page.locator("[data-tech]").first(), "THE PRESS: a hand comes").toBeVisible({ timeout: 20_000 })
@@ -303,7 +305,7 @@ for (const s of [PHONE, PC]) test.describe(`WAY BACK ${s.width}x${s.height}`, ()
 
   test("THE SAME PLACE: a roll begun after a way back stands on the screen where the first one stood", async ({ page }) => {
     const y = async () => { await hand(page); let was = NaN; await expect.poll(async () => { const now = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], p = a.pairMid(n); return (p.y - a.cam.cy) * a.W / a.cam.vw + a.H / 2 }), still = Math.abs(now - was) < 0.05; was = now; return still }, { message: "premise: the camera has come to rest", intervals: [700], timeout: 20_000 }).toBe(true); return was }
-    await open(page); await press(page, await middle(page), s.touch); const first = await y(), at1 = (await state(page)).place
+    await open(page, { settings: { startFrom: "standing" } }); await press(page, await middle(page), s.touch); const first = await y(), at1 = (await state(page)).place
     await page.goBack({ waitUntil: "commit" }); await stands(page); await press(page, await middle(page), s.touch); const again = await y()
     expect((await state(page)).place, "premise: the same place").toBe(at1); expect(Math.abs(again - first), `the place stands as at first (${first.toFixed(1)}, ${again.toFixed(1)})`).toBeLessThan(3)
   })
@@ -318,7 +320,7 @@ test.describe("a practice begun on the front page", () => {
   })
   test("BEGUN WHILE THE MAP LOADS: with its drawer closed there is a way on", async ({ page }) => {
     let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await tap(page, ".ng-mapyou-play", true); await page.waitForTimeout(300); come()
-    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.nodes && (window as W).__neural.practiceOpen()), { message: "premise: it opens with the map", timeout: 40_000 }).toBe(true); await page.waitForTimeout(2500); await page.keyboard.press("Escape")
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.nodes && (window as W).__neural.deckShown), { message: "premise: its drawer stands over the map", timeout: 40_000 }).toBe(true); await page.waitForTimeout(2500); await page.keyboard.press("Escape")
     await expect.poll(async () => (await state(page)).up || (await page.locator("[data-tech]").count()) > 0, { message: "the button, or a roll that runs", timeout: 15_000 }).toBe(true)
     if ((await state(page)).up) { await press(page, await middle(page), true); await hand(page) }
   })
