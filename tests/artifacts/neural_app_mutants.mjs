@@ -1680,7 +1680,7 @@ export const controls = [
   ['steps-next-at-a-choice', 'introduction-steps.spec.ts', '390x691.*where a choice stands',
     [['this.waits&&this.up("")', '0']], 'no Next where a side is to be picked', null, 'intro.js'],
   ['steps-wait-without-a-breath', 'introduction-steps.spec.ts', '390x691.*where a choice stands',
-    [['animation:ngfWait', 'x:ngfWait']], 'the mark breathes', null, 'intro-film.js'],
+    [['animation:ngfWait', 'animation:0']], 'the mark breathes', null, 'intro-film.js'],
   ['steps-breathe-with-less-motion', 'introduction-steps.spec.ts', 'with less motion nothing breathes',
     [['.ngf-wait b{animation:none;', '.ngf-wait b{']], 'the mark that waits is lit, and stands', null, 'intro-film.js'],
   ['steps-cards-lie-still', 'introduction-steps.spec.ts', '390x691.*where a choice stands',
