@@ -48,7 +48,7 @@ const pump = () => {
   }, 50)
 }
 /** ONE LOOK AT EVERY STEP, taken in the page once its words stand (a caption goes on by itself, so no round trip may come between).
- *  SKIP IS A BUTTON ONE SEES (v1.435.9): light letters in a light edge, round, large enough for a finger, in the corner. Every point of it is its own (`lost`, of `points` looked at),
+ *  SKIP CAN BE READ AND IS QUIETER THAN NEXT (v1.437.1; from v1.435.9 it had a light edge): light letters, no edge, large enough for a finger, in the corner. Every point of it is its own (`lost`, of `points` looked at),
  *  and it covers nothing one reads, presses or waits for (`on`): the words, the cards, the needle's ring, a dot, a name the map writes (`names`, this frame's).
  *  A LINE IS ONE OR TWO SHORT SENTENCES, ten words at most, and none is broken in its middle (`broken`), nor cut.
  *  A STORY SHOWS ONLY WHAT IT NAMES (`beside`): everything else of the page that has words, a picture or a control of its own, is on the screen and is not held back. The map is two
@@ -73,11 +73,11 @@ const inspect = () => {
       ...[...document.querySelectorAll("#ng-intro :is([data-words] :is(h2,p,button),[data-marks] p)")].map((q) => box("words: " + q.textContent, range(q))), ...[...document.querySelectorAll("#ng-intro .ngi-dot")].map((q) => box("a dot", q.getBoundingClientRect())),
       ...[...document.querySelectorAll("[data-tech]")].filter((q) => q.getClientRects().length && !cut(q)).map((q) => box("card: " + (q as HTMLElement).dataset.tech, q.getBoundingClientRect())), ...names.filter((n: any) => n.b > bar)]
     if (a._sweep) { const n = a.nodes[a._sweep.idx], z = a.W / a.cam.vw, c = a.canvas.getBoundingClientRect(), x = (n.x - a.cam.cx) * z + a.W / 2 + c.left, y = (a._LY(n) - a.cam.cy) * z + a.H / 2 + c.top, k = 24 * z; all.push({ what: "the needle", l: x - k, r: x + k, t: y - k, b: y + k }) }
-    return { looked: every.length, beside, line, points, names: names.length, skip: { word: e.textContent, kept: a._nameBlocks().blocks.some((q: any) => q.el === e), tall: b.height >= 44, corner: b.top >= 4 && b.top <= 24 && innerWidth - b.right >= 4 && innerWidth - b.right <= 28, edge: parseFloat(s.borderTopWidth) >= 1 && s.borderTopStyle === "solid" && light(s.borderTopColor) > 0.4, round: parseFloat(s.borderTopLeftRadius) >= b.height / 2 - 1, letters: light(s.color) > 0.85 && parseFloat(s.fontSize) >= 15,
+    return { looked: every.length, beside, line, points, names: names.length, skip: { word: e.textContent, kept: a._nameBlocks().blocks.some((q: any) => q.el === e), tall: b.height >= 44, corner: b.top >= 4 && b.top <= 24 && innerWidth - b.right >= 4 && innerWidth - b.right <= 28, quiet: !parseFloat(s.borderTopWidth) && light(s.backgroundColor) < 0.05 && +s.fontWeight < +getComputedStyle(document.querySelector("#ng-intro .ngi-next") || e).fontWeight + 1 && light(s.color) < 0.9, letters: light(s.color) > 0.75 && parseFloat(s.fontSize) >= 15,
       lost, on: all.filter((q) => q.l < b.right && q.r > b.left && q.t < b.bottom && q.b > b.top).map((q) => q.what) } }
   }
 }
-const SEEN = { word: "Skip", kept: true, tall: true, corner: true, edge: true, round: true, letters: true, lost: [], on: [] }
+const SEEN = { word: "Skip", kept: true, tall: true, corner: true, quiet: true, letters: true, lost: [], on: [] }
 /** Every frame the page draws while a story stands: where each of its words is, what it says of the move while it happens, and what lies under that. */
 const watch = () => {
   const w = window as W, place = new Map<Element, number[]>(), under = new Map<string, number[]>(), log = (w.__watch = { frames: 0, names: 0, titles: [] as string[], lines: [] as string[], off: [] as string[], moved: [] as string[], news: [] as string[], over: [] as string[], ground: [] as string[], way: "", room: 0, away: 0, awayAt: "", going: false, two: [] as string[], needle: 0, won: 0, marks: 0, asked: [] as string[], never: [] as string[], cards: [] as string[], head: [] as string[], dots: [] as string[], flow: [] as any[], when: {} as Record<string, number>, skip: [] as string[], skips: 0, steps: {} as Record<string, any>, back: [] as number[], hand: null as any, last: null as any, aim: null as any }); let stood: any = null; let left: number | null = null; const HAND = /^(Your turn|They caught you)$/   // where the story shows the cards
@@ -90,8 +90,8 @@ const watch = () => {
   const line = () => [document.querySelector("#ng-intro .ngi-now"), news()].filter((e): e is HTMLElement => !!e && opacity(e) > 0.3)
   const look = () => {
     requestAnimationFrame(look); const root = document.querySelector("#ng-intro"), a = w.__neural
-    // the film's last frame: its words, where the player stands and how far its line has come
-    const gold = root?.querySelector(".ngf-line")?.getBoundingClientRect(); if (gold && a?.nodes && w.__title0()) log.last = { title: w.__title0(), at: a.currentPos, line: Math.round(gold.width - innerWidth) }
+    // the film's last frame: its words, where the player stands and how far its marks have come
+    const gold = root && [...root.querySelectorAll(".ngf-steps b")].map((e) => e.getBoundingClientRect().width / e.parentElement!.getBoundingClientRect().width); if (gold?.length && a?.nodes && w.__title0()) log.last = { title: w.__title0(), at: a.currentPos, steps: gold.map((v) => (v > 0.95 ? "full" : v > 0 ? "runs" : "empty")).join() }
     // the page given back: where the story's last flight goes (its own hold on the camera, which is gone with it), and where the hand's upper edge stands, frame by frame
     if (root && a?._camHoldTarget) log.aim = { cy: a._camHoldTarget.cy, vw: a._camHoldTarget.vw, at: a.currentPos }; if (root) { log.back = []; log.hand = /caught you/.test(log.titles.at(-1) || "") && w.__title0() ? document.querySelector("#reader-hand-body")!.getBoundingClientRect().top : null }   // (of the last story, where a test plays two)
     if (!root && log.frames && log.back.length < 400) { const h = document.querySelector("#reader-hand-body")?.getBoundingClientRect(); if (h?.height) log.back.push(Math.round(h.top)) }
@@ -176,7 +176,7 @@ async function watched(page: Page, g: string, hit: boolean, from = 1, move = "fi
   for (const [t, is] of Object.entries<any>(s.steps)) {
     expect(is.looked, "premise: the page was looked at").toBeGreaterThan(50); expect(is.beside, `nothing of the page that is not the story's is seen at "${t}"`).toEqual([])
     if (is.line) { expect(is.line.broken, `no sentence of the line under "${t}" is broken in its middle, or cut`).toEqual([]); expect(is.line.whole, "premise: the line is its sentences").toBe(true); expect(is.line.words, `the line under "${t}" is short: words`).toBeLessThanOrEqual(10) }
-    if (is.skip) { expect(is.points, "premise: Skip was looked at point by point").toBeGreaterThan(100); expect(is.skip, `Skip is a button one sees, nothing over it and nothing under it, at "${t}"`).toEqual(SEEN) }
+    if (is.skip) { expect(is.points, "premise: Skip was looked at point by point").toBeGreaterThan(100); expect(is.skip, `Skip is quiet and can be read, nothing over it and nothing under it, at "${t}"`).toEqual(SEEN) }
   }
   for (const [i, line] of [...LINES[g], LAST, GROWS].entries()) if (i + 1 >= from) expect((s.steps[Object.keys(s.steps).find((t) => TITLES[i].test(t))!]?.line?.text ?? "").replace(/\b(Tap|Click)\b/, "*"), `the line of step ${i + 1}`).toMatch(i === 3 ? new RegExp(`^(${LAST.replace(/\./g, "\\.")})?$`) : new RegExp("^" + line.replace(/[.?*]/g, "\\$&") + "$"))
   expect(Object.values<any>(s.steps).filter((q) => q.names).length, "premise: the map's names were looked at").toBeGreaterThan(2)
@@ -282,7 +282,7 @@ async function still(page: Page) {
 async function endsInGame(page: Page, { press: away = true, won = false, study = false, out = false } = {}) {
   const now = () => page.evaluate(() => (window as W).__watch.last); let last = await now(); const caught = last.title === "They caught you"
   if (away) {
-    expect(await page.evaluate(() => (window as W).__held[3200]), "premise: the last words stand until they are pressed").toBe(1); expect(last.line, "the gold line at the foot reaches its end").toBe(0)
+    expect(await page.evaluate(() => (window as W).__held[3200]), "premise: the last words stand until they are pressed").toBe(1); expect(last.steps, "five steps are behind them, and the sixth runs, or is full").toMatch(/^(full,){5}(runs|full)$/)
     if (caught) {
       expect(await page.evaluate(() => { const a = (window as W).__neural, e = [...document.querySelectorAll("[data-tech]")].filter((q) => { const r = q.getBoundingClientRect(), h = document.elementFromPoint(r.left + r.width / 2, r.top + 20); return r.width && h && q.contains(h) }); return { ways: a._optList.every((o: any) => o.action === "escape"), there: e.length > 0 } }), "who is caught has the ways out before them").toEqual({ ways: true, there: true })
       expect(await page.evaluate(() => (window as W).__watch.steps["They caught you"].line.text), "...and is told so").toBe("Pick your way out.")
@@ -291,7 +291,7 @@ async function endsInGame(page: Page, { press: away = true, won = false, study =
     await press(page, "", caught ? [20, 130] : undefined)
   }
   await expect(page.locator("#ng-intro"), "the film ends in the game, with nothing to press away").toHaveCount(0, { timeout: 20_000 }); await givenBack(page, [caught ? 7 : 0]); await expect(page, "the address is the place's own as soon as it is over").toHaveURL(/\/(Positions|Submissions)\//); await expect(page.locator(".ngf-bar,.ngf-end")).toHaveCount(0)
-  if (!away) { last = await now(); expect(last.line, "the gold line at the foot reaches its end").toBe(0) }
+  if (!away) { last = await now(); expect(last.steps, "the six marks at the foot are full").toBe(Array(6).fill("full").join()) }
   expect(await page.evaluate(() => (window as W).__watch.titles.at(-1)), "no words come after the last ones").toBe(last.title)
   expect(await page.evaluate(() => document.activeElement === document.body), "the keys are the page's, as after a Skip").toBe(true)
   await expect(page.getByRole("status").filter({ hasText: "The introduction is over. The game is yours." }), "its end is told aloud, in one short line").toHaveCount(1)
@@ -399,7 +399,7 @@ async function play(page: Page, g: string, { from = 1, side = "top", dot = false
   await expect.poll(() => page.evaluate(() => { const e = [...document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav]")].filter((x) => x.getClientRects().length); return [e.length > 0, e.filter((x) => getComputedStyle(x).clipPath === "none").map((x) => x.className)] }), { message: "nothing of the question's card is under the words" }).toEqual([true, []])
   // THE ONE PRESS: the first card. Everything after it goes by itself, an attack's finish too
   await press(page, CARD); await title(page, TITLES[4])
-  if (away) { await onScreen(page, "5"); expect(await page.locator("#ng-intro button").evaluateAll((b) => b.map((q) => q.textContent)), "nothing to press but Skip").toEqual(["Skip"]); expect(await page.evaluate(() => { const a = (window as W).__neural; return !!a._sweep && a.paused }), "premise: the chance is drawn, and stands").toBe(true); await press(page, "") }
+  if (away) { await onScreen(page, "5"); expect(await page.locator("#ng-intro button").evaluateAll((b) => b.map((q) => q.textContent)), "nothing to press but Skip and Next").toEqual(["Skip", "Next"]); expect(await page.evaluate(() => { const a = (window as W).__neural; return !!a._sweep && a.paused }), "premise: the chance is drawn, and stands").toBe(true); await press(page, "") }
   await title(page, roll < 0.5 ? /^(It worked|They tapped\. You won)$/ : /^(Not this time|They caught you)$/)
   if (!away) { await endsInGame(page, { press: false, won: roll < 0.5 && move === "finish" }); return watched(page, g, roll < 0.5, from, move) }   // (they go by themselves: nothing of them is read by a round trip)
   await onScreen(page, "after")
