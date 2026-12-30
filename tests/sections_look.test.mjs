@@ -25,7 +25,7 @@ function browser(init) {
       const location = { get href() { return at(this.now); }, now: href };
       const win = { location, localStorage, performance: { getEntriesByType: (t) => t === "navigation" ? [{ name: at(opened) }] : [] },
         history: { state, replaceState: (s, t, u) => { writes.push(["replace", s, u]); location.now = u; }, pushState: () => { writes.push(["push"]); } } };
-      const app = { settings, get(k, d) { return this.settings[k] ?? d; } };
+      const app = { settings, get(k, d) { return this.settings[k] ?? d; }, track() {} };
       return { win, app, writes, look: new SectionsLook(app, win) };
     } };
 }

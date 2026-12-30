@@ -517,18 +517,24 @@ class Reader {
   }
   /** WHO GETS AS FAR AS AN ARTICLE'S SECTIONS (v1.436.12): `neural_section_seen`, once a visit, with the kind of page and nothing else (docs/SEO.md).
    *  Seen is: 60px of them, the first one's head, in the reader's window for a second. The second because a page draws its article before its moves and
-   *  its video, which then stand over it and push it under the first screen: that counts nobody. It is this file's own, no byte of the first download. */
+   *  its video, which then stand over it and push it under the first screen: that counts nobody. It is this file's own, no byte of the first download.
+   *  The sections' own test draws here (v1.438.0, sections-look.src.js): at once where somebody has scrolled to them, for nothing has differed on the
+   *  screen until then, else after the same second. What is watched is whatever stands first, the row of names or the sections: both begin at one height,
+   *  so that no look is counted sooner than the other. */
   seeSection() {
     const type = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\//.exec(this.path)?.[1].toLowerCase();
     this.seeing?.disconnect(); clearTimeout(this.seen);
-    if (sectionSeen || !type || !window.IntersectionObserver) return;
+    if (!type || !window.IntersectionObserver) return;
+    const draw = () => this.app._sectionsLook.seen(this.root.dataset.sections, type);
     this.seeing = new IntersectionObserver(all => {
-      clearTimeout(this.seen);
-      if (all.pop().isIntersecting) this.seen = setTimeout(() => {
-        sectionSeen = true; this.seeing.disconnect(); this.app.track("neural_section_seen", { node_type: type });
+      clearTimeout(this.seen); if (!all.pop().isIntersecting) return;
+      if (this.root.scrollTop > 0) draw();
+      this.seen = setTimeout(() => {
+        this.seeing.disconnect(); draw();
+        if (!sectionSeen) { sectionSeen = true; this.app.track("neural_section_seen", { node_type: type }); }
       }, 1000);
     }, { root: this.root, rootMargin: "0px 0px -60px" });
-    this.seeing.observe(this.body);
+    this.seeing.observe(this.jump?.offsetHeight ? this.jump : this.body);
   }
   extract(doc) {
     const article = doc.querySelector("article");
