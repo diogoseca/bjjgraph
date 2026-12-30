@@ -214,6 +214,15 @@ DEFERRED_WORKER_CORE = re.compile(r"app/game-worker-core-([0-9a-f]{64})\.js")
 RETIRED = ("systems.json",)
 
 
+# KEPT FOR OTHERS, WEIGHED APART (v1.438.1). The app asks for the lean copy of the graph, app/graph-data.json, and that one is
+# first download like any file here that is not named above. The full graph-data.json stays served at its address: for an app of
+# before a deploy, for whatever else reads it, and for this app where the lean copy does not come. So an ordinary visit never
+# downloads it, and it is no later file either. ONE NAME, with the file the app asks for in its place: without that one the app
+# would fetch the full one, and the gate is red. That an ordinary start asks for the lean one and never for this one is
+# e2e/journeys/lean-graph.spec.ts, without which this class could hide a second download.
+KEPT = {"graph-data.json": "app/graph-data.json"}
+
+
 def is_deferred_neural_asset(relative: str) -> bool:
     return relative in DEFERRED or DEFERRED_WORKER_CORE.fullmatch(relative) is not None
 
@@ -233,6 +242,8 @@ def is_deferred_neural_asset(relative: str) -> bool:
 # rather than a quiet reversion.
 NEURAL_TARGET = {
     "eager_raw_bytes": 1_600_000,
+    # The full graph file, KEPT above: 547,155 B when it was set apart (v1.438.1), with a tenth of room for content.
+    "kept_raw_bytes": 600_000,
     "chunk_max_bytes": 40_000,
     # D-370 (inside D-365's re-based allowance of 506_835): exact measurement, no headroom. The
     # video cards' merge took the deferred set down to 504_337 (D-368); D-355's article view (layout C,
@@ -351,6 +362,7 @@ def measure_neural() -> dict:
     out = {
         "eager_raw_bytes": 0,
         "eager_gzip_bytes": 0,
+        "kept_raw_bytes": 0,
         "eager_files": [],
         "deferred_raw_bytes": 0,
         "deferred_files": [],
@@ -369,6 +381,12 @@ def measure_neural() -> dict:
             raise ValueError("retired neural file is served again: " + rel.as_posix()
                              + " (build-internal since v1.207.0; see RETIRED in " + GATE + ")")
         size = f.stat().st_size
+        if rel.as_posix() in KEPT:
+            if not (root / KEPT[rel.as_posix()]).is_file():
+                raise ValueError(f"{KEPT[rel.as_posix()]} is missing: the app asks for it first, and would download "
+                                 f"{rel.as_posix()} in its place; see KEPT in " + GATE)
+            out["kept_raw_bytes"] += size
+            continue
         if rel.parts and rel.parts[0] in CHUNK_DIRS and not rel.name.startswith("_"):
             # an on-demand chunk. `_index.json` (the manifest) is EAGER even though it lives
             # in the chunk dir — the app cannot boot without it.
@@ -847,9 +865,12 @@ def main() -> None:
         ("eager_gzip_bytes", "neural eager (gzip)"),
         ("chunk_max_bytes", "largest on-demand chunk"),
         ("deferred_raw_bytes", "deferred payloads (raw)"),
+        ("kept_raw_bytes", "kept for others (raw)"),
     ):
         ceiling, got = nb.get(field), nc.get(field, 0)
         if ceiling is None:
+            if field == "kept_raw_bytes" and got:
+                failures.append(f"neural.{field} has no ceiling in {BUDGET.relative_to(ROOT)}: {fmt(got)} weighed apart by no line")
             continue
         if got > ceiling:
             extra = ""

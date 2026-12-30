@@ -152,7 +152,6 @@ let app = readFileSync(R("src/app.src.jsx"), "utf8");
 // when EVERY rule missed, so a rule going stale was invisible: it took a 15-test cold-start
 // failure and an audit to find. A rewrite that cannot fire is a lie about what the bundle does.
 const FETCH_REWRITES = [
-  ['fetch("graph-data.json"', 'fetch((window.__NEURAL_DATA_BASE||"")+"graph-data.json"'],
   ['fetch("curriculum.json"', 'fetch((window.__NEURAL_DATA_BASE||"")+"curriculum.json"'],
 ];
 for (const [from] of FETCH_REWRITES) {

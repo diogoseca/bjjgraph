@@ -467,9 +467,11 @@ export class Journey {
           r.fulfill({ status: 404, contentType: "application/json", body: "" });
         }
       });
+      // two files of one last name (v1.438.1): the app's lean copy in app/, and the full one. Each is served as itself: the full one
+      // given at the lean one's address would play every journey on a file no visitor gets.
       await this.page.route("**/graph-data.json", (r) =>
         r.fulfill({
-          body: payload("graph-data.json"),
+          body: payload(new URL(r.request().url()).pathname.endsWith("/app/graph-data.json") ? "app/graph-data.json" : "graph-data.json"),
           contentType: "application/json",
         }),
       );

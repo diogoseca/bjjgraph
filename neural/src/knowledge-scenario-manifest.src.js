@@ -185,8 +185,11 @@ function ngKnowledgeScenarioManifestSources(graph, bounds) {
 export async function ngKnowledgeScenarioManifestProduce(input) {
   try {
     const job = ngKnowledgeScenarioManifestRecord(input, ["graphBytes", "indexBytes", "expected", "bounds"], "invalid-manifest-input");
-    const expected = ngKnowledgeScenarioManifestRecord(job.expected, ["graphHash", "indexHash", "contentRevision"], "invalid-expected-identities");
-    ngKnowledgeScenarioManifestRequire([expected.graphHash, expected.indexHash].every(v =>
+    // `wireHash`: the bytes given are the graph's lean copy (v1.438.1), whose hash this is; the graph keeps the full file's for its name.
+    const lean = ngKnowledgeScenarioManifestObject(job.expected) && ngKnowledgeScenarioManifestOwn(job.expected, "wireHash");
+    const expected = ngKnowledgeScenarioManifestRecord(job.expected, ["graphHash", "indexHash", "contentRevision", ...(lean ? ["wireHash"] : [])], "invalid-expected-identities");
+    const wireHash = lean ? expected.wireHash : expected.graphHash;
+    ngKnowledgeScenarioManifestRequire([expected.graphHash, wireHash, expected.indexHash].every(v =>
       typeof v === "string" && /^[0-9a-f]{64}$/.test(v)) && ngKnowledgeScenarioManifestText(expected.contentRevision),
     "invalid-expected-identities");
     const bounds = ngKnowledgeScenarioManifestRecord(job.bounds,
@@ -194,10 +197,11 @@ export async function ngKnowledgeScenarioManifestProduce(input) {
     ngKnowledgeScenarioManifestRequire(Object.values(bounds).every(n => Number.isSafeInteger(n) && n > 0), "invalid-manifest-bounds");
     const graphBytes = ngKnowledgeScenarioManifestBytes(job.graphBytes, bounds.maxGraphBytes, "graph");
     const indexBytes = ngKnowledgeScenarioManifestBytes(job.indexBytes, bounds.maxIndexBytes, "index");
-    const [graphHash, indexHash] = await Promise.all([
+    const [bytesHash, indexHash] = await Promise.all([
       ngKnowledgeScenarioManifestDigest(graphBytes), ngKnowledgeScenarioManifestDigest(indexBytes),
     ]);
-    ngKnowledgeScenarioManifestRequire(graphHash === expected.graphHash, "graph-sha256-mismatch");
+    ngKnowledgeScenarioManifestRequire(bytesHash === wireHash, "graph-sha256-mismatch");
+    const graphHash = expected.graphHash;
     ngKnowledgeScenarioManifestRequire(indexHash === expected.indexHash, "index-sha256-mismatch");
     const graph = ngKnowledgeScenarioManifestParse(graphBytes, "graph");
     const index = ngKnowledgeScenarioManifestParse(indexBytes, "index");

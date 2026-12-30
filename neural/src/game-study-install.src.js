@@ -28,7 +28,7 @@ export function ngGameplanStudyInstall(app, options) {
     Number.isSafeInteger(presenterBounds[k]) && presenterBounds[k] > 0), 'missing-study-presenter-bounds');
   const basicCurrent = () => !app.__ngDestroyed && app._progressLoaded === true
     && app._progressOwnerStamp === options.ownerStamp && app._progressCurrent?.() === true && options.isCurrent() === true;
-  const graphCurrent = () => app._gameValueGraph?.status === 'verified' && app._gameValueGraph.hash === installation.graphHash;
+  const graphCurrent = () => app._gameValueGraph?.status === 'verified' && [installation.graphHash, build.sources.wireHash].includes(app._gameValueGraph.hash);
   need(basicCurrent(), 'stale-study-install-owner-or-generation');
   need(graphCurrent(), 'unverified-study-install-graph');
   need(typeof app._dataBase === 'function' && typeof options.documentURL === 'string', 'missing-study-install-location');

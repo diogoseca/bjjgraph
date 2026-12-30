@@ -142,6 +142,11 @@ test('cancelled, rigged, forged-profile and stale-residency inputs fail without 
   assert.equal(f.inputs.produceStarts({...a,profile:p}).reason,'changed-live-study-profile');
   assert.equal(f.inputs.produceStarts({...a,runtime:{...a.runtime,deckReady:{}}}).reason,'stale-study-input-residency');
 });
+test('a start captured on the lean graph file is the same start: the build names both hashes, and no third passes',()=>{
+  const start=hash=>{const f=fixture(),a=f.args();a.build={...a.build,sources:{...a.build.sources,wireHash:'9'.repeat(64)}};if(hash)f.app._gameValueGraph={status:'verified',hash};return f.inputs.produceStarts(a);};
+  const full=start(),lean=start('9'.repeat(64));assert.equal(full.status,'ready',full.reason);assert.equal(lean.status,'ready',lean.reason);
+  assert.deepEqual(lean.startDistribution,full.startDistribution);assert.equal(start('8'.repeat(64)).reason,'stale-study-input-installation');
+});
 test('explicitly absent mode/targets and invalid full-frame variant cannot silently pick defaults',()=>{
   const f=fixture();delete f.declaration.mode;assert.equal(f.inputs.readInputIdentity(f.app).reason,'missing-declared-study-scope');f.declaration.mode='current-position';
   const a=f.args();a.build.variants[0].evFrame='gi';assert.equal(f.inputs.produceStarts(a).reason,'unavailable-study-input-variant');

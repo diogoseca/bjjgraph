@@ -112,6 +112,7 @@ PROBE_PATHS = (
     "/favicon.ico",
     "/apple-touch-icon.png",
     "/static/neural/app/neural.js",
+    "/static/neural/app/graph-data.json",   # the one the app asks for (v1.438.1); the full one beside it is what others read
     "/static/neural/graph-data.json",
     "/static/neural/flashcards/_index.json",
     "/static/neural/flashcards/mount__top.json",

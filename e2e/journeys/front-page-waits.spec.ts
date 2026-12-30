@@ -93,13 +93,15 @@ for (const s of [PHONE, TALL, PC]) test.describe(`${s.width}x${s.height}`, () =>
   })
 
   test("PRESS: the button starts the roll as it always began, once, and Back leads to the opening, Forward to the place", async ({ page }) => {
-    await open(page); const rest = await page.evaluate(() => { const c = (window as W).__cams.at(-1); return [c.cx, c.cy, c.vw] }), m = await middle(page)
+    await open(page); await expect.poll(() => page.evaluate(() => { const z = (window as W).__cams.slice(-20); return z.length === 20 && z.every((c: W) => c.on && Math.abs(c.vw / z[0].vw - 1) + Math.hypot(c.cx - z[0].cx, c.cy - z[0].cy) / c.vw < 1e-5) }), { message: "premise: the map rests, its button on it" }).toBe(true)
+    const rest = await page.evaluate(() => { const c = (window as W).__cams.at(-1); return [c.cx, c.cy, c.vw] }), m = await middle(page)
     await press(page, m, s.touch); await page.waitForTimeout(60); await press(page, m, s.touch)   // two quick presses
     await hand(page); expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "button"]])
     const there = await state(page); expect(there).toMatchObject({ paused: false, up: false }); expect(there.path).toMatch(/^\/Positions\//)
     // FLIGHT: it begins where the map rested. How far the resting map's middle goes from the last picture before the press to the first of the zoom, and
-    // to the next (share of the window's short side): the zoom sets off gently, so a step there is the camera put somewhere else (0.12 without `x`, `y`)
-    const steps = await page.evaluate((rest) => { const w = window as W, C = w.__cams, from = C.findIndex((c: W) => !c.on), W = innerWidth, H = innerHeight, p = (c: W) => [(rest[0] - c.cx) * W / c.vw, (rest[1] - c.cy) * W / c.vw]
+    // to the next (share of the window's short side): the zoom sets off gently, so a step there is the camera put somewhere else (0.12 without `x`, `y`). (The map
+    // may be drawn, and be on its way in, before the button's file has come: the press is where the button goes, not the first picture without it)
+    const steps = await page.evaluate((rest) => { const w = window as W, C = w.__cams, from = C.findIndex((c: W, i: number) => i && C[i - 1].on && !c.on), W = innerWidth, H = innerHeight, p = (c: W) => [(rest[0] - c.cx) * W / c.vw, (rest[1] - c.cy) * W / c.vw]
       return [0, 1].map((i) => { const [a, b] = [C[from - 1 + i], C[from + i]].map(p); return Math.hypot(a[0] - b[0], a[1] - b[1]) / Math.min(W, H) }) }, rest)
     expect(Math.max(...steps), `FLIGHT: no jump (${steps.map((v: number) => v.toFixed(3))})`).toBeLessThan(0.05)
     await page.goBack(); await stands(page, "Back: the opening again"); await page.waitForTimeout(400)   // (a press left waiting would start its roll in the next frame)

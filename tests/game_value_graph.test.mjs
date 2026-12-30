@@ -61,22 +61,21 @@ test('mismatched ingestion token cannot start hashing or replace current evidenc
   assert.equal(await f.app._verifyGameValueGraph(bytesFor(wire), old), false);
   assert.equal(hashes, 0); assert.equal(f.app._gameValueGraph, current);
 });
-test('actual boot fetch splice consumes once, preserves literal rewrite, and never awaits the digest', async () => {
+test('actual boot fetch splice asks for the lean graph once, and never awaits the digest', async () => {
   const start = source.indexOf('    let data = null, graphBytes = null;');
   const end = source.indexOf('    // a /l/<code> arrival', start);
   assert.ok(start >= 0 && end > start);
   const splice = source.slice(start, end);
-  assert.ok(splice.includes('fetch("graph-data.json")'));
   const wait = deferred(); let reads = 0, fetches = 0, verification;
   const f = fixture({ subtle: { digest: () => wait.promise } });
   const verify = f.app._verifyGameValueGraph.bind(f.app);
   f.app._verifyGameValueGraph = (...args) => (verification = verify(...args));
-  f.app._progressCurrent = () => true;
+  f.app._progressCurrent = () => true; f.app._dataBase = () => '/n/';
   f.app._fallbackToLegacy = () => assert.fail('valid graph fell back');
   // the hand's win chances come from a file of their own: asked for once, beside the graph and not after it, so that the first hand can wait for both
   const asked = []; f.app._loadHandOdds = () => asked.push(fetches);
   const boot = new Function('fetch', 'return async function() {\n' + splice + '\nreturn "first-hand-can-continue"; };')(
-    async url => { assert.equal(url, 'graph-data.json'); fetches++; return { ok: true, async arrayBuffer() { reads++; return bytesFor(wire); }, json() { assert.fail('double read'); } }; });
+    async url => { assert.equal(url, '/n/app/graph-data.json', 'the lean file, and first'); fetches++; return { ok: true, async arrayBuffer() { reads++; return bytesFor(wire); }, json() { assert.fail('double read'); } }; });
   assert.equal(await boot.call(f.app), 'first-hand-can-continue');
   assert.equal(f.app._gameValueGraph.status, 'pending'); assert.equal(reads, 1); assert.equal(fetches, 1);
   assert.deepEqual(asked, [0]);
@@ -92,7 +91,21 @@ test('boot splice guards the owner after fetch and body-read before real ingest'
       if (phase === 'fetch') owner = false;
       return { ok: true, async arrayBuffer() { reads++; owner = false; return bytesFor(wire); } };
     });
-    await boot.call({ _progressCurrent: () => owner, _loadHandOdds() {}, ingest() { ingests++; } });
+    await boot.call({ _progressCurrent: () => owner, _dataBase: () => '', _loadHandOdds() {}, ingest() { ingests++; } });
     assert.equal(ingests, 0); assert.equal(reads, phase === 'fetch' ? 0 : 1);
   }
+});
+test('where the lean graph does not come the full one is asked for, and the two take turns after that', async () => {
+  const start = source.indexOf('    let data = null, graphBytes = null;'), splice = source.slice(start, source.indexOf('    // a /l/<code> arrival', start));
+  const LEAN = '/n/app/graph-data.json', FULL = '/n/graph-data.json', body = () => ({ ok: true, arrayBuffer: async () => bytesFor(wire) });
+  const visit = async answer => {
+    const asked = [], took = []; let legacy = 0;
+    const boot = new Function('fetch', 'setTimeout', 'console', 'return async function() {\n' + splice + '\n};')(async url => { asked.push(url); return answer(url, asked.length); }, done => done(), { error() {} });
+    await boot.call({ _progressCurrent: () => true, _dataBase: () => '/n/', _loadHandOdds() {}, ingest(data) { took.push(data); }, _verifyGameValueGraph() {}, _fallbackToLegacy() { legacy++; } });
+    return { asked, took: took.length, legacy };
+  };
+  assert.deepEqual(await visit(() => body()), { asked: [LEAN], took: 1, legacy: 0 }, 'an ordinary start never asks for the full one');
+  assert.deepEqual(await visit(url => url === LEAN ? { ok: false, status: 404 } : body()), { asked: [LEAN, FULL], took: 1, legacy: 0 }, 'a deploy without the lean one');
+  assert.deepEqual(await visit((url, n) => n < 3 ? Promise.reject(new TypeError('offline')) : body()), { asked: [LEAN, FULL, LEAN], took: 1, legacy: 0 }, 'a line that comes back');
+  assert.deepEqual(await visit(() => ({ ok: false })), { asked: [LEAN, FULL, LEAN, FULL, LEAN], took: 0, legacy: 1 }, 'five tries, as before');
 });

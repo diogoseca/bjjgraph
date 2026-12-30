@@ -38,7 +38,7 @@ function fixture({ choice = true, scenarios = 1 } = {}) {
   const profile = K.ngKnowledgeBuildProfile({ revision: 1, evidenceRevision: 'fixture-evidence', contentRevision: K.ngKnowledgeFingerprint(ngWireDeckIndex(ngWireDecks(index, rawNodes), index.shared)), day: 5 });
   const registration = { modelHash: 'fixture-model', mechanicsHash: 'fixture-mechanics', graphHash: sha(gb), opponentPolicyHash: 'fixture-opponent',
     ruleset: 'gi', lossAversion: 1, manifestHash: 'c'.repeat(64), variantHash: 'd'.repeat(64), transportOnly: 'not-request-context' };
-  const expected = { graphHash: sha(gb), indexHash: sha(ib), graphBytes: gb.length, indexBytes: ib.length, lawHashes: laws };
+  const expected = { graphHash: sha(gb), wireHash: sha(gb), indexHash: sha(ib), graphBytes: gb.length, indexBytes: ib.length, lawHashes: laws };
   const installation = { graphHash: expected.graphHash, indexHash: expected.indexHash, lawHashes: laws }; installation.id = M.ngMdpDigest(installation);
   const snapshot = { nodeId: 'Mount', role: 'top', phase: 'user', moveCount: 0, arrivalAge: 0, qMod: 0, combo: 0, positionKey: 'Mount|Top', panicKey: null };
   const request = { apiVersion: 2, requestId: 'baseline', revision: 1, ...Object.fromEntries(['modelHash','mechanicsHash','graphHash','opponentPolicyHash','ruleset'].map(k => [k, registration[k]])),

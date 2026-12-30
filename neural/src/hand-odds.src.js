@@ -379,7 +379,7 @@ export function ngHandOdds(app, K, ways, graph, done) {
     for (; age < from + 9; age++) if (keys.every(k => Math.abs((live[k] || 0) - K.ngKnowledgeSharpAfter(sharp[k] || 0, age)) < 1e-9)) return true;
     return false;
   };
-  const file = () => { const g = app._gameValueGraph; return g?.status === "verified" ? g.hash === graph : g?.status === "unavailable" ? false : null; };   // null: not known yet
+  const file = () => { const g = app._gameValueGraph; return g?.status === "verified" ? graph.includes(g.hash) : g?.status === "unavailable" ? false : null; };   // null: not known yet
   const lost = () => broken ? "broken" : file() === false ? "graph" : "";
   // Nothing to sum: a study, a bare map, a place looked at before any roll has begun. Then nothing is coming, and no landing waits.
   const none = () => !!lost() || !!app._studyRoll || !app.nodes || !app.maxMoves;

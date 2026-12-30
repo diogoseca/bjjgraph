@@ -264,3 +264,18 @@ export function ngWireLinks(data) {
   for (const run of data.linkRuns) if (Array.isArray(run)) for (let i = 1; i < run.length; i++) out.push([run[0], run[i]]);
   return out;
 }
+
+/**
+ * `sa`, in the app's own copy of the graph, app/graph-data.json (v1.438.1; the full file says every pair out): a node's strength `s` is a pair,
+ * [attacker or top, defender or bottom], and on every technique the second is the first with its sign turned: 1,298 of 1,431 pairs, 2,800 B gzip
+ * said twice. Such a pair is written as its first number, under a NEW key (a reader that was not moved finds nothing, never half a pair); any other
+ * stays `s`, in full. Made whole here, in place; returns how many it made. A pair that is there is left alone (the full file, which the app takes
+ * where its copy does not come), and a node that says neither gets none: the app then guesses by its name (`dominance`), so a strength lost here
+ * would be a believable colour, not an error. `0 - x`: no minus nothing. The Python twin is `with_strength_pairs` in scripts/_wire_links.py;
+ * scripts/check_lean_graph.mjs makes the full file again from the copy, with this function, and compares every node.
+ */
+export function ngWireStrength(nodes) {
+  let made = 0;
+  for (const n of nodes || []) if (n && !n.s && Number.isFinite(n.sa)) { n.s = [n.sa, 0 - n.sa]; delete n.sa; made++; }
+  return made;
+}
