@@ -148,7 +148,7 @@ for (const { width, height, touch } of SIZES) test.describe(`new, ${width}x${hei
     const settings = Object.fromEntries([...LONG_TAIL, ...READ].map((t) => ["readerSection." + t, false])), j = journey(page); await j.boot(PLACE + "?sections=new", { initialState: { v: 2, settings } }); await ready(page, j)
     const says: Record<string, RegExp> = { statistics: /^Retention 78% · Advancement 70% · Submission 65%$/, training: /^4 drills · Mount Maintenance Against Progressive Resistance, /, mistakes: /^7 mistakes · (?!1\.)\S/, prerequisites: /^5 points · Understanding of base maintenance/, principles: /^7 principles · Heavy hips with light hands/,
       related: /^8 links · High Mount, /, aka: /^2 names · Full Mount, Tate Shiho Gatame$/, overview: /^The top Mount position represents the pinnacle [^.]*\.$/, options: /^\d+ moves · Follow hips and re-center, / }
-    for (const [type, words] of Object.entries(says)) { const l = await line(page, type); expect(l, type).toMatchObject({ oneLine: true, inside: true, last: true, described: true }); expect(l!.words, type).toMatch(words) }
+    for (const [type, words] of Object.entries(says)) { const l = await line(page, type); expect(l, `${type}: its head says what is inside`).not.toBeNull(); expect(l, type).toMatchObject({ oneLine: true, inside: true, last: true, described: true }); expect(l!.words, type).toMatch(words) }
     await j.scrollTo(card("mistakes") + ">h2", { touch, air: 200 }); await press(page, "mistakes", 0.5, touch); await j.readerLayoutSettled(); expect(await line(page, "mistakes"), "open: its text is there to read").toBe(null)
   })
 
