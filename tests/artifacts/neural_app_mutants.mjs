@@ -1584,7 +1584,7 @@ export const controls = [
   ['opening-clock-out-of-sight', 'front-page-waits.spec.ts', 'OUT OF SIGHT it stands still',
     [['b||d==null||document.hidden?', 'b||d==null?']], 'out of sight the clock stands', null, 'opening.js'],
   ['opening-second-press-waits-for-back', 'front-page-waits.spec.ts', '390x631 PRESS:',
-    [['a&&(m(),u=e)};f.onfinish=()=>', 'm(),u=e};f.onfinish=()=>']], 'Back: the opening again', null, 'opening.js'],
+    [['a&&(m(),u=e)};f.onfinish=()=>', 'm(),u=e};f.onfinish=()=>']], 'Back: nothing begins by itself', null, 'opening.js'],
   ['opening-flight-from-the-middle', 'front-page-waits.spec.ts', '1440x900 PRESS:',
     [['{by:u,x:e+(t.camTarget._paneFraction||0)*n,y:o}', '{by:u}']], 'FLIGHT: no jump', null, 'opening.js'],
   ['opening-two-play-marks', 'front-page-waits.spec.ts', '390x631 LOOK:',

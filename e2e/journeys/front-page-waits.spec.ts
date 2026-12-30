@@ -99,8 +99,8 @@ for (const s of [PHONE, TALL, PC]) test.describe(`${s.width}x${s.height}`, () =>
     const steps = await page.evaluate((rest) => { const w = window as W, C = w.__cams, from = C.findIndex((c: W) => !c.on), W = innerWidth, H = innerHeight, p = (c: W) => [(rest[0] - c.cx) * W / c.vw, (rest[1] - c.cy) * W / c.vw]
       return [0, 1].map((i) => { const [a, b] = [C[from - 1 + i], C[from + i]].map(p); return Math.hypot(a[0] - b[0], a[1] - b[1]) / Math.min(W, H) }) }, rest)
     expect(Math.max(...steps), `FLIGHT: no jump (${steps.map((v: number) => v.toFixed(3))})`).toBeLessThan(0.05)
-    await page.goBack(); await stands(page, "Back: the opening again")
-    expect(await state(page)).toMatchObject({ path: "/", place: null, paused: true, up: true }); expect(await line(page), "...its clock over").toBe(`or ${Tap.toLowerCase()} any dot to look around`)
+    await page.goBack(); await stands(page, "Back: the opening again"); await page.waitForTimeout(400)   // (a press left waiting would start its roll in the next frame)
+    expect(await state(page), "Back: nothing begins by itself").toMatchObject({ path: "/", place: null, paused: true, up: true }); expect(await line(page), "...its clock over").toBe(`or ${Tap.toLowerCase()} any dot to look around`)
     await expect.poll(() => page.evaluate((r) => { const c = (window as W).__neural.cam; return Math.hypot(c.cx - r[0], c.cy - r[1]) / r[2] + Math.abs(c.vw / r[2] - 1) }, rest), { message: "...and its map where it rested" }).toBeLessThan(0.01)
     await page.goForward(); await expect.poll(async () => (await state(page)).path).toBe(there.path); await expect(page.locator("#ng-open[data-on]")).toHaveCount(0)
     expect(await rolls(page), "neither step draws a new roll by itself").toHaveLength(1)
