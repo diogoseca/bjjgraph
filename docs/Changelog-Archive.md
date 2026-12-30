@@ -30384,3 +30384,22 @@ Found by playing today's introduction: it asked for up to eight presses, most of
 ## v1.436.6 — The introduction in low windows, and with the moves put away (29 Dec 2026)
 
 Found by playing the introduction. **Held sideways** (844x390), Top and Bottom of `pick` stood below the screen: under 540 px they stand beside the words, on a narrow phone under smaller ones, whole from 320 px up. **"Your turn"** lay over the numbers it speaks of in every window under 610 px. Now it is written smaller, then the title stands alone, then both stand over the cards, beside Skip; the cards never move for it. **Moves put away** are shown for the length of a story, by an answer laid over `get`: the setting is never written. **"You are still in"** asks for the place, not for `posId`, which a submission shares with the place it is from. Tests: ten low windows, the numbers read from the picture with and without the words; fourteen rows.
+
+## v1.436.7 — The index begins with the moves; more air before the opponent's threats (30 Dec 2026)
+
+**The index** hung from the search at the top of the window whatever stood under the map: at rest its entries stood beside the map, none beside what they name. Now its title is on the line of "Your moves" and its first entry beside the heads of the cards (1440x900: 624, was 118), and it goes up with the page to the place it had. With the moves put away it keeps that line, where the page's first thing stands then. A page without a map above it is as it was. What is left under the line (264 px at every window height) scrolls inside it, with the fade it had.
+
+**It goes up in two ways, each on the screens it is right on.** Filmed from the frames the browser showed, the page scrolled 480 px down and up twice, the index against the row, frames in which the two part by more than 2 px:
+
+| screen density | tied to the scroll (CSS) | the page's own pass |
+|---|---|---|
+| 1 | 11 of 76, up to 76 px | 0 of 79 |
+| 2 | 0 of 89 | 52 of 79, up to 252 px |
+
+From a density of 1.5 Chromium moves the page ahead of the script, under it with the script's frame. So the tie holds from 1.5 on and the pass under it: 0 of 335 frames at 1, 1.25, 1.5 and 2. A browser without scroll timelines has the pass at every density. The journeys read the page from inside, where the two always agree: none of them sees such a frame. What it costs: 720 px down and up, 57 to 67 browser layouts where there were 27 to 32, 9 to 10 ms in all against 7, the frame times the same, no pass more.
+
+**The legend is no foot of the index any more** (`data-map-foot`): its key shows on the map alone, where no index stands, and its empty box took 94 of the 264 px. Gone with it: "the legend never meets the index" (legend-search.spec.ts) and "its foot 12px or more over the legend" (toc-right.spec.ts, with mutant M2 and a non-kill about the legend's step); the foot is held over the window's end instead, and over a share cue. **The reward notice** keeps its corner while the index is down and steps left of it once it is up.
+
+**The gap** between your last card and the opponent's first was 12 px, 9 on a phone, where two cards are 9 apart. It is 18 on both.
+
+Tests: index-beside-moves.spec.ts, 20, of which 17 are red on v1.436.5 (the other three hold what stays); ten rows in neural_app_mutants.mjs, and two older rows given the minifier's new names.
