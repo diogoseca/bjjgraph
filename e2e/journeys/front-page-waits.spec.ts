@@ -14,14 +14,14 @@ type W = any
 const PHONE = { width: 390, height: 631, touch: true }, TALL = { width: 390, height: 691, touch: true }, PC = { width: 1440, height: 900, touch: false }
 const on = (s: typeof PC) => ({ viewport: { width: s.width, height: s.height }, hasTouch: s.touch, isMobile: s.touch })
 const GO = "#ng-open button"
-type Opts = { settings?: Record<string, unknown>; file?: "never" | number | Promise<unknown>; path?: string; intro?: number; wait?: boolean }
+type Opts = { settings?: Record<string, unknown>; file?: "never" | number | Promise<unknown>; graph?: Promise<unknown>; path?: string; intro?: number; wait?: boolean }
 
 const broken: string[] = []
 test.beforeEach(({ page }) => { broken.length = 0; page.on("pageerror", (e) => broken.push(e.stack || String(e))) })
 test.afterEach(() => expect(broken, "no script of the page has failed").toEqual([]))   // (an error in the opening's own frame leaves a page that looks right and answers nothing)
 
-/** The front page, asked for as a visitor asks. `file`: opening.js never comes, or that many ms late. Resolves once the opening stands (not with `wait: false`). */
-async function open(page: Page, { settings, file, path = "/", intro, wait = true }: Opts = {}) {
+/** The front page, asked for as a visitor asks. `file`: opening.js never comes, or that many ms late; `graph`: the map's data waits for that. Resolves once the opening stands (not with `wait: false`). */
+async function open(page: Page, { settings, file, graph, path = "/", intro, wait = true }: Opts = {}) {
   const asked: string[] = []; page.on("request", (r) => { const m = /\/app\/(opening|intro(?:-\w+)?)\.js(\?|$)/.exec(r.url()); if (m) asked.push(m[1]) })
   await page.addInitScript(({ settings, intro }) => {
     const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5], ...(intro == null ? {} : { onboarding: [intro] }) }; if (intro != null) w.__NG_INTRO__ = true
@@ -33,6 +33,7 @@ async function open(page: Page, { settings, file, path = "/", intro, wait = true
   await page.route("**/*", async (r) => {
     const u = r.request().url()
     if (/\/app\/opening\.js/.test(u) && file) { if (file === "never") return r.abort(); await (typeof file === "number" ? new Promise((ok) => setTimeout(ok, file)) : file) }
+    if (graph && /\/graph-data\.json/.test(u)) await graph
     if (/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.continue().catch(() => {})
     return /fonts\.(googleapis|gstatic)\.com/.test(u) ? r.fulfill({ status: 200, contentType: "text/css", body: "" }) : r.abort()
   })
@@ -253,5 +254,141 @@ test.describe("the later file, the setting, the start and the introduction", () 
   test("KEYS: the button is there at once, Tab ends the clock, Enter starts the roll", async ({ page }) => {
     await open(page); await at(page, 7000); await page.locator(GO).focus(); await page.waitForTimeout(1300); expect(await rolls(page)).toEqual([]); await expect(page.getByRole("button", { name: "Start rolling", exact: true })).toBeFocused()
     await page.keyboard.press("Enter"); await hand(page); expect(await rolls(page)).toEqual(["button"])
+  })
+})
+
+// ───── THE WAY BACK, AND THEN THE BUTTON ─────
+// WHOEVER STANDS ON "/" WITH THE OPENING ON THE SCREEN CAN START, whatever way led there. After a page had been read the button did nothing
+// (the reader still had the clock), and after a practice begun here there was no button at all; both stood behind journeys that
+// looked at the opening after a way back and never pressed it. So here it is a table: a way out, a way back, and then THE PRESS.
+const tap = async (page: Page, sel: string, touch: boolean) => { const b = (await page.locator(sel).first().boundingBox())!; await press(page, { x: b.x + b.width / 2, y: b.y + b.height / 2 }, touch) }
+const elsewhere = (page: Page, from = "/") => expect.poll(async () => (await state(page)).path, { message: "premise: another page", timeout: 20_000 }).not.toBe(from)
+const read = async (page: Page) => { await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._readerIntent && a._reader?.root.dataset.readerReady === "true" }), { message: "premise: its page is read", timeout: 20_000 }).toBe(true); await page.waitForTimeout(300) }
+const OUT: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
+  "a search": async (p, t) => { await tap(p, ".ng-search", t); await p.waitForTimeout(400); await p.keyboard.type("armbar from mount"); await p.waitForTimeout(500); await p.keyboard.press("Enter"); await elsewhere(p); await read(p) },
+  "a dot": async (p, t) => { await press(p, await spot(p, true), t); await elsewhere(p); await p.waitForTimeout(900) },
+  "a link": async (p, t) => {
+    await OUT["a dot"](p, t); const was = (await state(p)).path
+    await p.evaluate(() => { const a = [...document.querySelectorAll<HTMLAnchorElement>("#neural-root [data-reader] a[href]")].find((e) => /^\/(Positions|Transitions|Submissions)\/./.test(new URL(e.href).pathname) && !new URL(e.href).pathname.startsWith(location.pathname.split("/").slice(0, 3).join("/")) && e.checkVisibility())!; a.dataset.on = "link"; a.scrollIntoView({ block: "center" }) })
+    await p.locator("[data-on=link]").click(); await elsewhere(p, was); await read(p)
+  },
+  "a roll": async (p, t) => { await press(p, await middle(p), t); await hand(p); await p.waitForTimeout(600) },
+  "a practice": async (p, t) => { await tap(p, ".ng-mapyou-play", t); await elsewhere(p); await expect.poll(() => p.evaluate(() => (window as W).__neural.practiceOpen())).toBe(true); await p.waitForTimeout(500) },
+}
+const HOME: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
+  Back: (p) => p.goBack({ waitUntil: "commit" }), Forward: (p) => p.goForward({ waitUntil: "commit" }), Esc: (p) => p.keyboard.press("Escape"),
+  "a press on the map": async (p, t) => press(p, await spot(p, false), t), "the logo": (p, t) => tap(p, ".ng-logo", t),
+}
+/** out, then the ways back; `pc`: on a computer too */
+const TABLE: [string, string[], boolean?][] = [
+  ["a search", ["Back"], true], ["a search", ["Esc"], true], ["a search", ["a press on the map"]], ["a search", ["Back", "Forward", "Back"]],
+  ["a dot", ["Back"]], ["a dot", ["Esc"]], ["a dot", ["a press on the map"], true], ["a dot", ["Back", "Forward", "Back"], true], ["a dot", ["Esc", "Back", "Back"]],
+  ["a link", ["Back", "Back"], true], ["a link", ["Esc"]],
+  ["a roll", ["Back"], true], ["a roll", ["Esc"]], ["a roll", ["a press on the map"]], ["a roll", ["Back", "Forward", "Back"]],
+  ["a practice", ["Esc"], true], ["a practice", ["Back"], true], ["a practice", ["Back", "Forward", "Back"]], ["a practice", ["the logo", "Esc"], true],
+]
+for (const s of [PHONE, PC]) test.describe(`WAY BACK ${s.width}x${s.height}`, () => {
+  test.use(on(s))
+  for (const [out, ways, pc] of TABLE) if (pc || s.touch) test(`${out}, ${ways.join(", ")}: the front page waits again, and its button starts a roll`, async ({ page }) => {
+    await open(page); await OUT[out](page, s.touch)
+    for (const w of ways) { await HOME[w](page, s.touch); await page.waitForTimeout(w === ways.at(-1) ? 0 : 900) }
+    await stands(page, "the opening stands again"); await page.waitForTimeout(500)
+    const n = (await rolls(page)).length; expect(await state(page), "it waits, and nothing begins by itself").toMatchObject({ path: "/", place: null, staged: null, paused: true, up: true })
+    expect(n, "premise: the rolls begun until here").toBe(out === "a roll" ? 1 : 0); expect(await line(page), "its clock over").toBe(`or ${s.touch ? "tap" : "click"} any dot to look around`)
+    await press(page, await middle(page), s.touch)
+    await expect(page.locator("[data-tech]").first(), "THE PRESS: a hand comes").toBeVisible({ timeout: 20_000 })
+    expect(await state(page), "...in a roll that runs").toMatchObject({ paused: false, up: false }); expect((await rolls(page)).slice(n), "one roll, by the button").toEqual(["button"])
+    expect(await page.evaluate(() => !!(window as W).__neural._refPage), "framed as a roll, not as a page of ideas").toBe(false)
+  })
+
+  test("THE SAME PLACE: a roll begun after a way back stands on the screen where the first one stood", async ({ page }) => {
+    const y = async () => { await hand(page); let was = NaN; await expect.poll(async () => { const now = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], p = a.pairMid(n); return (p.y - a.cam.cy) * a.W / a.cam.vw + a.H / 2 }), still = Math.abs(now - was) < 0.05; was = now; return still }, { message: "premise: the camera has come to rest", intervals: [700], timeout: 20_000 }).toBe(true); return was }
+    await open(page); await press(page, await middle(page), s.touch); const first = await y(), at1 = (await state(page)).place
+    await page.goBack({ waitUntil: "commit" }); await stands(page); await press(page, await middle(page), s.touch); const again = await y()
+    expect((await state(page)).place, "premise: the same place").toBe(at1); expect(Math.abs(again - first), `the place stands as at first (${first.toFixed(1)}, ${again.toFixed(1)})`).toBeLessThan(3)
+  })
+})
+
+test.describe("a practice begun on the front page", () => {
+  test.use(on(PHONE))
+  test("ITS WAY OUT: Back from the front page it leaves behind is one step off the site, however often it was opened, and the practice goes on where it was", async ({ page }) => {
+    await open(page); await OUT["a practice"](page, true); const card = () => page.evaluate(() => { const s = (window as W).__neural._session; return s && [s.idx || 0, s.keys.length, s.czOpen ?? null].join() }), was = await card(); expect(was, "premise: a session").toBeTruthy()
+    for (let i = 0; i < 2; i++) { await page.keyboard.press("Escape"); await stands(page); expect(await state(page)).toMatchObject({ path: "/", up: true }); if (!i) { await tap(page, ".ng-mapyou-play", true); await page.waitForTimeout(900); expect(await card(), "the practice goes on where it was").toBe(was) } }
+    await page.waitForTimeout(500); await page.goBack({ waitUntil: "commit" }).catch(() => {}); await expect.poll(() => page.url(), { message: "one Back leaves the site" }).toBe("about:blank")
+  })
+  test("BEGUN WHILE THE MAP LOADS: with its drawer closed there is a way on", async ({ page }) => {
+    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await tap(page, ".ng-mapyou-play", true); await page.waitForTimeout(300); come()
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural.nodes && (window as W).__neural.practiceOpen()), { message: "premise: it opens with the map", timeout: 40_000 }).toBe(true); await page.waitForTimeout(2500); await page.keyboard.press("Escape")
+    await expect.poll(async () => (await state(page)).up || (await page.locator("[data-tech]").count()) > 0, { message: "the button, or a roll that runs", timeout: 15_000 }).toBe(true)
+    if ((await state(page)).up) { await press(page, await middle(page), true); await hand(page) }
+  })
+})
+
+// ───── ONE PRESS, ONE ROLL ─────
+for (const s of [PHONE, PC]) test.describe(`ONE PRESS ${s.width}x${s.height}`, () => {
+  test.use(on(s))
+  for (const ms of [300, 700, 1000, 1500]) test(`a second press ${ms} ms after the first neither closes the start nor starts another`, async ({ page }) => {
+    await open(page); const m = await middle(page); await press(page, m, s.touch); await page.waitForTimeout(ms); const early = !(await page.locator("[data-tech]").count()); await press(page, m, s.touch)
+    test.info().annotations.push({ type: "the hand was still on its way", description: String(early) }); await hand(page); await page.waitForTimeout(500)
+    expect(await rolls(page), "one roll").toEqual(["button"]); expect(await state(page), "...and it runs").toMatchObject({ up: false }); expect((await state(page)).path).toMatch(/^\/Positions\//)
+  })
+})
+test.describe("a tablet under a finger", () => {
+  test.use(on({ width: 1180, height: 820, touch: true }))
+  test("LIFTED OVER IT: the tap that closes a page and brings the button up under the finger does not press it", async ({ page }) => {
+    await open(page); const m = await middle(page); await OUT["a dot"](page, true)
+    // (the close is the tap's own, on its lift: here by the page's own hand, so that the tap may land wherever the button will stand)
+    await page.evaluate(() => addEventListener("pointerup", () => { const w = window as W; w.__neural._closePage(); w.__closed = document.querySelector("#ng-open[data-on]") != null }, { capture: true, once: true }))
+    await press(page, m, true); await stands(page); expect(await page.evaluate(() => (window as W).__closed), "premise: it stood there before the click").toBe(true); await page.waitForTimeout(900)
+    expect(await rolls(page), "no roll").toEqual([]); expect(await state(page)).toMatchObject({ path: "/", up: true })
+  })
+})
+
+// ───── WHOSE PRESS, WHOSE CLOCK ─────
+test.describe("a roll begins from the opening on the screen, and from nothing else", () => {
+  test.use(on(PHONE))
+  test("MOUNTED ANEW UNDER A RUNNING CLOCK: the new opening's clock runs to its own end, and starts the roll", async ({ page }) => {
+    await open(page); await at(page, 6500); await page.evaluate(() => { const w = window as W; w.__neural.__old = true; w.__neural.destroy(); w.__mountNeural() })
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a && !a.__old }), { message: "premise: a new app", timeout: 20_000 }).toBe(true); await stands(page); await page.waitForTimeout(1700)
+    expect(await line(page), "the old one's end ends nothing here").toMatch(/^Starts in \d s\./); expect(await rolls(page)).toEqual([])
+    await at(page, 7900); await expect.poll(() => rolls(page), { message: "a full button starts the roll" }).toEqual(["clock"]); await hand(page); expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "clock"]])
+  })
+  test("A WORD LEFT OVER: pressed while the start still waits, then a dot: that page opens, and Back starts nothing by itself", async ({ page }) => {
+    await page.route("**/curriculum.json", async (r) => { await new Promise((ok) => setTimeout(ok, 20_000)); await r.continue().catch(() => {}) })
+    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await press(page, await middle(page), true); come()
+    await page.waitForFunction(() => (window as W).__neural?.nodes?.length > 1000 && (window as W).__neural.introDone, undefined, { timeout: 40_000, polling: 16 }); await press(page, await spot(page, true), true); await elsewhere(page)
+    await page.waitForTimeout(600); await page.goBack({ waitUntil: "commit" }); await stands(page); await page.waitForTimeout(2000); expect(await rolls(page), "nothing begins by itself").toEqual([]); expect(await state(page)).toMatchObject({ path: "/", up: true })
+  })
+  test("PRESSED WHILE THE MAP LOADS: the button says so, no dots are promised, and one roll starts with the map", async ({ page }) => {
+    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); expect(await page.locator(GO).innerText()).toBe("Start rolling")
+    await press(page, await middle(page), true); await page.waitForTimeout(300); expect(await page.locator(GO).innerText(), "the press counted").toBe("Starting the roll\u2026"); expect(await line(page)).toBe("The map is still loading")
+    come(); await hand(page); expect(await rolls(page)).toEqual(["button"])
+  })
+  test("...AND TAKEN BACK by whatever is pressed after it", async ({ page }) => {
+    let come!: () => void; await open(page, { graph: new Promise<void>((ok) => { come = ok }), wait: false }); await expect(page.locator(GO)).toBeVisible({ timeout: 20_000 }); await press(page, await middle(page), true); await page.waitForTimeout(200); await press(page, { x: 200, y: 260 }, true); await page.waitForTimeout(200)
+    expect(await page.locator(GO).innerText()).toBe("Start rolling"); expect(await line(page), "no promise of dots that are not there").toBe("The map is still loading")
+    come(); await stands(page); await page.waitForTimeout(2200); expect(await rolls(page), "the later press is the player's word").toEqual([]); expect(await line(page)).toBe("or tap any dot to look around")
+  })
+  for (const [what, sel] of [["Search", ".ng-search"], ["the sidebar's button", ".ng-logo"], ["the player", ".ng-mapyou-me"]]) test(`FOCUS set on ${what} by assistive software, with no key: the clock is over`, async ({ page }) => {
+    await open(page); await at(page, 7400); await page.evaluate((s) => { const e = document.querySelector<HTMLElement>(s)!; (e.matches("button,a,[tabindex]") ? e : e.querySelector<HTMLElement>("button,a,[tabindex]")!).focus() }, sel); expect(await page.evaluate(() => document.activeElement !== document.body), "premise: focused").toBe(true)
+    await page.waitForTimeout(1300); expect(await rolls(page)).toEqual([]); expect(await line(page)).toBe("or tap any dot to look around")
+  })
+  test("A PAGE ASKED FOR AND NOT YET THERE, then the button: the press is the player's last word, and a hand comes", async ({ page }) => {
+    await open(page); let come!: () => void; const wait = new Promise<void>((ok) => { come = ok }); await page.route(/\/(Positions|Transitions|Submissions)\//, async (r) => { await wait; await r.continue().catch(() => {}) })
+    await page.evaluate(() => { void (window as W).__neural._readArticle("/Submissions/Armbar-from-Mount", true, true) }); await page.waitForTimeout(600); expect(await state(page), "premise: still here, its page on its way").toMatchObject({ path: "/", up: true })
+    await press(page, await middle(page), true); await hand(page); expect(await state(page)).toMatchObject({ paused: false, up: false }); const at1 = (await state(page)).path; come(); await page.waitForTimeout(1500); expect((await state(page)).path, "the page it left does not come after it").toBe(at1)
+  })
+  test("AN UNKNOWN WORD in ?onboarding= is as none: the map waits, and nobody is drawn", async ({ page }) => {
+    await open(page, { path: "/?onboarding=nonsense" }); expect(await sent(page)).toEqual([["opening_shown"]]); expect(await page.evaluate(() => (window as W).posthog.filter((c: W) => /onboarding/.test(c[1])).length)).toBe(0)
+  })
+  test("THE LIGHTS stop thirty seconds after the last touch, and then the page asks for no frame and no timer of its own", async ({ page }) => {
+    test.setTimeout(120_000)
+    await page.addInitScript(() => { const w = window as W, raf = w.requestAnimationFrame.bind(w), late = w.setTimeout.bind(w); w.__asked = { raf: 0, late: 0 }; w.requestAnimationFrame = (f: W) => { if (f.name !== "look") w.__asked.raf++; return raf(f) }; w.setTimeout = (f: W, ms: number, ...a: W[]) => { w.__asked.late++; return late(f, ms, ...a) } })
+    await open(page); await page.keyboard.press("Shift"); const lit = () => page.evaluate(() => [...document.querySelectorAll("#ng-open em")].flatMap((e) => e.getAnimations()).filter((a) => a.playState === "running").length)
+    await page.waitForTimeout(24_000); expect(await lit(), "twenty-four seconds after it they still run").toBeGreaterThan(0)
+    await page.waitForTimeout(10_000); expect(await lit(), "thirty-four seconds after it the last ones have run out").toBe(0)
+    const asked = () => page.evaluate(() => ({ ...(window as W).__asked, drawn: (window as W).__neural._fr.drawn })), was = await asked(); await page.waitForTimeout(3000); const is = await asked()
+    expect([is.raf - was.raf, is.drawn - was.drawn], "the map sleeps, and nothing asks for a frame").toEqual([0, 0]); expect(is.late - was.late, "...nor comes back by a timer").toBeLessThan(4)
+    await press(page, await spot(page, false), true); await expect.poll(lit, { message: "a touch brings them back", timeout: 8000 }).toBeGreaterThan(0)
   })
 })
