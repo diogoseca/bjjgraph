@@ -65,7 +65,7 @@ function watch() {
   const w = window as unknown as W, a = w.__neural
   w.__edge = () => {
     const sc = a.W / a.cam.vw, cv = a.canvas, box = cv.getBoundingClientRect(), f = a.nodes[a.focusIdx], ok = a._rulesetMask(), bad: string[] = []
-    const marks = [...new Set<any>(a._pins.values())], left = a._paneLayout(true).left, top = (x: number, y: number) => { const e = document.elementFromPoint(x + box.left, y + box.top); return e === cv || !!e?.closest("[data-seat-star]") }
+    const marks = [...new Set<any>(a._pins.values())], left = a._paneLayout(true).left, top = (x: number, y: number) => { const e = document.elementFromPoint(x + box.left, y + box.top); return a._onMap(e) || !!e?.closest("[data-seat-star]") }
     const held = marks.flatMap((m) => m.of.map((q: any) => q.k)), at = (n: any) => [(n.x - a.cam.cx) * sc + a.W / 2, (a._LY(n) - a.cam.cy) * sc + a.H / 2]
     if (new Set(held).size !== held.length) bad.push("a dot counted twice")
     // every move of the hand whose dot is off the screen is held, and nothing that has no card; one in plain sight never is (the cards are one box, so a

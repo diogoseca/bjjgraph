@@ -117,7 +117,7 @@ export const controls = [
   ['section-let-go-while-a-card-is-built', 'back-keeps-app.spec.ts', 'a section.s address at .*the moves and the video come in',
     [['?.offsetWidth&&(d=this.', '?.offsetWidth&&this.app._landEl?.dataset.readerPending!==""&&(d=this.']], 'no pass took it from there', null, 'reader.js'],
   ['section-held-over-the-next-page', 'back-keeps-app.spec.ts', 'the page a step brings after a section nobody touched',
-    [['this.root.scrollTop=this._=this.M=0', 'this.root.scrollTop=this._=0']], 'the next page stands at its top', null, 'reader.js'],
+    [['this.root.scrollTop=this._=this.T=0', 'this.root.scrollTop=this._=0']], 'the next page stands at its top', null, 'reader.js'],
   ['section-held-against-a-wheel', 'back-keeps-app.spec.ts', 'a wheel whose scroll a pass of the layout comes before',
     [['["wheel","pointerdown","keydown"]', '["pointerdown","keydown"]']], "the player's own scroll stands", null, 'reader.js'],
   ['section-held-against-a-press', 'back-keeps-app.spec.ts', 'a press on the (article.s card|map) ends',
@@ -127,7 +127,7 @@ export const controls = [
   ['section-held-against-the-bar', 'back-keeps-app.spec.ts', 'the bar ends a section',
     [['.scrollTop!==this.', '.scrollTop===!this.']], 'nothing scrolls the page after it', null, 'reader.js'],
   ['section-comes-back-with-the-pane', 'back-keeps-app.spec.ts', 'a key ends a section',
-    [['{this.M&&(this.M=this.B=0)}', '{this.M=0}']], 'nor as the pane opens', null, 'reader.js'],
+    [['{this.T&&(this.T=this.B=0)}', '{this.T=0}']], 'nor as the pane opens', null, 'reader.js'],
   ['back-listener-a-step', 'page-listeners.spec.ts', 'twelve steps the app answers',
     [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl(),this._on(document,"click",()=>{}),this._closeRoll();let l=history.state']], 'the same listeners at the same places'],
   // THE VERDICT ENDS THE EXCHANGE (v1.433.0): the cards of the place you land in come as the needle stops, and the light travels on over them.
@@ -1490,7 +1490,7 @@ export const controls = [
   ['one-move-no-way-back', 'threats-step-back.spec.ts', 'computer moves put away', [['this._hideMoves()||this._choiceDealt.size>1', 'this._choiceDealt.size>1']], 'ONE: with moves put away'],
   // v1.436.8 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
   ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
-    [['t._onMap&&(this.root.dataset.takesTouch="")', '0']], 'a position: no scroller lets the finger through', null, 'reader.js'],
+    [['h._onMap&&!t.hasAttribute("data-takes-touch")&&t.setAttribute("data-takes-touch","")', '0']], 'a position: no scroller lets the finger through', null, 'reader.js'],
   ['touchscroll-ground-dead', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
     [['if(!v&&!this._onMap(_.target)){for(let S of', 'if(!v){for(let S of']], 'the map went with the finger, across'],
   ['touchscroll-ground-pans-the-article', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
@@ -1498,7 +1498,18 @@ export const controls = [
   ['touchscroll-ground-is-reading', 'touch-scroll.spec.ts', 'in a roll a finger on the map between the cards',
     [['[this.game,this.ground,', '[this.game,']], 'nobody has begun to read', null, 'reader.js'],
   ['touchscroll-ground-takes-the-keyboard', 'touch-scroll.spec.ts', 'a tap on a place between the cards',
-    [['i.target===this.ground&&(i.preventDefault(),document.activeElement?.blur())', '0']], 'the column has not taken the keyboard', null, 'reader.js'],
+    [['l.target===t.ground&&(l.preventDefault(),document.activeElement?.blur())', '0']], 'the column has not taken the keyboard', null, 'reader.js'],
+  // (a story keeps every press to itself at the window: heard any later, the rule never runs, and the column has the keys when the story is over)
+  ['touchscroll-keyboard-after-a-story', 'introduction.spec.ts', 'on a phone pick: a newcomer goes from the landing',
+    [['f(window,"mousedown",l=>{l.target===t.ground', 'f(document,"mousedown",l=>{l.target===t.ground']], "the keys are the page's, as after a Skip", null, 'reader.js'],
+  // the star stands on the map, under the column: its press is handed on, and where the browser gave it the finger by itself the map leaves it there
+  ['touchscroll-star-not-handed-on', 'seat-star.spec.ts', "390x631 touch, a fresh visitor a press on the seat's star opens the list menu",
+    [['i.target===this.ground&&this.starAt(i)?.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
+  ['touchscroll-map-takes-the-star-too', 'touch-scroll.spec.ts', 'a tap on the star between the cards',
+    [['||this._reader?.starAt?.(e)', '']], 'the map has not heard the tap'],
+  // before its first layout the ground has no size: the column itself would lie over the map
+  ['touchscroll-column-before-its-ground', 'opening-once.spec.ts', 'the outline, the front page, phone IN PLACE: from the first paint',
+    [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'IN PLACE: no frame without them', null, 'reader.js'],
   ['touchscroll-ground-scrolls-away', 'touch-scroll.spec.ts', 'on a tablet far down the article',
     [['display:block;position:sticky;top:0', 'display:block;position:relative;top:0']], "bare map is seen inside the column's box", null, 'reading.css'],
 ]

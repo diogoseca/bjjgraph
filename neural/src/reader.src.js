@@ -289,6 +289,11 @@ export async function installReader(app) {
   const on = (target, type, fn, opts) => target.addEventListener(type, fn, { ...(typeof opts === "boolean" ? { capture: opts } : opts), signal: life.signal });
   on(document, "keydown", () => { byKey = true; }, true);
   on(document, "pointerdown", () => { byKey = false; }, true);
+  // A PRESS ON THE COLUMN'S GROUND TAKES THE KEYBOARD FROM WHATEVER HAD IT, as one on the map does, and never gives it to the column (its nearest
+  // focusable parent), which would be reading. Heard at the window, before a story that keeps every press to itself there (intro.src.js): the
+  // browser moves the keyboard all the same, and the column had it when the story was over. Never on the ground: the browser gives a near miss of a
+  // small control to the control only while what was hit has no listener of its own (touch-beside-control.spec.ts).
+  on(window, "mousedown", (event) => { if (event.target === reader.ground) { event.preventDefault(); document.activeElement?.blur(); } }, true);
   // THE SECTION AN ADDRESS ASKED FOR (`askedSect`, layoutNow) is held until the player's first own input, wherever it is, and then never again (v1.435.8, `freeSect`): a wheel, a
   // finger, a key, a press on the map or a card.
   // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
@@ -360,19 +365,20 @@ class Reader {
     // scroll by) had left the screen the page stood still. SO ON A TOUCH SCREEN THE COLUMN TAKES PRESSES (reading.css, `pointer: coarse`), and
     // what lies under its cards is `ground`, whose presses are the map's: a tap, a drag, a pinch, the wheel (`_onMap`, app.src.jsx; nothing here
     // reads them, `gameInput`). Not a layer of its own for the text: whether such a layer is kept is Safari's to decide, not ours.
-    // A mouse is as it was. An app from before this version cannot tell the ground from the column, so its column stays as it was too.
+    // A mouse is as it was. (From the first layout on: `takesTouch`, written there.)
     this.ground = element("div", { class: "ng-reader-ground", "aria-hidden": "true" });
-    if (app._onMap) this.root.dataset.takesTouch = "";
     // Clicking question text gives subsequent keys to the game, rather than
     // the reading root's native document-key path.
     this.game = element("div", { class: "ng-reader-game", tabindex: "-1" });
     this.mediaHome = element("div", { class: "ng-reader-media-home", "data-land-media-slot": "" });
     this.articleEl = element("div", { class: "ng-reader-article" });
     this.root.append(this.ground, this.game, this.articleEl);
-    // ...and a press on it takes the keyboard from whatever had it, as one on the map does, and never gives it to the column (its nearest
-    // focusable parent), which would be reading. Heard here, not on the ground: the browser gives a near miss of a small control to the control
-    // only while what was hit has no listener of its own (touch-beside-control.spec.ts).
-    listen(this.root, "mousedown", (event) => { if (event.target === this.ground) { event.preventDefault(); document.activeElement?.blur(); } });
+    // THE STAR BESIDE A PLACE'S NAME STANDS ON THE MAP, SO UNDER THIS COLUMN (`_syncSeatStars`: plane 3, the column's is 5), and the ground would
+    // take its press. It hands it on: the map does not hear it begin, as it does not where nothing lies over the star (`attachInput`), and the
+    // click is the star's. (Where the browser gave the finger to the star by itself, the map leaves it there: `_mapTouch` asks `starAt` too.)
+    // The one control there: touch-scroll.spec.ts reads the window for another.
+    listen(this.root, "pointerdown", (event) => { if (event.target === this.ground && this.starAt(event)) event.stopPropagation(); });
+    listen(this.root, "click", (event) => { if (event.target === this.ground) this.starAt(event)?.click(); });
     // These controls exist before any article fetch finishes. A late title or
     // prose response must not insert a new toolbar above a live answer.
     // D-338 removed Focus on reading and Browse (the logo opens the same Explore pane).
@@ -448,6 +454,8 @@ class Reader {
   // METER1 (the review of PR #479, F1): the wall's action is the game's, not reading. As reading, its press and its focus declined
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
+  /** the star under a finger on the ground, if one is there */
+  starAt(event) { const under = document.elementsFromPoint(event.clientX, event.clientY); return under[0] === this.ground ? under.map((e) => e.closest("[data-seat-star]")).find(Boolean) : null; }
   gameInput(event) { const path = event.composedPath(); return [this.game, this.ground, this.meterAct].some((e) => e && path.includes(e)); }
   extract(doc) {
     const article = doc.querySelector("article");
@@ -1860,6 +1868,9 @@ class Reader {
       for (const [key, value] of Object.entries({ left: 0, top, width: W, height: Math.max(80, end - top) })) style(root, key, value);
       // the ground is as large as the window onto the column and stays there (sticky): it takes no room of its own
       style(this.ground, "height", Math.max(80, end - top)); style(this.ground, "margin-bottom", -Math.max(80, end - top));
+      // ...and only now may the column take the finger: before its ground has a size it would lie over the map itself, and the map be dead. An app
+      // from before v1.436.11 cannot tell the ground from the column: there the column never takes it, and all is as it was
+      if (a._onMap && !root.hasAttribute("data-takes-touch")) root.setAttribute("data-takes-touch", "");
       // Contents never participates in the column's width or centre calculation.
       style(art, "width", Math.min(680, free.width - 24));
       style(art, "margin-left", Math.max(12, free.center - parseFloat(art.style.width) / 2));

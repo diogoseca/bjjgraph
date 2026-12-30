@@ -378,11 +378,11 @@ for (const reduced of [false, true]) {
     // Keep the real graph-pan/lease claim even when the old vertical band is
     // empty. Both ends must hit canvas in the remaining two-dimensional space.
     const drag = await page.evaluate(({ left, width }) => {
-      const canvas = (window as any).__neural.canvasRef.current;
+      const a = (window as any).__neural;
       for (const fy of [.5, .65, .35, .2, .8]) for (const fx of [.8, .5, .2]) {
         const x = left + (width - left) * fx, y = innerHeight * fy;
-        if (document.elementFromPoint(x, y) === canvas
-          && document.elementFromPoint(x - 60, y + 25) === canvas) return { x, y };
+        if (a._onMap(document.elementFromPoint(x, y))
+          && a._onMap(document.elementFromPoint(x - 60, y + 25))) return { x, y };
       }
       return null;
     }, point)

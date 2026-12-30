@@ -695,7 +695,7 @@ test.describe("the drawer open on a desktop (1440x900)", () => {
     // place while the camera moves, so an orb sliding wholly under the drawer must take its name with it
     await pullBack(page, 1, last)
     const at = { x: 1100, y: 300 }
-    expect(await page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, at), "the drag starts on the map beside the drawer").toBe(true)
+    expect(await page.evaluate((p) => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), at), "the drag starts on the map beside the drawer").toBe(true)
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     const hid: string[] = []
     let slid = 0
@@ -826,7 +826,7 @@ test.describe("the position's own name (POSNAME, 1440x900)", () => {
     const j = await seat(page, "Standing Position Top", "top")
     // the orchestrator's live repro on v1.278.1 (a fresh guest, Standing top): wheel back three steps over the map, then drag
     // the map by the mouse +480,0, then -960,0, then +480,330; each drag starts on the map (225 until v1.435.0: the row stands 212 px lower now)
-    const onMap = (p: { x: number; y: number }) => page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, p)
+    const onMap = (p: { x: number; y: number }) => page.evaluate((p) => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), p)
     const c = { x: 720, y: 300 }
     expect(await onMap(c), "the wheel turns over the map").toBe(true)
     await page.mouse.move(c.x, c.y)
@@ -927,7 +927,7 @@ test.describe("a drag (1440x900)", () => {
     // so rightwards the names that left with their orbs were refused under it before their orbs left the canvas (0 back while
     // moving): the rule had no subject again. The drag is mirrored again, from x 1140, 6 px LEFT, the side the index left.
     const at = { x: 1140, y: 330 }
-    expect(await page.evaluate((p) => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, at), "the drag starts on the map").toBe(true)
+    expect(await page.evaluate((p) => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), at), "the drag starts on the map").toBe(true)
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     const rec: W[] = [], off: string[] = []
     for (let k = 1; k <= 240; k++) {

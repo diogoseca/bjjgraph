@@ -538,7 +538,7 @@ for (const width of [390, 1440]) test.describe(`catch drawer ${width}`, () => {
     // Positive control: the same native wheel still zooms exposed canvas. The narrow viewport
     // case is mouse-wheel input too; it makes no claim about phone touch scrolling.
     const graph = { x: width - 5, y: 180 }
-    expect(await page.evaluate(p => document.elementFromPoint(p.x, p.y) === (window as any).__neural.canvas, graph),
+    expect(await page.evaluate(p => (window as any).__neural._onMap(document.elementFromPoint(p.x, p.y)), graph),
       'premise: exposed canvas for the wheel control').toBe(true)
     await page.mouse.move(graph.x, graph.y)
     await page.mouse.wheel(0, 240)

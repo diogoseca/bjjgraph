@@ -651,7 +651,7 @@ test.describe("phone 390x844", () => {
     }), "premise: a replay started").toBe(true)
     const right = await page.locator(".ng-drill").evaluate(el => el.getBoundingClientRect().right)
     const pt = { x: Math.ceil(right + (390 - right) * .9), y: 150 }
-    expect(await page.evaluate(p => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, pt), "premise: exposed canvas").toBe(true)
+    expect(await page.evaluate(p => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), pt), "premise: exposed canvas").toBe(true)
     await page.touchscreen.tap(pt.x, pt.y)
     expect(await drawer(page), "the closing tap closed the drawer").toBe(false)
     expect(await page.evaluate(() => !!(window as W).__neural._replay), "N2: closing the drawer keeps the replay").toBe(true)
@@ -680,7 +680,7 @@ test.describe("phone 390x844", () => {
       const a = (window as W).__neural
       return { replay: !!a._replay, drawer: a.deckShown, cy: a.cam.cy, width: a.cam.vw }
     })
-    expect(await page.evaluate(p => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, p),
+    expect(await page.evaluate(p => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), p),
       "premise: the gesture starts on exposed canvas").toBe(true)
     const before = await snapshot()
     const cdp = gesture.startsWith("touch") ? await page.context().newCDPSession(page) : null
@@ -690,7 +690,7 @@ test.describe("phone 390x844", () => {
       expect(await snapshot(), "D2: the initial closing press preserves replay").toMatchObject({ replay: true, drawer: false })
       if (gesture === "touch pinch") {
         const second = { x: p.x - 50, y: p.y, id: 2 }
-        expect(await page.evaluate(p => document.elementFromPoint(p.x, p.y) === (window as W).__neural.canvas, second),
+        expect(await page.evaluate(p => (window as W).__neural._onMap(document.elementFromPoint(p.x, p.y)), second),
           "premise: the second finger also reaches canvas").toBe(true)
         await cdp!.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: [p, second] })
         await cdp!.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: [{ ...p, y: p.y + 100 }, { ...second, y: second.y - 100 }] })

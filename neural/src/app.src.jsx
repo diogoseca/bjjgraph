@@ -26015,7 +26015,7 @@ class Component extends DCLogic {
   _mapTouch(e) {
     // before the map exists (the canvas takes a press before ingest) there is no camera to pick with: no map touch, as the
     // hover's own guard says (XTAP's CI red, esc-leaves-roll's "before the map exists" at 390x631: `_pickAt` read `cam.vw`)
-    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || !this._onMap(document.elementFromPoint(e.clientX, e.clientY))) return -1;
+    if (e.pointerType !== "touch" || !this.cam || !this.nodes || this._lookAutoPaused || this._czLookOn() || this.deckShown && !this.sbOffset() || !this._onMap(document.elementFromPoint(e.clientX, e.clientY)) || this._reader?.starAt?.(e)) return -1;
     const i = this._pickAt(e.clientX, e.clientY)[0];
     return i >= 0 && this._pressSelects(i) ? i : -1;
   }

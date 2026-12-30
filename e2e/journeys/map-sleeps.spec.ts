@@ -324,7 +324,7 @@ const openOrbs = (page: Page) => page.evaluate(() => {
     if (cur && (n.pi === cur.pi || n.pairId === cur.id || n.id === cur.pairId)) continue
     const x = a.W / 2 + (n.x - a.cam.cx) * k, y = a.H / 2 + (a._LY(n) - a.cam.cy) * k
     if (x < 40 || y < 40 || x > innerWidth - 40 || y > innerHeight - 40) continue
-    if (document.elementFromPoint(x, y) === a.canvasRef.current) out.push({ idx: n.idx, x, y })
+    if (a._onMap(document.elementFromPoint(x, y))) out.push({ idx: n.idx, x, y })
     if (out.length >= 12) break
   }
   return out
@@ -745,7 +745,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
           if (!hp || hp.length !== 2) continue
           const p = S(n, a._LY(n)), e = S(n, n.y)
           if (p.x < 20 || p.y < 20 || p.x > a.W - 20 || p.y > a.H - 20) continue
-          if (document.elementFromPoint(c.left + p.x, c.top + p.y) !== a.canvas) continue
+          if (!a._onMap(document.elementFromPoint(c.left + p.x, c.top + p.y))) continue
           a._hover = null; a._updateHover({ type: "probe", clientX: c.left + p.x, clientY: c.top + p.y, pointerType: "mouse" })
           if (a._hover && a._hover.idx === n.idx) out.push({ idx: n.idx, id: n.id, x: c.left + p.x, y: c.top + p.y, len: Math.hypot(e.x - f0.x, e.y - f0.y) })
         }
@@ -825,7 +825,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     const a = (window as any).__neural, c = a.canvas.getBoundingClientRect(), keep = a._hover
     try {
       for (let y = 60; y < a.H - 40; y += 37) for (let x = 40; x < a.W - 40; x += 41) {
-        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
         if (!a._hover) return { x: c.left + x, y: c.top + y }
       }
@@ -1019,7 +1019,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
           if (!hp || hp.length !== 2) continue
           const p = S(n, a._LY(n)), e = S(n, n.y)
           if (p.x < 20 || p.y < 20 || p.x > a.W - 20 || p.y > a.H - 20) continue
-          if (document.elementFromPoint(c.left + p.x, c.top + p.y) !== a.canvas) continue
+          if (!a._onMap(document.elementFromPoint(c.left + p.x, c.top + p.y))) continue
           a._hover = null; a._updateHover({ type: "probe", clientX: c.left + p.x, clientY: c.top + p.y, pointerType: "mouse" })
           if (a._hover && a._hover.idx === n.idx) out.push({ idx: n.idx, id: n.id, x: c.left + p.x, y: c.top + p.y, len: Math.hypot(e.x - f0.x, e.y - f0.y) })
         }
@@ -1124,7 +1124,7 @@ test.describe("the map sleeps when it is still (SLEEP1)", () => {
     let spot: { x: number; y: number } | null = null
     for (const [fx, fy] of [[0.55, 0.2], [0.85, 0.25], [0.6, 0.8], [0.9, 0.7], [0.7, 0.15], [0.5, 0.85]]) {
       const x = left + (1440 - left) * fx, y = 900 * fy
-      if (!(await page.evaluate(([x, y]) => document.elementFromPoint(x, y) === (window as any).__neural.canvasRef.current, [x, y]))) continue
+      if (!(await page.evaluate(([x, y]) => (window as any).__neural._onMap(document.elementFromPoint(x, y)), [x, y]))) continue
       await page.mouse.move(x, y)
       await asleep(page, 15_000)
       if (await page.evaluate(() => { const h = (window as any).__neural._hover; return !h || !(h.idx >= 0) })) { spot = { x, y }; break }

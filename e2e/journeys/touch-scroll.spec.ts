@@ -131,6 +131,53 @@ test("a tap on a place between the cards opens that place, and the column does n
   expect(await keyboard(page), "the column has not taken the keyboard").toBe("nothing")
 })
 
+/** what lies under the column's ground and would take a press there, were the ground not over it (the map itself left out), read every 6 px of the window */
+const under = (page: Page) => page.evaluate(() => {
+  const a = (window as W).__neural, root = document.querySelector(".ng-reader")!, found = new Set<string>()
+  let ground = 0
+  for (let y = 3; y < innerHeight; y += 6) for (let x = 3; x < innerWidth; x += 6) {
+    const [top, ...rest] = document.elementsFromPoint(x, y)
+    if (top !== a._reader.ground) continue
+    ground++
+    const next = rest.find((e) => !root.contains(e))
+    if (next && next !== a.canvas) found.add((next.closest("button,a,[class]") || next).getAttribute("class")?.split(" ")[0] || next.tagName)
+  }
+  return { ground, found: [...found] }
+})
+
+test("nothing lies under the column's ground but the map and its stars", async ({ page }) => {
+  const j = journey(page), only = async (where: string) => {
+    await j.readerLayoutSettled()
+    const u = await under(page)
+    expect(u.ground, `${where}: the ground is met somewhere`).toBeGreaterThan(20)
+    expect(u.found.filter((n) => n !== "ng-seat-star"), `${where}: a control a finger can no longer reach`).toEqual([])
+    return u.found.length
+  }
+  let stars = 0
+  for (const path of ["/Positions/Mount", "/Transitions/Knee-Slice-Pass", "/Submissions/Triangle-Choke", "/Principles/Frames"]) { await ready(page, path); stars += await only(path) }
+  expect(stars, "premise: a star was seen under it").toBeGreaterThan(0)
+  await j.boot("/"); await j.land("Mount Top"); await j.advance(100); await only("a roll's landing")
+  await j.openQuestion(); await j.advance(600); await only("its question taken up")
+})
+
+test("a tap on the star between the cards is the star's: its menu opens, and the map hears nothing", async ({ page }) => {
+  const j = await ready(page, "/Positions/Mount")
+  await expect.poll(async () => { const a = await cam(page); await j.advance(500); const b = await cam(page); return a.cx === b.cx && a.vw === b.vw }, { message: "premise: the camera is at rest" }).toBe(true)
+  const at = await page.evaluate(() => {
+    const a = (window as W).__neural, r = document.querySelector(".ng-reader")!.getBoundingClientRect()
+    return [...document.querySelectorAll(".ng-seat-star")].map((e) => e.getBoundingClientRect()).map((b) => ({ x: b.x + b.width / 2, y: b.y + b.height / 2 }))
+      .find((p) => p.y > r.top && p.y < r.bottom && a._onMap(document.elementFromPoint(p.x, p.y)) || document.elementFromPoint(p.x, p.y)?.closest(".ng-seat-star")) || null
+  })
+  expect(at, "premise: a star stands between the cards").not.toBeNull()
+  const was = await cam(page), here = await page.evaluate(() => (window as W).__neural.currentPos)
+  await page.touchscreen.tap(at!.x, at!.y); await j.advance(600)
+  await expect(page.locator("[data-list-picker]"), "the star's menu is open").toHaveCount(1)
+  expect(await cam(page), "the map has not heard the tap").toEqual(was)
+  await page.touchscreen.tap(at!.x, at!.y); await j.advance(600)
+  await expect(page.locator("[data-list-picker]"), "a second tap opens it again").toHaveCount(1)
+  expect(await page.evaluate(() => [(window as W).__neural.currentPos, !!document.querySelector('[data-reader][data-reader-ready="true"]')]), "the page is still open where it was").toEqual([here, true])
+})
+
 test.describe("on a tablet", () => {
   test.use({ viewport: { width: 768, height: 1024 } })
   test("far down the article the margins beside it are still the map", async ({ page }) => {

@@ -605,7 +605,7 @@ test("hovering any pair names it once, on the midline, with the role on the hove
   // card hovered the node beneath it and the map named it under the card. The owner, 13 Nov, on names that cannot be read
   // ("unreadable like this you know ... avoid that pls"): the map now names only what the pointer is ON (`_updateHover`), so a
   // pair under a card is not pointed at at all. Every assertion below is unchanged; only the pair it is asked of.
-  const onMap = (p: Any) => page.evaluate((p: Any) => document.elementFromPoint(p.sx, p.sy) === (window as Any).__neural.canvas, p)
+  const onMap = (p: Any) => page.evaluate((p: Any) => (window as Any).__neural._onMap(document.elementFromPoint(p.sx, p.sy)), p)
   let c = o.best!, x = 0, cold: Any = null, firstCold: Any = null
   for (const cand of (o as Any).all.slice(0, 40)) {   // 12 before: the widest are often the ones under the row
     if (!(await onMap(cand.upper)) || !(await onMap(cand.lower))) continue

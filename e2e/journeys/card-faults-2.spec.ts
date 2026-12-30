@@ -484,7 +484,7 @@ test.describe("G2, 1440x900, mouse", () => {
     await page.evaluate(() => { const t = performance.now(); let d = 0; performance.now = () => t + d; (window as W).__to = (ms: number) => { d = ms } })
     return { j, go, to: (ms: number) => page.evaluate((ms) => (window as W).__to(ms), ms) }
   }
-  const onMap = (page: Page, at: At) => page.evaluate((at) => document.elementFromPoint(at.x, at.y) === (window as W).__neural.canvas, at)
+  const onMap = (page: Page, at: At) => page.evaluate((at) => (window as W).__neural._onMap(document.elementFromPoint(at.x, at.y)), at)
 
   test("a double click on Answer for Points, 120 ms apart: the question is open, and nothing of the map opened", async ({ page }) => {
     const { j, go, to } = await asking(page, true), was = await question(page)

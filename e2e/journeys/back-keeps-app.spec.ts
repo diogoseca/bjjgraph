@@ -257,7 +257,7 @@ const hold = (page: Page) => page.evaluate(() => { const a = (window as W).__neu
 const scrolled = (page: Page) => page.evaluate(() => Math.round((window as W).__neural._reader.root.scrollTop))
 /** a spot of the article's own words, no link under it */
 const text = (page: Page) => page.evaluate(() => { for (let y = 200; y < innerHeight - 90; y += 12) for (let x = innerWidth < 500 ? 60 : 480; x < innerWidth - 40; x += 40) { const e = document.elementFromPoint(x, y); if (e?.closest("[data-reader-body] p,[data-reader-body] li") && !e.closest("a,button")) return { x, y } } throw Error("no words there") })
-const map = (page: Page) => page.evaluate(() => { const c = (window as W).__neural.canvas; for (let y = innerHeight - 40; y > 80; y -= 20) for (let x = innerWidth - 8; x > 40; x -= 20) if (document.elementFromPoint(x, y) === c) return { x, y }; return null })
+const map = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; for (let y = innerHeight - 40; y > 80; y -= 20) for (let x = innerWidth - 8; x > 40; x -= 20) if (a._onMap(document.elementFromPoint(x, y))) return { x, y }; return null })
 const INPUTS: Record<string, [boolean, number, (page: Page) => Promise<unknown>]> = {
   "a wheel": [false, 120, async (page) => { const at = await text(page); await page.mouse.move(at.x, at.y); await page.mouse.wheel(0, 120) }],
   "a wheel there and back": [false, 0, async (page) => { const at = await text(page), was = await scrolled(page); await page.mouse.move(at.x, at.y); await page.mouse.wheel(0, 120); await expect.poll(() => scrolled(page)).toBe(was + 120); await page.mouse.wheel(0, -120); await expect.poll(() => scrolled(page)).toBe(was) }],
