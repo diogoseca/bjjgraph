@@ -365,6 +365,9 @@ class Reader {
     // canvas that is the wrap. With a click listener on the column, or a tab stop, it was the column: a finger beside the star or Search pressed the
     // bare map, the page closed and a roll under way was over. So the column's listeners are on its PARTS (below), never on it, and on a touch
     // screen it is no tab stop (the layout; it was the article's text and the game that took the keyboard anyway): touch-scroll.spec.ts.
+    // (That is Chromium. An iPhone gives the PRESS to the finger's own point always and only the CLICK to a control near it, measured in its
+    // simulator, 30 Dec 2026: there a finger 4 to 8 px beside Search presses the bare map and opens the search, with this ground as without it.
+    // With a listener on the column the click was lost as well.)
     this.ground = element("div", { class: "ng-reader-ground", "aria-hidden": "true" });
     this.coarse = matchMedia("(pointer:coarse)");
     // Clicking question text gives subsequent keys to the game, rather than
