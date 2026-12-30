@@ -15,7 +15,13 @@
 // this browser a returning player's and take the introduction away from it. WHICH KINDS are closed stays where it always was, in the settings
 // (`readerSection.<kind>`): nothing stored is rewritten, and one put away in `original` is closed in the two others and the other way about.
 // tests/sections_look.test.mjs.
+//
+// WITH AN ACCOUNT the choice travels as one setting, `articleSections` (the same words, `auto` among them), stamped and merged as every setting is:
+// the later of the two, the browser's or the account's, is what one gets, from the next article on. What a GUEST chose goes, with its own time, into
+// the first account signed in to in this browser, once that account has been read (`give`), only where it is the later one, and into no second one
+// (`o`: it has an owner). tests/sections_account.test.mjs, against a cloud that already holds something.
 export const NG_SECTIONS_KEY = "bjj_sections";
+export const NG_SECTIONS_SETTING = "articleSections";
 export const NG_SECTIONS_LOOKS = ["original", "accordion", "new"];
 /** What everybody gets who has not chosen: `today` (the original) or `new`. */
 export const NG_SECTIONS_WINNER = "today";
@@ -35,6 +41,7 @@ export class SectionsLook {
       if (here) win.history.replaceState(win.history.state, "", url.pathname + url.search.replace(/([?&])sections=[^&]*(&|$)/, (_, lead, more) => more && lead) + url.hash);
       if (word) this.choose(word);
     } catch (e) { /* the page as it is */ }
+    this.give();
   }
   read() {
     let v = this.kept;
@@ -42,9 +49,21 @@ export class SectionsLook {
     return v && typeof v === "object" ? v : {};
   }
   write(v) { this.kept = v; try { this.store.setItem(NG_SECTIONS_KEY, JSON.stringify(v)); } catch (e) { /* as above */ } }
-  choose(word) { this.write({ ...this.read(), w: word, t: Date.now() }); }
+  choose(word) {
+    const a = this.app, own = a._authUserId || a._progressLocalOnly ? 1 : 0;
+    this.write({ ...this.read(), w: word, t: Date.now(), o: own });
+    if (own) a.set(NG_SECTIONS_SETTING, word);
+  }
+  /** A guest's choice, into the account just read. Called after every pull (app.src.jsx) and as the reader's file comes, which may be later. */
+  give() {
+    const a = this.app, v = this.read(), at = a._settingsAt || {};
+    if (!v.w || v.o || !a._pulled || a._pulledUserId !== a._authUserId) return;
+    this.write({ ...v, o: 1 });
+    if (at[NG_SECTIONS_SETTING] >= v.t) return;
+    a.settings[NG_SECTIONS_SETTING] = v.w; a._settingsAt = { ...at, [NG_SECTIONS_SETTING]: v.t }; a._saveProgress();
+  }
   look() {
-    const { w } = this.read();
+    const v = this.read(), mine = this.app.get(NG_SECTIONS_SETTING), w = mine && !(v.t > this.app._settingsAt?.[NG_SECTIONS_SETTING]) ? mine : v.w;
     return NG_SECTIONS_LOOKS.includes(w) ? w : this.winner === "new" ? "new" : "original";
   }
 }

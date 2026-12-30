@@ -9881,6 +9881,7 @@ class Component extends DCLogic {
       // nothing at all (`empty`: no row, or the migration's {}). A cloud holding anything, empty settings included, is an account
       // that exists: it is given no choice at any mount or reload, so a plain reload never changes an account made before this.
       this._joinGuestPractice(empty);
+      this._sectionsLook?.give();   // v1.438.0: how a guest's sections close (sections-look.src.js)
       this._saveProgress();         // persist verified merge; then push only if the merge differs from what the cloud gave
       // CARD1-S3: after the pull, never before it. A pull that brought in September rows this copy did not hold (another
       // device's, a guest's joined) makes the carry pending at once, so answers given before the next decision cannot hide it
