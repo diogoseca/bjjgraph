@@ -1,5 +1,5 @@
 import { test, expect, type Page } from "@playwright/test"
-import { beginStory, storyTitle } from "../fixtures/intro-story"
+import { TITLE, beginStory, storyTitle } from "../fixtures/intro-story"
 
 /**
  * THE INTRODUCTION NEVER LOOKS STUCK (v1.437.1): six marks at the foot of the screen, one for each step, and "Next" beside a quieter "Skip" (`count`, `takes`, `press`,
@@ -98,7 +98,7 @@ test.describe("on a phone", () => {
     await beginStory(page, "watch", { draws: DRAWS, reduced: true }); await watch(page); await storyTitle(page, /^This is jiu-jitsu$/); await expect(next(page)).toBeVisible()
     await page.evaluate(async () => { const b = document.querySelector<HTMLElement>(".ngi-next")!; b.click(); for (let i = 0; i < 40; i++) { await new Promise((ok) => setTimeout(ok, 10)); if (b.classList.contains("ngi-on")) break } (window as W).__after = document.querySelector("#ng-intro [data-words]:not(.ngi-out) h2")?.textContent; b.click() })
     expect(await page.evaluate(() => (window as W).__after), "premise: the second press came when the next words stood already").toBe("You start here")
-    await page.waitForTimeout(900); await storyTitle(page, /^You start here$/); await next(page).click(); await storyTitle(page, /two sides/)
+    await page.waitForTimeout(900); expect(await page.locator(TITLE).last().textContent(), "a second press right after the first does not take the next words away").toBe("You start here"); await next(page).click(); await storyTitle(page, /two sides/)
   })
 
   test("a page in the background: the words, the wait and the mark stand still, and go on from there", async ({ page }) => {

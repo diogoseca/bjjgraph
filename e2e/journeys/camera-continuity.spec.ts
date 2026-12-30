@@ -530,8 +530,8 @@ for (const viewport of VIEWPORTS) {
     };
 
     test("an escape: the catch keeps its own framing through the pick, and the landing glides — every frame within the bounds", async ({ page }) => {
-      // DEVMV31-CAM (v1.218.1, PR 265): a picked escape runs startExecution with `_execution.camera =
-      // false`, so its stand-in does NOT take the camera and the catch keeps its frameNodes framing.
+      // DEVMV31-CAM (v1.218.1, PR 265): a picked escape runs startExecution with no picture
+      // of its own (`_shot`), so its stand-in does NOT take the camera and the catch keeps its frameNodes framing.
       // That seat recorded the camera half as a non-kill; this pins it, and the whole sequence's motion.
       const j = journey(page);
       await j.boot("/Submissions/Triangle-Choke/from-Triangle-Control/Defender");   // card-click-contract's seat
@@ -581,7 +581,7 @@ for (const viewport of VIEWPORTS) {
     });
 
     test("an escape picked AFTER the catch's lease: its stand-in still does not take the camera", async ({ page }) => {
-      // `_execution.camera = false` is redundant while the catch's 7s lease lives (the lease outranks
+      // That (no `_shot`) is redundant while the catch's 7s lease lives (the lease outranks
       // every automatic camera). It is what decides a LATE pick: without it the stand-in would take the
       // camera and dive to the escape's roll framing; with it the roll's own follow-cam keeps tracking
       // the escape's travel at the travel zoom (`rollCamTarget`'s `moving`).

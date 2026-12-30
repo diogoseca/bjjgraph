@@ -389,7 +389,7 @@ for (const reduced of [false, true]) {
     expect(drag, "a real graph pan starts and ends on unobstructed canvas").toBeTruthy()
     await page.mouse.move(drag!.x, drag!.y); await page.mouse.down()
     await page.mouse.move(drag!.x - 60, drag!.y + 25, { steps: 6 }); await page.mouse.up()
-    expect(await page.evaluate(() => (window as any).__neural._execution?.camera)).toBe(false)
+    expect(await page.evaluate(() => { const a = (window as any).__neural; return [!!a._execution, a._shot] }), "the hand on the map has the camera, and the move goes on").toEqual([true, null])
   })
 }
 }

@@ -26915,8 +26915,8 @@ class Component extends DCLogic {
     // whose timer owns the clock and the dice: read here, never written). Thrown, then it settles: drawn back 14 degrees while the
     // move waits, then a spring that passes the roll by 3 or 4 degrees and comes back, eased onto it over the last 60 ms, so at the
     // verdict it stands exactly on the roll. The verdict stays on the gauge for NG_SWEPT, paint over a game that goes on: in the band
-    // the band brightens and a ring leaves it, outside it band and needle turn red. The ring is 22 map units, at most 72 px (at
-    // 1280x800 it was 192 px, and its top stood above the window). REDUCED MOTION: no throw. The band fades in, the needle fades in
+    // the band brightens and a ring leaves it, outside it band and needle turn red. The ring is 22 map units, 44 px at least (an
+    // exchange's picture is wide, `_shot`: 19 px on a phone) and 72 at most (at 1280x800 it was 192, its top above the window). REDUCED MOTION: no throw. The band fades in, the needle fades in
     // on the roll itself before the verdict; nothing leaves the band and the map does not shake.
     if (this._swept && !this._before(this._swept.end)) this._swept = null;
     const sw = this._sweep || this._swept, sn = sw && !this._replay && this.nodes[sw.idx];
@@ -26924,7 +26924,7 @@ class Component extends DCLogic {
       const t = sw.end ? sw.hold + sw.dur : this.sweepElapsed(sw), v = sw.end ? 1 - (sw.end - this.now) / NG_SWEPT : 0;
       if (sw.end || sw.timer && sw.timer.id != null) this._live("sweep");   // its needle runs on its timer (a held one stands)
       const calm = this._reducedMotion(), u = t - sw.hold, in1 = (x) => Math.max(0, Math.min(1, x)), back = 14 / 360;
-      const k = Math.min(1, 72 / 22 / scale), R = 22 * k, y = LY(sn), a0 = -Math.PI / 2, x = ngSpring(u, 0.42, 0.22);
+      const k = Math.min(Math.max(1, 2 / scale), 72 / 22 / scale), R = 22 * k, y = LY(sn), a0 = -Math.PI / 2, x = ngSpring(u, 0.42, 0.22);
       const at = a0 + 2 * Math.PI * (calm ? sw.roll : u < 0 ? back * (Math.pow(u / sw.hold, 2) - 1) : (sw.roll + back) * (x + (1 - x) * in1(1 + (u - sw.dur) / 0.06)) - back);
       const out = in1((1 - v) / 0.3), red = sw.end && !sw.hit;   // (the last third of the verdict's stay is its way out)
       const arc = (r, to, w, col, al) => { ctx.globalAlpha = al * out; ctx.lineWidth = w / scale; ctx.strokeStyle = col; ctx.beginPath(); ctx.arc(sn.x, y, r, a0, to); ctx.stroke(); };

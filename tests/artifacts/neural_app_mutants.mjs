@@ -378,10 +378,10 @@ export const controls = [
     'the showing notice yields to the executing move'],
   // A calm reading catch's lease window: an escape picked inside it re-zooms again.
   ['calm-catch-window-lost', 'camera-continuity.spec.ts', '1440px camera continuity.*an escape: the catch keeps its own framing',
-    [['this._execution.camera===!1&&this._execution.calmHeld&&', 'this._execution.camera===!1&&!1&&']], 'the catch keeps its framing through the escape'],
+    [['this._execution?.calmHeld&&(', '!1&&(']], 'the catch keeps its framing through the escape'],
   // D-332 D2-B1: the window re-read every frame (the 105c5f110 code) instead of the pick's latch.
   ['calm-catch-latch-lost', 'camera-continuity.spec.ts', '1440px camera continuity.*an escape picked just inside',
-    [['this._execution.camera===!1&&this._execution.calmHeld&&', 'this._execution.camera===!1&&this._calmCatchHeld()&&']],
+    [['this._execution?.calmHeld&&(', 'this._execution&&this._calmCatchHeld()&&(']],
     'an escape picked inside the window keeps the catch framing to the landing'],
   // The intro's handover starts a fresh roll over a board staged during it (a shared-list read).
   ['intro-overrides-stage', 'defending-arrivals.spec.ts', 'a shared list link opens its defending item',
@@ -1597,6 +1597,32 @@ export const controls = [
     [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
   ['touchscroll-ground-scrolls-away', 'touch-scroll.spec.ts', 'on a tablet far down the article',
     [['display:block;position:sticky;top:0', 'display:block;position:relative;top:0']], "bare map is seen inside the column's box", null, 'reading.css'],
+  // v1.437.1: from the pressed card to where it leads one picture, and the zoom turns once at most (`_shot`)
+  ['exchange-camera-of-no-owner', 'exchange-camera.spec.ts', 'a roll at 390: countered, to a place',
+    [['this.startExecution(t,e),this._shot={},', 'this.startExecution(t,e),']], 'three times the rest at most'],
+  ['exchange-camera-as-wide-as-it-likes', 'exchange-camera.spec.ts', 'a roll at 390: countered, to a place',
+    [['max:3,calm', 'max:30,calm']], 'three times the rest at most', null, 'reader.js'],
+  ['exchange-camera-in-at-every-landing', 'exchange-camera.spec.ts', 'watch at 390, Top: countered, to a place',
+    [['this.hold?void 0:n.apply(t,r)', 'n.apply(t,r)']], 'the zoom turns at most once', null, 'intro.js'],
+  ['exchange-camera-narrows-on-the-way', 'exchange-camera.spec.ts', 'a roll at 390: countered, to a place',
+    [['.w||Math.max(b,Math.min(k,i.cam.vw))', '.no||b']], 'the zoom turns at most once', null, 'reader.js'],
+  ['exchange-camera-flies-over-the-map', 'exchange-camera.spec.ts', 'a roll at 1440: countered, to a place',
+    [['1.02*Math.max(i||1/0,t.w,e.w)', '1/0']], 'three times the rest at most'],
+  // ...the introduction's steps: a clock one can trust, and Next (`count`, `takes`, `press`)
+  ['steps-full-too-early', 'introduction-steps.spec.ts', '390x691.*full means it goes on',
+    [['this.more=e}count()', 'this.more=0}count()']], 'ms between its full mark and its going on', null, 'intro.js'],
+  ['steps-two-at-one-press', 'introduction-steps.spec.ts', 'one press is one step',
+    [['this.clock()-this.went>400&&this.go?.()', 'this.go?.()']], 'does not take the next words away', null, 'intro.js'],
+  ['steps-run-in-the-background', 'introduction-steps.spec.ts', 'a page in the background',
+    [['sleep(t){if(t===!!this.gone)return;', 'sleep(t){return;']], '5 s later the same words stand', null, 'intro.js'],
+  ['steps-next-at-a-choice', 'introduction-steps.spec.ts', '390x691.*where a choice stands',
+    [['this.waits&&this.up("")', '0']], 'no Next where a side is to be picked', null, 'intro.js'],
+  ['steps-wait-without-a-breath', 'introduction-steps.spec.ts', '390x691.*where a choice stands',
+    [['animation:ngfWait', 'x:ngfWait']], 'the mark breathes', null, 'intro-film.js'],
+  ['steps-breathe-with-less-motion', 'introduction-steps.spec.ts', 'with less motion nothing breathes',
+    [['.ngf-wait b{animation:none;', '.ngf-wait b{']], 'the mark that waits is lit, and stands', null, 'intro-film.js'],
+  ['steps-cards-lie-still', 'introduction-steps.spec.ts', '390x691.*where a choice stands',
+    [['this.glow=t&&!this.calm?', 'this.glow=0?']], 'every card shines', null, 'intro.js'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

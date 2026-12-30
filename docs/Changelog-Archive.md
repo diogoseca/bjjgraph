@@ -30459,3 +30459,29 @@ Tests: e2e/journeys/answer-given.spec.ts, nine. Eight are red on v1.436.12 at th
 **An arrow that never came** (introduction, both groups). At "Your turn" two thin arrows stand at the first card's numbers, Move % and Win %, and the words send the player to the second. The story waited for the first number alone and drew both arrows once. The win chance is worked out by a worker of its own: on a slow device it came after the words, and its arrow never did. It comes now as soon as its number is there (`point`, intro-film.src.js), on the place kept for it: words, Skip, cards and the first arrow do not move by a hundredth of a pixel. None comes once a card is picked or the step is over, and without a win chance the step goes on as before. The app writes a card's numbers anew as a whole, so an arrow holds no element any more: the first one would have lost its number at the next scroll.
 
 Tests: introduction.spec.ts, `lateWinChance`, for both groups on a phone and in a wide window; the four of the late number are red on v1.436.12 at "two arrows, each at its own number", the four of the picked card hold what stays. Two older looks at the arrows, taken once, wait for the second number now; what they ask is unchanged.
+
+## v1.437.1 — The camera is calm after a counter, and the introduction's steps fill (30 Dec 2026)
+
+Found by playing today's app: after a move that was countered the camera went out, in, out and in again, and the introduction looked stuck between its words, with Skip as the only button.
+
+**The camera had nine writers in that stretch, and each framed its own part.** In map units of width (147 is the roll's own zoom, 1724 the whole map), a countered move on a phone of 390x691:
+
+| | before | now |
+|---|---|---|
+| the introduction | 147, out to 727, in to 93, out to 1114, in to 144, out to 224: six turns in 15 s | 147, out to 440, in to 147: one |
+| a roll | 147, out to 1117, in to 147 | 147, out to 440, in to 147 |
+| a roll at 1440x900 | 147, out to 502, in to 147 | 147, out to 440, in to 147 |
+
+The move at the roll's zoom, the follow camera's own width while a light travels, the story's framing of the needle and its two releases, the opponent's whole chain at any width, the landing: each was right for its part. **Now one owner has the camera from the pressed card to the place it leads to** (`_shot`, app.src.jsx; `shot` and `compose`, reader.src.js). It has two phases: a picture, and home. The picture is as wide as it takes for the place, the move, the answer and where that leads, never closer than the roll's zoom, never wider than three times it, and it only ever widens; where the places lie further apart than that it pans, at the pace of the light and a moment ahead of it. At the place one ends up in it goes home, once. Of 1,019 dealt moves in 218 seats the place and the move fit in three times the rest in 93 % on a phone and 86 % at 1440, the opponent's answer with them in 60 % and 47 %: the rest pan. Lifters: a hand on the map, a lease, a catch (which frames its ways out itself, as before), a film, every way elsewhere. `_chainFrame`, `_chainBackTo` and `_execution.camera` are gone.
+
+The introduction adds no framing of its own any more between the press and the landing: "Every move has a chance of success" stands over the picture that is there. An attack's entry, which is the middle of the move there, does not send the camera home.
+
+The ring of the chance is 44 px at least: at the picture's width its 22 map units were 19 px on a phone.
+
+**Six marks at the foot of the introduction**, one for each step. The present one fills from left to right while its step runs, and full means it goes on: within 150 ms, whatever the step waits for. Where a part of the wait cannot be known (a camera's flight, the opponent's answer) the mark slows down as it goes over it and is never full before the step is; it never goes back. Where the player is asked it claims no time and breathes, and what can be pressed is what moves: the two dots with their buttons, the cards. With less motion nothing breathes. In a page in the background the words, the waits and the marks stand still together; until now the story ran on unseen.
+
+**Next** stands low on the right wherever a step would go on by itself, does what a press anywhere does, and is away where a choice is asked. It is dim between two steps, never moves, and nothing moves when it comes. A second press within 0.4 s does nothing. **Skip** is plain small text in the corner it had.
+
+Weight: the first download is 95 bytes smaller; the reader's file 980 larger, the introduction's two 1,130, all compressed.
+
+Tests: e2e/journeys/exchange-camera.spec.ts counts the turns of the zoom in every frame drawn, in a roll and in the introduction, both sides, three windows, countered to a place and to a finish, a move that works, an attack's entry, a way out; introduction-steps.spec.ts holds the marks and Next. Rows `exchange-camera-*`, `steps-*`.

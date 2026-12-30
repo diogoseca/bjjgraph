@@ -90,16 +90,16 @@ test("the needle is drawn back 14 degrees while the move waits, slowing, then th
   for (const roll of [0.004, 0.21, 0.599, 0.6, 0.601, 0.93, 0.999]) assert.ok(Math.abs(turn(throwIt({}, roll).gauge(1.08), roll * 360) - roll * 360) < 1e-6, `on ${roll}`);
 });
 
-test("the ring is 22 map units, and at most 72 px out at every size and zoom; the needle reaches no further than 99", () => {
-  let capped = 0, whole = 0;
-  for (const size of SIZES) for (const zoom of [0.4, 1, 2.5]) {
+test("the ring is 22 map units, 44 px out at least and 72 at most at every size and zoom; the needle reaches no further than 99", () => {
+  let capped = 0, whole = 0, raised = 0;
+  for (const size of SIZES) for (const zoom of [0.3, 1, 2.5]) {
     const f = throwIt({ size, zoom }, 0.5), g = f.gauge(0.2), r = g.arcs[0].path[0].r;
     assert.equal(g.arcs.length, 1); assert.equal(g.lines, 1);
-    assert.ok(Math.abs(r * f.scale - Math.min(72, 22 * f.scale)) < 1e-6, `${size[0]} zoom ${zoom}: ${(r * f.scale).toFixed(1)} px`);
+    assert.ok(Math.abs(r * f.scale - Math.max(44, Math.min(72, 22 * f.scale))) < 1e-6, `${size[0]} zoom ${zoom}: ${(r * f.scale).toFixed(1)} px`);
     assert.ok(g.line.out * f.scale < 99 && Math.abs(g.line.out / r - 30 / 22) < 1e-9 && Math.abs(g.line.in / r - 14 / 22) < 1e-9);
-    if (r < 21.99) capped++; else whole++;
+    if (r < 21.99) capped++; else if (r > 22.01) raised++; else whole++;
   }
-  assert.ok(capped && whole, `premise: both cases met (${capped} capped, ${whole} whole)`);
+  assert.ok(capped && whole && raised, `premise: all three cases met (${capped} capped, ${whole} whole, ${raised} raised)`);
 });
 
 test("the verdict stays on the gauge 0.45 s: in the band a ring leaves it, outside band and needle turn red; the dice and the clock are untouched", () => {

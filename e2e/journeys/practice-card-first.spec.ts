@@ -521,7 +521,7 @@ test.describe("the reader's findings, 1440x900, mouse", () => {
     expect(await page.evaluate(() => { const a = (window as W).__neural; return { shown: !!a._shownNode(), by: a._shown ? a._shown.by : null } }), `the ${how} ended the card's look`).toEqual({ shown: false, by: null })
   })
 
-  // FINDING 6: reduced motion: a look is put there at once, as the app's other camera moves are (`_pullBack`, `_chainFrame`)
+  // FINDING 6: reduced motion: a look is put there at once, as the app's other camera moves are (`_pullBack`, an exchange's picture)
   test("R1-6: reduced motion: a card's look and a settled hover's look move the camera at once, with no flight", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" })
     const { j } = await setup(page)
