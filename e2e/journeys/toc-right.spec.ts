@@ -187,6 +187,9 @@ test.describe("1440x900, every row", () => {
       expect(await inView(ids[i]), `premise: row ${i} (${ids[i]})'s section is out of view before the press`).toBe(false)
       // (at rest the list shows what is left under its line: the row is brought into the list's own view, as a wheel over it brings it)
       const at = await page.locator(".ng-reader-toc-row a").nth(i).evaluate((a) => { a.scrollIntoView({ block: "nearest" }); const g = document.createRange(); g.selectNodeContents(a); const b = g.getClientRects()[0]; return [b.left + 4, (b.top + b.bottom) / 2] })
+      // (at a reader's pace: this walk brings row after row to one spot of the list by script, and two presses on one spot within 0.6 s are one,
+      // index-beside-moves.spec.ts TWICE)
+      if (i) await page.waitForTimeout(620)
       await page.mouse.click(at[0], at[1]); await settle(j)
       expect(await inView(ids[i]), `row ${i} (${ids[i]}) navigates: a press on its words brings its section into view`).toBe(true)
     }
