@@ -75,8 +75,11 @@ export const controls = [
     [['this.closePlayConfirm(),this.closeModalIfOpen(),this._legalPushNext', 'this.closeModalIfOpen(),this._legalPushNext']], 'the sheet goes with the step'],
   ['back-drawer-stays', 'back-keeps-app.spec.ts', 'nor does it stay over the closed map',
     [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this._leaveRollForReference(),']], 'the drawer does not stay over the map'],
-  // (a drawer that holds a roll, shut before the roll is left, lets it go on for an instant: a lesson and a challenge won by nobody)
+  // (a drawer that holds a roll, shut before the roll is left, lets it go on for an instant: a lesson and a challenge won by nobody. First the call as
+  // it stood, for a page this app opens itself; then the order where the step ends the roll, for the closed map and the router's pages)
   ['back-drawer-wins-a-lesson', 'back-keeps-app.spec.ts', 'the drawer open over a roll that runs, and Back onto a place',
+    [['this.closeModalIfOpen(),this._legalPushNext', 'this.closeModalIfOpen(),this.setDeckOpen(!1),this._legalPushNext']], 'the roll does not go on'],
+  ['back-drawer-shut-before-the-roll', 'back-keeps-app.spec.ts', 'the drawer open over a roll that runs, and Back onto the closed map',
     [['(l||h)&&(this._leaveRollForReference(),this.setDeckOpen(!1),', '(l||h)&&(this.setDeckOpen(!1),this._leaveRollForReference(),']], 'the roll does not go on'],
   ['back-legal-entry', 'back-keeps-app.spec.ts', "a legal page.s box goes",
     [['this.closeModalIfOpen(),this._legalPushNext=!1;', 'this.closeModalIfOpen();']], "a roll's next landing adds no entry"],
