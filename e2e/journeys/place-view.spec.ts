@@ -83,9 +83,9 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
     const order = () => page.evaluate(() => (window as W).__neural._optionCards.filter((c: W) => !c.opt.threat).map((c: W) => c.opt.idx)), was = await order(); come()
     await page.locator("[data-choice-value-press][data-act=sort]").click({ timeout: 30_000 }); await expect(page.locator("[data-choice-value-status]").first()).toHaveText("Sorted by win chance", { timeout: 20_000 })
     expect((await order()).slice(0, 5), "premise: other cards come first now").not.toEqual(was.slice(0, 5)); await page.waitForTimeout(1200); await asleep(page)
-    expect(apart((await seen(page)).cam, rest.cam, s.width), "premise: at rest").toBeLessThan(0.5)
-    // (the press holds the camera for some seconds, so a map that has not moved says little: where it goes when it is next asked is the claim)
-    expect(apart(await goes(page), rest.cam, s.width), "FRAMED ONCE: the map stands").toBeLessThan(0.5)
+    expect(apart((await seen(page)).cam, rest.cam, s.width), "FRAMED ONCE: the map stands").toBeLessThan(0.5)
+    // (the press may hold the camera for some seconds: so also where it goes when it is next asked)
+    expect(apart(await goes(page), rest.cam, s.width), "FRAMED ONCE: ...and would go nowhere else").toBeLessThan(0.5)
   })
 
   test("WHOLE MAP: back on the waiting front page after a roll, nothing of the map is dim", async ({ page }) => {
