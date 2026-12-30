@@ -217,7 +217,7 @@ test("an app that starts and gives up leaves an article that can be read to its 
   const origin = new URL(baseURL!).origin
   await page.route("**/*", (route) => {
     const url = new URL(route.request().url())
-    return url.origin !== origin || url.pathname === FOLDER + "graph-data.json" ? route.abort() : route.continue()
+    return url.origin !== origin || url.pathname.endsWith("/graph-data.json") ? route.abort() : route.continue()
   })
   await page.goto("/Positions/Mount", { waitUntil: "load" })
   // The app's own five tries at its data, 400 ms apart, then it takes itself off the page.

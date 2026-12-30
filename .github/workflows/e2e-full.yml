@@ -178,6 +178,12 @@ jobs:
         if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
         run: npm run validate:video-items:built
 
+      # LEAN GRAPH (v1.438.1): the gate both deploys run (scripts/check_lean_graph.mjs --built), here too so a PR whose lean graph
+      # does not give the full one back goes red on its own build. Guarded by scripts/check_build_chains.py (pr_build_gates).
+      - name: The lean graph gives the full one back (gate)
+        if: ${{ !cancelled() && steps.site-build.outcome == 'success' }}
+        run: npm run validate:lean-graph:built
+
       # THE DEPLOY GATE'S LEDGER, TITLE FOR TITLE (v1.263.0, GATE5). Playwright's own `--list --grep @curated`, which is
       # exactly what the deploy gate runs, must equal tests/artifacts/deploy_gate.json's rows. It runs here and not in
       # ci-validate because 9 spec files read built files while Playwright collects them. test:units checks the same

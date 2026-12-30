@@ -26,7 +26,7 @@ It is the **only** front-end. `?variant=legacy` is accepted and ignored.
 
 | payload | when | notes |
 |---|---|---|
-| `graph-data.json` | boot | the graph IS the game. A **compact wire**; `ingest()` expands it to the legacy shapes |
+| `app/graph-data.json` | boot | the graph IS the game. A **lean wire**; `ingest()` expands it to the legacy shapes |
 | `app/neural.js` + `.css` | boot | the bundle |
 | `flashcards/_index.json` | boot | the deck **manifest**: card counts by node **ordinal** + seat |
 | `curriculum.json` | boot | `scoreWeightsByOrd` is what `gameScore` sums |

@@ -182,3 +182,18 @@ test('the dev hub is left out of the budget, counted: no page or byte of it coun
   assert.equal(red.status, 1, red.out)
   assert.match(red.out, /TIER 0: 0 files left out under dev\/ while forward\/ exists/)
 })
+
+// THE FULL GRAPH FILE (v1.438.1) stands beside the lean one the app asks for: neither first download nor later file, a class of its own for that
+// ONE name, with its own line. It may not hide anything: without the lean file, or without a line, the gate is red, and a second name counts as before.
+test('the full graph file is weighed apart from the first download, by name, and only beside the lean one', (t) => {
+  const f = fixture(t), at = (rel, n) => f.write(`source/public/static/neural/${rel}`, 'x'.repeat(n)), eager = (r) => Number(/neural eager \(raw\): ([\d,]+) B/.exec(r.out)?.[1].replaceAll(',', ''))
+  f.budget.neural = { eager_raw_bytes: 100000, chunk_max_bytes: 40000, deferred_raw_bytes: 100000, kept_raw_bytes: 5000 }; f.saveBudget()
+  at('app/graph-data.json', 3000); const lean = f.run(), base = eager(lean); assert.equal(lean.status, 0, lean.out); assert.ok(base >= 3000, lean.out)
+  at('graph-data.json', 4000); const both = f.run(); assert.equal(both.status, 0, both.out); assert.equal(eager(both), base, 'the full file adds nothing to the first download')
+  assert.match(both.out, /kept for others \(raw\): 4,000 B \/ 5,000 B/); assert.match(both.out, /deferred payloads \(raw\): 0 B/)
+  at('graph-data-2.json', 500); assert.equal(eager(f.run()), base + 500, 'no other name is let off'); fs.unlinkSync(path.join(f.root, 'source/public/static/neural/graph-data-2.json'))
+  at('graph-data.json', 5001); const over = f.run(); assert.equal(over.status, 1); assert.match(over.out, /kept for others \(raw\): 5,001 B exceeds/)
+  at('graph-data.json', 4000); delete f.budget.neural.kept_raw_bytes; f.saveBudget(); const none = f.run(); assert.equal(none.status, 1, 'a class without a line is red'); assert.match(none.out, /kept_raw_bytes/)
+  f.budget.neural.kept_raw_bytes = 5000; f.saveBudget(); fs.unlinkSync(path.join(f.root, 'source/public/static/neural/app/graph-data.json'))
+  const alone = f.run(); assert.notEqual(alone.status, 0, 'without the lean file the app would fetch the full one'); assert.match(alone.out, /app\/graph-data\.json/)
+})

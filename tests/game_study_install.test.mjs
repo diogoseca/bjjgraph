@@ -59,6 +59,10 @@ test('stale import generation/owner or mismatched graph is rejected before repla
   for(const extra of [{isCurrent:()=>false},{ownerStamp:{}},{build:{...f.options.build,version:'different'}}])assert.throws(()=>f.install(extra),e=>e.phase==='unavailable');
   assert.equal(h.snapshot().phase,'idle');f.app._gameValueGraph={status:'verified',hash:'e'.repeat(64)};assert.throws(()=>f.install(),/unverified-study-install-graph/);h.destroy();
 });
+test('the live graph may be the lean file: the build names both, and no third is taken',()=>{
+  const f=fixture();f.options.build.sources.wireHash='d'.repeat(64);f.app._gameValueGraph={status:'verified',hash:'d'.repeat(64)};const h=f.install();assert.equal(h.snapshot().phase,'idle');h.destroy();
+  f.app._gameValueGraph={status:'verified',hash:'e'.repeat(64)};assert.throws(()=>f.install(),/unverified-study-install-graph/);
+});
 test('live-card work preempts only study, then resumes the same explicit intent',async()=>{
   const f=fixture(),h=f.install(),p=h.request('open-plan');await flush();assert.equal(f.workers.length,1);
   f.app._odds={busy:()=>true};h.reconcile('live-priority');assert.equal(f.workers[0].terminations,1);assert.equal(f.counts.release,1);assert.equal(h.snapshot().phase,'queued');

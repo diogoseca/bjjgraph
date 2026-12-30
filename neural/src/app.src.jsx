@@ -1943,9 +1943,10 @@ class Component extends DCLogic {
         // reachable only from a dev server, describing a shape the app now builds itself. The
         // fork, its dev-serve route and its generator are gone, and since v1.158.1 so is `?dual=`
         // itself — the pair is unconditional. See the pair block in `ingest`.
-        // NB the bare `fetch("graph-data.json"` literal below is REWRITTEN by build.mjs to prefix
-        // __NEURAL_DATA_BASE; it must survive verbatim or the build throws by design.
-        const r = await fetch("graph-data.json");
+        // THE LEAN FILE FIRST, THEN THE FULL ONE, AND SO ON (v1.438.1). app/graph-data.json is the same graph with nothing said twice
+        // (scripts/_wire_links.py `lean_graph`), made for this app alone. The full file keeps its name and its shape for everything else that
+        // reads it, an app of before the deploy among them, and is asked for here only where the lean one does not come (e2e/journeys/lean-graph.spec.ts).
+        const r = await fetch(this._dataBase() + (attempt & 1 ? "" : "app/") + "graph-data.json");
         if (this.__ngDestroyed || (typeof this._progressCurrent === "function" && !this._progressCurrent())) return;
         if (r.ok) {
           const bytes = await r.arrayBuffer();
@@ -2353,6 +2354,8 @@ class Component extends DCLogic {
     const TO_TAB = Array.isArray(data.toTab) ? data.toTab : null;
     const _to = (v) => (TO_TAB && typeof v === "number" ? (TO_TAB[v] || null) : v);
     const RESULT_WORD = { s: "success", f: "failure", c: "counter" };
+    // The lean file says a strength and its opposite once (`sa`, v1.438.1); from here on every node has its pair. The full file has no `sa`.
+    if (data.nodes.some((n) => "sa" in n)) ngWireStrength(data.nodes);
     for (const n of data.nodes) {
       const c = n.cal;
       if (c && Array.isArray(c.outcomes)) {

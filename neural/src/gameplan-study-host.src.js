@@ -61,7 +61,7 @@ export function ngGameplanStudyCreateHost(app, deps) {
     try {
       app._checkKnowledgeDay?.();
       need(deps.runtime === R && equal(installBody(), body) && M.ngMdpDigest(R.NG_GAMEPLAN_STUDY_BUILD) === buildKey, "changed-study-installation");
-      need(app._gameValueGraph?.status === "verified" && app._gameValueGraph.hash === installation.graphHash, "unverified-study-graph");
+      need(app._gameValueGraph?.status === "verified" && [installation.graphHash, R.NG_GAMEPLAN_STUDY_BUILD.sources.wireHash].includes(app._gameValueGraph.hash), "unverified-study-graph");
       if (ownerRef !== app._progressOwnerStamp) { ownerRef = app._progressOwnerStamp; ownerSequence++; }
       const profile = app.knowledgeProfile(), day = app._epochDay(), ruleset = app._giMode;
       need(profile?.status === "ready" && profile.day === day && ["gi", "nogi"].includes(ruleset), "unavailable-study-profile");

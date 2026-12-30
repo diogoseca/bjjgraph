@@ -68,6 +68,7 @@ GRAPH = ROOT / "graph.json"
 ORDINALS = ROOT / "node_ordinals.json"
 SYSTEMS_DIR = ROOT / "content/Systems"
 OUT_DIR = ROOT / "source/quartz/static/neural"
+DIST_DIR = ROOT / "neural/dist"
 
 SECTION_TY = {"positions": "positions", "transitions": "transitions", "submissions": "submissions"}
 SECTION_CAT = {"positions": "Position", "transitions": "Transition", "submissions": "Submission"}
@@ -3350,10 +3351,19 @@ def main() -> None:
     write_details(ROOT, OUT_DIR)
     # The base web ships as `linkRuns` (ROOM1, v1.373.0; scripts/_wire_links.py): `gd` keeps its `links` pairs in
     # memory for everything below, and only the written file carries the runs.
-    from _wire_links import with_link_runs
+    from _wire_links import lean_graph, with_link_runs
     gd_wire = with_link_runs(gd)
     print(f"  graph-data.json linkRuns: {len(gd['links'])} links in {len(gd_wire['linkRuns'])} runs, round trip exact")
-    (OUT_DIR / "graph-data.json").write_text(json.dumps(gd_wire, ensure_ascii=False, separators=(",", ":")))
+    full = json.dumps(gd_wire, ensure_ascii=False, separators=(",", ":"))
+    (OUT_DIR / "graph-data.json").write_text(full)
+    # THE APP'S OWN COPY, LEAN (v1.438.1): made from the text just written, never from memory, so the two cannot be of two emits. It is a
+    # file of the app's folder: neural/dist fills that folder (and is what the build census reads), the served tree has it for a run without a bundle.
+    lean = lean_graph(json.loads(full))
+    for copy in (OUT_DIR / "app/graph-data.json", DIST_DIR / "graph-data.json"):
+        copy.parent.mkdir(parents=True, exist_ok=True)
+        copy.write_text(json.dumps(lean, ensure_ascii=False, separators=(",", ":")))
+    print(f"  app/graph-data.json (lean): {sum('sa' in n for n in lean['nodes'])} strengths said once, "
+          f"{sum('s' in n for n in lean['nodes'])} as a pair")
     aliases = build_alias_index(gd["nodes"])
     (OUT_DIR / "aliases.json").write_text(
         json.dumps(encode_alias_index(aliases), ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

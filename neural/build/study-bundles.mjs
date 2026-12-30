@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 import { ngWireDecks } from '../src/wire-keys.src.js';
 const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 
-export async function buildStudyBundles({ root, build, common, expected, runtimeBuild, joinSources, computation, core }) {
+export async function buildStudyBundles({ root, build, common, expected, runtimeBuild, joinSources, computation, core, lean }) {
   const src=resolve(root,'neural/src'),dist=resolve(root,'neural/dist'),data=resolve(root,'source/quartz/static/neural');
   const graphBytes=readFileSync(resolve(data,'graph-data.json')),indexBytes=readFileSync(resolve(data,'flashcards/_index.json'));
   if(sha(graphBytes)!==expected.graphHash)throw new Error('study-bundles: graph changed after mechanics admission');
@@ -15,7 +15,8 @@ export async function buildStudyBundles({ root, build, common, expected, runtime
     projector:'knowledge-scenarios.src.js',manifestProducer:'knowledge-scenario-manifest.src.js',coordinator:'gameplan-study-provider.src.js',
     presenter:'gameplan-study-presenter.src.js',host:'gameplan-study-host.src.js',inputs:'game-study-inputs.src.js',installer:'game-study-install.src.js',controls:'game-study-controls.src.js',browser:'game-study-browser.src.js',batch:'study-batch-runner.src.js',scheduler:'study-scheduler.src.js',transport:'study-worker.src.js',sources:'game-study-sources.src.js',entry:'game-study-entry.src.js'};
   const laws={...expected.lawHashes,...Object.fromEntries(Object.entries(files).map(([name,file])=>[name,sha(readFileSync(resolve(src,file)))]))};
-  const sources={graphHash:expected.graphHash,indexHash:sha(indexBytes),graphBytes:graphBytes.length,indexBytes:indexBytes.length,lawHashes:laws};
+  // graphHash names the graph; wireHash and graphBytes are the lean copy's, the file the app has fetched already and the worker reads (v1.438.1).
+  const sources={graphHash:expected.graphHash,wireHash:sha(lean),indexHash:sha(indexBytes),graphBytes:lean.length,indexBytes:indexBytes.length,lawHashes:laws};
   const graph=JSON.parse(graphBytes),index=JSON.parse(indexBytes),dec=ngWireDecks(index,graph.nodes),decks=Object.keys(dec.decks).length;
   // Skipped, never guessed: an ordinal the graph cannot name means the two files are from different emits.
   if(dec.unresolved||dec.dupes)throw new Error(`study-bundles: manifest decode left ${dec.unresolved} unresolved and ${dec.dupes} duplicate ordinal(s)`);
@@ -25,7 +26,7 @@ export async function buildStudyBundles({ root, build, common, expected, runtime
   const study={
     scheduler:{maxRequestNodes:500000,maxRequestBytes:8*1024*1024,maxResultNodes:2000000,maxResultBytes:32*1024*1024,maxDepth:48,
       maxStarts:graph.nodes.length*2,maxScenarios:decks*2+Object.keys(index.shared).length,maxTargets:decks,maxQueueMilliseconds:30000,maxRunMilliseconds:120000},
-    manifest:{maxGraphBytes:graphBytes.length,maxIndexBytes:indexBytes.length,maxNodes:graph.nodes.length,maxDecks:decks,maxSharedGroups:Object.keys(index.shared).length,maxSharedMemberships:100000},
+    manifest:{maxGraphBytes:lean.length,maxIndexBytes:indexBytes.length,maxNodes:graph.nodes.length,maxDecks:decks,maxSharedGroups:Object.keys(index.shared).length,maxSharedMemberships:100000},
     projector:{maxTargets:decks,maxDecks:decks,maxSharedGroups:Object.keys(index.shared).length,maxSharedMemberships:100000},
     coordinator:{maxScenarios:decks*2+Object.keys(index.shared).length,maxDecksPerScenario:decks,maxProfileKeys:decks},
     bridge:{maxStarts:graph.nodes.length*2,maxStates:40000,maxBranches:400000,maxWorkStates:40000,maxWorkBranches:400000,maxRationalBits:8192,maxCacheEntries:2,

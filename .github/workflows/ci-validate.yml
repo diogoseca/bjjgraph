@@ -337,6 +337,10 @@ jobs:
       - name: Emit the neural payload (input to the unit suites and the MC gate)
         run: python3 scripts/regenerate_neural_data.py
 
+      # The app's own copy of the graph (v1.438.1), just written beside the full one: built back into it, node by node.
+      - name: The lean graph gives the full one back
+        run: node scripts/check_lean_graph.mjs
+
       - name: Systems and concepts payload contract
         run: python3 scripts/check_systems_payload.py
 

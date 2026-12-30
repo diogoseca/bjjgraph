@@ -24,7 +24,8 @@
  "neural": {
   "chunk_max_bytes": 40000,
   "deferred_raw_bytes": 628459,
-  "eager_raw_bytes": 1600000
+  "eager_raw_bytes": 1600000,
+  "kept_raw_bytes": 600000
  },
  "observed": {
   "bundles": {

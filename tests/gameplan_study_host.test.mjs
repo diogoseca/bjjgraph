@@ -295,6 +295,14 @@ test("a foreign recommendation or replacement host cannot be overwritten by an o
   }
 });
 
+test("the live graph may be the lean file: a study starts under either hash the build names, and under no third", async () => {
+  for (const [hash, started] of [["1", 1], ["4", 1], ["5", 0]]) {
+    const h = fixture(); h.host.destroy(); delete h.app._gameStudyHost; h.deps.runtime.NG_GAMEPLAN_STUDY_BUILD.sources.wireHash = "4".repeat(64);
+    h.app._gameValueGraph = { status: "verified", hash: hash.repeat(64) }; const host = ngGameplanStudyCreateHost(h.app, h.deps); h.app._gameStudyHost = host;
+    const asked = host.request("open-plan"); await flush();
+    assert.equal(h.workers.length, started, hash); if (!started) assert.match((await asked).reason, /unverified-study-graph/); host.destroy();
+  }
+});
 test("the live work is the sum of the hand's win chances: read, never asked for, and none before its file is in", () => {
   let read = 0; const app = busy => ({ _odds: Object.freeze({ busy: () => { read++; return busy; } }) });
   assert.equal(ngGameplanStudyLiveBusy(app(true)), true); assert.equal(ngGameplanStudyLiveBusy(app(false)), false); assert.equal(read, 2);

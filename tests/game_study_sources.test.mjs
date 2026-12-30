@@ -12,16 +12,17 @@ function fixture() {
   const graph = { nodes: [{ id: "Positions/Mount", t: "Mount Top", ty: "positions", posId: "mount",
     cal: { avail: { gi: true, nogi: true }, stateAlias: null } }], links: [], toTab: [], evFrame: "nogi" };
   const index = { _meta: { format: 3, status: "generated" }, decks: { "Mount|Top": ["Position", 3], "Mount|Bottom": ["Position", 3] }, shared: {} };
-  const gb = encode(graph), ib = encode(index), requests = [];
+  // the two files of one graph: the full one the mechanics were made from, and the lean one the app has and the worker reads (v1.438.1)
+  const full = encode({ ...graph, nodes: graph.nodes.map(n => ({ ...n, s: [0.2, -0.2] })) }), gb = encode({ ...graph, nodes: graph.nodes.map(n => ({ ...n, sa: 0.2 })) }), ib = encode(index), requests = [];
   const metadata = { version: 1, coverage: { status: "COMPLETE" }, ruleset: "gi", lossAversion: 1, nodes: graph.nodes };
-  const config = { dataBase: "https://example.test/neural/", registration: { graphHash: sha(gb), ruleset: "gi", lossAversion: 1, manifestHash: "f".repeat(64) },
-    expected: { graphHash: sha(gb), indexHash: sha(ib), graphBytes: gb.length, indexBytes: ib.length,
+  const config = { dataBase: "https://example.test/neural/", registration: { graphHash: sha(full), ruleset: "gi", lossAversion: 1, manifestHash: "f".repeat(64) },
+    expected: { graphHash: sha(full), wireHash: sha(gb), indexHash: sha(ib), graphBytes: gb.length, indexBytes: ib.length,
       lawHashes: Object.fromEntries(["identity", "model", "adapter", "knowledge", "certified", "exposure"].map(k => [k, "e".repeat(64)])) },
     bounds: { maxGraphBytes: 10000, maxIndexBytes: 10000, maxNodes: 20, maxDecks: 40, maxSharedGroups: 20, maxSharedMemberships: 100 } };
   const deps = { identity: M, metadataHost: { load: async () => metadata }, fetch: async (url, options) => {
-    requests.push({ url, options }); return new Response(url.endsWith("graph-data.json") ? gb : ib);
+    requests.push({ url, options }); return url.endsWith("graph-data.json") && !url.endsWith("/neural/app/graph-data.json") ? new Response("", { status: 404 }) : new Response(url.endsWith("graph-data.json") ? gb : ib);
   } };
-  return { config, deps, profile: { status: "ready", contentRevision: ngKnowledgeFingerprint(ngWireDeckIndex(ngWireDecks(index, graph.nodes), index.shared)) }, metadata, gb, ib, requests };
+  return { config, deps, profile: { status: "ready", contentRevision: ngKnowledgeFingerprint(ngWireDeckIndex(ngWireDecks(index, graph.nodes), index.shared)) }, metadata, full, gb, ib, requests };
 }
 
 test("real raw producer admission pins both sources and independently digests decoded metadata", async () => {
@@ -33,6 +34,9 @@ test("real raw producer admission pins both sources and independently digests de
   assert.notEqual(first.admission.metadataHash, f.config.registration.manifestHash);
   assert.equal(first.admission.rawIndexHash, sha(f.ib)); assert.ok(Object.isFrozen(first));
   assert.equal(f.requests.length, 2);
+  assert.deepEqual(f.requests.map(r => new URL(r.url).pathname).sort(), ["/neural/app/graph-data.json", "/neural/flashcards/_index.json"], "the file the app has already, not the full one beside it");
+  assert.equal(first.verifiedManifest.provenance.graphHash, sha(f.full), "and the graph is still named by the full file, as the mechanics name it"); assert.equal(first.admission.rawGraphHash, sha(f.full));
+  assert.equal(first.verifiedManifest.manifest.identity.graphHash, sha(f.full));
   for (const { url, options } of f.requests) {
     assert.equal(new URL(url).origin, "https://example.test"); assert.equal(options.credentials, "omit");
     assert.equal(options.body, undefined); assert.equal(options.headers, undefined);
@@ -101,4 +105,9 @@ test("trusted installation is pinned independently of later caller mutations", a
   assert.equal(value.admission.rawIndexHash, sha(f.ib));
   assert.ok(f.requests.every(r => r.url.startsWith("https://example.test/")));
   assert.throws(() => ngStudyCreateSources({ ...f.config, expected: { ...f.config.expected, lawHashes: {} } }, f.deps), /law-hashes/);
+});
+
+test("the worker takes no graph without the lean file's own hash, and none under the full file's", async () => {
+  const f = fixture(); delete f.config.expected.wireHash; assert.throws(() => ngStudyCreateSources(f.config, f.deps), /missing-study-source-hashes/);
+  const g = fixture(); g.config.expected.wireHash = g.config.expected.graphHash; await assert.rejects(ngStudyCreateSources(g.config, g.deps).load(g.profile), /graph-sha256-mismatch/);
 });

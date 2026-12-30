@@ -63,6 +63,8 @@ DEPLOY_ONLY = {
     # VIDEO (v1.416.0): every video item of the deployed tree is complete, and the items hold their floor.
     # Spec: tests/video_items_test.py (through tests/video_items.test.mjs).
     ('python3', 'scripts/check_video_items.py', '--built'): 'video items of the deployed tree',
+    # LEAN GRAPH (v1.438.1): the graph file the app of the deployed tree fetches gives the full one beside it back. Spec: tests/lean_graph.test.mjs.
+    ('node', 'scripts/check_lean_graph.mjs', '--built'): 'lean graph of the deployed tree',
     ('python3', 'scripts/check_systems_payload.py'): 'resolved Systems payload',
     ('python3', 'scripts/check_affiliate_surface.py', '--built'): 'deploy referral state',
     ('python3', 'scripts/check_analytics_surface.py'): 'deploy PostHog environment',
@@ -684,6 +686,8 @@ PR_BUILD_GATES = {
     ('python3', 'scripts/check_internal_links.py'): ('npm run validate:internal-links', ('check_internal_links', 'validate:internal-links')),
     # VIDEO (v1.416.0), held to the same terms
     ('python3', 'scripts/check_video_items.py', '--built'): ('npm run validate:video-items:built', ('check_video_items', 'validate:video-items:built')),
+    # LEAN GRAPH (v1.438.1), held to the same terms
+    ('node', 'scripts/check_lean_graph.mjs', '--built'): ('npm run validate:lean-graph:built', ('check_lean_graph', 'validate:lean-graph:built')),
 }
 
 

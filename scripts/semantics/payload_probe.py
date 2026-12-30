@@ -5,7 +5,8 @@ What would it COST to ship the semantics? Measured, not estimated.
 The eager-payload gate (`tests/artifacts/payload_policy.json`, `neural.eager_gzip_bytes`) gzips each
 eager file SEPARATELY and caps any one change at +5,000 bytes. `graph-data.json` is eager (the boot
 fetches it). So a proposal's price is gzip(graph-data.json with the addition) - gzip(graph-data.json),
-measured on the file THIS worktree's emitter wrote (`python3 scripts/regenerate_neural_data.py`,
+measured (since v1.438.1 the boot fetches the lean copy, app/graph-data.json, about 3,200 B less; the difference is the same)
+on the file THIS worktree's emitter wrote (`python3 scripts/regenerate_neural_data.py`,
 gitignored output) — never on a stale copy from another checkout (see the memory note on the owner's
 :8080 serving a days-old public dir).
 

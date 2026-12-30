@@ -11,7 +11,7 @@ and references. CLAUDE.md §5 keeps the two paragraphs the static site shares.
 
 Behaviour in full: **`docs/Neural.md`**. This section is orientation plus the names to grep for.
 
-**Delivery.** Boot fetches `graph-data.json` (the compact wire — `ingest()` expands it),
+**Delivery.** Boot fetches `app/graph-data.json` (a lean wire — `ingest()` expands it),
 `app/neural.js` + `.css`, the deck **manifest** `flashcards/_index.json`, and `curriculum.json`.
 On demand: one deck's cards, one node's dossier, `systems.json`, `concepts.json`
 (the Principles + Learning index — each concept's readable body is a dossier in the SAME

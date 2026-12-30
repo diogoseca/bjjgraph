@@ -139,7 +139,7 @@ export function ngStudyCreateInputs({ identity: M, knowledge: K, readDeclaration
       startKey:M.ngMdpDigest({base,law,distribution:sorted(distribution),mapping:sorted(mapping)}),targetKey:M.ngMdpDigest(targetCapture)};
   }
   function registration(app,build,installation,captured) {
-    need(build?.mechanics && build?.sources && captured.base.graphHash === build.sources.graphHash
+    need(build?.mechanics && build?.sources && [build.sources.graphHash, build.sources.wireHash].includes(captured.base.graphHash)
       && installation?.graphHash === build.sources.graphHash && installation.indexHash === build.sources.indexHash
       && M.ngMdpStable(installation.lawHashes) === M.ngMdpStable(build.sources.lawHashes), 'stale-study-input-installation');
     const body={graphHash:installation.graphHash,indexHash:installation.indexHash,lawHashes:installation.lawHashes};

@@ -40,7 +40,7 @@ const ALLOWED = [
 ];
 const REFUSED = [
   "/static/neural/app/neural.js", "/static/neural/app/neural.js?v=1.410.8", "/static/neural/app/reading.css?v=1.410.8",
-  "/static/neural/graph-data.json", "/static/neural/content/mount__top.json", "/static/neural/flashcards/_index.json",
+  "/static/neural/graph-data.json", "/static/neural/app/graph-data.json", "/static/neural/content/mount__top.json", "/static/neural/flashcards/_index.json",
   "/static/neural/mdp/manifest.json", "/private/profile", "/dev/", "/dev/screens", "/l/abc", "/l.html", "/l-manifest.json",
   "/unsubscribe?token=x",
 ];
