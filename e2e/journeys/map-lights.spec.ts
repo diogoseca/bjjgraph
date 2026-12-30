@@ -88,7 +88,8 @@ async function read(page: Page, at: number[], still = false) {
     for (const w of ways) for (let u = a.nodes[a.focusIdx].r * a._nodeK * sc; u < w.L - 4; u += 2) { const px = x + w.ux * u, py = y + w.uy * u; if (px < 0 || py < 0 || px >= a.W || py >= a.H) break; if (map(px, py)) w.seen += 2 }
     // (which way a light runs is read off its colour: at full strength, also on a way IN, which is weaker while the rest of the map is dim, v1.439.0)
     const dims = a._dims, weak = dims?.low; if (dims) dims.low = 1
-    const low = Math.ceil(Math.min(a.H, ...[...document.querySelectorAll(".ng-optionrow")].map((e) => e.getBoundingClientRect().top).filter((t) => t > y)) * d)   // (the layer down to the hand)
+    // (the layer down to the hand, where the hand is all across under the place. v1.439.0: a place can stand beside the row, and then its lines run on down there, on the bare map)
+    const hand = [...document.querySelectorAll(".ng-optionrow")].map((e) => e.getBoundingClientRect()), low = Math.ceil(Math.min(a.H, ...hand.filter((q) => q.top > y && q.left < x && q.right > x).map((q) => q.top)) * d)
     const under = a.ctx.getImageData(0, 0, cv.width, low).data
     a._zz = null; const raf = window.requestAnimationFrame; let loop: any = null, tick = performance.now()
     window.requestAnimationFrame = (fn: any) => { loop = fn; return 0 }

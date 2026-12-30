@@ -501,6 +501,8 @@ const mapFrame = (page: Page) => page.evaluate(async (ids) => {
   const t = a._fitView(seeded, { minW: 0 })
   a.cam = { ...a.cam, cx: t.cx, cy: t.cy, vw: t.vw, lvw: Math.log(t.vw) }
   a.draw()
+  // (v1.439.0: a map that steps back or comes forward eases, and the two frames held against each other below are drawn moments apart: arrived first, as after ten seconds)
+  if (a._dims) { a._dims.wall -= 1e4; a.draw() }
   const dpr = a.dpr || 1, scale = a.W / a.cam.vw
   const snap = () => {
     const c = document.createElement("canvas"); c.width = live.canvas.width; c.height = live.canvas.height
