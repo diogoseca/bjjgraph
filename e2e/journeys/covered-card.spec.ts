@@ -143,8 +143,13 @@ for (const width of [1440, 390]) {
       return tile ? { x: tile.left + tile.width / 2, y: Math.round(Math.min(r.bottom - 24, tile.top + 24)) }
         : { x: r.left + r.width / 2, y: Math.round(Math.min(r.bottom - 24, Math.max(art.top + 24, r.top + 24))) }
     })
+    const down = () => page.evaluate(() => (window as any).__neural._reader.root.scrollTop), was = await down()
     await page.mouse.move(at.x, at.y)
     await page.mouse.wheel(0, 120)
+    // The browser scrolls a frame or more after the wheel, and `scrollTo` below goes on at once where the question already stands on the
+    // screen: measured before the scroll came, its words were pressed 120px too low, in the article (once in many runs, on a quick machine).
+    await expect.poll(down, { message: 'premise: the wheel has scrolled the page' }).not.toBe(was)
+    await j.readerLayoutSettled()
     await j.advance(500)
     expect(await page.evaluate(() => (window as any).__neural._reader.interacting), 'premise: a reading gesture').toBe(true)
     expect((await j.beats()).map(b => b.beat), 'U47 d: scrolling to an asking question does not decline it').not.toContain('land_q_declined')
