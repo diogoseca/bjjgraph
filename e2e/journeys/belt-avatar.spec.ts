@@ -129,7 +129,7 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
     // the reading index's seam (v1.401.0): the corner's box, the player's, carries `data-map-foot`, holding the play and the avatar.
-    // TOCR1 (v1.404.3) gave the seam a second box, the legend's (bottom right, where the index stands); v1.436.7 took it back: the
+    // TOCR1 (v1.404.3) gave the seam a second box, the legend's (bottom right, where the index stands); v1.436.10 took it back: the
     // legend's key shows on the map alone, where no index stands, and its empty box cut the index short. This read finds the
     // corner's box by its own mark, and pins the whole set, the player's alone, so a second is caught.
     const foot = [...document.querySelectorAll("[data-map-foot]")], you = foot.filter((e) => e.hasAttribute("data-map-you")), box = you[0]?.getBoundingClientRect()

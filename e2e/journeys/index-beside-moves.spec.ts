@@ -4,7 +4,7 @@ import { resolve } from "node:path"
 import { handNumbersIn, handShown, heldReward, journey } from "../dsl"
 
 /**
- * THE INDEX BEGINS WHERE THE MOVES BEGIN (v1.436.7). The page's list of contents hung from the search at the top of the window whatever stood
+ * THE INDEX BEGINS WHERE THE MOVES BEGIN (v1.436.10). The page's list of contents hung from the search at the top of the window whatever stood
  * under the map, so at rest its first entries stood beside the map and its last beside nothing. Held here, by the page's own boxes:
  *   LEVEL   at rest its title is on one line with the moves' title and its first entry with the heads of the cards; what is left of it under that
  *           scrolls inside it, down to 12 px over the window's foot, and its last entry answers a press

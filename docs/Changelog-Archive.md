@@ -30385,7 +30385,19 @@ Found by playing today's introduction: it asked for up to eight presses, most of
 
 Found by playing the introduction. **Held sideways** (844x390), Top and Bottom of `pick` stood below the screen: under 540 px they stand beside the words, on a narrow phone under smaller ones, whole from 320 px up. **"Your turn"** lay over the numbers it speaks of in every window under 610 px. Now it is written smaller, then the title stands alone, then both stand over the cards, beside Skip; the cards never move for it. **Moves put away** are shown for the length of a story, by an answer laid over `get`: the setting is never written. **"You are still in"** asks for the place, not for `posId`, which a submission shares with the place it is from. Tests: ten low windows, the numbers read from the picture with and without the words; fourteen rows.
 
-## v1.436.7 — The index begins with the moves; more air before the opponent's threats (30 Dec 2026)
+## v1.436.9 — A step wins no lesson, and a question that stands stays on the screen (30 Dec 2026)
+
+Two leftovers of the steps of v1.435.8 and of late files, found by reading and by pressing the app.
+
+**Back with the drawer open over a running roll** ticked off "Resume after studying", in the lessons and in the challenges, for a press nobody made. The drawer holds a roll that runs and lets it go on when it shuts; `_step` shut it first and left the roll after, so for an instant the roll went on and `pane_resumed` was counted. Now the roll is left first and then the drawer shut, the order `_readArticle` always had.
+
+**With the moves put away, a question being read went out of the screen** for up to 0.8 s when a card file came late. A card waits 0.8 s for its film and then shows without it. A late file draws the landing's card anew, and the wait was remembered by card, so it began again with every file. `renderLandCard` hands the wait on to the card it draws anew: once for a landing, over or not. With the moves on the table the article's pin already kept the question up.
+
+**Not mended, and why.** Quick steps onto a page that is the router's and slow (`/privacy`, a category): the next step makes the browser drop the page's `fetch`, and the router's own `.catch` loads that whole page anew, so the last press is lost. It is in `navigate()` of `source/quartz/components/scripts/spa.inline.ts`; the app hears the step before that and cannot keep the fetch. At the time of the `.catch` the address is still the dropped page's, so a comparison of addresses there would not be enough.
+
+**Tests.** `back-keeps-app.spec.ts`: the drawer open over a move under way, and Back onto a place, a category's slow page and the closed map, with all that is stored compared. `late-film.spec.ts`: a question looked at in every frame while a card file comes, on a computer and a phone, the moves on the table and put away. Rows `back-drawer-wins-a-lesson`, `back-drawer-shut-before-the-roll` and `late-question-waits-again`.
+
+## v1.436.10 — The index begins with the moves; more air before the opponent's threats (30 Dec 2026)
 
 **The index** hung from the search at the top of the window whatever stood under the map: at rest its entries stood beside the map, none beside what they name. Now its title is on the line of "Your moves" and its first entry beside the heads of the cards (1440x900: 624, was 118), and it goes up with the page to the place it had. With the moves put away it keeps that line, where the page's first thing stands then. A page without a map above it is as it was. What is left under the line (264 px at every window height) scrolls inside it, with the fade it had.
 

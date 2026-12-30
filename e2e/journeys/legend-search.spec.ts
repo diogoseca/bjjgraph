@@ -8,7 +8,7 @@ import { resolve } from "node:path"
  *  1. "Position, Transition, and Submission should be hidden when we go into a specific node. They should only be revealed at the
  *     beginning, like when ... a node or an article has not yet been selected and revealed." (The win bar stayed; WINBAR3 retired it.)
  *  2. "The table of contents/index is way more important than the legend": where the win bar met the index or came close to
- *     its last rows, the bar went (the bar is retired since WINBAR3; since v1.436.7 the index runs past the legend's place, whose key is away wherever an index stands).
+ *     its last rows, the bar went (the bar is retired since WINBAR3; since v1.436.10 the index runs past the legend's place, whose key is away wherever an index stands).
  *  3. "A search icon on the right of the dashboard, next to the open drawer icon."
  * CLAIMS CHANGED (UXLAB #9 and #35, owner 2026-12-04: "Legend: 3 s, then fades away", "Legend: bottom right, shown once"): the
  * legend (the key, and the win bar it held until WINBAR3) moved from the bottom left, where the player's controls stand now, to
@@ -140,7 +140,7 @@ test.describe("a page on arrival, 1440 by mouse", () => {
     expect(first.now, "premise: inside the legend's 3 s").toBeLessThan(2.5)
     expect([first.film, first.roam], "premise: a page is up, its videos' edge on the screen (its article too until v1.435.0)").toEqual([true, false])
     await expect(page.locator(".ng-legendkey"), "a node revealed: the key is away").toBeHidden()
-    // WAS "the legend never meets the index", of the two boxes: since v1.436.7 the index runs to the window's foot, past the key's empty
+    // WAS "the legend never meets the index", of the two boxes: since v1.436.10 the index runs to the window's foot, past the key's empty
     // place, for the key shows on the map alone. So: an index stands, and the key beside it is away.
     await expect(page.locator(".ng-reader-toc"), "an index stands here, with no key to meet").toBeVisible()
     await j.advance(3200)

@@ -699,7 +699,7 @@ for (const theme of ['light', 'dark'] as const) {
     await j.clickByMouse('[data-toc-type=principles] a', 'the index row reopens the closed section')
     await expect(page.locator('[data-section-toggle=principles]')).toBeFocused()
     await expect(page.locator('[data-section-type=principles]')).toHaveAttribute('data-collapsed', 'false')
-    // WAS "at the top it had at rest" (one place for the whole page). v1.436.7: at rest it stands on the moves' line, and the page gone to the
+    // WAS "at the top it had at rest" (one place for the whole page). v1.436.10: at rest it stands on the moves' line, and the page gone to the
     // section has taken it up to its place under the search.
     const under = await page.evaluate(() => Math.max(...['.ng-logo', '.ng-search'].map(s => document.querySelector(s)!.getBoundingClientRect().bottom)) + 12)
     expect(surface.top, 'at rest the index stands lower, with the moves').toBeGreaterThan(under + 100)

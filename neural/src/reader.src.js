@@ -1910,7 +1910,7 @@ class Reader {
       if (toc) {
         toc.hidden = root.dataset.readerReady !== "true" || !fits;
         root.toggleAttribute("data-indexed", !toc.hidden);
-        // THE INDEX BEGINS WHERE THE PAGE BEGINS UNDER THE MAP (v1.436.7; before it hung from the search whatever stood below, UXLAB #88). At rest
+        // THE INDEX BEGINS WHERE THE PAGE BEGINS UNDER THE MAP (v1.436.10; before it hung from the search whatever stood below, UXLAB #88). At rest
         // its title is on the line of the moves' title (`rest`, the row's own place and 10px, said by `placeHand`, with a row or without
         // one: the first thing under the map stands there then). It goes up with the page and stays 12px under the lowest control at the top of
         // the map's left column (the drawer button and search), read wherever the index stands, when painted: the open drawer hides both, and

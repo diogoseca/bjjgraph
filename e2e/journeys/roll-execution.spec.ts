@@ -274,7 +274,7 @@ for (const reduced of [false, true]) {
       await j.readerLayoutSettled();
     } else if (scrolled) {
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible();
-      // the index begins with the moves (v1.436.7), so at rest its later entries wait below the window's edge, inside its own list:
+      // the index begins with the moves (v1.436.10), so at rest its later entries wait below the window's edge, inside its own list:
       // a wheel over it brings the entry up, as a reader does, and the page stays where it arrived
       const index = await page.evaluate(() => {
         const t = (window as any).__neural._readerTocEl, r = t.getBoundingClientRect(), e = t.querySelector('[data-toc-type="overview"] a').getBoundingClientRect();

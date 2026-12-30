@@ -426,7 +426,7 @@ for (const width of [1366, 390]) {
 // SIDE2 (v1.409.0): the reader's own pass now ends by asking the player (`_paintMapYou`; mutant crowd-reader), so the pass that
 // counts the shown player also tells him to step aside, and the pass it asks for runs a frame later: the band the shown player
 // ends lived for one pass only, read straight after a pass run at once (`layoutNow`).
-// v1.436.7: the reader seats the index last, after it has asked the player, so that band is never written: the very pass that tells him to
+// v1.436.10: the reader seats the index last, after it has asked the player, so that band is never written: the very pass that tells him to
 // step aside writes the one his fade leaves. WAS the premise "the shown player ends the band" (`b0` not `b2`); now it is his box, which
 // stands in the column over the band's foot, and `b0` is part of the claim. The mutant above is red there: he is painted for 0.2 s more.
 test('280px the reading index lets a player told to step aside go in the pass his toggle asks for', async ({ page }) => {

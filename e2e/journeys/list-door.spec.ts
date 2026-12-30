@@ -411,7 +411,7 @@ for (const v of VIEWS) test.describe(v.name, () => {
   })
 
   test(`13. a class received, Save pressed before the drawer's last list is in: the list is built again under the door, a deck's cards land, and it stays (${v.name})`, async ({ page }) => {
-    // THE LAST BY ITS PLACE, NOT BY LUCK (v1.436.7): three files build the drawer's list again as they land, and only this one was held.
+    // THE LAST BY ITS PLACE, NOT BY LUCK (v1.436.10): three files build the drawer's list again as they land, and only this one was held.
     // Where another came between Save and the read below, the premise "the door hangs from what was pressed" was red with the app as it
     // should be. All three are held, and the other two land before Save is pressed.
     const CONCEPTS = "concepts.json", BEFORE = ["aliases.json", "systems-index.json"], { blob } = await classArrives(page)

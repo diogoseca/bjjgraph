@@ -5,7 +5,7 @@ import { journey } from "../dsl"
  * THE INDEX IS A BAND OF THE MAP'S LEFT COLUMN (UXLAB #88 and #91, owner 2026-12-04: "TOC fits between search and play",
  * "TOC: more room between items"). TOCR1 (owner, 2026-12-17: "move the toc right pls"): it stands in the RIGHT margin now, with the
  * same top (12px under the drawer button and search, read wherever the index stands), width, rows, fade and scrolling. toc-right.spec.ts
- * pins the side; the claims here are the band's own. v1.436.7: that top is where the index stands once the page is up (`pageUp`); at rest it
+ * pins the side; the claims here are the band's own. v1.436.10: that top is where the index stands once the page is up (`pageUp`); at rest it
  * begins on the moves' line (index-beside-moves.spec.ts).
  *
  * The index stood at the reader's own top and ran to the article's end, its rows 44px apart (v1.228.0's 44px minimum) with a
@@ -17,7 +17,7 @@ import { journey } from "../dsl"
  *    44px areas opened the row below for a press just under a row's words; the second test);
  *  - it shows no scrollbar; it fades at an edge only while there is more to scroll that way (`data-toc-fade`: t, b, tb, or none);
  *  - its foot is 12px over the reader's end, or over a map control in that corner (`[data-map-foot]`, the seam a corner's controls
- *    join; the legend was one until v1.436.7: its key never shows beside an index).
+ *    join; the legend was one until v1.436.10: its key never shows beside an index).
  * The reader's layout (`layoutNow`) is the one writer of the index's geometry; the fade is `indexFade`, on its scroll.
  *
  * THE CLAIMS, at 1440x900 and 1440x520 by mouse, with the page's real article (its rows are its sections), and a control
@@ -39,7 +39,7 @@ const band = (page: Page) => page.evaluate(() => {
     over: t.scrollHeight - t.clientHeight, scroll: t.scrollTop, fade: t.getAttribute("data-toc-fade"), mask: cs.maskImage || (cs as any).webkitMaskImage }
 })
 
-/** v1.436.7: at rest the index stands lower, on the moves' line (index-beside-moves.spec.ts); its band is this one once the page is up */
+/** v1.436.10: at rest the index stands lower, on the moves' line (index-beside-moves.spec.ts); its band is this one once the page is up */
 const pageUp = async (page: Page, j: ReturnType<typeof journey>) => {
   await page.locator("[data-reader]").evaluate((e) => { e.scrollTop = 700 })
   await j.scrollSettled("[data-reader]"); await j.advance(50)

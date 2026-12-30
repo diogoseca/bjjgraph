@@ -173,7 +173,7 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
    band's one writer). Its rows scroll inside it with no scrollbar; an edge fades only while there is more that way (`indexFade`). */
 .ng-reader-toc { position:fixed;z-index:6;width:200px;box-sizing:border-box;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;touch-action:pan-y;cursor:auto;background:none;border:0;box-shadow:none;padding:0 0 5px;color:#d6def0;font:13px/1.4 "Plus Jakarta Sans",sans-serif;text-shadow:1px 0 #111726,-1px 0 #111726,0 1px #111726,0 -1px #111726; }
 .ng-reader-toc::-webkit-scrollbar { display:none; }
-/* v1.436.7: at rest it stands on the moves' line, `--up` lower than its place under the search, and goes up with the page. TWO WAYS, EACH ON THE
+/* v1.436.10: at rest it stands on the moves' line, `--up` lower than its place under the search, and goes up with the page. TWO WAYS, EACH ON THE
    SCREENS IT IS RIGHT ON, measured from the frames the browser showed (a screencast, a scroll of 480px down and up twice, the index against
    the row). From a density of 1.5 Chromium moves the page on a thread of its own, ahead of the script: tied to that scroll here, 0 of 89 frames
    part the two, while the pass's transform (`seat`, reader.src.js) trailed in 52 of 79, by up to 252px. Under it the page moves with the

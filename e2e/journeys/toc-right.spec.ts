@@ -7,7 +7,7 @@ import { heldReward, journey } from "../dsl"
  * in the RIGHT margin, 24px inside the window's right edge, with the same top, width, rows, eyes, fade and scrolling. The grid keeps
  * its two equal margins, so nothing else on the page moves. The reward notice, which stood over the list's heading in the top right corner
  * for its 4.8 s, steps left of it while the two would touch (`--toc-clear`).
- * v1.436.7: at rest the list begins on the moves' line and goes up with the page to that same top (index-beside-moves.spec.ts has that, and the
+ * v1.436.10: at rest the list begins on the moves' line and goes up with the page to that same top (index-beside-moves.spec.ts has that, and the
  * notice's corner while the list is down). Here it is held beside whatever stands there, at each place it takes. GONE with it: "its foot
  * over the legend". The legend's key shows on the map alone, where no list stands, and its empty box cut the list short; the list ends
  * 12px over the window's foot, or over the reader's end where a share cue stands in the corner.
@@ -28,7 +28,7 @@ import { heldReward, journey } from "../dsl"
  *  - a share cue in the corner (1440x560): the reader ends over it, and the list's foot follows.
  * MUTANTS (each built alone and served, red here by name after a clean control; the build back byte-identical after):
  *  M1 the list left where it was (`lead` back to the free area's left + 24) → "the list's box is right of the column";
- *  (M2, the legend not the foot, went with its claim in v1.436.7)
+ *  (M2, the legend not the foot, went with its claim in v1.436.10)
  *  M3 the notice back in its corner (`right: 20px`) → "the notice stands left of the list";
  *  M4 the top read only over the list's own x (the controls' column filter kept) → "the same top";
  *  tocr1-film-next-over-index (tests/artifacts/neural_app_mutants.mjs, the served stylesheet): the film's More videos arrow pushed
