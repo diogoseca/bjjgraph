@@ -22,7 +22,7 @@
 .ng-reader[data-takes-touch] { pointer-events:auto; }
 [data-takes-touch]>.ng-reader-ground { display:block;position:sticky;top:0;z-index:-1;overflow:clip;touch-action:none;-webkit-user-select:none;user-select:none; }
 .ng-reader-ground>i { position:absolute;left:0;cursor:pointer; }
-.ng-reader[hidden],.ng-reader [hidden] { display:none!important; }
+.ng-reader[hidden],.ng-reader [hidden]:not([hidden=until-found]) { display:none!important; }
 .ng-reader-game { position:relative;pointer-events:none;overflow-x:clip; }
 .ng-reader-game>:is([data-reader-game-part=card],[data-reader-game-part=hand],.ng-reader-closed-part) { pointer-events:auto; }
 .ng-reader-game>[data-reader-game-part=card] { touch-action:pan-y; }
@@ -80,11 +80,32 @@
 .ng-section-card[data-section-type=videos] .ng-section-title { display:none; }
 .ng-reader .ng-reader-closed-part [data-game-open] { width:100%;height:auto;min-height:44px;padding:0 12px;color:#a8b0c2;font:var(--label); }
 .ng-reader .ng-reader-closed-part [data-game-open]:hover { color:#dbe2f0; }
+/* v1.438.0, the looks that fold (reader.src.js, `dress`): the whole head is the press; an arrow at its right end turns as the section closes; a closed section is
+   its head. A video that is open names no head: there the press is the corner alone, as the ✕ is. */
+.ng-reader [data-fold]>[data-section-toggle] { position:absolute;inset:0;display:block;width:100%;height:100%;transform:none;border-radius:14px; }
+.ng-reader [data-fold]>[data-section-toggle]:hover { background:#ffffff0a; }
+.ng-reader [data-fold]>[data-section-toggle]:active { background:#ffffff12; }
+.ng-reader [data-fold]>[data-section-toggle]:focus-visible { outline:2px solid #9fb4ff;outline-offset:-3px; }
+.ng-reader [data-fold] .ng-section-x { position:absolute;right:16px;top:calc(50% - 12px);display:grid;background:none;transition:transform .2s ease; }
+[data-fold] .ng-section-x::before,.ng-reader-closed-part[data-fold] [data-game-open]::after { content:"";width:8px;height:8px;border:solid;border-width:0 1.7px 1.7px 0;transform:translateY(-2px) rotate(45deg); }
+.ng-section-card:not([data-collapsed=true]) .ng-section-x { transform:rotate(180deg); }
+.ng-section-card[data-collapsed=true] .ng-section-title { display:flex; }
+.ng-reader [data-section-type=videos]:not([data-collapsed=true]) [data-fold]>[data-section-toggle] { inset:0 0 auto auto;width:44px;height:44px;border-radius:0 0 0 8px; }
+.ng-reader .ng-section-card>.ng-section-body[hidden=until-found] { height:0;padding:0;overflow:clip; }
+.ng-reader .ng-reader-closed-part[data-fold] { background:#141b2b;border-radius:16px;box-shadow:var(--section-shadow);overflow:clip; }
+.ng-reader .ng-reader-closed-part[data-fold] [data-game-open] { position:relative;padding:0 52px 0 var(--reader-unit);letter-spacing:.08em;text-transform:uppercase; }
+.ng-reader [data-fold] .ng-section-closed { width:100%;gap:12px; }
+[data-fold] .ng-section-closed::before,[data-fold] .ng-section-closed::after { content:"";flex:1;height:1px;background:#414c68; }
+[data-fold] .ng-section-closed::before { flex-basis:calc(52px - var(--reader-unit)); }
+.ng-reader-closed-part[data-fold] [data-game-open]::after { position:absolute;right:24px;top:16px;color:#8b97b0; }
+.ng-reader [data-fold] .ng-section-eye { display:none; }
+.ng-reader-room { clear:both; }
+@media print { .ng-section-card[data-collapsed=true]>.ng-section-body { display:block!important;content-visibility:visible!important;height:auto!important; } }
 /* U11 (owner): no section icons. A closed section is one compact line, its greyed name and then an eye with
    a slash; where the index shows (data-indexed), it leaves no placeholder at all and the index carries it. */
 .ng-section-eye { display:none;line-height:0; }
 .ng-reader-closed-part .ng-section-eye,.ng-reader-toc-row[data-collapsed=true] .ng-section-eye { display:inline-block; }
-.ng-reader[data-indexed] .ng-reader-closed-part:not([data-notice]) { display:none!important; }
+.ng-reader[data-indexed] .ng-reader-closed-part:not([data-notice],[data-fold]) { display:none!important; }
 /* HIDESEC2: a closed part's message, in the part's own place (reader.src.js, THE PRESS RULE). The message IS the place: it takes a
    press itself (none passes through to the map under a game part's slot), its controls stop taking presses while it leaves, and it is
    then removed, never left at opacity 0 (§6.1). The name stands out by weight and by light: the sentence in the label grey, the name

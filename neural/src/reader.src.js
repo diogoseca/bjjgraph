@@ -7,6 +7,7 @@
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
 import { ngIntroMet } from "./intro-draw.src.js";
+import { SectionsLook } from "./sections-look.src.js";
 import { ngIntroWanted } from "./intro-ask.src.js";
 import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps, NG_EDGE_MS } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
@@ -123,6 +124,10 @@ function eyeOff() { const icon = element("span", { class: "ng-section-eye", "ari
 const NOTICE_MS = 5000, AGAIN_MS = 2000, FADE_MS = 400, QUIET_MS = 400, SHIELD_MS = 400;
 // A message moves focus to its Undo only after a key press, so a mouse or a finger never sees a ring.
 let byKey = false;
+// v1.438.0, THE LOOKS THAT FOLD (`accordion`, `new`; sections-look.src.js): the whole head is the press, 44px high from edge to edge, an arrow at its
+// right end. A closed section stays as its head, so nothing has gone: no message, no way back to look for. Its text stays findable by the
+// browser's own search where the browser can do that (`hidden="until-found"`), and is printed. What was closed in one look is closed in every other.
+// Pinned by e2e/journeys/section-looks.spec.ts.
 function faces(type, title) {
   const close = element("span", { class: "ng-section-x", "aria-hidden": "true" }, "✕");
   const label = element("span", { class: "ng-section-closed" });
@@ -168,6 +173,7 @@ export async function installReader(app) {
   // poison the camera's tighten-only band cache before the CSS arrives.
   if (!await app._ensureReadCSS()) throw new Error("Reading styles could not be loaded.");
   if (app._reader || app.__ngDestroyed) return;
+  app._sectionsLook = new SectionsLook(app);
   const reader = app._reader = new Reader(app);
   app._readerFailed = false;
   // Game intent is explicit. Restoring a layer, closing Browse or leaving Focus is
@@ -294,6 +300,7 @@ export async function installReader(app) {
   // THE SECTION AN ADDRESS ASKED FOR (`askedSect`, layoutNow) is held until the player's first own input, wherever it is, and then never again (v1.435.8, `freeSect`): a wheel, a
   // finger, a key, a press on the map or a card.
   // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
+  on(reader.root, "scroll", () => reader.giveBack(), { passive: true });
   for (const type of ["wheel", "pointerdown", "keydown"]) on(window, type, () => reader.freeSect(), { capture: true, passive: true });
   // A WHEEL IN THE STRIP BETWEEN TWO CARDS IS THE PAGE'S (v1.438.0): the map shows in it, 16 px between the moves and what stands under them, and a
   // mouse there met the map: the page stood still under the pointer and the map was pulled smaller. The browser scrolls only what the pointer meets,
@@ -1028,7 +1035,13 @@ class Reader {
     this.app.wrapRef.current.append(contents);
     this.syncSections();
   }
+  /** The look an article is drawn in, asked once an article, so that nothing changes under a reader. */
+  dress() {
+    this.root.dataset.sections = this.app._sectionsLook.look(); this.folds = this.root.dataset.sections !== "original";
+    this.found = new Set(); this.findable = "onbeforematch" in this.root; if (this.room) this.room.style.height = 0;
+  }
   splitSections(body) {
+    this.dress();
     const path = this.path, parts = [], position = /^\/Positions\//.test(path);
     for (const article of [...body.children]) {
       if (!article.matches("article")) continue;
@@ -1140,8 +1153,9 @@ class Reader {
     const id = "reader-section-" + this.renderSerial + "-" + index;
     const card = element("section", { class: "ng-section-card", "data-section-type": group.type, id });
     card.toggleAttribute("data-media-control", control);
-    const heading = element("h2", { id: id + "-title" });
+    const heading = element("h2", { id: id + "-title" }), folds = this.folds;
     const toggle = button("", () => {
+      if (folds && !control) return this.pressHead(group.type, toggle);
       const opening = !sectionShown(this.app, group.type);
       this.toggleSection(group.type);
       if (!opening) this.notice(group.type, card);
@@ -1149,8 +1163,12 @@ class Reader {
       this.layoutNow();
       if (opening) this.scrollTo(card, toggle);
     }, { "data-section-toggle": group.type, "aria-controls": id + "-body" });
-    toggle.append(...faces(group.type, group.title)); heading.append(element("span", { class: "ng-section-title" }, group.title), toggle);
+    toggle.append(...folds ? [element("span", { class: "ng-section-x", "aria-hidden": "true" })] : faces(group.type, group.title)); heading.append(element("span", { class: "ng-section-title" }, group.title), toggle);
+    // (the button says the section's name itself; said by both, a screen reader would read the heading twice)
+    if (folds) { heading.dataset.fold = ""; heading.firstChild.ariaHidden = "true"; }
     const content = element("div", { class: "ng-section-body", id: id + "-body" });
+    // found by the browser's search: open for this visit, and no choice of the reader's
+    if (folds) listen(content, "beforematch", () => { this.found.add(group.type); this.sync(); this.layoutNow(); });
     if (group.type === "videos") { this.mediaSlot = element("div", { "data-reader-media-slot": "" }); content.append(this.mediaSlot); }
     for (const part of control ? [] : group.parts) {
       const fragment = element("article", { "data-reader-article": part.source.dataset.readerArticle, "data-source-path": part.source.dataset.sourcePath });
@@ -1191,6 +1209,21 @@ class Reader {
     return [...(game ? this.gameSections : []), ...video, ...this.sections.filter(s => s.type !== "videos")];
   }
   partEl(part) { return part === "card" ? this.app._landEl : part === "hand" ? this.app.optionsRef.current : null; }
+  // A head's press: it closes or opens under the finger, and the head stays where it is and keeps the focus. Closing at the page's very end would pull
+  // everything down, so the page keeps the missing room under itself, and gives it back as one scrolls up again (`giveBack`).
+  pressHead(type, head) {
+    const root = this.root, y = rect(head).top, off = () => rect(head).top - y;
+    const shown = !this.shown({ type }); this.found.delete(type);
+    this.toggleSection(type, shown); this.layoutNow(); head.focus({ preventScroll: true });
+    if (Math.abs(off()) >= .5) root.scrollTop += off();
+    const lack = Math.ceil(off()); if (lack < 1) return;
+    const room = this.room ||= element("div", { class: "ng-reader-room", "aria-hidden": "true" }); this.articleEl.append(room);
+    room.style.height = room.offsetHeight + lack + "px"; root.scrollTop += off();
+  }
+  giveBack() {
+    const root = this.root, h = this.room?.offsetHeight; if (!h) return;
+    const need = Math.max(0, Math.ceil(root.scrollTop + root.clientHeight - root.scrollHeight + h)); if (need < h) this.room.style.height = need + "px";
+  }
   toggleSection(type, shown = !sectionShown(this.app, type)) {
     // D-354 N2: reopening Videos is the player's own input, so it settles a pinned landing as a grade
     // does; while pinned, the home the close hid stayed hidden (D-352's sticky rule) until the parts settled.
@@ -1214,16 +1247,18 @@ class Reader {
         // and both of the old paths (moveBefore, and its absence in Safari and Firefox) are one. A phase goes with Training's first tile.
         const held = this.noticeMap.get(s.type)?.home === s.card;
         s.card.toggleAttribute("data-notice", held);
-        body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held;
+        const folds = this.folds;
+        if (folds && this.findable) { if (shown) body.removeAttribute("hidden"); else body.setAttribute("hidden", "until-found"); } else body.hidden = body.inert = !shown;
+        s.card.hidden = !shown && !held && (!folds || !!s.more);
         if (s.type !== "videos") s.row?.setAttribute("data-collapsed", String(!shown));
         if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {
-          s.toggle.setAttribute("aria-expanded", String(shown)); s.toggle.setAttribute("aria-label", (shown ? "Hide " : "Show ") + s.title);
+          s.toggle.setAttribute("aria-expanded", String(shown)); s.toggle.setAttribute("aria-label", (folds ? "" : shown ? "Hide " : "Show ") + s.title);
         }
       }
       // U11: where the index shows, a closed section has no control in the content, so focus goes to its index row.
       // U131 b2: nothing is left where it was, so focus goes to its index row, else the reader (the message's Undo takes it only after a
       // key, in notice()).
-      if (focused) focus = this.root.hasAttribute("data-indexed") && s.row?.querySelector("a") || this.root;
+      if (focused) focus = this.folds && !s.more ? s.toggle : this.root.hasAttribute("data-indexed") && s.row?.querySelector("a") || this.root;
     }
     focus?.focus({ preventScroll: true });
   }
@@ -1392,6 +1427,8 @@ class Reader {
     const title = part ? part.title : key === "videos" ? "Video" : this.sections.find(s => s.card === home)?.title;
     this.dropNotice(key);
     if (!home || !title) return;
+    // v1.438.0: where a closed part keeps its head, that is the way back, and it does not go after five seconds
+    if (this.folds) { this.sync(); this.layoutNow(); (part || this.sections.find(s => s.type === key)).toggle.focus({ preventScroll: true }); return; }
     // A screen reader hears the plain sentence once, from one live region that is always in the tree; the painted copy is not live.
     const said = title + " hidden. You can show it again in Settings.";
     this.say(said);
@@ -1501,7 +1538,7 @@ class Reader {
   // background tap" was its second clause, `_landAway`; a press on the map closes the whole page now, so the clause is gone.)
   partClosed(s) { return !this.shown(s); }
   // A tile's or a part's look: its preference, but a tile that holds the edge's wall always shows (WALL2, `tile`).
-  shown(s) { return s.part ? this.on(s.part) : s.walled || sectionShown(this.app, s.type); }
+  shown(s) { return s.part ? this.on(s.part) : s.walled || this.found?.has(s.type) || sectionShown(this.app, s.type); }
   paintPart(s) {
     const closed = this.partClosed(s);
     s.row?.setAttribute("data-collapsed", String(closed));
@@ -1513,7 +1550,9 @@ class Reader {
     // its preference is on", was the card a background tap took away (`_landAway`): the "Questions" label with the struck eye.
     // A press on the map closes the whole page now, so that case cannot arise, and the label itself is never shown (its
     // button stays as the part's `aria-controls` holder and focus fallback; the stylesheet hides it under a message).
-    s.card.hidden = !held || REFERENCE.test(this.path);
+    // (v1.438.0: but in a look that folds a closed part is its head, like any section)
+    s.card.toggleAttribute("data-fold", !!this.folds);
+    s.card.hidden = !(this.folds ? closed : held) || REFERENCE.test(this.path);
     if (s.toggle.getAttribute("aria-expanded") !== String(!closed)) {
       s.toggle.setAttribute("aria-expanded", String(!closed)); s.toggle.setAttribute("aria-label", (closed ? "Show " : "Hide ") + s.title);
     }
@@ -2311,7 +2350,8 @@ class Reader {
         style(a._landNavEl, "--guide-y", Math.max(22, Math.min(cardHeight - 22, middle)));
       }
       style(game, "height", gameHeight);
-      style(art, "margin-top", 6);
+      // (v1.438.0: under a question closed to its head the article keeps the room its sections keep from each other, reading.css's --gap)
+      style(art, "margin-top", !this.folds || this.gameSections[1].card.hidden ? 6 : W < 600 ? 18 : 24);
       // #354's review (finding 3): Answer for Points' 23px hang (helmet.html) reaches a tile's ✕ where the film is closed: 328px² of the
       // first tile's 1,936px² at 390x631 (ask-line.spec.ts, every point sampled with elementsFromPoint), as it reached the retired
       // article ✕; that ✕ takes the shared corner. Only where the card's own ✕ is clear of it: the card is one stacking context, so a tile
@@ -2355,7 +2395,7 @@ class Reader {
       // Only the skipped ones are written: rewriting an open tile would lay it out again on every pass.
       const css = s.card.style;
       // HIDESEC2: a closed tile holding its message keeps its place in its column until the message has gone.
-      if (s.body.hidden && !s.card.hasAttribute("data-notice") || s.control) { css.marginTop = css.clear = ""; continue; }
+      if (s.card.hidden || s.control && this.shown(s)) { css.marginTop = css.clear = ""; continue; }
       // Within a pixel is a draw: a reader sees one line, and the left wins it.
       const right = l > r + 1, height = rect(s.card).height + 24, at = right ? r : l;
       s.card.toggleAttribute("data-right", right);
