@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "767998298522126631b189896ffe25f7e61b7479",
+   "git_head": "1b0f283267fc413aa60822f15b07917c17555fce",
    "inputs": {
-    "tree": "1d2b71f86479f44739ebc2b82bc54278895f0e29"
+    "tree": "2ef7b4c435a8c4d66c2a6b1c70b54199f065dded"
    },
    "package_version": "1.437.0",
    "rows_from": "neural/dist",
