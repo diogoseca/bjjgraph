@@ -30444,6 +30444,22 @@ Tests: stacked-width.spec.ts at 559x829, both ends of the band and four windows 
 
 **An event with it**: `neural_section_seen`, once a visit, when an article's sections have stood in the window for a second. It holds the kind of page and nothing else, and says how many browsers a day get as far as the text (docs/SEO.md). A second, because a page draws its article before its moves and its video, which then come in above it: such a passing glimpse counts nobody. It is in the reader's own file, no byte of the first download. Test: section-seen.spec.ts, red without it; rows `section-seen-*`.
 
+## v1.436.13 — Every answer counts as one (30 Dec 2026)
+
+**What was missing.** `neural_card_answered` goes out for a right answer that earns the card's first credit, and for nothing else: a wrong answer sent no event, nor did a card already credited on the page. Whoever answered wrong and left read as somebody who had done nothing, and a figure built on "did they answer anything" took them for gone. The old event stays exactly as it was, for its series; docs/SEO.md says now what it means.
+
+**The new one**, `neural_answer_given {correct}`: once for each answer, right or wrong, the first or a later one, in a roll, against a finish, in the study deck and in a practice run. No card and no text is in it. None for a question whose clock runs out, for one put away, and for an answer only looked at. A hidden move's Yes or No (`neural_move_recalled`) and the blanks of Master the game (`neural_cloze_done`) had events for both ways already.
+
+**No byte of the first download.** All these answers become a grade in one place, `_gradeKnowledge`, and the reader's own file, which every landing fetches, listens there. What was answered before that file came stands in the app's record of the page's answers and is told as soon as it is there (`installReader`, reader.src.js). It goes through the app's `track` as it stands at that moment, so the introduction's marks are on it as on every other event.
+
+**Where No is offered.** A hidden move has a No only where it is known already and its day has come; who does not know a new one sends nothing. That was so before, and docs/SEO.md says it now. No test had seen either of the two older events: each has one.
+
+Tests: e2e/journeys/answer-given.spec.ts, nine. Eight are red on v1.436.12 at their claims: each surface with options and from memory, the clock that runs out, the same card twice, an answer before the reader's file, the marks. The ninth holds a hidden move's Yes and No; the blanks' event is held by `confirm` in tests/progress_owner.integration.test.mjs. Five rows `answer-*` in neural_app_mutants.mjs.
+
+**An arrow that never came** (introduction, both groups). At "Your turn" two thin arrows stand at the first card's numbers, Move % and Win %, and the words send the player to the second. The story waited for the first number alone and drew both arrows once. The win chance is worked out by a worker of its own: on a slow device it came after the words, and its arrow never did. It comes now as soon as its number is there (`point`, intro-film.src.js), on the place kept for it: words, Skip, cards and the first arrow do not move by a hundredth of a pixel. None comes once a card is picked or the step is over, and without a win chance the step goes on as before. The app writes a card's numbers anew as a whole, so an arrow holds no element any more: the first one would have lost its number at the next scroll.
+
+Tests: introduction.spec.ts, `lateWinChance`, for both groups on a phone and in a wide window; the four of the late number are red on v1.436.12 at "two arrows, each at its own number", the four of the picked card hold what stays. Two older looks at the arrows, taken once, wait for the second number now; what they ask is unchanged.
+
 ## v1.437.0 — The front page waits (30 Dec 2026)
 
 The front page threw a visitor into a roll before they could look around: a second of map, then a place and a hand nobody had asked for. Now "/" shows the whole map at rest from its first picture, small lights running over it, and one button, "Start rolling", with a line under it: "Starts in 8 s. Tap anywhere to look around first." The button fills in those eight seconds, then the roll starts as it always did.

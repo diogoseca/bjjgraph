@@ -585,7 +585,8 @@ function confirm(a, s, seat, list) {
   const rows = list.map((x, i) => ({ id: id(x), st: x[0], mv: x[1], ask: true, w: 1, idx: i, name: 'move ' + x[1], tri: false, leads: [] }));
   const c = { seat, rows, down: new Set(), shown: true, had: new Set(list.filter(x => x[2]).map(id)), done: null, side: 'top' };
   s.cz.set(seat, c); s.czOpen = seat; s.czHost = s.czHost || standIn();
-  ngClozeDone(a, s);
+  const track = a.track, told = []; a.track = (name, props) => told.push([name, props]); ngClozeDone(a, s); a.track = track;
+  assert.deepEqual(told, [['neural_cloze_done', { position: seat, asked: list.length, had: list.filter(x => x[2]).length }]], 'a confirm is told once, with how many were had');
   assert.ok(c.done && c.done.rows.size === list.length, 'premise: the app\'s own Done confirmed it (' + seat + ')');
   return c;
 }

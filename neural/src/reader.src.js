@@ -335,6 +335,20 @@ export async function installReader(app) {
     if (d && app._pressAway != d.timeStamp && e.pointerId == d.pointerId && Math.hypot(e.clientX - d.clientX, e.clientY - d.clientY) <= 6 && app.deckShown) app.setDeckOpen(false);
   }, true);
   reader.hooked = true; reader.publishCard(app._landEl);
+  // EVERY ANSWER COUNTS AS ONE (v1.436.13): `neural_answer_given {correct}`, right or wrong, the first or a later one. The app's own
+  // `neural_card_answered` goes out for a right answer with its first credit alone (`_noteKnowledgeCredit`), so whoever answered wrong and left read
+  // as somebody who had done nothing. `_gradeKnowledge` is the one place an answer becomes a grade, whatever asked (a roll, the defence, the study
+  // deck, a practice run): a clock that runs out, an answer looked at and a second press on one question grade nothing there, and send nothing here.
+  // It listens from this file, so the first download carries nothing for it; what was answered before the file came is in the app's own record of the
+  // page's answers and is told now. Through `track` as it is at that moment: the introduction lays its marks over it (intro-draw.src.js).
+  // A hidden move's Yes or No and the blanks of Master the game are not graded there and have events of their own. answer-given.spec.ts.
+  const grade = app._gradeKnowledge, given = (correct) => app.track("neural_answer_given", { correct });
+  for (const a of Object.values(app._knowledgeAttempts || {})) given(a.correct);
+  app._gradeKnowledge = function (key, card, correct, ...rest) {
+    const result = grade.call(this, key, card, correct, ...rest);
+    if (result.status === "applied") given(!!correct);
+    return result;
+  };
   // THE INTRODUCTION (v1.430.0, intro.src.js) ON AN ARTICLE: its one quiet line. The front page's story is asked for by the app itself, before
   // its first landing (`_introHold`). A file that does not come draws nobody, and the next page asks again.
   const show = (look, now) => import(app._appAsset("intro.js")).then((m) => m.ngIntro(app, look, now));
