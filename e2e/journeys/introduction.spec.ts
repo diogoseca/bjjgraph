@@ -340,7 +340,7 @@ async function sizes(page: Page) {
 const arrows = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, card = a._optionCards.find((c: any) => c.opt === a._optList.find((q: any) => !q.threat)).card as HTMLElement, range = (e: Element) => { const r = document.createRange(); r.selectNodeContents(e); return r.getBoundingClientRect() }, k = card.getBoundingClientRect()
   const first = [...document.querySelectorAll("[data-choice-group=you] [data-tech]")].map((e) => e.getBoundingClientRect()).sort((p, q) => p.left - q.left)[0], words = [...document.querySelectorAll("#ng-intro [data-words]:not(.ngi-out) :is(h2,p)")].map(range)
-  const marks = [...document.querySelectorAll("#ng-intro [data-marks]")].flatMap((m) => [...m.querySelectorAll("p")].map((p) => { const t = range(p), v = p.parentElement!.querySelectorAll("svg")[[...m.querySelectorAll("p")].indexOf(p)].getBoundingClientRect(); return { says: p.textContent, tip: [v.left + v.width / 2, v.top], t: { l: t.left, r: t.right, t: t.top, b: t.bottom }, foot: v.bottom } }))
+  const marks = [...document.querySelectorAll("#ng-intro [data-marks]")].flatMap((m) => [...m.querySelectorAll("p")].map((p) => { const t = range(p), v = m.querySelectorAll("svg")[[...m.querySelectorAll("p")].indexOf(p)].getBoundingClientRect(); return { says: p.textContent, tip: [v.left + v.width / 2, v.top], t: { l: t.left, r: t.right, t: t.top, b: t.bottom }, foot: v.bottom } }))
   const nums = [".ngodds", "[data-choice-win]"].map((s) => range(card.querySelector(s)!)), on = (p: any, q: any) => p.l < q.r && p.r > q.l && p.t < q.b && p.b > q.t, B = words.map((r) => ({ l: r.left, r: r.right, t: r.top, b: r.bottom }))
   return { first: Math.abs(first.left - k.left) < 1, says: marks.map((m) => m.says), tips: marks.map((m, i) => (Math.abs(m.tip[0] - (nums[i].left + nums[i].right) / 2) < 2 && m.tip[1] >= nums[i].bottom - 6 && m.tip[1] < nums[i].bottom + 8 ? "at its number" : JSON.stringify([m.tip, nums[i]]))),
     bad: marks.flatMap((m, i) => [m.t.t < k.bottom && "on a card", m.foot > m.t.t + 1 && "its line runs through its words", (m.t.l < 0 || m.t.r > innerWidth || m.t.b > innerHeight) && "off the screen", B.some((b) => on(m.t, b)) && "on the words", marks.some((q, j) => j !== i && on(m.t, q.t)) && "on the other"].filter(Boolean)) }
@@ -396,7 +396,7 @@ async function play(page: Page, g: string, { from = 1, side = "top", dot = false
   expect(await page.evaluate(() => { const a = (window as W).__neural, o = a._optList.find((q: any) => !q.threat); return a._optionCards.find((c: any) => c.opt === o).card.querySelector(".ngodds").textContent }), "the number the words speak of is there").toMatch(numbers === "never" ? /^\u2014$/ : /\d/)
   await expect.poll(() => clear(page), { message: "the dot stands clear above the hand" }).toBe("")
   if (numbers === "never") { await expect(page.locator("#ng-intro [data-words]:not(.ngi-out)").last(), "a number is spoken of where there is one, late as it may come, and nowhere else").not.toContainText("%"); await expect(page.locator("#ng-intro [data-marks]"), "...and none is pointed at").toHaveCount(0); await page.evaluate(() => (window as W).__give()) }
-  else expect(await arrows(page), "two arrows, each at its own number of the first card").toEqual(POINTS)
+  else await expect.poll(() => arrows(page), { message: "two arrows, each at its own number of the first card", timeout: 20_000 }).toEqual(POINTS)   // (the second number has a worker of its own, and may come after the words: `lateWinChance`)
   await expect.poll(() => page.evaluate(() => { const e = [...document.querySelectorAll(".ng-landcard,.ng-landstack,[data-land-nav]")].filter((x) => x.getClientRects().length); return [e.length > 0, e.filter((x) => getComputedStyle(x).clipPath === "none").map((x) => x.className)] }), { message: "nothing of the question's card is under the words" }).toEqual([true, []])
   // THE ONE PRESS: the first card. Everything after it goes by itself, an attack's finish too
   await press(page, CARD); await title(page, TITLES[4])
@@ -438,8 +438,47 @@ const lineAlone = (page: Page) => page.evaluate(() => {
 const placeFirst = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, was = a.optionsFor; a.optionsFor = function (...x: any[]) { const all = was.apply(a, x), to = all.filter((o: any) => a.nodes[o.idx].ty === "transitions"); return document.querySelector("#ng-intro") && to.length > 3 ? to : all } })
 const all = (side = "top") => ["drawn", "step 1", "step 2", "step 3 " + side, "step 4", "step 5", "step 6", "done"]
 
+/** THE TWO NUMBERS OF A CARD DO NOT COME TOGETHER: the win chance is worked out by a worker of its own, and on a slow device it comes after the words that send the player to it.
+ *  Held back here from the sides on. `__give` hands it over the way the app writes it: the card's numbers anew, as a whole (on a card the hand has given up too). */
+function lateWinChance(g: (typeof STORIES)[number], at: string) {
+  const without = async (page: Page) => {
+    await arrive(page, "/", g); for (const n of [1, 2]) { await title(page, TITLES[n - 1]); await press(page, "") }
+    await title(page, TITLES[2]); await page.evaluate(() => {
+      const w = window as W, was = new Map<Element, string>(), keep = () => { for (const e of document.querySelectorAll("[data-choice-win]")) if (e.textContent !== "\u2014") { was.set(e, e.textContent!); e.textContent = "\u2014" } }
+      keep(); const t = new MutationObserver(keep); t.observe(document.body, { childList: true, characterData: true, subtree: true })
+      w.__give = () => { t.disconnect(); let n = 0; for (const [e, text] of was) { const all = e.closest("[data-choice-value]"); e.textContent = text; if (all) { n++; all.innerHTML = String(all.innerHTML) } } return n }
+    }); await press(page, g === "pick" ? ".ngi-side:nth-child(1)" : "")
+    await title(page, TITLES[3]); expect((await arrows(page)).says, "premise: the words stand, and one number is there").toEqual(POINTS.says.slice(0, 1))
+    await page.waitForTimeout(1500)
+  }
+  test(`${g}, ${at}: a win chance that comes after the words has its arrow as soon as it is there, and nothing else moves`, async ({ page }) => {
+    await without(page)
+    const look = await page.evaluate(async () => {
+      const all = [...document.querySelectorAll("#ng-intro [data-words], #ng-intro [data-words] *, #ng-intro .ngi-skip, #ng-intro [data-marks] :is(svg,p), [data-tech]")].filter((e) => e.getClientRects().length)
+      const boxes = () => all.map((e) => { const r = e.getBoundingClientRect(); return [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 100) / 100).join() }), was = boxes(), moved = new Set<string>()
+      const given = (window as W).__give(); let frames = 0; for (const end = performance.now() + 900; performance.now() < end; frames++) { await new Promise(requestAnimationFrame); boxes().forEach((b, i) => { if (b !== was[i]) moved.add(all[i].outerHTML.slice(0, 80) + " " + was[i] + " > " + b) }) }
+      return { given, frames, looked: all.length, moved: [...moved] }
+    })
+    expect(look.given, "premise: the other was held back, on every card of the hand").toBeGreaterThan(1); expect(look.looked, "premise: words, Skip, the first arrow and the cards").toBeGreaterThan(7); expect(look.frames, "premise: looked at while it came").toBeGreaterThan(5)
+    await expect.poll(() => arrows(page), { message: "two arrows, each at its own number" }).toEqual(POINTS); expect(look.moved, "nothing else has moved").toEqual([])
+    // the app wrote the numbers anew: both arrows still go with the row
+    expect(await page.evaluate(() => { let e = document.querySelector("[data-choice-group=you] [data-tech]")!.parentElement; while (e && e.scrollWidth <= e.clientWidth + 1) e = e.parentElement; const was = e!.scrollLeft; e!.scrollLeft = was + 40; return e!.scrollLeft - was }), "premise: the row was moved").toBeGreaterThan(20)
+    await expect.poll(async () => (await arrows(page)).tips, { message: "each still at its number" }).toEqual(POINTS.tips)
+  })
+  test(`${g}, ${at}: a move picked without a win chance goes on, and no arrow comes after it`, async ({ page }) => {
+    await without(page)
+    await page.evaluate(() => {
+      const w = window as W; w.__late = []; new MutationObserver(() => { const p = [...document.querySelectorAll("#ng-intro [data-marks] p")].map((e) => e.textContent); if (p.length > 1) w.__late.push(p.join()) }).observe(document.body, { childList: true, subtree: true })
+      addEventListener("click", () => setTimeout(() => { w.__given = w.__give() }), { capture: true, once: true })   // the number comes in the very moment after the press
+    })
+    await press(page, CARD); await title(page, TITLES[4])
+    expect(await page.evaluate(() => (window as W).__given), "premise: the number was handed over, on a card the hand had").toBeGreaterThan(0); expect(await page.evaluate(() => (window as W).__late), "no arrow after the pick").toEqual([])
+  })
+}
+
 test.describe("on a phone", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
+  for (const g of STORIES) lateWinChance(g, "390x631")
   for (const g of STORIES)
     test(`${g}: a newcomer goes from the landing to the game by touch, and gets the app back`, async ({ page }) => {
       const errors = collectConsoleErrors(page)
@@ -587,7 +626,7 @@ test.describe("on a phone", () => {
     const again = async () => { await page.evaluate(() => { const w = window as W; w.__early = []; w.__frames = 0 }); await j.openSettings(); await page.locator("[data-intro-again]").scrollIntoViewIfNeeded(); await press(page, "[data-intro-again]"); for (const n of [1, 2, 3]) { await title(page, TITLES[n - 1]); await press(page, "") } await title(page, TITLES[3]); const { early, frames } = await page.evaluate(() => ({ early: (window as W).__early.slice(0, 4), frames: (window as W).__frames })); expect(frames, "premise: it was looked at").toBeGreaterThan(20); expect(early, "no card is seen before the story asks for one").toEqual([])
       await onScreen(page, "4"); await expect.poll(hand, { message: "the cards are there where the story asks for one" }).toBe(true); expect(await kept(), "...and the player's own setting is not touched").toEqual(was) }
     const away = async (how: string) => { await expect.poll(hand, { message: "the moves are away again after " + how }).toBe(false); await page.waitForTimeout(500); expect(await hand(), "...and stay away").toBe(false); expect(await kept(), how + ": the setting is as it was").toEqual(was) }
-    await again(); expect(await arrows(page), "the arrows have their numbers").toEqual(POINTS); await press(page, ".ngi-skip"); await givenBack(page); await away("Skip")
+    await again(); await expect.poll(() => arrows(page), { message: "the arrows have their numbers", timeout: 20_000 }).toEqual(POINTS); await press(page, ".ngi-skip"); await givenBack(page); await away("Skip")
     await again(); await press(page, CARD); await title(page, TITLES[4]); await press(page, ""); await title(page, /^(It worked|They tapped\. You won)$/); await press(page, ""); await givenBack(page); await away("the last words")
     await again(); await page.evaluate(() => sessionStorage.setItem("__ng_keep", "1")); await page.reload(); await page.waitForFunction(() => (window as W).__neural?.nodes?.length); await page.evaluate(pump); await look(); await expect.poll(() => page.evaluate(() => (window as W).__neural.currentPos != null), { timeout: 60_000 }).toBe(true); await away("a page loaded again")
     await page.evaluate(inspect); await page.evaluate(watch); await again(); const gone = await page.evaluate(() => { const w = window as W, a = w.__neural; clearInterval(w.__pump); a.componentWillUnmount(); return [document.querySelectorAll("#ng-intro").length, a.get("landHand", true), Object.hasOwn(a, "get")] }); expect(gone, "an app that goes, as at a sign-in, takes the story with it, and keeps the setting").toEqual([0, false, false])
@@ -780,4 +819,5 @@ test.describe("in a wide window", () => {
     await expect(page.locator(".ng-reader-toc"), "premise: this page has a list of contents, and it is back with the page").toBeVisible()
     expect(await page.evaluate(() => { const r = document.querySelector(".ng-reader-toc a")!.getBoundingClientRect(); return !!document.elementFromPoint(r.left + 8, r.top + 8)?.closest(".ng-reader-toc") }), "...and can be pressed").toBe(true)
   })
+  for (const g of STORIES) lateWinChance(g, "1440x900")
 })

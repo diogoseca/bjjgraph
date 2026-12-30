@@ -1525,6 +1525,17 @@ export const controls = [
     [['{root:this.root,rootMargin:"0px 0px -60px"}', '{root:this.root,rootMargin:"0px 0px 4000px"}']], 'nothing while they are', null, 'reader.js'],
   ['section-seen-of-places-only', 'section-seen.spec.ts', 'a page of ideas, whose sections are in view at once',
     [['Submissions|Principles|Learning|Systems)\\//.exec', 'Submissions)\\//.exec']], 'one, by its own kind', null, 'reader.js'],
+  // v1.436.13: every answer to a card's question counts, right or wrong, the first or a later one (`installReader`)
+  ['answer-only-the-right-ones', 'answer-given.spec.ts', "a roll's question with options",
+    [['F.status==="applied"&&w(!!A)', 'F.status==="applied"&&A&&w(!!A)']], 'a wrong answer is an answer', null, 'reader.js'],
+  ['answer-only-the-first', 'answer-given.spec.ts', 'the study deck',
+    [['F.status==="applied"&&w(!!A)', 'F.status==="applied"&&(!A||F.effects.firstCredit)&&w(!!A)']], 'right again: no second credit, but a second answer', null, 'reader.js'],
+  ['answer-of-one-question-twice', 'answer-given.spec.ts', 'the study deck',
+    [['F.status==="applied"&&w(!!A)', 'w(!!A)']], 'one question answered twice is one answer', null, 'reader.js'],
+  ['answer-before-the-reader-lost', 'answer-given.spec.ts', "an answer given before the reader's file",
+    [['for(let p of Object.values(r._knowledgeAttempts||{}))w(p.correct);', '']], 'told late, not lost', null, 'reader.js'],
+  ['answer-without-the-marks', 'answer-given.spec.ts', "the introduction's marks",
+    [['w=p=>r.track("neural_answer_given"', 'w=p=>Object.getPrototypeOf(r).track.call(r,"neural_answer_given"']], 'the marks', null, 'reader.js'],
   // v1.436.11 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
   ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
     [['!!p._onMap&&!!this.coarse?.matches', '!1']], 'a position: no scroller lets the finger through', null, 'reader.js'],

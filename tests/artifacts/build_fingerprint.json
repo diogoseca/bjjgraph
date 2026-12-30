@@ -114,8 +114,8 @@
     "sha256": "fc63a4844012b4e7cab8c33305be21f4049e20811e40ceeb1097b28b45f34955"
    },
    "static/neural/app/intro-film.js": {
-    "bytes": 7289,
-    "sha256": "237c1d9025583d27279dd97334b90401fc270cb2704a2a5af04f95e529c97d8a"
+    "bytes": 7530,
+    "sha256": "806bf9ccecb5b7cdb50e5e14e3bbcdfdfeeba675f321bb0c047d7755d3c79ae9"
    },
    "static/neural/app/intro.js": {
     "bytes": 26700,
@@ -139,8 +139,8 @@
     "sha256": "93d21a58897507cf6637a727459a44fcd88a2394e91763be57ad99675b9cbbdf"
    },
    "static/neural/app/reader.js": {
-    "bytes": 62570,
-    "sha256": "9e4ff0c54e9375e848eb636d3f4df02bafac07b9ad31b81b7ca648f5910db26a"
+    "bytes": 62818,
+    "sha256": "e3798068185ce8489a922ec9739781e7fbadb07da2a585b555c0f2f468418448"
    },
    "static/neural/app/reading.css": {
     "bytes": 14358,

@@ -53,11 +53,11 @@ const state = (page: Page) => page.evaluate(() => { const a = (window as W).__ne
 const middle = async (page: Page) => { const b = (await page.locator(GO).boundingBox())!; return { x: b.x + b.width / 2, y: b.y + b.height / 2 } }
 const press = (page: Page, p: { x: number; y: number }, touch: boolean) => touch ? page.touchscreen.tap(p.x, p.y) : page.mouse.click(p.x, p.y)
 const hand = (page: Page) => expect(page.locator("[data-tech]").first(), "the hand comes").toBeVisible({ timeout: 45_000 })
-/** a point of the map with nothing near it, or a dot, both clear of the button */
+/** a point of the map with nothing near it, or a dot, both clear of the button; and no control within a finger's width, for the browser hands a touch beside one to it (the search's own button, the star at a name), and no number at the edge, which shows more map and closes nothing */
 const spot = (page: Page, dot: boolean) => page.evaluate((dot) => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), all = a.nodes.filter((n: W) => n.rep !== false && a.rsAllowsIdx(n.idx)).map((n: W) => { const p = a.pairMid(n), k = a.W / a.cam.vw; return { n, x: (p.x - a.cam.cx) * k + a.W / 2 + c.left, y: (p.y - a.cam.cy) * k + a.H / 2 + c.top } })
   if (dot) { const q = all.filter((d: W) => d.n.ty === "positions" && d.y > 90 && d.y < innerHeight - 190 && a._onMap(document.elementFromPoint(d.x, d.y))).sort((p: W, r: W) => r.n.siteDeg - p.n.siteDeg)[0]; return { x: q.x, y: q.y } }
-  const at: W[] = [], was = a._hover; for (let x = 24; x < innerWidth - 24; x += 12) for (let y = 70; y < innerHeight - 190; y += 12) if (a._onMap(document.elementFromPoint(x, y))) at.push({ x, y, d: Math.min(...all.map((q: W) => Math.hypot(q.x - x, q.y - y))) })
+  const at: W[] = [], was = a._hover, marks = a._marks || []; for (let x = 24; x < innerWidth - 24; x += 12) for (let y = 70; y < innerHeight - 190; y += 12) if ([[0, 0], [28, 0], [-28, 0], [0, 28], [0, -28]].every(([u, v]) => { const e = document.elementFromPoint(x + u, y + v); return !e || a._onMap(e) && !e.closest("button,[role=button],a") }) && !marks.some((m: W) => x > m.l - 28 && x < m.r + 28 && y > m.t - 28 && y < m.b + 28)) at.push({ x, y, d: Math.min(...all.map((q: W) => Math.hypot(q.x - x, q.y - y))) })
   // (by the app's own picker: a move's name is pressed as its ball is)
   try { const p = at.sort((q, r) => r.d - q.d).find((q) => { a._hover = null; a._updateHover({ type: "pointerup", clientX: q.x, clientY: q.y }); return !(a._hover?.idx >= 0) }); if (!p) throw new Error("no bare point of the map"); return { x: p.x, y: p.y } } finally { a._hover = was }
 }, dot)
@@ -280,7 +280,9 @@ const OUT: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
 const HOME: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
   Back: (p) => p.goBack({ waitUntil: "commit" }), Forward: (p) => p.goForward({ waitUntil: "commit" }), Esc: (p) => p.keyboard.press("Escape"),
   // (a search leaves a phone's drawer open over its page: the strip of map beside it closes the drawer, as ever, and the next press is the map's)
-  "a press on the map": async (p, t) => { const over = () => p.evaluate((t) => t && (window as W).__neural.deckShown, t); if (await over()) { await press(p, { x: p.viewportSize()!.width - 14, y: 300 }, t); await expect.poll(over, { message: "premise: the drawer closed" }).toBe(false); await p.waitForTimeout(600) } await press(p, await spot(p, false), t) }, "the logo": (p, t) => tap(p, ".ng-logo", t),
+  "a press on the map": async (p, t) => { const over = () => p.evaluate((t) => t && (window as W).__neural.deckShown, t); if (await over()) { await press(p, { x: p.viewportSize()!.width - 14, y: 300 }, t); await expect.poll(over, { message: "premise: the drawer closed" }).toBe(false); await p.waitForTimeout(600) }
+    const at = await spot(p, false); await p.evaluate(() => { const w = window as W; w.__got = null; addEventListener("pointerdown", (e) => { w.__got = w.__neural._onMap(e.target) ? "the map" : String((e.target as W).className || (e.target as W).tagName) }, { capture: true, once: true }) })
+    await press(p, at, t); expect(await p.evaluate(() => (window as W).__got), "premise: who got the press").toBe("the map") }, "the logo": (p, t) => tap(p, ".ng-logo", t),
 }
 /** out, then the ways back; `pc`: on a computer too */
 const TABLE: [string, string[], boolean?][] = [
@@ -333,7 +335,9 @@ for (const s of [PHONE, PC]) test.describe(`ONE PRESS ${s.width}x${s.height}`, (
   for (const ms of [300, 700, 1000, 1500]) test(`a second press ${ms} ms after the first neither closes the start nor starts another`, async ({ page }) => {
     await open(page); const m = await middle(page); await press(page, m, s.touch); await page.waitForTimeout(ms); const early = !(await page.locator("[data-tech]").count()); await press(page, m, s.touch)
     test.info().annotations.push({ type: "the hand was still on its way", description: String(early) }); await hand(page); await page.waitForTimeout(500)
-    expect(await rolls(page), "one roll").toEqual(["button"]); expect(await state(page), "...and it runs").toMatchObject({ up: false }); expect((await state(page)).path).toMatch(/^\/Positions\//)
+    expect(await rolls(page), "one roll").toEqual(["button"]); expect(await state(page), "...and it runs").toMatchObject({ up: false })
+    // (where the hand was there already, the second press was a card's, and the roll may have gone on to a move or a catch)
+    if (early) expect((await state(page)).path).toMatch(/^\/Positions\//); else expect((await state(page)).path, "the roll goes on").not.toBe("/")
   })
 })
 test.describe("a tablet under a finger", () => {
