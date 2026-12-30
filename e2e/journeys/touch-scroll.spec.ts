@@ -65,7 +65,7 @@ const ground = async (page: Page, place = false) => {
   const p = await page.evaluate((place) => {
     const a = (window as W).__neural, r = document.querySelector(".ng-reader")!.getBoundingClientRect(), ring = [[0, 0], [14, 0], [-14, 0], [0, 14], [0, -14]]
     for (let y = r.top + 20; y < r.bottom - 20; y += 7) for (let x = 15; x < innerWidth - 15; x += 7) {
-      if (!ring.every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy)))) continue
+      if (!ring.every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy)) && !a._reader.starAt({ clientX: x + dx, clientY: y + dy }))) continue
       const [i, far] = a._pickAt(x, y), n = a.nodes[i]
       if (place ? n && far < 14 && a._pressSelects(i) && i !== a.currentPos && i !== a.nodes[a.currentPos].pi : ring.every(([dx, dy]) => a._pickAt(x + dx, y + dy)[0] < 0)) return { x, y, i }
     }

@@ -81,7 +81,7 @@ const firstCard = (page: Page) => page.evaluate(() => {
 /** the next press's first half on the map itself: a finger near a control is given to the control by the browser, and a page still laying
  *  itself out can come under a mouse. A press that never reached the map would leave the roll alone whatever the rule says */
 const onTheMap = async (page: Page, down: () => Promise<void>) => {
-  await page.evaluate(() => { const w = window as W; w.__reached = null; document.addEventListener("pointerdown", (e) => { w.__reached = w.__neural.wrapRef.current.contains(e.target as Node) && !(e.target as Element).closest("[data-reader],button,a") }, { once: true, capture: true }) })
+  await page.evaluate(() => { const w = window as W; w.__reached = null; document.addEventListener("pointerdown", (e) => { w.__reached = w.__neural.wrapRef.current.contains(e.target as Node) && (w.__neural._onMap(e.target) || !(e.target as Element).closest("[data-reader],button,a")) }, { once: true, capture: true }) })
   await down()
   expect(await page.evaluate(() => (window as W).__reached), "premise: the press reached the map").toBe(true)
 }
@@ -101,7 +101,7 @@ const bare = (page: Page, o: { within?: Box; beside?: Box[]; finger?: boolean } 
   const lies = (x: number, y: number, b: Box, by: number) => x >= b.l - by && x <= b.r + by && y >= b.t - by && y <= b.b + by
   try {
     for (let y = I ? Math.ceil(I.t) + (finger ? 6 : 16) : 46; y < (I ? I.b - 6 : innerHeight - 30); y += q) for (let x = innerWidth - 24; x >= 20; x -= q)
-      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; const number = a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return a._onMap(document.elementFromPoint(x + dx, y + dy)) && !number && (!a._hover || a._hover.idx < 0) })) return { x, y }
+      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; const number = a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return a._onMap(document.elementFromPoint(x + dx, y + dy)) && !a._reader?.starAt?.({ clientX: x + dx, clientY: y + dy }) && !number && (!a._hover || a._hover.idx < 0) })) return { x, y }
     return null
   } finally { a._hover = was }
 }, o)
@@ -112,7 +112,7 @@ const placeOn = (page: Page, other = false, beside?: Box[], within?: Box) => pag
   try {
     for (const n of a.nodes) {
       const x = r.left + (n.x - a.cam.cx) * k + a.W / 2, y = r.top + (ly(n) - a.cam.cy) * k + a.H / 2
-      if (x < 14 || y < 46 || x > innerWidth - 14 || y > innerHeight - 14 || !a._onMap(document.elementFromPoint(x, y))) continue
+      if (x < 14 || y < 46 || x > innerWidth - 14 || y > innerHeight - 14 || !a._onMap(document.elementFromPoint(x, y)) || a._reader?.starAt?.({ clientX: x, clientY: y })) continue   // (a star's place is the star's, under the column too)
       if (I && !(x >= I.l + 6 && x <= I.r - 6 && y >= I.t + 16 && y <= I.b - 6 && [[16, 0], [-16, 0], [0, 16], [0, -16]].every(([dx, dy]) => a._onMap(document.elementFromPoint(x + dx, y + dy))))) continue
       if ((O || []).some((b) => x >= b.l - 6 && x <= b.r + 6 && y >= b.t - 6 && y <= b.b + 6)) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })

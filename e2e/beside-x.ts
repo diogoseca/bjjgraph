@@ -23,7 +23,7 @@ export const boxes = (page: Page) => page.evaluate(() => {
  *  3x the pick's reach is brought under `p`. `only`: place one of these nodes (by index) and no other. Returns what is there, or null. */
 export const place = (page: Page, p: { x: number; y: number }, on: "canvas" | "x", bare = false, minLift = 0, only: number[] | null = null) => page.evaluate(([p, on, bare, minLift, only]) => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), here = a.nodes[a.currentPos], keep = { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw }
-  const sc = () => a.W / a.cam.vw, own = () => { const el = document.elementFromPoint(p.x, p.y); return on === "x" ? !!el?.closest("[data-land-close]") : a._onMap(el) }
+  const sc = () => a.W / a.cam.vw, own = () => { const el = document.elementFromPoint(p.x, p.y); return on === "x" ? !!el?.closest("[data-land-close]") : a._onMap(el) && !a._reader?.starAt?.({ clientX: p.x, clientY: p.y }) }
   const at = (wx: number, wy: number) => { a.cam.cx = wx - (p.x - c.left - a.W / 2) / sc(); a.cam.cy = wy - (p.y - c.top - a.H / 2) / sc(); a.draw() }
   const drawnNear = (wx: number, wy: number, r: number, but = -1) => a.nodes.some((m: W) => m.idx !== but && a.rsAllowsIdx(m.idx) && Math.hypot(m.x - wx, a._LY(m) - wy) * sc() < r)
   if (bare) {
