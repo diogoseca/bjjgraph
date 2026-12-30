@@ -15,6 +15,9 @@ import { beginStory, storyTitle } from "../fixtures/intro-story"
  *   · the ring of the chance is all in the map that is to be seen, for as long as its needle runs: the introduction speaks of it
  *   · where the light goes to is never lost in motion (`straight`): once in the strip its dot stays in it, and its distance to where it will stand only shrinks
  *   · and it ends at the roll's own framing of the place, but for who is caught, whose ways out the app frames itself
+ * NOT COVERED: the place one is caught in (`straight` leaves a catch out, and is red there without the `if`). The app frames a catch once, for the map as it is
+ * then, and holds that for 7 s (`frameNodes`); the ways out come up right after it and nothing brings the place above them: it stands 82 px under the strip's
+ * edge at 390x691 and 4 px at 1166x790 until the hold ends, and inside it at 1440x900.
  * Every draw that decides where an exchange goes is rigged, and that it went there is a premise.
  */
 type W = any
