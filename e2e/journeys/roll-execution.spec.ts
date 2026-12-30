@@ -274,6 +274,18 @@ for (const reduced of [false, true]) {
       await j.readerLayoutSettled();
     } else if (scrolled) {
       await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible();
+      // the index begins with the moves (v1.436.7), so at rest its later entries wait below the window's edge, inside its own list:
+      // a wheel over it brings the entry up, as a reader does, and the page stays where it arrived
+      const index = await page.evaluate(() => {
+        const t = (window as any).__neural._readerTocEl, r = t.getBoundingClientRect(), e = t.querySelector('[data-toc-type="overview"] a').getBoundingClientRect();
+        return { x: r.left + r.width / 2, y: r.top + 60, over: Math.ceil(e.bottom - r.bottom + 40), page: (window as any).__neural._reader.root.scrollTop };
+      });
+      if (index.over > 0) {
+        await page.mouse.move(index.x, index.y);
+        await page.mouse.wheel(0, index.over);
+        await expect.poll(() => page.evaluate(() => (window as any).__neural._readerTocEl.scrollTop), { message: 'premise: the wheel over the index brought its later entries up' }).toBeGreaterThan(0);
+        expect(await page.evaluate(() => (window as any).__neural._reader.root.scrollTop), 'premise: and left the page where it was').toBe(index.page);
+      }
       await j.clickByMouse('[data-toc-type="overview"] a');
       await j.readerLayoutSettled();
       const scroll = await page.evaluate(name => {

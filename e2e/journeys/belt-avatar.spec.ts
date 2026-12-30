@@ -129,16 +129,16 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
     // the reading index's seam (v1.401.0): the corner's box, the player's, carries `data-map-foot`, holding the play and the avatar.
-    // TOCR1 (v1.404.3): the seam has TWO writers by design, one per corner the index can stand over: the player's (bottom left)
-    // and the legend's (bottom right, where the index stands since TOCR1). This read took the page's first (`foot[0]`, "ONE box"):
-    // it reads the corner's box by its own mark now, and pins the whole set, the player's and the legend's, so a third is caught.
+    // TOCR1 (v1.404.3) gave the seam a second box, the legend's (bottom right, where the index stands); v1.436.7 took it back: the
+    // legend's key shows on the map alone, where no index stands, and its empty box cut the index short. This read finds the
+    // corner's box by its own mark, and pins the whole set, the player's alone, so a second is caught.
     const foot = [...document.querySelectorAll("[data-map-foot]")], you = foot.filter((e) => e.hasAttribute("data-map-you")), box = you[0]?.getBoundingClientRect()
     return { disc: r("[data-map-player] .ng-badge-av"), play: r("[data-map-play]"),
       seam: { count: you.length, isYou: !!you[0]?.matches(".ng-mapyou"), visibility: you[0] ? getComputedStyle(you[0]).visibility : null,
         holds: !!box && r("[data-map-play]")[1] >= box.top && r("[data-map-player] .ng-badge-av")[1] + 38 <= box.bottom,
         others: foot.filter((e) => !you.includes(e)).map((e) => (e.matches(".ng-legend") ? "legend" : e.tagName + "." + e.className)) } }
   })
-  expect(shut.seam, "the corner's seat is the index's seam, shown, and holds the play and the avatar").toEqual({ count: 1, isYou: true, visibility: "visible", holds: true, others: ["legend"] })
+  expect(shut.seam, "the corner's seat is the index's seam, shown, and holds the play and the avatar").toEqual({ count: 1, isYou: true, visibility: "visible", holds: true, others: [] })
   await j.clickByMouse("[data-map-player]", "the player on the map")
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
   await expect(page.locator(".ng-learning-list"), "on its list").toBeVisible()
