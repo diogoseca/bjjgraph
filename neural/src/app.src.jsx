@@ -28042,12 +28042,13 @@ class Component extends DCLogic {
           const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes, ...marks]; let foot = H;
           still = this._reducedMotion() || this._winBlur || this.now - (this._touchT || 0) > 45;
           for (const b of nb.blocks) if (b.l < x && b.r > x && b.b > y) if (b.t > y) foot = Math.min(foot, b.t); else still = true;   // (over the place itself: the page is scrolled over the map)
+          const e = still * 4;   // (a resting arrowhead stands whole beside what covers its line: it reaches 4 px from its middle)
           const op = this._camOpen, wait = op?.rip && !op.landed && !op.cancelled;   // (a first opening's own lights leave as its camera lands)
           for (const { n, x: wx, y: wy, k, r } of ways) {   // (`x`, `y`: where this frame drew it: the lights run on between frames, when a held dot's place is given back)
             const dx = wx * scale + ox - x, dy = wy * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
               len = L * Math.min(1, ((dx < 0 ? nb.l : W) - x) / dx, ((dy < 0 ? 0 : foot) - y) / dy) - a, put = (u) => {   // one arrowhead `u` px along the stretch, in the line's own axes; it grows from nothing at the stretch's ends
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
-                return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
+                return h * k > still && !taken.some((b) => px > b.l - e && px < b.r + e && py > b.t - e && py < b.b + e) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
             // (never `still ? 1`: a move's card may lie over the place in the frame it lands, and every arrowhead came at once, for one to
             // three frames, under lights that had just left. At rest, and under reduced motion, the clock is long past and gives 1 by itself)
