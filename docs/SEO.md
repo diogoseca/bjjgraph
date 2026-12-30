@@ -178,6 +178,16 @@ browser under remote control, and not for a file or an answer that did not arriv
 To find the place: check out the commit whose `package.json` has that version, run `npm run dev:neural:app`, and open the file of
 that name in `neural/dist/` at the line and column. Method names survive the build. No source map is built or served.
 
+### An article's sections (v1.436.12)
+
+| Event | Trigger |
+|-------|---------|
+| `neural_section_seen` | Once a visit (a load of the page), the first time an article's sections stand in the window for a second: 60 px of them, the first one's head. By a scroll, or at once where they are on the first screen |
+
+It carries `node_type` (`positions`, `transitions`, `submissions`, `principles`, `learning` or `systems`) and nothing else: no place, no
+address, no scroll depth. Counted by browser and day it says how many people get as far as the text. A legal page sends none. Written in
+`seeSection` (`neural/src/reader.src.js`); pinned by `e2e/journeys/section-seen.spec.ts`.
+
 ### Deliberate exploration
 
 `_trackExplore()` observes explicit navigation inputs, before focus changes. Each accepted

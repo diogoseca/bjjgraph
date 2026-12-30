@@ -133,6 +133,8 @@ function faces(type, title) {
 // Thirty and eleven call sites; the bundle shortens locals but keeps a property name whole, and the deferred cap is exact.
 const rect = el => el?.getBoundingClientRect();
 const listen = (el, ...args) => el.addEventListener(...args);
+// `neural_section_seen` has been sent (`seeSection`). This file is loaded once a page load, so once a visit, whatever the app does with its reader.
+let sectionSeen = false;
 function element(tag, attrs = {}, text = "") {
   const node = document.createElement(tag);
   for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value);
@@ -477,6 +479,21 @@ class Reader {
       if (at.css !== css) at.style.cssText = at.css = css;
     }
   }
+  /** WHO GETS AS FAR AS AN ARTICLE'S SECTIONS (v1.436.12): `neural_section_seen`, once a visit, with the kind of page and nothing else (docs/SEO.md).
+   *  Seen is: 60px of them, the first one's head, in the reader's window for a second. The second because a page draws its article before its moves and
+   *  its video, which then stand over it and push it under the first screen: that counts nobody. It is this file's own, no byte of the first download. */
+  seeSection() {
+    const type = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\//.exec(this.path)?.[1].toLowerCase();
+    this.seeing?.disconnect(); clearTimeout(this.seen);
+    if (sectionSeen || !type || !window.IntersectionObserver) return;
+    this.seeing = new IntersectionObserver(all => {
+      clearTimeout(this.seen);
+      if (all.pop().isIntersecting) this.seen = setTimeout(() => {
+        sectionSeen = true; this.seeing.disconnect(); this.app.track("neural_section_seen", { node_type: type });
+      }, 1000);
+    }, { root: this.root, rootMargin: "0px 0px -60px" });
+    this.seeing.observe(this.body);
+  }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -593,6 +610,7 @@ class Reader {
       // D-352: ready means laid out. A reference arrival's first layout moves the head (Study tools)
       // out of the game's header row; a frame later, a click aimed at "ready" hit the map instead.
       this.layoutNow();
+      this.seeSection();
       if (url.hash) {
         // v1.435.8: THE SECTION AN ADDRESS ASKED FOR IS HELD WHERE IT WAS BROUGHT (`layoutNow`). The page goes there first; its moves, its question and its video come in
         // above it a second or three later and took it down by 479 to 876px, by a link to a section of another page and by a step onto one. It is a piece of the
@@ -2334,7 +2352,7 @@ class Reader {
     for (const n of this.noticeMap.values()) clearTimeout(n.timer);
     this.live?.remove();
     this.place(this.mediaOrigin); this.restoreGame();
-    this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.root.remove(); this.contents?.remove();
+    this.abort?.abort(); this.resize.disconnect(); this.tileSizer.disconnect(); this.seeing?.disconnect(); clearTimeout(this.seen); this.root.remove(); this.contents?.remove();
     this.app._readerTocEl = null;
     (this.app.__ngRoot || document.body).style.removeProperty("--toc-clear");   // TOCR1: the reward notice back in its corner
     document.removeEventListener("pointerup", this.selectionEnd);

@@ -1518,6 +1518,13 @@ export const controls = [
     [['h.width<1024&&(Q?496:600)', 'h.width<1024&&496']], 'the video begins where the row does', null, 'reader.js'],
   ['phone-column-text-kept-at-46ch', 'stacked-width.spec.ts', 'under 600px the video, the question and every section',
     [['.ng-section-body article{max-width:none}', '.ng-section-body article{}']], "every section's text has 14px on both sides", null, 'reading.css'],
+  // ...and who gets as far as an article's sections is counted once a visit (`seeSection`)
+  ['section-seen-every-time', 'section-seen.spec.ts', "390x691 a place's sections count once a visit",
+    [['Me=!0,this.seeing.disconnect(),this.app.track("neural_section_seen"', 'this.app.track("neural_section_seen"']], 'once a visit', null, 'reader.js'],
+  ['section-seen-under-the-screen', 'section-seen.spec.ts', "390x691 a place's sections count once a visit",
+    [['{root:this.root,rootMargin:"0px 0px -60px"}', '{root:this.root,rootMargin:"0px 0px 4000px"}']], 'nothing while they are', null, 'reader.js'],
+  ['section-seen-of-places-only', 'section-seen.spec.ts', 'a page of ideas, whose sections are in view at once',
+    [['Submissions|Principles|Learning|Systems)\\//.exec', 'Submissions)\\//.exec']], 'one, by its own kind', null, 'reader.js'],
   // v1.436.11 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
   ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
     [['!!p._onMap&&!!this.coarse?.matches', '!1']], 'a position: no scroller lets the finger through', null, 'reader.js'],
