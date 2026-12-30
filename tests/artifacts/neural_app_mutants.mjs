@@ -327,7 +327,7 @@ export const controls = [
   ['lights-focus-unheard', 'map-lights.spec.ts', '390x691: the lights run while the map sleeps',
     [['"focus",s=>{s.target===window&&(this._winBlur=!1,t())}', '"focus",s=>{s.target===window&&(this._winBlur=!1)}']], 'the window in front again: they run'],
   ['lights-over-names', 'map-lights.spec.ts', 'the names stand',
-    [['&&!J.some(kt=>fe>kt.l&&fe<kt.r&&ks>kt.t&&ks<kt.b)&&', '&&']], 'pixels of a light on a name'],
+    [['&&!J.some(kt=>fe>kt.l-Z&&fe<kt.r+Z&&ks>kt.t-Z&&ks<kt.b+Z)&&', '&&']], 'pixels of a light on a name'],
   ['lights-while-travelling', 'map-lights.spec.ts', '390x691: while a move travels',
     [['F===this.focusIdx&&!this.activeMove&&', 'F===this.focusIdx&&']], 'a light or an arrowhead while the move travels'],
   ['map-number-press-goes-on', 'edge-line.spec.ts', '1280x800: a number pressed',
