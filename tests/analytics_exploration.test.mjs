@@ -22,7 +22,7 @@ const noop = () => {};
 
 function fixture() {
   const events = [], opened = [], historyWrites = [];
-  globalThis.window = { NG_APP_VERSION: "1.2.3", posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440 };
+  globalThis.window = { NG_APP_VERSION: "1.2.3", posthog: { capture: (name, props) => events.push([name, props]) }, innerWidth: 1440, addEventListener: () => {} };
   globalThis.location = { href: "https://example.test/Positions/Mount/Top", origin: "https://example.test", pathname: "/Positions/Mount/Top", search: "" };
   globalThis.history = { state: {}, pushState: (...args) => historyWrites.push(args), replaceState: (...args) => historyWrites.push(args) };
   const a = Object.create(Component.prototype);

@@ -175,7 +175,7 @@ test("a click on the map closes the pane on desktop; a drag, the drawer, the art
     const left = a.deckShown ? ex.right : 0
     try {
       for (let y = 120; y < innerHeight - 80; y += 37) for (let x = innerWidth - 60; x > left + 80; x -= 53) {
-        if (document.elementFromPoint(x, y)?.tagName !== "CANVAS") continue
+        if (!(window as any).__neural._onMap(document.elementFromPoint(x, y))) continue
         a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
         if (!a._hover || a._hover.idx < 0) return [x, y] as [number, number]
       }

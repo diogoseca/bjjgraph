@@ -191,7 +191,7 @@ test("overview mixes both halves without ever opening Settings", async ({ page }
       a.setPaused(true);
       const mid=a.pairMid(n),calls:any[]=[],paint=a._mapColor;
       a.cam={...a.cam,cx:mid.x,cy:mid.y+a.H/4,vw:a.W,lvw:Math.log(a.W)};
-      const box=a.canvas.getBoundingClientRect(),open=document.elementFromPoint(box.left+a.W/2,box.top+a.H/4)===a.canvas;
+      const box=a.canvas.getBoundingClientRect(),open=a._onMap(document.elementFromPoint(box.left+a.W/2,box.top+a.H/4));
       a._mapColor=function(node:any,lower:boolean){const c=paint.call(this,node,lower);calls.push({idx:node.idx,col:c});return c;};
       try{a.draw();}finally{a._mapColor=paint;}
       const overview={open,held:!!a._pins?.has(n.idx),lod:a._lodK,col:a._mapColor(n),other:a._mapColor(p,true),site:a._mapPaint[n.idx].sitePaint,base:n.col,

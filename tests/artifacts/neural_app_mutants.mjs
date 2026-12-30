@@ -344,8 +344,9 @@ export const controls = [
     [['i=C&&o.timeStamp-C.timeStamp<500&&', 'i=0&&']], 'SECOND TAP', null, 'edge-line.js'],
   ['edge-click-goes-on', 'edge-line.spec.ts', "390x691: a finger on the number beside the hand.s switch",
     [['R&&o.detail&&(', '0&&(']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+  // (guarded twice since v1.436.11: a press the map takes keeps its click in any case, so both go here)
   ['edge-click-beside-goes-on', 'edge-line.spec.ts', "390x691: a finger just beside the number beside the hand.s switch",
-    [['j=i||E(t._pickAt(o.clientX,o.clientY)[0])', 'j=i||!t._pickAt(o.clientX,o.clientY)[1]&&E(t._pickAt(o.clientX,o.clientY)[0])']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
+    [['j=i||E(t._pickAt(o.clientX,o.clientY)[0])', 'j=i||!t._pickAt(o.clientX,o.clientY)[1]&&E(t._pickAt(o.clientX,o.clientY)[0])'], ['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=j,o.stopPropagation()']], "SWITCH: the number's press leaves it", null, 'edge-line.js'],
   ['edge-under-a-button', 'edge-line.spec.ts', '390x691 /Positions/Side-Control/Top: one line',
     [[':l>12&&N(e)', ':0']], 'a number under', null, 'edge-line.js'],
   ['edge-not-packed-on-the-way', 'edge-line.spec.ts', '1280x800 /Positions/Side-Control/Top: one line',
@@ -1512,6 +1513,67 @@ export const controls = [
   ['index-twice-for-good', 'index-beside-moves.spec.ts', '1440x900, mouse.*the second meets the map', [['t.timeStamp-e.t<600', 't.timeStamp-e.t<6e5']], '700 ms after it a press there closes the page', null, 'reader.js'],
   ['threats-air-as-before', 'index-beside-moves.spec.ts', 'AIR 1440: a place', [['display:flex;gap:18px;align-items:flex-end;', 'display:flex;gap:12px;align-items:flex-end;']], '18 px between yours and theirs'],
   ['threats-air-as-before-on-a-phone', 'index-beside-moves.spec.ts', 'AIR 390: a place', [], '18 px between yours and theirs', [['.ng-optionrow{padding-top:10px!important;', '.ng-optionrow{gap:9px!important;padding-top:10px!important;']]],
+  // v1.436.11 (issue 583): on a touch screen the reading column takes the finger itself, and what shows between its cards is still the map's.
+  ['touchscroll-lets-the-finger-through', 'touch-scroll.spec.ts', 'the article of a position takes the finger itself',
+    [['!!p._onMap&&!!this.coarse?.matches', '!1']], 'a position: no scroller lets the finger through', null, 'reader.js'],
+  ['touchscroll-ground-dead', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
+    [['if(!v&&!this._onMap(_.target)){for(let S of', 'if(!v){for(let S of']], 'the map went with the finger, across'],
+  ['touchscroll-ground-pans-the-article', 'touch-scroll.spec.ts', 'a finger on the map between the cards drags',
+    [['overflow:clip;touch-action:none', 'overflow:clip']], 'the article has not moved', null, 'reading.css'],
+  // what the column's parts hear, the column does not: heard there, a press or the wheel on the ground is reading too...
+  ['touchscroll-ground-is-reading', 'touch-scroll.spec.ts', 'in a roll a finger on the map between the cards',
+    [['this.articleEl])for(let i of["wheel"', 'this.articleEl,this.root])for(let i of["wheel"']], 'nobody has begun to read', null, 'reader.js'],
+  ['touchscroll-wheel-is-reading', 'touch-scroll.spec.ts', 'the wheel over the map between the cards',
+    [['this.articleEl])for(let i of["wheel"', 'this.articleEl,this.root])for(let i of["wheel"']], 'the map is pulled smaller', null, 'reader.js'],
+  // ...and a column that answers a press itself, by a listener or as a tab stop, keeps the finger that came down beside the star or Search
+  ['touchscroll-column-hears-the-click', 'touch-scroll.spec.ts', 'beside a control over the map, 390x691',
+    [['this.articleEl])I(s,"click"', 'this.articleEl,this.root])I(s,"click"']], 'fingers are', null, 'reader.js'],
+  ['touchscroll-column-is-a-tab-stop', 'touch-scroll.spec.ts', 'beside a control over the map, 768x1024',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'fingers are', null, 'reader.js'],
+  // (the star does not hang on that: its place on the ground is nearer than the column. Without the place no finger finds the star at all)
+  ['touchscroll-ends-a-roll-beside-the-star', 'touch-scroll.spec.ts', 'a finger 6 px right of the star opens it',
+    [['s=e.hasAttribute("data-takes-touch")?[', 's=!1?[']], 'the roll goes on where it was', null, 'reader.js'],
+  ['touchscroll-ends-a-roll-beside-search', 'touch-scroll.spec.ts', 'a finger 6 px below Search opens it',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'the roll goes on where it was', null, 'reader.js'],
+  ['touchscroll-ground-takes-the-keyboard', 'touch-scroll.spec.ts', 'a tap on a place between the cards',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], 'the column has not taken the keyboard', null, 'reader.js'],
+  // (a story keeps every press to itself at the window: the column may be no tab stop then either, or it has the keys when the story is over)
+  ['touchscroll-keyboard-after-a-story', 'introduction.spec.ts', 'on a phone pick: a newcomer goes from the landing',
+    [['ot?t.removeAttribute("tabindex"):t.tabIndex=-1', '0']], "the keys are the page's, as after a Skip", null, 'reader.js'],
+  // the star stands on the map, under the column: it has its place on the ground, over itself, wherever it goes and only while it is there
+  ['touchscroll-star-not-handed-on', 'seat-star.spec.ts', "390x631 touch, a fresh visitor a press on the seat's star opens the list menu",
+    [['this.starDown===i&&i.click()', '0']], 'still open two seconds after the press', null, 'reader.js'],
+  ['touchscroll-star-place-astray', 'touch-scroll.spec.ts', "nothing lies under the column's ground but the map and its stars",
+    [[';border-radius:${i.style.borderRadius};transform:${i.style.transform}`', ';border-radius:${i.style.borderRadius}`']], 'a control a finger can no longer reach', null, 'reader.js'],
+  ['touchscroll-star-place-waits-for-a-frame', 'touch-scroll.spec.ts', 'the star has its place as soon as the column takes the finger',
+    [['ot&&this.stars(),', '']], 'the column has just taken the finger', null, 'reader.js'],
+  ['touchscroll-star-place-goes-with-the-column', 'touch-scroll.spec.ts', 'the star has its place as soon as the column takes the finger',
+    [['`top:${-parseFloat(e.style.top)}px;', '`top:-72px;']], 'the column has gone down, the star has not', null, 'reader.js'],
+  // ...and it is a control to Safari, which would lose some of its taps otherwise
+  ['touchscroll-star-place-no-control', 'touch-scroll.spec.ts', "the star's place is a control to Safari",
+    [['{role:"button","data-star-for"', '{"data-star-for"']], 'Safari sends its click at once', null, 'reader.js'],
+  // ...the pointer over that place is over the star: a hovered pair keeps it
+  ['touchscroll-star-lost-under-the-mouse', 'touch-scroll.spec.ts', 'a mouse goes from a pair to its star',
+    [['closest?.("[data-seat-star],[data-star-for]")', 'closest?.("[data-seat-star]")']], 'its star is still there under the mouse'],
+  // ...only the star that was pressed is clicked, and none that a roll has taken away from under the finger
+  ['touchscroll-star-not-the-pressed-one', 'touch-scroll.spec.ts', 'a star that comes under a finger which pressed a place',
+    [['this.starDown===i&&i.click()', 'i.click()']], 'the star has not been clicked', null, 'reader.js'],
+  ['touchscroll-star-gone', 'touch-scroll.spec.ts', 'a star taken off the page while the finger lies on it',
+    [['s.includes(i.star)||i.remove()', '0']], 'no menu came for a star that is gone', null, 'reader.js'],
+  // ...and not where the map takes no press just then: the second tap of two on an index entry, the index gone from under it
+  ['touchscroll-star-where-the-map-waits', 'touch-scroll.spec.ts', 'the second tap of two on an entry does not reach a star',
+    [['this.starDown=!t._mapWaits?.(s)&&s.target.star', 'this.starDown=s.target.star']], '300 ms after the first the second did nothing', null, 'reader.js'],
+  // a place in the finger's reach beside a control has the whole press, the click too
+  ['touchscroll-place-and-search-both', 'touch-beside-control.spec.ts', 'a place 6 px beside Search takes its own tap',
+    [['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=j,o.stopPropagation()']], 'the place is opened, and only it', null, 'edge-line.js'],
+  // ...but not while the map takes no press: the click is all that tap can do then
+  ['touchscroll-place-while-the-map-waits', 'touch-beside-control.spec.ts', 'a place 6 px beside Search leaves the tap to Search',
+    [['(R=j||!t._mapWaits(o),o.stopPropagation()', '(R=1,o.stopPropagation()']], 'the search opens, and the place does not', null, 'edge-line.js'],
+  // before its first layout the ground has no size: the column itself would lie over the map
+  ['touchscroll-column-before-its-ground', 'touch-scroll.spec.ts', 'the column takes the finger only once its ground is there, at /Positions/Mount',
+    [['"data-reader":"",tabindex:"-1"}),this.ground', '"data-reader":"","data-takes-touch":"",tabindex:"-1"}),this.ground']], 'the column never took the finger with no ground under it', null, 'reader.js'],
+  ['touchscroll-ground-scrolls-away', 'touch-scroll.spec.ts', 'on a tablet far down the article',
+    [['display:block;position:sticky;top:0', 'display:block;position:relative;top:0']], "bare map is seen inside the column's box", null, 'reading.css'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
@@ -1521,7 +1583,7 @@ export const ownWords = message => {
   return said.split(/\n\s*(?=expect\()/)[0]
 }
 /** the app with a row's edits made, and the stylesheet with its own; throws when one matches nothing, or more than one place */
-export const mutate = ([name, , , edits, , cssEdits], source, css) => {
+export const mutate = ([name, , , edits, , cssEdits, late], source, css) => {
   const css1 = (text, [from, to]) => {
     if (text.split(from).length !== 2) throw Error('the stylesheet target matches ' + (text.split(from).length - 1) + ' places: ' + from)
     return text.replace(from, () => to)
@@ -1531,7 +1593,8 @@ export const mutate = ([name, , , edits, , cssEdits], source, css) => {
     // D-354: a mutant that does not parse never boots; its run waited out the 240s timeout, orphaned
     // the private server, and every later baseline read red on the busy port. Refuse it here instead.
     // (a late file is an ES module: its one closing `export {…}` is no part of a script)
-    if (edits.length) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
+    // (...and a late STYLESHEET, reading.css, is no script at all: v1.436.11)
+    if (edits.length && !late?.endsWith('.css')) new Script(mutant.replace(/export\s*\{[^{}]*\};?\s*$/, ''))
     return { app: mutant, css: cssEdits ? cssEdits.reduce(css1, css) : null }
   } catch (e) { throw Error(name + ': ' + e.message) }
 }
@@ -1574,7 +1637,7 @@ function run() {
     for (const [name, spec, grep, edits, claim, cssEdits, late] of controls.filter(([n]) => !only || only.test(n))) {
       const base = baseline(spec, grep)
       if (cssEdits && !cssOriginal) throw Error(name + ': a stylesheet control needs NEURAL_MUTANT_CSS')
-      const target = fileOf(late), { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits], files.get(target).toString(), cssOriginal?.toString())
+      const target = fileOf(late), { app: mutant, css } = mutate([name, spec, grep, edits, claim, cssEdits, late], files.get(target).toString(), cssOriginal?.toString())
       if (css) writeFileSync(cssPath, css)
       writeFileSync(target, mutant)
       const report = resolve(out, name + '.json')

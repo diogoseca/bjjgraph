@@ -187,7 +187,7 @@ test("the player gives way to a hovered pair's name: on Mount's page at 1440, El
   }, { timeout: 30_000, message: "premise: the camera at rest" }).toBe(true)
   // v1.435.0: with the taller map this orb lies at the window's very foot, its name over the moves. A player who wants it drags the map up a little.
   const from = await page.evaluate(() => { const a = (window as W).__neural
-    for (let y = 300; y < 560; y += 13) for (let x = 40; x < 240; x += 13) if (document.elementFromPoint(x, y) === a.canvas && a._pickAt(x, y)[0] < 0) return [x, y] as [number, number]
+    for (let y = 300; y < 560; y += 13) for (let x = 40; x < 240; x += 13) if (a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0) return [x, y] as [number, number]
     return null })
   expect(from, "premise: a bare point of the map to drag from").not.toBeNull()
   await page.mouse.move(...from!); await page.mouse.down(); for (let i = 1; i <= 10; i++) await page.mouse.move(from![0], from![1] - 10 * i); await page.mouse.up(); await j.advance(400)
@@ -196,7 +196,7 @@ test("the player gives way to a hovered pair's name: on Mount's page at 1440, El
     if (!n) return null
     const x = rect.left + a.W / 2 + (n.x - a.cam.cx) * s, y = rect.top + a.H / 2 + (a._LY(n) - a.cam.cy) * s
     const you = document.querySelector("[data-map-you]")!.getBoundingClientRect()
-    return { idx: n.idx, x, y, canvas: document.elementFromPoint(x, y) === a.canvas, near: x - you.right < 160 && y > you.top - 40 }
+    return { idx: n.idx, x, y, canvas: a._onMap(document.elementFromPoint(x, y)), near: x - you.right < 160 && y > you.top - 40 }
   })
   expect(orb && [orb.canvas, orb.near], "premise: Elbow Escape from Back's orb is on the map, next to the player's corner").toEqual([true, true])
   await page.mouse.move(orb!.x, orb!.y)
@@ -223,7 +223,7 @@ test("the player gives way to a hovered pair's name: on Mount's page at 1440, El
     const a = (window as W).__neural, R = a._viewRect(), c = a.canvas.getBoundingClientRect(), keep = a._hover
     try {
       for (let y = R.top + 120; y < R.top + R.height - 120; y += 19) for (let x = R.left + 120; x < R.left + R.width - 120; x += 23) {
-        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
         if (!a._hover) return { x: c.left + x, y: c.top + y }
       }
@@ -298,7 +298,7 @@ test("the player gives way to a single name too: zoomed out on the bare map, a n
     const a = (window as W).__neural, R = a._viewRect(), c = a.canvas.getBoundingClientRect(), keep = a._hover
     try {
       for (let y = R.top + 120; y < R.top + R.height - 120; y += 19) for (let x = R.left + 120; x < R.left + R.width - 120; x += 23) {
-        if (document.elementFromPoint(c.left + x, c.top + y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(c.left + x, c.top + y))) continue
         a._hover = null; a._updateHover({ type: "probe", clientX: c.left + x, clientY: c.top + y, pointerType: "mouse" })
         if (!a._hover) return { x: c.left + x, y: c.top + y }
       }

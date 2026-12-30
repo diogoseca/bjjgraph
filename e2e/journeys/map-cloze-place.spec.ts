@@ -171,7 +171,7 @@ const theRoll = (page: Page) => page.evaluate(() => {
 const freePoint = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect()
   for (let y = c.top + R.top + 60; y < c.top + R.top + R.height - 60; y += 17) for (let x = c.left + R.left + 80; x < c.left + R.left + R.width - 80; x += 23) {
-    if (document.elementFromPoint(x, y) !== a.canvas) continue
+    if (!a._onMap(document.elementFromPoint(x, y))) continue
     a._updateHover({ clientX: x, clientY: y }); const h = a._hover && a._hover.idx >= 0; a._hover = null
     if (!h) return { x, y }
   }
@@ -257,7 +257,7 @@ test.describe("1440x900, mouse", () => {
     const free = await page.evaluate(() => {
       const a = (window as W).__neural, c = a.canvas.getBoundingClientRect(), R = a._viewRect()
       for (let y = c.top + R.top + 60; y < c.top + R.top + R.height - 60; y += 17) for (let x = c.left + R.left + 80; x < c.left + R.left + R.width - 80; x += 23) {
-        if (document.elementFromPoint(x, y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(x, y))) continue
         a._updateHover({ clientX: x, clientY: y }); const h = a._hover && a._hover.idx >= 0; a._hover = null
         if (!h) return { x, y }
       }
@@ -431,7 +431,7 @@ test.describe("1440x900, mouse", () => {
       for (const n of a.nodes) {
         if (n.rep === false || mine.has(n.idx) || mine.has(n.pi) || !a.rsAllowsIdx(n.idx)) continue
         const p = a.pairMid(n), x = a.W / 2 + (p.x - a.cam.cx) * sc, y = a.H / 2 + (p.y - a.cam.cy) * sc
-        if (x > R.left + 40 && x < R.left + R.width - 40 && y > R.top + 40 && y < R.top + R.height - 40 && document.elementFromPoint(x, y) === a.canvas) return { x, y, id: n.id }
+        if (x > R.left + 40 && x < R.left + R.width - 40 && y > R.top + 40 && y < R.top + R.height - 40 && a._onMap(document.elementFromPoint(x, y))) return { x, y, id: n.id }
       }
       return null
     }, SEAT)

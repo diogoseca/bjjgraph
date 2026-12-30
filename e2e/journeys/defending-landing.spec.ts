@@ -183,7 +183,7 @@ test('an orb arrival never retains the warm attacker deck', async ({ page }) => 
     const a = (window as any).__neural, n = a.nodes.find((n: any) => n.id === 'Submissions/Loop-Choke/from-Half-Guard/Defender')
     const r = a.canvas.getBoundingClientRect(), scale = a.W / a.cam.vw
     const x = r.left + a.W / 2 + (n.x - a.cam.cx) * scale, y = r.top + a.H / 2 + (a._LY(n) - a.cam.cy) * scale
-    return { x, y, exposed: document.elementFromPoint(x, y) === a.canvas, journey: a._journeyId }
+    return { x, y, exposed: a._onMap(document.elementFromPoint(x, y)), journey: a._journeyId }
   })
   expect(hit.exposed, 'the drawn escaping orb is reachable').toBe(true)
   await page.mouse.click(hit.x, hit.y)
@@ -538,7 +538,7 @@ for (const width of [390, 1440]) test.describe(`catch drawer ${width}`, () => {
     // Positive control: the same native wheel still zooms exposed canvas. The narrow viewport
     // case is mouse-wheel input too; it makes no claim about phone touch scrolling.
     const graph = { x: width - 5, y: 180 }
-    expect(await page.evaluate(p => document.elementFromPoint(p.x, p.y) === (window as any).__neural.canvas, graph),
+    expect(await page.evaluate(p => (window as any).__neural._onMap(document.elementFromPoint(p.x, p.y)), graph),
       'premise: exposed canvas for the wheel control').toBe(true)
     await page.mouse.move(graph.x, graph.y)
     await page.mouse.wheel(0, 240)

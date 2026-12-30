@@ -611,7 +611,7 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 1152, height: 900
     const other = await page.evaluate(() => {
       const a = (window as any).__neural, n = a.nodes[a.nodes[a.focusIdx].pi], scale = a.W / a.cam.vw
       const x = a.W / 2 + (n.x - a.cam.cx) * scale, y = a.H / 2 + (a._LY(n) - a.cam.cy) * scale
-      return { x, y, canvas: document.elementFromPoint(x, y) === a.canvasRef.current }
+      return { x, y, canvas: a._onMap(document.elementFromPoint(x, y)) }
     })
     expect(other.canvas, 'the real other half is reachable above the first section').toBe(true)
     await page.mouse.click(other.x, other.y)
@@ -715,7 +715,7 @@ for (const theme of ['light', 'dark'] as const) {
     const point = await page.evaluate(() => {
       const a = (window as any).__neural
       for (let y = 150; y < innerHeight - 100; y += 50) for (let x = 20; x < 300; x += 50) {
-        if (document.elementFromPoint(x, y) === a.canvas) return { x, y }
+        if (a._onMap(document.elementFromPoint(x, y))) return { x, y }
       }
       throw Error('No exposed canvas for the input positive control')
     })

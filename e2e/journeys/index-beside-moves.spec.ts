@@ -135,7 +135,7 @@ for (const [height, second] of [[900, "the map"], [520, "another entry"]] as con
     const now = () => page.evaluate(() => { const w = window as W, a = w.__neural, r = a._reader.root as HTMLElement
       return { path: location.pathname, open: getComputedStyle(r).visibility === "visible" && !!a._reader.articleEl.getClientRects().length, place: a.focusIdx as number, scroll: Math.round(r.scrollTop) } })
     const spot = async (entry = "card", from = 0) => { await page.locator("[data-reader]").evaluate((e, y) => { e.scrollTop = y }, from); await settle(j); return page.locator(`[data-toc-type="${entry}"] a`).evaluate((e) => { const b = e.getBoundingClientRect(); return { x: b.left + 30, y: b.top + b.height / 2 } }) }
-    const under = (x: number, y: number) => page.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y)!; return e === (window as W).__neural.canvasRef.current ? "the map" : e.closest("[data-toc-type]")?.getAttribute("data-toc-type") ?? e.tagName }, [x, y])
+    const under = (x: number, y: number) => page.evaluate(([x, y]) => { const e = document.elementFromPoint(x, y)!; return (window as W).__neural._onMap(e) ? "the map" : e.closest("[data-toc-type]")?.getAttribute("data-toc-type") ?? e.tagName }, [x, y])
     // (in a low window "Video", pressed twice with the page far down, met the map or a node of it before the index went with the page, too)
     const cases = second === "the map" ? [["card", 0]] as const : [["card", 0], ["videos", 1500]] as const
     for (const [entry, from] of cases) for (const gap of [150, 300, 500]) {

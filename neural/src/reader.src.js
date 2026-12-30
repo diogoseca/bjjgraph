@@ -354,13 +354,31 @@ class Reader {
     const slug = document.body.dataset.slug;
     if (slug && document.querySelector("article")) this.cache.set(cleanPath("/" + slug), this.extract(document));
     this.root = app._readerEl = element("section", { class: "ng-reader", "aria-label": "Reading", "data-reader": "", tabindex: "-1" });
-    this.root.style.pointerEvents = "none";
+    // WHO TAKES A PRESS IN THE COLUMN (v1.436.11, issue 583). The map is seen, and pressed, between the column's cards, so the column let every
+    // press through (`pointer-events: none`) and its parts took theirs back. An iPhone's Safari gives a swipe to a scroller only if the scroller
+    // itself takes presses: a finger on the article's text moved nothing, and once the moves and the video (layers of their own, which it does
+    // scroll by) had left the screen the page stood still. SO ON A TOUCH SCREEN THE COLUMN TAKES PRESSES (`data-takes-touch`, written by the
+    // layout, from the first one on), and what lies under its cards is `ground`, whose presses are the map's: a tap, a drag, a pinch, the wheel
+    // (`_onMap`, app.src.jsx). Not a layer of its own for the text: whether such a layer is kept is Safari's to decide, not ours. A mouse is as it was.
+    // NEITHER THE GROUND NOR THE COLUMN ANSWERS A PRESS ITSELF. A finger is wide, and the browser gives one that comes down a few pixels beside a
+    // small control to the control, but only while what it really hit is no press target nearer than something that holds them both. Over the
+    // canvas that is the wrap. With a click listener on the column, or a tab stop, it was the column: a finger beside the star or Search pressed the
+    // bare map, the page closed and a roll under way was over. So the column's listeners are on its PARTS (below), never on it, and on a touch
+    // screen it is no tab stop (the layout; it was the article's text and the game that took the keyboard anyway): touch-scroll.spec.ts.
+    // (That is Chromium. An iPhone gives the PRESS to the finger's own point always and only the CLICK to a control near it, measured in its
+    // simulator, 30 Dec 2026: there a finger 4 to 8 px beside Search presses the bare map and opens the search, with this ground as without it.
+    // With a listener on the column the click was lost as well.)
+    this.ground = element("div", { class: "ng-reader-ground", "aria-hidden": "true" });
+    this.coarse = matchMedia("(pointer:coarse)");
     // Clicking question text gives subsequent keys to the game, rather than
     // the reading root's native document-key path.
     this.game = element("div", { class: "ng-reader-game", tabindex: "-1" });
     this.mediaHome = element("div", { class: "ng-reader-media-home", "data-land-media-slot": "" });
     this.articleEl = element("div", { class: "ng-reader-article" });
-    this.root.append(this.game, this.articleEl);
+    this.root.append(this.ground, this.game, this.articleEl);
+    // whose star the press under way began on (`stars`): only that one is clicked, not one the camera has brought under the finger since, and none
+    // where the map takes no press just now (`_mapWaits`: a hand is coming there, the index has just left)
+    app._on(app.wrapRef.current, "pointerdown", (event) => { this.starDown = !app._mapWaits?.(event) && event.target.star; }, true);
     // These controls exist before any article fetch finishes. A late title or
     // prose response must not insert a new toolbar above a live answer.
     // D-338 removed Focus on reading and Browse (the logo opens the same Explore pane).
@@ -386,8 +404,9 @@ class Reader {
     // hears the first sentence too (a region inserted with its text is often missed).
     this.live = element("div", { role: "status", class: "ng-sr-only" });
     app.wrapRef.current.append(this.live);
-    for (const type of ["wheel", "touchstart", "pointerdown", "focusin"]) {
-      listen(this.root, type, (event) => {
+    // (on the column's parts, never on the column: `ground`, above. The head stands in one of the two, or beside them)
+    for (const part of [this.head, this.game, this.articleEl]) for (const type of ["wheel", "touchstart", "pointerdown", "focusin"]) {
+      listen(part, type, (event) => {
         // Paging can replace the target before this event bubbles. Its original
         // path still identifies game input, even after that target is detached.
         // The Videos section lives in the game flow (D-338) but is reading, not play.
@@ -413,7 +432,7 @@ class Reader {
     // G2 for the article (v1.435.0): a question taken up scrolls into view, the article with it, so the second click of a double click on "Answer for
     // Points" lies on the text beside or under the card, and a link there took the player away from the question just opened. It waits as the map does.
     listen(this.articleEl, "click", (event) => { if (app._landTapGuard("land")) { event.preventDefault(); event.stopPropagation(); } }, true);
-    listen(this.root, "click", (event) => this.link(event));
+    for (const part of [this.head, this.game, this.articleEl]) listen(part, "click", (event) => this.link(event));
     // The reader's place survives the browser's clamp. When the scrollport grows for a moment (the
     // pane opening moves the bottom reservation) the shorter maximum clamps scrollTop to the new end;
     // that scroll is not the reader's, so the place is kept and layoutNow restores it once the
@@ -437,6 +456,27 @@ class Reader {
   // the landing's question (`readingInteraction` -> `_declineLandQ`) on a page a map tap had walled: "Keep playing" spent the very
   // question that would earn the page.
   gameInput(event) { const path = event.composedPath(); return path.includes(this.game) || !!this.meterAct && path.includes(this.meterAct); }
+  /** THE STAR BESIDE A PLACE'S NAME STANDS ON THE MAP, SO UNDER THIS COLUMN (plane 3, the column's is 5), and under its ground no finger finds it. So each
+   *  star has its place ON the ground, over itself and as large, and under the cards as the star is: the browser meets it there, a few pixels beside
+   *  it too, and its click is the star's. The app calls this whenever it has placed its stars (`_syncSeatStars`), the layout when the column moved.
+   *  (`star`: read by the press, in the constructor. A star that is gone takes its place with it, also from under a finger.)
+   *  `role: button` IS FOR SAFARI, not for a reader (the ground is aria-hidden, and the star itself is the button the keys and a screen reader find).
+   *  On an iPhone it clicks a form control, or what has a control's role, at once; on any other element it waits 32 ms and watches the page, and if
+   *  anything appears meanwhile it takes the tap for a pointer passing over and sends no click (`nodeTriggersFastPath`, WebKit's WebPageCocoa.mm).
+   *  Not a `<button>`: that would take the keyboard at a press, and be met by every rule for the column's buttons. */
+  stars() {
+    const { ground, root } = this, stars = root.hasAttribute("data-takes-touch") ? [...this.app._seatStarButtons?.values() || []] : [];
+    for (const at of [...ground.children]) if (!stars.includes(at.star)) at.remove();
+    for (const star of stars) {
+      let at = [...ground.children].find((el) => el.star === star);
+      if (!at) {
+        ground.append(at = element("i", { role: "button", "data-star-for": star.dataset.seatStar })); at.star = star;
+        listen(at, "click", () => { if (this.starDown === star) star.click(); });
+      }
+      const css = `top:${-parseFloat(root.style.top)}px;width:${star.style.width};height:${star.style.height};border-radius:${star.style.borderRadius};transform:${star.style.transform}`;
+      if (at.css !== css) at.style.cssText = at.css = css;
+    }
+  }
   extract(doc) {
     const article = doc.querySelector("article");
     if (!article) throw new Error("This page has no article.");
@@ -1860,6 +1900,13 @@ class Reader {
       // With the shelf retired (U114 a) nothing else reserves the bottom: the article runs to the fold (owner, 2026-11-09).
       const end = H - (chrome?.bottomReserve ?? a._readerReserve(lane));
       for (const [key, value] of Object.entries({ left: 0, top, width: W, height: Math.max(80, end - top) })) style(root, key, value);
+      // the ground is as large as the window onto the column and stays there (sticky): it takes no room of its own
+      style(this.ground, "height", Math.max(80, end - top)); style(this.ground, "margin-bottom", -Math.max(80, end - top));
+      // ...and only now may the column take the finger: before its ground has a size it would lie over the map itself, and the map be dead. An app
+      // from before v1.436.11 cannot tell the ground from the column: there the column never takes it, and all is as it was
+      const touch = !!a._onMap && !!this.coarse?.matches;
+      if (touch !== root.hasAttribute("data-takes-touch")) { root.toggleAttribute("data-takes-touch", touch); if (touch) root.removeAttribute("tabindex"); else root.tabIndex = -1; }
+      if (touch) this.stars();
       // Contents never participates in the column's width or centre calculation.
       style(art, "width", Math.min(680, free.width - 24));
       style(art, "margin-left", Math.max(12, free.center - parseFloat(art.style.width) / 2));

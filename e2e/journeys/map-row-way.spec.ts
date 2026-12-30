@@ -211,7 +211,7 @@ const lineInk = (page: Page) => page.evaluate(() => {
   return seg.map((q: number[]) => {
     let best: W = null
     for (const t of [0.5, 0.25, 0.75]) {
-      const x = q[0] + (q[2] - q[0]) * t, y = q[1] + (q[3] - q[1]) * t, inMap = x > R.left + 4 && x < R.left + R.width - 4 && y > R.top + 4 && y < R.top + R.height - 4 && document.elementFromPoint(cr.left + x, cr.top + y) === a.canvas
+      const x = q[0] + (q[2] - q[0]) * t, y = q[1] + (q[3] - q[1]) * t, inMap = x > R.left + 4 && x < R.left + R.width - 4 && y > R.top + 4 && y < R.top + R.height - 4 && a._onMap(document.elementFromPoint(cr.left + x, cr.top + y))
       const r = { x: Math.round(x), y: Math.round(y), inMap, lit: max(litC, x, y), ctl: max(ctl, x, y) }
       if (!best || (r.inMap && (!best.inMap || r.lit - r.ctl > best.lit - best.ctl))) best = r
     }
@@ -289,7 +289,7 @@ test.describe("1440x900, mouse", () => {
       expect(v.names.find((n) => n.i === r.idx)?.w, `row ${r.i}: its move named first, by the row's own pass (W9)`).toBe("row")
       if (want != null) {
         // where the frame drew it (the way's own end, `_lastLight.way.to`): on the visible map, and the canvas the top there
-        const on = await page.evaluate(() => { const a = (window as W).__neural, p = a._lastLight.way.to, R = a._viewRect(), cr = a.canvas.getBoundingClientRect(); return !!p && p.x > R.left && p.x < R.left + R.width && p.y > R.top && p.y < R.top + R.height && document.elementFromPoint(cr.left + p.x, cr.top + p.y) === a.canvas })
+        const on = await page.evaluate(() => { const a = (window as W).__neural, p = a._lastLight.way.to, R = a._viewRect(), cr = a.canvas.getBoundingClientRect(); return !!p && p.x > R.left && p.x < R.left + R.width && p.y > R.top && p.y < R.top + R.height && a._onMap(document.elementFromPoint(cr.left + p.x, cr.top + p.y)) })
         if (on) {
           expect(v.L!.moves, `row ${r.i}: the place it leads to stands clear (W1)`).toContain(want)
           destHeld++

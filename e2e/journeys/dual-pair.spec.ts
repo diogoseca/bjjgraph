@@ -471,7 +471,7 @@ test.describe("pinch on a staged board", () => {
     // the actual canvas, at a measured row clear across the full gesture.
     const y = await page.evaluate(() => {
       for (let y = 70; y < 700; y += 5)
-        if ([50, 120, 170, 195, 220, 270, 340].every(x => document.elementFromPoint(x, y)?.tagName === "CANVAS")) return y
+        if ([50, 120, 170, 195, 220, 270, 340].every(x => (window as any).__neural._onMap(document.elementFromPoint(x, y)))) return y
       return null
     })
     expect(y, "the pinch has a clear canvas row, not an overlay").not.toBeNull()
@@ -605,7 +605,7 @@ test("hovering any pair names it once, on the midline, with the role on the hove
   // card hovered the node beneath it and the map named it under the card. The owner, 13 Nov, on names that cannot be read
   // ("unreadable like this you know ... avoid that pls"): the map now names only what the pointer is ON (`_updateHover`), so a
   // pair under a card is not pointed at at all. Every assertion below is unchanged; only the pair it is asked of.
-  const onMap = (p: Any) => page.evaluate((p: Any) => document.elementFromPoint(p.sx, p.sy) === (window as Any).__neural.canvas, p)
+  const onMap = (p: Any) => page.evaluate((p: Any) => (window as Any).__neural._onMap(document.elementFromPoint(p.sx, p.sy)), p)
   let c = o.best!, x = 0, cold: Any = null, firstCold: Any = null
   for (const cand of (o as Any).all.slice(0, 40)) {   // 12 before: the widest are often the ones under the row
     if (!(await onMap(cand.upper)) || !(await onMap(cand.lower))) continue
@@ -932,7 +932,7 @@ test("a submission finishes and escapes; a transition attempts and defends", asy
               // A graph coordinate can sit behind the flashcard. Only point at
               // an exposed orb; the card's height follows its authored question.
               const hit = document.elementFromPoint(pick.sx, pick.sy)
-              if (hit !== a.canvas && hit !== a.wrapRef.current) continue
+              if (!a._onMap(hit) && hit !== a.wrapRef.current) continue
               return { sx: pick.sx, sy: pick.sy, t: n.t }
             }
           }

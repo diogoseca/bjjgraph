@@ -997,7 +997,7 @@ export class Journey {
       const n = read == null ? null : a.nodes[a.nodes[read].pi], scale = a.W / a.cam.vw;
       if (!n) return { read, agree: false, canvas: false, x: 0, y: 0 };
       const x = a.W / 2 + (n.x - a.cam.cx) * scale, y = a.H / 2 + (a._LY(n) - a.cam.cy) * scale;
-      return { read, agree: a.focusIdx < 0 || a.focusIdx === read, x, y, canvas: document.elementFromPoint(x, y) === a.canvasRef.current };
+      return { read, agree: a.focusIdx < 0 || a.focusIdx === read, x, y, canvas: a._onMap(document.elementFromPoint(x, y)) };
     });
     expect(point.read ?? null, 'the reader path names a drawn pair member').not.toBeNull();
     expect(point.agree, 'a focused node is the node being read').toBe(true);

@@ -177,7 +177,7 @@ test("a Decide countdown does not survive a press on another node", async ({ pag
   const canvasPoint = await page.evaluate(() => {
     const a: any = (window as any).__neural;
     for (let y = 180; y < a.H - 30; y += 80) for (let x = 30; x < a.W - 30; x += 80)
-      if (document.elementFromPoint(x, y) === a.canvas) return { x, y };
+      if (a._onMap(document.elementFromPoint(x, y))) return { x, y };
     return null;
   });
   expect(canvasPoint, "the map has an exposed wheel target").not.toBeNull();
@@ -202,7 +202,7 @@ test("a Decide countdown does not survive a press on another node", async ({ pag
       // replace the old fixed 320px/340px exclusion, which hid exposed nodes.
       if (!(x > 24 && x < a.W - 24 && y > 68 && y < a.H - 24)) continue;
       const sx = rect.left + x, sy = rect.top + y;
-      if (document.elementFromPoint(sx, sy) !== a.canvas) continue;
+      if (!a._onMap(document.elementFromPoint(sx, sy))) continue;
       // Avoid float-rounded ties and the pointermove-only seat-star affordance.
       if (a.nodes.some((m: any) => m.idx !== n.idx && visible[m.idx]
         && Math.hypot(m.x - n.x, a._LY(m) - a._LY(n)) * scale < 2)) continue;
@@ -217,7 +217,7 @@ test("a Decide countdown does not survive a press on another node", async ({ pag
   const premise = await page.evaluate((t) => {
     const a: any = (window as any).__neural;
     return { hit:a._hover?.idx, from:a.currentPos,
-      exposed:document.elementFromPoint(t.sx,t.sy) === a.canvas,
+      exposed:a._onMap(document.elementFromPoint(t.sx,t.sy)),
       hot:a._evCountdown === a._decision && a._evCountdown != null,
       kicker:a.evKickerRef.current?.textContent, opacity:a.evRef.current?.style.opacity };
   }, target!);
@@ -367,7 +367,7 @@ test("a Decide countdown beside the open drawer: the first press on a place only
       for (const n of a.nodes) {
         if (n.ty !== "positions" || n.pairId === seat.pairId || !visible[n.idx] || !a.rsAllowsIdx(n.idx)) continue;
         const sx = rect.left + (n.x - a.cam.cx) * scale + a.W / 2, sy = rect.top + (a._LY(n) - a.cam.cy) * scale + a.H / 2;
-        if (!(sx > 24 && sx < innerWidth - 24 && sy > 68 && sy < innerHeight - 24) || document.elementFromPoint(sx, sy) !== a.canvas) continue;
+        if (!(sx > 24 && sx < innerWidth - 24 && sy > 68 && sy < innerHeight - 24) || !a._onMap(document.elementFromPoint(sx, sy))) continue;
         a._hover = null; a._updateHover({ type: "pointerup", clientX: sx, clientY: sy });
         if (a._hover?.idx === n.idx) return { idx: n.idx, t: n.t, sx, sy };
       }

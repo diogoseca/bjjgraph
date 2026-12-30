@@ -68,7 +68,7 @@ const emptyMap = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, was = a._hover
   try {
     for (let y = 100; y < innerHeight - 60; y += 37) for (let x = innerWidth - 40; x > 140; x -= 53) {
-      const e = document.elementFromPoint(x, y); if (e?.tagName !== "CANVAS") continue
+      const e = document.elementFromPoint(x, y); if (!a._onMap(e)) continue
       a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
       if (!a._hover || a._hover.idx < 0) return [x, y] as [number, number]
     }

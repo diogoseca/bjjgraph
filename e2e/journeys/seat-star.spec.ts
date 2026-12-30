@@ -223,7 +223,7 @@ for (const width of [1440, 1280, 1024]) {
       const grab = await page.evaluate(() => {
         const a = (window as any).__neural, d = (document.querySelector(".ng-drill") as HTMLElement).getBoundingClientRect()
         for (let y = innerHeight * 0.2; y < innerHeight * 0.6; y += 20) for (let x = innerWidth - 40; x > d.right + 40; x -= 20)
-          if (document.elementFromPoint(x, y) === a.canvas) return { x, y }
+          if (a._onMap(document.elementFromPoint(x, y))) return { x, y }
         return null
       })
       expect(grab, "a bare point of the map right of the drawer").not.toBeNull()
@@ -307,7 +307,7 @@ for (const v of [{ name: "1440x900 mouse", vp: { width: 1440, height: 900 }, tou
           for (let fy = 0.15; fy <= 0.6; fy += 0.05) for (let fx = 0.1; fx <= 0.9; fx += 0.05) {
             const x = innerWidth * fx, y = innerHeight * fy
             if (x > pk.left - 10 && x < pk.right + 10 && y > pk.top - 10 && y < pk.bottom + 10) continue
-            if (document.elementFromPoint(x, y) !== a.canvas) continue
+            if (!a._onMap(document.elementFromPoint(x, y))) continue
             a._hover = null; a._updateHover({ type: "pointerup", clientX: x, clientY: y })
             if (!a._hover || a._hover.idx < 0) return { x, y }
           }
@@ -369,7 +369,7 @@ test.describe("1440x900, a hovered pair's star and a resize", () => {
       for (const n of a.nodes) {
         if (n.pi < 0 || n.idx === seat.idx || n.idx === seat.pi || n.rep === false || !a.rsAllows(n)) continue
         const p = P(n); if (p.x < 60 || p.y < 60 || p.x > innerWidth - 300 || p.y > innerHeight - 60) continue
-        if (document.elementFromPoint(p.x, p.y) !== a.canvas) continue
+        if (!a._onMap(document.elementFromPoint(p.x, p.y))) continue
         a._hover = null; a._updateHover({ type: "pointerup", clientX: p.x, clientY: p.y })
         if (a._hover?.idx === n.idx) out.push({ idx: n.idx, t: n.t, x: p.x, y: p.y, d: Math.hypot(p.x - c.x, p.y - c.y) })
       }
