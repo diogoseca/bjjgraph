@@ -474,7 +474,7 @@ const STEPPED = () => {
   w.cancelAnimationFrame = (n: number) => void kept.delete(n)
   w.__step = (ms: number) => {
     at = at ? at + ms : performance.now(); const run = [...kept.values()]; kept.clear(); run.forEach((cb) => cb(at))
-    const a = w.__neural; return { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, alpha: a.alpha, drawn: a._frameN || 0 }
+    const a = w.__neural; return { cx: a.cam.cx, cy: a.cam.cy, vw: a.cam.vw, alpha: a.alpha, drawn: a._frameN || 0, dim: !!a._dims?.on }
   }
 }
 /** What the app draws of the outline, one entry a frame: a dot's width on the screen and its strength. */
@@ -505,7 +505,7 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
     expect(Math.abs(mounted.on - first.on) + Math.abs(mounted.ground - first.ground), "the app comes without covering them").toBeLessThan(3)
     graph(); await page.waitForFunction(() => (window as W).__neural?._fr, undefined, { timeout: 30_000, polling: 50 })
     // the frame after the first comes late: the graph is read in, the reader asked for (0.33 s measured, here and on a phone's page)
-    const looks: (Cam & { alpha: number; on: number; n: number; ground: number })[] = [], close = 12
+    const looks: (Cam & { alpha: number; dim: boolean; on: number; n: number; ground: number })[] = [], close = 12
     for (const [i, ms] of [0, 340, ...Array(close - 2).fill(1000 / 60), ...Array(24).fill(50)].entries()) {
       const cam = await page.evaluate((ms) => (window as W).__step(ms), ms)
       if (i < close || i % 3 === 2) looks.push({ ...cam, ...(await lit(page, d, cam)) })   // (every frame of the hand-over, then one in three)
@@ -522,7 +522,10 @@ for (const size of SIZES) for (const path of ["/", PLACE]) test.describe(`the ou
     expect.soft(step.slice(0, close - 1).filter((s) => s > 0.015), "IN PLACE: no dot takes a step from one frame to the next (share of the width)").toEqual([])
     // (from 1.15 px a unit on a pair's two orbs part, and the place between them is dark: the map's own look, `kLOD`)
     const wide = looks.filter((l) => W / l.vw < 1.15); expect(wide.length, "premise: most frames show the pairs as one orb").toBeGreaterThan(15)
-    expect.soft(wide.filter((l) => l.on < 0.75 * mounted.on).map((l) => [l.alpha, Math.round(l.on)]), "IN PLACE: no frame without them").toEqual([])
+    // (on the last stretch, a place under it, the rest of the map steps back to a hint: v1.439.0, place-view.spec.ts. Weaker then, and there)
+    const least = (l: { dim: boolean }) => (l.dim ? 0.1 : 0.75) * mounted.on
+    expect(wide.filter((l) => !l.dim).length, "premise: frames before that").toBeGreaterThan(8)
+    expect.soft(wide.filter((l) => l.on < least(l)).map((l) => [l.alpha, l.dim, Math.round(l.on)]), "IN PLACE: no frame without them").toEqual([])
   })
 })
 
