@@ -187,7 +187,7 @@ test("the player gives way to a hovered pair's name: on Mount's page at 1440, El
     return Math.max(Math.abs(b[0] - a[0]) * b[3], Math.abs(b[1] - a[1]) * b[3], Math.abs(b[2] / a[2] - 1) * 1e4) < 0.05
   }, { timeout: 30_000, message: "premise: the camera at rest" }).toBe(true)
   // The case is an orb beside the player's corner: the map is dragged until this one is there (v1.435.0: 100 px up; v1.439.0: from wherever it stands)
-  const beside = await page.evaluate(() => { const y = document.querySelector("[data-map-you]")!.getBoundingClientRect(), a = (window as W).__neural; return { i: a.nodes.find((x: W) => x.t === "Elbow Escape from Back")?.idx, to: { x: y.right + 60, y: (y.top + y.bottom) / 2 } } })
+  const beside = await page.evaluate(() => { const y = document.querySelector("[data-map-you]")!.getBoundingClientRect(), a = (window as W).__neural; return { i: a.nodes.find((x: W) => x.t === "Elbow Escape from Back")?.idx, to: { x: y.right + 100, y: (y.top + y.bottom) / 2 } } })   // (so far that the name, with the cards to the right of it, goes left and over the corner)
   await bring(page, j, beside.to, beside.i); await j.advance(400)
   const orb = await page.evaluate(() => {
     const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, n = a.nodes.find((x: W) => x.t === "Elbow Escape from Back")

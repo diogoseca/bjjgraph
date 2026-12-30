@@ -81,7 +81,7 @@ const firstCard = (page: Page) => page.evaluate(() => {
 /** the next press's first half on the map itself: a finger near a control is given to the control by the browser, and a page still laying
  *  itself out can come under a mouse. A press that never reached the map would leave the roll alone whatever the rule says */
 const onTheMap = async (page: Page, down: () => Promise<void>) => {
-  await page.evaluate(() => { const w = window as W; w.__reached = null; document.addEventListener("pointerdown", (e) => { w.__reached = w.__neural.wrapRef.current.contains(e.target as Node) && (w.__neural._onMap(e.target) || !(e.target as Element).closest("[data-reader],button,a")) }, { once: true, capture: true }) })
+  await page.evaluate(() => { const w = window as W; w.__reached = null; document.addEventListener("pointerdown", (e) => { const t = e.target as Element; w.__reached = w.__neural.wrapRef.current.contains(t) && (w.__neural._onMap(t) || !t.closest("[data-reader],button,a")) || `not the map: ${t.tagName}.${t.getAttribute("class")} at ${Math.round(e.clientX)}, ${Math.round(e.clientY)}` }, { once: true, capture: true }) })
   await down()
   expect(await page.evaluate(() => (window as W).__reached), "premise: the press reached the map").toBe(true)
 }
