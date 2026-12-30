@@ -1647,6 +1647,11 @@ export const controls = [
     [['if(!Array.isArray(this.nodes))return this._setEarlyOpen({call:"play"});', '']], 'the press shows'],
   ['opening-dead-without-its-file', 'front-page-waits.spec.ts', 'NO FILE: the roll starts by itself',
     [['this._introHold=l=>l<gr,import(this._appAsset(r?"intro.js":"opening.js"))', 'this._introHold=l=>!0,import(this._appAsset(r?"intro.js":"opening.js"))']], 'the hand comes'],
+  // THE APP'S OWN COPY OF THE GRAPH (v1.438.1): asked for first and alone, the full one where it does not come
+  ['lean-full-first', 'lean-graph.spec.ts', 'an ordinary visit asks for the lean graph once',
+    [['(l&1?"":"app/")', '(l&1?"app/":"")']], 'the front page asks for the lean graph, once, and for no other'],
+  ['lean-no-way-back', 'lean-graph.spec.ts', 'where the lean graph does not come',
+    [['(l&1?"":"app/")', '"app/"']], 'the app knows which file it has'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).
