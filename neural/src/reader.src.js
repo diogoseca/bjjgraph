@@ -1680,14 +1680,14 @@ class Reader {
     this.layoutFrame = requestAnimationFrame(() => { this.layoutFrame = 0; this.layoutNow(); });
   }
   /** THE PICTURE OF AN EXCHANGE (`_shot`, app.src.jsx): how wide, and where it looks. Read every frame, composed anew only when a light sets
-   *  off (`pulse.path`) or the window changes size.
+   *  off (`pulse.path`), the window changes size, or the drawer opens or closes: the room is what the drawer leaves once it stands.
    *  HOW WIDE: every place of the exchange so far, if they fit; else those the light goes to now; never closer than the roll's own framing of
    *  the place, never closer than it was, and never wider than `max`, for past that the places are dots.
    *  WHERE: the least pan that brings them in. `views` = the picture with the light at each place of its way: that place always in it, then
    *  what comes next, then where it came from, then the rest, each as far as the ones before it allow. While the light travels the picture
    *  goes from one to the next at the light's own pace, a moment ahead of it (`lead`: what the camera's spring lags), so the light stays in it. */
   shot(s) {
-    const a = this.app, p = a.pulse, size = a.W + "x" + a.H;
+    const a = this.app, p = a.pulse, size = [a.W, a.H, Math.round(a._paneLayout(true).left)].join("x");
     const fresh = !s.views || p && p.path !== s.path || s.size !== size;
     if (fresh) { s.size = size; this.compose(s, p ? p.path : s.path || [a.currentPos]); }
     s.ride = false;
@@ -1703,7 +1703,7 @@ class Reader {
     return { ...to, cx: from.cx + (to.cx - from.cx) * e, cy: from.cy + (to.cy - from.cy) * e };
   }
   compose(s, path) {
-    const a = this.app, n = a.nodes, W = a.W, H = a.H, R = a._viewRect({ band: true }), T = a.camTarget, ly = a._LY || (q => q.y), [L, U, E, D] = NG_SHOT.calm;
+    const a = this.app, n = a.nodes, W = a.W, H = a.H, P = a._paneLayout(true), R = { ...a._viewRect({ band: true }), left: P.left }, T = a.camTarget, ly = a._LY || (q => q.y), [L, U, E, D] = NG_SHOT.calm;
     s.path = path; s.ids = [...new Set([...path, ...(s.ids || [])])];
     // where the camera may stand at the width w to have every one of `ids` in the calm of the band, as it is drawn: both its dots, and their light
     const stand = (ids, w) => ids.map(i => {
@@ -1721,8 +1721,8 @@ class Reader {
       return [into(at[0], 0), into(at[1], 2)];
     };
     // what stands in the middle of the band stays there while the picture widens
-    let at = [T.cx + ((R.left + R.right - W) / 2) * (T.vw - s.w) / W, T.cy + ((R.top + R.bottom - H) / 2) * (T.vw - s.w) / W];
-    s.pane = a._paneLayout().shift / W;
+    s.pane = P.shift / W;
+    let at = [T.cx - (s.pane - (T._paneFraction || 0)) * T.vw + ((R.left + R.right - W) / 2) * (T.vw - s.w) / W, T.cy + ((R.top + R.bottom - H) / 2) * (T.vw - s.w) / W];
     s.views = path.map((_, i) => at = s.near([...path.slice(i), ...path.slice(0, i).reverse(), ...s.ids], at));
   }
   frameExecution(target, node) {
