@@ -316,8 +316,8 @@ question or plays in place (VID1: "show the video only on top of everything, and
 click writes it: `enterAttempt` ages it out and releases any focus lease. Pinned by `roll-card.spec.ts`
 and `roll-execution.spec.ts`.
 
-**One picture to where it leads** (`_shot`): the zoom goes out once, 3x the roll's at most, pans with the
-light, and in once, landing. Pinned by `exchange-camera.spec.ts`.
+**One picture to where it leads** (`_shot`): one zoom out, 3x the roll's at most, and one in;
+where the light goes stays in view. Pinned by `exchange-camera.spec.ts`.
 
 ### The panic drill is multiple choice (v1.135.0)
 
