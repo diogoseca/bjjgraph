@@ -1630,6 +1630,10 @@ export const controls = [
     [['"keydown","focusin"]', '"keydown"]']], 'no roll begins', null, 'opening.js'],
   ['opening-lights-for-ever', 'front-page-waits.spec.ts', 'THE LIGHTS stop thirty seconds',
     [['t._touchT||0)<30', 't._touchT||0)<3e9']], 'the last ones have run out', null, 'opening.js'],
+  ['opening-under-a-page-on-its-way', 'front-page-waits.spec.ts', 'A PAGE ASKED FOR AND NOT YET THERE',
+    [['opacity:1;z-index:6}', 'opacity:1}']], 'the hand comes', null, 'opening.js'],
+  ['opening-early-play-opens-at-once', 'front-page-waits.spec.ts', 'BEGUN WHILE THE MAP LOADS:',
+    [['if(!Array.isArray(this.nodes))return this._setEarlyOpen({call:"play"});', '']], 'the press shows'],
   ['opening-dead-without-its-file', 'front-page-waits.spec.ts', 'NO FILE: the roll starts by itself',
     [['this._introHold=l=>l<gr,import(this._appAsset(r?"intro.js":"opening.js"))', 'this._introHold=l=>!0,import(this._appAsset(r?"intro.js":"opening.js"))']], 'the hand comes'],
 ]
