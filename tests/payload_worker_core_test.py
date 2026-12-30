@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 source = ROOT / 'scripts/check_payload_budget.py'
 tree = ast.parse(source.read_text())
 # Execute actual isolated measurement/classification code; omit unrelated site gates/imports.
-needed = {'NEURAL_DIR', 'CHUNK_DIRS', 'DEFERRED', 'DEFERRED_WORKER_CORE', 'RETIRED', 'GATE',
+needed = {'NEURAL_DIR', 'CHUNK_DIRS', 'DEFERRED', 'DEFERRED_WORKER_CORE', 'RETIRED', 'KEPT', 'GATE',
           'is_deferred_neural_asset', 'measure_neural'}
 body = [node for node in tree.body if
         (isinstance(node, ast.Assign) and any(isinstance(t, ast.Name) and t.id in needed for t in node.targets)) or
