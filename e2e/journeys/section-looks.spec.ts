@@ -12,6 +12,9 @@ import { pressStart } from "../front-page"
  *              nothing is stored of it; what is stored counts, both ways; the injury risks always start open; a computer starts with all of it open   8. a closed head says in
  *              one line what is inside, from the section's own text   9. on a phone a row of the sections' names stays at the top: it says where one is, and jumps
  *   front page 11. it keeps the address it was opened with and has it again after Back: a reload there does not take the word in over a later choice
+ *              12. with nothing chosen, nothing of the looks that fold is worn: no cross is turned   13. on a phone, in `new`, whatever goes to a place in the text (an
+ *              address, a link, the browser itself) puts it under the row of names, never behind it   14. the front page while it waits: the choice is in the dashboard,
+ *              and a word in its address is kept from the first moment   15. a closed Outcomes head says each result once, with all its places together
  *   dashboard  10. the same choice is a row beside the sections' boxes: the page behind follows at once, at the section one was reading, the choice is kept, and which
  *              kinds are closed is not touched; a box says what the page shows, also of a list that starts closed
  */
