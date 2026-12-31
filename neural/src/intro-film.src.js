@@ -6,7 +6,7 @@
 const WORDS = {
   1: ["This is jiu-jitsu", "Dots are positions and moves. Lines connect them."],
   2: ["You start here", "Pulses out: your moves. Pulses in: ways to get here."],   // (not "on top": the side comes next)
-  watch: ["Every technique has two sides", "Top attacks, bottom defends. You start on top."],   // (true of the story's own place, Side Control)
+  watch: ["Every technique has two sides", "Top and bottom can both attack. You start on top."],   // (of both: the bottom does not only defend. From closed guard it has the upper hand, and many pull guard for it)
   pick: ["Every technique has two sides", "Top or bottom? Tap yours."],
   4: ["Your turn", "Choose by Win %. It counts what comes after."],
   5: ["Every move has a chance of success", "Yours grows as you learn."],   // (`techniqueBonus` and `positionBonus` in `moveChance`)

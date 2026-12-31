@@ -28,7 +28,7 @@ const TITLE = "#ng-intro [data-words]:not(.ngi-out) h2"
 const MOVES = JSON.parse(readFileSync("content/Positions/Side Control.json", "utf8")), movesOf = (side: string): string[] => MOVES[side].transitions.map((t: any) => t.transition)
 const TITLES = [/^This is jiu-jitsu$/, /^You start here$/, /^Every technique has two sides$/, /^Your turn$/, /^Every move has a chance of success$/]
 const LINES: Record<string, string[]> = {
-  watch: ["Dots are positions and moves. Lines connect them.", "Pulses out: your moves. Pulses in: ways to get here.", "Top attacks, bottom defends. You start on top."],
+  watch: ["Dots are positions and moves. Lines connect them.", "Pulses out: your moves. Pulses in: ways to get here.", "Top and bottom can both attack. You start on top."],
   pick: ["Dots are positions and moves. Lines connect them.", "Pulses out: your moves. Pulses in: ways to get here.", "Top or bottom? * yours."],
 }
 const LAST = "Choose by Win %. It counts what comes after.", GROWS = "Yours grows as you learn."
@@ -416,9 +416,9 @@ async function play(page: Page, g: string, { from = 1, side = "top", dot = false
 async function givenBack(page: Page, holds = [0]) {
   await expect(page.locator("#ng-intro")).toHaveCount(0)
   await expect.poll(() => page.evaluate((holds) => {
-    const a = (window as W).__neural, hold = a._camHoldTarget ? a._camHoldSecs : 0, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_planNames", "_syncUrl", "setEvent", "_viewRect", "startExecution", "flare", "startLandRipple", "seatWord", "_fold", "get"].filter((k) => Object.hasOwn(a, k))
-    // (the line of marks along the map's edges lays itself over three of them too, for good: whole, or not at all, and never the story's)
-    const edge = ["_edge", "draw", "_nameBlocks", "_updateHover"].map((k) => Object.hasOwn(a, k)); if (new Set(edge).size > 1 || /data-words|caught/.test(String(a.draw) + a._nameBlocks) || a._updateHover.length < 1) own.push("edge " + edge)
+    const a = (window as W).__neural, hold = a._camHoldTarget ? a._camHoldSecs : 0, own = ["fx", "tensionSweep", "_tickDecision", "showCenter", "_syncUrl", "setEvent", "_viewRect", "startExecution", "flare", "startLandRipple", "seatWord", "_fold", "get"].filter((k) => Object.hasOwn(a, k))
+    // (the line of marks along the map's edges lays itself over four of them too, for good (`_planNames` since v1.437.1): whole, or not at all, and never the story's)
+    const edge = ["_edge", "draw", "_nameBlocks", "_updateHover", "_planNames"].map((k) => Object.hasOwn(a, k)); if (new Set(edge).size > 1 || /data-words|caught|\|intro/.test(String(a.draw) + a._nameBlocks + a._planNames) || a._updateHover.length < 1) own.push("edge " + edge)
     const cut = [...document.querySelectorAll("#reader-hand-body,.ng-landcard,.ng-reader-article,.ng-logo,.ng-search")].filter((e) => getComputedStyle(e).clipPath !== "none").length
     return { own, cut, sheets: [...document.querySelectorAll("style")].filter((e) => !e.textContent).length, paused: !!a.paused, held: holds.includes(hold) || hold }
   }, holds), { message: "nothing of the story is left, and no hold on the camera but a catch's own" }).toEqual({ own: [], cut: 0, sheets: 0, paused: false, held: true })
