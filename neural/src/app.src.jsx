@@ -1330,7 +1330,7 @@ class Component extends DCLogic {
     // PRESSING PLAY ALSO ENDS A BACKGROUND DISMISSAL, and flies back to the node you chose.
 
     this.paused = p;
-    if (p) this.pauseTimers(); else this.resumeTimers();
+    if (p) this.pauseTimers(); else { this.resumeTimers(); if (this._chainOpen()) this._chainArticle(true); }   // (his turn goes on: who read in it had the page back, reader.src.js)
     if (this.endZoom) this._endBoard(!p);   // the round's end: the board away only while its timer runs (`_endBoard`)
     // The option countdown bars need nothing here since v1.114.1: they are no longer CSS
     // animations but a width written by `_tickDecision`, which is `gdt`-driven — so a paused
@@ -24172,7 +24172,9 @@ class Component extends DCLogic {
   /** THE ARTICLE STEPS BACK (OPP1, S4; the orchestrator's ruling 3, (a)): from his miss until he can act, the article under
    *  the map is still the page he pressed from, so it is dimmed (NG_CHAIN.dim), never swapped: an opponent's move's own page
    *  is written for its canonical origin and would mislead, and a page that changes twice in a few seconds is noise. Set
-   *  inline on the reader's article, head and contents (no deferred CSS); the reader keeps every input. */
+   *  inline on the reader's article, head and contents (no deferred CSS); the reader keeps every input. Whoever reads in his turn stops the game
+   *  and has the page at full strength until it goes on (v1.438.0: the reader's own first press, and `setPaused`), as has a row or a control in focus by key
+   *  (reading.css). */
   _chainArticle(on) {
     const r = this._readerEl; if (!r) return;
     if (on) r.setAttribute("data-ng-step-back", ""); else r.removeAttribute("data-ng-step-back");

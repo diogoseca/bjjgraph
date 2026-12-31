@@ -204,6 +204,8 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
    link (a) each need it set. A phone broke the key word as "re-/lease". */
 .ng-section-body blockquote * { hyphens:none; }
 .ng-reader-toc-row[data-collapsed=true] { color:#a8b0c2; }
+/* stepped back in the opponent's turn (`_chainArticle`, inline): not while a key's focus is in it, whose ring would be as faint */
+:is(.ng-reader-article,.ng-reader-head,.ng-reader-toc):has(:focus-visible) { opacity:1!important; }
 /* Video names no header either: its ✕ sits in the corner, over the clip's own frame. */
 .ng-section-card[data-section-type=videos]:not([data-collapsed=true])>h2 { height:0;min-height:0;padding:0;position:relative;z-index:6; }
 .ng-reader [data-section-type=videos]:not([data-collapsed=true]) [data-section-toggle] { position:absolute;right:0;top:0;transform:none;background:#1b2034ed;border-radius:0 0 0 8px; }

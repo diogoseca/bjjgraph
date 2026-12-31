@@ -1583,6 +1583,12 @@ export const controls = [
     [['||!A(-17)||!A(17)||(', '||(']], 'the map is pulled smaller', null, 'reader.js'],
   ['index-bright-in-his-turn', 'opponent-turn-chain.spec.ts', 'S4 the article steps back',
     [['for(let s of[this._readerTocEl,...', 'for(let s of[...']], 'and its list of contents with it'],
+  ['reading-in-his-turn-is-faint', 'opponent-turn-chain.spec.ts', 'S4 whoever reads in his turn',
+    [['this.app.setPaused(!0),this.app._chainArticle(!1),', 'this.app.setPaused(!0),']], 'the game waits, and what is read is there to be read', null, 'reader.js'],
+  ['his-turn-goes-on-bright', 'opponent-turn-chain.spec.ts', 'S4 whoever reads in his turn',
+    [['this._chainOpen()&&this._chainArticle(!0)', '0']], 'the game goes on'],
+  ['focus-in-his-turn-is-faint', 'opponent-turn-chain.spec.ts', 'S4 whoever reads in his turn',
+    [[':is(.ng-reader-article,.ng-reader-head,.ng-reader-toc):has(:focus-visible){opacity:1!important}', '']], 'the row in focus, and its list', null, 'reading.css'],
   // v1.436.13: every answer to a card's question counts, right or wrong, the first or a later one (`installReader`)
   ['answer-only-the-right-ones', 'answer-given.spec.ts', "a roll's question with options",
     [['F.status==="applied"&&w(!!A)', 'F.status==="applied"&&A&&w(!!A)']], 'a wrong answer is an answer', null, 'reader.js'],

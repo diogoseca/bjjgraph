@@ -281,6 +281,27 @@ test("S4 the article steps back from his miss until he can act, never swapped, a
   expect(last.hist, "no history entry for his turn").toBe(before.hist);
 });
 
+test("S4 whoever reads in his turn has the page and its contents at full strength, by a press and by key; when the game goes on they step back again", async ({ page }) => {
+  const j = journey(page); await hisCase(page, j);
+  for (let k = 0; k < 300 && (await snap(page)).actor !== "Defending"; k++) await j.advance(100);
+  const seen = () => page.evaluate(() => { const a = (window as W).__neural, o = (e: Element | null) => e && +(+getComputedStyle(e).opacity).toFixed(2); return { paused: !!a.paused, article: o(document.querySelector(".ng-reader-article")), index: o(document.querySelector(".ng-reader-toc")) } });
+  const back = { paused: false, article: 0.22, index: 0.22 }, row = page.locator(".ng-reader-toc a:visible");
+  await expect.poll(seen, { message: "premise: his turn, both stepped back" }).toEqual(back);
+  const goOn = () => page.evaluate(() => (window as W).__neural._reader.beginPlay()), blur = () => page.evaluate(() => (document.activeElement as HTMLElement).blur()), reads = { paused: true, article: 1, index: 1 };
+  // by a press, which stops the game (the focus leaves the page with the card one plays)
+  const r = (await row.nth(3).boundingBox())!; await page.mouse.click(r.x + r.width / 2, r.y + r.height / 2);
+  await expect.poll(seen, { message: "the game waits, and what is read is there to be read" }).toEqual(reads); await j.advance(5000); expect(await seen(), "for as long as it waits").toEqual(reads);
+  await blur(); await goOn(); await expect.poll(seen, { message: "the game goes on" }).toEqual(back);
+  // by key: a focus in the contents or in the page is reading as well, and what has it is not dimmed when the game goes on, or its ring would be as faint
+  await row.nth(1).focus(); await page.keyboard.press("Tab"); expect(await page.evaluate(() => !!document.activeElement?.matches(".ng-reader-toc :focus-visible")), "premise: a row of the contents, focused by key").toBe(true);
+  await expect.poll(seen, { message: "a row in focus is reading" }).toEqual(reads); await goOn(); await expect.poll(seen, { message: "the row in focus, and its list, at full strength" }).toEqual({ ...back, index: 1 });
+  await blur(); await expect.poll(seen, { message: "and back" }).toEqual(back);
+  await page.locator(".ng-reader-article button[data-section-toggle]:visible").nth(1).focus(); await expect.poll(seen, { message: "a control of the page in focus is reading" }).toEqual(reads);
+  await goOn(); await expect.poll(seen, { message: "the control in focus is not dimmed" }).toEqual({ ...back, article: 1 }); await blur(); await expect.poll(seen).toEqual(back);
+  for (let k = 0; k < 300 && (await snap(page)).stepBack; k++) await j.advance(100);
+  await expect.poll(seen, { message: "he can act again" }).toMatchObject({ article: 1, index: 1 });
+});
+
 test("S1 under reduced motion the framing is set at once", async ({ page }) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
   const j = journey(page);

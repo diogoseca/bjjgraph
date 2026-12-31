@@ -1395,7 +1395,7 @@ class Reader {
     if (scroll && this.app._rch() || this.interacting && this.app.paused) { if (!scroll && !this.intent) this.app._declineLandQ("reading"); return; }
     this.interacting = true;
     if (!this.intent) this.app._declineLandQ("reading", scroll);
-    this.app.setPaused(true);
+    this.app.setPaused(true); this.app._chainArticle(false);   // (in the opponent's turn page and index are stepped back: not under a reader)
     // Do not move text during a drag selection. The clock is already declined;
     // expanding after pointerup keeps the browser's native selection intact.
     if (type === "pointerdown") {
