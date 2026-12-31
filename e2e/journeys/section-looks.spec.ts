@@ -124,6 +124,18 @@ for (const { width, height, touch } of SIZES) test.describe(`accordion, ${width}
   })
 })
 
+for (const { width, height, touch } of SIZES) test.describe(`original and new, ${width}x${height}`, () => {
+  test.use({ viewport: { width, height }, hasTouch: touch, isMobile: touch }); const phone = width <= 640
+
+  test("12. with nothing chosen no cross is turned; where a head folds, the arrow of an open one is", async ({ page }) => {
+    const j = journey(page), marks = () => page.evaluate(() => [...document.querySelectorAll<HTMLElement>(".ng-section-card .ng-section-x")].filter((e) => e.checkVisibility()).map((e) => ({ open: (e.closest(".ng-section-card") as HTMLElement).dataset.collapsed !== "true", turned: getComputedStyle(e).transform !== "none" })))
+    await j.boot(PLACE, { initialState: { v: 2, settings: { "readerSection.principles": false } } }); await ready(page, j); const today = await marks()
+    expect(today.length, "premise: the crosses are there").toBeGreaterThan(8); expect(today.filter((m) => m.turned).length, "none of today's crosses is turned").toBe(0)
+    await next(page, j, PLACE + "?sections=accordion"); await expect.poll(async () => { const m = await marks(); return { many: m.length > 8, closed: m.filter((x) => !x.open).length, wrong: m.filter((x) => x.turned !== x.open).length } }, { message: "the arrow is turned where a section is open, and only there" }).toEqual({ many: true, closed: 1, wrong: 0 })
+  })
+
+})
+
 const states = (page: Page) => page.evaluate(() => Object.fromEntries([...document.querySelectorAll<HTMLElement>(".ng-section-card:not([hidden])")].filter((c) => c.querySelector("h2")?.checkVisibility()).map((c) => [c.dataset.sectionType!, c.querySelector("h2 button")!.getAttribute("aria-expanded") === "true"])))
 /** the line of a closed head: its words, whether it is one line inside its card, and whether the button is described by it */
 const line = (page: Page, type: string) => page.evaluate((s) => {
