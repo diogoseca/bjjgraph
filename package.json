@@ -1,6 +1,6 @@
 {
   "name": "bjjgraph",
-  "version": "1.437.3",
+  "version": "1.438.2",
   "description": "BJJ knowledge graph and state machine",
   "scripts": {
     "postinstall": "cd source && npm install",
@@ -33,6 +33,8 @@
     "validate:payload": "python3 scripts/check_payload_budget.py",
     "validate:sitemap-dates": "python3 scripts/check_sitemap_dates.py",
     "validate:internal-links": "python3 scripts/check_internal_links.py",
+    "validate:lean-graph": "node scripts/check_lean_graph.mjs",
+    "validate:lean-graph:built": "node scripts/check_lean_graph.mjs --built",
     "validate:build-chains": "python3 scripts/check_build_chains.py",
     "validate:build-shape": "python3 scripts/check_build_fingerprint.py",
     "validate:build-shape:update": "python3 scripts/check_build_fingerprint.py --update",

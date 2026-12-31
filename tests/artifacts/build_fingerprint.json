@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "2e1e5ad8c68ef223bd9b941c0cc442db412ae213",
+   "git_head": "c1ec94845474f62152353878eb02198bfbcee0e5",
    "inputs": {
-    "tree": "fd81cb88c7af6557de90b6b748d3689079f6cb3e"
+    "tree": "f397ff40b6ff48a53e1a665dfd22736c0d89f471"
    },
-   "package_version": "1.437.3",
+   "package_version": "1.438.2",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -73,7 +73,7 @@
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved (its rows, and the counts a file moves by being there: _meta.outside_app plus the rows), and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 19,
+  "count": 20,
   "files": {
    "static/neural/app/belt-art.js": {
     "bytes": 8401,
@@ -92,13 +92,13 @@
     "sha256": "8a26131fee97abe8f1c732e99f4dd5900fda6ab8231d72de36f1d9314f59a0f3"
    },
    "static/neural/app/game-study.js": {
-    "bytes": 78707,
-    "sha256": "3e18458dd5bde48ac9784b7934348a003b1738f6b206f0360c7c5cdf91a9e1bd",
+    "bytes": 78894,
+    "sha256": "317ad47a449d9168df9262a584856fc5e5d550bffb0fbf99dd277d91a6ba71a3",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
-    "bytes": 112379,
-    "sha256": "cf99df867ed334750afc1bc9cf33aa2fb04803446a9b44d77ffea3cd6bf0667e",
+    "bytes": 112596,
+    "sha256": "7e99fc0653d87781058bf582b04c2f2379252b6a00057ce4df8b2463958c1556",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-27167e522b1fc5e364cae951a2d7e1aee68312a3e02af13e8e62f9a287b1e17a.js": {
@@ -109,9 +109,13 @@
     "bytes": 77967,
     "sha256": "ab79c419d2cd979cc4e8a931905cb487de5bb72fc5b97b788d132d9efe09061f"
    },
+   "static/neural/app/graph-data.json": {
+    "bytes": 534312,
+    "sha256": "60ae50852522baf1d19c149259bc433f6cbabb885364941fbf19bcc966a9d75b"
+   },
    "static/neural/app/hand-odds.js": {
-    "bytes": 14253,
-    "sha256": "fc63a4844012b4e7cab8c33305be21f4049e20811e40ceeb1097b28b45f34955"
+    "bytes": 14326,
+    "sha256": "13a64da475e75a6715cd4a03b8f943642f92b5de355ddbbc7fb8c7a1e236b963"
    },
    "static/neural/app/intro-film.js": {
     "bytes": 8425,
@@ -123,15 +127,15 @@
    },
    "static/neural/app/mastery-gold.js": {
     "bytes": 892,
-    "sha256": "ec8f567a6f736239dab612a393d9026a4a3770821fb42b572bf9523cadb58951"
+    "sha256": "e5983d4053e7f9b41e0e0924748d1ee77740f73bc0f3df53471cc90ed32ccd1e"
    },
    "static/neural/app/neural.css": {
     "bytes": 70487,
     "sha256": "b7fd53eccabf7a0de0ffa49824d2ac18a84189431708d43128fb190eba1a60ae"
    },
    "static/neural/app/neural.js": {
-    "bytes": 801756,
-    "sha256": "89725192a7acf4e29d0d102b90bdfed975c847e329675ea795817473bb2638f9",
+    "bytes": 802343,
+    "sha256": "ab52a98f30f4dab300d1ba5570c754821f089a6ef12c9e559c90293409502eac",
     "version_token": "normalised"
    },
    "static/neural/app/opening.js": {
@@ -139,20 +143,20 @@
     "sha256": "93d21a58897507cf6637a727459a44fcd88a2394e91763be57ad99675b9cbbdf"
    },
    "static/neural/app/reader.js": {
-    "bytes": 65368,
-    "sha256": "6214af48a0ebab699108e68a661aa40b80d60d35ecc93518a88349a65e14c562"
+    "bytes": 74278,
+    "sha256": "f0710ee6316aac3d405d3f63baf27f19e560c5c7f0e79738c4059e61a14d5977"
    },
    "static/neural/app/reading.css": {
-    "bytes": 14358,
-    "sha256": "a390b53cf1fb84c39d84144bd6076bc7c1fd2c037bd4c503aac334f0e54cf658"
+    "bytes": 18460,
+    "sha256": "0d3fea77d2abd0bcb65841b5bbb21113d1171d77da76b02a589b8405e7bb0112"
    },
    "static/neural/app/reference.css": {
     "bytes": 15146,
     "sha256": "fdf760b6a9a136ef78ab78a8133e1b77e0a1d0376046c88c1b75502b45fad374"
    },
    "static/neural/app/settings-ui.js": {
-    "bytes": 42705,
-    "sha256": "7912d9247443d1e54bbe0870448913844dd96cb6ded1f8e48f7498551ed1695c",
+    "bytes": 43380,
+    "sha256": "993edfc1f3d093427b86d53b4949576fbf2e1f040b766fec045ab3aa1bc82acb",
     "version_token": "normalised"
    }
   }
@@ -183,7 +187,7 @@
   "gzip": 1,
   "html": 6121,
   "js": 20,
-  "json_opaque": 4990,
+  "json_opaque": 4991,
   "json_semantic": 5,
   "text_opaque": 4604,
   "text_semantic": 7,
@@ -199,13 +203,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5095,
+  "static": 5096,
   "tags": 73
  },
  "census": {
   "article_headings": 89823,
   "article_links": 198973,
-  "files": 15785,
+  "files": 15786,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
@@ -221,7 +225,7 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5095
+  "static_files": 5096
  },
  "distinct_values": {
   "name=description": 4542,

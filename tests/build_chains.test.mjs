@@ -18,7 +18,7 @@ const PR_IF = "${{ !cancelled() && steps.site-build.outcome == 'success' }}"
 const shared = ['node emit.mjs', 'node forward.mjs', 'node share.mjs', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/regenerate_agent_discovery.py', 'python3 scripts/apply_affiliate_ref.py', 'python3 scripts/check_payload_budget.py']
 const PICTURES = 'python3 scripts/place_share_pictures.py'
 const early = ['cd source && python3 ../scripts/check_seo_parity.py --artifact-only && cd ..', PICTURES]
-const extras = ['python3 scripts/check_file_count.py', 'python3 scripts/check_sitemap_dates.py', 'python3 scripts/check_internal_links.py', 'python3 scripts/check_video_items.py --built', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
+const extras = ['python3 scripts/check_file_count.py', 'python3 scripts/check_sitemap_dates.py', 'python3 scripts/check_internal_links.py', 'python3 scripts/check_video_items.py --built', 'node scripts/check_lean_graph.mjs --built', 'python3 scripts/check_systems_payload.py', 'python3 scripts/check_affiliate_surface.py --built', 'python3 scripts/check_analytics_surface.py', 'node scripts/check_analytics_nokey.mjs', 'npm run test:curated']
 function fixture(fn) {
   const root = mkdtempSync(join(tmpdir(), 'build-chains-'))
   mkdirSync(join(root, '.github/workflows'), { recursive: true })
@@ -27,7 +27,7 @@ function fixture(fn) {
     const match = command.match(/python3 (?:\.\.\/)?(scripts\/[^ ]+\.py)/)
     if (match) writeFileSync(join(root, match[1]), 'import sys\n')
   }
-  const pkg = { scripts: { build: shared.join(' && '), 'test:curated': 'node curated.mjs', 'validate:sitemap-dates': 'python3 scripts/check_sitemap_dates.py', 'validate:internal-links': 'python3 scripts/check_internal_links.py', 'validate:video-items:built': 'python3 scripts/check_video_items.py --built' } }
+  const pkg = { scripts: { build: shared.join(' && '), 'test:curated': 'node curated.mjs', 'validate:sitemap-dates': 'python3 scripts/check_sitemap_dates.py', 'validate:internal-links': 'python3 scripts/check_internal_links.py', 'validate:video-items:built': 'python3 scripts/check_video_items.py --built', 'validate:lean-graph:built': 'node scripts/check_lean_graph.mjs --built' } }
   const workflows = Object.fromEntries(['deploy.yaml', 'deploy-dev.yaml'].map(name => [name, { jobs: { deploy: { steps: [
     // production-only, before the build: the promotion rule (PRODUCTION_ONLY in the gate, v1.263.3)
     ...(name === 'deploy.yaml' ? [{ name: 'Promoted commit passed the full suite (gate)', run: PROMOTION }] : []),
@@ -35,13 +35,14 @@ function fixture(fn) {
     { uses: 'cloudflare/wrangler-action@pinned', with: { command: 'pages deploy source/public' } },
   ] } } }]))
   // e2e-full.yml's build job: the PR's own CI build runs the sitemap gate (v1.393.1), the internal-link gate
-  // (v1.411.0, LINKS1) and the video-item gate (v1.416.0, VIDEO) after `site-build`.
+  // (v1.411.0, LINKS1), the video-item gate (v1.416.0, VIDEO) and the lean graph's (v1.438.1) after `site-build`.
   // Kept apart from `workflows`, whose loops below expect a deploy job in every entry.
   const pr = { jobs: { build: { steps: [
     { name: 'Build production site', id: 'site-build', run: 'node emit.mjs' },
     { name: "Sitemap dates are their sources' own, none after the built commit (gate)", if: PR_IF, run: 'npm run validate:sitemap-dates' },
     { name: 'Every internal link leads to a built page (gate)', if: PR_IF, run: 'npm run validate:internal-links' },
     { name: 'Every video item carries its name, thumbnail and upload date (gate)', if: PR_IF, run: 'npm run validate:video-items:built' },
+    { name: 'The lean graph gives the full one back (gate)', if: PR_IF, run: 'npm run validate:lean-graph:built' },
   ] } } }
   function run() {
     writeFileSync(join(root, 'package.json'), JSON.stringify(pkg))
@@ -54,11 +55,11 @@ function fixture(fn) {
 }
 const step = (w, name) => w[name].jobs.deploy.steps.find(s => s.name === 'Build Quartz')
 function red(r, pattern) { assert.equal(r.status, 1, r.output); assert.match(r.output, pattern) }
-// Authored fixture: seven shared commands and ten single-command deploy-only steps.
-// Compare complete lines so 70 cannot satisfy an expected count of 7, nor 100 one of 10.
+// Authored fixture: seven shared commands and twelve single-command deploy-only steps.
+// Compare complete lines so 70 cannot satisfy an expected count of 7, nor 120 one of 12.
 const fixtureChainSummaries = [
-  'deploy.yaml: compared 7 local / 7 deploy steps; 11 required deploy-only gates (11 expanded commands)',
-  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 11 required deploy-only gates (11 expanded commands)',
+  'deploy.yaml: compared 7 local / 7 deploy steps; 12 required deploy-only gates (12 expanded commands)',
+  'deploy-dev.yaml: compared 7 local / 7 deploy steps; 12 required deploy-only gates (12 expanded commands)',
 ]
 function assertChainFixtureCounts(output) {
   const summaries = output.split(/\r?\n/).filter(line => line.includes(': compared '))
@@ -98,10 +99,10 @@ test('chain count control rejects deficient, excess and duplicate summaries', ()
     ['compared 7 local', 'compared 70 local'],
     ['/ 7 deploy', '/ 6 deploy'],
     ['/ 7 deploy', '/ 70 deploy'],
-    ['11 required', '10 required'],
-    ['11 required', '110 required'],
-    ['(11 expanded', '(10 expanded'],
-    ['(11 expanded', '(110 expanded'],
+    ['12 required', '11 required'],
+    ['12 required', '120 required'],
+    ['(12 expanded', '(11 expanded'],
+    ['(12 expanded', '(120 expanded'],
   ]) {
     assert.equal(output.split(before).length - 1, 2, `missing count-control anchor: ${before}`)
     assert.throws(() => assertChainFixtureCounts(output.replaceAll(before, after)), assert.AssertionError)
@@ -473,14 +474,14 @@ test('the publishing tool link made conditional fails as a changed program', () 
 // that gate's cases; drop the order check -> "before the build"; drop the `if`/ignore check -> "unconditional" and
 // "ignored"; drop the job-level check -> "a continue-on-error job"; drop the expansion check -> "expands to something
 // else". NOT guarded: that e2e-full still triggers on pull_request (the reader's R3, left as is).
-test('e2e-full.yml: the PR build runs its three gates once, after the site build', () => fixture(({run}) => {
+test('e2e-full.yml: the PR build runs its four gates once, after the site build', () => fixture(({run}) => {
   const r = run(); assert.equal(r.status, 0, r.output)
-  assert.match(r.output, /^e2e-full\.yml: 3 PR build gate\(s\) after 'site-build': python3 scripts\/check_sitemap_dates\.py, python3 scripts\/check_internal_links\.py, python3 scripts\/check_video_items\.py --built$/m)
+  assert.match(r.output, /^e2e-full\.yml: 4 PR build gate\(s\) after 'site-build': python3 scripts\/check_sitemap_dates\.py, python3 scripts\/check_internal_links\.py, python3 scripts\/check_video_items\.py --built, node scripts\/check_lean_graph\.mjs --built$/m)
 }))
-for (const [script, file] of [['validate:sitemap-dates', 'check_sitemap_dates\\.py'], ['validate:internal-links', 'check_internal_links\\.py'], ['validate:video-items:built', 'check_video_items\\.py --built']]) {
+for (const [script, file, runs = 'python3'] of [['validate:sitemap-dates', 'check_sitemap_dates\\.py'], ['validate:internal-links', 'check_internal_links\\.py'], ['validate:video-items:built', 'check_video_items\\.py --built'], ['validate:lean-graph:built', 'check_lean_graph\\.mjs --built', 'node']]) {
   const gateStep = (pr) => pr.jobs.build.steps.find(s => String(s.run).includes(script))
   const take = (pr) => pr.jobs.build.steps.splice(pr.jobs.build.steps.indexOf(gateStep(pr)), 1)[0]
-  const named = (text) => new RegExp(text.replaceAll('GATE', `python3 scripts\\/${file}`))
+  const named = (text) => new RegExp(text.replaceAll('GATE', `${runs} scripts\\/${file}`))
   test(`e2e-full.yml: without ${script} is red`, () => fixture(({pr,run}) => {
     take(pr); red(run(), named('PR build gate GATE must run exactly once; found 0'))
   }))

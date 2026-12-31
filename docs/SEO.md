@@ -197,8 +197,10 @@ counted. Pinned by `e2e/journeys/answer-given.spec.ts`; `neural_cloze_done` by `
 | Event | Trigger |
 |-------|---------|
 | `neural_section_seen` | Once a visit (a load of the page), the first time an article's sections stand in the window for a second: 60 px of them, the first one's head. By a scroll, or at once where they are on the first screen |
+| `neural_sections_drawn` | Once a browser, while the sections' own test runs (v1.438.0; off as shipped, `NG_SECTIONS_WINNER` in `sections-look.src.js`): when an article's sections come onto the screen, by a scroll or after a second where they stand there as the page opens. `group` (`today` or `new`), `loaded` (compare only `true`), `view` (`phone` up to 640 px, else `wide`), `node_type`; with `loaded` also `$feature/sections`, for PostHog's Experiments. From then on every event carries `sections`, the group, and `sections_own: true` once somebody has chosen a look, here or on another device of the account: leave those out of a comparison |
+| `neural_sections_chosen` | Each time somebody chooses how sections close: `to` (`original`, `accordion`, `new`, or `auto`, which gives the choice back), `how` (`address`, `settings`), `group` (empty for a browser never drawn) |
 
-It carries `node_type` (`positions`, `transitions`, `submissions`, `principles`, `learning` or `systems`) and nothing else: no place, no
+`neural_section_seen` carries `node_type` (`positions`, `transitions`, `submissions`, `principles`, `learning` or `systems`) and nothing else: no place, no
 address, no scroll depth. Counted by browser and day it says how many people get as far as the text. A legal page sends none. Written in
 `seeSection` (`neural/src/reader.src.js`); pinned by `e2e/journeys/section-seen.spec.ts`.
 

@@ -310,6 +310,9 @@ test('actual worker certifies one controlled GI Triangle cap9 count8 comparison 
   expect(net.workers.filter(studyWorker)).toHaveLength(1);
   expect(net.requested.filter(url => isSharedCoreRequest(url, sharedCore)).length, 'real study startup requested this build core').toBeGreaterThan(coreRequestsBeforeCompare);
   expect(net.requested.some(url => /\/mdp\/manifest-[a-f0-9]{64}\.json/.test(url))).toBe(true);
+  // v1.438.1: the study's worker reads the graph file the page has fetched already (the lean one), never the full one beside it
+  const graphs = net.requested.map(url => new URL(url).pathname).filter(path => path.endsWith('/graph-data.json'));
+  expect(graphs, 'the page, then the worker').toEqual(['/static/neural/app/graph-data.json', '/static/neural/app/graph-data.json']);
   expect(receipt.declaration).toEqual({ mode: 'current-position', targets: { kind: 'sharp-refresh', deckKeys: ['Mount|Top'] } });
   expect(receipt.state.sourceProvenance.starts.scope).toBe('current-position');
   const evidence = receipt.state.evidence;

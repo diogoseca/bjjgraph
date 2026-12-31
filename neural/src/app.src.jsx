@@ -152,6 +152,11 @@ const NG_LIGHT_IN_MS = 250, NG_LIGHT_OUT_MS = 400;
 //   settle   OPP1-R1 (the ruling): a reward notice held through his turn shows this long after the hand, or after his next
 //            exchange if he presses first
 const NG_SWEPT = 0.45;   // how long a roll's verdict stays on its gauge, in seconds
+// AN ADDRESS THAT SAYS HOW SECTIONS CLOSE (`?sections=…`, v1.438.0): the moment and the word, and nothing else of the address (a sign-in may come back with more in it), are noted
+// before anything else runs, for the reader's file to take in whenever it comes,
+// on this page or on the next (sections-look.src.js): the front page may be left long before it. Whose word it is the owner's host adds as the app starts
+// (progress-owner.src.js, at its `bind`): it counts for nobody else, and only where nothing later has been chosen. Not on a reload or a step back, which open nothing afresh.
+try { const w = /[?&]sections=\w+/.exec(location.search); if (w && !performance.navigation.type) localStorage.bjj_sections_asked = Date.now() + w[0]; } catch (e) { /* refused: the page itself still takes it in */ }
 const NG_CHAIN = { in: 0.25, out: 0.6, leg: 1.0, dim: 0.22, back: 0.45, settle: 1.2 };
 const NG_MAP_MARKS = { gold: { r: 240, g: 192, b: 90 }, goldA: 0.95, borderA: 0.87, line: 1, borderK: 0.32, borderMin: 1.2, borderMax: 2.2, inFrom: 2.4, inFull: 3.2 };
 // The videos row's fade, in units of the ONE token it is sized from: the card's side padding, measured
@@ -1326,7 +1331,7 @@ class Component extends DCLogic {
     // PRESSING PLAY ALSO ENDS A BACKGROUND DISMISSAL, and flies back to the node you chose.
 
     this.paused = p;
-    if (p) this.pauseTimers(); else this.resumeTimers();
+    if (p) this.pauseTimers(); else { this.resumeTimers(); if (this._chainOpen()) this._chainArticle(true); }   // (his turn goes on: who read in it had the page back, reader.src.js)
     if (this.endZoom) this._endBoard(!p);   // the round's end: the board away only while its timer runs (`_endBoard`)
     // The option countdown bars need nothing here since v1.114.1: they are no longer CSS
     // animations but a width written by `_tickDecision`, which is `gdt`-driven — so a paused
@@ -1910,6 +1915,8 @@ class Component extends DCLogic {
       });
     };
     this._on(document, "click", this._onAffiliateClick);
+    // a middle press opens the link too, and is no `click`; the right button's `auxclick` only asks for the menu
+    this._on(document, "auxclick", (e) => { if (e.button === 1) this._onAffiliateClick(e); });
     try { if (typeof NGSound !== "undefined") this.sound = new NGSound(this); } catch (e) { /* silent app */ }
     this.updateAccountUI();  // local-only play: the banner and the Offline chip first, then one re-verify attempt
     this._initAuth();     // signed-in? real identity + merge-on-pull cloud sync (facade-gated)
@@ -1943,9 +1950,10 @@ class Component extends DCLogic {
         // reachable only from a dev server, describing a shape the app now builds itself. The
         // fork, its dev-serve route and its generator are gone, and since v1.158.1 so is `?dual=`
         // itself — the pair is unconditional. See the pair block in `ingest`.
-        // NB the bare `fetch("graph-data.json"` literal below is REWRITTEN by build.mjs to prefix
-        // __NEURAL_DATA_BASE; it must survive verbatim or the build throws by design.
-        const r = await fetch("graph-data.json");
+        // THE LEAN FILE FIRST, THEN THE FULL ONE, AND SO ON (v1.438.1). app/graph-data.json is the same graph with nothing said twice
+        // (scripts/_wire_links.py `lean_graph`), made for this app alone. The full file keeps its name and its shape for everything else that
+        // reads it, an app of before the deploy among them, and is asked for here only where the lean one does not come (e2e/journeys/lean-graph.spec.ts).
+        const r = await fetch(this._dataBase() + (attempt & 1 ? "" : "app/") + "graph-data.json");
         if (this.__ngDestroyed || (typeof this._progressCurrent === "function" && !this._progressCurrent())) return;
         if (r.ok) {
           const bytes = await r.arrayBuffer();
@@ -2353,6 +2361,8 @@ class Component extends DCLogic {
     const TO_TAB = Array.isArray(data.toTab) ? data.toTab : null;
     const _to = (v) => (TO_TAB && typeof v === "number" ? (TO_TAB[v] || null) : v);
     const RESULT_WORD = { s: "success", f: "failure", c: "counter" };
+    // The lean file says a strength and its opposite once (`sa`, v1.438.1); from here on every node has its pair. The full file has no `sa`.
+    if (data.nodes.some((n) => "sa" in n)) ngWireStrength(data.nodes);
     for (const n of data.nodes) {
       const c = n.cal;
       if (c && Array.isArray(c.outcomes)) {
@@ -9849,6 +9859,7 @@ class Component extends DCLogic {
       // nothing at all (`empty`: no row, or the migration's {}). A cloud holding anything, empty settings included, is an account
       // that exists: it is given no choice at any mount or reload, so a plain reload never changes an account made before this.
       this._joinGuestPractice(empty);
+      this._sectionsLook?.give();   // v1.438.0: how a guest's sections close (sections-look.src.js)
       this._saveProgress();         // persist verified merge; then push only if the merge differs from what the cloud gave
       // CARD1-S3: after the pull, never before it. A pull that brought in September rows this copy did not hold (another
       // device's, a guest's joined) makes the carry pending at once, so answers given before the next decision cannot hide it
@@ -23977,13 +23988,17 @@ class Component extends DCLogic {
   /** THE ARTICLE STEPS BACK (OPP1, S4; the orchestrator's ruling 3, (a)): from his miss until he can act, the article under
    *  the map is still the page he pressed from, so it is dimmed (NG_CHAIN.dim), never swapped: an opponent's move's own page
    *  is written for its canonical origin and would mislead, and a page that changes twice in a few seconds is noise. Set
-   *  inline on the reader's article, head and contents (no deferred CSS); the reader keeps every input. */
+   *  inline on the reader's article, head and contents (no deferred CSS); the reader keeps every input. Whoever reads in his turn stops the game
+   *  and has the page at full strength until it goes on (v1.438.0: the reader's own first press, and `setPaused`), as has a row or a control in focus by key
+   *  (reading.css). */
   _chainArticle(on) {
     const r = this._readerEl; if (!r) return;
     if (on) r.setAttribute("data-ng-step-back", ""); else r.removeAttribute("data-ng-step-back");
     // inline, on the reader's own elements, which nothing else styles inline this way (so removing what this set restores
     // them, CLAUDE.md 6.1's `style.x = ""` trap does not apply); 0.3 s, none under reduced motion
-    for (const el of r.querySelectorAll(".ng-reader-article, .ng-reader-head, .ng-reader-toc")) {
+    // (the list of contents stands on the wrap beside the page, not in it: looked for inside, it was never dimmed until v1.438.0. Its scroll tie is an
+    // `animation` of its transform, which this leaves alone)
+    for (const el of [this._readerTocEl, ...r.querySelectorAll(".ng-reader-article, .ng-reader-head")]) if (el) {
       if (on) { el.style.transition = this._reducedMotion() ? "" : "opacity .3s ease"; el.style.opacity = String(NG_CHAIN.dim); }
       else { el.style.removeProperty("opacity"); }
     }

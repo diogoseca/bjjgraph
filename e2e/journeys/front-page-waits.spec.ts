@@ -93,13 +93,15 @@ for (const s of [PHONE, TALL, PC]) test.describe(`${s.width}x${s.height}`, () =>
   })
 
   test("PRESS: the button starts the roll as it always began, once, and Back leads to the opening, Forward to the place", async ({ page }) => {
-    await open(page); const rest = await page.evaluate(() => { const c = (window as W).__cams.at(-1); return [c.cx, c.cy, c.vw] }), m = await middle(page)
+    await open(page); await expect.poll(() => page.evaluate(() => { const z = (window as W).__cams.slice(-20); return z.length === 20 && z.every((c: W) => c.on && Math.abs(c.vw / z[0].vw - 1) + Math.hypot(c.cx - z[0].cx, c.cy - z[0].cy) / c.vw < 1e-5) }), { message: "premise: the map rests, its button on it" }).toBe(true)
+    const rest = await page.evaluate(() => { const c = (window as W).__cams.at(-1); return [c.cx, c.cy, c.vw] }), m = await middle(page)
     await press(page, m, s.touch); await page.waitForTimeout(60); await press(page, m, s.touch)   // two quick presses
     await hand(page); expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "button"]])
     const there = await state(page); expect(there).toMatchObject({ paused: false, up: false }); expect(there.path).toMatch(/^\/Positions\//)
     // FLIGHT: it begins where the map rested. How far the resting map's middle goes from the last picture before the press to the first of the zoom, and
-    // to the next (share of the window's short side): the zoom sets off gently, so a step there is the camera put somewhere else (0.12 without `x`, `y`)
-    const steps = await page.evaluate((rest) => { const w = window as W, C = w.__cams, from = C.findIndex((c: W) => !c.on), W = innerWidth, H = innerHeight, p = (c: W) => [(rest[0] - c.cx) * W / c.vw, (rest[1] - c.cy) * W / c.vw]
+    // to the next (share of the window's short side): the zoom sets off gently, so a step there is the camera put somewhere else (0.12 without `x`, `y`). (The map
+    // may be drawn, and be on its way in, before the button's file has come: the press is where the button goes, not the first picture without it)
+    const steps = await page.evaluate((rest) => { const w = window as W, C = w.__cams, from = C.findIndex((c: W, i: number) => i && C[i - 1].on && !c.on), W = innerWidth, H = innerHeight, p = (c: W) => [(rest[0] - c.cx) * W / c.vw, (rest[1] - c.cy) * W / c.vw]
       return [0, 1].map((i) => { const [a, b] = [C[from - 1 + i], C[from + i]].map(p); return Math.hypot(a[0] - b[0], a[1] - b[1]) / Math.min(W, H) }) }, rest)
     expect(Math.max(...steps), `FLIGHT: no jump (${steps.map((v: number) => v.toFixed(3))})`).toBeLessThan(0.05)
     await page.goBack(); await stands(page, "Back: the opening again"); await page.waitForTimeout(400)   // (a press left waiting would start its roll in the next frame)
@@ -266,11 +268,14 @@ test.describe("the later file, the setting, the start and the introduction", () 
 const tap = async (page: Page, sel: string, touch: boolean) => { const b = (await page.locator(sel).first().boundingBox())!; await press(page, { x: b.x + b.width / 2, y: b.y + b.height / 2 }, touch) }
 const elsewhere = (page: Page, from = "/") => expect.poll(async () => (await state(page)).path, { message: "premise: another page", timeout: 20_000 }).not.toBe(from)
 const read = async (page: Page) => { await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._readerIntent && a._reader?.root.dataset.readerReady === "true" }), { message: "premise: its page is read", timeout: 20_000 }).toBe(true); await page.waitForTimeout(300) }
+/** the camera stands: two looks 700 ms apart see the same picture. (Pressed while it flew to a place, some 260 px in 60 ms, a bare point of the map had a dot under it by then) */
+const stood = async (page: Page) => { let was = [NaN, NaN, NaN]; await expect.poll(async () => { const now = await page.evaluate(() => { const { cx, cy, vw } = (window as W).__neural.cam; return [cx, cy, vw] }), same = now.every((v, i) => Math.abs(v - was[i]) < now[2] * 1e-4); was = now; return same }, { message: "premise: the camera has come to rest", intervals: [700], timeout: 20_000 }).toBe(true) }
 const OUT: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
   "a search": async (p, t) => { await tap(p, ".ng-search", t); await p.waitForTimeout(400); await p.keyboard.type("armbar from mount"); await p.waitForTimeout(500); await p.keyboard.press("Enter"); await elsewhere(p); await read(p) },
   "a dot": async (p, t) => { await press(p, await spot(p, true), t); await elsewhere(p); await hand(p); await p.waitForTimeout(600) },
   "a link": async (p, t) => {
     await OUT["a dot"](p, t); const was = (await state(p)).path
+    await expect(p.locator('#neural-root [data-reader][data-reader-ready="true"]'), "premise: its article is there (seconds after the hand, on a busy machine)").toBeVisible({ timeout: 30_000 })
     await p.evaluate(() => { const a = [...document.querySelectorAll<HTMLAnchorElement>("#neural-root [data-reader] a[href]")].find((e) => /^\/(Positions|Transitions|Submissions)\/./.test(new URL(e.href).pathname) && !new URL(e.href).pathname.startsWith(location.pathname.split("/").slice(0, 3).join("/")) && e.checkVisibility())!; a.dataset.on = "link"; a.scrollIntoView({ block: "center" }) })
     await p.locator("[data-on=link]").click(); await elsewhere(p, was); await read(p)
   },
@@ -281,7 +286,7 @@ const HOME: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
   Back: (p) => p.goBack({ waitUntil: "commit" }), Forward: (p) => p.goForward({ waitUntil: "commit" }), Esc: (p) => p.keyboard.press("Escape"),
   // (a search leaves a phone's drawer open over its page: the strip of map beside it closes the drawer, as ever, and the next press is the map's)
   "a press on the map": async (p, t) => { const over = () => p.evaluate((t) => t && (window as W).__neural.deckShown, t); if (await over()) { await press(p, { x: p.viewportSize()!.width - 14, y: 300 }, t); await expect.poll(over, { message: "premise: the drawer closed" }).toBe(false); await p.waitForTimeout(600) }
-    const at = await spot(p, false); await p.evaluate(() => { const w = window as W; w.__got = null; addEventListener("pointerdown", (e) => { w.__got = w.__neural._onMap(e.target) ? "the map" : String((e.target as W).className || (e.target as W).tagName) }, { capture: true, once: true }) })
+    await stood(p); const at = await spot(p, false); await p.evaluate(() => { const w = window as W; w.__got = null; addEventListener("pointerdown", (e) => { w.__got = w.__neural._onMap(e.target) ? "the map" : String((e.target as W).className || (e.target as W).tagName) }, { capture: true, once: true }) })
     await press(p, at, t); expect(await p.evaluate(() => (window as W).__got), "premise: who got the press").toBe("the map") }, "the logo": (p, t) => tap(p, ".ng-logo", t),
 }
 /** out, then the ways back; `pc`: on a computer too */

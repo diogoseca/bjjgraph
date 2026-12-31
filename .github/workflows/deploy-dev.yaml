@@ -262,6 +262,12 @@ jobs:
       - name: Every video item carries its name, thumbnail and upload date (gate)
         run: python3 scripts/check_video_items.py --built
 
+      # LEAN GRAPH (v1.438.1): the app fetches app/graph-data.json, made from graph-data.json with nothing said twice. The full
+      # file is built again from the served copy and compared node by node; missing, older or different is red.
+      # Deploy-only beside the links gate (scripts/check_build_chains.py); e2e-full.yml runs it on the PR's own build.
+      - name: The lean graph gives the full one back (gate)
+        run: node scripts/check_lean_graph.mjs --built
+
       # Every displayed placeholder fails, with or without a configured ref.
       - name: Systems payload gate (dead highlights + dead affiliate links)
         env:

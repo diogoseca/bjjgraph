@@ -235,7 +235,7 @@ crawlable-surface ratchet · `validate:sitemap-dates` the built sitemap's `<last
 source's date in Git, none after HEAD or the clock, ≥99% dated; and `sitemap-index.xml`'s files, one per family
 (`regenerate:sitemaps`), add up to `sitemap.xml` (both deploys, e2e-full) ·
 `validate:internal-links` every link and JSON-LD address of the built site reaches its page, 0 dead
-(both deploys, e2e-full) ·
+(both deploys, e2e-full) · `validate:lean-graph`(`:built`) ·
 `validate:headers` cache/security headers · `validate:redirect-limits` the built `_redirects`
 through an exact port of Cloudflare's parser (it loads 100 wildcard rules, and every rule after
 the first wildcard counts as one), plus the category table the middleware bundles and answers first;
@@ -258,7 +258,7 @@ ruleset mask or is named in `tests/artifacts/ruleset_surfaces.json` with a reaso
 `validate:page-sources` no page outlives its source, no address its page ·
 **`validate:claudemd`** this file's own char ratchet and reference integrity.
 
-**The corpus census.** Corpus sizes are hard-coded across specs as tripwires, on purpose. `tests/corpus_census.test.mjs` computes every one of them from the wire (~0.5s, no browser) and fails naming EVERY stale literal at once with `file:line` and `old -> new`; `npm run census:update` rewrites them. Mark a new literal with a trailing `// census:<key>` comment — the line must carry exactly one number outside strings, or the scan refuses it rather than guessing. **This runs in `test:units`, so it fires on a push to dev** — which is the whole point: a push to dev runs no Playwright, so before the census a content change met its stale e2e literals one at a time, a deploy later. That happened twice (v1.155.2, v1.158.1).
+**The corpus census.** Corpus sizes are hard-coded across specs as tripwires, on purpose. `tests/corpus_census.test.mjs` computes every one of them from the wire (~0.5s, no browser) and fails naming EVERY stale literal at once with `file:line` and `old -> new`; `npm run census:update` rewrites them. Mark a new literal with a trailing `// census:<key>` comment — the line must carry exactly one number outside strings, or the scan refuses it rather than guessing. **This runs in `test:units`, so it fires on a push to dev** — which is the whole point: a push to dev runs no Playwright, so before the census a content change met its stale e2e literals one at a time, a deploy later.
 
 **Regenerate** — `regenerate` runs the full chain: `issues → json → explode → migrate:ruleset →
 validate:graph (gate) → md → hubs → votes → graph → explorer → neural`. Each runs alone too; `regenerate:json` is the costly

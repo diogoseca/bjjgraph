@@ -7,6 +7,7 @@ import { resolve } from "node:path";
 import { buildStudyBundles } from "./study-bundles.mjs";
 import { buildGameWorkerCore } from "./worker-core.mjs";
 import { handOddsWays } from "./hand-odds-ways.mjs";
+import { leanGraphFault } from "./lean-graph.mjs";
 
 const digest = (bytes) => createHash("sha256").update(bytes).digest("hex");
 const stable = (v) => v && typeof v === "object"
@@ -75,6 +76,15 @@ export async function buildGameBundles({ root, build }) {
       adapterHash: provenance.lawHashes.adapter })),
   };
   const graph = JSON.parse(readFileSync(resolve(data, "graph-data.json"), "utf8"));
+  // THE FILE THE APP FETCHES is the lean copy (v1.438.1), and the app hashes what it fetched. The full file stays the graph's name everywhere; whoever
+  // asks "is the live graph the one my sums were made from" is given both hashes, the lean one bound here to the full one it must read back to.
+  // It lies in neural/dist, which fills the app's folder; a dist that was emptied, or is of another emit, gets the served tree's copy.
+  const tried = [dist, resolve(data, "app")].map((folder) => {
+    try { const bytes = readFileSync(resolve(folder, "graph-data.json")); return { bytes, ...leanGraphFault(graph, JSON.parse(bytes)) }; } catch (e) { return { fault: e.code || e.message }; }
+  }), lean = tried.find((copy) => !copy.fault)?.bytes;
+  if (!lean) throw new Error("game-bundles: no lean copy of graph-data.json (neural/dist: " + tried[0].fault + "; static/neural/app: " + tried[1].fault + "); run npm run regenerate:neural");
+  mkdirSync(dist, { recursive: true });
+  writeFileSync(resolve(dist, "graph-data.json"), lean);
   if (typeof graph.evFrame !== "string" || !Array.isArray(graph.evLam)
     || manifest.variants.some(v => !graph.evLam.includes(v.lossAversion))) {
     throw new Error("game-bundles: emitted opponent frame/lambda selectors missing");
@@ -107,16 +117,16 @@ export async function buildGameBundles({ root, build }) {
   const core = await buildGameWorkerCore({root,build,joinSources,common,expected});
   // Serial builds share one caller-owned memory reservation.
   // THE HAND'S WIN CHANCES, asked for beside the graph (hand-odds.src.js): the sum, where the ways out of every finish lead, and the graph
-  // file they were read from; on another graph file the app shows no win chance.
+  // file they were read from, by its two hashes (the full file's, the lean copy's); on another graph file the app shows no win chance.
   const ways = handOddsWays(data), law = /^const NG_HAND_ODDS_KNOWLEDGE = \{([^}]*)\};$/m.exec(readFileSync(resolve(root, "neural/build/build.mjs"), "utf8"));
   const given = (law?.[1] || "").split(",").map(k => k.trim()), used = new Set([...readFileSync(resolve(src, "hand-odds.src.js"), "utf8").matchAll(/\bK\.(ngKnowledge\w+)/g)].map(m => m[1]));
   if (!used.size || given.length !== used.size || given.some(k => !used.has(k))) throw new Error("game-bundles: hand-odds uses " + [...used] + ", build.mjs gives " + given);
   await build({ ...common, stdin: { contents: 'export { ngHandOdds } from "./hand-odds.src.js";\nexport const NG_ODDS_WAYS = ' + JSON.stringify(ways.text)
-    + ', NG_ODDS_GRAPH = "' + provenance.graphHash + '";\n', resolveDir: src, sourcefile: "hand-odds.js" },
+    + ', NG_ODDS_GRAPH = "' + provenance.graphHash + " " + digest(lean) + '";\n', resolveDir: src, sourcefile: "hand-odds.js" },
     target: "es2020", format: "esm", outfile: resolve(dist, "hand-odds.js") });
   await build({ ...common, entryPoints: [resolve(src, "gameplan.src.js")],
     target: "es2020", format: "esm", outfile: resolve(dist, "gameplan.js") });
-  const study = await buildStudyBundles({ root, build, common, expected, runtimeBuild, joinSources, computation, core });
+  const study = await buildStudyBundles({ root, build, common, expected, runtimeBuild, joinSources, computation, core, lean });
   const files = ["hand-odds.js", "gameplan.js", ...study.files, core.file];
   const receipt = { version: 1, sharedCore: { file: core.file, sha256: core.sha256, bytes: core.bytes, sourceKey: core.sourceKey, sourceHashes: core.sourceHashes }, expected, study: study.config, manifestHash: runtimeBuild.manifestHash,
     files: Object.fromEntries(files.map(file => { const bytes = readFileSync(resolve(dist, file));

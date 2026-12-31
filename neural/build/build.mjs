@@ -152,7 +152,6 @@ let app = readFileSync(R("src/app.src.jsx"), "utf8");
 // when EVERY rule missed, so a rule going stale was invisible: it took a 15-test cold-start
 // failure and an audit to find. A rewrite that cannot fire is a lie about what the bundle does.
 const FETCH_REWRITES = [
-  ['fetch("graph-data.json"', 'fetch((window.__NEURAL_DATA_BASE||"")+"graph-data.json"'],
   ['fetch("curriculum.json"', 'fetch((window.__NEURAL_DATA_BASE||"")+"curriculum.json"'],
 ];
 for (const [from] of FETCH_REWRITES) {
@@ -528,7 +527,8 @@ await build({
 // v1.434.0: filmLayout to _readerMayFocus came from app.src.jsx, where only the reader called them; the last three are the line above the cards.
 // v1.430.13: the names from wallAt on pay for `turn` (an article stands under its own place's name).
 // v1.435.8: `extract` left the list, for the app wraps it (`_ownHead`); wallPress pays for it.
-const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|filmed|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow|wallAt|unwalling|paintPart|partClosed|openedFor|metered|meterAct|filmLayout|_landFilmMoved|_referenceLanded|_referenceArrives|_readerMayFocus|startHere|startLine|accountHere|wallPress|askedSect|askedY|freeSect)$/;
+// v1.438.0: pressHead and jumpRow, the looks that fold. Never `jump` or `relook`, which a spec and Settings read.
+const READER_ONLY_PROPS = /^(?:teaseDrop|mediaSlot|sortColumns|readingInteraction|gameHomes|renderSerial|tileSizer|pageArticle|leadCells|placeTop|gridW|gameKey|selecting|seating|gameInput|referenceClips|lightReference|highlightReference|syncSections|mediaOrigin|gamePage|splitSections|syncIndex|mediaNext|readingOrder|chromeActive|partEl|roleLinks|ownsMedia|indexBest|held|heldAt|heldY|filmed|noticeMap|noticeHome|noticeHeld|holdNotice|armNotice|leaveNotice|closeNotices|dropNotice|undoNotice|dropNotices|swallowing|shields|moveIds|relatedPrinciples|principleWhy|principleLinks|lateLinks|linkSource|tocRow|wallAt|unwalling|paintPart|partClosed|openedFor|metered|meterAct|filmLayout|_landFilmMoved|_referenceLanded|_referenceArrives|_readerMayFocus|startHere|startLine|accountHere|wallPress|askedSect|askedY|freeSect|pressHead|jumpRow)$/;
 await build({
   entryPoints: [R("src/reader.src.js")], bundle: true, format: "esm", target: NG_BUNDLE_TARGET,
   minify: true, mangleProps: READER_ONLY_PROPS, legalComments: "none", charset: "utf8", outfile: R("dist/reader.js"), logLevel: "info",

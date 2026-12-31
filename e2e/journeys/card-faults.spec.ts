@@ -337,11 +337,15 @@ const ask = (page: Page) => page.evaluate(() => { const a = (window as W).__neur
  *  while its marks are still being read (two decks can share a question, so not only from the last card): there › is never pressed */
 async function leave(page: Page, touch: boolean, right: boolean) {
   const spot = async () => JSON.stringify([await page.evaluate(() => (window as W).__neural._session.idx), await ask(page)]), was = await spot(), g = (await front(page)).graded
+  // what a red of "the answer took" says of itself: the count takes each question once a day, so 4 that stay 4 are a press that never reached the
+  // app (no answer more graded) or a question two decks share, answered in both (one more graded, and the card another)
+  const seen = () => page.evaluate(() => Object.keys((window as W).__neural._knowledgeAttempts || {}).length), before = [await seen(), await front(page)] as const
   const key = await page.evaluate(() => { const s = (window as W).__neural._session; return s.keys[s.idx] as string })
   if (right) {
     await expect(page.locator(OPT).first(), "premise: the card asks multiple choice").toBeVisible({ timeout: 30_000 })
     await answer(page, true, touch)
-    await expect.poll(async () => (await front(page)).graded, { message: "premise: the answer took" }).toBeGreaterThan(g)
+    try { await expect.poll(async () => (await front(page)).graded, { message: "premise: the answer took" }).toBeGreaterThan(g) }
+    catch (e) { throw new Error(`premise: the answer took. Answers graded ${before[0]} -> ${await seen()} (the same: the press was lost; one more: a question already counted today). The card before ${JSON.stringify(before[1])}, after ${JSON.stringify(await front(page))}\n${(e as Error).message}`) }
   }
   if (!right || !(await page.evaluate((k) => { const a = (window as W).__neural; return a._sessionRowDone(a._session, k) }, key))) {
     await expect(page.locator(`${BAR} .mn`), "premise: the bar holds the ask's ›").toBeVisible({ timeout: 30_000 })

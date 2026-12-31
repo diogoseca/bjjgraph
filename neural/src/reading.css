@@ -22,7 +22,7 @@
 .ng-reader[data-takes-touch] { pointer-events:auto; }
 [data-takes-touch]>.ng-reader-ground { display:block;position:sticky;top:0;z-index:-1;overflow:clip;touch-action:none;-webkit-user-select:none;user-select:none; }
 .ng-reader-ground>i { position:absolute;left:0;cursor:pointer; }
-.ng-reader[hidden],.ng-reader [hidden] { display:none!important; }
+.ng-reader[hidden],.ng-reader [hidden]:not([hidden=until-found]) { display:none!important; }
 .ng-reader-game { position:relative;pointer-events:none;overflow-x:clip; }
 .ng-reader-game>:is([data-reader-game-part=card],[data-reader-game-part=hand],.ng-reader-closed-part) { pointer-events:auto; }
 .ng-reader-game>[data-reader-game-part=card] { touch-action:pan-y; }
@@ -80,11 +80,50 @@
 .ng-section-card[data-section-type=videos] .ng-section-title { display:none; }
 .ng-reader .ng-reader-closed-part [data-game-open] { width:100%;height:auto;min-height:44px;padding:0 12px;color:#a8b0c2;font:var(--label); }
 .ng-reader .ng-reader-closed-part [data-game-open]:hover { color:#dbe2f0; }
+/* v1.438.0, the looks that fold (reader.src.js, `dress`): the whole head is the press; an arrow at its right end turns as the section closes; a closed section is
+   its head. A video that is open names no head: there the press is the corner alone, as the ✕ is. */
+.ng-reader [data-fold]>[data-section-toggle] { position:absolute;inset:0;display:block;width:100%;height:100%;transform:none;border-radius:14px; }
+.ng-reader [data-fold]>[data-section-toggle]:hover { background:#ffffff0a; }
+.ng-reader [data-fold]>[data-section-toggle]:active { background:#ffffff12; }
+.ng-reader [data-fold]>[data-section-toggle]:focus-visible { outline:2px solid #9fb4ff;outline-offset:-3px; }
+.ng-reader [data-fold] .ng-section-x { position:absolute;right:16px;top:calc(50% - 12px);display:grid;background:none;transition:transform .2s ease; }
+[data-fold] .ng-section-x::before,.ng-reader-closed-part[data-fold] [data-game-open]::after { content:"";width:8px;height:8px;border:solid;border-width:0 1.7px 1.7px 0;transform:translateY(-2px) rotate(45deg); }
+/* ([data-fold] in both: today's cross has the same class, and stood upside down) */
+:not([data-collapsed=true])>[data-fold] .ng-section-x { transform:rotate(180deg); }
+[data-collapsed=true]>[data-fold] .ng-section-title { display:flex; }
+.ng-reader [data-section-type=videos]:not([data-collapsed=true]) [data-fold]>[data-section-toggle] { inset:0 0 auto auto;width:44px;height:44px;border-radius:0 0 0 8px; }
+.ng-reader .ng-section-card>.ng-section-body[hidden=until-found] { height:0;padding:0;overflow:clip; }
+.ng-reader .ng-reader-closed-part[data-fold] { background:#141b2b;border-radius:16px;box-shadow:var(--section-shadow);overflow:clip; }
+.ng-reader .ng-reader-closed-part[data-fold] [data-game-open] { position:relative;padding:0 52px 0 var(--reader-unit);letter-spacing:.08em;text-transform:uppercase; }
+.ng-reader [data-fold] .ng-section-closed { width:100%;gap:12px; }
+[data-fold] .ng-section-closed::before,[data-fold] .ng-section-closed::after { content:"";flex:1;height:1px;background:#414c68; }
+[data-fold] .ng-section-closed::before { flex-basis:calc(52px - var(--reader-unit)); }
+.ng-reader-closed-part[data-fold] [data-game-open]::after { position:absolute;right:24px;top:16px;color:#8b97b0; }
+.ng-reader [data-fold] .ng-section-eye { display:none; }
+.ng-reader-room { clear:both; }
+/* `new`: a closed head's one line (section-line.src.js) under its name, and on a phone the row of the sections' names, 44px, at the pane's top. The map's
+   own search floats over the pane's top left corner, so the names begin right of it. */
+.ng-section-card>h2[data-sum] { flex-wrap:wrap;padding-bottom:12px; }
+.ng-section-sum { order:1;flex:0 0 100%;box-sizing:border-box;margin:2px -38px 0 0;overflow:hidden;color:#b4bdd3;font:500 13px/18px "Plus Jakarta Sans",sans-serif;text-align:center;text-overflow:ellipsis;white-space:nowrap; }
+.ng-section-card>h2[data-sum] .ng-section-title { flex-basis:60%;min-height:32px; }
+.ng-reader h2[data-sum] .ng-section-x { top:10px; }
+.ng-jump { display:none; }
+@media(max-width:640px) {
+  .ng-jump { position:sticky;top:0;z-index:7;display:flex;height:44px;margin:0 -12px 10px;background:#0e1220;border-bottom:1px solid #232c44;pointer-events:auto; }
+  [data-sections=new] { scroll-padding-top:50px; }
+  .ng-jump-in { position:relative;flex:1;display:flex;min-width:0;margin-left:52px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none; }
+  .ng-reader .ng-jump button { position:relative;flex:none;min-height:44px;margin:0;padding:0 9px;border:0;border-radius:0;background:none;box-shadow:none;color:#9aa5bf;font:500 13px/1 "Plus Jakarta Sans",sans-serif;white-space:nowrap; }
+  .ng-reader .ng-jump [data-closed] { color:#7480a0; }
+  .ng-reader .ng-jump [aria-current] { color:#f2f4fb;box-shadow:inset 0 -2px #8ea0ff; }
+  .ng-reader .ng-jump [data-jump-top] { width:44px;border-left:1px solid #232c44; }
+  [data-jump-top]::before { content:"";display:block;width:8px;height:8px;margin:4px auto 0;border:solid;border-width:1.7px 0 0 1.7px;transform:rotate(45deg); }
+}
+@media print { .ng-jump { display:none; } .ng-section-card[data-collapsed=true]>.ng-section-body { display:block!important;content-visibility:visible!important;height:auto!important; } }
 /* U11 (owner): no section icons. A closed section is one compact line, its greyed name and then an eye with
    a slash; where the index shows (data-indexed), it leaves no placeholder at all and the index carries it. */
 .ng-section-eye { display:none;line-height:0; }
 .ng-reader-closed-part .ng-section-eye,.ng-reader-toc-row[data-collapsed=true] .ng-section-eye { display:inline-block; }
-.ng-reader[data-indexed] .ng-reader-closed-part:not([data-notice]) { display:none!important; }
+.ng-reader[data-indexed] .ng-reader-closed-part:not([data-notice],[data-fold]) { display:none!important; }
 /* HIDESEC2: a closed part's message, in the part's own place (reader.src.js, THE PRESS RULE). The message IS the place: it takes a
    press itself (none passes through to the map under a game part's slot), its controls stop taking presses while it leaves, and it is
    then removed, never left at opacity 0 (§6.1). The name stands out by weight and by light: the sentence in the label grey, the name
@@ -165,6 +204,8 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
    link (a) each need it set. A phone broke the key word as "re-/lease". */
 .ng-section-body blockquote * { hyphens:none; }
 .ng-reader-toc-row[data-collapsed=true] { color:#a8b0c2; }
+/* stepped back in the opponent's turn (`_chainArticle`, inline): not while a key's focus is in it, whose ring would be as faint */
+:is(.ng-reader-article,.ng-reader-head,.ng-reader-toc):has(:focus-visible) { opacity:1!important; }
 /* Video names no header either: its ✕ sits in the corner, over the clip's own frame. */
 .ng-section-card[data-section-type=videos]:not([data-collapsed=true])>h2 { height:0;min-height:0;padding:0;position:relative;z-index:6; }
 .ng-reader [data-section-type=videos]:not([data-collapsed=true]) [data-section-toggle] { position:absolute;right:0;top:0;transform:none;background:#1b2034ed;border-radius:0 0 0 8px; }
@@ -184,7 +225,8 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
    the row). From a density of 1.5 Chromium moves the page on a thread of its own, ahead of the script: tied to that scroll here, 0 of 89 frames
    part the two, while the pass's transform (`seat`, reader.src.js) trailed in 52 of 79, by up to 252px. Under it the page moves with the
    script's own frame: there the pass is exact (0 of 79) and this tie trailed in 11 of 76. So a browser without scroll timelines has the pass at
-   every density. No journey sees such a frame: they read the page from inside, where the two always agree. Film it again before changing this. */
+   every density. No journey sees such a frame: they read the page from inside, where the two always agree. Film it again before changing this.
+   A tie, not a motion: a general rule for reduced motion that sets `animation-duration:0s` would undo it and leave the index standing `--up` too low. */
 @supports (animation-timeline:scroll()) { @media (min-resolution:1.5dppx) {
   body { timeline-scope:--ng-page; }
   .ng-reader { scroll-timeline:--ng-page; }
@@ -218,6 +260,15 @@ article>:is(.also-known-as,.often-confused-with)>em { display:none; }
 .ng-reader-toc-row[data-collapsed=true] a:hover { color:inherit!important; }
 .ng-reader[data-reference] .ng-reader-head { justify-content:flex-start; }
 .ng-reader[data-reference] .ng-reader-head h1 { position:static;width:auto;height:auto;clip-path:none;font:600 23px/1.3 "Space Grotesk",sans-serif;color:#f0f3fa; }
+/* below this the column's left edge comes under the search icon (22 + 44px; a phone 10 + 44px), so the name begins right of it */
+@media(max-width:812px) { [data-reference] .ng-reader-head { padding-left:48px; } }
+/* A System page's own head. index.css lays every bare `header` out as a row, which made three columns of it; its <h1> says what the reader's
+   head says. The tags and the course link wear the static page's shapes (scripts/system_guide.css). */
+.system-heading { display:block;margin:0;font-size:13px; }
+.ng-section-body h1 { display:none; }
+.system-tags span { display:inline-block;margin-right:8px;border:1px solid #414c68;border-radius:99px;padding:4px 12px; }
+p.system-reference-count { margin:10px 0 0; }
+a.system-course__link { display:block;margin-top:12px;padding:11px;border-radius:7px;background:var(--secondary);color:var(--light);font-weight:650;text-align:center;text-decoration:none; }
 .ng-reader :focus-visible { outline:2px solid #afcfff;outline-offset:2px; }
 .ng-reader-toc :focus-visible { outline:2px solid #afcfff;outline-offset:-2px; }
 .ng-reader-dormant [data-land-clock-track] { visibility:hidden; }

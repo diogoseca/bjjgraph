@@ -236,6 +236,9 @@ The positional branch of `opponentDefend` now calls `optionsFor` for the opposit
 rather than treating every adjacent technique as an opponent move.
 
 The `s` strength pair means `[top, bottom]` on positions and `[attacker, defender]` on techniques.
+The app fetches a lean copy, `app/graph-data.json`, made from `graph-data.json` in the same step: a pair whose second number is
+the exact opposite of the first is said once there, as `sa` (every technique), and `ngWireStrength` makes the pair again.
+`validate:lean-graph` builds the full file back from it. Everything but the app reads the full one, which knows no `sa`.
 Use `valIdx(node)` for player-relative technique values instead of applying `roleIdx()` to both
 shapes. Lists and sharing use site identity through `siteIdOf`; browser array indexes are not
 persistent identifiers. [node_ordinals.json](../node_ordinals.json) is an append-only mapping
@@ -304,7 +307,8 @@ into `source/public/static/neural/`; the loader uses `/static/neural/` as the da
 | Payload, relative to the data base | Purpose | Loaded |
 | --- | --- | --- |
 | `app/neural.js`, `app/neural.css` | Browser runtime and styles | Boot |
-| `graph-data.json` | Compact nodes, links (as `linkRuns`, decoded by `ngWireLinks` / `scripts/_wire_links.py`), rates, outcomes, availability and value tables | Boot |
+| `graph-data.json` | Compact nodes, links (as `linkRuns`, decoded by `ngWireLinks` / `scripts/_wire_links.py`), rates, outcomes, availability and value tables | Every reader but the app; the app where its lean copy does not come |
+| `app/graph-data.json` | The same graph with nothing said twice (`lean_graph`), made in the same step | Boot |
 | `flashcards/_index.json` | Deck inventory (keyed by share ordinal), card counts and shared-question credit index | Boot |
 | `curriculum.json` | Lessons, checkpoints, content tracks and modeled score weights | Boot |
 | `flashcards/<hash>.json` | Cards for a requested deck | On demand |

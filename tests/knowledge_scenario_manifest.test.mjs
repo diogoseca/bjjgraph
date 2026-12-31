@@ -285,8 +285,13 @@ test("semantic mutation kills cover bytes, calibration, complete coverage and or
   const sourceUrl = new URL("../neural/src/knowledge-scenario-manifest.src.js", import.meta.url);
   const original = readFileSync(sourceUrl, "utf8");
   const replacements = [
-    ["graphHash === expected.graphHash", "true", async fn => {
+    ["bytesHash === wireHash", "true", async fn => {
       const j = job(); j.expected.graphHash = "0".repeat(64); await unavailable(j, "graph-sha256-mismatch", fn);
+    }],
+    // The bytes may be the graph's lean copy, under a hash of its own; the manifest names the full file.
+    ["lean ? expected.wireHash : expected.graphHash", "expected.graphHash", async fn => {
+      const j = job(), full = "f".repeat(64); j.expected.wireHash = j.expected.graphHash; j.expected.graphHash = full;
+      const r = await fn(j); assert.equal(r.status, "ready", r.reason); assert.ok(JSON.stringify(r.provenance).includes(full), "named by the full file");
     }],
     ["rulesets: { ...availability }", "rulesets: { gi: true, nogi: true }", async fn => {
       const r = await fn(job()); assert.deepEqual(r.manifest.identity.decks[keys[2]].rulesets, { gi: false, nogi: false });
@@ -312,8 +317,8 @@ test("semantic mutation kills cover bytes, calibration, complete coverage and or
     const module = await import("data:text/javascript;base64," + Buffer.from(mutated).toString("base64"));
     await assert.rejects(() => probe(module.ngKnowledgeScenarioManifestProduce), { name: "AssertionError" }); killed++;
   }
-  assert.equal(killed, 4);
+  assert.equal(killed, 5);
 });
 
 after(() => console.log(JSON.stringify({ scope: "tiny-source-manifest-contracts", calibratedRoleFrameComparisons: 48,
-  rejectedCases, semanticMutantsKilled: 4, maxRSSKiB: process.resourceUsage().maxRSS })));
+  rejectedCases, semanticMutantsKilled: 5, maxRSSKiB: process.resourceUsage().maxRSS })));

@@ -12,7 +12,7 @@ function ngStudySourceFreeze(value) {
 export function ngStudyCreateSources(configuration, dependencies) {
   const config = structuredClone(configuration), expected = config.expected;
   const sha = value => typeof value === "string" && /^[a-f0-9]{64}$/.test(value);
-  ngStudySourceNeed(expected && sha(expected.graphHash) && sha(expected.indexHash), "missing-study-source-hashes");
+  ngStudySourceNeed(expected && sha(expected.graphHash) && sha(expected.wireHash) && sha(expected.indexHash), "missing-study-source-hashes");
   for (const name of ["graphBytes", "indexBytes"])
     ngStudySourceNeed(Number.isSafeInteger(expected[name]) && expected[name] > 0, "invalid-study-source-size");
   ngStudySourceNeed(expected.lawHashes && ["identity", "model", "adapter", "knowledge", "certified", "exposure"]
@@ -55,12 +55,13 @@ export function ngStudyCreateSources(configuration, dependencies) {
     ngStudySourceNeed(profile?.status === "ready" && typeof revision === "string" && revision.length > 0, "missing-study-content-revision");
     if (!pending && !admitted) {
       const attempt = Promise.all([
-        read("graph-data.json", expected.graphBytes), read("flashcards/_index.json", expected.indexBytes),
+        // the lean copy the app has fetched (v1.438.1), never the full one
+        read("app/graph-data.json", expected.graphBytes), read("flashcards/_index.json", expected.indexBytes),
         dependencies.metadataHost.load(config.registration),
       ]).then(async ([graphBytes, indexBytes, metadata]) => {
         check();
         const produced = await ngKnowledgeScenarioManifestProduce({ graphBytes, indexBytes,
-          expected: { graphHash: expected.graphHash, indexHash: expected.indexHash, contentRevision: revision }, bounds });
+          expected: { graphHash: expected.graphHash, wireHash: expected.wireHash, indexHash: expected.indexHash, contentRevision: revision }, bounds });
         check();
         ngStudySourceNeed(produced.status === "ready", produced.reason || "study-manifest-unavailable");
         ngStudySourceNeed(metadata?.coverage?.status === "COMPLETE" && metadata.ruleset === config.registration.ruleset
