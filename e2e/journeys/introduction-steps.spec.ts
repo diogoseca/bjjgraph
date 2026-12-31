@@ -49,8 +49,10 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
       // the step goes on: its last words begin to leave, or the next step's mark begins (the story's own end, after the last)
       const mine = S.filter((s) => s.now === k && !s.waits), said = TITLES[k] ? S.findIndex((s) => s.title === TITLES[k]) : -1, leave = said >= 0 ? S.findIndex((s, i) => i > said && s.title !== TITLES[k]) : -1
       const first = S.findIndex((s) => s.now > k), at = [leave, first].filter((i) => i > 0).map((i) => S[i].t), end = ends[k] = at.length ? Math.min(...at) : S.at(-1)!.t, full = S.find((s) => s.fills[k] > 0.995)!.t
-      const near = S.filter((s) => Math.abs(s.t - end) < 700), frame = Math.max(...near.slice(1).map((s, i) => s.t - near[i].t))   // (a machine that draws ten frames a second sees it a frame late)
-      expect(mine.length, `premise: step ${k + 1} was seen`).toBeGreaterThan(20); expect(Math.abs(end - full), `step ${k + 1}: ms between its full mark and its going on, but for one frame of ${Math.round(frame)}`).toBeLessThanOrEqual(150 + frame)
+      const near = S.filter((s) => Math.abs(s.t - end) < 700), frame = Math.max(...near.slice(1).map((s, i) => s.t - near[i].t))
+      // (a machine that draws four frames a second is late twice: its timer waits for the frame being drawn, and the new mark is seen in the frame after that. So two frames, and no third, are as good as 150 ms)
+      const drawn = S.filter((s) => s.t > Math.min(end, full) && s.t <= Math.max(end, full)).length
+      expect(mine.length, `premise: step ${k + 1} was seen`).toBeGreaterThan(20); expect(drawn <= 2 ? 0 : Math.abs(end - full), `step ${k + 1}: ms between its full mark and its going on, ${drawn} frames apart, but for one frame of ${Math.round(frame)}`).toBeLessThanOrEqual(150 + frame)
       // A CLOCK: where nothing is left to guess the mark goes in a straight line. A frame shows the mark as the frame before it drew it, so it may lie off that line by the longest frame
       // (by a ratio of paces over half a second, one frame of 130 ms on a slow machine was a red)
       if (k === 4) continue; const last = mine.filter((s) => end - s.t < 2500 && end - s.t > 400), a = last[0], z = last.at(-1)!; expect(last.length, "premise").toBeGreaterThan(10)

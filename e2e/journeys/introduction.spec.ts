@@ -242,10 +242,11 @@ async function arrive(page: Page, path: string, group: Group | null, opts: Recor
   if (stay) await page.evaluate(hold, HELD)
   return j
 }
-// (the two dots go by the clock, so the last wait of theirs is what is left of its 2450 ms: known by the dot that is lit, whose other waits are 1500 at most)
+// (the two dots go by the clock, so the last wait of theirs is what is left of its 2450 ms: known by the dot that is lit, whose other waits are 1500 at most. It can be a part of a ms LONGER too:
+// a browser cuts the wait before it to whole ms, which then ends early; 24 of 60 on a blank page, by 0.7 at most, so "less than 2450" was a red now and then)
 const hold = (held: number[]) => {
   const w = window as W, real = w.setTimeout; w.__held = {}
-  const which = (ms: number) => held.find((h) => h === ms || (h === 2450 && ms > 1600 && ms < h && document.querySelector(".ngi-lit")))
+  const which = (ms: number) => held.find((h) => h === ms || (h === 2450 && ms > 1600 && ms < h + 1 && document.querySelector(".ngi-lit")))
   w.setTimeout = (f: any, ms: number, ...x: any[]) => { const h = which(ms); if (h) w.__held[h] = (w.__held[h] || 0) + 1; return real(f, h ? 6e5 : ms, ...x) }
 }
 const sent = (page: Page) => page.evaluate(() => ((window as W).posthog.__loaded ? JSON.parse(sessionStorage.getItem("__told") || "[]") : [...(window as W).posthog]).filter((c: any) => c[0] === "capture" && /^neural_onboarding_/.test(c[1]))
