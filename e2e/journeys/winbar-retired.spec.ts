@@ -14,7 +14,7 @@ import { heldReward, journey } from "../dsl"
  * ONE TEST PER STATE, at 1440x900 by mouse and 390x631 by touch (a state one size does not have is named where it is skipped). The
  * states the brief names: a roll before its first hand (the opening), when a number is due (a landing, every card's Win % worked
  * out), with its card and its moves put away, across a move and after its end; the free map (free roam); a reference page; every practice state (Master the game's card,
- * its "Show article" and its article, a cloze and its look, a checkpoint, a deck, a list's drill); the side panel open and shut; and
+ * its "Show article" and its article, a cloze and its look, a checkpoint, a deck, a System's review); the side panel open and shut; and
  * opponent Off. Each state's premises are read from the screen (the drawer, the article's box, the pill's box), never from the app's
  * own answer (§6.3), and each logs a `[winbar3]` line.
  * WHAT "NO BAR" READS (`noBar`), at the state's first moment and again 3.5 s of frames later (the retired fade's 3 s, so a bar that
@@ -457,22 +457,20 @@ for (const V of SIZES) {
       await noLeak(page, "a deck")
     })
 
-    test(`a list's drill: no bar (${V.width})`, async ({ page }) => {
+    test(`a System's review: no bar (${V.width})`, async ({ page }) => {
       const j = journey(page)
       await landed(page, j)
-      const id = await page.evaluate(() => {
-        const a = (window as W).__neural, id = a.newList("Drill")
-        const picks = a.nodes.filter((n: W) => { const k = a.deckKeyFor(n).key; return k && a.flashcards.decks[k] && a.flashcards.decks[k].n >= 3 && a.rsAllowsIdx(n.idx) }).slice(0, 3)
-        for (const n of picks) a.addToList(n.id, id)
-        return id
-      })
       await sampleFrames(page)
-      await page.evaluate((lid) => (window as W).__neural.openListSession(lid), id)
-      await expect(page.locator('[data-session-row][aria-expanded="true"] + div [data-practice-mc-opt]').first(), "premise: the drill asks").toBeVisible({ timeout: 20_000 })
+      await page.evaluate(async (id) => {
+        const a = (window as W).__neural
+        a.openPane("explore"); await a._ensureSystems(); await a.openSystem(id)
+        a.openSession("system:" + id, "Armbar system")
+      }, "Systems/Danaher-Armbar-System")
+      await expect(page.locator('[data-session-row][aria-expanded="true"] + div [data-practice-mc-opt]').first(), "premise: the review asks").toBeVisible({ timeout: 20_000 })
       const s = await read(page)
-      expect({ drawer: s.drawer, study: s.study }, "premise: a list's drill in the drawer").toEqual({ drawer: true, study: true })
-      await noBar(page, j, "a list's drill")
-      await noLeak(page, "a list's drill")
+      expect({ drawer: s.drawer, study: s.study }, "premise: a System's review in the drawer").toEqual({ drawer: true, study: true })
+      await noBar(page, j, "a System's review")
+      await noLeak(page, "a System's review")
     })
   })
 }

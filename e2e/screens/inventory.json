@@ -1117,7 +1117,7 @@
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "og:image stays /static/og-image.png; description ends '— open to see them lit up on the BJJ knowledge graph, and drill them.' Not reproducible on a local static server (needs wrangler/Pages).",
+   "notes": "og:image stays /static/og-image.png; description ends '— open to see them lit up on the BJJ knowledge graph, and keep the list.' Not reproducible on a local static server (needs wrangler/Pages).",
    "proof": "html[data-share-og=\"1\"]; response header x-share-og: ok:<n>; og:title \"2 techniques: …\"",
    "url": "/l/AQID"
   },
@@ -1132,7 +1132,7 @@
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "Description: 'Techniques from a class, on the BJJ knowledge graph — open the link to see them lit up and drill them.'",
+   "notes": "Description: 'Techniques from a class, on the BJJ knowledge graph — open the link to see them lit up on the map and keep the list.'",
    "proof": "meta[property=\"og:title\"][data-share-og=\"title\"] content \"A shared technique list · BJJGraph\"; x-share-og: invalid|none|no-manifest|unresolved",
    "url": "/l/not!a!code"
   },
@@ -2188,7 +2188,7 @@
   {
    "id": "lists-populated",
    "area": "Lists",
-   "name": "Your lists with list rows (due chip, Practice)",
+   "name": "Your lists with list rows",
    "reach": "Create a list (+), or add a technique with + on a row.",
    "needs": "One or more lists.",
    "drawnBy": "app.src.jsx:renderLists",
@@ -2198,7 +2198,7 @@
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "[data-list-due], [data-list-practice].",
+   "notes": "[data-list-count], [data-list-menu], [data-list-open].",
    "marker": "[data-list-row]"
   },
   {
@@ -2352,60 +2352,6 @@
    "viewport": "both",
    "notes": "",
    "proof": "no data-* marker (text only)"
-  },
-  {
-   "id": "list-session-cards",
-   "area": "Practice and study",
-   "name": "List practice session in the pane (inline cards)",
-   "reach": "Your lists › a list's Practice (or a received class's Drill these).",
-   "needs": "A list with carded techniques.",
-   "drawnBy": "app.src.jsx:renderSession",
-   "openers": [
-    "app.src.jsx:openListSession",
-    "[data-list-practice]",
-    "list menu Practice this list",
-    "[data-shared-drill] Drill these"
-   ],
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "Inline mini decks (_miniDeck).",
-   "marker": ".ng-drill[data-pane-study] [data-session]"
-  },
-  {
-   "id": "list-session-empty",
-   "area": "Practice and study",
-   "name": "List session with nothing to practise ('Loading cards…' / 'None of these techniques has cards to practise yet.')",
-   "reach": "Practise a list of uncarded techniques.",
-   "needs": "A list without cards.",
-   "drawnBy": "app.src.jsx:renderSession",
-   "openers": [
-    "app.src.jsx:openListSession",
-    "[data-list-practice]",
-    "list menu Practice this list",
-    "[data-shared-drill] Drill these"
-   ],
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "",
-   "marker": "[data-session-empty]"
-  },
-  {
-   "id": "list-session-done",
-   "area": "Practice and study",
-   "name": "List session done card, with 'Go through every card'",
-   "reach": "Finish a list session.",
-   "needs": "A finished list.",
-   "drawnBy": "app.src.jsx:_sessionDoneCard",
-   "openers": [
-    "app.src.jsx:renderSession"
-   ],
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "",
-   "marker": "[data-session-complete], [data-list-deck-all]"
   },
   {
    "id": "practice-card-ask",
@@ -3143,7 +3089,7 @@
   {
    "id": "list-menu",
    "area": "Menus and dialogs",
-   "name": "List actions menu: Practice this list, Rename, Duplicate, Share link, Delete",
+   "name": "List actions menu: Rename, Duplicate, Share link, Delete",
    "reach": "Press a list row's dots.",
    "needs": "A list.",
    "drawnBy": "app.src.jsx:_openAnchoredMenu",
