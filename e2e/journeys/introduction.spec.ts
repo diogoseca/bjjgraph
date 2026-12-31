@@ -542,7 +542,11 @@ test.describe("on a phone", () => {
   })
 
   test("a press on the film's own bar goes on as one anywhere else does", async ({ page }) => {
-    await arrive(page, "/", "watch"); await title(page, TITLES[0]); await onScreen(page, "1"); await press(page, "", [195, 600]); await title(page, TITLES[1]); expect(await page.evaluate(() => { const w = (window as W).__watch.when; return w["You start here"] - w["This is jiu-jitsu"] }), "sooner than by itself, in ms").toBeLessThan(4000)
+    await arrive(page, "/", "watch"); await title(page, TITLES[0]); await onScreen(page, "1"); await press(page, "", [195, 600]); await title(page, TITLES[1])
+    // (the watcher writes when a title came in its next frame, and the title stands in the page before that: read at once, the time was not a number)
+    const when = () => page.evaluate(() => { const w = (window as W).__watch.when; return ["This is jiu-jitsu", "You start here"].map((t) => (w[t] ?? null) as number | null) })
+    await expect.poll(async () => (await when()).every((t) => t != null), { message: "premise: the watcher has seen both titles come" }).toBe(true)
+    const [one, two] = await when(); expect(two! - one!, "sooner than by itself, in ms").toBeLessThan(4000)
   })
 
   test("left at its last words, the next visit is the game at once", async ({ page }) => {

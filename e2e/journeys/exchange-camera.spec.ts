@@ -43,12 +43,14 @@ const look = () => {
     // where the light goes to now, or stands: the move while it waits for its verdict; the place one lands on, or stays in, for a move that has failed can leave one there
     const l = a.pulse, ex = a._execution, to = a.pairMid(a.nodes[l && !l.done ? l.path[l.seg + 1] : ex && !ex.result ? ex.idx : a.currentPos]), view = (c: any) => [c.cx, c.cy, c.vw]
     // the strip of the map that is to be seen: between a story's bars, above a roll's cards. (With its last words a story asks for the page's own strip, and still holds the cards of that
-    // page back, clipped, behind its bars: until they come up the strip is the one there was. Read without this, the place stood "21 px under the cards" for a quarter of a second in which there were none)
+    // page back, clipped, behind its bars: until they come up the strip is the one there was. Read without this, the place stood "21 px under the cards" for a quarter of a second in which there were none.
+    // Its words gone, its bars are too, and the camera is on its way to where the page has the place: what lies in either strip is free then. A place that rose past the bar that was no more counted as lost)
     const r = a._viewRect({ band: true }), nb = a._reader?.nodeBand, away = document.querySelector("#ng-intro") && getComputedStyle(document.querySelector("#reader-hand-body") || document.body).clipPath !== "none"
-    const b = away && w.__strip && nb && r.top === nb.top && r.bottom === nb.bottom ? w.__strip : (w.__strip = r)
+    const story = document.querySelector("#ng-intro [data-words]:not(.ngi-out)")?.textContent || "", old = away && nb && r.top === nb.top && r.bottom === nb.bottom ? w.__strip : null
+    const b = !old ? (w.__strip = r) : story ? old : { left: Math.min(old.left, r.left), top: Math.min(old.top, r.top), right: Math.max(old.right, r.right), bottom: Math.max(old.bottom, r.bottom) }
     // (seconds until the map wakes by itself, asked in a frame in which the picture waits for its room; Infinity: it would sleep on. What the frames before asked for is forgotten)
     const waits = ex && Math.hypot(a.cam.cx - a.camTarget.cx, a.cam.cy - a.camTarget.cy) * z > 2 ? Math.min(99, a._dueT - a.now) : null; a._dueT = Infinity
-    return { waits, go: [to.x, to.y], cam: view(a.cam), aim: view(a.camTarget), strip: [b.left, b.top, b.right, b.bottom], size: [a.W, a.H], ring: n ? Math.round(Math.min(rx - R - v.left, v.right - rx - R, ry - R - v.top, v.bottom - ry - R)) : null, t: a.now, vw: a.cam.vw / (a.graphW * a.ROLL_ZOOM), head: p && x > 0 && x < a.W && y > 0 && y < a.H, at: a.currentPos, opp: a._chain?.opp != null, caught: !!a._dangerSet, named: (a._lastNameBoxes || []).some((q: any) => q.w === "position" && q.i === a.currentPos), story: document.querySelector("#ng-intro [data-words]:not(.ngi-out)")?.textContent || "" }
+    return { waits, go: [to.x, to.y], cam: view(a.cam), aim: view(a.camTarget), strip: [b.left, b.top, b.right, b.bottom], size: [a.W, a.H], ring: n ? Math.round(Math.min(rx - R - v.left, v.right - rx - R, ry - R - v.top, v.bottom - ry - R)) : null, t: a.now, vw: a.cam.vw / (a.graphW * a.ROLL_ZOOM), head: p && x > 0 && x < a.W && y > 0 && y < a.H, at: a.currentPos, opp: a._chain?.opp != null, caught: !!a._dangerSet, named: (a._lastNameBoxes || []).some((q: any) => q.w === "position" && q.i === a.currentPos), story }
   }
 }
 /** The words of the page that lie over the name the map writes at the place one stands in, or that it writes none. */
@@ -69,6 +71,9 @@ function turns(S: Sample[]) {
   }
   return out
 }
+/** How near the top of the map a place may stand (`t` in place-view.src.js), right of the two controls: over the strip of the page's cards, which begins at 72 on a phone. Open Guard's
+ *  bottom side is at 67 there. (That no place comes under a control, or closer to the top, is reckoned for every one of them in tests/place_view.test.mjs) */
+const TOP = 40, CONTROLS = 90
 /** WHERE THE LIGHT GOES IS NEVER LOST IN MOTION: from when it is first seen in the strip of the map (between a story's bars, above a roll's cards) its dot stays in it, and
  *  goes straight to where it will stand: the distance only shrinks. A leg of the light at a time; the last is the place one lands on, until the end. */
 function straight(S: Sample[], what: string) {
@@ -81,7 +86,7 @@ function straight(S: Sample[], what: string) {
     const way = leg.filter((_, i) => i % Math.ceil(leg.length / 14) === 0).map((s) => `${(s.t - leg[0].t).toFixed(1)}s ${on(s, s.cam).map(Math.round)}`).join(" | ") + ` (strip ${leg[0].strip.map(Math.round)})`
     for (const s of leg) {
       if (s.strip.some((v, i) => Math.abs(v - was[i]) > 2)) seen = false; was = s.strip   // (another strip: a story's bars open, the cards come. The camera brings it in again)
-      const p = on(s, s.cam), [l, t, r, b] = s.strip, over = Math.max(l - p[0], p[0] - r, t - p[1], p[1] - b); if (over <= 0) seen = true; else if (seen) out = Math.max(out, over)
+      const p = on(s, s.cam), [l, bar, r, b] = s.strip, t = last && !s.story && p[0] > CONTROLS ? Math.min(TOP, bar) : bar, over = Math.max(l - p[0], p[0] - r, t - p[1], p[1] - b); if (over <= 0) seen = true; else if (seen) out = Math.max(out, over)
       // (on the way: where the light meets it. In the place: where the camera is about to bring it, which a new strip may move)
       const rest = last ? on(s, s.aim) : on(leg.at(-1)!, leg.at(-1)!.cam); if (!stand || far(rest, stand) > 2) least = Infinity; else if (last) still++; stand = rest
       const d = far(p, rest); least = Math.min(least, d); grew = Math.max(grew, d - least)
@@ -332,11 +337,14 @@ for (const [w, h, group, side, way, needle, outcome, finish] of STORY) test.desc
     await storyTitle(page, /^Your turn$/)
     await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && (window as W).__rests(a) }), { message: "premise: the hand stands" }).toBe(true); await page.waitForTimeout(600)
     await page.evaluate(() => { const w = window as W; w.__S = [w.__look(w.__neural)]; w.__each.push((a: any) => w.__S.push(w.__look(a))) })
-    await page.locator("[data-choice-group=you] [data-tech] .ng-choice-title-button, [data-tech] .ng-choice-title-button").first().click()
+    // (the first card is not the same one in every run, and where the light goes hangs on it: Ghost Escape, first in 5 runs of 40, leads to the place that stands highest)
+    const cards = page.locator("[data-choice-group=you] [data-tech] .ng-choice-title-button, [data-tech] .ng-choice-title-button"), high = w === 390 && way === "it works"
+    await (high ? cards.filter({ hasText: "Ghost Escape" }) : cards).first().click()
     await storyTitle(page, needle > 0.5 ? (finish ? /^Not this time$/ : /^They caught you$/) : /^(It worked|They tapped)/)
     // (to the end of the last words and what comes after them, where the story gives the camera back)
     await expect(page.locator("#ng-intro")).toHaveCount(0, { timeout: 30_000 }); await page.waitForTimeout(1500)
     let S = (await page.evaluate(() => (window as W).__S)) as Sample[]
+    if (high) expect(await page.evaluate(() => { const a = (window as W).__neural; return a.nodes[a.currentPos].t }), "premise: the place that stands high").toContain("Open Guard")
     if (way === "the finish works") S = S.slice(0, S.findLastIndex((s) => s.story) + 1)   // (a roll that is won is followed by the next one at once, elsewhere)
     S.at(-1)!.own = await page.evaluate((i) => { const w = window as W; return w.__own(w.__neural, i) }, S.at(-1)!.at)
     expect(S.some((s) => /Every move has a chance/.test(s.story)), "premise: the words of the chance stood over it").toBe(true)
