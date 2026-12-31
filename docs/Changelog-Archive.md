@@ -30634,15 +30634,25 @@ Playwright's own `--list --shard=i/10` under the new figures: each test in exact
 
 ## v1.439.0 — A place stands on the map with its own moves (30 Dec 2026)
 
-The camera had one distance for every place and every screen, and never asked where the moves lie. At Closed Guard from the top, on a laptop, none of its seven moves stood on the free part of the map; half of all moves had no name there. Now a place is framed as you come to it so that its moves stand there with their names: above the cards, beside the index, off the two buttons, the moves played most from there before the others.
+The camera had one distance for every place and every screen, and never asked where the moves lie. At Closed Guard from the top, on a laptop, none of its seven moves stood on the free part of the map, and of the moves of all sides together little more than half did (726 of 1,350 at 1232x748). Now a place is framed as you come to it so that its moves stand there with their names: above the cards, beside the index, off the two buttons, the moves played most from there before the others.
 
 **Framed once.** What happens at a place moves nothing: the cards are dealt, they sort themselves, a question covers them, a hand has moved the map. Another place, another ruleset or a window of another size is framed anew. The flight from the waiting front page ends in this framing, and nothing corrects it afterwards.
 
-**Who judges a framing.** The first try had a placer of names of its own, and at some 25 places the framing counted on names the frame then did not write: one question answered in two places. Now the app's own planner (`_planNames`) is asked about each candidate, with the very balls, rows and boxes the frame will draw. Framing and frame count the same names at every side of both rulesets on five window sizes (`tests/place_view.test.mjs`), and no side names fewer of its moves than the framing of before does by itself: that framing is always a candidate, and its count is the floor for all the others. (By itself: the marks at the edge carried names too, and they wait for a hand now. What that comes to is said below.)
+**Who judges a framing.** The first try had a placer of names of its own, and at some 25 places the framing counted on names the frame then did not write: one question answered in two places. Now the app's own planner (`_planNames`) is asked about each candidate, with the very balls, rows and boxes the frame will draw. Framing and frame count the same names at every side of both rulesets on five window sizes (`tests/place_view.test.mjs`), and no side names fewer of its moves than the framing of before does by itself: that framing is always a candidate, and its count is the floor for all the others. (By itself: the marks at the edge carried names too, and they wait for a hand now; the table below counts them.)
 
 **The rest steps back.** Your moves are full, a little lighter, and never under 5 px in half; YOUR MOVES ARE THE CARDS ON THE TABLE, whatever page they lie on; ways in and the other side's moves stand at 42 %, everything else at 14 %, its lines at 20 %. All of it is at full strength on the map from afar (over 60 % of its width), once the place has left the picture, and while something else lights the map. While a move is on its way the strengths hold, and go from the one place's to the next in one fade. What a mouse rests on and a move's path are never dim. The ball you stand on has one size of its own with a floor (`NG_SEAT`).
 
 **No marks at the edge until a hand has moved the map** (`_mapHand`: a drag, a pinch, the wheel). They are gone again at the next place.
+
+**What a player sees named, the marks of before counted.** All 242 sides in the gi, read in the page itself (`_lastOptLabels`, `_pins`), 1,350 moves:
+
+| window | moves in the picture | moves named | sides that name more | sides that name fewer |
+|---|---|---|---|---|
+| 390x691 | 896 -> 1,024 | 873 -> 914 | 85 | 55 |
+| 1232x748 | 726 -> 1,158 | 1,130 -> 1,138 | 34 | 63 |
+| 1440x900 | 786 -> 1,182 | 1,162 -> 1,164 | 22 | 63 |
+
+So the names are about as many as before; what grows is how many of the moves stand on the map where they are. The sides that name fewer had their names at the edge: Half Guard from the top 12 -> 6 on a phone, Butterfly Guard from the bottom 13 -> 8 at 1440x900. That is the price of an edge without marks, and wanted: a hand on the map brings them back. A first count had taken those marks away on both sides of the arrow and said "no side names fewer"; that is true of the framing, not of what a player sees.
 
 **A file of its own**, `place-view.js`, asked for beside the graph. It hangs itself on the app, as the edge's marks do; the first file holds only the strengths `draw()` multiplies by. Where it does not come, the map is the one there was; where it comes late, the place that stands keeps its framing, its names, its marks and its strengths until a hand moves the map or the next place is reached.
 
@@ -30661,3 +30671,11 @@ The camera had one distance for every place and every screen, and never asked wh
 **What the tests around it found**, beside those two: names drawn next to the room kept for them (the pen that measured them first stood on another baseline, and the app keeps a name's size from the first time); a long name at 18 px on a phone where 22.5 fit (the letters went by the ball the frame lends, not by the place's own); a map that stayed awake while the mouse rested on a dim ball; a film's bar over the place's star at 390x631 (a film has the app's own camera now). On a phone the place keeps the old margin of 50 px to the left edge; it costs no name. The notice of a reward stands at the top right of a wide window, where a place may stand now: it takes the left where it would cover the place's name.
 
 **Tests said anew.** Some thirty asked for the one framing there was: the place in the middle of the band, at a tenth of the deepest zoom. `e2e/place-framing.ts` says what they protect: the place and its name whole in the free map, its moves there by name. Those about something else (how a pair under the mouse is named, a press beside a control) bring the map to their case themselves.
+
+**What a second reading found, where no test and no count had looked** (31 Dec). All of them looked at places; a move has a page too, a drawer opens, and an exchange takes seconds.
+
+- *A move's own page dimmed every move of its hand.* The strengths and the framing took the places the move leads to for its "own moves", while its place's cards lay on the table: 850 of 850 balls dim in a sample of 84 pages, and the map stood up to 4.5 times farther out for names nobody writes. Caught in a finish, the places the ways out lead to were dim as well. One function answers now for both (`hand`): the cards on the table, near or far; where none are, on a move's page, the places it leads to.
+- *The drawer covered the place itself.* It pushes the map by half its width, so a place framed within 180 px of its edge went under it, and as a place out of the picture lights the whole map, everything lit up. The strip it will take is kept free of the place's ball and its name whether it is open or not, so nothing moves when it opens: no side of either ruleset covered at 1440x900, 1232x748 and 1048x700; own moves may go under it.
+- *The map flashed between two places.* The strengths held only while the light travelled; the place left is out of the picture long before that and the next one long after. They hold now from the press (`_shot`) until the next place stands.
+- *A late file took the marks at the edge and gave nothing for them*, and dimmed the map. It takes nothing away now.
+- Found on the way: Combat Base from the top lost its name at 1048x700, its row under the ball reaching past the cards; and two names on moves' pages were cut by a rounding of half a pixel.

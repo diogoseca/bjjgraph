@@ -450,10 +450,13 @@ export const controls = [
     [['Math.abs(t.artOff-d)>.25?', 'Math.abs(t.artOff-d)>1e9?']], 'HOLD-ARTICLE: the fading article stays where it sat'],
   // THE MAP'S GOLD: the size at which a move's inside is full, and the one below which there is none. A thousandth of a pixel late is
   // red: the search for each size (`HALVINGS`) is finer than that (v1.425.1).
-  ['gold-inside-full-a-hair-late', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",
+  ['gold-inside-full-a-hair-late', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2 by the ink: the orb",
     [['inFrom:2.4,inFull:3.2}', 'inFrom:2.4,inFull:3.201}']], 'the inside is gold when and only when the questions are answered'],
-  ['gold-inside-from-the-smallest', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2",
+  ['gold-inside-from-the-smallest', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 2 by the ink: the orb",
     [['inFrom:2.4,inFull:3.2}', 'inFrom:1.4,inFull:3.2}']], "at rs 2.4 px or less the centre is the orb's own colour"],
+  // (v1.439.0: the rest of the map steps back, and a mark with its ball)
+  ['gold-full-on-what-steps-back', 'map-gold.spec.ts', "the map's gold 1440x900 dpr 1 by the ink, on the map as it comes",
+    [['t.strokeStyle=this.rgba(Ht.gold,Ht.goldA*J),t.stroke()}', 't.strokeStyle=this.rgba(Ht.gold,Ht.goldA),t.stroke()}']], 'what steps back: its mark at full gold'],
   // D-433 (2026-10-26): migrate only the phone ordering/short-band premises.
   // U16's account, card spacing, scrolled input, handoff and restoration controls remain.
   // Run at 1cf59ba38 (answerpts round 2): all six killed at the claims named here.
