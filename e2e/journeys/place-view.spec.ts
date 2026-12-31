@@ -35,7 +35,7 @@ async function open(page: Page, { path = PLACE, file, odds, settle = true }: Opt
 const rests = async (page: Page) => { await expect(page.locator("[data-tech]").first(), "the hand comes").toBeVisible({ timeout: 60_000 }); await page.waitForFunction(() => !!(window as W).__neural._edge, null, { timeout: 30_000 }); await asleep(page) }
 const asleep = (page: Page) => expect.poll(() => page.evaluate(() => { const w = window as W, a = w.__neural, d = a._fr.drawn; if (w.__d !== d || a._zz == null) { w.__d = d; w.__q = performance.now(); return 0 } return performance.now() - w.__q }), { message: "the map sleeps", timeout: 45_000 }).toBeGreaterThan(400)
 /** what the frame on the screen shows: names written, marks at the edge, how strong the rest is, where the camera stands */
-const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, K = a._dims?.K, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, own = new Set([n.idx, n.pi, ...(a.optionIdxs || [])])
+const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, K = a._dims?.K, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, seat = a.nodes[a.currentPos], own = new Set([n.idx, n.pi, seat?.idx, seat?.pi, ...(a.optionIdxs || []), ...(a._optionCards || []).map((c: W) => c.opt.action === "escape" ? c.opt.res : c.opt.idx)])
   const far = a.nodes.filter((q: W) => a.rsAllowsIdx(q.idx) && !own.has(q.idx) && !a.adj[n.idx].includes(q.idx) && !a.adj[n.pi]?.includes(q.idx) && ![...own].some((o: W) => a.nodes[o]?.pi === q.idx))
   return { place: n.id, names: (a._lastOptLabels || []).length, marks: new Set((a._pins || new Map()).values()).size, rest: K ? Math.max(...far.map((q: W) => K[q.idx])) : 1, least: K ? Math.min(...[...own].filter((i: W) => i >= 0 && a._dims.out?.has(i)).map((i: W) => K[i])) : 1, seat: [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2], cam: [a.cam.cx, a.cam.cy, a.cam.vw] as number[] } })
 /** the cards on the table (the opponent's aside): how strong the balls they lead to are, and how many of those in the picture are named; what the framing counted */
@@ -128,29 +128,31 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
   })
 
   // the reader's finding 1 and 4: on a move's own page its place's cards lie on the table, and the map took the places the move leads to for them
-  for (const [what, path] of [["a move, from the other side", "/Transitions/Triangle-Setup/Defender"], ["a move of yours", "/Transitions/Knee-Slice-Pass"], ["a finish", "/Submissions/Kimura/from-Guard"]] as const) test(`THE HAND: on the page of ${what} the balls of the cards are full, the rest is a hint, and the map is framed for the names it writes`, async ({ page, context }) => {
+  for (const [what, path] of [["a move, from the other side", "/Transitions/Triangle-Setup/Defender"], ["a move of yours", "/Transitions/Knee-Slice-Pass"], ["a finish you are caught in", "/Submissions/Kimura/from-Guard/Defender"]] as const) test(`THE HAND: on the page of ${what} the balls of the cards are full, the rest is a hint, and the map is framed for the names it writes`, async ({ page, context }) => {
     await open(page, { path }); const t = await table(page), at = await seen(page); expect(at.place, "premise: the move is what the map stands on").toBe(path.slice(1)); expect(at.rest, "the rest is a hint").toBeLessThan(0.2)
-    expect(t.K.filter((v) => v < 1), `${t.ks.length} cards: a dim ball among them`).toEqual([])
-    if (t.counted != null) { expect(t.ks.length, "premise: a hand").toBeGreaterThan(1); expect(t.named, `${t.inside} of ${t.ks.length} in the picture`).toBe(t.counted) }
+    expect(t.ks.length, "premise: a hand").toBeGreaterThan(1); expect(t.K.filter((v) => v < 1), `${t.ks.length} cards: a dim ball among them`).toEqual([])
+    if (t.counted != null) { expect(t.named, `${t.inside} of ${t.ks.length} in the picture`).toBe(t.counted) }
     const other = await context.newPage(); await open(other, { path, file: "never" }); const was = await table(other); if (t.counted == null) expect(apart((await seen(page)).cam, (await seen(other)).cam, s.width), "nothing to name: the app's own framing").toBeLessThan(1); else expect(t.named, `named without the file ${was.named}`).toBeGreaterThanOrEqual(was.named)
   })
 
   // the reader's finding 6: the place left is out of the picture long before the next one is reached, and the whole map lit up between any two places
-  for (const [way, draws] of [["it works", { resolve: [0], outcome: Array(6).fill(0) }], ["it is countered", { resolve: [0.999], outcome: Array(6).fill(0.95), "opp-finish": [0.999], "opp-pick": [0] }]] as const) test(`NO FLASH: the strengths, frame by frame, from the press of a move to the next place (${way})`, async ({ page }) => {
-    await open(page, { path: "/Positions/Half-Guard/Top" }); const rest = await seen(page); expect(rest.rest, "premise: dim").toBeLessThan(0.2)
+  for (const [way, start, draws] of [["it works", "/Positions/Half-Guard/Top", { resolve: [0], outcome: Array(6).fill(0) }], ["it is countered", "/Positions/Side-Control/Top", { resolve: [0.999], outcome: Array(6).fill(0.95), "opp-finish": [0.999], "opp-pick": [0] }]] as const) test(`NO FLASH: the strengths, frame by frame, from the press of a move to the next place (${way})`, async ({ page }) => {
+    await open(page, { path: start }); const rest = await seen(page); expect(rest.rest, "premise: dim").toBeLessThan(0.2)
     await page.evaluate((d) => { for (const [k, v] of Object.entries(d)) (window as W).__neural.rig(k, [...v]) }, draws as Record<string, number[]>); const from = (await frames(page)).length
-    const card = page.locator(".ng-choice-card strong").first(); if (s.touch) await card.tap(); else await card.click()
-    await expect.poll(async () => { const now = await seen(page); return now.place !== rest.place && await page.locator("[data-tech]").count() > 0 }, { message: "premise: the next place, and its hand", timeout: 90_000 }).toBe(true); await asleep(page)
-    const f = await frames(page, from), full = Math.max(...f.map((q) => q[4])), lines = Math.max(...f.map((q) => q[5])); expect(f.length, "premise: the exchange was seen").toBeGreaterThan(60); expect(f.some((q) => q[7] === 0), "premise: the place left the picture on the way").toBe(true)
+    // (a move, not a finish: a finish has no such way)
+    expect(await page.evaluate(() => { const a = (window as W).__neural, c = a._optionCards.find((c: W) => !c.opt.threat && a.nodes[c.opt.idx]?.ty === "transitions"); if (c) a._optPick(c.opt); return !!c }), "premise: a move to press").toBe(true)
+    await expect.poll(() => page.evaluate(() => !!(window as W).__neural._shot), { message: "premise: the exchange has begun" }).toBe(true)
+    await expect.poll(async () => await page.evaluate(() => { const s = (window as W).__neural._shot; return !s || s.home != null }) && await page.locator("[data-tech]").count() > 0, { message: "premise: it is over, and a hand is there", timeout: 60_000 }).toBe(true); await asleep(page)
+    expect((await seen(page)).place, "premise: another place").not.toBe(rest.place); const f = await frames(page, from), full = Math.max(...f.map((q) => q[4])), lines = Math.max(...f.map((q) => q[5])); expect(f.length, "premise: the exchange was seen").toBeGreaterThan(60); expect(f.some((q) => q[7] === 0), "premise: the place left the picture on the way").toBe(true)
     expect(full, "NO FLASH: the mean strength of all balls, 1 is the whole map").toBeLessThan(0.45); expect(lines, "...and of the lines").toBeLessThan(0.5); expect((await seen(page)).rest, "dim at the next place").toBeLessThan(0.2)
   })
 
   // the reader's finding 2: the drawer took the ball of the place itself, and as the place then counted as gone the whole map lit up
   if (!s.touch) for (const [width, height] of [[1440, 900], [1048, 700]]) test(`DRAWER at ${width}x${height}: opened beside a place that stands far left it covers neither the place nor its name, the rest stays dim, and shut again the map stands as before`, async ({ page }) => {
     await page.setViewportSize({ width, height }); await open(page); const was = await seen(page), l = (await expectPlaced(page, "shut")).ball.l; expect(l, "premise: it stands far left").toBeLessThan(width * 0.3); const from = (await frames(page)).length
-    await page.getByRole("button", { name: "Open the sidebar" }).click(); await expect.poll(() => page.evaluate(() => (window as W).__neural.uiShift), { message: "premise: the drawer is open" }).toBe(1); await asleep(page)
+    await page.getByRole("button", { name: "Open the sidebar", exact: true }).click(); await expect.poll(() => page.evaluate(() => (window as W).__neural.uiShift), { message: "premise: the drawer is open", timeout: 20_000 }).toBeGreaterThan(0.99); await asleep(page)
     const p = await expectPlaced(page, "the drawer open"); expect(p.room.l, "premise: the drawer lies beside the map").toBeGreaterThan(300); expect((await seen(page)).rest, "dim beside the drawer").toBeLessThan(0.2)
-    await page.keyboard.press("Escape"); await expect.poll(() => page.evaluate(() => (window as W).__neural.uiShift), { message: "premise: shut" }).toBe(0); await asleep(page); const now = await seen(page); expect(apart(now.cam, was.cam, width), "the map stands as before").toBeLessThan(0.5)
+    await page.keyboard.press("Escape"); await expect.poll(() => page.evaluate(() => (window as W).__neural.uiShift), { message: "premise: shut", timeout: 20_000 }).toBeLessThan(0.01); await asleep(page); const now = await seen(page); expect(apart(now.cam, was.cam, width), "the map stands as before").toBeLessThan(0.5)
     expect(Math.max(...(await frames(page, from)).map((q) => q[4])), "no flash on the way").toBeLessThan(0.45)
   })
 

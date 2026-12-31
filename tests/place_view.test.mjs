@@ -15,7 +15,7 @@
 //   the marks: there at once · never where the file did not come · a hand remembered at the next place
 //   the hand (31 Dec): on a move's page the places it leads to for own moves, or for the names framed for; a way out of a catch not counted as a move; a hand dealt anew not
 //     looked at; the page's own move left out of its hand · the framing of a page whose hand is no hand
-//   the drawer (31 Dec): not reckoned with; its name's room not; the controls that go with its edge not (red in the browser alone)
+//   the drawer (31 Dec): not reckoned with; its name's room not; the controls that go with its edge not
 //   between two places (31 Dec): not held during the exchange; the place that is on its way counted as gone; held at the round's end, or for a map drawn far out by hand
 //   a late file (31 Dec): takes the marks; dims
 //   the place's own name (in app.src.jsx): cut by the rounding of its room · written to 12 px from the window's edge where it is placed to 4
@@ -283,7 +283,8 @@ test("NO FLASH: from the press until the next place stands framed the strengths 
       const wide = { cx: m.x + rest.vw * 2, cy: m.y, vw: rest.vw * 2.6 };   // (the exchange's picture: wider, and its middle where the light goes)
       Object.assign(a, { _shot: { ids: way }, optionIdxs: [], camTarget: wide, pulse: { path: way, seg: 0, t: 0, dur: 9, done: false, pts: way.map((i) => a.nodes[i]) } }); const draw = a.draw; a.draw = () => { try { draw.call(a); } catch { /* (this pulse is no whole one) */ } }; step(60); a.pulse.done = true; step(60); a.pulse = null; step(90); a.draw = draw; assert.deepEqual(way.map((i) => a._dims.K[i]), [1, 1], "the places of the exchange stay lit between two lights");
       K0.forEach((v, i) => way.includes(i) || assert.ok(Math.abs(a._dims.K[i] - v) < 0.02, `${size}: during the exchange ${a.nodes[i].id} goes from ${v.toFixed(2)} to ${a._dims.K[i].toFixed(2)}`));
-      a._shot = { home: m.idx, until: a.now + 1.5 };
+      // (where it ends is known before one stands there: a way out of a catch is walked first, the camera ahead of it)
+      a._shot = { home: m.idx, until: a.now + 1.5 }; const held = [...a._dims.K]; a.camTarget = { ...a.rollCamTarget(a.pairMid(m), false, m.idx) }; step(30); assert.deepEqual(a.nodes.filter((q) => !way.includes(q.idx) && Math.abs(a._dims.K[q.idx] - held[q.idx]) > 0.02).map((q) => q.id).slice(0, 3), [], `${size}: on the way to where it ends`);
     }
     Object.assign(a, { focusIdx: m.idx, currentPos: m.idx, optionIdxs: deals(a, m) }); a.camTarget = { ...a.rollCamTarget(a.pairMid(m), false, m.idx) }; const from = [...a._dims.K], line = []; for (let i = 0; i < 160; i++) { step(1); line.push([...a._dims.K]); }
     const end = line.at(-1), back = end.flatMap((v, i) => { const [lo, hi] = [Math.min(from[i], v) - 0.02, Math.max(from[i], v) + 0.02]; return way.includes(i) || line.every((z) => z[i] >= lo && z[i] <= hi) ? [] : [a.nodes[i].id]; });
