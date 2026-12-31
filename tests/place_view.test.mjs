@@ -5,7 +5,7 @@
 // MUTANTS of the source, each run through PLACE_VIEW_FILE, PLACE_VIEW_APP or EDGE_LINE_FILE after a neutral control that stayed green, 30 Dec 2026; RED:
 //   the framing: looked for at every asking · kept by the cards as they lie · not by the window · a late file frames the place that stands · a move on its
 //     way, or the shot ahead of it, framed too · today's framing no candidate and no floor · the floor not asked for · the place's star not claimed · its
-//     name's side read from the padded index · the controls at the top left not asked for · not asked again after the shift · refused framings use up the tries
+//     name's side read from the padded index · the controls at the top left not asked for, or a scrolled page's own parts taken for them · not asked again after the shift · refused framings use up the tries
 //   the dimming: the rest, a way in, or the lines at full strength · not drawn · kept when the place has left the picture, from afar, under a lit set, in
 //     danger · the ball under the mouse, or a move's path, dim · at once · softly under reduced motion · frames asked for for ever, or never
 //   the sizes: none for the seat, none for a move · kept after the frame, or after one that threw
@@ -147,6 +147,13 @@ test("A LINE THAT SAYS NOTHING takes no room from the names: the app's message l
   const part = () => ({ style: {}, textContent: "", innerHTML: "" }), a = Object.assign(new Component({}), { evRef: { current: part() }, evTextRef: { current: part() }, evKickerRef: { current: part() } }), line = () => String(a.evRef.current.style.opacity);
   a.setEvent("", "Mount", "muted"); assert.equal(line(), "1", "it speaks"); a.setEvent("", "", "muted"); assert.equal(line(), "0", "emptied"); a.setEvent("Your turn", "", "muted"); assert.equal(line(), "1", "a heading alone is a word too");
 });
+test("A PAGE SCROLLED OVER THE MAP frames nothing otherwise: a part of it that stands under the two buttons just now (edge-line.src.js marks it `now`) is no control", () => {
+  let near = 0; const other = [];
+  for (const [W, H] of [[390, 691], [1232, 748]]) { const a = stand([W, H], "nogi"), b = stand([W, H], "nogi"), over = { l: 12, t: 104, r: 74, b: 126 }; b.over = [...b.over, { ...over, now: 2 }]; const c = stand([W, H], "nogi"); c.over = [...c.over, over];
+    for (const n of places(a).filter((_, i) => i % 3 === 0)) { const [p, q, z] = [a, b, c].map((x) => { at(x, x.nodes[n.idx]); return [x.cam.cx, x.cam.cy, x.cam.vw].map((v) => v.toFixed(3)).join(); }); near += p !== z; if (p !== q) other.push(`${W} ${say(n)}`); } }
+  assert.ok(near > 0, `premise: a control there does count (${near})`); assert.deepEqual(other, []);
+});
+
 test("A FILM has the app's own camera, and the place that is live keeps its framing under it", () => {
   const a = stand([390, 691], "nogi"), b = stand([390, 691], "nogi", false), n = slug(a, PLACE), m = slug(a, "mount/top"); at(a, n); const live = { ...a.rollCamTarget(a.pairMid(n), false, n.idx) };
   a._replay = { }; a.focusIdx = b.focusIdx = m.idx; Object.assign(b.cam, a.cam); b._liftNow(); a._liftNow(); assert.deepEqual({ ...a.rollCamTarget(a.pairMid(m), false, m.idx) }, { ...b.rollCamTarget(b.pairMid(m), false, m.idx) }, "the film");

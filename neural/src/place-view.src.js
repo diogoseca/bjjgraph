@@ -143,9 +143,10 @@ export function installPlaceView(app) {
     if (v?.key !== key) {
       const ks = v && v.esc === esc ? v.ks : ways(n); if (!ks.length) return;
       const mob = app.isMobile(), pane = app._paneLayout(true), l = pane.left, side = mob ? 8 : 24;
-      // the free map: over the cards, beside the index (24 + 200 px, where the reader will show it), off the controls at the top left. The true edges, for
+      // the free map: over the cards, beside the index (24 + 200 px, where the reader will show it), off the controls at the top left (as the page stands at its top: where a part
+      // of it is just now, edge-line.src.js marks `now`). The true edges, for
       // the side the place's name takes; the air is in `l`, `r` and `b`
-      const blocks = [{ l: 0, r: W, t: R.bottom, b: H }, ...app._nameBlocks().blocks.filter((q) => q.l < l + 40 && q.r < l + 90 && q.b < 130)], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
+      const blocks = [{ l: 0, r: W, t: R.bottom, b: H }, ...app._nameBlocks().blocks.filter((q) => !q.now && q.l < l + 40 && q.r < l + 90 && q.b < 130)], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
       const f = find(n, ks, old, { l: l + side, t: 40, r: W - (index ? 240 : side), b: R.bottom - 6, blocks, edge: l }, pane);
       kept.set(n.idx, v = { key, esc, ks, plain: f.plain || 0, by: f.by, n: f.n, left: f.left, at: { cx: f.z.P.x - (f.x - W / 2) / f.z.s, cy: f.z.P.y - (f.y - H / 2) / f.z.s, vw: W / f.z.s, _paneFraction: pane.shift / W } });
     }
