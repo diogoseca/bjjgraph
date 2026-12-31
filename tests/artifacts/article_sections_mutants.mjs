@@ -126,7 +126,7 @@ const mutants = [
   // RETIRED (D-338): 'eye-scrolls' guarded "an index eye changes visibility without navigation";
   // the index has no eyes, so the claim and its control go together.
   ['toc-input-guard-lost', sections, 'floating contents owns.*dark', s => replace(s, 'contents.style.pointerEvents = "auto";', 'contents.style.pointerEvents = "auto"; this.app._readerTocEl = null;')],
-  ['toc-camera-gutter-restored', sections, 'current node stays centred', s => replace(replace(s, '  destroy() {', retiredGutter + '  destroy() {'), '  app._readerFailed = false;', '  app._readerFailed = false; const paneCamera = app._paneCameraTarget; app._paneCameraTarget = function (target) { return reader.frameCamera(paneCamera.call(this, target)); };')],
+  ['toc-camera-gutter-restored', sections, 'current node stays where it is framed', s => replace(replace(s, '  destroy() {', retiredGutter + '  destroy() {'), '  app._readerFailed = false;', '  app._readerFailed = false; const paneCamera = app._paneCameraTarget; app._paneCameraTarget = function (target) { return reader.frameCamera(paneCamera.call(this, target)); };')],
   // RETIRED (v1.230.0, feat/video-cards merged): reader-overwrites-inspect guarded the reader leaving
   // Inspect's closing row transform alone (roll-execution 'with reader layout during close'). Inspect,
   // its close and that journey are retired with the option-detail sheet, so the control has no claim.

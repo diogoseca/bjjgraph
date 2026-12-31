@@ -1132,7 +1132,9 @@ export const controls = [
   ['fault2-old-box-kept-touch', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch the landing waits, and the window has changed its size',
     [[':this._cardsComing()&&s&&i?.at===window.innerWidth+"x"+window.innerHeight?[i]:[])', ':this._cardsComing()&&s&&i?[i]:[])']], 'after a resize the old box takes no press away from the map'],
   // ...AND ITS QUESTION'S, WHILE THEY ARE HELD; AND ONLY A WAIT THAT LAYS CARDS BY ITSELF HAS SUCH A PLACE
-  // (RETIRED in v1.435.0: fault2-only-the-row-asked, the next one at 1280x800. The question lies under the first screen there, so no press meets its place)
+  // (At 1280x800 retired in v1.435.0, for the question lies under the first screen there; back since v1.439.0: 46 px of it look out, and the press meets a ball there)
+  ['fault2-only-the-row-asked', 'card-faults-2.spec.ts', 'G0, while the cards come, 1280x800, mouse the question is held with the hand',
+    [['[...document.querySelectorAll("[data-reader-pending]")].filter(', '[this.optionsRef.current].filter(']], "a press on the held question's place: the roll is still on, at its place and address"],
   ['fault2-only-the-row-asked-touch', 'card-faults-2.spec.ts', 'G0, while the cards come, 390x631, touch the question is held with the hand',
     [['[...document.querySelectorAll("[data-reader-pending]")].filter(', '[this.optionsRef.current].filter(']], "a press on the held question's place: the roll is still on, at its place and address"],
   ['fault2-hand-put-away-still-asked', 'card-faults-2.spec.ts', 'G0, while the cards come, 1280x800, mouse the hand put away with its cross',
@@ -1475,15 +1477,15 @@ export const controls = [
     [['.offsetHeight+12-a),y=o>h?h:0', '.offsetHeight+12-a),y=h']], 'from there PageUp goes on up', null, 'reader.js'],
   // THE LINE ABOVE THE CARDS (v1.434.0; first-line.spec.ts): whose it is, where it stands, what it says
   ['first-line-after-the-first-move', 'first-line.spec.ts', '1440x900 a new device reads one line',
-    [['&&!s.commit&&!s.escape', '&&!s.escape']], "the next visit is today's page", null, 'reader.js'],
+    [['||s.commit||s.escape||', '||s.escape||']], "the next visit is today's page", null, 'reader.js'],
   ['first-line-for-an-account', 'first-line.spec.ts', 'a device that holds an account',
     [['/owner:account:/.test(', '/owner:nobody:/.test(']], 'the page as it was', null, 'reader.js'],
   ['first-line-in-a-roll', 'first-line.spec.ts', 'not in a roll, and not in the one',
-    [['&&i._readerIntent&&!s.commit', '&&!s.commit']], "the front page's roll has no line", null, 'reader.js'],
+    [['return!r._readerIntent||s.commit', 'return s.commit']], "the front page's roll has no line", null, 'reader.js'],
   ['first-line-in-a-catch', 'first-line.spec.ts', 'not in a live catch',
-    [['&&!i._defensePressure&&!i._studyRoll&&!document', '&&!i._studyRoll&&!document']], 'a live catch has no line', null, 'reader.js'],
+    [['&&!s._defensePressure&&!s._studyRoll&&Se(', '&&!s._studyRoll&&Se(']], 'a live catch has no line', null, 'reader.js'],
   ['first-line-in-a-study', 'first-line.spec.ts', 'not in a study',
-    [['&&!i._studyRoll&&!document', '&&!document']], 'a study has no line', null, 'reader.js'],
+    [['&&!s._studyRoll&&Se(', '&&Se(']], 'a study has no line', null, 'reader.js'],
   ['first-line-in-a-story', 'first-line.spec.ts', 'not in a story: watch',
     [['&&!document.getElementById("ng-intro")', '']], 'neither the line nor its badge', null, 'reader.js'],
   ['first-line-old-badge', 'first-line.spec.ts', '1440x900 a new device reads one line',
@@ -1504,6 +1506,9 @@ export const controls = [
     [['a.nextSibling!==e&&e.before(a),a}', 'a.parentNode!==e&&e.prepend(a),a}']], "over the row's title", null, 'reader.js'],
   ['first-line-a-frame-after-the-cards', 'first-line.spec.ts', '1440x900 from the press to the next hand',
     [['?.remove(),this.leaveReading()', ',this.leaveReading()']], 'no line and no Start here once the cards are gone', null, 'reader.js'],
+  // (v1.439.0: its second row reaches over the end of the map's share, and a place is framed down to that end)
+  ['first-line-the-framing-does-not-ask', 'first-line.spec.ts', '360x572 a narrow phone',
+    [['l.bottom-ut(t,...it(e).slice(0,2),rt())', 'l.bottom']], "the place's whole name, its side's word too, ends above the line", null, 'place-view.js'],
   // the reader asked for something of its own before it is there (opening-rows-wait.spec.ts, W4)
   ['reader-asked-before-it-is-there', 'opening-rows-wait.spec.ts', 'W4 the reader is refused.*1440, /\\)',
     [['if(this._reader?.interacting){this._declineLandQ', 'if(this._reader.interacting){this._declineLandQ']], 'the page stands without its reader'],
@@ -1745,6 +1750,8 @@ export const controls = [
     [['if(!Array.isArray(this.nodes))return this._setEarlyOpen({call:"play"});', '']], 'the press shows'],
   // A place framed with its own moves (v1.439.0). Which framing names what, on every side of both rulesets, is tests/place_view.test.mjs, without a browser;
   // these aim at place-view.js, the late file, and at what the page does with it.
+  ['place-name-stays-under-the-index', 'article-sections.spec.ts', 'current node stays where it is framed',
+    [['A&&(o.fillText=(', '!1&&(o.fillText=(']], '1366px reading:', null, 'edge-line.js'],
   ['place-framed-at-every-reckoning', 'place-view.spec.ts', '1440x900 FRAMED ONCE:',
     [['if(x?.key!==r){let i=nt(e);', 'if(!0){let i=nt(e);']], 'ONE RECKONING: none after the first', null, 'place-view.js'],
   ['place-framed-by-a-late-file', 'place-view.spec.ts', '390x691 FILE:',

@@ -414,7 +414,13 @@ const tocCanvasGeometry = (page: Page, needLabel = true) => page.evaluate((needL
   })
   const t = a._reader.contents.getBoundingClientRect()
   const toc = { left: t.left, right: t.right, top: t.top, bottom: t.bottom }
-  const intersections = [...labels, ...orbs].filter(r => r.left < toc.right && r.right > toc.left && r.top < toc.bottom && r.bottom > toc.top)
+  // WHAT THE FRAME WRITES, not what it laid out (v1.439.0). The label's record says where the name was placed; as the page slides, a name the page comes to lie on is
+  // taken away (edge-line.src.js, `told`) and its record stays. So the same frame is drawn once more and its letters are read, each with its strength
+  const ink: string[] = [], pen = a.ctx, write = pen.fillText
+  pen.fillText = function (s: string, ...at: any[]) { if (this.globalAlpha > 0.02) ink.push(s); return write.call(this, s, ...at) }
+  try { a.draw() } finally { pen.fillText = write }
+  const written = labels.filter(r => ink.includes(r.text as string))
+  const intersections = [...written, ...orbs].filter(r => r.left < toc.right && r.right > toc.left && r.top < toc.bottom && r.bottom > toc.top)
   const bounds = [...labels, ...orbs], mid = a.pairMid(n)
   // THE RULE, as the frame states it (GOLD1-R4, the map reader's D5): the two boxes the position's name tried this frame
   // (`_lastPosCand`) judged by the narrowed rule: inside the map (4 px in) and under no control that PAINTS over the box padded
@@ -425,16 +431,24 @@ const tocCanvasGeometry = (page: Page, needLabel = true) => page.evaluate((needL
     return b.l >= NB.l + 4 && b.r <= a.W - 4 && b.t >= 4 && b.b <= a.H - 4
       && !NB.blocks.some((q: any) => o.l < q.r && o.r > q.l && o.t < q.b && o.b > q.t && a._hides(q, o, 'name', true)) }
   const rule = !c ? null : { at: c.at, claims: c.claims, ruleAt: ok(c.usual) ? 'usual' : ok(c.mirror) ? 'mirror' : null }
-  return { toc, labels, orbs, intersections, map: a._graphInputOn(), reading: !!a._reader.interacting, rule,
+  return { toc, labels, written: written.length, orbs, intersections, map: a._graphInputOn(), reading: !!a._reader.interacting, rule,
     center: (Math.min(...bounds.map(r => r.left)) + Math.max(...bounds.map(r => r.right))) / 2, named: !!label,
     orbCenter: (Math.min(...orbs.map(r => r.left)) + Math.max(...orbs.map(r => r.right))) / 2,
     point: { x: a.W / 2 + (mid.x - a.cam.cx) * scale, y: a.H / 2 + (mid.y - a.cam.cy) * scale },
+    // where the app frames this place in this window (place-view.src.js): from its own answer, the open pane's push added here. Not from the camera, nor from
+    // `_paneCameraTarget`, which a correction would change on both sides of the claim
+    framed: (() => { const v = a._placeView?.(n, a.camTarget)?.at; return v ? { x: a.W / 2 + (mid.x - v.cx) * a.W / v.vw + a._paneLayout().shift - v._paneFraction * a.W, y: a.H / 2 + (mid.y - v.cy) * a.W / v.vw } : null })(),
     firstTop: a._reader.head.getBoundingClientRect().top }
 }, needLabel)
 
 // STALE CONTRACT: D-318 U4a replaces the free-gutter correction with centred
 // arrival and native occlusion. Restoring that correction must fail this claim.
-test('current node stays centred while the native article crosses it at every width', async ({ page }) => {
+// CLAIM CHANGED (v1.439.0). Old: the place stands in the middle of the window. New: it stands where the app frames it with its own moves, whole inside
+// the window (what is right about a framing: place-view.spec.ts, tests/place_view.test.mjs). A correction on top of it, for a gutter or anything else, is
+// still red here; and everything else is asked as before: over the article's first row, its name where the rule says, still while the article crosses it.
+// A place may stand beside the index now (from 1350 px on), its name in the index's lane while that is empty: the name gives way as the index comes up, and is
+// asked for by what the frame writes. In the middle of the window it never came near.
+test('current node stays where it is framed while the native article crosses it at every width', async ({ page }) => {
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.emulateMedia({ reducedMotion: 'reduce' })
   const j = journey(page)
@@ -452,7 +466,11 @@ test('current node stays centred while the native article crosses it at every wi
     else await expect(page.locator('.ng-reader-toc')).toBeHidden()
     const board = await tocCanvasGeometry(page)
     expect(board.map).toBe(true)
-    expect(Math.abs(board.center - width / 2), width + 'px centred visible composition').toBeLessThan(2)
+    expect(board.framed, width + 'px: the app frames the place').not.toBeNull()
+    expect(Math.hypot(board.point.x - board.framed!.x, board.point.y - board.framed!.y), width + 'px: the place stands where it is framed').toBeLessThan(1)
+    expect(board.written, width + 'px: at rest every row of its name is written').toBe(board.labels.length)
+    expect(Math.min(...board.labels.map(r => r.left), ...board.orbs.map(r => r.left)), width + 'px: whole inside the window').toBeGreaterThanOrEqual(0)
+    expect(Math.max(...board.labels.map(r => r.right), ...board.orbs.map(r => r.right)), width + 'px: whole inside the window').toBeLessThanOrEqual(width)
     expect(Math.max(...board.labels.map(r => r.bottom), ...board.orbs.map(r => r.bottom))).toBeLessThan(board.firstTop)
     expect(board.intersections, width + 'px map: ' + JSON.stringify(board)).toEqual([])
     if (width >= 1350) await j.pressIndex('overview')

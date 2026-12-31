@@ -71,13 +71,20 @@ for (const { size, touch, verb } of [PHONE, PC]) test.describe(`${size.width}x${
   })
 })
 
-for (const [width, height] of [[360, 640], [320, 568]]) test.describe(`${width}x${height}`, () => {
+// 360x572 and 375x553 since v1.439.0: a place is framed for itself now, down to the end of the map's share, and the line's second row reaches 18 px over that end. It lay over
+// the word of the place's side by 8 px. The framing knows of the line before it stands (first-line.src.js), so nothing moves when it comes, nor when it goes
+for (const [width, height] of [[360, 640], [320, 568], [360, 572], [375, 553]]) test.describe(`${width}x${height}`, () => {
   test.use({ viewport: { width, height }, hasTouch: true, isMobile: true })
   test("a narrow phone: two lines at most, clear of the place's name, of the row's title and of the cards", async ({ page }) => {
-    await open(page); const s = await look(page), r = (await page.locator(LINE).boundingBox())!
+    const j = await open(page), s = await look(page), r = (await page.locator(LINE).boundingBox())!
     expect(r.height, "two lines at most").toBeLessThan(50); expect(r.x + r.width, "inside the screen").toBeLessThanOrEqual(width); expect(s.title[1] - r.y - r.height, "over the row's title").toBeGreaterThanOrEqual(0)
     const name = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], y = (a._LY(n) - a.cam.cy) * a.W / a.cam.vw + a.H / 2; return a.canvas.getBoundingClientRect().top + y })
+    const stands = () => page.evaluate(() => { const a = (window as W).__neural, t = a.canvas.getBoundingClientRect().top, q = (a._lastNameBoxes || []).find((b: W) => b.w === "position"); return { name: q ? [q.t + t, q.b + t] : null, cam: [a.cam.cx, a.cam.cy, a.cam.vw] } }), was = await stands()
+    expect(was.name, "premise: the place's name is written").not.toBeNull(); expect(was.name![1], "the place's whole name, its side's word too, ends above the line").toBeLessThanOrEqual(r.y)
     expect(r.y - name, "under the place itself, and its name's two rows").toBeGreaterThan(30); expect(s.cards[0]![3], "the cards are on the first screen").toBeLessThanOrEqual(height)
+    // whoever has played has no line: on the same page the map stays as it stands when it goes
+    await page.evaluate(() => { const a = (window as W).__neural; a.tut = { ...a.tut, done: { ...a.tut?.done, commit: 1 } }; a._reader.layoutNow() }); await expect(page.locator(LINE), "premise: the line is gone").toHaveCount(0)
+    await j.advance(3000); expect((await stands()).cam, "the map does not move when the line goes").toEqual(was.cam)
     console.log("NARROW", JSON.stringify({ width, line: r, title: s.title, node: name, cards: s.cards[0] }))
   })
 })

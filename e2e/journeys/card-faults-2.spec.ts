@@ -95,13 +95,13 @@ const rowBox = (page: Page): Promise<Box> => page.evaluate(() => { const r = (wi
 /** a point of the bare map, 14 px clear of every node and of every control; `beside` some boxes, or `within` one: for a mouse 4 px clear and 16 below
  *  the box's top (an empty row is a strip of 16 px at the hand's top edge); for a `finger` 14 px clear all round, or the browser gives it to the control near it.
  *  A number on the map's edge is not bare map: a press there shows more map and closes nothing (one stood where the scrolled pane's test
- *  presses, and was never met while the patch's banner lay over it) */
-const bare = (page: Page, o: { within?: Box; beside?: Box[]; finger?: boolean } = {}) => page.evaluate(({ within: I, beside: O, finger }) => {
+ *  presses, and was never met while the patch's banner lay over it). `balls`: a point where a press would pick a place does as well */
+const bare = (page: Page, o: { within?: Box; beside?: Box[]; finger?: boolean; balls?: boolean } = {}) => page.evaluate(({ within: I, beside: O, finger, balls }) => {
   const a = (window as W).__neural, was = a._hover, d = I && !finger ? 4 : 14, e = finger ? 10 : 0, ring = [[0, 0], [d, 0], [-d, 0], [0, d], [0, -d], [e, e], [e, -e], [-e, e], [-e, -e]].slice(0, finger ? 9 : 5), q = I ? 5 : 13
   const lies = (x: number, y: number, b: Box, by: number) => x >= b.l - by && x <= b.r + by && y >= b.t - by && y <= b.b + by
   try {
     for (let y = I ? Math.ceil(I.t) + (finger ? 6 : 16) : 46; y < (I ? I.b - 6 : innerHeight - 30); y += q) for (let x = innerWidth - 24; x >= 20; x -= q)
-      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; const number = a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return a._onMap(document.elementFromPoint(x + dx, y + dy)) && !number && (!a._hover || a._hover.idx < 0) })) return { x, y }
+      if ((!I || lies(x, y, I, -5)) && (O || []).every((b) => !lies(x, y, b, 6)) && ring.every(([dx, dy]) => { a._hover = null; const number = a._updateHover({ type: "pointerup", clientX: x + dx, clientY: y + dy }); return a._onMap(document.elementFromPoint(x + dx, y + dy)) && !number && (balls || !a._hover || a._hover.idx < 0) })) return { x, y }
     return null
   } finally { a._hover = was }
 }, o)
@@ -338,7 +338,9 @@ for (const size of [{ name: "1280x800, mouse", width: 1280, height: 800, touch: 
     const h = await hand(page, size.touch)
     // on a phone the closed question's line stands under the hand; on a computer the open card does, to answer with the mouse already there
     const { j, letGo, s } = await heldAfterMove(page, undefined, size.touch ? undefined : async (j) => { await j.clickByMouse("[data-land-ask-go]", "Answer for Points"); await j.advance(600) })
-    const place = await boxOf(page, "_landEl"), at = await bare(page, { within: place, beside: [await rowBox(page)], finger: size.touch })
+    // (`balls` since v1.439.0: a place is framed farther out, with its own moves. Of the held question 46 px look out over the window's foot at 1280x800, and every point of the
+    // map there has a ball in a press's reach now, 28 px. It asks the same and more: a press let through there would open that place)
+    const place = await boxOf(page, "_landEl"), at = await bare(page, { within: place, beside: [await rowBox(page)], finger: size.touch, balls: true })
     expect(at, "premise: the map lies under the held question, beside the hand").not.toBeNull()
     await onTheMap(page, () => h.down(at!)); await h.up()
     await goesOn(page, j, s, letGo, "a press on the held question's place")

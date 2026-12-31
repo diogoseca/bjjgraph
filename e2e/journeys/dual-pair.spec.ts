@@ -822,8 +822,8 @@ test("on a narrow phone the clamp holds the orb off the edge, and the name still
 
 /** ...AND DESKTOP KEEPS THE 44% READING BIAS, because there was never a problem to solve there. */
 // STALE CONTRACT (D-318 U4a, CI 48be3a910): with the article shown, arrival centres the whole pair
-// and name above the first section (0.447 here), which article-sections.spec.ts asserts at eight
-// widths ("current node stays centred"). The reading bias is the MAP view's framing, so it is
+// and name above the first section (0.447 here), which article-sections.spec.ts asserted at eight
+// widths; since v1.439.0 a place stands where it is framed ("current node stays where it is framed"). The reading bias is the MAP view's framing, so it is
 // asserted there: Book off, persisted the way a returning reader left it.
 // v1.253.0 (U114 a): "desktop framing is untouched — the orb stays at the reading bias" asserted the MAP view's framing, retired.
 

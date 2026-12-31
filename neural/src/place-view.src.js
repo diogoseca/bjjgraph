@@ -14,6 +14,8 @@
 //
 // NO MARKS AT THE EDGE (edge-line.src.js) until a hand has moved the map; the next arrival takes them away again.
 
+import { firstLineOver } from "./first-line.src.js";
+
 /** THE BALL YOU STAND ON: its one size, never less than this, px in half. */
 export const NG_SEAT = 12;
 /** ...and the least a move of yours is drawn with. */
@@ -40,8 +42,11 @@ export function installPlaceView(app) {
    *  at through its move). NEVER IN THE ORDER OF THE DEAL: it is drawn anew for every roll, and the same place then stood elsewhere on the screen each time
    *  (99 px on a phone, front-page-waits.spec.ts, THE SAME PLACE). */
   const rank = (n) => (a, b) => app._way(n.idx, b) - app._way(n.idx, a) || a - b;
-  const seat = () => app.nodes[app.currentPos] || app.nodes[app.focusIdx], hand = (n) => {
-    const here = app.focusIdx === n.idx, staged = here && app._stagedTech?.idx === n.idx, p = staged ? seat() : n, role = staged ? app.playerRole : n.role === "bottom" ? "bottom" : "top";
+  const seat = () => app.nodes[app.currentPos] || app.nodes[app.focusIdx], pen = () => app._measCtx || (app._measCtx = document.createElement("canvas").getContext("2d"));
+  /** The place whose cards lie at `n`, and its side (on a move's own page the place it is played from). */
+  const table = (n) => app.focusIdx === n.idx && app._stagedTech?.idx === n.idx ? [seat(), app.playerRole, true] : [n, n.role === "bottom" ? "bottom" : "top"];
+  const hand = (n) => {
+    const here = app.focusIdx === n.idx, [p, role, staged] = table(n);
     const ks = here && app.optionIdxs.length ? app.optionIdxs : here && app._stagedDefense != null || !staged && n.ty !== "positions" ? [] : (app._dealtOpts(p.idx, role) || []).map((o) => o.action === "escape" ? o.res : o.idx);
     const out = [...new Set(ks)].filter((k) => app.nodes[k] && k !== n.idx && k !== n.pi && app.rsAllowsIdx(k)).sort(rank(here ? seat() : n));
     out.all = ks; return out;   // (with the page's own move, whose ball is drawn larger for lying in the hand)
@@ -99,7 +104,7 @@ export function installPlaceView(app) {
   const laid = (f, B, ctx, least = 99) => [(a, b) => a.sy - b.sy, (a, b) => a.sx - b.sx].reduce((g, by) => { const q = judge({ ...f, by }, B, ctx); return q && (g.n < least ? q.n > g.n : q.n >= least && q.score > g.score + 0.01) ? q : g; }, f);
   /** THE FRAMING of `n` that names the most, the likeliest moves counting most. `old`: the app's own. */
   const find = (n, ks, old, B, pane) => {
-    const { W, H, graphW } = app, mob = app.isMobile(), ctx = app._measCtx || (app._measCtx = document.createElement("canvas").getContext("2d")), near = W / graphW / (mob ? VIEW.nearPhone : VIEW.near);
+    const { W, H, graphW } = app, mob = app.isMobile(), ctx = pen(), near = W / graphW / (mob ? VIEW.nearPhone : VIEW.near);
     // today's framing, as it is drawn with the least sizes, and as it was drawn before them. Where the larger balls would cost it a name, or a word of the
     // place's own, it keeps the sizes of before as well (`plain`): nothing that stood whole is lost to them. The floor for all the others
     // (`from`: the farthest left the place may stand. On a phone it keeps the app's own margin there, as it always did, NG_LABEL_LEFT_MIN. A name is cut only
@@ -150,11 +155,13 @@ export function installPlaceView(app) {
       // the free map: over the cards, beside the index (24 + 200 px, where the reader will show it), off the controls at the top left (as the page stands at its top: where a part
       // of it is just now, edge-line.src.js marks `now`). The true edges, for
       // the side the place's name takes; the air is in `l`, `r` and `b`
-      const band = { l: 0, r: W, t: R.bottom, b: H }, knobs = app._nameBlocks().blocks.filter((q) => !q.now && q.l < l + 40 && q.r < l + 90 && q.b < 130), blocks = [band, ...knobs], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
+      // The map's share ends where the first thing over the cards begins: for whoever has never played that is a line, and its second row reaches over the end of the share (first-line.src.js).
+      // Asked here, before it stands: a place is framed once
+      const foot = R.bottom - firstLineOver(app, ...table(n).slice(0, 2), pen()), band = { l: 0, r: W, t: foot, b: H }, knobs = app._nameBlocks().blocks.filter((q) => !q.now && q.l < l + 40 && q.r < l + 90 && q.b < 130), blocks = [band, ...knobs], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
       // THE DRAWER MAY COME (`drawer`: how far it pushes the map, half its width; `beside`: what stands over the map then, the controls go with its edge): the place and its
       // name stand where they are free with it as well, whether it is open or not. So nothing is framed anew when it opens, and nothing of the place goes under it: it took
       // the ball of Closed Guard, top, and as the place then counted as gone, the whole map lit up. Moves may go under it, as ever
-      const f = find(n, ks, old, { l: l + side, t: 40, r: W - (index ? 240 : side), b: R.bottom - 6, blocks, edge: l, drawer: D, beside: [band, ...knobs.map((q) => ({ ...q, l: q.l + 2 * D, r: q.r + 2 * D }))] }, pane);
+      const f = find(n, ks, old, { l: l + side, t: 40, r: W - (index ? 240 : side), b: foot - 6, blocks, edge: l, drawer: D, beside: [band, ...knobs.map((q) => ({ ...q, l: q.l + 2 * D, r: q.r + 2 * D }))] }, pane);
       kept.set(n.idx, v = { key, ks, plain: f.plain || 0, by: f.by, n: f.n, left: f.left, at: { cx: f.z.P.x - (f.x - W / 2) / f.z.s, cy: f.z.P.y - (f.y - H / 2) / f.z.s, vw: W / f.z.s, _paneFraction: pane.shift / W } });
     }
     return v;

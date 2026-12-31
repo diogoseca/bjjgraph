@@ -21,6 +21,7 @@
 //   under a story (31 Dec): the width its own page would give the place; where it stands when the story is gone, not in the strip the story leaves
 //   a late file (31 Dec): takes the marks; dims
 //   the place's own name (in app.src.jsx): cut by the rounding of its room · written to 12 px from the window's edge where it is placed to 4
+//   under the first line (31 Dec): the line over the cards not reckoned with
 // NOT RED, by the data alone: no room kept from balls beyond the picture's edge (the frame does; at no side of today's graph does it change a name).
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
@@ -111,6 +112,23 @@ test("ON A PHONE the place keeps the app's own margin to the left edge, and its 
     assert.ok(moved > 200 && near > 3, `premise: places at the margin (${near} of ${moved})`); assert.ok(same > 0 && same < 90, `premise: ${same} as they were`); if (process.env.PLACE_VIEW_SAY) console.log(`${size}: ${moved} framed, ${same} as they were`);
   }
 });
+test("THE LINE OVER THE CARDS, for whoever has never played (first-line.src.js): where it takes two rows it reaches 18 px over the end of the map's share, and the place and its whole name stand above it on every side; where it takes one, and for whoever has played, nothing stands otherwise", () => {
+  const media = globalThis.matchMedia; globalThis.matchMedia = () => ({ matches: true }); WIDE = 0.45; try {   // (a phone, and letters as wide as the page's own: the line is 343 px)
+    const news = (a) => Object.assign(a, { _readerIntent: true, tut: { done: {} } }), camera = (a, n) => { at(a, a.nodes[n.idx]); return [a.cam.cx, a.cam.cy, a.cam.vw].join(); }; let two = 0, one = 0;
+    for (const [W, H] of [[320, 568], [360, 572], [375, 553], [390, 631], [390, 691]]) for (const frame of ["nogi", "gi"]) {
+      // (every side where the line takes two rows, one of nine where it takes one: there the framing is asked nothing else)
+      const a = news(stand([W, H], frame)), old = stand([W, H], frame), under = [], moved = [];
+      places(a).forEach((n, i) => {
+        if (n.role === "bottom" && !/^standing (?!guard)|clinch/i.test(n.t) && W < 375) {
+          at(a, n); two++; const s = a.W / a.cam.vw, ball = (a._LY(n) - a.cam.cy) * s + a.H / 2 + NG_SEAT, name = a._lastNameBoxes.find((q) => q.w === "position")?.b ?? 999, by = Math.max(ball, name) - (a.b - 18); if (by > 0) under.push(`${say(n)} ${Math.round(by)} px`);
+        } else if (i % 9 === 0) { one++; if (camera(a, n) !== camera(old, n)) moved.push(say(n)); }
+      });
+      assert.deepEqual(under, [], `${W}x${H} ${frame}: a place, or its name, under the line`); assert.deepEqual(moved, [], `${W}x${H} ${frame}: framed otherwise though the line takes one row`);
+    }
+    assert.ok(two > 300 && one > 100, `premise: two rows on ${two} sides, one on ${one}`);
+  } finally { WIDE = 0.55; globalThis.matchMedia = media; }
+});
+
 test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the letters are, no place names fewer of its moves on a phone, and the name of no place and of no move is written shorter", () => {
   // (the letters of the page are not those of this file, and how much room is left is a matter of some px: Half Guard, bottom, named 4 for 5 at 390x691 and "50-50 Guard to
   // Outside Ashi" lost its last word, both in the browser alone. Today's framing stood there, and under it the new sizes)

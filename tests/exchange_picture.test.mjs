@@ -7,7 +7,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const source = ["../neural/src/wire-keys.src.js", "../neural/src/meter.src.js", "../neural/src/reader.src.js"]
+const source = ["../neural/src/wire-keys.src.js", "../neural/src/meter.src.js", "../neural/src/first-line.src.js", "../neural/src/reader.src.js"]
   .map((p) => readFileSync(new URL(p, import.meta.url), "utf8").replace(/^(import |export \{).*$/gm, "")).join("\n");
 const { Reader, NG_SHOT } = new Function(source.replace(/^export /gm, "") + "\nreturn { Reader, NG_SHOT };")();
 
