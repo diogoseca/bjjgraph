@@ -1804,6 +1804,8 @@ export const controls = [
     [['if(!this.led||this.own)return;', 'if(!this.run)return;']], 'the zoom turns at most once', null, 'intro.js'],
   ['exchange-camera-in-to-its-limit-first', 'exchange-camera.spec.ts', 'pick at 1440, Top: countered, to a place',
     [['far:.42', 'far:0']], 'the zoom turns at most once', null, 'reader.js'],
+  ['exchange-camera-a-place-passed-through-raises-the-limit', 'exchange-camera.spec.ts', 'pick at 1166, Top: countered, to a place',
+    [['t.w?0:s.rollCamTarget(', 's.rollCamTarget('], ['O=t.max||(t.max=', 'O=(t.max=']], 'three times the rest at most', null, 'reader.js'],
   ['exchange-camera-in-at-every-landing', 'exchange-camera.spec.ts', 'watch at 390, Top: countered, to a place',
     [['this.hold?void 0:n.apply(t,r)', 'n.apply(t,r)']], 'the zoom turns at most once', null, 'intro.js'],
   ['exchange-camera-flies-over-the-map', 'cards-at-the-verdict.spec.ts', '390x631.*three quick presses',
