@@ -1033,7 +1033,15 @@ class Reader {
       };
       [...article.childNodes].forEach(walk);
       let range;
+      const places = [];
       for (const node of flat) {
+        // A System page keeps empty <span>s where its old addresses pointed. Each goes into the part after it, where the static page lands:
+        // as parts of their own they were blank lines under "How it works", and `key-principles` a card "Essential principles" with
+        // nothing in it. (Its own <h1>, the name the head already says, is hidden in reading.css; `anchor` lands on the card for both.)
+        if (node.nodeType === 1) {
+          if (node.matches("span:empty")) { places.push(node); continue; }
+          node.prepend(...places.splice(0));
+        }
         if (node.nodeType === 1 && node.matches("h2")) {
           range = element("section", { "data-source-id": node.dataset.sourceId || "" });
           parts.push({ node: range, source: article }); range.append(node);
@@ -1226,6 +1234,8 @@ class Reader {
     const link = event.target.closest("a[href]");
     // WALLEV1: only while a wall is up. WALL2: the self-host line is its own action, never also "link"
     if (link && this.wallAt) this.wallPress(link.closest(".ng-section-card"), link.hasAttribute("data-wall-host") ? NG_WALL_ACTIONS.host : "link");
+    // The one listener that counts a press on a course link stands on the document (app.src.jsx), where nothing stopped here arrives.
+    this.app._onAffiliateClick(event);
     // Quartz's global handler ignores defaultPrevented. Stop propagation even for
     // modified clicks, while leaving the browser's new-tab behavior untouched.
     event.stopPropagation();
@@ -1271,7 +1281,8 @@ class Reader {
     if (section?.dataset.collapsed === "true") {
       this.toggleSection(section.dataset.sectionType, true); this.layoutNow();
     }
-    const to = this.scrollTo(node.classList.contains("ng-section-source-title") ? section.querySelector("[data-section-toggle]") : node);
+    // (a heading its card's own stands for, and a place with nothing in it, have no width: the card's head is where to land)
+    const to = this.scrollTo(rect(node).width ? node : section.querySelector("[data-section-toggle]"));
     this.app._writeUrl(this.path + hash, { ngReading: !!this.intent }, true);
     return to;
   }

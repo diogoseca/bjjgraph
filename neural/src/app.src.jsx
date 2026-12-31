@@ -1910,6 +1910,8 @@ class Component extends DCLogic {
       });
     };
     this._on(document, "click", this._onAffiliateClick);
+    // a middle press opens the link too, and is no `click`; the right button's `auxclick` only asks for the menu
+    this._on(document, "auxclick", (e) => { if (e.button === 1) this._onAffiliateClick(e); });
     try { if (typeof NGSound !== "undefined") this.sound = new NGSound(this); } catch (e) { /* silent app */ }
     this.updateAccountUI();  // local-only play: the banner and the Offline chip first, then one re-verify attempt
     this._initAuth();     // signed-in? real identity + merge-on-pull cloud sync (facade-gated)
