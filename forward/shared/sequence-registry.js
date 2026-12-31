@@ -2467,7 +2467,7 @@ export const useCases = [
         },
         "pane-slide-left",
         0.82,
-        "Arrival reads FIRST: a recipient must never read 'Lists (0)' above 'Shared with you · 5 techniques'. Save is one deliberate click; Drill these studies the class before it has even been saved.",
+        "Arrival reads FIRST: a recipient must never read 'Lists (0)' above 'Shared with you · 5 techniques'. Save is one deliberate click.",
       ),
       frame(
         1620,

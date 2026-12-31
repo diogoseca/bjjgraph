@@ -4,11 +4,11 @@
  "shotBundle": "c80b046c3391a0dd",
  "shotAt": "2026-12-14T05:37:39.258Z",
  "counts": {
-  "surfaces": 261,
-  "captured": 255,
+  "surfaces": 258,
+  "captured": 252,
   "notCaptured": 6,
-  "shots": 522,
-  "shotsCaptured": 502,
+  "shots": 516,
+  "shotsCaptured": 496,
   "shotsNotCaptured": 20,
   "noJourney": 56,
   "notJudged": 28,
@@ -16,7 +16,7 @@
   "specsRead": 345
  },
  "budgetBytes": 12000000,
- "bytes": 9534620,
+ "bytes": 9433304,
  "rows": [
   {
    "id": "layer-dock",
@@ -2473,7 +2473,7 @@
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "og:image stays /static/og-image.png; description ends '— open to see them lit up on the BJJ knowledge graph, and drill them.' Not reproducible on a local static server (needs wrangler/Pages).",
+   "notes": "og:image stays /static/og-image.png; description ends '— open to see them lit up on the BJJ knowledge graph, and keep the list.' Not reproducible on a local static server (needs wrangler/Pages).",
    "journey": {
     "reached": null,
     "by": [],
@@ -2507,7 +2507,7 @@
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "Description: 'Techniques from a class, on the BJJ knowledge graph — open the link to see them lit up and drill them.'",
+   "notes": "Description: 'Techniques from a class, on the BJJ knowledge graph — open the link to see them lit up on the map and keep the list.'",
    "journey": {
     "reached": null,
     "by": [],
@@ -4821,18 +4821,18 @@
   {
    "id": "lists-populated",
    "area": "Lists",
-   "name": "Your lists with list rows (due chip, Practice)",
+   "name": "Your lists with list rows",
    "reach": "Create a list (+), or add a technique with + on a row.",
    "needs": "One or more lists.",
    "drawnBy": "app.src.jsx:renderLists",
    "route": "visible",
    "routeNote": "",
    "viewport": "both",
-   "notes": "[data-list-due], [data-list-practice].",
+   "notes": "[data-list-count], [data-list-menu], [data-list-open].",
    "journey": {
     "reached": true,
     "by": [
-     "e2e/journeys/list-deck.spec.ts",
+     "e2e/journeys/list-is-a-list.spec.ts",
      "e2e/journeys/lists-disclosure.spec.ts",
      "e2e/journeys/lists-drag.spec.ts",
      "e2e/journeys/lists-menu.spec.ts",
@@ -4910,13 +4910,12 @@
    "journey": {
     "reached": true,
     "by": [
-     "e2e/journeys/list-deck.spec.ts",
      "e2e/journeys/lists-menu.spec.ts",
      "e2e/journeys/lists-rename.spec.ts",
      "e2e/journeys/save-lines.spec.ts",
      "e2e/journeys/share-list-hydration-press.spec.ts"
     ],
-    "count": 6
+    "count": 5
    },
    "shots": {
     "phone": {
@@ -5185,121 +5184,6 @@
    }
   },
   {
-   "id": "list-session-cards",
-   "area": "Practice and study",
-   "name": "List practice session in the pane (inline cards)",
-   "reach": "Your lists › a list's Practice (or a received class's Drill these).",
-   "needs": "A list with carded techniques.",
-   "drawnBy": "app.src.jsx:renderSession",
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "Inline mini decks (_miniDeck).",
-   "journey": {
-    "reached": true,
-    "by": [
-     "e2e/journeys/account-menu.spec.ts",
-     "e2e/journeys/answer-mode.spec.ts",
-     "e2e/journeys/challenge-curriculum.spec.ts",
-     "e2e/journeys/challenges-ui.spec.ts",
-     "e2e/journeys/corridor-reach.spec.ts"
-    ],
-    "count": 44
-   },
-   "shots": {
-    "phone": {
-     "file": "shots/list-session-cards.phone.webp",
-     "w": 390,
-     "h": 631,
-     "bytes": 14690,
-     "via": "presses"
-    },
-    "desktop": {
-     "file": "shots/list-session-cards.desktop.webp",
-     "w": 960,
-     "h": 600,
-     "bytes": 25618,
-     "via": "presses"
-    }
-   }
-  },
-  {
-   "id": "list-session-empty",
-   "area": "Practice and study",
-   "name": "List session with nothing to practise ('Loading cards…' / 'None of these techniques has cards to practise yet.')",
-   "reach": "Practise a list of uncarded techniques.",
-   "needs": "A list without cards.",
-   "drawnBy": "app.src.jsx:renderSession",
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "",
-   "journey": {
-    "reached": true,
-    "by": [
-     "e2e/journeys/list-deck.spec.ts",
-     "e2e/journeys/play-from-row.spec.ts",
-     "e2e/journeys/practice-map-press.spec.ts"
-    ],
-    "count": 3
-   },
-   "shots": {
-    "phone": {
-     "file": "shots/list-session-empty.phone.webp",
-     "w": 390,
-     "h": 631,
-     "bytes": 8814,
-     "via": "presses"
-    },
-    "desktop": {
-     "file": "shots/list-session-empty.desktop.webp",
-     "w": 960,
-     "h": 600,
-     "bytes": 20030,
-     "via": "presses"
-    }
-   }
-  },
-  {
-   "id": "list-session-done",
-   "area": "Practice and study",
-   "name": "List session done card, with 'Go through every card'",
-   "reach": "Finish a list session.",
-   "needs": "A finished list.",
-   "drawnBy": "app.src.jsx:_sessionDoneCard",
-   "route": "visible",
-   "routeNote": "",
-   "viewport": "both",
-   "notes": "",
-   "journey": {
-    "reached": true,
-    "by": [
-     "e2e/journeys/gameplan-learning-loop.spec.ts",
-     "e2e/journeys/list-deck.spec.ts",
-     "e2e/journeys/practice-map-press.spec.ts",
-     "e2e/journeys/practice-mix.spec.ts",
-     "e2e/journeys/practice-order.spec.ts"
-    ],
-    "count": 8
-   },
-   "shots": {
-    "phone": {
-     "file": "shots/list-session-done.phone.webp",
-     "w": 390,
-     "h": 631,
-     "bytes": 10132,
-     "via": "presses"
-    },
-    "desktop": {
-     "file": "shots/list-session-done.desktop.webp",
-     "w": 960,
-     "h": 600,
-     "bytes": 22032,
-     "via": "presses"
-    }
-   }
-  },
-  {
    "id": "practice-card-ask",
    "area": "Practice and study",
    "name": "Master the game: today's first card open by itself, belt on top, next ask peeking",
@@ -5469,10 +5353,9 @@
    "journey": {
     "reached": true,
     "by": [
-     "e2e/journeys/list-deck.spec.ts",
      "e2e/journeys/practice-map-press.spec.ts"
     ],
-    "count": 2
+    "count": 1
    },
    "shots": {
     "phone": {
@@ -5541,12 +5424,11 @@
     "reached": true,
     "by": [
      "e2e/journeys/gameplan-learning-loop.spec.ts",
-     "e2e/journeys/list-deck.spec.ts",
      "e2e/journeys/practice-map-press.spec.ts",
      "e2e/journeys/practice-mix.spec.ts",
      "e2e/journeys/practice-order.spec.ts"
     ],
-    "count": 7
+    "count": 6
    },
    "shots": {
     "phone": {
@@ -6866,7 +6748,7 @@
   {
    "id": "list-menu",
    "area": "Menus and dialogs",
-   "name": "List actions menu: Practice this list, Rename, Duplicate, Share link, Delete",
+   "name": "List actions menu: Rename, Duplicate, Share link, Delete",
    "reach": "Press a list row's dots.",
    "needs": "A list.",
    "drawnBy": "app.src.jsx:_openAnchoredMenu",
@@ -6877,7 +6759,7 @@
    "journey": {
     "reached": true,
     "by": [
-     "e2e/journeys/list-deck.spec.ts",
+     "e2e/journeys/list-is-a-list.spec.ts",
      "e2e/journeys/lists-menu.spec.ts",
      "e2e/journeys/lists-picker.spec.ts",
      "e2e/journeys/lists-rename.spec.ts",

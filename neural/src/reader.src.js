@@ -313,7 +313,7 @@ export async function installReader(app) {
   // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, a list's menu, the play sheet; the account menu until v1.409.0), and a
   // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
   // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
-  // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
+  // #513's independent reader, 7 Dec 2026): its drawer stays, whatever is pressed outside it.
   // AN APP FROM BEFORE THE DEPLOY HAS NO `_keepDrawer` (N1, PR #513's independent reader, Re-check 2): this file is fetched when
   // the first page comes (`_appAsset`, `?v=` the app's version) and the server holds only the new one, so a tab opened before
   // the deploy runs this pair against an app without it, and a bare call threw on every press while its drawer showed. There the

@@ -30513,3 +30513,19 @@ The front page threw a visitor into a roll before they could look around: a seco
 Tests: e2e/journeys/map-stands-still.spec.ts holds every frame of a scroll by wheel and by finger, to the end and back, to the frame at the top: each linked dot, each number, each text the map writes, the star, within 1 px; at five sizes, on places, a move and a finish, and with a question taken up, the moves or the sections put away, the drawer open, the map dragged and zoomed, a roll in play. All 25 were red on v1.436.13 at their claims. Two more places at two sizes are looked at every 40 px of a scroll: no name in pieces, none half there, and none gone that nothing covers. The rule without a browser: tests/edge_line.test.mjs. Rows `still-*` in neural_app_mutants.mjs.
 
 **A sentence of the introduction**, found by reading today's app. "Top attacks, bottom defends." is not true of jiu-jitsu: from closed guard the player on the bottom has the upper hand, and many pull guard for it. The group that is shown its side reads "Top and bottom can both attack. You start on top." now, with the upper dot's light on the first half and the lower's on the second, as before. Test: introduction.spec.ts holds the words.
+
+## v1.437.2 — A list is a list again (31 Dec 2026)
+
+**What changed.** A list keeps techniques, lights them on the map and can be shared. It is not practised any more: its cards come in the daily practice like all others. From v1.383.0 a list's row also said how many of its cards were due, and three controls opened a practice of that list alone: a button in the opened list, a row in its menu, and "Drill these" on a class received by link. All of that is gone, with the session that served it, its file (`list-deck.src.js`) and its two events (`neural_list_practice_opened`, `neural_share_list_drill`).
+
+**What stays as it was.** A list's name, the number of its techniques, the press on the row that lights them, the arrow, the menu (Rename, Duplicate, Share link, Delete), the order and moving of its items, sharing, and saving a class received by link. The row keeps its height.
+
+**Nothing stored is lost.** An answer given in a list's practice was written into the same schedule as every other answer, so the card is asked by the daily practice on its day. A test holds that, with the row as v1.437.1 wrote it.
+
+**What a shared link says.** Its preview, both the one with the names and the general one, promised that the techniques can be drilled. It says now that they are lit up on the map and that the list can be kept.
+
+**What is lost, by decision:** practising exactly the techniques of one list, and going through every card of them.
+
+**Where the old session view is still used:** a System's "Review related technique cards", and nowhere else. It has not changed. (A lesson's study shows its one deck in the drawer, a view of its own.)
+
+Tests: `e2e/journeys/list-is-a-list.spec.ts` (new) holds that no list, own or received, offers a practice or a due figure, for a guest and for an account, with cards due, learned and new, and with no technique in it, on a phone and on a computer. `list-deck.spec.ts` and `tests/list_deck.test.mjs` went with what they tested, and so did the list's runs in `practice-map-press.spec.ts` (their drawer stayed open beside a press on the map). Tests that only used a list as their stage now stand on a System's review, with the same claims: the card's way on after a miss, the hold after a redraw, the counts (`card-faults.spec.ts`), the answer mode, the rings on the map, the answers sent, the deck that lands late.

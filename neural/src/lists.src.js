@@ -322,7 +322,7 @@ export function ngShareOgTitle(names, total) {
 export function ngShareOgDescription(names, total) {
   const list = Array.isArray(names) ? names : [];
   const n = Number.isFinite(total) && total > 0 ? Math.floor(total) : list.length;
-  const tail = " — open to see them lit up on the BJJ knowledge graph, and drill them.";
+  const tail = " — open to see them lit up on the BJJ knowledge graph, and keep the list.";
   if (!n) return nglClamp("A shared technique list on the BJJ knowledge graph." + tail, NGL_OG_DESC_MAX);
   const head = n === 1 ? "1 technique" : n + " techniques";
   const joined = nglJoinWithin(list, head + " from this class: ", NGL_OG_DESC_MAX - tail.length - 2);

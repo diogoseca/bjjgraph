@@ -18,7 +18,7 @@ import { barTakes, journey } from "../dsl"
  *  card (›, →, ⏎, a swipe), and that press goes where the walk went. A right answer keeps the walk it had: one timer of 520 ms, read
  *  and fired by the test, never waited for.
  *  LOOKING BACK NEVER COSTS THE WAY ON (fix round 1; the reader of PR #580, findings 1, 2 and 5). The first version kept the walk in
- *  one slot, and ‹, ↑, a tick, another row or a cloze emptied it: › then went round the answered cards of a saved list for ever, or
+ *  one slot, and ‹, ↑, a tick, another row or a cloze emptied it: › then went round the answered cards of a session for ever, or
  *  was off on the session's last card with a place unfinished. "one early card passed" is the owner's own path (22 Dec 2026).
  *  RED BEFORE, fix round 1: on v1.416.1's own build "one early card passed", all four ("two seconds on, the card and its marks are
  *  still in front of the player"); on this PR's first version every "looking back" path with a step back in it, the busy page's
@@ -37,8 +37,8 @@ import { barTakes, journey } from "../dsl"
  *  must be: a right answer's walk, a recall card's motion without the setting, F4.
  *  MUTANTS (tests/artifacts/neural_app_mutants.mjs, `fault-*`, served bundle, each on a green baseline and red at the claim quoted
  *  there): miss-walks (the walk starts by itself after a wrong answer) · right-held (it no longer starts after a right one) ·
- *  miss-graded-at-the-press, miss-graded-twice · way-on-lost-after-a-step-back, list-goes-round, last-place-has-no-way-back,
- *  press-forgets-the-walk, missed-card-forgotten, way-on-never-spent, walk-crosses-sessions · list-miss-redrawn, end-card-twice,
+ *  miss-graded-at-the-press, miss-graded-twice · way-on-lost-after-a-step-back, review-goes-round, last-place-has-no-way-back,
+ *  press-forgets-the-walk, missed-card-forgotten, way-on-never-spent, walk-crosses-sessions · review-miss-redrawn, end-card-twice,
  *  end-event-twice · reduced-card-travels, reduced-right-travels · right-blinks · no-hold, clicks-act-in-the-hold,
  *  grades-act-in-the-hold, arrow-acts-in-the-hold · hold-reads-the-clock, key-hold-reads-the-clock, hold-clock-ahead · hold-too-long,
  *  hold-too-long-keys, late-press-dropped (a press made after the hold swallowed) · key-measured-when-gone. BY HAND, in gameplan.js,
@@ -510,39 +510,6 @@ test.describe("F1, more, 1440x900", () => {
     expect((await mini(page)).graded, "one grade").toBe(m0.graded + 1)
   })
 
-  // a saved list's session is not Master the game: its cards keep their own ‹ ›, and the answer that ends its due cards goes on to its
-  // new ones (or to its end card) by drawing the session again, at once, which took the card away with it
-  test("a saved list: a miss on its last due card stays to be read; › goes on to the list's new cards", async ({ page }) => {
-    const j = journey(page)
-    await j.boot("/")
-    await j.land("Mount Top")
-    await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
-    // one card due since yesterday, the deck's others new
-    const seeded = await page.evaluate(async () => {
-      const a = (window as W).__neural, n = a.nodes.find((x: W) => x.t === "Upa Escape"), id = a.newList("One due"), d = a._epochDay()
-      a.addToList(n.id, id)
-      const k = a.deckKeyFor(n).key
-      await a.hydrateDeck(k)
-      const qs = a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).map((c: W) => a.cardKey(c))
-      a.srs[k] = { ...(a.srs[k] || {}), [qs[0]]: [d - 1, 7, d - 5] }
-      a.openPane("explore"); a.openListSession(id)
-      return { k, q: qs[0], n: qs.length }
-    })
-    expect(seeded.n, "premise: the deck holds new cards too").toBeGreaterThan(1)
-    const list = () => page.evaluate(({ k, q }) => {
-      const a = (window as W).__neural, s = a._session, d = a._epochDay()
-      return { phase: s.review ? s.review.phase : null, shown: !!document.querySelector(".ng-drill [data-mini-a]"), q: document.querySelector(".ng-drill [data-mini-q]")?.textContent || "", graded: a.srs[k][q][2] === d }
-    }, seeded)
-    await expect.poll(async () => (await list()).phase, { message: "premise: the list asks what is due first", timeout: 20_000 }).toBe("due")
-    await press(page, `${OPEN} [data-mini-reveal]`, "Show", false)
-    await press(page, `${OPEN} [data-mini-again]`, "Review again", false)
-    const l1 = await list()
-    expect(l1, "graded at the press, the answer still shown").toMatchObject({ phase: "due", shown: true, graded: true })
-    await page.waitForTimeout(2000)
-    expect(await list(), "two seconds on, the same card, its answer shown").toEqual(l1)
-    await press(page, `${OPEN} .mn`, "›", false)
-    await expect.poll(async () => (await list()).phase, { message: "› goes on to the list's new cards" }).toBe("new")
-  })
 })
 
 /** a press on a control the player would scroll to first */
@@ -569,46 +536,44 @@ async function swipe(page: Page, left: boolean) {
   await Promise.all([c.send("Input.dispatchTouchEvent", { type: "touchStart", touchPoints: at(p.x - d) }), ...[-0.4, 0.3, 1].map((f) => c.send("Input.dispatchTouchEvent", { type: "touchMove", touchPoints: at(p.x + d * f) })), c.send("Input.dispatchTouchEvent", { type: "touchEnd", touchPoints: [] })])
   await c.detach()
 }
-/** a saved list's session, classic mode: `due[i]` cards due in its i-th technique; `news`: the decks' other cards are new, else they are
- *  not due for a month. Every event the page sends is kept from here on */
-async function listOf(page: Page, due: number[], news: boolean) {
+/** A SYSTEM'S REVIEW (its "Review related technique cards"), classic mode: the one session whose cards keep their own ‹ › under
+ *  their rows. A row is done by its lesson's credit (three right answers): `short[i]` is what the i-th technique still needs,
+ *  every other one is done. Every event the page sends is kept from here on. (Until v1.437.1 a saved list's own run was the stage of the
+ *  tests that use it; a list has none any more.) */
+const SYSTEM = "Systems/Danaher-Armbar-System"
+async function reviewOf(page: Page, short: number[]) {
   const j = journey(page)
   await j.boot("/")
   await j.land("Mount Top")
   await page.evaluate(() => (window as W).__neural.set("mcMode", "classic"))
-  const n = await page.evaluate(async ({ due, news }) => {
-    const w = window as W, a = w.__neural, id = a.newList("My guard"), d = a._epochDay(), send = a.track.bind(a), n: number[] = []
+  const n = await page.evaluate(async ({ id, short }) => {
+    const w = window as W, a = w.__neural, send = a.track.bind(a)
     w.__sent = []; a.track = (name: string, props: W) => { w.__sent.push(name); return send(name, props) }
-    for (const [i, t] of ["Upa Escape", "Elbow Escape from Mount"].slice(0, due.length).entries()) {
-      const node = a.nodes.find((x: W) => x.t === t), k = a.deckKeyFor(node).key
-      a.addToList(node.id, id); await a.hydrateDeck(k)
-      const qs = a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).map((c: W) => a.cardKey(c))
-      a.srs[k] = Object.fromEntries(qs.flatMap((q: string, c: number) => (c < due[i] ? [[q, [d - 1, 7, d - 5]]] : news ? [] : [[q, [d + 30, 60, d - 5]]])))
-      n.push(qs.length)
-    }
-    a.openPane("explore"); a.openListSession(id)
-    return n
-  }, { due, news })
-  expect(n.length === due.length && n.every((x) => x > 2), "premise: the list's decks hold more cards than are due").toBe(true)
-  await expect.poll(async () => (await list(page)).phase, { message: "premise: the list asks what is due first", timeout: 20_000 }).toBe("due")
+    a.openPane("explore"); await a._ensureSystems(); await a.openSystem(id)
+    const keys = a.bucketTechniques("system:" + id) as string[]
+    await a.hydrateDecks(keys)
+    a.prep = { ...(a.prep || {}), ...Object.fromEntries(keys.map((k, i) => [k, a._deckGoal(k) - (short[i] || 0)])) }
+    a.openSession("system:" + id, "Armbar system")   // (its button's own call; the press: systems-surface.spec.ts)
+    return keys.slice(0, 2).map((k) => a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).length as number)
+  }, { id: SYSTEM, short })
+  expect(n.length === 2 && n.every((x) => x > 2), `premise: the review's first two decks hold cards enough (${n})`).toBe(true)
+  await expect.poll(async () => (await run(page)).at, { message: "premise: the review asks its first card", timeout: 20_000 }).toEqual([0, n[0]])
+  return n
 }
-/** ... its due cards answered to the end, the last a miss (or "Got it"): one technique with two due cards, or two with one each */
-async function listAtItsEnd(page: Page, touch: boolean, rows: 1 | 2, news: boolean, right: boolean) {
-  await listOf(page, rows === 1 ? [2] : [1, 1], news)
-  const spot = async () => { const l = await list(page); return JSON.stringify([l.idx, l.at]) }, was = await spot()
-  await reach(page, `${OPEN} [data-mini-reveal]`, "Show", touch)
-  await reach(page, `${OPEN} [data-mini-got]`, "Got it", touch)
-  // (15 s: the walk's 520 ms timer has run 2.5 s late on a machine at load 30, and a red here says nothing of the way on)
-  await expect.poll(spot, { message: "premise: the second due card", timeout: 15_000 }).not.toBe(was)
+/** the review as the player has it: the open technique and card, how many techniques are done, the end cards on the page and those sent */
+const run = (page: Page) => page.evaluate(() => {
+  const w = window as W, a = w.__neural, s = a._session, m = a._focusedMini()
+  return { idx: s?.idx, at: m ? m.at() : null, done: s ? a._sessionDone(s) : null, shown: !!document.querySelector(".ng-drill [data-mini-a]"),
+    ends: document.querySelectorAll(".ng-drill [data-session-complete]").length, sent: (w.__sent || []).filter((x: string) => x === "neural_session_completed").length }
+})
+const stands = (page: Page, idx: number, at: number[], what: string) => expect.poll(async () => { const l = await run(page); return [l.idx, l.at, l.ends] }, { message: what }).toEqual([idx, at, 0])
+/** the open card answered: Show, then Got it or Review again */
+async function say(page: Page, right: boolean, touch: boolean) {
   await reach(page, `${OPEN} [data-mini-reveal]`, "Show", touch)
   await reach(page, `${OPEN} [data-mini-${right ? "got" : "again"}]`, right ? "Got it" : "Review again", touch)
 }
-/** the list's session as the player has it: what it asks, the open technique and card, the end cards on the page and those sent */
-const list = (page: Page) => page.evaluate(() => {
-  const w = window as W, a = w.__neural, s = a._session, m = a._focusedMini()
-  return { phase: s.review ? s.review.phase : null, idx: s.idx, at: m ? m.at() : null, shown: !!document.querySelector(".ng-drill [data-mini-a]"),
-    ends: document.querySelectorAll(".ng-drill [data-session-complete]").length, sent: (w.__sent || []).filter((x: string) => x === "neural_session_completed").length }
-})
+/** every technique counted while a card is up: the player's other device did it, and its progress lands (`prep`, as the merge writes it) */
+const counted = (page: Page) => page.evaluate(() => { const a = (window as W).__neural; for (const k of a._session.keys) a.prep[k] = a._deckGoal(k) })
 /** Master the game as a new guest has it (answer mode auto): the first place's moves and its first card passed with ›, every card after
  *  them answered right, up to the session's very last, which is left asking. Returns the first place */
 async function onePassed(page: Page, touch: boolean) {
@@ -684,59 +649,43 @@ for (const V of SIZES) test.describe(`F1, looking back, ${V.w}x${V.h}, ${V.touch
     expect((await front(page)).graded, "one grade").toBe(f0.graded + 1)
   })
 
-  const WAYS = ["‹", "a tick", "another row", ...(V.touch ? ["a swipe"] : ["↑", "the keys ← → ⏎"])]
-  for (const news of [true, false]) {
-    const on = async (page: Page) => {
-      await expect.poll(async () => { const l = await list(page); return [l.phase, l.ends, l.sent] }, { message: news ? "› goes on to the list's new cards" : "› goes on to the end card" }).toEqual(news ? ["new", 0, 0] : ["due", 1, 1])
-      await page.waitForTimeout(700)
-      const l = await list(page)
-      expect([l.phase, l.ends, l.sent], "drawn once, sent once").toEqual(news ? ["new", 0, 0] : ["due", 1, 1])
+  // a System's review whose every technique another device has finished meanwhile: the miss is still there to be read, and › from it
+  // leads to the end card, whatever was looked at in between
+  for (const way of ["nothing else", "‹", "a tick", ...(V.touch ? ["a swipe"] : ["the keys ← → ⏎"])]) test(`a review ends on a miss, then ${way}: › still leads to its end card, once`, async ({ page }) => {
+    const [n] = await reviewOf(page, [2, 1])
+    await reach(page, `${OPEN} .mn`, "›", V.touch); await stands(page, 0, [1, n], "premise: the second card")
+    await counted(page)
+    await say(page, false, V.touch)
+    await page.waitForTimeout(700)
+    const held = await run(page)
+    expect([held.idx, held.at, held.shown, held.ends], "the miss stays, its answer shown").toEqual([0, [1, n], true, 0])
+    if (way === "‹") {
+      await reach(page, `${OPEN} .mp`, "‹", V.touch); await stands(page, 0, [0, n], "‹ steps back")
+      await page.waitForTimeout(700); await stands(page, 0, [0, n], "nothing goes on by itself")
+      await reach(page, `${OPEN} .mn`, "›", V.touch); await stands(page, 0, [1, n], "› steps on to the missed card")
+    } else if (way === "a tick") {
+      await reach(page, `${OPEN} .mt[data-i="0"]`, "the first tick", V.touch); await stands(page, 0, [0, n], "the tick opens its card")
+      await reach(page, `${OPEN} .mn`, "›", V.touch); await stands(page, 0, [1, n], "› steps on, as on any deck")
+    } else if (way === "a swipe") {
+      await swipe(page, false); await stands(page, 0, [0, n], "a swipe steps back")
+      await swipe(page, true); await stands(page, 0, [1, n], "a swipe steps on to the missed card")
+    } else if (way !== "nothing else") {
+      await page.keyboard.press("ArrowLeft"); await stands(page, 0, [0, n], "← steps back")
+      await page.keyboard.press("ArrowRight"); await stands(page, 0, [1, n], "→ steps on to the missed card")
     }
-    const what = news ? "its new cards" : "its end card, once"
-    for (const way of WAYS) test(`a saved list ends on a miss, then ${way}: › still leads to ${what}`, async ({ page }) => {
-      const rows = way === "another row" || way === "↑" ? 2 : 1
-      await listAtItsEnd(page, V.touch, rows, news, false)
-      const held = await list(page), row = (i: number) => reach(page, `.ng-drill [data-session-row][data-session-idx="${i}"]`, `row ${i + 1}`, V.touch)
-      expect([held.phase, held.idx, held.at, held.shown], "premise: the miss stays, its answer shown").toEqual(["due", rows - 1, rows === 1 ? [1, 2] : [0, 1], true])
-      const stands = async (idx: number, at: number[], what: string) => {
-        await expect.poll(async () => { const l = await list(page); return [l.phase, l.idx, l.at, l.ends] }, { message: what }).toEqual(["due", idx, at, 0])
-      }
-      if (way === "‹") {
-        await reach(page, `${OPEN} .mp`, "‹", V.touch); await stands(0, [0, 2], "‹ steps back")
-        await page.waitForTimeout(700); await stands(0, [0, 2], "nothing goes on by itself")
-        await reach(page, `${OPEN} .mn`, "›", V.touch); await stands(0, [1, 2], "› steps on to the missed card")
-        await reach(page, `${OPEN} .mn`, "›", V.touch)
-      } else if (way === "a tick") {
-        await reach(page, `${OPEN} .mt[data-i="0"]`, "the first tick", V.touch); await stands(0, [0, 2], "the tick opens its card")
-        await reach(page, `${OPEN} .mn`, "›", V.touch); await stands(0, [1, 2], "› steps on, as on any deck")
-        await reach(page, `${OPEN} .mn`, "›", V.touch)
-      } else if (way === "another row") {
-        await row(0); await stands(0, [0, 1], "the other row opens")
-        await row(1); await stands(1, [0, 1], "and the missed card's own again")
-        await row(0); await stands(0, [0, 1], "and the other")
-        await reach(page, `${OPEN} .mn`, "›", V.touch)
-      } else if (way === "↑") {
-        await page.keyboard.press("ArrowUp"); await stands(0, [0, 1], "↑ opens the row above")
-        await page.waitForTimeout(700); await stands(0, [0, 1], "nothing goes on by itself")
-        await reach(page, `${OPEN} .mn`, "›", V.touch)
-      } else if (way === "a swipe") {
-        await swipe(page, false); await stands(0, [0, 2], "a swipe steps back")
-        await swipe(page, true); await stands(0, [1, 2], "a swipe steps on to the missed card")
-        await swipe(page, true)
-      } else {
-        await page.keyboard.press("ArrowLeft"); await stands(0, [0, 2], "← steps back")
-        await page.keyboard.press("ArrowRight"); await stands(0, [1, 2], "→ steps on to the missed card")
-        await page.keyboard.press("Enter")
-        expect((await list(page)).shown, "⏎ shows it").toBe(true)
-        await page.keyboard.press("Enter")
-      }
-      await on(page)
-    })
-    test(`the control: the list's last due card right leads to ${what}, at once`, async ({ page }) => {
-      await listAtItsEnd(page, V.touch, 1, news, true)
-      await on(page)
-    })
-  }
+    if (way === "a swipe") await swipe(page, true)
+    else if (way === "the keys ← → ⏎") { await page.keyboard.press("Enter"); expect((await run(page)).shown, "⏎ shows it").toBe(true); await page.keyboard.press("Enter") }
+    else await reach(page, `${OPEN} .mn`, "›", V.touch)
+    const end = async () => { const l = await run(page); return [l.ends, l.sent] }
+    await expect.poll(end, { message: "› goes on to the end card" }).toEqual([1, 1])
+    await page.waitForTimeout(700)
+    expect(await end(), "drawn once, sent once").toEqual([1, 1])
+  })
+  test("the control: a review's last answer right leads to its end card, at once", async ({ page }) => {
+    await reviewOf(page, [1])
+    await say(page, true, V.touch)
+    await expect.poll(async () => { const l = await run(page); return [l.ends, l.sent] }, { message: "the end card, once" }).toEqual([1, 1])
+  })
 })
 
 test.describe("F1, looking back, more, 1440x900", () => {
@@ -758,45 +707,31 @@ test.describe("F1, looking back, more, 1440x900", () => {
   })
 
   // ... and once it has been taken the technique's cards are paged like any other's, or › on that card would lead away at every look back
-  test("a list's technique finished by a miss in mid-deck: › on that card goes on to the next one, once; later its cards page like any other's", async ({ page }) => {
+  test("a review's finished technique missed in mid-deck: › on that card goes on to the next one, once; later its cards page like any other's", async ({ page }) => {
     const row = (i: number) => reach(page, `.ng-drill [data-session-row][data-session-idx="${i}"]`, `row ${i + 1}`, false), next = () => reach(page, `${OPEN} .mn`, "›", false)
-    const stands = (idx: number, at: number[], what: string) => expect.poll(async () => { const l = await list(page); return [l.phase, l.idx, l.at] }, { message: what }).toEqual(["due", idx, at])
-    await listOf(page, [2, 1], false)
-    await next(); await stands(0, [1, 2], "premise: the first card passed")
-    await reach(page, `${OPEN} [data-mini-reveal]`, "Show", false); await reach(page, `${OPEN} [data-mini-got]`, "Got it", false)
-    await stands(0, [0, 2], "premise: the deck comes round to the card passed")
-    await reach(page, `${OPEN} [data-mini-reveal]`, "Show", false); await reach(page, `${OPEN} [data-mini-again]`, "Review again", false)
-    await page.waitForTimeout(700); await stands(0, [0, 2], "the miss stays")
-    await reach(page, `${OPEN} .mt[data-i="1"]`, "the second tick", false); await stands(0, [1, 2], "the tick opens its card")
-    await reach(page, `${OPEN} .mp`, "‹", false); await stands(0, [0, 2], "‹ steps back to the missed card")
-    await next(); await stands(1, [0, 1], "› on it goes on to the next technique")
-    await row(0); await stands(0, [0, 2], "the first one opened again, on that card")
-    await next(); await stands(0, [1, 2], "the way on was taken: › steps to the next card")
-    await next(); await stands(1, [0, 1], "and from the last card on to what is unfinished, never round")
+    const [n] = await reviewOf(page, [0, 1])
+    expect((await run(page)).idx, "premise: the review stands on its first technique, finished before").toBe(0)
+    await say(page, false, false)
+    await page.waitForTimeout(700); await stands(page, 0, [0, n], "the miss stays")
+    await reach(page, `${OPEN} .mt[data-i="1"]`, "the second tick", false); await stands(page, 0, [1, n], "the tick opens its card")
+    await reach(page, `${OPEN} .mp`, "‹", false); await stands(page, 0, [0, n], "‹ steps back to the missed card")
+    await next(); await expect.poll(async () => (await run(page)).idx, { message: "› on it goes on to the next technique" }).toBe(1)
+    await row(0); await stands(page, 0, [0, n], "the first one opened again, on that card")
+    await next(); await stands(page, 0, [1, n], "the way on was taken: › steps to the next card")
+    await reach(page, `${OPEN} .mt[data-i="${n - 1}"]`, "the last tick", false); await stands(page, 0, [n - 1, n], "premise: the finished technique's last card")
+    await next(); await expect.poll(async () => (await run(page)).idx, { message: "and from the last card on to what is unfinished, never round" }).toBe(1)
   })
 
   // what a session remembers is its own: the next one, on the same technique and the same card, starts from nothing
-  test("a miss held in one list leads nowhere in the next: › steps through the cards", async ({ page }) => {
-    await listAtItsEnd(page, false, 1, false, false)
-    const missed = await page.evaluate(() => { const a = (window as W).__neural, s = a._session, k = s.keys[s.idx]; return a._deckState[k].q as string })
-    const k = await page.evaluate(async () => {
-      const a = (window as W).__neural, d = a._epochDay(), id = a.newList("Another"), names = ["Upa Escape", "Elbow Escape from Mount"]
-      const keys = names.map((t) => { const n = a.nodes.find((x: W) => x.t === t); a.addToList(n.id, id); return a.deckKeyFor(n).key })
-      await a.hydrateDecks(keys)
-      // every card of the first technique answered today, the missed one where the last session left it
-      for (const c of a._cardsOf(a.flashcards.decks[keys[0]])) { const q = a.cardKey(c), r = a.srs[keys[0]][q]; if (!r || r[2] !== d) a.srs[keys[0]][q] = [d + 7, 7, d] }
-      a.openListSession(id)
-      return keys[0]
-    })
-    await reach(page, "[data-list-deck-all]", "Go through every card", false)
-    const l0 = await list(page), n = (l0.at as number[])[1]
-    expect([await page.evaluate((k) => { const a = (window as W).__neural, s = a._session; return s.drillAll && s.keys[s.idx] === k && a._sessionRowDone(s, k) }, k), n > 2], "premise: every card of it, all answered today").toEqual([true, true])
-    const at = await page.evaluate(({ k, q }) => { const a = (window as W).__neural; return a._cardsOf(a.flashcards.decks[k]).findIndex((c: W) => c.q === q) }, { k, q: missed })
-    expect(at >= 0 && at < n - 1, `premise: the card missed in the other list, with cards ahead (${at + 1} of ${n})`).toBe(true)
-    await reach(page, `${OPEN} .mt[data-i="${at}"]`, "its tick", false)
+  test("a miss held in one review leads nowhere in the next: › steps through the cards", async ({ page }) => {
+    const [n] = await reviewOf(page, [0, 1])
+    await say(page, false, false)
+    await page.waitForTimeout(700); await stands(page, 0, [0, n], "premise: a finished technique's first card missed, and held")
+    await page.evaluate((id) => { const w = window as W, a = w.__neural; w.__was = a._session; a.openSession("system:" + id, "Armbar system") }, SYSTEM)
+    await expect.poll(() => page.evaluate(() => { const w = window as W; return w.__neural._session !== w.__was && !!w.__neural._focusedMini()?.at() }), { message: "premise: the review opened again" }).toBe(true)
+    await reach(page, `${OPEN} .mt[data-i="0"]`, "the first tick", false); await stands(page, 0, [0, n], "premise: the same technique, the same card")
     await reach(page, `${OPEN} .mn`, "›", false)
-    const l = await list(page)
-    expect([l.idx, l.at, l.ends], "› steps to the next card of the same technique").toEqual([0, [at + 1, n], 0])
+    await stands(page, 0, [1, n], "› steps to the next card of the same technique")
   })
 })
 
@@ -971,14 +906,14 @@ for (const V of SIZES) test.describe(`G3, ${V.w}x${V.h}, ${V.touch ? "touch" : "
  *  THE MOVES PASSED: a place's "Guess the moves" card passed with ›, every card answered: › was off on the session's last card, no end
  *  card came, and nothing led back to the moves. › leads to the first moves still owed, by the count a place's row shows
  *  (`ngClozeOwed`, master-cloze.src.js); what ends a day, and what is written, have not changed.
- *  THE SECOND TAP: › after a miss on a list's last due card draws the list again under the finger, and on a phone "Go through every
- *  card" came to stand there: a quick second tap took every card of the list in place of its new ones. The list takes no press within
- *  the bar's own hold of such a redraw, by the same stamps (`_held`).
+ *  THE SECOND TAP: a run that draws itself again under the finger can bring another control there (its end card's Close), and a quick
+ *  second tap took it. It takes no press within the bar's own hold of such a redraw, by the same stamps (`_held`).
  *  THE COUNTS: that card being read, its row was ticked while the head still said 0/1 and the foot "0 of 1".
- *  RED BEFORE (v1.416.2's build), at the first claim after the premises: every "the moves passed", every "a quick second press", every "a
- *  list's counts". Green on both, as it must be: "a list as it opens holds nothing".
- *  MUTANTS (`fault2-*`): moves-passed-no-way, moves-passed-not-led-to, moves-owed-for-ever, last-answer-forgotten · list-takes-the-second-press,
- *  list-holds-as-it-opens · counts-wait. BY HAND, in gameplan.js, which the runner does not serve mutated: `ngClozeOwed` counting the
+ *  RED BEFORE (v1.416.2's build), at the first claim after the premises: every "the moves passed", every "a quick second press", every
+ *  "counts". Green on both, as it must be: "as it opens holds nothing". (Both ran on a saved list then; a list has no run of its own
+ *  since v1.437.2, and a System's review, drawn by the same code, is their stage.)
+ *  MUTANTS (`fault2-*`): moves-passed-no-way, moves-passed-not-led-to, moves-owed-for-ever, last-answer-forgotten ·
+ *  review-takes-the-second-press, review-holds-as-it-opens · counts-wait. BY HAND, in gameplan.js, which the runner does not serve mutated: `ngClozeOwed` counting the
  *  day's plan alone → "› is on while a place owes moves"; taking the first place that owes, the day's own or not → "until the day ends ›
  *  leads to the day's own moves". */
 for (const V of SIZES) test.describe(`the moves passed, ${V.w}x${V.h}, ${V.touch ? "touch" : "mouse"}`, () => {
@@ -1072,51 +1007,47 @@ test("the moves passed: moves after the session's last card are led to by ›, t
   expect((await state()).end, "the day stays ended").toBe(1)
 })
 
-for (const V of [...SIZES, { w: 390, h: 844, touch: true }]) test.describe(`a list drawn again under the finger, ${V.w}x${V.h}`, () => {
+for (const V of [...SIZES, { w: 390, h: 844, touch: true }]) test.describe(`a review drawn again under the finger, ${V.w}x${V.h}`, () => {
   test.use({ viewport: { width: V.w, height: V.h }, ...(V.touch ? { hasTouch: true, isMobile: true } : {}) })
-  for (const [what, news, sel] of [["Go through every card", true, "[data-list-deck-all]"], ["Close", false, "[data-session-complete] > button:last-child"]] as const)
-    test(`a quick second press on the last › does not take "${what}"; 450 ms on it acts`, async ({ page }) => {
-      await listOf(page, [1], news)
-      const n = await page.evaluate(() => (window as W).__neural._session.review.more as number)
-      await reach(page, `${OPEN} [data-mini-reveal]`, "Show", V.touch)
-      await reach(page, `${OPEN} [data-mini-again]`, "Review again", V.touch)
-      await page.evaluate(async (sel) => { for (let i = 0; i < 2; i++) await new Promise((r) => requestAnimationFrame(r)); document.querySelector(sel)!.scrollIntoView({ block: "center" }) }, `${OPEN} .mn`)
-      // what the redraw brings under the finger is a matter of a few pixels (met as it stood at 390x631 and 390x844, one due card, the
-      // least scroll), so the control is moved there once the first press is done; both presses are real
-      await page.evaluate((sel) => window.addEventListener("click", (e) => setTimeout(() => {
-        const b = document.querySelector(sel) as HTMLElement, r = b.getBoundingClientRect()
-        b.style.translate = `${e.clientX - r.left - r.width / 2}px ${e.clientY - r.top - r.height / 2}px`
-      }), { capture: true, once: true }), sel)
-      const met = await twice(page, `${OPEN} .mn`, 0.5, V.touch)
-      expect(met[1], "premise: the list was drawn again, and the control stood under the finger").toBe(what)
-      await page.waitForTimeout(450)
-      const now = () => page.evaluate(() => { const s = (window as W).__neural._session; return !s ? "closed" : !s.review ? "every card" : s.review.phase + " " + (document.querySelector("[data-session-complete]") ? "ended" : s.review.count) })
-      expect(await now(), "what › asked for, and nothing more").toBe(news ? "new " + n : "due ended")
-      await page.evaluate((sel) => { (document.querySelector(sel) as HTMLElement).style.translate = "" }, sel)
-      await reach(page, sel, what, V.touch)
-      await expect.poll(now, { message: "after the hold it acts" }).toBe(news ? "every card" : "closed")
-    })
-})
-test("a list as it opens holds nothing: \"Go through every card\" takes a press the moment it is there", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 631 })
-  const j = journey(page)
-  await j.boot("/")
-  await j.land("Mount Top")
-  await page.evaluate(async () => {
-    const w = window as W, a = w.__neural, id = a.newList("My guard"), node = a.nodes.find((x: W) => x.t === "Upa Escape"), k = a.deckKeyFor(node).key
-    a.addToList(node.id, id); await a.hydrateDeck(k)
-    const seen = new MutationObserver(() => { const b = document.querySelector("[data-list-deck-all]") as HTMLElement | null; if (b) { seen.disconnect(); w.__pressed = true; b.click() } })
-    seen.observe(document.body, { subtree: true, childList: true })
-    a.openPane("explore"); a.openListSession(id)
+  test("a quick second press on the last answer does not take \"Close\"; 450 ms on it acts", async ({ page }) => {
+    const sel = "[data-session-complete] > button:last-child"
+    await reviewOf(page, [1])
+    await reach(page, `${OPEN} [data-mini-reveal]`, "Show", V.touch)
+    await page.evaluate(async (sel) => { for (let i = 0; i < 2; i++) await new Promise((r) => requestAnimationFrame(r)); document.querySelector(sel)!.scrollIntoView({ block: "center" }) }, `${OPEN} [data-mini-got]`)
+    // what the redraw brings under the finger is a matter of a few pixels, so the control is moved there once the first press is done;
+    // both presses are real
+    await page.evaluate((sel) => window.addEventListener("click", (e) => setTimeout(() => {
+      const b = document.querySelector(sel) as HTMLElement, r = b.getBoundingClientRect()
+      b.style.translate = `${e.clientX - r.left - r.width / 2}px ${e.clientY - r.top - r.height / 2}px`
+    }), { capture: true, once: true }), sel)
+    const met = await twice(page, `${OPEN} [data-mini-got]`, 0.5, V.touch)
+    expect(met[1], "premise: the review was drawn again, and the control stood under the finger").toBe("Close")
+    await page.waitForTimeout(450)
+    const now = () => page.evaluate(() => (window as W).__neural._session ? "ended " + document.querySelectorAll("[data-session-complete]").length : "closed")
+    expect(await now(), "what the answer asked for, and nothing more").toBe("ended 1")
+    await page.evaluate((sel) => { (document.querySelector(sel) as HTMLElement).style.translate = "" }, sel)
+    await reach(page, sel, "Close", V.touch)
+    await expect.poll(now, { message: "after the hold it acts" }).toBe("closed")
   })
-  await expect.poll(() => page.evaluate(() => (window as W).__pressed), { message: "premise: the list opened with its button", timeout: 20_000 }).toBe(true)
-  expect(await page.evaluate(() => (window as W).__neural._session.drillAll), "the press was taken").toBe(true)
+})
+test("a review as it opens holds nothing: a row takes a press the moment it is there", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 631 })
+  await reviewOf(page, [1, 1])
+  await page.evaluate((id) => {
+    const w = window as W, a = w.__neural
+    a.openSession("system:" + id, "Armbar system")
+    const b = document.querySelector('.ng-drill [data-session-row][data-session-idx="1"]') as HTMLElement | null
+    w.__pressed = !!b; b?.click()
+  }, SYSTEM)
+  expect(await page.evaluate(() => (window as W).__pressed), "premise: the review opened with its rows").toBe(true)
+  expect((await run(page)).idx, "the press was taken").toBe(1)
 })
 
-for (const V of SIZES) test.describe(`a list's counts, ${V.w}x${V.h}, ${V.touch ? "touch" : "mouse"}`, () => {
+for (const V of SIZES) test.describe(`a review's counts, ${V.w}x${V.h}, ${V.touch ? "touch" : "mouse"}`, () => {
   test.use({ viewport: { width: V.w, height: V.h }, ...(V.touch ? { hasTouch: true, isMobile: true } : {}) })
-  for (const rows of [1, 2] as const) test(`${rows === 1 ? "one technique" : "two techniques"}, the last card missed: the ticks, the head and the foot say one number at every moment`, async ({ page }) => {
-    await listOf(page, rows === 1 ? [2] : [1, 1], false)
+  test("a technique finished: the ticks, the head and the foot say one number at every moment", async ({ page }) => {
+    await reviewOf(page, [1, 1])
+    const all = await page.evaluate(() => (window as W).__neural._session.keys.length as number)
     // read after every change of the page, once whoever made it is done: ticks, the head's count, the foot's
     await page.evaluate(() => {
       const w = window as W, seen: string[] = (w.__counts = [])
@@ -1128,17 +1059,10 @@ for (const V of SIZES) test.describe(`a list's counts, ${V.w}x${V.h}, ${V.touch 
       }
       read(); new MutationObserver(read).observe(document.querySelector(".ng-drill")!, { subtree: true, childList: true, characterData: true, attributes: true })
     })
-    const spot = async () => { const l = await list(page); return JSON.stringify([l.idx, l.at]) }, was = await spot()
-    await reach(page, `${OPEN} [data-mini-reveal]`, "Show", V.touch)
-    await reach(page, `${OPEN} [data-mini-got]`, "Got it", V.touch)
-    await expect.poll(spot, { message: "premise: the second due card", timeout: 15_000 }).not.toBe(was)
-    await reach(page, `${OPEN} [data-mini-reveal]`, "Show", V.touch)
-    await reach(page, `${OPEN} [data-mini-again]`, "Review again", V.touch)
-    await page.waitForTimeout(700)
-    const l = await list(page)
-    expect([l.idx, l.shown, l.ends], "premise: the missed card is still being read").toEqual([rows - 1, true, 0])
-    const say = (k: number) => Array(3).fill(`${k} of ${rows}`).join(" | ")
-    expect(await page.evaluate(() => (window as W).__counts), "one number, whichever is read").toEqual(rows === 1 ? [say(0), say(1)] : [say(0), say(1), say(2)])
+    await say(page, true, V.touch)
+    await expect.poll(async () => (await run(page)).idx, { message: "premise: the review walked on", timeout: 15_000 }).toBe(1)
+    const one = (k: number) => Array(3).fill(`${k} of ${all}`).join(" | ")
+    expect(await page.evaluate(() => (window as W).__counts), "one number, whichever is read").toEqual([one(all - 2), one(all - 1)])
   })
 })
 

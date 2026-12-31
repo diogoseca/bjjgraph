@@ -19,7 +19,7 @@ import { barTakes, journey, foldPractice } from "../dsl"
  *      card right twice multiple choice in Practice and in a roll; and the old Recall mode switch, stored Off, decides nothing.
  *   5. (the reader of #423) "Never again" is per question: a question right twice in one deck asks front and back from every
  *      deck that shares it (D2); in the full-pane study view Space and ⏎ never reveal or grade a multiple-choice card (D4);
- *      a list's drill asks the answer mode too, and a press there is a grade (D5).
+ *      a System's review asks the answer mode too, and a press there is a grade (D5).
  *   6. (the reader's re-read, SET1-R2) One gate for every way of revealing: in the study view, while a card's options are on
  *      their way there is no reveal control; when they land it is multiple choice; when their load fails it asks front and
  *      back and can be answered (the options' request held, or failed, at the route).
@@ -290,27 +290,24 @@ test("the study view: Space on a multiple-choice card reveals nothing and grades
 })
 
 // D5 (the reader of #423): every session that lays its cards out as inline decks asks the answer mode too (R2, "everywhere a
-// card is asked"): a list's drill and a received class's (`openListSession`), a System's drill and the bucket sessions. On
+// card is asked"): a System's review (and, until v1.437.2, a list's drill, which this was pinned on). On
 // the default a new card there asks multiple choice, on the session's surface, and a press is a grade. Until v1.282.0 these
-// were front and back whatever the mode. The list drill is pinned here, by mouse and by touch.
+// were front and back whatever the mode. A System's review is pinned here, by mouse and by touch.
 for (const touch of [false, true]) {
-  test.describe(touch ? "touch 390x631, a list drill" : "mouse 1440x900, a list drill", () => {
+  test.describe(touch ? "touch 390x631, a System's review" : "mouse 1440x900, a System's review", () => {
     test.use(touch ? { hasTouch: true, isMobile: true, viewport: { width: 390, height: 631 } } : { viewport: { width: 1440, height: 900 } })
-    test(`a list's drill asks a new card as multiple choice, and a press grades it (${touch ? "touch" : "mouse"})`, async ({ page }) => {
+    test(`a System's review asks a new card as multiple choice, and a press grades it (${touch ? "touch" : "mouse"})`, async ({ page }) => {
       const j = journey(page)
       await j.boot("/")
       await j.land("Mount Top")
-      const id = await page.evaluate(async () => {
+      await page.evaluate(async (id) => {
         const a = (window as W).__neural
-        const id = a.newList("Answer mode drill")
-        const picks = a.nodes.filter((n: W) => { const k = a.deckKeyFor(n).key; return k && a.flashcards.decks[k] && a.flashcards.decks[k].n >= 3 && a.rsAllowsIdx(n.idx) }).slice(0, 3)
-        for (const n of picks) a.addToList(n.id, id)
-        return id
-      })
-      await page.evaluate((lid) => (window as W).__neural.openListSession(lid), id)   // a list's drill, through its seam
+        a.openPane("explore"); await a._ensureSystems(); await a.openSystem(id)
+        a.openSession("system:" + id, "Armbar system")
+      }, "Systems/Danaher-Armbar-System")   // its button's own call
       const open = '[data-session-row][aria-expanded="true"] + div'
-      await expect(page.locator(open + " [data-practice-mc-opt]"), "nothing stored: Auto, the drill's new card asks multiple choice").toHaveCount(3, { timeout: 20_000 })
-      expect(await page.evaluate(() => !!(window as W).__neural._session?.practice), "premise: a list session, not Practice").toBe(false)
+      await expect(page.locator(open + " [data-practice-mc-opt]"), "nothing stored: Auto, the review's new card asks multiple choice").toHaveCount(3, { timeout: 20_000 })
+      expect(await page.evaluate(() => !!(window as W).__neural._session?.practice), "premise: a session of its own, not Practice").toBe(false)
       await expect(page.locator(open + " [data-mini-reveal]"), "Reveal waits for an answer").toBeDisabled()
       const t = await page.evaluate(() => { const a = (window as W).__neural; return { key: a._mc.key, qh: a._mc.qhash } })
       await press(page, open + ' [data-practice-mc-opt="0"]', "answer A", touch)
