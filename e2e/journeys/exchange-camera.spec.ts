@@ -77,7 +77,7 @@ function calm(S: Sample[], what: string, { caught = false, end = true, needle = 
   expect(S.length, `premise, ${what}: the frames were looked at`).toBeGreaterThan(60)
   expect(t.length, `${what}: the zoom turns at most once (${t.join(", ")})`).toBeLessThanOrEqual(1)
   expect(t.filter((q) => /^out/.test(q)), `${what}: ...and that turn goes in`).toEqual([])
-  expect(Math.max(...mine.map((s) => s.vw)), `${what}: never the whole map, three times the rest or what one stands at`).toBeLessThanOrEqual(far * 1.05)
+  expect(Math.max(...mine.map((s) => s.vw)), `${what}: never the whole map, three times the rest at most, or what one stands at`).toBeLessThanOrEqual(far * 1.05)
   expect(Math.min(...S.map((s) => s.vw)), `${what}: never closer than one stands, before or after`).toBeGreaterThanOrEqual(near * 0.97)
   const rings = S.map((s) => s.ring).filter((v) => v != null); if (needle) expect(rings.length, `premise, ${what}: the needle ran`).toBeGreaterThan(10); expect(Math.min(0, ...rings), `${what}: the ring of the chance is never cut off, px over the edge`).toBe(0)
   let off = 0, most = 0, was = S[0].t; for (const s of S) { off = s.head === false ? off + s.t - was : 0; most = Math.max(most, off); was = s.t }
