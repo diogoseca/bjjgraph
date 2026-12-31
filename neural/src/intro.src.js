@@ -277,6 +277,13 @@ export class Intro {
     // its place it stays away, and `stop` asks for it.
     this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });
     this.over("_fold", (was) => () => !!this.own && was.call(a));   // (a story is told on the page whose question stands under the moves: `_fold`)
+    // THE PLACE A MOVE LEADS TO IS SHOWN AS WIDE AS IT WILL STAND WHEN THE STORY IS GONE: each place has a width of its own, by the room the page leaves (place-view.src.js), and the page of
+    // a story leaves less. Framed for that, the zoom went in to it, and out again after the last words. `frame` is asked as on the page there will be
+    a._afterStory = (frame) => {
+      if (!this.run) return; const rd = a._reader, band = rd?.nodeBand; this.own = true; this.run = false;
+      try { if (band) rd.nodeBand = a._readerBand(band.top); return frame(); } finally { this.own = false; this.run = true; if (band) rd.nodeBand = band; }
+    };
+    this.undo.push(() => { a._afterStory = null; });
     this.over("_updateHover", () => () => { a._hover = null; });   // a mouse that rests on the map writes no name of its own there: on the lower dot that was BOTTOM, over "You start on top"
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     // the needle stands at twelve, its green arc drawn, until the words of it are over (a roll without one, `_studyRoll`, has nothing to hold)

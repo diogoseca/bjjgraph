@@ -138,7 +138,7 @@ for (const [w, h, touch] of [[1440, 900, false], [1048, 773, false], [390, 631, 
       // v1.437.3: three times the roll's zoom at most (a whole chain at any width was nearly the whole map on a phone). Where its places lie further apart than that
       // the picture pans with the light: every place of the opponent's way has been in it, and the light is, at every settled frame (your own missed
       // move stays in it where the whole exchange fits: exchange-camera.spec.ts)
-      expect(Math.max(...turn.map((f) => f.vw)), "never wider than three times the roll's zoom").toBeLessThanOrEqual(turn[0].rest * 3 + 0.5);
+      expect(Math.max(...turn.map((f) => f.vw)), "never wider than three times the roll's zoom, or than the place was framed that the exchange began in (each has its own, v1.439.0)").toBeLessThanOrEqual(Math.max(turn[0].rest * 3, frames[0].vw) + 0.5);
       const settled = turn.filter((f, i) => i > 0 && Math.abs(f.vw - f.tvw) < 1 && f.chain);
       expect(settled.length, "premise: the glide settles while he travels").toBeGreaterThan(3);
       const seen = new Map<number, boolean>();

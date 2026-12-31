@@ -1,7 +1,8 @@
 // THE PICTURE OF AN EXCHANGE, by itself (`shot`, `compose`, `NG_SHOT`: reader.src.js; its owner is `_shot`, app.src.jsx). How calm the camera is over it, frame by
 // frame and from real presses, is e2e/journeys/exchange-camera.spec.ts. Here are the four things it promises whatever the map looks like, on a map of
 // a few dots, for in the app's own exchanges three of them are seldom needed: a drawn case that needs them today need not need them tomorrow.
-// MUTANTS, each red here by name: the width beginning at the rest; the width of a way composed without the one before; no limit; a drawer nobody asks about.
+// MUTANTS, each red here by name: the width beginning at the rest; the width of a way composed without the one before; no limit; a drawer nobody asks about;
+// the limit asked of a picture that begins wider; no limit there.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
@@ -37,6 +38,11 @@ test("the next way of the same exchange is never closer than the one before, als
 test("it is never wider than three times the roll's own zoom, however far the places lie apart", () => {
   const w = go(reader(far), {}, 0, 3).vw;
   assert.equal(NG_SHOT.max, 3); assert.ok(w <= 3 * REST + 1e-6 && w > 2.9 * REST, `${w / REST} times the rest`);
+});
+
+test("...but it does not go in to that limit from a place that stands wider (each has its own width, up to 0.42 of the map): in to three times, and out again to the next place, was a turn too many", () => {
+  for (const [from, to] of [[0.38, 0.38], [0.42, 0.42], [0.9, 0.42]]) { const r = reader(near, 1724 * from); assert.ok(Math.abs(go(r, {}, 0, 1).vw / 1724 - to) < 1e-9, `begun at ${from} of the map: ${(go(reader(near, 1724 * from), {}, 0, 1).vw / 1724).toFixed(3)}, not ${to}`); }
+  const place = readFileSync(new URL("../neural/src/place-view.src.js", import.meta.url), "utf8"); assert.equal(+place.match(/const VIEW = \{[^}]*far: ([\d.]+)/)[1], NG_SHOT.far, "as far out as a place may stand");
 });
 
 test("a drawer that opens in the middle of a way: the picture is composed again, for the room beside it", () => {

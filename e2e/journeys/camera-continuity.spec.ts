@@ -226,18 +226,18 @@ const motion = (S: Sample[], fromRest = true) => {
   return { move, kick, zoom };
 };
 
-const expectContinuous = (S: Sample[], width: number, what: string, fromRest = true) => {
+const expectContinuous = (S: Sample[], width: number, what: string, fromRest = true, mayStand = false) => {
   // a run that sampled nothing, or never moved, would pass every bound — refuse it
   expect(S.length, `${what}: frames sampled`).toBeGreaterThan(30);
   const m = motion(S, fromRest);
   const travel = S.reduce((t, x, i) => (i ? t + Math.hypot(x.cx - S[i - 1].cx, x.cy - S[i - 1].cy) * x.W / x.vw : 0), 0)
     + Math.abs(Math.log(S[S.length - 1].vw / S[0].vw)) * 1000;
-  expect(travel, `${what}: the camera actually moved (or this measures nothing)`).toBeGreaterThan(40);
+  if (!mayStand) expect(travel, `${what}: the camera actually moved (or this measures nothing)`).toBeGreaterThan(40);
   const at = (i: number) => JSON.stringify({ frame: i, prev: S[i - 1], cur: S[i] });
   expect(m.move.v, `MOVE ${what} @${width}: ${at(m.move.i)}`).toBeLessThanOrEqual(MOVE_PX[width]);
   expect(m.kick.v, `KICK ${what} @${width}: ${at(m.kick.i)}`).toBeLessThanOrEqual(KICK_PX[width]);
   expect(m.zoom.v, `ZOOM ${what} @${width}: ${at(m.zoom.i)}`).toBeLessThanOrEqual(ZOOM_RATIO);
-  return m;
+  return { ...m, travel };
 };
 
 /** ZERO OVERLAP where the band is predictable (the orchestrator's CAM1 condition 1): on every
@@ -397,16 +397,17 @@ for (const viewport of VIEWPORTS) {
       const j = journey(page);
       await j.boot("/");
       await j.land("Mount Top");
-      const moves = await movesOf(page, "Mount", "top"), wrong: string[] = [], read = { move: 0, end: 0, out: 0 };
+      const moves = await movesOf(page, "Mount", "top"), wrong: string[] = [], read = { move: 0, end: 0, out: 0 }; let went = 0;
       expect(moves.length, "premise: a hand of moves").toBeGreaterThan(5);
       for (const move of moves) {
         const w = await walk(page, j, "Mount", "top", move), r = lightRule(w);
-        expectContinuous(w.frames as any, W, `${move}, to ${w.to}`);
+        // (a move that ends in the place it is played from, and has its ball in that place's own picture, v1.439.0, moves the camera nowhere)
+        went += +(expectContinuous(w.frames as any, W, `${move}, to ${w.to}`, true, w.to === "Mount Top").travel > 40);
         for (const k of ["move", "end", "out"] as const) read[k] += r.read[k];
         wrong.push(...r.wrong);
       }
       console.log(`[light] ${W}: ${moves.length} moves, frames read ${JSON.stringify(read)}; wrong: ${JSON.stringify(wrong)}`);
-      expect(Math.min(read.move, read.end, read.out), "premise: all three were read").toBeGreaterThan(300);
+      expect(Math.min(read.move, read.end, read.out), "premise: all three were read").toBeGreaterThan(300); expect(went, "premise: the camera moved for most of the hand").toBeGreaterThan(moves.length / 2);
       expect(wrong, "where the light is lies above the cards, and the place left behind is out").toEqual([]);
     });
 

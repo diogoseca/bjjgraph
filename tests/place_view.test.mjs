@@ -18,6 +18,7 @@
 //   the drawer (31 Dec): not reckoned with; its name's room not; the controls that go with its edge not
 //   between two places (31 Dec): not held during the exchange; the place that is on its way counted as gone; held at the round's end, or for a map drawn far out by hand
 //   caught (31 Dec): the strengths of the place before kept under the catch's own light; full, or the strengths of the place before, when it ends; held at the round's end
+//   under a story (31 Dec): the width its own page would give the place; where it stands when the story is gone, not in the strip the story leaves
 //   a late file (31 Dec): takes the marks; dims
 //   the place's own name (in app.src.jsx): cut by the rounding of its room · written to 12 px from the window's edge where it is placed to 4
 // NOT RED, by the data alone: no room kept from balls beyond the picture's edge (the frame does; at no side of today's graph does it change a name).
@@ -306,6 +307,19 @@ test("A CATCH has a light of its own (the rest at 0.3, from one frame to the nex
     for (const [on, v] of all) { const hi = Math.max(...rest.map((q) => v[q.idx])), lo = Math.min(...rest.map((q) => v[q.idx])); assert.ok(hi < 0.32, `${size}, the map ${far} wide, ${on}: the rest lights up to ${hi.toFixed(2)}`); assert.ok(lo > 0.12, `${size}, the map ${far} wide, ${on}: the rest goes out, ${lo.toFixed(2)}`); if (on === "out of it") assert.ok(ks.every((k) => v[k] > 0.98), `${on}: the ways out stay full`); }
     // ...and a round that ends there shows the whole map
     Object.assign(a, { focusIdx: m.idx, currentPos: m.idx, optionIdxs: ks, _dangerSet: new Set([m.idx, ...ks]) }); step(30, ""); Object.assign(a, { _dangerSet: null, endZoom: 1, camTarget: { cx: a.gcx, cy: a.gcy, vw: a.graphW * 1.55 } }); Object.assign(a.cam, a.camTarget); step(120, ""); assert.ok(a._dims.K.every((v) => v === 1), "the round's end");
+  }
+});
+test("UNDER A STORY, whose page leaves the map less room, the place a move leads to has the width it will have when the story is gone: the zoom goes in to it once, and at the end the map only shifts", () => {
+  for (const size of [[390, 691], [1440, 900]]) {
+    const a = stand(size, "nogi"), band = a._readerBand, rect = a._viewRect, low = { top: 68, bottom: 258, height: 190 }, other = []; let told = true;
+    a._readerBand = function (...q) { return told ? low : band.apply(this, q); }; a._viewRect = function (o) { return told ? { left: 0, right: a.W, width: a.W, ...low, band: true } : rect.call(this, o); };
+    const want = (n) => a.rollCamTarget(a.pairMid(n), false, n.idx), y = (n, t) => (a.pairMid(n).y - t.cy) * a.W / t.vw + a.H / 2;
+    for (const n of places(a).filter((_, i) => i % 9 === 0)) {
+      Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, optionIdxs: deals(a, n) }); a._afterStory = (frame) => { told = false; try { return frame(); } finally { told = true; } };
+      const there = want(n); assert.ok(y(n, there) > low.top && y(n, there) < low.bottom, `${say(n)}: in the strip the story leaves, ${y(n, there).toFixed(0)}`);
+      told = false; a._afterStory = null; const then = want(n); told = true; if (Math.abs(there.vw / then.vw - 1) > 1e-6) other.push(`${say(n)} ${(there.vw / a.graphW).toFixed(3)}, then ${(then.vw / a.graphW).toFixed(3)}`);
+    }
+    assert.deepEqual(other, [], `${size}: another width when the story is gone`); a._afterStory = null;
   }
 });
 test("A FILE THAT COMES LATE takes nothing away: names, marks and strengths are what they were until the next place, or until a hand moves the map", async () => {

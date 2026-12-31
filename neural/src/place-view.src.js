@@ -163,8 +163,10 @@ export function installPlaceView(app) {
    *  that comes late takes nothing away. */
   app._unmarked = () => !app._mapHand && app.focusIdx !== late;
   app.rollCamTarget = (f, moving, i, ahead) => {
-    const t = frame.call(app, f, moving, i, ahead), n = !moving && !ahead && app.nodes?.[i ?? app.focusIdx], v = n && app._placeView(n, t);
-    return v ? app._paneCameraTarget(v.at) : t;
+    const of = () => frame.call(app, f, moving, i, ahead), t = of(), n = !moving && !ahead && app.nodes?.[i ?? app.focusIdx];
+    // (under a story the place a move leads to is as wide as it will be when the story is gone, and stands where the app has it in the strip the story leaves: `_afterStory`, intro.src.js)
+    const s = n && app._afterStory?.(() => app._placeView(n, of())); if (s) { const P = app.pairMid(n), k = s.at.vw / t.vw; return { ...t, vw: s.at.vw, cx: P.x + (t.cx - P.x) * k, cy: P.y + (t.cy - P.y) * k }; }
+    const v = n && app._placeView(n, t); return v ? app._paneCameraTarget(v.at) : t;
   };
 
   // ───── what steps back ─────

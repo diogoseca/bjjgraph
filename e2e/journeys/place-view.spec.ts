@@ -20,7 +20,7 @@ type Opts = { path?: string; file?: "never" | Promise<unknown>; odds?: Promise<u
 async function open(page: Page, { path = PLACE, file, odds, settle = true }: Opts = {}) {
   await page.addInitScript(() => {
     const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
-    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) { const K = a._dims?.K, n = a.nodes?.[a.focusIdx]; S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw, K ? K.reduce((s: number, v: number, i: number) => s + v * (a._dangerSet && !a._dangerSet.has(i) ? a._fogLow : 1), 0) / K.length : 1, a._dims ? a._dims.line : 1, a.focusIdx, n ? Math.abs(n.x - a.cam.cx) < a.cam.vw / 2 ? 1 : 0 : -1]) } requestAnimationFrame(look) }; requestAnimationFrame(look)
+    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) { const K = a._dims?.K, D = a._dims?.danger, n = a.nodes?.[a.focusIdx]; S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw, K ? K.reduce((s: number, v: number, i: number) => s + v * (D && !D.has(i) ? 0.3 : 1), 0) / K.length : 1, a._dims ? a._dims.line : 1, a.focusIdx, n ? Math.abs(n.x - a.cam.cx) < a.cam.vw / 2 ? 1 : 0 : -1]) } requestAnimationFrame(look) }; requestAnimationFrame(look)
   })
   await page.route("**/*", async (r) => {
     const u = r.request().url()
@@ -42,7 +42,7 @@ const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neu
 const table = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, ks = [...new Set<number>(a._optionCards.filter((c: W) => !c.opt.threat).map((c: W) => c.opt.action === "escape" ? c.opt.res : c.opt.idx))].filter((i) => i !== n.idx && i !== n.pi)
   const inside = ks.filter((i) => { const q = a.nodes[i], x = (q.x - a.cam.cx) * k + a.W / 2, y = (a._LY(q) - a.cam.cy) * k + a.H / 2; return x > 0 && x < a.W && y > 0 && y < a._readerBand().bottom })
   return { ks, K: ks.map((i) => a._dims?.K[i] ?? 1), inside: inside.length, named: inside.filter((i) => a._lastOptLabels?.includes(i)).length, counted: a._placeView?.(n)?.n as number | undefined, vw: a.cam.vw as number } })
-/** the frames since `from`: [time, camera x3, the map's mean strength (a catch's own light in it), its lines', the place lit, whether that is in the picture] */
+/** the frames since `from`: [time, camera x3, the map's mean strength (a catch's own light in it, as it was DRAWN: the app ends a catch between two frames), its lines', the place lit, whether that is in the picture] */
 const frames = (page: Page, from = 0) => page.evaluate((from) => (window as W).__cams.slice(from) as number[][], from)
 /** where the camera goes for the place, asked now */
 const goes = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], t = a.rollCamTarget(a.pairMid(n), false, n.idx); return [t.cx, t.cy, t.vw] as number[] })

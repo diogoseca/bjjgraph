@@ -24,9 +24,9 @@ const GAME_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const CONTENT = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i;
 const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
 // An exchange's picture (`shot`): the widest, in times the roll's own zoom (a whole exchange fits it in 6 of 10 on a phone and in half on a
-// computer; it took up to 24 times), the calm round the places (left, top, right, foot, in px: map-light.src.js's `NG_LIGHT.calm`), and how many
+// computer; it took up to 24 times), but as far out as a place may stand (`far`, in map widths: place-view.src.js's `VIEW.far`) where it begins so wide; the calm round the places (left, top, right, foot, in px: map-light.src.js's `NG_LIGHT.calm`), and how many
 // seconds it goes ahead of the light (what the camera's spring lags: 2 / 14, `trackW` in updateCamera)
-const NG_SHOT = { max: 3, calm: [34, 38, 34, 37], lead: 0.143 };
+const NG_SHOT = { max: 3, far: 0.42, calm: [34, 38, 34, 37], lead: 0.143 };
 const REFERENCE = /^\/(Principles|Learning|Systems)\//;
 const cleanPath = (path) => decodeURI(new URL(path, location.href).pathname).replace(/\.html$/, "").replace(/\/$/, "") || "/";
 // WALL2: the reader opens only an address that resolves to the site's own origin (a path such as `//host/x` does not)
@@ -1796,7 +1796,7 @@ class Reader {
   /** THE PICTURE OF AN EXCHANGE (`_shot`, app.src.jsx): how wide, and where it looks. Read every frame, composed anew only when a light sets
    *  off (`pulse.path`), the window changes size, or the drawer opens or closes: the room is what the drawer leaves once it stands.
    *  HOW WIDE: every place of the exchange so far, if they fit; else those the light goes to now; never closer than the roll's own framing of
-   *  the place, never closer than it was, and never wider than `max`, for past that the places are dots.
+   *  the place, never closer than it was, and never made wider than `max`, for past that the places are dots.
    *  WHERE: the least pan that brings them in. `views` = the picture with the light at each place of its way: that place always in it, then
    *  what comes next, then where it came from, then the rest, each as far as the ones before it allow. While the light travels the picture
    *  goes from one to the next at the light's own pace, a moment ahead of it (`lead`: what the camera's spring lags), so the light stays in it. */
@@ -1830,7 +1830,7 @@ class Reader {
     });
     const fits = (ids, w) => { const v = stand(ids, w), most = k => Math.max(...v.map(q => q[k])), least = k => Math.min(...v.map(q => q[k])); return most(0) <= least(1) && most(2) <= least(3); };
     const rest = a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max = Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
-    const was = s.w || Math.max(rest, Math.min(max, a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
+    const was = s.w || Math.max(rest, Math.min(Math.max(max, NG_SHOT.far * a.graphW), a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
     s.w = wide(s.ids); if (!fits(s.ids, s.w)) s.w = wide(path);
     // as far as the ones before it allow: each narrows where the camera may stand, or draws it to its own side
     s.near = (ids, at) => {

@@ -81,12 +81,14 @@ for (const [width, height] of SIZES) test.describe(`${width}x${height}`, () => {
 
   test("three quick presses: each is one move, the last light is home before the next sets out, and the camera never jumps", async ({ page }) => {
     const j = await seat(page); await j.pick(MOVE)
-    let { s } = await landed(j, page), onTheWay = 0, most = 0, wide = 0
+    let { s } = await landed(j, page), onTheWay = 0, most = 0, wide = 0, stands = 0
+    // (what one stands at is each place's own, v1.439.0: up to 4.5 times the roll's zoom)
+    const own = () => page.evaluate(() => { const a = (window as any).__neural, i = a.currentPos; return a.rollCamTarget(a.pairMid(a.nodes[i]), false, i).vw as number })
     for (let n = 1; n <= 2; n++) {
       if (s.still) onTheWay++
       // a move with a needle, pressed twice at one spot by a real mouse
       const spot = await page.evaluate(() => { const a = (window as any).__neural, c = a._optionCards.find((q: any) => q.opt.node.ty === "transitions")?.card.querySelector(".ng-choice-title-button"); c.scrollIntoView({ block: "nearest", inline: "center", behavior: "instant" }); const r = c.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2] })
-      const before = await look(page); await j.handTakesPress()
+      const before = await look(page); stands = Math.max(stands, before.cam[2], await own()); await j.handTakesPress()
       await page.mouse.click(spot[0], spot[1]); await page.mouse.click(spot[0], spot[1])
       let q = await look(page), was = q, home = 0
       expect(q.commits, "one press, one move").toBe(before.commits + 1)
@@ -104,7 +106,7 @@ for (const [width, height] of SIZES) test.describe(`${width}x${height}`, () => {
     expect(most, "the camera's longest way in 0.04 s, in views").toBeLessThan(0.12)
     // (nearly a whole view to the next picture: a flight left to itself would rise over it, and show half as much of the map again)
     const rest = await page.evaluate(() => { const a = (window as any).__neural; return a.graphW * a.ROLL_ZOOM })
-    expect(wide / rest, "on its way to the next picture the camera shows three times what the roll does at most").toBeLessThan(3.15)
+    expect(wide / rest, "on its way to the next picture the camera shows three times what the roll does at most, or what one stood at").toBeLessThan(Math.max(3, stands / rest) * 1.05)
   })
 })
 
