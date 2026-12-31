@@ -17,7 +17,7 @@ function reader(at, vw = REST) {
     cam: { cx: at[0][0], cy: at[0][1], vw }, camTarget: { cx: at[0][0], cy: at[0][1], vw, _paneFraction: 0 }, pulse: null, _execution: null,
     pairMid: (n) => n, _paneLayout: () => ({ left: a.drawer, shift: a.drawer / 2 }), _viewRect: () => ({ left: a.drawer, right: W, top: 78, bottom: 264 }),
     rollCamTarget: (p) => ({ cx: p.x, cy: p.y, vw: REST }), _paneCameraTarget: (t) => t };
-  return Object.assign(Object.create(Reader.prototype), { app: a });
+  return Object.assign(Object.create(Reader.prototype), { app: a, root: { scrollTop: 0 } });
 }
 const go = (r, s, ...path) => { r.app.pulse = { path, done: true }; return r.shot(s); };   // a light has set out on a way of its own
 const near = [[0, 0], [30, 10], [-20, 15]], far = [[0, 0], [300, 0], [330, 0], [5000, 0]];

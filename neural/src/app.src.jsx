@@ -17832,6 +17832,7 @@ class Component extends DCLogic {
     const el = this.optionsRef.current;
     const message = (failed) => {
       token.failed = failed;   // no hand comes by itself any more: `_cardsComing`
+      if (failed && this._shot) { this._shotHome(pos); this.focusIdx = pos; this.pulse = null; }   // the place is reached: the exchange's picture does not stay out until Retry
       if (!el) return;
       el.style.pointerEvents = "auto";
       el.innerHTML = '<div role="status" style="color:#b7c5dc;padding:18px;">' +
@@ -25315,7 +25316,7 @@ class Component extends DCLogic {
     // through its whole travel, even past the window (`calmHeld`, latched at the pick).
     if (this.introDone && this._execution?.calmHeld) tgt = null;
     if (tgt) Object.assign(this.camTarget, this._paneCameraTarget(tgt));
-    if (tgt && (execution || openFrame?.snap || home?.fast) && this._reducedMotion()) {
+    if (tgt && (execution || openFrame?.snap || home) && this._reducedMotion()) {
       Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
       return;
     }

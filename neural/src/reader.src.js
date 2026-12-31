@@ -1692,13 +1692,16 @@ class Reader {
     const fresh = !s.views || p && p.path !== s.path || s.size !== size;
     if (fresh) { s.size = size; s.end = null; this.compose(s, p ? p.path : s.path || [a.currentPos]); }
     s.ride = false;
+    // the page can be scrolled while the game stands: the picture is the one of the moment it stopped (v1.437.1's rule: the map stands still under the page)
+    const top = this.root.scrollTop; if (fresh || !a.paused) s.top = top;
     const view = c => a._paneCameraTarget({ cx: c[0], cy: c[1], vw: s.w, _paneFraction: s.pane }), last = s.views.length - 1;
     // the move played stands clear of everything that lies over the map, its name with it. Between an attack's entry and its finish no move is under way for a second,
     // and after a miss none until the opponent's: the picture is kept, it does not fall back and come again
-    const end = a._execution ? (s.end = this.frameExecution(view(s.views[last]), a.nodes[a._exchangeAt()])) : s.end || view(s.views[last]);
+    const end = a._execution && !(s.end && s.top !== top) ? (s.end = this.frameExecution(view(s.views[last]), a.nodes[a._exchangeAt()])) : s.end || view(s.views[last]);
     if (!p || p.done || p.path !== s.path || p.seg >= last) return end;
     const i = p.seg, from = view(a._execution ? s.near([p.path[i]], [end.cx, end.cy]) : s.views[i]), to = i + 1 < last ? view(s.views[i + 1]) : end;
-    if (from.cx === to.cx && from.cy === to.cy) return to;
+    // LESS MOTION: placed, not travelled. The picture stands where this leg leads to from when the light sets out
+    if (from.cx === to.cx && from.cy === to.cy || a._reducedMotion()) return to;
     // (the light waits 0.38 s before it sets out: `updateTravel`)
     const sec = p.t + ((i || p.t ? 0 : Math.min(0, a.now - p.t0 - .38)) + NG_SHOT.lead) / a._legTime(p.path[i], p.path[i + 1], p.cap), e = a.ease(Math.max(0, Math.min(1, sec)));
     s.ride = !fresh;
