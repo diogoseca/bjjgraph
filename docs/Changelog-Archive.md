@@ -30624,6 +30624,14 @@ The files that come later grow by 404 bytes unpacked: the plan's study knows bot
 
 **The trap that stays.** A script that is handed the lean file says nothing. `_mdp_mechanics.py` looks for `s`, finds none and takes its guess, and every hand comes out a little different and looks right: seen in the first measurement for this entry, whose tables had been made from the lean file. Every script opens the full address.
 
+## v1.438.2 — The ten parts of the browser suite, cut anew (31 Dec 2026)
+
+The cuts were from 24 December. Five long files are younger than that (`exchange-camera`, `front-page-waits`, `introduction-steps`, `map-stands-still`, `section-looks`), and the two longest, `exchange-camera` and `front-page-waits`, both fell into part 4: 40 minutes on dev's run 52908835469, and on run 52908969532 it was stopped at its limit of 45, with 425 of its 448 tests passed, none failed and 23 never run. The limit stays; the cuts move.
+
+The figures are the median of every file over three runs of 31 December (52908835469, 52908969532 and 52911708624, the parts of them that had ended), laid on the list of the tree they are for, 3,666 tests in 306 files. By the old cuts part 4 comes to 44 minutes of tests in that reckoning, by the new ones the longest part to 26, and to 28 with every file at its slowest. Figures made from one run alone, on a tree without v1.438.0's files, would have put 33 to 35 minutes into part 3: the list has to be the one of the tree that is cut.
+
+Playwright's own `--list --shard=i/10` under the new figures: each test in exactly one part, no file in two.
+
 ## v1.439.0 — A place stands on the map with its own moves (30 Dec 2026)
 
 The camera had one distance for every place and every screen, and never asked where the moves lie. At Closed Guard from the top, on a laptop, none of its seven moves stood on the free part of the map; half of all moves had no name there. Now a place is framed as you come to it so that its moves stand there with their names: above the cards, beside the index, off the two buttons, the moves played most from there before the others.

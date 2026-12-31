@@ -410,15 +410,16 @@ jobs:
       - name: Keep the font packages for the cache
         run: mkdir -p ~/.cache/apt-debs && cp -u /var/cache/apt/archives/*.deb ~/.cache/apt-debs/ || echo "::warning::apt kept no packages"
 
-      # THE CUTS BETWEEN THE PARTS (v1.420.0): about how many tests each part takes, from the median time of every spec file over
-      # six runs (51611127659 51603943146 51601576710 51597468098 51595507414 51590685742, the files v1.424.7 made quicker at their new
-      # times). `python3 tests/artifacts/_shard_weights.py <run ids>` gives such figures
+      # THE CUTS BETWEEN THE PARTS (v1.420.0; cut anew in v1.438.2, when part 4 had come to the limit of 45 minutes): about how many tests
+      # each part takes, from the median time of every spec file over three runs of 31 Dec 2026 (52908835469 52908969532 52911708624, the
+      # parts of them that had ended), on this tree's own list of tests: 17 to 26 minutes of tests a part.
+      # `python3 tests/artifacts/_shard_weights.py <run ids>` gives such figures
       # and says when to measure again. They only move the cuts in Playwright's one fixed order of files,
       # so every test is in exactly one part whatever they are; a Playwright that no longer read them would cut evenly by
       # count again, and a number of them other than the parts' is refused (its filterForShard).
       - name: Run complete E2E shard
         env:
-          PWTEST_SHARD_WEIGHTS: "268:349:220:364:286:141:267:287:305:419"
+          PWTEST_SHARD_WEIGHTS: "416:473:195:215:251:209:367:390:523:627"
         run: npm test -- --shard=${{ matrix.shard }}/10
 
       - name: Upload failure artifacts
