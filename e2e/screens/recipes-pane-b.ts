@@ -84,7 +84,7 @@ async function openMaster(c: Ctx) {
   await c.j.planSettled()
 }
 
-// ---- lists (lists-menu.spec.ts, list-deck.spec.ts) ---------------------------------------------------------------------
+// ---- lists (lists-menu.spec.ts) ---------------------------------------------------------------------
 const seedLists = (c: Ctx, spec: { name: string; n: number }[]) => c.page.evaluate((spec) => {
   const a = (window as W).__neural
   const pool = a.nodes.filter((x: W) => x.ty === "transitions" && typeof x.o === "number").sort((p: W, q: W) => p.o - q.o)
@@ -127,34 +127,6 @@ async function listMenu(c: Ctx, id: string, item: string, what: string) {
   }
   throw new Error(`the list menu closes before ${what} can be pressed, three times`)
 }
-/** list-deck.spec.ts's `seed`: a named list of techniques by title, with schedule rows [n cards, due in, answered ago] */
-const seedListDeck = (c: Ctx, listName: string, names: string[], rows: Record<string, [number, number, number]>) =>
-  c.page.evaluate(async ({ listName, names, rows }) => {
-    const a = (window as W).__neural
-    const id = a.newList(listName)
-    const picks = names.map((t: string) => a.nodes.find((n: W) => n.t === t))
-    if (picks.some((n: W) => !n)) return { id, missing: names.filter((_: string, i: number) => !picks[i]), keys: [] as string[] }
-    for (const n of picks) a.addToList(n.id, id)
-    a._listExpand().clear()
-    const today = a._epochDay()
-    for (const [t, [n, dueIn, lastAgo]] of Object.entries(rows) as [string, [number, number, number]][]) {
-      const k = a.deckKeyFor(picks[names.indexOf(t)]).key
-      await a.hydrateDeck(k)
-      const cards = a._cardsOf(a.flashcards.decks[k]).filter((c: W) => c.q).slice(0, n)
-      a.srs[k] = a.srs[k] || {}
-      for (const c of cards) a.srs[k][a.cardKey(c)] = [today + dueIn, 7, today - lastAgo]
-    }
-    return { id, missing: [] as string[], keys: picks.map((n: W) => a.deckKeyFor(n).key) as string[] }
-  }, { listName, names, rows })
-const UPA_ALL = 99   // every card of Upa Escape (list-deck.spec.ts counts them; `slice(0, n)` takes them all)
-/** a list run's open card answered front and back: Reveal, then Got it (list-deck.spec.ts's `answer`) */
-async function answerListCard(c: Ctx) {
-  const open = '[data-session-row][aria-expanded="true"] + div'
-  await expect(c.page.locator('[data-session-row][aria-expanded="true"]:not([data-session-done])')).toHaveCount(1, { timeout: 20_000 })
-  await tap(c, open + " [data-mini-reveal]", "Reveal")
-  await tap(c, open + " [data-mini-got]", "Got it")
-}
-
 // ---- shared links (share-lists.spec.ts, share-mobile.spec.ts) ------------------------------------------------------------
 /** /l/<code> answered with the built share shell, as Cloudflare's rewrite does (the e2e server has none). After a boot:
  *  the DSL's routes come first, and this one, registered later, wins. */
@@ -394,46 +366,6 @@ export const recipes: Record<string, Recipe> = {
     await c.j.decksSettled()
     await expect(c.page.locator(".ng-drill [data-reveal]")).toBeVisible({ timeout: 20_000 })
     await walkDeck(c, '.ng-drill :text("cards reviewed")')
-  } },
-
-  // ── a list's session (list-deck.spec.ts) ──
-  "list-session-cards": { via: "presses", run: async (c) => {
-    await boot(c, "/", {}, "classic")
-    await ready(c)
-    const L = await seedListDeck(c, "Tuesday class: mount", ["Americana from Mount", "Armbar from Mount", "Cross Collar Choke from Mount", "Upa Escape"],
-      { "Armbar from Mount": [2, -1, 8], "Upa Escape": [1, -3, 6], "Americana from Mount": [2, 12, 18] })
-    if (L.missing.length) unreachable(`the list's techniques are not on the wire: ${L.missing.join(", ")}`)
-    await openDrawer(c); await settleSystems(c)
-    await listMenu(c, L.id, "practice", "Practice this list")
-    await expect(c.page.locator("[data-session-row]").first()).toBeVisible({ timeout: 20_000 })
-  } },
-  "list-session-empty": { via: "presses", run: async (c) => {
-    await boot(c, "/", {}, "classic")
-    await ready(c)
-    const L = await seedListDeck(c, "Escapes, all learned", ["Upa Escape"], { "Upa Escape": [UPA_ALL, 9, 5] })
-    if (L.missing.length) unreachable(`Upa Escape is not on the wire`)
-    await openDrawer(c); await settleSystems(c)
-    await tap(c, `[data-list-open="${L.id}"]`, "open the list")
-    await tap(c, `[data-list-practice="${L.id}"]`, "Practice this list")
-    await expect(c.page.locator("[data-session-empty]")).toContainText("Nothing in this list is due", { timeout: 20_000 })
-  } },
-  // every card of Upa Escape learned, one of them due since yesterday: the run asks that one, and nothing is new after it
-  "list-session-done": { via: "presses", marker: "[data-session-complete]", run: async (c) => {
-    await boot(c, "/", {}, "classic")
-    await ready(c)
-    const L = await seedListDeck(c, "Escapes, one due", ["Upa Escape"], { "Upa Escape": [UPA_ALL, 9, 5] })
-    if (L.missing.length) unreachable(`Upa Escape is not on the wire`)
-    await c.page.evaluate((k) => {
-      const a = (window as W).__neural, day = a._epochDay(), q = Object.keys(a.srs[k])[0]
-      a.srs[k][q] = [day - 1, 7, day - 8]
-    }, L.keys[0])
-    await openDrawer(c); await settleSystems(c)
-    await listMenu(c, L.id, "practice", "Practice this list")
-    for (let i = 0; i < 3 && !(await c.page.locator("[data-session-complete]").isVisible()); i++) {
-      await answerListCard(c)
-      await c.j.advance(1200); await c.page.waitForTimeout(400)
-    }
-    await expect(c.page.locator("[data-session-complete]")).toBeVisible({ timeout: 15_000 })
   } },
 
   // ── Master the game ──

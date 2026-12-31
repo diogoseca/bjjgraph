@@ -12,9 +12,9 @@ const assert = new Proxy(nodeAssert, { get: (target, key) => typeof target[key] 
 after(() => { console.log(`asserted analytics_exploration: ${assertions} assertions (no optional dependencies or skips)`); nodeAssert.ok(assertions > 0); });
 const source = readFileSync(new URL("../neural/src/app.src.jsx", import.meta.url), "utf8");
 // METER1 (v1.338.0): reader.src.js imports the meter module, which imports the deck-name helper. `new Function` takes no import,
-// so the three are inlined here in import order, their import lines removed (the bundle does the same joining).
+// so the three are inlined here in import order, their import lines removed, and a line that only passes a name on (the bundle does the same joining).
 const readerSource = ["../neural/src/wire-keys.src.js", "../neural/src/meter.src.js", "../neural/src/reader.src.js"]
-  .map((p) => readFileSync(new URL(p, import.meta.url), "utf8").replace(/^import .*$/gm, "")).join("\n");
+  .map((p) => readFileSync(new URL(p, import.meta.url), "utf8").replace(/^(import |export \{).*$/gm, "")).join("\n");
 const Component = new Function("DCLogic", "React", knowledgeSource + "\n" + source + "\nreturn Component;")(class {}, { createRef: () => ({ current: null }) });
 const { Reader, ROLES } = new Function(readerSource.replace(/^export /gm, "") + "\nreturn { Reader, ROLES };")();
 const exploration = events => events.filter(([name]) => /^neural_(node_opened|connection_followed|side_crossed)$/.test(name));
@@ -42,6 +42,7 @@ function fixture() {
   a.rsAllowsIdx = i => a.rsAllows(a.nodes[i]);
   a.posNodeForId = id => id === "mount" ? 0 : -1;
   a._readerLoad = Promise.resolve();
+  a._onAffiliateClick = noop;   // the document's listener (componentDidMount); the reader hands it every click it stops
   a._reader = { path: "/Positions/Mount/Top", on: () => true, turn: noop, open: r => opened.push(r), indexLeft: Reader.prototype.indexLeft };
   a.optionsRef = { current: null }; // a class field, which Object.create leaves out; no hand on screen, so the map holds no press (`_handHeld`, v1.416.3)
   a._declineLandQ = a._leaveRollForReference = a.setDeckOpen = noop;
@@ -137,6 +138,14 @@ test("production article handler follows a connection, excludes anchors, modifie
   const e = linkEvent("#overview"); const l = e.target.closest(); l.dataset.readerAnchor = "true"; l.closest = () => ({}); r.link(e);
   assert.equal(anchors, 1);
   assert.equal(exploration(events).length, 1);
+});
+
+test("the document's listener gets every click the reader stops, once: a link of the site, one elsewhere in its own tab, one with a key held", () => {
+  const { a } = fixture(), got = [], r = Object.create(Reader.prototype); r.app = a; a._onAffiliateClick = e => got.push(e);
+  const away = linkEvent("https://elsewhere.test/course"); away.target.closest().target = "_blank";
+  const clicks = [linkEvent("/Positions/Guard"), away, linkEvent("https://elsewhere.test/course", { ctrlKey: true })];
+  for (const e of clicks) r.link(e);
+  assert.deepEqual(got.map(e => clicks.indexOf(e)), [0, 1, 2]);
 });
 
 test("position and technique perspective links emit only side_crossed, using physical seat correctly", async () => {

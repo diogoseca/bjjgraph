@@ -9,7 +9,7 @@ import { journey } from "../dsl";
  * exception scoped to the chain, each of the opponent's legs at most 1.0 s, the reward notice held through his turn, the
  * names and lines readable at the widest framing, the banner's two lines clear of the chain at 390.
  *
- *   S1 one framing for the whole chain (`_chainFrame`), the opponent's legs capped (NG_CHAIN.leg), the reward held
+ *   S1 one framing for the whole chain (since v1.437.3 the exchange's own picture, `_shot`: exchange-camera.spec.ts), the opponent's legs capped (NG_CHAIN.leg), the reward held
  *   S2 the path with direction (`_drawChain`, published `_lastChain`), the chain named (pass "chain"), the light's exception
  *   S3 the banner as one sentence (`_chainLine`)
  *   S4 the article stepped back (`_chainArticle`, reading.css)
@@ -20,7 +20,7 @@ import { journey } from "../dsl";
  * The harness serves no dossier chunks, so no film; nothing here reads one (§6.4).
  *
  * MUTANTS (each red after a green control; the run in reports/mapshows.md, OPP1-S1-4):
- *   C1 no framing at the opponent's choice                  → "S1 …" at "every place of the chain is in the visible map"
+ *   C1 no framing at the opponent's choice                  → "S1 …" at "every place of the opponent's way has been in the visible map"
  *   C2 a framing per leg (the follow camera keeps the width) → "S1 …" at "one glide"
  *   C3 the opponent's legs uncapped                          → "S1 the opponent's legs…" at "at most 1.0 s"
  *   C4 the reward not held by the chain                      → "S1 the reward notice…" at "no notice during his turn"
@@ -54,6 +54,7 @@ const snap = (page: Page) => page.evaluate(() => {
   return {
     now: a.now, cur: a.currentPos, t: n.t, role: a.playerRole, url: location.pathname, hist: history.length,
     hand: live.length, pulse: a.pulse && !a.pulse.done ? { path: a.pulse.path.slice(), seg: a.pulse.seg, cap: a.pulse.cap } : null,
+    head: a.pulse && !a.pulse.done ? ((h) => ({ x: (h.x - a.cam.cx) * a.W / a.cam.vw + a.W / 2, y: (h.y - a.cam.cy) * a.W / a.cam.vw + a.H / 2 }))(a.headPos()) : null,
     actor: a.activeMove ? a.activeMove.verb : null, kick: (a.evKickerRef.current || {}).textContent || "", text: (a.evTextRef.current || {}).textContent || "",
     vw: a.cam.vw, tvw: a.camTarget.vw, rest: a.graphW * a.ROLL_ZOOM, held: a.camHeld(),
     band: { l: R.left, t: R.top, r: R.left + R.width, b: R.top + R.height },
@@ -121,7 +122,7 @@ for (const [w, h, touch] of [[1440, 900, false], [1048, 773, false], [390, 631, 
   test.describe(`${w}x${h}`, () => {
     test.use(touch ? { viewport: { width: w, height: h }, hasTouch: true, isMobile: true } : { viewport: { width: w, height: h } });
 
-    test(`S1 one glide frames the whole chain at the opponent's choice and holds it to the hand; never closer than the roll's zoom (${w})`, async ({ page }) => {
+    test(`S1 one picture from the opponent's choice to the hand: it never closes in, never past three times the roll's zoom, and goes with the light from place to place (${w})`, async ({ page }) => {
       const j = journey(page);
       await hisCase(page, j);
       const frames = await playOut(page, j);
@@ -134,12 +135,19 @@ for (const [w, h, touch] of [[1440, 900, false], [1048, 773, false], [390, 631, 
       // ONE GLIDE: from the choice to the landing the camera's width only grows, then holds (never a framing per leg)
       for (let i = 1; i < turn.length; i++) expect(turn[i].vw, `one glide: the width never closes in again during his turn (frame ${i})`).toBeGreaterThanOrEqual(turn[i - 1].vw - 0.5);
       expect(Math.min(...turn.map((f) => f.vw)), "never closer than the roll's zoom").toBeGreaterThanOrEqual(turn[0].rest - 0.5);
-      // once the glide has settled, every place of the chain the frame drew is in the visible map, at every frame to the hand
+      // v1.437.3: three times the roll's zoom at most (a whole chain at any width was nearly the whole map on a phone). Where its places lie further apart than that
+      // the picture pans with the light: every place of the opponent's way has been in it, and the light is, at every settled frame (your own missed
+      // move stays in it where the whole exchange fits: exchange-camera.spec.ts)
+      expect(Math.max(...turn.map((f) => f.vw)), "never wider than three times the roll's zoom").toBeLessThanOrEqual(turn[0].rest * 3 + 0.5);
       const settled = turn.filter((f, i) => i > 0 && Math.abs(f.vw - f.tvw) < 1 && f.chain);
       expect(settled.length, "premise: the glide settles while he travels").toBeGreaterThan(3);
-      for (const f of settled) for (const L of f.chain.legs) {
-        expect(inside({ x: L.x1, y: L.y1 }, f.band) && inside({ x: L.x2, y: L.y2 }, f.band), `every place of the chain is in the visible map (${JSON.stringify(L)})`).toBe(true);
+      const seen = new Map<number, boolean>();
+      for (const f of settled) {
+        expect(f.head && inside(f.head, f.band), `the light is in the visible map (${JSON.stringify({ head: f.head, band: f.band })})`).toBe(true);
+        for (const L of f.chain.legs) if (L.who === "opp") for (const [i, x, y] of [[L.a, L.x1, L.y1], [L.b, L.x2, L.y2]]) seen.set(i, !!seen.get(i) || inside({ x, y }, f.band));
       }
+      expect(seen.size, "premise: the opponent's way has its two places (the move fails, and they stay)").toBe(2);
+      expect([...seen].filter(([, v]) => !v), "every place of the opponent's way has been in the visible map").toEqual([]);
       const last = frames[frames.length - 1];
       expect(last.held, "the camera is his again when he can act").toBe(false);
     });
@@ -257,14 +265,16 @@ test("S4 the article steps back from his miss until he can act, never swapped, a
   const art = () => page.evaluate(() => [...document.querySelectorAll("article[data-source-path]")].filter((e: W) => e.offsetParent !== null).map((e: W) => e.dataset.sourcePath).join(","));
   const page0 = await art();
   const frames: W[] = [];
-  let dimmed: number | null = null;
+  let dimmed: number | null = null, index: W = null;
+  const contents = () => page.evaluate(() => { const e = document.querySelector(".ng-reader-toc") as HTMLElement, r = e?.getBoundingClientRect(); return { shown: !!e && e.checkVisibility(), opacity: e ? +getComputedStyle(e).opacity : null, where: r ? [r.left, r.top].map(Math.round) : null } });
+  const indexAt = (await contents()).where;
   for (let k = 0; k < 300; k++) {
     await j.advance(100);
     const s = await snap(page);
     frames.push(s);
     if (dimmed == null && s.actor === "Defending") {
       await page.waitForTimeout(450);   // the step back's 0.3 s transition runs on the page's own clock
-      dimmed = (await snap(page)).articleOpacity;
+      dimmed = (await snap(page)).articleOpacity; index = await contents();
       expect(await art(), "the same article, never swapped for the opponent's move's").toBe(page0);
     }
     if (k > 3 && s.hand > 0 && !s.pulse && !s.actor) break;
@@ -272,9 +282,32 @@ test("S4 the article steps back from his miss until he can act, never swapped, a
   const c = choiceAt(frames);
   expect(frames.slice(c).filter((f) => f.actor === "Defending").every((f) => f.stepBack && f.url === before.url), "the article steps back all his turn, on the page he pressed from").toBe(true);
   expect(dimmed, "…dimmed to NG_CHAIN.dim").toBeCloseTo(0.22, 2);
+  expect(index, "…and its list of contents with it (it stands beside the page, not in it)").toEqual({ shown: true, opacity: dimmed, where: indexAt });
   const last = frames[frames.length - 1];
   expect(last.stepBack, "and comes back when he can act").toBe(false);
+  await expect.poll(async () => (await contents()).opacity, { message: "...the list of contents too" }).toBe(1);
   expect(last.hist, "no history entry for his turn").toBe(before.hist);
+});
+
+test("S4 whoever reads in his turn has the page and its contents at full strength, by a press and by key; when the game goes on they step back again", async ({ page }) => {
+  const j = journey(page); await hisCase(page, j);
+  for (let k = 0; k < 300 && (await snap(page)).actor !== "Defending"; k++) await j.advance(100);
+  const seen = () => page.evaluate(() => { const a = (window as W).__neural, o = (e: Element | null) => e && +(+getComputedStyle(e).opacity).toFixed(2); return { paused: !!a.paused, article: o(document.querySelector(".ng-reader-article")), index: o(document.querySelector(".ng-reader-toc")) } });
+  const back = { paused: false, article: 0.22, index: 0.22 }, row = page.locator(".ng-reader-toc a:visible");
+  await expect.poll(seen, { message: "premise: his turn, both stepped back" }).toEqual(back);
+  const goOn = () => page.evaluate(() => (window as W).__neural._reader.beginPlay()), blur = () => page.evaluate(() => (document.activeElement as HTMLElement).blur()), reads = { paused: true, article: 1, index: 1 };
+  // by a press, which stops the game (the focus leaves the page with the card one plays)
+  const r = (await row.nth(3).boundingBox())!; await page.mouse.click(r.x + r.width / 2, r.y + r.height / 2);
+  await expect.poll(seen, { message: "the game waits, and what is read is there to be read" }).toEqual(reads); await j.advance(5000); expect(await seen(), "for as long as it waits").toEqual(reads);
+  await blur(); await goOn(); await expect.poll(seen, { message: "the game goes on" }).toEqual(back);
+  // by key: a focus in the contents or in the page is reading as well, and what has it is not dimmed when the game goes on, or its ring would be as faint
+  await row.nth(1).focus(); await page.keyboard.press("Tab"); expect(await page.evaluate(() => !!document.activeElement?.matches(".ng-reader-toc :focus-visible")), "premise: a row of the contents, focused by key").toBe(true);
+  await expect.poll(seen, { message: "a row in focus is reading" }).toEqual(reads); await goOn(); await expect.poll(seen, { message: "the row in focus, and its list, at full strength" }).toEqual({ ...back, index: 1 });
+  await blur(); await expect.poll(seen, { message: "and back" }).toEqual(back);
+  await page.locator(".ng-reader-article button[data-section-toggle]:visible").nth(1).focus(); await expect.poll(seen, { message: "a control of the page in focus is reading" }).toEqual(reads);
+  await goOn(); await expect.poll(seen, { message: "the control in focus is not dimmed" }).toEqual({ ...back, article: 1 }); await blur(); await expect.poll(seen).toEqual(back);
+  for (let k = 0; k < 300 && (await snap(page)).stepBack; k++) await j.advance(100);
+  await expect.poll(seen, { message: "he can act again" }).toMatchObject({ article: 1, index: 1 });
 });
 
 test("S1 under reduced motion the framing is set at once", async ({ page }) => {

@@ -364,7 +364,7 @@ for (const reduced of [false, true]) {
     expect(paint.labels.some((p: any) => p.text === paint.name), 'the actual frame paints the executing name').toBe(true);
     expect(paint.orbs).toHaveLength(2);
     expect(paint.intersections, 'the full painted pair and label clear every occupied rectangle').toEqual([]);
-    expect(point.x).toBeGreaterThan(point.left); expect(point.x).toBeLessThan(point.width)
+    expect(point.x, 'the move stands beside the drawer, not under it').toBeGreaterThan(point.left); expect(point.x).toBeLessThan(point.width)
     // The above-card bound holds where the band can hold the reserved pair box:
     // the orbs plus role and qualifier rows at either naming anchor, with 12px
     // clearances (the premise frameExecution states; the clearance above is the claim).
@@ -389,7 +389,7 @@ for (const reduced of [false, true]) {
     expect(drag, "a real graph pan starts and ends on unobstructed canvas").toBeTruthy()
     await page.mouse.move(drag!.x, drag!.y); await page.mouse.down()
     await page.mouse.move(drag!.x - 60, drag!.y + 25, { steps: 6 }); await page.mouse.up()
-    expect(await page.evaluate(() => (window as any).__neural._execution?.camera)).toBe(false)
+    expect(await page.evaluate(() => { const a = (window as any).__neural; return [!!a._execution, a._shot] }), "the hand on the map has the camera, and the move goes on").toEqual([true, null])
   })
 }
 }

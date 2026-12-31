@@ -103,7 +103,7 @@ html = html.replace(
 // below are what a link preview shows when the Function is absent — generic but never wrong.
 const OG_TITLE = "A shared technique list · BJJGraph";
 const OG_DESC =
-  "Techniques from a class, on the BJJ knowledge graph — open the link to see them lit up and drill them.";
+  "Techniques from a class, on the BJJ knowledge graph — open the link to see them lit up on the map and keep the list.";
 const ogRewrites = [
   [
     /<meta property="og:title" content="[^"]*"\/>/,

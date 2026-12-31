@@ -108,6 +108,9 @@ only its message, 5 s (bold name, Settings link, Undo; press rule in `reader.src
 width (U97 b); rows navigate, dim closed parts; heading name, seat, origin (#92); 12px below search,
 34px rows, each its own box (U260), edge fades (#88); the Moves tray ends short of it. Arrival centres the node above sections; scrolled prose covers it.
 
+**Three looks** (`sections-look.src.js`; `?sections=` or Settings): `original`, the above; `accordion`, a closed part keeps its
+head; `new`, the head says what is inside, a phone has a row of names. Test off (`NG_SECTIONS_WINNER`).
+
 No control turns the article, Map or Feedback off (U114 a: `readerBook`, `landMap`, `landFeedback`
 unread). Legend bottom right (#35): key 3 s a visit, map alone (`_mapAlone`); no win bar (WINBAR3). `landFilm/Card/Hand` store
 normal visibility; the film follows `readerSection.videos`.
@@ -312,12 +315,12 @@ question or plays in place (VID1: "show the video only on top of everything, and
 
 ### The commit hands the camera to the roll (v1.135.1)
 
-`userActiveNow()` (4 game-seconds since `lastInteract`) is the ONE condition that suppresses the
-follow-cam — and the pick's own click wrote it, so the camera stood still while the pulse left.
-`enterAttempt` ages the latch out and releases any focus lease: committing is the ownership
-doctrine's "asking to go somewhere else is a decision" case. Execution framing then owns the
-technique and result until handoff or a deliberate camera gesture. Pinned by `roll-card.spec.ts`
+`userActiveNow()` (4 game-seconds since `lastInteract`) suppresses the follow-cam, and the pick's own
+click writes it: `enterAttempt` ages it out and releases any focus lease. Pinned by `roll-card.spec.ts`
 and `roll-execution.spec.ts`.
+
+**One picture to where it leads** (`_shot`): one zoom out, 3x the roll's at most, and one in;
+where the light goes stays in view. Pinned by `exchange-camera.spec.ts`.
 
 ### The panic drill is multiple choice (v1.135.0)
 
@@ -599,8 +602,7 @@ The survey's visible position/transition/submission halves: gi 242/2,050/580, no
 All have decks and shared knowledge. Resolved heuristic entries (both halves):
 Fireman's Carry, Counter Entry to Opponent's Leg, 100% Sweep. All use strength; no allowlist.
 
-**Mastery gold (switch retired v1.280.0).** **Turn what you know gold** left Settings; the key
-`masteryGold` stays stored and synced and nothing reads it for paint. Knowledge shows as the marks
+**Mastery gold.** The key `masteryGold` stays stored and synced; nothing reads it for paint. Knowledge shows as the marks
 (`NG_MAP_MARKS`, above). `_answered` keys the half's own deck:
 `ngWireDeckName(node) + "|" + capitalized(node.role)`, never the played seat; manifest counts work unhydrated.
 
@@ -616,15 +618,15 @@ Pinned by `tests/mastery_gold.test.mjs`.
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
 `graphName` never bakes in role.
 
-**Direction (v1.417.0).** From your place, lights run out on ways out, in on ways in (over 12: the
+**Direction.** From your place, lights run out on ways out, in on ways in (over 12: the
 busiest per 15°), more where likelier; after 45 s idle or under reduced motion, still
 arrowheads. None elsewhere, or while a move travels.
 
-**What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
+**What is lit.** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
 **Out of sight** (`edge-line.src.js`) dealt moves stand where lines leave; touching ones, a number.
-Others: no mark.
+Others: no mark. Scrolling moves none; a half-covered name fades.
 
 ---
 
@@ -666,7 +668,8 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 
 **The introduction** (`intro*.src.js`) is the first landing on 2 in 3 new devices:
 a film of six steps, a move; one group picks its side; the game. The third meets the map at rest. The opening waits 1.5 s, then has none. The roll stands while words do;
-Skip or Esc ends it; left, it resumes. An article: one line. Pinned by `introduction.spec.ts`.
+Skip or Esc ends it; left, it resumes. An article: one line. Six marks fill
+as steps run, breathe where the player is asked; Next where a step ends alone. Pinned by `introduction*.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s): every automatic retarget
 yields until it ends, or a pan, pinch, wheel or "go elsewhere" does it.
@@ -711,7 +714,7 @@ the free width; game-control overlap paints beneath the pane. Phones retain the 
 retains its two columns. Closing restores the layout without resetting the card or reading position.
 
 **Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25), a map
-press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, a session's deck or a list run (U258, M1, LAB ANSWER 9 a).
+press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, or a session's deck (U258, M1).
 **Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch (`_paneAutoPaused`) in `applyDeckVisibility`
 (entry points set `deckOpen`). A hand-paused roll stays paused.
 Closing Settings through its backdrop keeps the pause while the drawer is open, including during a catch.
@@ -723,13 +726,12 @@ still-open pane or replay. Reading holds play until a move or landing-card answe
 On a phone the pane is an 88vw drawer and **is** the screen; closing it shows the graph, keeps a list lit
 and gives a replay's film the clock. Focus name 22.5px if it fits, else 18 (U261).
 
-**A left swipe closes the drawer** (v1.242.0). The tab pager (v1.147.0, v1.151.1) went with the
-tabs; a horizontal-dominant touch drag toward the left edge closes the drawer instead, a vertical drag
-belongs to the scroller, a drag begun inside a horizontal scroller is that scroller's, and a second
+**A left swipe closes the drawer**: a mostly horizontal touch drag to the left; a vertical drag
+belongs to the scroller, one begun in a horizontal scroller is that scroller's, and a second
 finger makes it a pinch. A study surface keeps the gesture: the full-screen deck pages its cards with
-it, and an inline deck, a Practice session or a cold study ignores it, so a swipe never closes the
-drawer on a session it would throw away (`_paneStudyActive`). A swipe is never a tap: a capture-phase
-suppressor eats the click the browser synthesises at the end of one.
+it, and an inline deck, a Practice session or a cold study ignores it, for closing would
+throw it away (`_paneStudyActive`). A swipe is never a tap: a capture-phase suppressor eats the click
+synthesised at its end.
 
 **Explore** starts open; its six category sections start collapsed. Every fold persists in
 `exploreOpenSections`, including `Your lists` (absent means closed). Search (`searchRank`) precedes sections. Your lists follows Path with the shared three-rung indent. Opening the drawer

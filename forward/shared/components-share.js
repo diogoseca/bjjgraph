@@ -117,7 +117,6 @@ export function sharedBlock({
     ${unresolved ? `<p class="shared-unresolved" data-shared-unresolved="${unresolved}">${unresolved} technique${unresolved === 1 ? "" : "s"} in this link are not in your build yet — the rest still opens.</p>` : ""}
     <div class="shared-actions">
       <button class="primary-action" type="button" data-shared-save>Save this class</button>
-      <button type="button" data-shared-drill>Drill these</button>
       <button type="button" data-shared-relight>Show on graph</button>
       <button class="quiet" type="button" data-shared-dismiss>Not for me</button>
     </div>

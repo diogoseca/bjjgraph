@@ -35,6 +35,7 @@ const ready = async (page: Page, path: string) => {
   const j = journey(page)
   await j.boot(path)
   await expect(page.locator('[data-reader][data-reader-ready="true"]')).toBeVisible()
+  await j.dismissReward()   // (the harness visitor's patch, else announced now and then: its card lies where the place's name stands, and with the name goes its star, 1 start of 40)
   await j.advance(2500); await j.readerLayoutSettled()
   return j
 }

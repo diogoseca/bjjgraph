@@ -90,7 +90,7 @@
    "fn": "siteIdOf",
    "file": "neural/src/app.src.jsx",
    "snippet": "this._idIndex.get(",
-   "reason": "LIST CONTENT IS A RECORD. A class a coach posted stays what they posted: normalising or filtering the stored ids would silently shrink a received class and re-encode a SHORTER share code, breaking a link already posted in a WhatsApp group. What is DEALT from a list obeys the ruleset — see `openListSession`, which filters the queue and the camera set."
+   "reason": "LIST CONTENT IS A RECORD. A class a coach posted stays what they posted: normalising or filtering the stored ids would silently shrink a received class and re-encode a SHORTER share code, breaking a link already posted in a WhatsApp group. Nothing is dealt from a list; what a list LIGHTS obeys the ruleset, at `setFocusIdxSet`."
   },
   "neural/src/app.src.jsx::addToList::this._idIndex.get(": {
    "fn": "addToList",
@@ -102,7 +102,7 @@
    "fn": "listIdxs",
    "file": "neural/src/app.src.jsx",
    "snippet": "this._idIndex.get(",
-   "reason": "List content — see `siteIdOf`. This is the READ half of the same record, and both halves must agree or the rows and the share code diverge. The two consumers that light or deal from it filter on the answer: `setFocusIdxSet` (the graph highlight chokepoint) and `openListSession` (the drill queue)."
+   "reason": "List content — see `siteIdOf`. This is the READ half of the same record, and both halves must agree or the rows and the share code diverge. The consumer that lights from it filters on the answer: `setFocusIdxSet`, the graph highlight chokepoint."
   },
   "neural/src/app.src.jsx::listItemName::this._idIndex.get(": {
    "fn": "listItemName",
@@ -120,7 +120,7 @@
    "fn": "_sharedBlock",
    "file": "neural/src/app.src.jsx",
    "snippet": "this._idIndex.get(",
-   "reason": "The 'Shared with you' block is someone else's class, authored in THEIR ruleset — the one surface where hiding rows would misrepresent what was sent. Rows stay; the ▶ is guarded at `rollFromPosition` and the drill queue at `openListSession`."
+   "reason": "The 'Shared with you' block is someone else's class, authored in THEIR ruleset — the one surface where hiding rows would misrepresent what was sent. Rows stay; the ▶ is guarded at `rollFromPosition`."
   },
   "neural/src/app.src.jsx::_classOf::this._idIndex?.get(": {
    "fn": "_classOf",
