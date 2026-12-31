@@ -110,6 +110,7 @@
 .ng-jump { display:none; }
 @media(max-width:640px) {
   .ng-jump { position:sticky;top:0;z-index:7;display:flex;height:44px;margin:0 -12px 10px;background:#0e1220;border-bottom:1px solid #232c44;pointer-events:auto; }
+  [data-sections=new] { scroll-padding-top:50px; }
   .ng-jump-in { position:relative;flex:1;display:flex;min-width:0;margin-left:52px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none; }
   .ng-reader .ng-jump button { position:relative;flex:none;min-height:44px;margin:0;padding:0 9px;border:0;border-radius:0;background:none;box-shadow:none;color:#9aa5bf;font:500 13px/1 "Plus Jakarta Sans",sans-serif;white-space:nowrap; }
   .ng-reader .ng-jump [data-closed] { color:#7480a0; }

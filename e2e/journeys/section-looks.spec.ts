@@ -134,6 +134,18 @@ for (const { width, height, touch } of SIZES) test.describe(`original and new, $
     await next(page, j, PLACE + "?sections=accordion"); await expect.poll(async () => { const m = await marks(); return { many: m.length > 8, closed: m.filter((x) => !x.open).length, wrong: m.filter((x) => x.turned !== x.open).length } }, { message: "the arrow is turned where a section is open, and only there" }).toEqual({ many: true, closed: 1, wrong: 0 })
   })
 
+  test("13. what goes to a place in the text puts it under the row of names", async ({ page }) => {
+    if (!phone) return   // (the row is a phone's)
+    const j = await open(page, "new"), air = (s: string) => page.evaluate((s) => { const row = document.querySelector(".ng-jump")!.getBoundingClientRect(), e = document.querySelector(s)!; return { row: Math.round(row.top - (window as W).__neural._reader.root.getBoundingClientRect().top), gap: Math.round(e.getBoundingClientRect().top - row.bottom) } }, s)
+    const under = { row: 0, gap: 6 }   // (the row at the page's top, the place 6 px under it: a section's own head, a part inside a closed one, a heading deep in the text)
+    for (const [hash, at] of [["common-offensive-mistakes", card("mistakes")], ["common-mistakes", '[data-source-id="common-mistakes"]'], ["mount-variation-flow-drill", '[data-source-id="mount-variation-flow-drill"]']]) {
+      await next(page, j, PLACE + "#" + hash); await expect.poll(() => air(at), { message: `an address that names #${hash}` }).toEqual(under)
+      await page.evaluate(() => { (window as W).__neural._reader.root.scrollTop = 0 }); await page.evaluate((h) => { (window as W).__neural._reader.anchor(h) }, "#" + hash); await expect.poll(() => air(at), { message: `a link to #${hash}` }).toEqual(under)
+    }
+    // the browser's own ways (its search, a fragment of text, the Tab key) end in its own scrolling
+    await page.evaluate(() => document.querySelector('[data-source-id="mount-variation-flow-drill"]')!.scrollIntoView({ block: "start" })); expect((await air('[data-source-id="mount-variation-flow-drill"]')).gap, "scrolled to by the browser itself").toBeGreaterThanOrEqual(0)
+  })
+
 })
 
 const states = (page: Page) => page.evaluate(() => Object.fromEntries([...document.querySelectorAll<HTMLElement>(".ng-section-card:not([hidden])")].filter((c) => c.querySelector("h2")?.checkVisibility()).map((c) => [c.dataset.sectionType!, c.querySelector("h2 button")!.getAttribute("aria-expanded") === "true"])))

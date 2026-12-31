@@ -1373,7 +1373,8 @@ class Reader {
       node = this.mediaHome;
       focus = node.querySelector("[data-film-close]");
     }
-    this.root.scrollTop += rect(node).top - rect(this.root).top - 6;
+    // (the row of names stands over the article's top, never over the game above it; what the browser scrolls to by itself: `scroll-padding`, reading.css)
+    this.root.scrollTop += rect(node).top - rect(this.root).top - 6 - (this.articleEl.contains(node) && this.jump?.offsetHeight || 0);
     if (focus) focus.focus({ preventScroll: true });
     return node;
   }
