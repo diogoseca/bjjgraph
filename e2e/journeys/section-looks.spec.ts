@@ -224,4 +224,15 @@ test.describe("the front page, 390x664", () => {
     await page.evaluate(() => (window as W).__neural._sectionsLook.choose("new", "settings")); await page.goBack({ waitUntil: "commit" }); await stands(); expect(new URL(page.url()).search, "premise: the word is back in the bar").toContain("sections=accordion")
     await page.reload({ waitUntil: "commit" }); await stands(); await pressStart(page); await expect(way).toBeVisible({ timeout: 45_000 }); await expect(way, "the later choice stands").toHaveAttribute("data-sections", "new")
   })
+  test("14. while it waits the dashboard has the choice, and a word in its address is kept from the first moment", async ({ page }) => {
+    await page.addInitScript(() => { (window as W).__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] } }); let held = false
+    await page.route("**/*", (r) => { const u = r.request().url(); return held && /\/app\/reader\.js/.test(u) || !/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u) ? r.abort() : r.continue().catch(() => {}) })
+    const way = page.locator('.ng-reader[data-reader-ready="true"]'), stands = () => expect(page.locator("#ng-open[data-on]"), "premise: the front page waits").toBeVisible({ timeout: 45_000 }), row = page.locator("[data-sections-look]")
+    const settings = () => page.evaluate(() => { const a = (window as W).__neural; if (a._sectionsLook) throw new Error("premise: the reader's file is not there yet"); return a.openSettings("reading") }), top = () => page.evaluate(() => { let y = 0; for (let e = document.querySelector("[data-section-settings]") as HTMLElement | null; e; e = e.offsetParent as HTMLElement | null) y += e.offsetTop; return y })
+    // (`top`: its place in the layout, which the dashboard's own sliding in does not touch)
+    await page.goto("/", { waitUntil: "commit" }); await stands(); await settings(); await expect(page.locator("[data-section-settings]")).toBeVisible(); await expect(row.locator("button"), "the row stands with the boxes, from the first").toHaveText(["Original", "Accordion", "New"], { timeout: 100 }); const y = await top()
+    await expect(row.locator("[aria-pressed=true]"), "and says what one has").toHaveText("Original"); expect(await top(), "nothing under it has moved").toBe(y)
+    await row.locator("button", { hasText: "Accordion" }).tap(); await expect(row.locator("[aria-pressed=true]")).toHaveText("Accordion"); await page.goto(PLACE, { waitUntil: "commit" }); await expect(way, "chosen there, kept").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 })
+    held = true; await page.goto("/?sections=new", { waitUntil: "commit" }); await stands(); held = false; await page.goto(PLACE, { waitUntil: "commit" }); await expect(way, "left before the reader's file was there").toHaveAttribute("data-sections", "new", { timeout: 45_000 })
+  })
 })

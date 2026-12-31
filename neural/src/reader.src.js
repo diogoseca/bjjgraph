@@ -7,7 +7,8 @@
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
 import { ngIntroMet } from "./intro-draw.src.js";
-import { SectionsLook } from "./sections-look.src.js";
+import { sectionsLook } from "./sections-look.src.js";
+export { sectionsLook };   // (for the dashboard, which can be opened before a reader is: settings-ui.src.js)
 import { sectionLine } from "./section-line.src.js";
 import { ngIntroWanted } from "./intro-ask.src.js";
 import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps, NG_EDGE_MS } from "./meter.src.js";
@@ -177,7 +178,7 @@ export async function installReader(app) {
   // poison the camera's tighten-only band cache before the CSS arrives.
   if (!await app._ensureReadCSS()) throw new Error("Reading styles could not be loaded.");
   if (app._reader || app.__ngDestroyed) return;
-  app._sectionsLook = new SectionsLook(app);
+  sectionsLook(app);
   const reader = app._reader = new Reader(app);
   app._readerFailed = false;
   // Game intent is explicit. Restoring a layer, closing Browse or leaving Focus is

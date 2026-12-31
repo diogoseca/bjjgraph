@@ -3,6 +3,7 @@
 //   3. the word leaves the address: the rest of it, its state and the number of entries stay   4. `auto` gives the choice back
 //   5. any other word does nothing at all   6. the reader's file comes after the app has pushed another address: the word still counts, once
 //   6b. the front page keeps its address and gives it back: a reload or a step back does not take the same word in over a later choice
+//   6c. the front page left before the reader's file was there: the next page takes the word in, once, and only one opened afresh
 //   7. a storage that refuses, forgets or is damaged   8. the switch   9. one module names the key, and git sees the file
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -79,6 +80,20 @@ test("6b. a page that kept its address: the same word is not taken in a second t
   }
 });
 
+test("6c. left before the reader's file was there: the next page takes the word in, once, and only one opened afresh", () => {
+  const line = /^try \{ .*bjj_sections_asked.*$/m.exec(readFileSync(new URL("app.src.jsx", SRC), "utf8")); assert.ok(line, "the app notes the word as it starts");
+  const starts = (b, href, type = 0) => { const s = { set bjj_sections_asked(v) { b.store.setItem("bjj_sections_asked", String(v)); } }, at = new URL(href, "https://site.test"); new Function("location", "performance", "localStorage", line[0])(at, { navigation: { type } }, s); };
+  const b = browser(), asked = () => b.store.getItem("bjj_sections_asked");
+  starts(b, "/Positions/Mount/Top?a=1"); assert.equal(asked(), null, "an address without the word leaves nothing");
+  starts(b, "/?sections=new"); assert.ok(asked(), "kept at once"); const p = b.page("/Positions/Mount/Top"); assert.equal(p.look.look(), "new"); assert.equal(asked(), null, "and gone once it is taken in"); assert.deepEqual(p.writes, []);
+  p.look.choose("original", "settings"); assert.equal(b.page("/").look.look(), "original", "once");
+  starts(b, "/?sections=new"); assert.equal(b.page("/").look.look(), "new", "opened afresh, the same word counts again"); b.page("/").look.choose("original", "settings");
+  starts(b, "/?sections=new"); assert.equal(b.page("/Positions/Mount/Top", { type: "back_forward" }).look.look(), "new", "also where the next page is a step back"); b.page("/").look.choose("original", "settings");
+  for (const type of [1, 2]) { starts(b, "/?sections=new", type); assert.equal(asked(), null, "a reload or a step back is no new opening"); }
+  starts(b, "/?code=a1&sections=accordion&state=b2#access_token=c3"); assert.equal(asked(), "&sections=accordion", "the word alone, nothing else of an address"); assert.equal(b.page("/").look.look(), "accordion"); b.page("/").look.choose("original", "settings");
+  starts(b, "/?sections=other"); assert.equal(b.page("/").look.look(), "original", "any other word does nothing"); assert.equal(asked(), null);
+});
+
 test("7. a storage that refuses, forgets or is damaged", () => {
   const no = { getItem() { throw new Error("no"); }, setItem() { throw new Error("no"); } }, p = browser().page("/?sections=accordion", { localStorage: no });
   assert.equal(p.look.look(), "accordion", "the page that asked still gets it"); assert.equal(p.writes.length, 1);
@@ -97,7 +112,7 @@ test("8. the switch: while it says `today` nobody meets another look unasked, an
 
 test("9. one module names the key, and git sees the file", () => {
   const files = readdirSync(SRC).filter((f) => /\.src\.jsx?$/.test(f)); assert.ok(files.length > 20, "the sources were read");
-  assert.deepEqual(files.filter((f) => /bjj_sections/.test(readFileSync(new URL(f, SRC), "utf8"))), ["sections-look.src.js"]);
+  assert.deepEqual(files.filter((f) => /bjj_sections\b/.test(readFileSync(new URL(f, SRC), "utf8"))), ["sections-look.src.js"]);
   let ignored = true; try { execFileSync("git", ["check-ignore", "-q", "neural/src/sections-look.src.js"], { cwd: new URL("..", import.meta.url) }); } catch (e) { ignored = e.status !== 1; }
   assert.equal(ignored, false);
 });

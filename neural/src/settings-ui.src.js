@@ -603,13 +603,14 @@ renderSettings() {
       // #372's review D2), as the section's own reopen does.
       // HOW THEY CLOSE (v1.438.0, sections-look.src.js): the same choice an address makes, for whoever looks for it here. The page behind follows at
       // once; which kinds are closed is the boxes' below, and stays as it is.
-      const L = this._sectionsLook;
-      if (L) {
-        const r = words(el("div", "ng-set-row side stack"), "How sections close", "Original: the cross takes it away. Accordion: its name stays, and a press opens it. New: the name says what is inside, and on a phone the lists start closed.");
-        const s = el("div", "ng-set-seg ng-set-ctl"), now = L.look(); s.setAttribute("data-sections-look", "");
-        for (const [name, v] of [["Original", "original"], ["Accordion", "accordion"], ["New", "new"]]) { const b = this.segBtn(name, now === v, false, () => { L.choose(v, "settings"); this._reader?.relook(); this.renderSettings(); }); b.setAttribute("aria-pressed", now === v); s.appendChild(b); }
-        r.appendChild(s); sec.appendChild(r);
-      }
+      // The look is the reader's file, which a front page that waits has not asked for yet: the row stands from the first, and says what one has as soon as
+      // the file is there; a press before that waits for it.
+      const L = this._sectionsLook, file = import(this._appAsset("reader.js")).then((m) => m.sectionsLook(this)).catch(() => L);
+      const r = words(el("div", "ng-set-row side stack"), "How sections close", "Original: the cross takes it away. Accordion: its name stays, and a press opens it. New: the name says what is inside, and on a phone the lists start closed.");
+      const s = el("div", "ng-set-seg ng-set-ctl"), now = L?.look(); s.setAttribute("data-sections-look", "");
+      for (const [name, v] of [["Original", "original"], ["Accordion", "accordion"], ["New", "new"]]) { const b = this.segBtn(name, now === v, false, () => file.then((look) => { look?.choose(v, "settings"); this._reader?.relook(); this.renderSettings(); })); b.setAttribute("aria-pressed", now === v); s.appendChild(b); }
+      r.appendChild(s); sec.appendChild(r);
+      if (!L) file.then((look) => { if (look && r.isConnected) this.renderSettings(); });   // (no file: the row says nothing, and a press does nothing)
       const grid = el("div", "ng-set-arts");
       grid.setAttribute("data-section-settings", "");
       for (const [type, title] of SECTION_TYPES) {

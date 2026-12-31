@@ -11,6 +11,8 @@
 // roll on the front page has pushed another address: the one this page was opened with is read then, once a page (`TAKEN`), so that a second app
 // in the same page (a sign-in) does not take it in again over a later choice. The front page keeps the address it was opened with and has it again
 // after Back: a reload there, or a step back to it, does not take in a second time the word this browser took last (`a`). Opened afresh it counts.
+// The front page can wait for minutes before it needs the reader's file, and be left before: the app notes an address with a word in it as it starts
+// (`NG_SECTIONS_ASKED`, app.src.jsx, not on a reload or a step back), and whichever page has this file first takes it in and away.
 //
 // THE KEY, `bjj_sections`: a plain browser key: `w` the word, `t` its time, `a` the last word an address brought, `o` an account has it, `g` and `c`
 // the test's (all below). Never in the saved progress, where a guest's choice would make
@@ -27,7 +29,7 @@
 // THE TEST: two groups, equal shares, `today` (original) and `new`, while `NG_SECTIONS_WINNER` is empty. A group's name there ends it: everybody who has
 // not chosen gets that look from then on, and nothing is drawn or counted. Only for a browser where nobody has chosen, `auto` included, nor the
 // account that is signed in; the accordion is no group. It has nothing to do with the introduction's own draw (intro-draw.src.js): another key, another
-// throw. The key's `g` is thrown when an article is first dressed, before a section is on the page, so its first frame is the right one and
+// throw. The key's `g` is thrown when an article is first dressed (or the dashboard's row is opened), before a section is on the page, so its first frame is the right one and
 // the next page's the same; a key that cannot be written and read back draws nobody, who gets today's.
 //   DRAWN is a browser only once a section is on its screen (`seen`, the reader's `seeSection`), in the look of its group: `c`, whether that could be counted:
 //   0 no statistics, 1 handed to a library not loaded yet, whose queue lives in this page alone, 2 taken by the library. Written before the event goes out.
@@ -41,6 +43,7 @@
 // Browser tests get `today` unless they ask: `window.__NG_SECTIONS__` runs the test on that page, whatever the switch says.
 // tests/sections_draw.test.mjs.
 export const NG_SECTIONS_KEY = "bjj_sections";
+export const NG_SECTIONS_ASKED = "bjj_sections_asked";
 export const NG_SECTIONS_SETTING = "articleSections";
 export const NG_SECTIONS_LOOKS = ["original", "accordion", "new"];
 export const NG_SECTIONS_GROUPS = ["today", "new"];
@@ -48,19 +51,19 @@ export const NG_SECTIONS_GROUPS = ["today", "new"];
 export const NG_SECTIONS_WINNER = "today";
 
 const TAKEN = new WeakSet();
-const wordOf = (href) => { const w = /[?&]sections=([^&]*)/.exec(new URL(href).search)?.[1]; return w === "auto" || NG_SECTIONS_LOOKS.includes(w) ? w : ""; };
+const wordOf = (href) => { const w = /^[^#]*[?&]sections=([^&#]*)/.exec(href)?.[1]; return w === "auto" || NG_SECTIONS_LOOKS.includes(w) ? w : ""; };
 
 export class SectionsLook {
   constructor(app, win = window, winner = win.__NG_SECTIONS__ ? "" : NG_SECTIONS_WINNER) {
-    this.app = app; this.win = win; this.winner = winner;
-    try { this.store = win.localStorage; } catch (e) { /* refused: the choice lives as long as the page */ }
+    this.app = app; this.win = win; this.winner = winner; let asked;
+    try { this.store = win.localStorage; asked = wordOf(this.store.getItem(NG_SECTIONS_ASKED)); this.store.removeItem(NG_SECTIONS_ASKED); } catch (e) { /* refused: the choice lives as long as the page */ }
     try {
       const url = new URL(win.location.href), here = wordOf(url.href);
-      const nav = win.performance.getEntriesByType("navigation")[0], word = here || !TAKEN.has(win) && wordOf(nav.name);
+      const nav = win.performance.getEntriesByType("navigation")[0], word = here || asked || !TAKEN.has(win) && wordOf(nav.name);
       TAKEN.add(win);
       // (by hand: `searchParams` would write the rest of the query anew)
       if (here) win.history.replaceState(win.history.state, "", url.pathname + url.search.replace(/([?&])sections=[^&]*(&|$)/, (_, lead, more) => more && lead) + url.hash);
-      if (word && (nav?.type === "navigate" || this.read().a !== word)) this.choose(word, "address");
+      if (word && (asked || nav?.type === "navigate" || this.read().a !== word)) this.choose(word, "address");
     } catch (e) { /* the page as it is */ }
     this.give();
   }
@@ -119,3 +122,5 @@ export class SectionsLook {
     try { this.win.posthog.register({ sections: v.g, ...((v.w || this.app.get(NG_SECTIONS_SETTING)) && { sections_own: true }) }); } catch (e) { /* as above */ }
   }
 }
+/** The one of this page, made by whoever needs it first: the reader as it is installed, or the dashboard before there is one. */
+export const sectionsLook = (app) => app._sectionsLook ||= new SectionsLook(app);
