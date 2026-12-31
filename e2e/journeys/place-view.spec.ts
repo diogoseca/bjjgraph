@@ -20,7 +20,7 @@ type Opts = { path?: string; file?: "never" | Promise<unknown>; odds?: Promise<u
 async function open(page: Page, { path = PLACE, file, odds, settle = true }: Opts = {}) {
   await page.addInitScript(() => {
     const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
-    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) { const K = a._dims?.K, n = a.nodes?.[a.focusIdx]; S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw, K ? K.reduce((s: number, v: number) => s + v, 0) / K.length : 1, a._dims ? a._dims.line : 1, a.focusIdx, n ? Math.abs(n.x - a.cam.cx) < a.cam.vw / 2 ? 1 : 0 : -1]) } requestAnimationFrame(look) }; requestAnimationFrame(look)
+    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) { const K = a._dims?.K, n = a.nodes?.[a.focusIdx]; S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw, K ? K.reduce((s: number, v: number, i: number) => s + v * (a._dangerSet && !a._dangerSet.has(i) ? a._fogLow : 1), 0) / K.length : 1, a._dims ? a._dims.line : 1, a.focusIdx, n ? Math.abs(n.x - a.cam.cx) < a.cam.vw / 2 ? 1 : 0 : -1]) } requestAnimationFrame(look) }; requestAnimationFrame(look)
   })
   await page.route("**/*", async (r) => {
     const u = r.request().url()
@@ -42,7 +42,7 @@ const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neu
 const table = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, ks = [...new Set<number>(a._optionCards.filter((c: W) => !c.opt.threat).map((c: W) => c.opt.action === "escape" ? c.opt.res : c.opt.idx))].filter((i) => i !== n.idx && i !== n.pi)
   const inside = ks.filter((i) => { const q = a.nodes[i], x = (q.x - a.cam.cx) * k + a.W / 2, y = (a._LY(q) - a.cam.cy) * k + a.H / 2; return x > 0 && x < a.W && y > 0 && y < a._readerBand().bottom })
   return { ks, K: ks.map((i) => a._dims?.K[i] ?? 1), inside: inside.length, named: inside.filter((i) => a._lastOptLabels?.includes(i)).length, counted: a._placeView?.(n)?.n as number | undefined, vw: a.cam.vw as number } })
-/** the frames since `from`: [time, camera x3, the map's mean strength, its lines', the place lit, whether that is in the picture] */
+/** the frames since `from`: [time, camera x3, the map's mean strength (a catch's own light in it), its lines', the place lit, whether that is in the picture] */
 const frames = (page: Page, from = 0) => page.evaluate((from) => (window as W).__cams.slice(from) as number[][], from)
 /** where the camera goes for the place, asked now */
 const goes = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], t = a.rollCamTarget(a.pairMid(n), false, n.idx); return [t.cx, t.cy, t.vw] as number[] })
@@ -145,6 +145,19 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
     await expect.poll(async () => await page.evaluate(() => { const s = (window as W).__neural._shot; return !s || s.home != null }) && await page.locator("[data-tech]").count() > 0, { message: "premise: it is over, and a hand is there", timeout: 60_000 }).toBe(true); await asleep(page)
     expect((await seen(page)).place, "premise: another place").not.toBe(rest.place); const f = await frames(page, from), full = Math.max(...f.map((q) => q[4])), lines = Math.max(...f.map((q) => q[5])); expect(f.length, "premise: the exchange was seen").toBeGreaterThan(60); expect(f.some((q) => q[7] === 0), "premise: the place left the picture on the way").toBe(true)
     expect(full, "NO FLASH: the mean strength of all balls, 1 is the whole map").toBeLessThan(0.45); expect(lines, "...and of the lines").toBeLessThan(0.5); expect((await seen(page)).rest, "dim at the next place").toBeLessThan(0.2)
+  })
+
+  // ...nor when it catches you: a catch dims the map in its own way, and between the two the map blinked dark at the one end and lit up at the other
+  test("NO FLASH: caught, and out of it: the strengths, frame by frame, from the press to the catch and on to the next place", async ({ page }) => {
+    const over = () => expect.poll(async () => await page.evaluate(() => { const a = (window as W).__neural, s = a._shot; return (!s || s.home != null) && !(a.pulse && !a.pulse.done) && !a._execution }) && await page.locator("[data-tech]").count() > 0, { message: "premise: it is over, and a hand is there", timeout: 60_000 }).toBe(true)
+    const press = (kind: string) => page.evaluate((kind) => { const a = (window as W).__neural, c = a._optionCards.find((c: W) => !c.opt.threat && (kind === "escape" ? c.opt.action === kind : a.nodes[c.opt.idx]?.ty === kind)); if (c) a._optPick(c.opt); return !!c }, kind), rig = (d: Record<string, number[]>) => page.evaluate((d) => { for (const [k, v] of Object.entries(d)) (window as W).__neural.rig(k, v) }, d)
+    const caught = () => page.evaluate(() => !!(window as W).__neural._dangerSet); let from = 0
+    // (which miss leads to a finish is the graph's: tried in turn)
+    for (const miss of [0.95, 0.55, 0.75, 0.35]) { if (from) await page.goto("about:blank"); await open(page, { path: "/Positions/Side-Control/Bottom" }); from = (await frames(page)).length; await rig({ resolve: [0.999], outcome: Array(6).fill(miss), "opp-finish": [0], "opp-sub-pick": [0] }); expect(await press("transitions"), "premise: a move to press").toBe(true); await page.waitForTimeout(1500); await over(); if (await caught()) break }
+    expect(await caught(), "premise: caught").toBe(true); const mid = (await frames(page)).length; await rig({ escape: [0], resolve: [0] }); expect(await press("escape"), "premise: a way out").toBe(true)
+    await expect.poll(caught, { message: "premise: out of it", timeout: 60_000 }).toBe(false); await page.waitForTimeout(1500); await over(); await asleep(page)
+    const f = await frames(page, from), say = (q: number[][]) => [Math.min(...q.map((v) => v[4])), Math.max(...q.map((v) => v[4]))]; expect(f.length, "premise: it was seen").toBeGreaterThan(100); const [a, b] = [say(f.slice(0, mid - from)), say(f.slice(mid - from))]; expect(b[1], "premise: the catch's own light, weaker than full, stronger than a place's").toBeGreaterThan(0.25)
+    expect(Math.min(a[0], b[0]), `the map blinks dark (${a}; ${b})`).toBeGreaterThan(0.12); expect(Math.max(a[1], b[1]), `NO FLASH (${a}; ${b})`).toBeLessThan(0.45); expect((await seen(page)).rest, "dim at the next place").toBeLessThan(0.2)
   })
 
   // the reader's finding 2: the drawer took the ball of the place itself, and as the place then counted as gone the whole map lit up

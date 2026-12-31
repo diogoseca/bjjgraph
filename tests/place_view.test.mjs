@@ -17,6 +17,7 @@
 //     looked at; the page's own move left out of its hand · the framing of a page whose hand is no hand
 //   the drawer (31 Dec): not reckoned with; its name's room not; the controls that go with its edge not
 //   between two places (31 Dec): not held during the exchange; the place that is on its way counted as gone; held at the round's end, or for a map drawn far out by hand
+//   caught (31 Dec): the strengths of the place before kept under the catch's own light; full, or the strengths of the place before, when it ends; held at the round's end
 //   a late file (31 Dec): takes the marks; dims
 //   the place's own name (in app.src.jsx): cut by the rounding of its room · written to 12 px from the window's edge where it is placed to 4
 // NOT RED, by the data alone: no room kept from balls beyond the picture's edge (the frame does; at no side of today's graph does it change a name).
@@ -292,6 +293,20 @@ test("NO FLASH: from the press until the next place stands framed the strengths 
   }
   // ...and what is full stays full: a map a hand has drawn far out keeps its light through the exchange, a round's end shows all of it
   const a = stand([1440, 900], "nogi"), n = slug(a, PLACE); at(a, n); frames(a); a._mapHand = 1; a.cam.vw = a.graphW * 0.7; frames(a); a._shot = null; frames(a); assert.ok(a._dims.K.every((v) => v === 1), "by hand, from afar"); a._mapHand = 0; at(a, n); frames(a); Object.assign(a, { _shot: {}, endZoom: 1, camTarget: { cx: a.gcx, cy: a.gcy, vw: a.graphW * 1.55 } }); Object.assign(a.cam, a.camTarget); frames(a); assert.ok(a._dims.K.every((v) => v === 1), "the round's end");
+});
+test("A CATCH has a light of its own (the rest at 0.3, from one frame to the next): the strengths hand over to it and take over from it, so that nothing on the way to the next place is brighter, or darker, than on either side", () => {
+  for (const size of [[390, 691], [1440, 900]]) for (const far of [0.3, 0.9]) {
+    const a = stand(size, "nogi"), n = slug(a, "half-guard/bottom"), h = slug(a, "closed-guard/bottom"), m = a.nodes.find((q) => q.id === "Submissions/Kimura/from-Guard/Defender"), sub = a.submissionNode(m); at(a, n); frames(a);
+    sub.cal.defenses ||= JSON.parse(readFileSync(resolve(HERE, `../source/quartz/static/neural/submission-details/${a.qhash(sub.t)}.json`), "utf8"))[sub.t].choices; const ks = [...new Set(a.submissionDefenses(m).map((e) => e.res))];
+    const drawn = (i) => a._dims.K[i] * (a._dangerSet && !a._dangerSet.has(i) ? a._fogLow : 1), all = [], step = (k, on) => { for (let i = 0; i < k; i++) { a._mdt = 1 / 60; a.now += 1 / 60; a._dims.wall = performance.now(); a._liftNow(); a.draw(); all.push([on, a.nodes.map((_, i) => drawn(i))]); } };
+    step(20, "before"); Object.assign(a, { focusIdx: m.idx, currentPos: m.idx, optionIdxs: ks, _dangerSet: new Set([m.idx, ...ks]) }); Object.assign(a.cam, { cx: m.x, cy: m.y, vw: a.graphW * far }); a.camTarget = { ...a.cam }; step(90, "caught");
+    Object.assign(a, { optionIdxs: [], _dangerSet: null }); step(42, "out of it"); at(a, h); a.camTarget = { ...a.cam }; step(90, "the next place");
+    const rest = a.nodes.filter((q) => [all[0], all.at(-1)].every(([, v]) => v[q.idx] < 0.2) && ![m.idx, m.pi, ...ks, ...ks.map((k) => a.nodes[k].pi)].includes(q.idx) && !a.adj[m.idx].includes(q.idx) && !a.adj[m.pi].includes(q.idx)); assert.ok(rest.length > 1000, "premise: balls that are the rest all along: " + rest.length);
+    assert.ok(all.filter(([on]) => on === "caught").at(-1)[1][rest[0].idx] > 0.28, "premise: the catch's own light");
+    for (const [on, v] of all) { const hi = Math.max(...rest.map((q) => v[q.idx])), lo = Math.min(...rest.map((q) => v[q.idx])); assert.ok(hi < 0.32, `${size}, the map ${far} wide, ${on}: the rest lights up to ${hi.toFixed(2)}`); assert.ok(lo > 0.12, `${size}, the map ${far} wide, ${on}: the rest goes out, ${lo.toFixed(2)}`); if (on === "out of it") assert.ok(ks.every((k) => v[k] > 0.98), `${on}: the ways out stay full`); }
+    // ...and a round that ends there shows the whole map
+    Object.assign(a, { focusIdx: m.idx, currentPos: m.idx, optionIdxs: ks, _dangerSet: new Set([m.idx, ...ks]) }); step(30, ""); Object.assign(a, { _dangerSet: null, endZoom: 1, camTarget: { cx: a.gcx, cy: a.gcy, vw: a.graphW * 1.55 } }); Object.assign(a.cam, a.camTarget); step(120, ""); assert.ok(a._dims.K.every((v) => v === 1), "the round's end");
+  }
 });
 test("A FILE THAT COMES LATE takes nothing away: names, marks and strengths are what they were until the next place, or until a hand moves the map", async () => {
   const { installEdgeLine } = await import(pathToFileURL(process.env.EDGE_LINE_FILE ? resolve(process.env.EDGE_LINE_FILE) : resolve(HERE, "../neural/src/edge-line.src.js")));

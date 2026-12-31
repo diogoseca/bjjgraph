@@ -177,13 +177,21 @@ export function installPlaceView(app) {
     const dt = Math.max(wall - C.wall, game - C.game); C.wall = wall; C.game = game;
     // THE STRENGTHS HOLD WHILE THE GAME IS ON ITS WAY: from the press until the place it ends at is the one you stand on (`_shot`, app.src.jsx), and on any other way there
     // until it comes into the picture, if that is where the camera goes. The place left is out of the picture long before that, and the map lit up between any two places
-    const s = app._shot, going = s && s.home !== f && !app.endZoom && (s.home == null || app.now < s.until);
+    // A CATCH HAS A LIGHT OF ITS OWN (`_dangerSet`: draw() holds the rest at 0.3, from one frame to the next). Under it the strengths go to full, or both would dim; what the
+    // frame shows goes over from the one to the other unbroken: without it the map blinked dark as you were caught, and lit up as you got out, until the next place
+    const s = app._shot, danger = app._dangerSet, was = C.danger;
+    if (danger !== was) {
+      const by = (set, i) => set && !set.has(i) ? 0.3 : 1; C.danger = danger;
+      for (let i = 0; i < N; i++) { const q = by(was, i) / by(danger, i); if (q !== 1) C.K[i] = Math.min(1, C.K[i] * q); }
+      if (was && !danger) { C.on = !!C.T; C.left = { at: f, until: app.now + 1.5 }; }
+    }
+    const left = C.left, going = !app.endZoom && (s && s.home !== f && (s.home == null || app.now < s.until) || left?.at === f && app.now < left.until && !app._mapHand);
     if (!app.pulse || app.pulse.done) {
       const sees = (c) => { const k = app.W / c.vw, x = (n.x - c.cx) * k + app.W / 2, y = (LY(n) - c.cy) * k + app.H / 2; return c.vw < app.graphW * 0.6 && x > app._paneLayout().left && x < app.W && y > 0 && y < app.H; };
-      const lit = !n || !app.adj || app._focusIdxSet?.size || app._dangerSet || app._pathDim || app._lightOf() || !app._mapHand && f === late, here = !lit && !going && sees(app.cam);
+      const lit = !n || !app.adj || app._focusIdxSet?.size || danger || app._pathDim || app._lightOf() || !app._mapHand && f === late, here = !lit && !going && sees(app.cam);
       if (lit || !going && !here && (app._mapHand || !app.camTarget || !sees(app.camTarget))) C.on = false; else if (here) C.on = true;
       const key = [f, app.currentPos, app._giMode, app.optionIdxs].join();
-      if (here && C.key !== key) {
+      if ((here || danger && n) && C.key !== key) {
         const T = C.T = new Float32Array(N).fill(DIM[1]), pr = n.pi >= 0 ? app.nodes[n.pi] : null, place = n.ty === "positions", p = seat(); C.key = key;
         for (const a of [n, pr]) if (a) for (const k of app.adj[a.idx]) if (app._way(k, f) > 0 || (!place || a === pr) && app._way(a.idx, k) > 0) T[k] = DIM[0];
         // (where nothing is on the table, on a move's page: the places it can lead to)
@@ -195,7 +203,7 @@ export function installPlaceView(app) {
     // (what is pointed at, and a move's path, is on its way to full, and there: dimmed again in every frame and set back at its end, it kept the map awake. And
     // both the balls and the lines arrive, by what THIS frame draws: what comes ever nearer is another picture an hour later, and with 0.004 to go the map of a
     // slow machine slept a frame before the last)
-    const r = app._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), { K } = C, T = C.on && C.T, L = T ? DIM[2] : 1, to = (v, t) => (v += (t - v) * r, Math.abs(t - v) < 0.01 ? t : v), full = [app._hover?.idx, ...(app.pulse?.path || []), ...(going && s.ids || [])]; C.line = to(C.line, L); let far = Math.abs(L - C.line);
+    const r = app._reducedMotion() ? 1 : 1 - Math.exp(-dt / 160), { K } = C, T = C.on && C.T, L = T ? DIM[2] : 1, to = (v, t) => (v += (t - v) * r, Math.abs(t - v) < 0.01 ? t : v), full = [app._hover?.idx, ...(app.pulse?.path || []), ...(going && s?.ids || [])]; C.line = to(C.line, L); let far = Math.abs(L - C.line);
     for (let i = 0; i < N; i++) { const t = !T ? 1 : T[i] < 1 && full.includes(i) ? 1 : T[i]; if (K[i] !== t) { K[i] = to(K[i], t); far = Math.max(far, Math.abs(t - K[i])); } }
     if (far > 0.004) app._live("calm");
     for (const i of full) if (i >= 0 && K[i] < 1) K[i] = 1;

@@ -1767,7 +1767,12 @@ export const controls = [
   ['place-under-the-drawer', 'place-view.spec.ts', '1440x900 DRAWER at 1440x900',
     [['y=a?0:t.sbOffset()/2', 'y=0']], 'the drawer open: the place is whole', null, 'place-view.js'],
   ['place-map-flashes-between-two-places', 'place-view.spec.ts', '390x691 NO FLASH: .* \\(it works\\)',
-    [['a=f&&f.home!==o&&', 'a=!1&&'], ['(t._mapHand||!t.camTarget||!d(t.camTarget))', '!0']], 'NO FLASH: the mean strength', null, 'place-view.js'],
+    [['(a&&a.home!==o&&(', '(!1&&('], ['(t._mapHand||!t.camTarget||!m(t.camTarget))', '!0']], 'NO FLASH: the mean strength', null, 'place-view.js'],
+  // (caught: the app dims the rest by itself from one frame to the next, and the strengths have to go over into that and out of it)
+  ['place-catch-ends-in-the-light', 'place-view.spec.ts', '390x691 NO FLASH: caught, and out of it',
+    [['r.K[w]=Math.min(1,r.K[w]*P)', 'r.K[w]=Math.min(1,r.K[w]*Math.max(1,P))']], 'NO FLASH (', null, 'place-view.js'],
+  ['place-catch-begins-in-the-dark', 'place-view.spec.ts', '390x691 NO FLASH: caught, and out of it',
+    [['r.K[w]=Math.min(1,r.K[w]*P)', 'r.K[w]=Math.min(r.K[w],r.K[w]*P)']], 'the map blinks dark', null, 'place-view.js'],
   ['place-late-file-takes-the-marks', 'place-view.spec.ts', '1440x900 FILE:',
     [['t._unmarked=()=>!t._mapHand&&t.focusIdx!==Y', 't._unmarked=()=>!t._mapHand']], 'LATE: names, marks and strengths', null, 'place-view.js'],
   ['place-late-file-dims', 'place-view.spec.ts', '390x691 FILE:',
