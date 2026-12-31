@@ -9,7 +9,9 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { SectionsLook, NG_SECTIONS_KEY as KEY, NG_SECTIONS_SETTING as SETTING, NG_SECTIONS_WINNER } from "../neural/src/sections-look.src.js";
 
-function memory(init = {}) { const rows = new Map(Object.entries(init)); return { rows, getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => { rows.set(k, String(v)); } }; }
+function memory(init = {}) { const rows = new Map(Object.entries(init)); return { rows, getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => { rows.set(k, String(v)); }, removeItem: (k) => { rows.delete(k); } }; }
+// a step at every look, so that nothing here happens at the same moment
+let clock = 1795500000000; Date.now = () => ++clock;
 /** The statistics as the page has them: a library, or the queue that stands in for it until `land` */
 function library(loaded = true, out = false) {
   const sent = [], marks = {}, waiting = [];
@@ -18,8 +20,10 @@ function library(loaded = true, out = false) {
 }
 /** A page of a browser. `throws`: what the app's dice give, in turn. */
 function page(store, { href = "/Positions/Mount/Top", lib = library(), throws = [0.9], winner = "", settings = {}, width = 390, robot = false, locks, asks, user } = {}) {
-  const tags = [], told = [], app = { settings, _settingsAt: Object.fromEntries(Object.keys(settings).map((k) => [k, 5])), _authUserId: user, _progressOwner: { kind: user ? "account" : "guest" }, get(k, d) { return this.settings[k] ?? d; }, set(k, v) { this.settings[k] = v; this._settingsAt[k] = Date.now(); },
+  const tags = [], told = [], app = { settings, _settingsAt: Object.fromEntries(Object.keys(settings).map((k) => [k, 5])), _authUserId: user, _progressOwner: { kind: user ? "account" : "guest", id: user }, get(k, d) { return this.settings[k] ?? d; }, set(k, v) { this.settings[k] = v; this._settingsAt[k] = Date.now(); },
     rng(tag) { tags.push(tag); return throws[(tags.length - 1) % throws.length]; }, isTest: () => robot, track: (n, p) => { told.push([n, p]); }, _saveProgress() {} };
+  // a word in the address, as the app's start leaves it (tests/sections_look.test.mjs runs the real lines)
+  if (/[?]sections=/.test(href)) store.setItem("bjj_sections_asked", Date.now() + href.slice(1) + " " + (user || ""));
   const win = { location: { href: "https://site.test" + href }, localStorage: store, innerWidth: width, NG_APP_VERSION: "1.2.3", posthog: lib?.ph, navigator: { webdriver: robot, locks }, performance: { getEntriesByType: () => [] }, history: { state: null, replaceState() {} }, __NG_SECTIONS__: asks };
   return { look: winner == null ? new SectionsLook(app, win) : new SectionsLook(app, win, winner), app, win, lib, tags, told };
 }

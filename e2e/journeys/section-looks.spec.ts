@@ -1,6 +1,7 @@
 import { test, expect, type Page } from "@playwright/test"
 import { journey } from "../dsl"
 import { pressStart } from "../front-page"
+import { installNeuralAuthSDK } from "../fixtures/neural-auth-sdk"
 
 /**
  * THE THREE WAYS A SECTION CLOSES (v1.438.0; neural/src/sections-look.src.js says which, reader.src.js draws them). `original` is every other journey's: a browser under
@@ -15,6 +16,8 @@ import { pressStart } from "../front-page"
  *              12. with nothing chosen, nothing of the looks that fold is worn: no cross is turned   13. on a phone, in `new`, whatever goes to a place in the text (an
  *              address, a link, the browser itself) puts it under the row of names, never behind it   14. the front page while it waits: the choice is in the dashboard,
  *              and a word in its address is kept from the first moment   15. a closed Outcomes head says each result once, with all its places together
+ *              16. two tabs: a word that waits in one does not beat a later choice in the other   17. two accounts: a word in the address of one's page
+ *              does not reach the one that signs in after it, on the page or in the account
  *   dashboard  10. the same choice is a row beside the sections' boxes: the page behind follows at once, at the section one was reading, the choice is kept, and which
  *              kinds are closed is not touched; a box says what the page shows, also of a list that starts closed
  */
@@ -243,5 +246,41 @@ test.describe("the front page, 390x664", () => {
     await expect(row.locator("[aria-pressed=true]"), "and says what one has").toHaveText("Original"); expect(await top(), "nothing under it has moved").toBe(y)
     await row.locator("button", { hasText: "Accordion" }).tap(); await expect(row.locator("[aria-pressed=true]")).toHaveText("Accordion"); await page.goto(PLACE, { waitUntil: "commit" }); await expect(way, "chosen there, kept").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 })
     held = true; await page.goto("/?sections=new", { waitUntil: "commit" }); await stands(); held = false; await page.goto(PLACE, { waitUntil: "commit" }); await expect(way, "left before the reader's file was there").toHaveAttribute("data-sections", "new", { timeout: 45_000 })
+  })
+  // The reader's file held back in a page (`waits`) until `comes()`: the front page then still has its word when something else is chosen
+  const held = async (page: Page) => {
+    let comes = () => {}; const there = new Promise<void>((r) => { comes = r }), waits = new Set<Page>(), context = page.context()
+    await context.addInitScript(() => { (window as W).__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] } })
+    await context.route("**/*", async (r) => {
+      const u = r.request().url(); if (!/^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(u)) return r.abort()
+      if (/\/app\/reader\.js/.test(u) && waits.has(r.request().frame().page())) await there; await r.continue().catch(() => {})
+    })
+    return { waits, comes: () => comes() }
+  }
+  const front = async (page: Page) => { await page.goto("/?sections=new", { waitUntil: "commit" }); await expect(page.locator("#ng-open[data-on]"), "premise: the front page waits").toBeVisible({ timeout: 45_000 }) }
+  const none = (page: Page) => page.evaluate(() => { if ((window as W).__neural._sectionsLook) throw new Error("premise: the reader's file is not there yet") })
+  const way = (page: Page) => page.locator('.ng-reader[data-reader-ready="true"]')
+
+  test("16. two tabs: a word that waits in one does not beat a later choice in the other", async ({ page }) => {
+    const file = await held(page); await page.goto(PLACE, { waitUntil: "commit" }); await expect(way(page), "premise: nothing chosen").toHaveAttribute("data-sections", "original", { timeout: 45_000 })
+    const other = await page.context().newPage(); file.waits.add(other); await front(other); await none(other)
+    await page.bringToFront(); await page.evaluate(() => (window as W).__neural._sectionsLook.choose("accordion", "settings")); await page.goto("/Transitions/Knee-Extraction", { waitUntil: "commit" })
+    await expect(way(page), "the later choice stands on that tab's next page").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 })
+    // the front page goes on by itself after its eight seconds
+    await other.bringToFront(); await none(other); file.comes(); await expect(way(other), "and in the tab that waited").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 })
+  })
+  test("17. two accounts: a word in the address of one's page does not reach the one that signs in after it", async ({ page }) => {
+    const file = await held(page); await installNeuralAuthSDK(page)
+    const signs = async (id: string | null) => {
+      await page.evaluate(async (id) => { const w = window as W; await w.__bjjAuth.ensureClientInitialized(); w.__authOwnerFixture.emit(id ? "SIGNED_IN" : "SIGNED_OUT", id) }, id)
+      await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [a?._progressOwner?.id || null, !!a?._progressLoaded, !!a?._pulled] }), { message: "premise: signed in or out", timeout: 30_000 }).toEqual([id, true, !!id])
+    }
+    const kept = (id: string) => page.evaluate((id) => (window as W).__authOwnerFixture.cloudOf(id)?.settings?.articleSections ?? null, id)
+    await page.goto("/", { waitUntil: "commit" }); await expect(page.locator("#ng-open[data-on]")).toBeVisible({ timeout: 45_000 }); await signs("one")
+    await page.evaluate(() => (window as W).__authOwnerFixture.seedCloud("two", { v: 2, settings: { articleSections: "accordion" }, settingsAt: { articleSections: Date.now() - 6e5 } }))
+    file.waits.add(page); await front(page); expect(await page.evaluate(() => (window as W).__neural._progressOwner.id), "premise: it is the first one's page").toBe("one"); await none(page)
+    await signs(null); await signs("two"); await none(page); expect(await kept("two"), "premise").toBe("accordion"); file.comes()
+    await expect(way(page), "the second one's own look").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 }); expect(await kept("two"), "and its account keeps what was chosen in it").toBe("accordion")
+    file.waits.clear(); await page.goto(PLACE, { waitUntil: "commit" }); await expect(way(page), "on the next page too").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 }); expect(await kept("two")).toBe("accordion")
   })
 })

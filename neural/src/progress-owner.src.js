@@ -1270,6 +1270,9 @@ export function ngProgressCreateHost({ storage, mount, hold, resolveUser }) {
       inst._progressOwnerStamp = { owner: boot.owner, epoch: boot.epoch };
       inst._progressBootBlob = boot.blob === null ? null : ngProgressClone(boot.blob);
       inst._progressLocalOnly = !!localOnly && ngProgressSameOwner(boot.owner, localOnly);
+      // WHOSE WORD AN ADDRESS BROUGHT (`?sections=`, noted by the app's first line, before anybody is known; sections-look.src.js takes it in): that of
+      // whoever the app starts as next, and it stays theirs. One signs out only where the app has started, so by then it has its owner
+      try { const asked = storage.getItem("bjj_sections_asked"); if (asked && !asked.includes(" ")) storage.setItem("bjj_sections_asked", asked + " " + (boot.owner.id || "")); } catch { /* refused: nothing is kept here at all */ }
     },
     mountFailed(inst) {
       if (inst !== app || inst.__ngDestroyed) return;

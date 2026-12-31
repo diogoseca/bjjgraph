@@ -152,10 +152,11 @@ const NG_LIGHT_IN_MS = 250, NG_LIGHT_OUT_MS = 400;
 //   settle   OPP1-R1 (the ruling): a reward notice held through his turn shows this long after the hand, or after his next
 //            exchange if he presses first
 const NG_SWEPT = 0.45;   // how long a roll's verdict stays on its gauge, in seconds
-// AN ADDRESS THAT SAYS HOW SECTIONS CLOSE (`?sections=…`, v1.438.0): the word, and nothing else of the address (a sign-in may come back with more in it), is noted
+// AN ADDRESS THAT SAYS HOW SECTIONS CLOSE (`?sections=…`, v1.438.0): the moment and the word, and nothing else of the address (a sign-in may come back with more in it), are noted
 // before anything else runs, for the reader's file to take in whenever it comes,
-// on this page or on the next (sections-look.src.js): the front page may be left long before it. Not on a reload or a step back, which open nothing afresh.
-try { const w = /[?&]sections=\w+/.exec(location.search); if (w && !performance.navigation.type) localStorage.bjj_sections_asked = w[0]; } catch (e) { /* refused: the page itself still takes it in */ }
+// on this page or on the next (sections-look.src.js): the front page may be left long before it. Whose word it is the owner's host adds as the app starts
+// (progress-owner.src.js, at its `bind`): it counts for nobody else, and only where nothing later has been chosen. Not on a reload or a step back, which open nothing afresh.
+try { const w = /[?&]sections=\w+/.exec(location.search); if (w && !performance.navigation.type) localStorage.bjj_sections_asked = Date.now() + w[0]; } catch (e) { /* refused: the page itself still takes it in */ }
 const NG_CHAIN = { in: 0.25, out: 0.6, leg: 1.0, calm: [34, 38, 34, 37], dim: 0.22, back: 0.45, settle: 1.2 };
 const NG_MAP_MARKS = { gold: { r: 240, g: 192, b: 90 }, goldA: 0.95, borderA: 0.87, line: 1, borderK: 0.32, borderMin: 1.2, borderMax: 2.2, inFrom: 2.4, inFull: 3.2 };
 // The videos row's fade, in units of the ONE token it is sized from: the card's side padding, measured

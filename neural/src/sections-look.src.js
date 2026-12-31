@@ -7,16 +7,16 @@
 //              tail starts closed for whoever has never closed or opened that kind
 //
 // CHOSEN BY AN ADDRESS, on any page: `?sections=original|accordion|new`, kept from then on, and `?sections=auto`, which gives the choice back.
-// The word is taken in once and leaves the address without an entry of its own. Any other word does nothing. The reader's file can come after a
-// roll on the front page has pushed another address: the one this page was opened with is read then, once a page (`TAKEN`), so that a second app
-// in the same page (a sign-in) does not take it in again over a later choice. The front page keeps the address it was opened with and has it again
-// after Back: a reload there, or a step back to it, does not take in a second time the word this browser took last (`a`). Opened afresh it counts.
-// The front page can wait for minutes before it needs the reader's file, and be left before: the app notes an address with a word in it as it starts
-// (`NG_SECTIONS_ASKED`, app.src.jsx, not on a reload or a step back), and whichever page has this file first takes it in and away.
+// The word is taken in once and leaves the address without an entry of its own. Any other word does nothing. The front page can wait for minutes
+// before it needs this file, push another address before, or be left: so the app notes the word as it starts, with its moment (`NG_SECTIONS_ASKED`,
+// app.src.jsx) and then whose it is (progress-owner.src.js, at its `bind`), and whichever page has this file first takes the note in and away. THE NOTE IS THE
+// ONLY WAY IN, and it counts for its owner alone, a guest included, and only where that owner has chosen nothing later: never for who signs in after
+// it, on that page or on another, nor over what was chosen meanwhile in another tab or on another device. It is made when an address is opened, not
+// by a reload or a step back, so the front page, which keeps its address, does not bring its word a second time. A note still without an owner is
+// that of a page just starting, and left for it. Where nothing can be stored there is no note: there the address itself counts, for its page.
 //
-// THE KEY, `bjj_sections`: a plain browser key: `w` the word, `t` its time, `a` the last word an address brought, `o` an account has it, `g` and `c`
-// the test's (all below). Never in the saved progress, where a guest's choice would make
-// this browser a returning player's and take the introduction away from it. WHICH KINDS are closed stays where it always was, in the settings
+// THE KEY, `bjj_sections`: a plain browser key: `w` the word, `t` its time, `o` an account has it, `g` and `c` the test's (all below).
+// Never in the saved progress, where a guest's choice would make this browser a returning player's and take the introduction away from it. WHICH KINDS are closed stays where it always was, in the settings
 // (`readerSection.<kind>`): nothing stored is rewritten, and one put away in `original` is closed in the two others and the other way about.
 // tests/sections_look.test.mjs.
 //
@@ -24,7 +24,8 @@
 // the later of the two, the browser's or the account's, is what one gets, from the next article on. What a GUEST chose goes, with its own time, into
 // the first account signed in to in this browser, once that account has been read (`give`), only where it is the later one, and into no second one
 // (`o`: it has an owner). An account's own word in the key is no other account's: signed in, one gets one's own or none, whichever is the later, and
-// only a guest after it goes on with it. tests/sections_account.test.mjs, against a cloud that already holds something.
+// only a guest after it goes on with it, for as long as it is a guest: one that chooses nothing and then makes an account has chosen nothing there
+// either, and gets what everybody gets. tests/sections_account.test.mjs, against a cloud that already holds something.
 //
 // THE TEST: two groups, equal shares, `today` (original) and `new`, while `NG_SECTIONS_WINNER` is empty. A group's name there ends it: everybody who has
 // not chosen gets that look from then on, and nothing is drawn or counted. Only for a browser where nobody has chosen, `auto` included, nor the
@@ -50,20 +51,21 @@ export const NG_SECTIONS_GROUPS = ["today", "new"];
 /** What everybody gets who has not chosen: `today` (the original) or `new`; empty while the test runs. */
 export const NG_SECTIONS_WINNER = "today";
 
-const TAKEN = new WeakSet();
 const wordOf = (href) => { const w = /^[^#]*[?&]sections=([^&#]*)/.exec(href)?.[1]; return w === "auto" || NG_SECTIONS_LOOKS.includes(w) ? w : ""; };
 
 export class SectionsLook {
   constructor(app, win = window, winner = win.__NG_SECTIONS__ ? "" : NG_SECTIONS_WINNER) {
-    this.app = app; this.win = win; this.winner = winner; let asked;
-    try { this.store = win.localStorage; asked = wordOf(this.store.getItem(NG_SECTIONS_ASKED)); this.store.removeItem(NG_SECTIONS_ASKED); } catch (e) { /* refused: the choice lives as long as the page */ }
+    this.app = app; this.win = win; this.winner = winner; let asked, note;
+    try {
+      this.store = win.localStorage; note = /^(\d+)(.+) (.*)$/.exec(asked = this.store.getItem(NG_SECTIONS_ASKED));
+      if (note) this.store.removeItem(NG_SECTIONS_ASKED);
+    } catch (e) { /* refused: the choice lives as long as the page */ }
     try {
       const url = new URL(win.location.href), here = wordOf(url.href);
-      const nav = win.performance.getEntriesByType("navigation")[0], word = here || asked || !TAKEN.has(win) && wordOf(nav.name);
-      TAKEN.add(win);
       // (by hand: `searchParams` would write the rest of the query anew)
       if (here) win.history.replaceState(win.history.state, "", url.pathname + url.search.replace(/([?&])sections=[^&]*(&|$)/, (_, lead, more) => more && lead) + url.hash);
-      if (word && (asked || nav?.type === "navigate" || this.read().a !== word)) this.choose(word, "address");
+      const word = note ? note[3] === (app._progressOwner?.id || "") && +note[1] > this.chosen() && wordOf(note[2]) : !asked && here && !this.holds() && here;
+      if (word) this.choose(word, "address", note ? +note[1] : Date.now());
     } catch (e) { /* the page as it is */ }
     this.give();
   }
@@ -74,10 +76,9 @@ export class SectionsLook {
   }
   /** True when it was kept. */
   write(v) { this.kept = v; try { const s = JSON.stringify(v); this.store.setItem(NG_SECTIONS_KEY, s); return this.store.getItem(NG_SECTIONS_KEY) === s; } catch (e) { return false; } }
-  choose(word, how) {
-    const a = this.app, own = +this.own();
-    const v = { ...this.read(), w: word, t: Date.now(), o: own, ...(how === "address" && { a: word }) }; this.write(v);
-    if (own) a.set(NG_SECTIONS_SETTING, word);
+  choose(word, how, t = Date.now()) {
+    const a = this.app, v = { ...this.read(), w: word, t, o: +this.own() }; this.write(v);
+    if (v.o) this.put(v);
     this.carry(v); a.track("neural_sections_chosen", { to: word, how, group: v.c == null ? "" : v.g });
   }
   /** A guest's choice, into the account just read. Called after every pull (app.src.jsx) and as the reader's file comes, which may be later. */
@@ -86,8 +87,14 @@ export class SectionsLook {
     if (!v.w || v.o || !a._pulled || a._pulledUserId !== a._authUserId) return;
     this.write({ ...v, o: 1 });
     if (at[NG_SECTIONS_SETTING] >= v.t) return;
-    a.settings[NG_SECTIONS_SETTING] = v.w; a._settingsAt = { ...at, [NG_SECTIONS_SETTING]: v.t }; a._saveProgress();
+    this.put(v);
   }
+  /** Into the account, as chosen when it was chosen (`set` would say now). */
+  put(v) { const a = this.app; (a.settings ||= {})[NG_SECTIONS_SETTING] = v.w; a._settingsAt = { ...a._settingsAt, [NG_SECTIONS_SETTING]: v.t }; a._saveProgress(); }
+  /** Whether anything can be kept here at all. Asked only where an address has a word and no note was found. */
+  holds() { try { const s = this.store, k = NG_SECTIONS_ASKED; s.setItem(k, 1); const kept = s.getItem(k); s.removeItem(k); return kept; } catch (e) { return ""; } }
+  /** When whoever is here last chose, 0 for never. */
+  chosen() { const v = this.read(); return (this.own() ? this.app._settingsAt?.[NG_SECTIONS_SETTING] : !v.o && v.t) || 0; }
   /** The progress on this page is an account's (known from its first moment, before the sign-in has answered). */
   own() { return this.app._progressOwner?.kind === "account"; }
   look() {

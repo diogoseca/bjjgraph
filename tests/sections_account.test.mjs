@@ -121,7 +121,7 @@ test('7. the reader comes after the pull: a guest\'s choice still gets there', (
 }));
 
 test('8. a guest\'s choice alone makes no saved progress', () => run(async ({ flush }) => {
-  const G = device(new Map()); await G.boot(); const before = [...G.mem.rows.keys()].filter(k => k !== NG_SECTIONS_KEY).map(k => k + G.mem.rows.get(k)); reader(G, '/?sections=new'); await flush();
+  const mem = memory(); opened(mem, '/?sections=new'); const G = device(new Map(), mem); await G.boot(); const before = [...G.mem.rows.keys()].filter(k => k !== 'bjj_sections_asked').map(k => k + G.mem.rows.get(k)); reader(G, '/?sections=new'); await flush();
   assert.equal(G.get()._sectionsLook.look(), 'new'); assert.equal(G.get().settings[NG_SECTIONS_SETTING], undefined); assert.deepEqual([...G.mem.rows.keys()].filter(k => k !== NG_SECTIONS_KEY).map(k => k + G.mem.rows.get(k)), before);
 }));
 
@@ -146,5 +146,33 @@ test('10. a second account in the same browser gets its own choice, or none, nev
     const G = device(cloud, S.mem); await G.boot(); reader(G); assert.equal(G.get()._progressOwner.kind, 'guest', 'premise: signed out'); assert.equal(G.get()._sectionsLook.look(), 'new', 'a guest goes on with the last word chosen in this browser');
     G.switchTo(ACCOUNT); reader(G); assert.equal(G.get()._sectionsLook.look(), 'new', 'the first one back again: at once'); await flush(); await sync(G, flush); assert.equal(G.get()._sectionsLook.look(), 'new');
     assert.deepEqual([inCloud(cloud)[0], inCloud(cloud, 'B2')[0]], ['new', 'accordion'], 'neither account was written over');
+  }
+}));
+
+// A PAGE OPENED BY AN ADDRESS WITH A WORD IN IT, as far as the front page that waits: the app's own first line, then its start as whoever is signed in. No reader yet
+const FIRST = /^try \{ .*bjj_sections_asked.*$/m.exec(source)[0];
+const opened = (mem, href) => { const at = new URL(href, 'https://site.test'); new Function('location', 'performance', 'localStorage', FIRST)(at, { navigation: { type: 0 } }, { set bjj_sections_asked(v) { mem.setItem('bjj_sections_asked', v); } }); };
+const start = async (cloud, mem, id, answers = true) => { const d = device(cloud, mem); if (id) d.setIdentity({ id, email: id + '@example.invalid' }); await d.boot(); if (id && answers) d.switchTo(id); return d; };
+const reads = async (d, flush, href) => { reader(d, href); await flush(); await sync(d, flush); return d.get()._sectionsLook.look(); };
+
+test('11. a word in an address is that of whoever opened it: nobody who signs in after gets it, in this page or on the next', () => run(async ({ flush, tick }) => {
+  for (const who of [ACCOUNT, null]) for (const here of [true, false]) {
+    const name = (who ? 'an account' : 'a guest') + (here ? ', the same page' : ', the next page') + ': ', cloud = new Map(), E = await start(cloud, memory(), 'B2'); await sync(E, flush); reader(E).choose('accordion'); await flush(); tick(); const was = inCloud(cloud, 'B2'); assert.equal(was[0], 'accordion', 'premise: chosen, in the account');
+    for (const [id, gets] of [['B2', 'accordion'], ['C3', 'original']]) {
+      const mem = memory(); opened(mem, '/?sections=new'); let d = await start(cloud, mem, who); assert.equal(d.get()._progressOwner.kind, who ? 'account' : 'guest', 'premise'); await flush(); tick();
+      if (here) { d.setIdentity(null); d.get()._clearAuthUser(); assert.equal(d.get()._progressOwner.kind, 'guest', 'premise: signed out'); d.switchTo(id); } else { d = await start(cloud, mem); d.switchTo(id); }
+      assert.equal(await reads(d, flush, here ? '/?sections=new' : undefined), gets, name + id + ' has its own'); assert.deepEqual(inCloud(cloud, id), id === 'B2' ? was : [undefined, undefined], name + id + ' keeps what is in its account');
+      assert.equal(mem.getItem('bjj_sections_asked'), null, 'the note is gone');
+    }
+  }
+}));
+
+test('12. whoever opened it gets it, also left before the sign-in had answered, as chosen when it was opened', () => run(async ({ flush, tick, now }) => {
+  for (const early of [false, true]) {
+    const { cloud, O } = await lived(flush, tick), mem = memory(); opened(mem, '/?sections=new'); const t = now(); if (!early) { await start(cloud, mem, ACCOUNT); await flush(); } tick(60000);
+    let d = await start(cloud, mem, ACCOUNT); assert.equal(await reads(d, flush), 'new'); assert.deepEqual(inCloud(cloud), ['new', t], 'its time is that of the opening'); assert.deepEqual(others(cloud), [35, false], 'the rest stays');
+    // chosen on another device after the opening, before anything was read here
+    tick(); opened(mem, '/?sections=new'); await start(cloud, mem, ACCOUNT, !early); await flush(); tick(); await sync(O, flush); reader(O).choose('accordion'); await flush(); const was = inCloud(cloud); assert.equal(was[0], 'accordion', 'premise'); tick();
+    d = await start(cloud, mem, ACCOUNT); assert.equal(await reads(d, flush), 'accordion', 'the later choice stands'); assert.deepEqual(inCloud(cloud), was);
   }
 }));

@@ -4,12 +4,14 @@
 //   5. any other word does nothing at all   6. the reader's file comes after the app has pushed another address: the word still counts, once
 //   6b. the front page keeps its address and gives it back: a reload or a step back does not take the same word in over a later choice
 //   6c. the front page left before the reader's file was there: the next page takes the word in, once, and only one opened afresh
+//   6d. two tabs: a word left waiting in one does not beat a later choice in the other (whose word it is: tests/sections_account.test.mjs, 11 and 12)
 //   7. a storage that refuses, forgets or is damaged   8. the switch   9. one module names the key, and git sees the file
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { readFileSync, readdirSync } from "node:fs";
 import * as S from "../neural/src/sections-look.src.js";
+import { ngProgressCreateHost } from "../neural/src/progress-owner.src.js";
 
 const { SectionsLook, NG_SECTIONS_KEY, NG_SECTIONS_LOOKS, NG_SECTIONS_WINNER } = S;
 const SRC = new URL("../neural/src/", import.meta.url);
@@ -18,16 +20,25 @@ function memory(init = {}) {
   const rows = new Map(Object.entries(init));
   return { rows, getItem: (k) => rows.get(k) ?? null, setItem: (k, v) => { rows.set(k, String(v)); }, removeItem: (k) => { rows.delete(k); } };
 }
-/** One browser: its storage, and pages opened on it one after the other. `opened`: the address the page was opened with, when the app has pushed another since. */
+// THE CLOCK: a step at every look, so that nothing here happens at the same moment
+let clock = 1795500000000; Date.now = () => ++clock;
+/** What a page does before it has a reader: the app's own first line, as it stands in the source, and its host's start as a guest. */
+const FIRST = /^try \{ .*bjj_sections_asked.*$/m.exec(readFileSync(new URL("app.src.jsx", SRC), "utf8"))?.[0];
+const notes = (store, href, type) => { assert.ok(FIRST, "the app notes the word as it starts"); new Function("location", "performance", "localStorage", FIRST)(new URL(href, "https://site.test"), { navigation: { type: ["navigate", "reload", "back_forward"].indexOf(type) } }, { set bjj_sections_asked(v) { store.setItem("bjj_sections_asked", String(v)); } }); };
+const mounts = (store, app = {}) => { ngProgressCreateHost({ storage: store, mount() {}, resolveUser() {} }).bind(app, { owner: { kind: "guest" }, epoch: 0, blob: null }); return app; };
+/** One browser: its storage, and pages opened on it one after the other. `opened`: the address the page was opened with, when the app has pushed another since.
+ *  `starts`: a page left before the reader's file was there; `waited`: the page that `starts` began, its reader's file come at last. */
 function browser(init) {
   const store = memory(init);
-  return { store, get key() { return JSON.parse(store.getItem(NG_SECTIONS_KEY)); },
-    page(href = "/Positions/Mount/Top", { opened = href, type = "navigate", localStorage = store, state = { ngNode: 3 }, settings = {} } = {}) {
+  return { store, get key() { return JSON.parse(store.getItem(NG_SECTIONS_KEY)); }, get asked() { return store.getItem("bjj_sections_asked"); },
+    starts(href, type = "navigate") { notes(store, href, type); mounts(store); },
+    page(href = "/Positions/Mount/Top", { opened = href, type = "navigate", localStorage = store, state = { ngNode: 3 }, settings = {}, waited = false } = {}) {
+      if (!waited) notes(localStorage, opened, type);
       const at = (h) => new URL(h, "https://site.test").href, writes = [];
       const location = { get href() { return at(this.now); }, now: href };
       const win = { location, localStorage, performance: { getEntriesByType: (t) => t === "navigation" ? [{ name: at(opened), type }] : [] },
         history: { state, replaceState: (s, t, u) => { writes.push(["replace", s, u]); location.now = u; }, pushState: () => { writes.push(["push"]); } } };
-      const app = { settings, get(k, d) { return this.settings[k] ?? d; }, track() {} };
+      const app = mounts(localStorage, { settings, get(k, d) { return this.settings[k] ?? d; }, track() {} });
       return { win, app, writes, look: new SectionsLook(app, win) };
     } };
 }
@@ -74,30 +85,40 @@ test("6. the reader's file comes after the app has pushed another address: the w
 
 test("6b. a page that kept its address: the same word is not taken in a second time over a later choice", () => {
   for (const type of ["reload", "back_forward"]) {
-    const b = browser(), again = () => b.page("/Positions/Mount/Top", { opened: "/?sections=accordion", type }); again(); assert.equal(b.key.w, "accordion", type + ": a first time it counts");
-    b.page("/").look.choose("new", "settings"); assert.equal(again().look.look(), "new", type); assert.deepEqual(b.page("/Positions/Mount/Top?sections=accordion", { type }).writes.length, 1, "the bar is cleared all the same"); assert.equal(b.key.w, "new");
-    assert.equal(b.page("/Positions/Mount/Top", { opened: "/?sections=original", type }).look.look(), "original", "another word counts"); b.page("/").look.choose("new", "settings"); assert.equal(b.page("/?sections=original").look.look(), "original", "and the same one, opened afresh");
+    const b = browser(), again = (word) => b.page("/Positions/Mount/Top", { opened: "/?sections=" + word, type }); b.starts("/?sections=accordion"); again("accordion"); assert.equal(b.key.w, "accordion", type + ": a first time it counts");
+    b.page("/").look.choose("new", "settings"); assert.equal(again("accordion").look.look(), "new", type); assert.deepEqual(b.page("/Positions/Mount/Top?sections=accordion", { type }).writes.length, 1, "the bar is cleared all the same"); assert.equal(b.key.w, "new");
+    b.starts("/?sections=original"); assert.equal(again("original").look.look(), "original", "another word counts"); b.page("/").look.choose("new", "settings"); assert.equal(b.page("/?sections=original").look.look(), "original", "and the same one, opened afresh");
   }
 });
 
 test("6c. left before the reader's file was there: the next page takes the word in, once, and only one opened afresh", () => {
-  const line = /^try \{ .*bjj_sections_asked.*$/m.exec(readFileSync(new URL("app.src.jsx", SRC), "utf8")); assert.ok(line, "the app notes the word as it starts");
-  const starts = (b, href, type = 0) => { const s = { set bjj_sections_asked(v) { b.store.setItem("bjj_sections_asked", String(v)); } }, at = new URL(href, "https://site.test"); new Function("location", "performance", "localStorage", line[0])(at, { navigation: { type } }, s); };
-  const b = browser(), asked = () => b.store.getItem("bjj_sections_asked");
-  starts(b, "/Positions/Mount/Top?a=1"); assert.equal(asked(), null, "an address without the word leaves nothing");
-  starts(b, "/?sections=new"); assert.ok(asked(), "kept at once"); const p = b.page("/Positions/Mount/Top"); assert.equal(p.look.look(), "new"); assert.equal(asked(), null, "and gone once it is taken in"); assert.deepEqual(p.writes, []);
+  const b = browser();
+  b.starts("/Positions/Mount/Top?a=1"); assert.equal(b.asked, null, "an address without the word leaves nothing");
+  b.starts("/?sections=new"); assert.ok(b.asked, "kept at once"); const p = b.page("/Positions/Mount/Top"); assert.equal(p.look.look(), "new"); assert.equal(b.asked, null, "and gone once it is taken in"); assert.deepEqual(p.writes, []);
   p.look.choose("original", "settings"); assert.equal(b.page("/").look.look(), "original", "once");
-  starts(b, "/?sections=new"); assert.equal(b.page("/").look.look(), "new", "opened afresh, the same word counts again"); b.page("/").look.choose("original", "settings");
-  starts(b, "/?sections=new"); assert.equal(b.page("/Positions/Mount/Top", { type: "back_forward" }).look.look(), "new", "also where the next page is a step back"); b.page("/").look.choose("original", "settings");
-  for (const type of [1, 2]) { starts(b, "/?sections=new", type); assert.equal(asked(), null, "a reload or a step back is no new opening"); }
-  starts(b, "/?code=a1&sections=accordion&state=b2#access_token=c3"); assert.equal(asked(), "&sections=accordion", "the word alone, nothing else of an address"); assert.equal(b.page("/").look.look(), "accordion"); b.page("/").look.choose("original", "settings");
-  starts(b, "/?sections=other"); assert.equal(b.page("/").look.look(), "original", "any other word does nothing"); assert.equal(asked(), null);
+  b.starts("/?sections=new"); assert.equal(b.page("/").look.look(), "new", "opened afresh, the same word counts again"); b.page("/").look.choose("original", "settings");
+  b.starts("/?sections=new"); assert.equal(b.page("/Positions/Mount/Top", { type: "back_forward" }).look.look(), "new", "also where the next page is a step back"); b.page("/").look.choose("original", "settings");
+  for (const type of ["reload", "back_forward"]) { b.starts("/?sections=new", type); assert.equal(b.asked, null, "a reload or a step back is no new opening"); }
+  b.starts("/?code=a1&sections=accordion&state=b2#access_token=c3"); assert.match(b.asked, /accordion/, "premise: noted"); assert.doesNotMatch(b.asked, /code|a1|state|b2|token|c3/, "the word, and nothing else of an address"); assert.equal(b.page("/").look.look(), "accordion"); b.page("/").look.choose("original", "settings");
+  b.starts("/?sections=other"); assert.equal(b.page("/").look.look(), "original", "any other word does nothing"); assert.equal(b.asked, null);
+});
+
+test("6d. two tabs: a word left waiting in one counts from the moment it was opened, not from when it is read", () => {
+  const b = browser(), one = b.page("/"); b.starts("/?sections=new"); one.look.choose("accordion", "settings");
+  assert.equal(b.page("/Positions/Mount/Top").look.look(), "accordion", "a later choice in the other tab stands on that tab's next page");
+  assert.equal(b.page("/Positions/Mount/Top", { opened: "/?sections=new", waited: true }).look.look(), "accordion", "and in the tab that waited"); assert.equal(b.page("/").look.look(), "accordion");
+  const c = browser(); c.page("/").look.choose("accordion", "settings"); c.starts("/?sections=new"); assert.equal(c.page("/Positions/Mount/Top").look.look(), "new", "opened after the choice, it counts");
+  const d = browser(), open = d.page("/"); notes(d.store, "/?sections=new", "navigate"); new SectionsLook(open.app, open.win);   // the other tab's page has only just begun
+  assert.ok(d.asked, "a word nobody has yet is left where it is"); assert.equal(d.page("/", { opened: "/?sections=new", waited: true }).look.look(), "new", "for the page it came with");
 });
 
 test("7. a storage that refuses, forgets or is damaged", () => {
   const no = { getItem() { throw new Error("no"); }, setItem() { throw new Error("no"); } }, p = browser().page("/?sections=accordion", { localStorage: no });
   assert.equal(p.look.look(), "accordion", "the page that asked still gets it"); assert.equal(p.writes.length, 1);
   assert.equal(browser().page("/", { localStorage: no }).look.look(), "original");
+  for (const [name, set] of [["forgets", () => {}], ["is full", () => { throw new Error("full"); }]]) {
+    const st = { getItem: () => null, setItem: set, removeItem() {} }; assert.equal(browser().page("/?sections=accordion", { localStorage: st }).look.look(), "accordion", name + ": the page that asked still gets it"); assert.equal(browser().page("/", { localStorage: st }).look.look(), "original", name);
+  }
   for (const raw of ["", "{", "null", "7", '"new"', "[]", '{"w":7}', '{"w":"today"}']) {
     const b = browser({ [NG_SECTIONS_KEY]: raw }); assert.equal(b.page("/").look.look(), "original", raw);
     assert.equal(b.page("/?sections=new").look.look(), "new", raw + ": and can be chosen over");
