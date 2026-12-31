@@ -17,6 +17,8 @@ import { beginStory, storyTitle } from "../fixtures/intro-story"
  *   · the ring of the chance is all in the map that is to be seen, for as long as its needle runs: the introduction speaks of it
  *   · where the light goes to is never lost in motion (`straight`): once in the strip its dot stays in it, and its distance to where it will stand only shrinks
  *   · and it ends at the app's own framing of the place, but for who is caught, whose ways out the app frames itself
+ * NOT CAUGHT HERE: a WRONG framing of a place. What one stands at is asked of the app itself, so whatever it answers is right here; that a place's framing holds
+ * its ball, its name and its moves is place-view.spec.ts's to say (and tests/place_view.test.mjs's, for every side).
  * NOT COVERED: the place one is caught in (`straight` leaves a catch out, and is red there without the `if`). The app frames a catch once, for the map as it is
  * then, and holds that for 7 s (`frameNodes`); the ways out come up right after it and nothing brings the place above them: it stands 82 px under the strip's
  * edge at 390x691 and 4 px at 1166x790 until the hold ends, and inside it at 1440x900.

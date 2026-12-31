@@ -219,8 +219,7 @@ test.describe("Esc closes the open article, 1440x900", () => {
     await page.keyboard.press("Escape")
     await frames(page, 700)
     const mid = await view(page)
-    // (1.3 times before v1.439.0, whose places stand farther out themselves: the way to the whole map is shorter)
-    expect([mid.vw > before.vw * 1.05, (await seen(page)).address], "premise: the pull-back is under way").toEqual([true, "/"])
+    expect([mid.vw > before.vw * 1.05, (await seen(page)).address], "premise: the pull-back is under way").toEqual([true, "/"])   // 1.05, not the 1.3 of before v1.439.0: a place stands farther out itself, so the way to the whole map is shorter. A map at rest does not move at all, so 5 % is the pull-back and nothing else
     const at = await bare(page)
     expect(at, "premise: a point of bare map to drag from").not.toBeNull()
     await page.mouse.move(at!.x, at!.y); await page.mouse.down()
