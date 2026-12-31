@@ -30487,7 +30487,7 @@ The ring of the chance is 44 px at least: at the picture's width its 22 map unit
 
 **Next** stands low on the right wherever a step would go on by itself, does what a press anywhere does, and is away where a choice is asked. It is dim between two steps, never moves, and nothing moves when it comes. A second press within 0.4 s does nothing. It answers to a finger's lift too, as the front page's button does: after a fast flick of the map the browser sends no click for the next tap. **Skip** is plain small text in the corner it had.
 
-Weight: the first download is 95 bytes smaller; the reader's file 980 larger, the introduction's two 1,130, all compressed.
+Weight: the first download is 540 bytes smaller; the files that load later 6,200 larger: the introduction's two 3,811, the reader's 2,389.
 
 Tests: e2e/journeys/exchange-camera.spec.ts counts the turns of the zoom in every frame drawn, in a roll and in the introduction, both sides, three windows, countered to a place and to a finish, a move that works, an attack's entry, a way out; and it follows each place the light goes to, which never leaves the strip of the map again once it is in it, and whose distance to where it will stand only shrinks; introduction-steps.spec.ts holds the marks and Next. tests/exchange_picture.test.mjs has what the picture promises on any map, for today's exchanges seldom need it: no closer than the camera stands, no closer than the way before, three times the roll's zoom at most, the room beside a drawer. The flight between two pictures is held to the same width in cards-at-the-verdict.spec.ts. Rows `exchange-camera-*`, `steps-*`: each red at its own claim.
 
