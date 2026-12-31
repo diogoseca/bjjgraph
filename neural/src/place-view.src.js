@@ -96,6 +96,8 @@ export function installPlaceView(app) {
     const names = app._planNames("view", ctx, M, [own, star], orbs, "", true, { l: B.edge, r: W, b: app.H, blocks: B.blocks, v: 0 }); ctx.textBaseline = "alphabetic";
     const seen = (m) => m.sx > B.edge && m.sx < W && m.sy > 0 && m.sy < B.blocks[0].t; f.n = 0;
     f.left = l < x; f.w = w; f.score = M.reduce((v, m) => v + (seen(m) && names.has(m.i) && ++f.n, worth(m.j)) * (hit(ball(m.sx, m.sy, m.r), own, 0) ? -0.15 : !seen(m) ? 0 : names.has(m.i) ? 1 : 0.35), -f.cost); f.all = [ball(x, y, Y), own, star, ...M.map((m) => ball(m.sx, m.sy, m.r)), ...names.values()];
+    // (today's framing is always allowed, but where it writes the name across a catch's line no other is held to what it names)
+    if (old && B.says.some((q) => hit({ l, r: l + w, t: y + T.top, b: y + T.foot }, q, 0))) { f.n = f.w = 0; f.score = -99; }
     return f;
   };
   /** `f` with its names laid the likeliest move first; or from the top down, or from left to right, where that names more, up to `least` of them (by likelihood alone
@@ -155,13 +157,15 @@ export function installPlaceView(app) {
       // the free map: over the cards, beside the index (24 + 200 px, where the reader will show it), off the controls at the top left (as the page stands at its top: where a part
       // of it is just now, edge-line.src.js marks `now`). The true edges, for
       // the side the place's name takes; the air is in `l`, `r` and `b`
+      // WHO IS CAUGHT reads a line over the map for as long as that lasts (`says`: "Caught", and in what; under a story it is clipped, and has its place all the same). It paints nothing, so
+      // a name was written across it. Any other place's line goes, and the map does not move for it
       // The map's share ends where the first thing over the cards begins: for whoever has never played that is a line, and its second row reaches over the end of the share (first-line.src.js).
       // Asked here, before it stands: a place is framed once
-      const foot = R.bottom - firstLineOver(app, ...table(n).slice(0, 2), pen()), band = { l: 0, r: W, t: foot, b: H }, knobs = app._nameBlocks().blocks.filter((q) => !q.now && q.l < l + 40 && q.r < l + 90 && q.b < 130), blocks = [band, ...knobs], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
+      const foot = R.bottom - firstLineOver(app, ...table(n).slice(0, 2), pen()), band = { l: 0, r: W, t: foot, b: H }, on = app._nameBlocks().blocks, knobs = on.filter((q) => !q.now && q.l < l + 40 && q.r < l + 90 && q.b < 130), says = on.filter((q) => app._dangerSet && q.el === app.evRef.current), blocks = [band, ...knobs, ...says], index = !mob && H > 500 && W - l >= 1350; if (index) blocks.push({ l: W - 224, r: W, t: 60, b: H });
       // THE DRAWER MAY COME (`drawer`: how far it pushes the map, half its width; `beside`: what stands over the map then, the controls go with its edge): the place and its
       // name stand where they are free with it as well, whether it is open or not. So nothing is framed anew when it opens, and nothing of the place goes under it: it took
       // the ball of Closed Guard, top, and as the place then counted as gone, the whole map lit up. Moves may go under it, as ever
-      const f = find(n, ks, old, { l: l + side, t: 40, r: W - (index ? 240 : side), b: foot - 6, blocks, edge: l, drawer: D, beside: [band, ...knobs.map((q) => ({ ...q, l: q.l + 2 * D, r: q.r + 2 * D }))] }, pane);
+      const f = find(n, ks, old, { l: l + side, t: 40, r: W - (index ? 240 : side), b: foot - 6, blocks, edge: l, drawer: D, says, beside: [band, ...says, ...knobs.map((q) => ({ ...q, l: q.l + 2 * D, r: q.r + 2 * D }))] }, pane);
       kept.set(n.idx, v = { key, ks, plain: f.plain || 0, by: f.by, n: f.n, left: f.left, at: { cx: f.z.P.x - (f.x - W / 2) / f.z.s, cy: f.z.P.y - (f.y - H / 2) / f.z.s, vw: W / f.z.s, _paneFraction: pane.shift / W } });
     }
     return v;

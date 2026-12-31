@@ -22,6 +22,7 @@
 //   a late file (31 Dec): takes the marks; dims
 //   the place's own name (in app.src.jsx): cut by the rounding of its room · written to 12 px from the window's edge where it is placed to 4
 //   under the first line (31 Dec): the line over the cards not reckoned with
+//   under a catch's line (31 Dec): not reckoned with; today's framing the one to beat, though it writes the name across that line
 // NOT RED, by the data alone: no room kept from balls beyond the picture's edge (the frame does; at no side of today's graph does it change a name).
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
@@ -332,6 +333,24 @@ test("A CATCH has a light of its own (the rest at 0.3, from one frame to the nex
     for (const [on, v] of all) { const hi = Math.max(...rest.map((q) => v[q.idx])), lo = Math.min(...rest.map((q) => v[q.idx])); assert.ok(hi < 0.32, `${size}, the map ${far} wide, ${on}: the rest lights up to ${hi.toFixed(2)}`); assert.ok(lo > 0.12, `${size}, the map ${far} wide, ${on}: the rest goes out, ${lo.toFixed(2)}`); if (on === "out of it") assert.ok(ks.every((k) => v[k] > 0.98), `${on}: the ways out stay full`); }
     // ...and a round that ends there shows the whole map
     Object.assign(a, { focusIdx: m.idx, currentPos: m.idx, optionIdxs: ks, _dangerSet: new Set([m.idx, ...ks]) }); step(30, ""); Object.assign(a, { _dangerSet: null, endZoom: 1, camTarget: { cx: a.gcx, cy: a.gcy, vw: a.graphW * 1.55 } }); Object.assign(a.cam, a.camTarget); step(120, ""); assert.ok(a._dims.K.every((v) => v === 1), "the round's end");
+  }
+});
+test("CAUGHT, the place stands clear of the line that says so: it is written over the map for as long as the catch lasts, and any other place's line goes", () => {
+  // (the free map and the line as the page has them in a catch: the line's box 86 % of a phone, 128 px less at most, 540 px on a computer; the cards with their question over them)
+  for (const [W, H, b, foot] of [[320, 568, 152, 67], [375, 553, 152, 67], [390, 691, 152, 67], [1166, 790, 276, 71], [1440, 900, 386, 71]]) for (const frame of ["nogi", "gi"]) {
+    const a = stand([W, H], frame), w = W < 700 ? Math.min(0.86 * W, W - 128) : 540, line = { l: (W - w) / 2, t: 30, r: (W + w) / 2, b: foot }, under = [], room = [], lone = []; let n = 0;
+    a._readerBand = () => ({ top: 8, bottom: b, height: b - 8 }); a.b = b; a.over = [...a.over.slice(0, 2), B(W < 700 ? 0 : 60, b, W, H), ...a.over.slice(3), line];
+    a._hides = (q) => q !== line;   // (it paints nothing: the frame writes a name across it)
+    a.evRef = { current: line.el = {} };
+    for (const m of a.nodes.filter((q) => q.ty === "submissions" && /\/Defender$/.test(q.id) && a.rsAllowsIdx(q.idx))) {
+      const sub = a.submissionNode(m), file = resolve(HERE, `../source/quartz/static/neural/submission-details/${a.qhash(sub.t)}.json`); let ks = [];
+      try { sub.cal.defenses ||= JSON.parse(readFileSync(file, "utf8"))[sub.t].choices; ks = [...new Set(a.submissionDefenses(m).map((e) => e.res))]; } catch { continue; } if (!ks.length) continue;
+      a._dangerSet = new Set([m.idx, ...ks]); at(a, m, ks); n++;
+      const s = a.W / a.cam.vw, x = (m.x - a.cam.cx) * s + W / 2, y = (a._LY(m) - a.cam.cy) * s + H / 2, r = a._nodeHalfW(m, s, a._nodeK, a._lodK, true) * 1.28, own = a._lastNameBoxes.find((q) => q.w === "position"), on = (q) => q.l < line.r && q.r > line.l && q.t < line.b && q.b > line.t;
+      if (!own) { lone.push(m.id); continue; } if (on(own) || on({ l: x - r, r: x + r, t: y - r, b: y + r })) under.push(`${m.id} ${Math.round(own.t)}`); if (y + r > b || x - r < 0 || x + r > W) room.push(m.id);
+    }
+    if (process.env.PLACE_VIEW_SAY) console.log(`caught, ${W}x${H} ${frame}: ${n} finishes, under the line ${under.length}, out of the free map ${room.length}, no name ${lone.length}: ${under.slice(0, 4).join(" · ")}`);
+    assert.ok(n > 100, `premise: the finishes one can be caught in (${n})`); assert.deepEqual([under.slice(0, 6), under.length, room, lone], [[], 0, [], []], `${W}x${H}, ${frame}: under the line that says who is caught, out of the free map, without a name`);
   }
 });
 test("UNDER A STORY, whose page leaves the map less room, the place a move leads to has the width it will have when the story is gone: the zoom goes in to it once, and at the end the map only shifts", () => {

@@ -23338,7 +23338,7 @@ class Component extends DCLogic {
    *  opponent's, is there a frame before `currentPos` is: until its callback has run, its own way says where. */
   _exchangeAt() {
     const ex = this._execution, p = this.pulse;
-    return ex && !ex.result ? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
+    return ex && !ex.result ? ex.to ?? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
   }
   // ══ FROM THE PRESSED CARD TO THE PLACE IT LEADS TO THE CAMERA HAS ONE OWNER (`_shot`, v1.437.3) ═════════════════════════
   // The zoom turns once at most: out, as far as the picture needs, and in again at the place you end up in. Until then each part of an
@@ -23350,7 +23350,7 @@ class Component extends DCLogic {
   // wider than the picture may be (`ctx.ceil`).
   // ITS LIFTERS (§6.5): `until`; `clearTimers` (every way elsewhere and the round's
   // end); holdCamera and releaseCamera (whoever else takes the camera: a hand on the map, a
-  // look, a live catch, which frames its ways out itself, a film, which gives it back).
+  // look, a film, which gives it back).
   // e2e/journeys/exchange-camera.spec.ts counts the turns.
   executionCameraTarget() {
     const idx = this._exchangeAt();
@@ -24059,7 +24059,8 @@ class Component extends DCLogic {
     subIdx = this.submissionNode(sub).idx;
     this.playerRole = this.nodes[subIdx].fromRole === "top" ? "bottom" : "top";
     this.currentPos = this.nodes[subIdx].pi >= 0 ? this.nodes[subIdx].pi : subIdx;
-    this.focusIdx = this.currentPos;
+    // (the light has come, as in `enterLand`: left on, it was a move still under way for the camera, which kept the travelling width, and for the names on the map)
+    this.focusIdx = this.currentPos; this.pulse = null; this.camFocus = this.pairMid(this.nodes[this.focusIdx]);
     this._syncUrl(this.focusIdx, true);
     const key = this.deckKeyFor(this.nodes[this.currentPos]).key;
     const log = this.rollLog = this.rollLog || [];
@@ -24096,15 +24097,14 @@ class Component extends DCLogic {
       this.after(0.5, () => this.endRound("lose", sub.t, subIdx)); };
     const pick = (opt) => {
       if (picked || opt.threat) return; picked = true;
-      if (this.camHeld()) this.holdCamera(); // a live catch keeps its frame through the chosen escape
       const chance = this.escapeChance(opt); // computed BEFORE teardown (needs _defendSub/_panicKey)
       // THE CHOSEN ESCAPE STAYS ON THE TABLE (v1.218.1, owner 2026-10-05: "sometimes clicking a choice
       // card causes it to vanish (maybe only in submissions case?)"). Every other pick leaves a
       // non-actionable copy of its card showing Executing and then the result (`executionCard`,
       // Phase 1); this one cleared the whole hand and showed nothing, on every escape, in every
       // submission you defend. It now takes the same stand-in, taken BEFORE the teardown that
-      // empties `_optionCards`. The catch keeps its own framing (`frameNodes`): an escape has no
-      // picture of its own (`_shot`), and its sentences go through `executionEvent`: the stand-in
+      // empties `_optionCards`. A way out of a live catch has a picture like any move (`_shot`, below), one chosen on
+      // a calm page none; its sentences go through `executionEvent`: the stand-in
       // owns the announcer until its result (setEvent's stamp), as an attempt's does.
       // Pinned by e2e/journeys/card-click-contract.spec.ts.
       const card = this.executionCard(opt);
@@ -24114,6 +24114,9 @@ class Component extends DCLogic {
       const continuedCatch = this._defensePressure ? this._catchProvenance() : null;
       this._optPick = null; this._optList = null; this._decision = null; this.clearTimers(); this.clearOptions();
       this.startExecution(opt, card);
+      // (as `enterAttempt`: whoever held the camera lets go of it, and the exchange has it until the place it leads to)
+      // (`to`: the light goes from the attack to that place, not over the way out itself)
+      if (live) { this.releaseCamera(); this._shot = {}; this._execution.to = opt.res; }
       this._execution.calmHeld = this._calmCatchHeld();   // decided at the pick, kept to the landing
       // ...AND THE PICK IS NOT A CAMERA GESTURE (v1.219.0, enterAttempt's v1.135.1 doctrine). The
       // click wrote `lastInteract`, and `userActiveNow()` held every automatic camera for 4s, so after
@@ -24144,11 +24147,9 @@ class Component extends DCLogic {
           // not a new sentence in the history row.
           this._pendingIntent = { actor: "you", idx: opt.res, via: subIdx, kind: "escape" };
           this.executionEvent(stillCaught ? "Still defending" : "Escaped!", this.displayName(this.nodes[landed]), stillCaught ? "info" : "good", "landed");
-          // THE LANDING HANDS THE CAMERA TO THE ROLL (v1.219.0): the catch's lease (holdCamera, 7s
-          // from the catch) is over the moment you are out, and `landed` (the canonical seat) need
-          // not be one of the escape destinations the catch framed. A "Still defending" landing
-          // frames its new catch itself (enterDefense -> frameNodes takes a fresh lease).
-          this.after(0.7, () => { this.releaseCamera(); this.enterLand(false, false, continuedCatch); });
+          // THE LANDING HANDS THE CAMERA TO THE ROLL (v1.219.0): whatever held it meanwhile is over the moment you are out.
+          // (the exchange's own picture is what brings it there)
+          this.after(0.7, () => { if (!this._shot) this.releaseCamera(); this.enterLand(false, false, continuedCatch); });
         } else { finish(); }
       });
     };
@@ -24157,14 +24158,15 @@ class Component extends DCLogic {
     this._syncHandLayer();               // the escapes obey the hand layer too (v1.171.1, owner)
     // A calm article arrival centres its current pair (D-318). A late defender
     // deck must not replace that flight with an escape-neighbourhood lease.
-    // A live catch, or Book off, still owns that neighbourhood frame.
     const nodes = [sub.idx, this.currentPos, ...escapes.map(e => e.res)];
     this._dangerSet = live ? new Set(nodes) : null;
     // The calm reading arrival keeps its centred pair and no lease, but its catch keeps the map's
     // lease TIMING: an escape picked inside that window keeps the framing it was picked from, one
     // picked after it is followed (camera-continuity 380/427, DEVMV31-CAM; CI 48be3a910). No target
     // is captured: at a URL arrival camTarget can still be the intro's overview.
-    if (live) this.frameNodes(nodes); else this._calmCatchUntil = Number.isFinite(this.now) ? this.now + this.camHoldSec : -1;
+    // A LIVE CATCH IS COME TO LIKE ANY PLACE: `_shotHome` above, then the follow-cam, which makes room when the ways out come up. It framed every place they
+    // lead to and held that for 7 s: ten times the roll's width on a phone, for the map as it was before the cards, the caught place under them until the hold was over.
+    if (!live) this._calmCatchUntil = Number.isFinite(this.now) ? this.now + this.camHoldSec : -1;
     this._optPick = pick; this._optList = laid;
     if (live) this._startDefensePressure(catchArrival);
     // The drill runs on the shared card's question clock; the ESCAPES are
@@ -25154,6 +25156,15 @@ class Component extends DCLogic {
     if (this.introDone && this._execution?.calmHeld) tgt = null;
     if (tgt) Object.assign(this.camTarget, this._paneCameraTarget(tgt));
     if (tgt && (execution || openFrame?.snap || home) && this._reducedMotion()) {
+      // Each leg of the light has its picture at once. Within one only the room moves it (`frameExecution`: the hand that goes, the words of a result, laid out a frame after
+      // they come), and it went along with each step: 54 px on a phone, and back in the next frame. It follows when the room has stood for a tenth of a second: one cut, or
+      // none where it came back. Asked through `_within`: a still map sleeps, and its last cut would wait for whatever wakes it next
+      if (execution) {
+        const p = this.pulse, leg = p && !p.done ? p.path.join() + ":" + p.seg : shot.leg || "-", at = [this.camTarget.cx, this.camTarget.cy, this.camTarget.vw].map(Math.round).join();
+        if (at !== shot.room) { shot.room = at; shot.roomT = this.now; }
+        if (leg === shot.leg && this._within(shot.roomT, 0.1)) return;
+        shot.leg = leg;
+      }
       Object.assign(this.cam, this.camTarget, { lvw: Math.log(this.camTarget.vw) });
       return;
     }
@@ -26408,7 +26419,8 @@ class Component extends DCLogic {
   // bar's icons, the announcer while it speaks, the index, the legend, the drawer, a toast, the hand's close), and the reader's
   // own parts (the row with its header and cards, the question, the film, a closed part's label, the article and its body,
   // which is wider than the article: two columns of sections at 1440); the canvas, the
-  // reader's transparent section and the seat stars (each belongs to a name and is claimed with it) excepted, and anything under
+  // reader's transparent section, the red veil over whoever is caught (a tint as large as the screen: counted, it put out every name;
+  // by its class, for it fades after `_vignetteEl` has let go of it) and the seat stars (each belongs to a name and is claimed with it) excepted, and anything under
   // 5% opacity (a layer at rest), read from its INLINE opacity first: that is where it is going, so the arrival's centre block,
   // fading out over NG_ARRIVE_HANDOFF on the wall clock, hands the band to the names as the canvas label takes it, and a pumped
   // clock never meets a stale fade. The phone's drawer is opaque and covers the map, so it refuses every name.
@@ -26419,7 +26431,7 @@ class Component extends DCLogic {
   _nameBlocks() {
     const wrap = this.wrapRef.current, root = this.__ngRoot, rd = this._reader, cv = this.canvas.getBoundingClientRect(), blocks = [];
     for (const el of [...wrap.children, ...(root && root !== wrap ? root.children : []), ...(rd && this._readerEl?.isConnected ? [...rd.game.children, rd.articleEl, ...rd.articleEl.children] : [])]) {
-      if (el === this.canvas || el === this._wayG?.canvas || el === this._readerEl || el === wrap || el.hidden || el.hasAttribute("data-seat-star")) continue;
+      if (el === this.canvas || el === this._wayG?.canvas || el === this._readerEl || el === wrap || el.hidden || el.hasAttribute("data-seat-star") || el.className === "ng-vignette") continue;
       const r = el.getBoundingClientRect(), cs = getComputedStyle(el);
       const o = +(el.style.opacity || cs.opacity);
       // A PICKER KEEPS WHAT IT IS ANCHORED TO (v1.280.4, STAR2, ruled): the list menu opened from a seat's star is tagged `pick`, and
