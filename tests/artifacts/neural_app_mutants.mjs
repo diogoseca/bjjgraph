@@ -1907,6 +1907,31 @@ export const controls = [
     [['(l&1?"":"app/")', '(l&1?"app/":"")']], 'a monolith payload is back on the boot path'],
   ['lean-no-way-back', 'lean-graph.spec.ts', 'where the lean graph does not come',
     [['(l&1?"":"app/")', '"app/"']], 'the app knows which file it has'],
+  // a live catch is come to like any place, and its way out has a picture like any move (exchange-camera.spec.ts)
+  ['catch-frames-its-ways-out', 'exchange-camera.spec.ts', 'a roll at 390: countered, to a finish',
+    [['this._dangerSet=n?new Set(y):null,n||(this._calmCatchUntil=', 'this._dangerSet=n?new Set(y):null,n?this.frameNodes(y):(this._calmCatchUntil=']], 'never the whole map, three times the rest at most'],
+  ['catch-light-left-on', 'exchange-camera.spec.ts', 'a roll at 390: countered, to a finish',
+    [['this.nodes[t].pi:t,this.focusIdx=this.currentPos,this.pulse=null,', 'this.nodes[t].pi:t,this.focusIdx=this.currentPos,']], 'the zoom turns at most once'],
+  ['catch-way-out-flies', 'exchange-camera.spec.ts', 'less motion at 390: caught',
+    [['this._shot={},this._execution.to=g.res', 'this._execution.to=g.res']], 'out of it, frames in a row in which the map moves'],
+  ['catch-way-out-keeps-a-look', 'exchange-camera.spec.ts', 'a roll at 390: countered, to a finish',
+    [['n&&(this.releaseCamera(),this._shot={},', 'n&&(this._shot={},']], 'seconds the light was off the screen'],
+  ['catch-way-out-lets-go-early', 'exchange-camera.spec.ts', 'less motion at 390: caught',
+    [['this._shot||this.releaseCamera(),this.enterLand(', 'this.releaseCamera(),this.enterLand(']], 'out of it, frames in a row in which the map moves'],
+  ['catch-way-out-of-another-place', 'exchange-camera.spec.ts', 'less motion at 390: caught',
+    [['this._shot={},this._execution.to=g.res', 'this._shot={}']], 'frames in which the place the light goes to is off the screen'],
+  ['catch-goes-along-with-the-words', 'exchange-camera.spec.ts', 'less motion at 390: caught',
+    [['this._within(o.roomT,.1)', '!1']], 'out of it, '],
+  ['catch-waits-asleep', 'exchange-camera.spec.ts', 'less motion at 390: caught',
+    [['this._within(o.roomT,.1)', 'this.now-o.roomT<.1']], 'seconds until a map that waits wakes by itself'],
+  // (the framing of any place knows nothing of the line at the top: every other place's goes, a catch's stays. That the app's old framing is no bar there: tests/place_view.test.mjs, CAUGHT)
+  ['catch-line-not-known', 'exchange-camera.spec.ts', 'caught at 320x568',
+    [['t._dangerSet&&a.el===t.evRef.current', '!1']], 'its name begins under the line', null, 'place-view.js'],
+  // (a story holds the line back, and shows it when it is over: the framing is told of it all the same)
+  ['catch-line-held-back-by-a-story', 'exchange-camera.spec.ts', 'pick at 390, Bottom: countered, to a finish',
+    [['p.el!==t.evRef.current&&', '']], 'no word of the page lies over the name of the place, the story over', null, 'intro.js'],
+  ['catch-veil-hides-the-name', 'exchange-camera.spec.ts', 'a roll at 390: countered, to a finish',
+    [['||l.className==="ng-vignette"', '']], 'at rest its name stands beside it'],
 ]
 
 /** What a failing assertion says itself: its own message where its author gave one, else Playwright's words for it (matcher, locator, values).

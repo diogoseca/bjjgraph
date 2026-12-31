@@ -72,7 +72,7 @@ Three modes share `renderLandCard`: `land` for a position, `attempt` for a techn
 staged exchange, and `defense` above the escape hand. Every defending half owns its deck,
 stack, paging and films (v1.227.0). Only the drill question is timed: expiry reveals a miss
 without a boost or tap-out, and escapes remain available. A live catch fogs the field to
-threat + seat + escapes (`_dangerSet`), frames them (`frameNodes`), and yields the brand to
+threat + seat + escapes (`_dangerSet`), is framed like any place one lands on, and yields the brand to
 the vignette. The complete linked article appears below the game controls.
 
 **Reading and minimizing.** Articles survive grading and card replacement, with native

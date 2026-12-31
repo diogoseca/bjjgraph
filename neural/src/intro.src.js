@@ -268,10 +268,9 @@ export class Intro {
       const r = was.call(a, o); if (!this.run) return r;
       const y = a.canvas.getBoundingClientRect().top, top = Math.max(r.top, this.teller.frame.t - y), bottom = Math.max(top + 48, this.low - 14 - y); return { ...r, top, bottom, height: bottom - top };
     });
-    // whoever is caught has the move that did it still under way in the app's books, and the map then writes the small name of a move, or none.
-    // And while a roll's result stands it writes none at all (`endZoom`), for the app's own words lie there; in a story they are away
+    // While a roll's result stands the map writes no name at all (`endZoom`), for the app's own words lie there; in a story they are away
     // (`showCenter`), and the name of where the roll ended is what its words speak of.
-    this.over("draw", (was) => (...x) => { const p = a.pulse, at = this.caught && p?.done, end = a.endZoom, glow = a.REST_GLOW; if (at) a.pulse = null; a.endZoom = false; if (this.asks) a.REST_GLOW = 0; const r = was.apply(a, x); if (at) a.pulse = p; a.endZoom = end; a.REST_GLOW = glow; return r; });
+    this.over("draw", (was) => (...x) => { const end = a.endZoom, glow = a.REST_GLOW; a.endZoom = false; if (this.asks) a.REST_GLOW = 0; const r = was.apply(a, x); a.endZoom = end; a.REST_GLOW = glow; return r; });
     // THE MARKS ALONG THE MAP'S EDGES REST (edge-line.src.js). Their file lays itself over the app as the story does, and comes after the first
     // hand, so in the middle of one: taken off in the wrong order, it would keep the dots it has on the edge there for good. With an `_edge` in
     // its place it stays away, and `stop` asks for it.
@@ -290,10 +289,11 @@ export class Intro {
     this.over("tensionSweep", (was) => (opt) => { const r = was.call(a, opt); if (this.hold && a._sweep) { this.stand(true); this.heard("intro_needle"); } return r; });
     // THE MAP'S NAMES AND LIGHTS KEEP CLEAR OF WHAT LIES ON IT, and count every child of the app's frame as such (`_nameBlocks`): a layer the
     // size of the screen (the story's own, and the red veil over whoever is caught), or a part held back, would put out all of them. Both are
-    // left out, and the words' own boxes put in, and Skip's.
+    // left out, and the words' own boxes put in, and Skip's. (Not the line of what happens: it paints nothing, so it puts nothing out, and it is there again when
+    // the story is over. Who is caught is framed once, clear of it: place-view.src.js, `says`)
     this.over("_nameBlocks", (was) => () => {
       const r = was.call(a), cv = a.canvas.getBoundingClientRect(), back = [...this.hid].map((k) => PARTS[k]).join(), all = r.blocks;
-      r.blocks = all.filter((b) => b.el !== root && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height) && !(back && b.el.closest(back)));
+      r.blocks = all.filter((b) => b.el !== root && !(b.r - b.l >= cv.width && b.b - b.t >= cv.height) && !(back && b.el !== a.evRef.current && b.el.closest(back)));
       for (const e of root.querySelectorAll("[data-words],.ngi-skip,[data-marks] p")) { const q = e.getBoundingClientRect(); if (q.width) r.blocks.push({ l: q.left - cv.left - 6, r: q.right - cv.left + 6, t: q.top - cv.top - 4, b: q.bottom - cv.top + 4, el: e, o: 1, cv, pick: false }); }
       r.v = r.blocks.map((b) => [b.l, b.t, b.r, b.b].map(Math.round)).join(";"); return r;
     });
@@ -405,7 +405,6 @@ export class Intro {
     if (!a._edge && a._beltArtLoad) import(a._appAsset("edge-line.js")).then((m) => m.installEdgeLine(a), () => {});
     if (this.url != null) a._syncUrl(this.url, this.first);   // the first landing takes the front page's own entry; one from an article is a step of its own
     a.releaseCamera(); a.setPaused(false); a.requestFrame("intro"); a._reader?.layoutNow();   // (laid out before it is seen: the hand stood 71 to 212 px too high for a frame, `_fold`)
-    if (this.caught && a._dangerSet) a.frameNodes([...a._dangerSet]);   // the app's own picture of a catch, which the story's hold took from it: followed as an ordinary place, its dot went under the line that says who is locked in
     // A ROLL THAT IS WON HAS ITS NEXT ONE AT ONCE (v1.435.9): the app waits seven seconds under its own word for the win, which a story has said
     // already; without it that was a bare map with no card
     if (a.endZoom) { a.endZoom = false; a.startRoll(); }
@@ -534,8 +533,8 @@ export class Intro {
   both(x, y) { const a = this.app, m = a.pairMid(this.here()), z = 6.8 / (this.phone ? 52 : 64); this.fly({ cx: m.x - (x - a.W / 2) * z, cy: m.y - (y - a.H / 2) * z, vw: a.W * z }); }
   /** The place where the teller has it. */
   into() { const a = this.app, s = this.teller.spot?.(), n = this.here(); if (s) this.onto(n, s.at, s.vw); else this.home(); }
-  /** The page's own layout again, still unseen, and the framing that goes with it, for who is caught the app's picture of a catch: nothing moves once it is given back. */
-  back() { this.own = true; const a = this.app; a._reader?.layoutNow(); const c = this.caught && a._dangerSet && a._fitView([...a._dangerSet]); if (c) this.fly(c); else this.home(); }
+  /** The page's own layout again, still unseen, and the framing that goes with it: nothing moves once it is given back. */
+  back() { this.own = true; this.app._reader?.layoutNow(); this.home(); }
   /** The app's own framing of the place. */
   home() { const a = this.app, n = this.here(), { cx, cy, vw } = a.rollCamTarget(a.pairMid(n), false, n.idx); this.fly({ cx, cy, vw }); }
   here() { return this.app.nodes[this.app.currentPos]; }
