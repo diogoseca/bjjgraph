@@ -7,7 +7,7 @@
 //     way, or the shot ahead of it, framed too · today's framing no candidate and no floor · the floor not asked for · the place's star not claimed · its
 //     name's side read from the padded index · the controls at the top left not asked for, or a scrolled page's own parts taken for them · not asked again after the shift · refused framings use up the tries
 //   the dimming: the rest, a way in, or the lines at full strength · not drawn · kept when the place has left the picture, from afar, under a lit set, in
-//     danger · the ball under the mouse, or a move's path, dim · at once · softly under reduced motion · frames asked for for ever, or never
+//     danger · going on when the same instant is drawn once more (31 Dec) · the ball under the mouse, or a move's path, dim · at once · softly under reduced motion · frames asked for for ever, or never
 //   the sizes: none for the seat, none for a move · kept after the frame, or after one that threw
 //   the names' order: another one for any name more, for the last digit of the same sum, or never, though today names more by some deal of the cards · the place's own name cut to the room of a frame in flight
 //   today's sizes: the larger balls whatever they cost · today's only where a move is lost, or only where a name is cut · a framing that names fewer, or that
@@ -112,6 +112,13 @@ test("ON A PHONE the place keeps the app's own margin to the left edge, and its 
     assert.ok(moved > 200 && near > 3, `premise: places at the margin (${near} of ${moved})`); assert.ok(same > 0 && same < 90, `premise: ${same} as they were`); if (process.env.PLACE_VIEW_SAY) console.log(`${size}: ${moved} framed, ${same} as they were`);
   }
 });
+test("THE SAME INSTANT, drawn once more: the strengths stand as they were, however long the machine took between the two; the next frame goes on from there", () => {
+  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE); at(a, n); const o = kinds(a, n).other[0], K = () => [...a._dims.K, a._dims.line], frame = () => { a._mdt = 1 / 60; a.now += 1 / 60; a._dims.wall = performance.now() - 16; a.draw(); };
+  a._dims.K.fill(1); a._dims.line = 1; frame(); const once = K(); assert.ok(once[o] < 1 && once[o] > 0.5, `premise: on its way (${once[o]})`);
+  a._dims.wall -= 40; a.draw(); assert.deepEqual(K(), once, "another picture of the same instant");
+  frame(); assert.ok(K()[o] < once[o], "the next frame goes on");
+});
+
 test("THE LINE OVER THE CARDS, for whoever has never played (first-line.src.js): where it takes two rows it reaches 18 px over the end of the map's share, and the place and its whole name stand above it on every side; where it takes one, and for whoever has played, nothing stands otherwise", () => {
   const media = globalThis.matchMedia; globalThis.matchMedia = () => ({ matches: true }); WIDE = 0.45; try {   // (a phone, and letters as wide as the page's own: the line is 343 px)
     const news = (a) => Object.assign(a, { _readerIntent: true, tut: { done: {} } }), camera = (a, n) => { at(a, a.nodes[n.idx]); return [a.cam.cx, a.cam.cy, a.cam.vw].join(); }; let two = 0, one = 0;

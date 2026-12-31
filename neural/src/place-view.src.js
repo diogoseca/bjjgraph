@@ -183,7 +183,8 @@ export function installPlaceView(app) {
   const calm = (LY, scale) => {
     const N = app.nodes.length, f = app.focusIdx, n = app.nodes[f], wall = performance.now(), game = (app.now || 0) * 1000;
     let C = app._dims; if (C?.K.length !== N) C = app._dims = { K: new Float32Array(N).fill(1), line: 1, low: DIM[0], wall, game };
-    const dt = Math.max(wall - C.wall, game - C.game); C.wall = wall; C.game = game;
+    // (an instant drawn once more is the same picture: the machine's own milliseconds between the two count for the next one)
+    const dt = game === C.game ? 0 : Math.max(wall - C.wall, game - C.game); if (dt) { C.wall = wall; C.game = game; }
     // THE STRENGTHS HOLD WHILE THE GAME IS ON ITS WAY: from the press until the place it ends at is the one you stand on (`_shot`, app.src.jsx), and on any other way there
     // until it comes into the picture, if that is where the camera goes. The place left is out of the picture long before that, and the map lit up between any two places
     // A CATCH HAS A LIGHT OF ITS OWN (`_dangerSet`: draw() holds the rest at 0.3, from one frame to the next). Under it the strengths go to full, or both would dim; what the
