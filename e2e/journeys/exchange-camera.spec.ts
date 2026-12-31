@@ -30,6 +30,8 @@ const look = () => {
   const w = window as W
   /** how wide the app has the place one is in, in times the roll's zoom */
   w.__own = (a: W, i = a.currentPos) => a.rollCamTarget(a.pairMid(a.nodes[i]), false, i).vw / (a.graphW * a.ROLL_ZOOM)
+  /** The camera is at rest: no flight, and it stands where it was going. (Asked of `_camM` until 31 Dec, a field the app does not have: always yes, and one roll began with the camera still on its way in) */
+  w.__rests = (a: W) => { const c = a.cam, t = a.camTarget; return !!a._cm && !a._cm.flight && Math.abs(c.vw / t.vw - 1) < 0.005 && Math.hypot(c.cx - t.cx, c.cy - t.cy) < c.vw * 0.005 }
   w.__look = (a: W) => {
     const p = a.pulse && !a.pulse.done ? a.headPos() : null, z = a.W / a.cam.vw, x = p && (p.x - a.cam.cx) * z + a.W / 2, y = p && (p.y - a.cam.cy) * z + a.H / 2
     // the ring of the chance while its needle runs: px from it to the nearest edge of the map that is to be seen (its radius is draw()'s: 22 of the map's units, 44 px at least, 72 at most)
@@ -124,7 +126,7 @@ for (const [w, h, touch] of SIZES) test.describe(`${w}x${h}`, () => {
       let S: Sample[] = [], what = ""
       for (const miss of is.caught ? [0.95, 0.55, 0.75, 0.35] : [0]) {
         await page.evaluate(([place, side]) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId(place), false, side) }, [place, side])
-        await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && !a._camM?.flight }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
+        await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && (window as W).__rests(a) }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
         await j.advance(1500); for (const [tag, v] of Object.entries(is.draws)) await j.rig(tag, miss && tag === "outcome" ? Array(6).fill(miss) : [...v])
         const move = await press(page, is); what = `${side}, ${move}, ${way}`; expect(move, `premise: ${side} has a card of the kind`).toBeTruthy()
         S = await film(page); if (!is.caught || S.some((s) => s.caught)) break
@@ -153,7 +155,7 @@ function moves(S: Sample[], over = 1) {
 /** In a place, its hand dealt and the camera at rest; the draws of a way set. */
 async function stand(page: Page, j: ReturnType<typeof journey>, draws: Record<string, readonly number[]>, place = "side-control", side = "top") {
   await page.evaluate(([place, side]) => { const a = (window as W).__neural; a.clearTimers(); a.rollFromPosition(a.posNodeForId(place), false, side) }, [place, side])
-  await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && !a._camM?.flight }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
+  await expect.poll(async () => { await j.advance(300); return page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !(a.pulse && !a.pulse.done) && a._arriveGlideUntil == null && (window as W).__rests(a) }) }, { timeout: 30_000, message: "premise: a hand, and a camera at rest" }).toBe(true)
   await j.advance(1500); for (const [tag, v] of Object.entries(draws)) await j.rig(tag, [...v])
 }
 const pressNamed = (page: Page, name: string) => page.evaluate((name) => { const a = (window as W).__neural, c = a._optionCards.find((c: any) => !c.opt.threat && c.opt.idx != null && a.nodes[c.opt.idx].t === name); if (!c) return false; a._optPick(c.opt); return true }, name)
@@ -177,7 +179,7 @@ for (const [w, h, touch] of [SIZES[0], SIZES[2]]) test.describe(`${w}x${h}`, () 
   // YOUR OWN MOVE THAT MISSED STAYS IN THE PICTURE while the opponent answers it, wherever the whole exchange fits into three times the rest. (Where it does not, the picture goes with
   // the light: opponent-turn-chain.spec.ts, S1.) This one needs a picture wider than the rest, and one of the opponent's way alone would leave it out: by 114 px at 390, 434 at 1440
   test(`your own move that missed stays in the picture with the opponent's answer at ${w}`, async ({ page }) => {
-    const j = journey(page); await j.boot("/"); await j.land("Half Guard Top")
+    const j = journey(page); await j.boot("/"); await page.evaluate(look); await j.land("Half Guard Top")
     await stand(page, j, { resolve: [0.999], outcome: [0.55, 0.5, 0.5, 0.5], "opp-finish": [0.99], "opp-pick": [0] }, "half-guard", "bottom")
     expect(await pressNamed(page, "Half Guard to Jailbreak"), "premise: the move is in the hand").toBe(true)
     const r = await page.evaluate(async () => {
@@ -236,7 +238,7 @@ for (const [w, h, group, side, way, needle, outcome, finish] of STORY) test.desc
     await beginStory(page, group, { draws: { resolve: [needle, needle], outcome: Array(6).fill(outcome), "opp-finish": [finish, finish], "opp-sub-pick": [0, 0], "opp-pick": [0, 0] } })
     await page.evaluate(look); await storyTitle(page, /two sides/); if (group === "pick") await page.locator(".ngi-side", { hasText: side }).click()
     await storyTitle(page, /^Your turn$/)
-    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && !a._camM?.flight }), { message: "premise: the hand stands" }).toBe(true); await page.waitForTimeout(600)
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return (a._optionCards || []).length > 0 && (window as W).__rests(a) }), { message: "premise: the hand stands" }).toBe(true); await page.waitForTimeout(600)
     await page.evaluate(() => { const w = window as W; w.__S = [w.__look(w.__neural)]; w.__each.push((a: any) => w.__S.push(w.__look(a))) })
     await page.locator("[data-choice-group=you] [data-tech] .ng-choice-title-button, [data-tech] .ng-choice-title-button").first().click()
     await storyTitle(page, needle > 0.5 ? (finish ? /^Not this time$/ : /^They caught you$/) : /^(It worked|They tapped)/)
