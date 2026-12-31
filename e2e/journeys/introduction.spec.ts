@@ -242,7 +242,12 @@ async function arrive(page: Page, path: string, group: Group | null, opts: Recor
   if (stay) await page.evaluate(hold, HELD)
   return j
 }
-const hold = (held: number[]) => { const w = window as W, real = w.setTimeout; w.__held = {}; w.setTimeout = (f: any, ms: number, ...x: any[]) => real(f, held.includes(ms) ? ((w.__held[ms] = (w.__held[ms] || 0) + 1), 6e5) : ms, ...x) }
+// (the two dots go by the clock, so the last wait of theirs is what is left of its 2450 ms: known by the dot that is lit, whose other waits are 1500 at most)
+const hold = (held: number[]) => {
+  const w = window as W, real = w.setTimeout; w.__held = {}
+  const which = (ms: number) => held.find((h) => h === ms || (h === 2450 && ms > 1600 && ms < h && document.querySelector(".ngi-lit")))
+  w.setTimeout = (f: any, ms: number, ...x: any[]) => { const h = which(ms); if (h) w.__held[h] = (w.__held[h] || 0) + 1; return real(f, h ? 6e5 : ms, ...x) }
+}
 const sent = (page: Page) => page.evaluate(() => ((window as W).posthog.__loaded ? JSON.parse(sessionStorage.getItem("__told") || "[]") : [...(window as W).posthog]).filter((c: any) => c[0] === "capture" && /^neural_onboarding_/.test(c[1]))
   .map((c: any) => [c[1].slice(18), c[2].step, c[2].side, c[2].why].filter((x) => x != null).join(" ")))
 const key = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem("bjj_onboarding") || "null"))

@@ -1671,6 +1671,8 @@ export const controls = [
   // ...the introduction's steps: a clock one can trust, and Next (`count`, `takes`, `press`)
   ['steps-full-too-early', 'introduction-steps.spec.ts', '390x691.*full means it goes on',
     [['this.more=e}count()', 'this.more=0}count()']], 'ms between its full mark and its going on', null, 'intro.js'],
+  ['steps-not-an-even-clock', 'introduction-steps.spec.ts', '390x691.*full means it goes on',
+    [['(l-this.full)*o/(o+i-t||1)', '(l-this.full)*Math.pow(o/(o+i-t||1),.25)']], 'it runs evenly', null, 'intro.js'],
   ['steps-two-at-one-press', 'introduction-steps.spec.ts', 'one press is one step',
     [['this.clock()-this.went>400&&this.go?.()', 'this.go?.()']], 'does not take the next words away', null, 'intro.js'],
   ['steps-next-by-a-click-alone', 'introduction-steps.spec.ts', 'right after a flick of the map',
