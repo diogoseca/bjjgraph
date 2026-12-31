@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { bring } from "../place-framing"
 import { journey } from "../dsl"
 
 /** NAMES ON THE MAP NEVER SIT ON EACH OTHER, ARE NEVER CUT BY THE SCREEN, NEVER RUN UNDER A CONTROL (v1.275.0).
@@ -22,7 +23,7 @@ import { journey } from "../dsl"
  * MUTANTS, each one exact replacement in app.src.jsx, rebuilt and this spec run in full (27 runs after R1, 13 Nov 20:17;
  * after R2, 13 Nov 22:18 to 22:45, the eleven whose assertion or anchor moved, M8 M17 M19 M21 to M28):
  *   M1  the test removed (`fits` always true)              red, first at "the wheel's frame: no name off the map"
- *   M2  the order of claim reversed                        red at "the moves claimed their room in the row's order"
+ *   M2  the order of claim reversed                        red at "the moves claimed their room in the order of how often they are played"
  *   M3  the edge check removed                             red at "no name off the map"
  *   M4  the pointer's single label dropped                 red at "merged: the orb under the mouse is named by the single label"
  *   M4c both pointer labels dropped                        red at "the orb under the mouse is named"
@@ -455,24 +456,25 @@ for (const vp of VPS) {
       expect(checked, "names were checked").toBeGreaterThan(5)
     })
 
-    test(`claims go in order: the position first, then the row's order (${vp.width})`, async ({ page }) => {
+    test(`claims go in order: the position first, then the likeliest move first (${vp.width})`, async ({ page }) => {
       test.setTimeout(240_000)
       await seat(page, "Standing Position Top", "top")
       const cam0 = await camOf(page)
-      await pullBack(page, 4, cam0)
+      await pullBack(page, 2, cam0)   // (4 before v1.439.0, from twice as near)
       const r = await page.evaluate(() => {
         const a = (window as W).__neural
-        a._nm = null; a.advance(17)   // a fresh plan: nothing written before, so every move claims in the row's order
+        a._nm = null; a.advance(17)   // a fresh plan: nothing written before, so every move claims in the one order
         const boxes = a._lastNameBoxes || []
-        // the row as the player reads it: the cards' DOM order, left to right
-        const cards = (a._optionCards || []).filter((c: W) => !c.opt.threat).sort((p: W, q: W) => p.card.compareDocumentPosition(q.card) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1)
+        // v1.439.0: was the row as the player reads it. Cards sort themselves, and the names changed with them; a framed place's names go by how often each
+        // move is played from it (the app's own way from the place), the lower number of the two where that is the same
+        const cards = (a._optionCards || []).filter((c: W) => !c.opt.threat).sort((p: W, q: W) => a._way(a.focusIdx, q.opt.idx) - a._way(a.focusIdx, p.opt.idx) || p.opt.idx - q.opt.idx)
         const rank = new Map(cards.map((c: W, k: number) => [c.opt.idx, k]))
         const moves = boxes.filter((b: W) => b.w === "move").sort((p: W, q: W) => p.g - q.g).map((b: W) => rank.get(b.i))
         return { first: boxes[0] && boxes[0].w, moves }
       })
       expect(r.first, "the position's own name claims first").toBe("position")
       expect(r.moves.length, "several moves are named").toBeGreaterThan(3)
-      expect(r.moves, "the moves claimed their room in the row's order").toEqual([...r.moves].sort((p: number, q: number) => p - q))
+      expect(r.moves, "the moves claimed their room in the order of how often they are played").toEqual([...r.moves].sort((p: number, q: number) => p - q))
       // ...and in that fresh plan every name is new: each named orb stands 6 px clear of every other dealt orb (one orb, one name)
       const g = await audit(page)
       expect(g.gaps.filter((x: number) => x < 6 - 0.01).map((x: number) => x.toFixed(1)), "a new name belongs to one orb: its orb 6 px clear of every other").toEqual([])
@@ -719,6 +721,19 @@ test.describe("the cache of what hides an orb (CACHE414, 1440x900)", () => {
     test.setTimeout(240_000)
     await seat(page, "Standing Position Top", "top", undefined, false)
     expect(await page.evaluate(() => !!(window as W).__neural._edge), "premise: the map without its edge line").toBe(false)
+    // (v1.439.0: a framed place keeps its moves clear of the controls. So the map is drawn aside until a dealt move lies in the middle of a control's box)
+    await pullBack(page, 2, await camOf(page))
+    const spots = await page.evaluate(() => {
+      const a = (window as W).__neural, s = a.W / a.cam.vw, { vw } = a.cam
+      return a._nameBlocks().blocks.filter((q: W) => q.r - q.l > 60 && q.b - q.t > 60).flatMap((q: W) => a.optionIdxs.slice(0, 4).map((k: number) => ({ cx: a.nodes[k].x - ((q.l + q.r) / 2 - a.W / 2) / s, cy: a._LY(a.nodes[k]) - ((q.t + Math.min(q.b, a.H)) / 2 - a.H / 2) / s, vw })))
+    })
+    let asks = 0
+    for (const c of spots) {
+      await pullBack(page, 1, c)
+      asks = await page.evaluate(() => { const a = (window as W).__neural, proto = Object.getPrototypeOf(a); let n = 0; a._hides = function (...x: W[]) { n++; return proto._hides.apply(this, x) }; try { a.advance(17) } finally { delete a._hides } return n })
+      if (asks) break
+    }
+    expect(asks, "premise: a dealt move lies in a control's box").toBeGreaterThan(0)
     const r = await page.evaluate(() => {
       const a = (window as W).__neural, proto = Object.getPrototypeOf(a)
       let inH = false, n = 0, calls = 0
@@ -839,6 +854,9 @@ test.describe("the position's own name (POSNAME, 1440x900)", () => {
       await page.mouse.up(); at = { x: at.x + dx, y: at.y + dy }
       await j.advance(34)
     }
+    // (v1.439.0: from there on to under the middle of the row, wherever the place stood at first)
+    const row = await page.evaluate(() => { const r = (window as W).__neural._optionCards[2].card.getBoundingClientRect(); return { x: (r.left + r.right) / 2, y: r.top + 60 } })
+    await bring(page, j, row)
     await page.mouse.move(4, 4)
     await j.advance(600)   // at rest, the hover gone
     const seatCovered = await page.evaluate(() => {

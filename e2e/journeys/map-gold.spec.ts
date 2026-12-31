@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { STILL } from "../place-framing"
 import { journey } from "../dsl"
 
 /** THE MAP'S GOLD, BY THE INK (v1.280.0, GOLD1; the owner's U183 a, "Gold outlines on the map: yes, build it as drawn").
@@ -212,12 +213,34 @@ for (const vp of [{ width: 1440, height: 900, touch: false, dpr: 2 }, { width: 3
     test(`by the ink: the orb's own colour in every state at every size; gold outside with a Yes, inside with the questions answered (${vp.width}, dpr ${vp.dpr})`, async ({ page }) => {
       test.setTimeout(240_000)
       const j = journey(page)
-      await j.boot("/")
+      await j.boot("/", STILL)
       await j.land("Mount Top")
       const r = await shoot(page)
       console.log(`[map-gold] ${vp.width} dpr ${vp.dpr}: ${r.specimens.length} specimens, ${r.out.length} sizes, canvas dpr ${r.dpr}`)
       expect(r.dpr, "the canvas draws at the screen's ratio (capped at 2)").toBe(Math.min(2, vp.dpr))
       judge(r, `${vp.width} dpr ${vp.dpr}`)
+    })
+
+    // v1.439.0: the test above reads one ball at a time, on a map drawn full. This is the map a player has: the rest of it steps back, the moves of the hand do not
+    if (vp.dpr !== 1.5) test(`by the ink, on the map as it comes: gold at its full colour on your own moves, and a hint of it on what steps back (${vp.width}, dpr ${vp.dpr})`, async ({ page }) => {
+      const j = journey(page); await j.boot("/"); await j.land("Mount Top")
+      await expect.poll(async () => { await j.advance(200); return page.evaluate(() => { const a = (window as W).__neural; return Math.min(...(a._dims?.K ?? [1])) }) }, { message: "premise: the rest of the map is dim" }).toBeLessThan(0.2)
+      await j.advance(2500)   // (a dealt move's ball flares white for 1.9 s of the game, over its gold too)
+      const rows = await page.evaluate(() => {
+        const a = (window as W).__neural, live = a.ctx, r = a.dpr, K = a._dims.K, k = a.W / a.cam.vw, at = (n: any) => [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2]
+        const drawn = a.nodes.filter((n: any) => { const [x, y] = at(n); return a.rsAllowsIdx(n.idx) && n.role !== "defender" && n.ty !== "positions" && x > 60 && x < a.W - 20 && y > 60 && y < a._readerBand().bottom - 10 }), own = new Set(a.optionIdxs)
+        const shot = () => { const c = document.createElement("canvas"); c.width = live.canvas.width; c.height = live.canvas.height; const ctx = c.getContext("2d", { willReadFrequently: true })!; a.ctx = ctx; ctx.save(); try { a.draw() } finally { a.ctx = live; ctx.restore() } return ctx }
+        const read = (n: any, state: string) => { a._movesGold = () => new Map(state === "outside" ? [[n.idx, 1]] : []); a._answered = (m: any) => state === "inside" && m.idx === n.idx; const [x, y] = at(n), R = Math.ceil(9 * r); return shot().getImageData(Math.round(x * r - R), Math.round(y * r - R), 2 * R, 2 * R).data }
+        const out: { id: string; own: boolean; k: number; state: string; gold: number; other: number; best: string }[] = []
+        for (const mine of [true, false]) for (const n of drawn.filter((n: any) => own.has(n.idx) === mine && (mine || K[n.idx] < 0.2)).slice(0, 4)) { const none = read(n, "none")
+          for (const state of ["outside", "inside"]) { const d = read(n, state); let gold = 0, other = 0, near = 1e9, best = ""
+            for (let i = 0; i < d.length; i += 4) { const far = Math.hypot(d[i] - 240, d[i + 1] - 192, d[i + 2] - 90); if (far < near) { near = far; best = `${d[i]},${d[i + 1]},${d[i + 2]}` } if (Math.abs(d[i] - 240) < 12 && Math.abs(d[i + 1] - 192) < 12 && Math.abs(d[i + 2] - 90) < 12) gold++; if (Math.abs(d[i] - none[i]) + Math.abs(d[i + 1] - none[i + 1]) + Math.abs(d[i + 2] - none[i + 2]) > 12) other++ }
+            out.push({ id: n.id, own: mine, k: +K[n.idx].toFixed(2), state, gold, other, best }) } }
+        delete a._movesGold; delete a._answered; return out })
+      const say = (q: (typeof rows)[number]) => `${q.id} (${q.k}) ${q.state}: ${q.gold} px of gold, the nearest ${q.best}, ${q.other} changed`; console.log(`[map-gold] as it comes, ${vp.width} dpr ${vp.dpr}: ${rows.map(say).join(" | ")}`)
+      expect(rows.filter((q) => q.own).length, "premise: moves of the hand in the picture").toBeGreaterThanOrEqual(4); expect(rows.filter((q) => !q.own).length, "premise: balls that step back").toBeGreaterThanOrEqual(4)
+      expect(rows.filter((q) => q.own && q.gold < 8).map(say), "a move of yours without its gold").toEqual([])
+      expect(rows.filter((q) => !q.own && (q.gold > 0 || q.other < 8)).map(say), "what steps back: its mark at full gold, or none at all").toEqual([])
     })
   })
 }

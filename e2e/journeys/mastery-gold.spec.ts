@@ -1,4 +1,5 @@
 import { expect, test, type Page, type TestInfo } from "@playwright/test";
+import { STILL } from "../place-framing";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { journey } from "../dsl";
@@ -108,13 +109,15 @@ async function renderedOff(page: Page, info: TestInfo, phase: string, stored = f
         for(const scale of [2.2,3]) {
           const n=a.nodes[a.focusIdx], mid=a.pairMid(n);
           a.cam={...a.cam,cx:mid.x,cy:mid.y,vw:a.W/scale,lvw:Math.log(a.W/scale)}; a.draw();
+          // (where the rest of the map steps back, v1.439.0, it does so by the clock: read it once it stands)
+          for(let i=0;i<40&&a._dims;i++) {a._dims.wall-=500; a.draw();}
           const before=snap(null,n), repeat=snap(null,n), after=snap(cache,n);
           let different=0,repeatDifferent=0;
           for(let i=0;i<before.pixels.length;i++) {
             if(before.pixels[i]!==after.pixels[i]) different++;
             if(before.pixels[i]!==repeat.pixels[i]) repeatDifferent++;
           }
-          rows.push({phase,fixture,scale,lod:a._lodK,on:a.get("masteryGold",false),cache:!!cache,
+          rows.push({phase,fixture,scale,lod:a._lodK,least:a._dims?Math.min(...a._dims.K):1,on:a.get("masteryGold",false),cache:!!cache,
             focus:n.t,playerRole:a.playerRole,halfIdentity:a._mapColor(n)===n.col,
             perspectiveDiffers:a.rgba(a.myColor(n),1)!==a.rgba(n.col,1),
             referencePerspectiveFill:before.perspectiveFill,perspectiveFill:after.perspectiveFill,
@@ -131,14 +134,22 @@ async function renderedOff(page: Page, info: TestInfo, phase: string, stored = f
   expect(rows.every(r=>r.lod===1&&r.halfIdentity&&r.on===stored&&r.cache),"split Off preconditions").toBe(true);
   expect(rows.filter(r=>r.fixture==="replay-previous-bottom").every(r=>r.perspectiveDiffers&&r.playerRole==="top"),"replay differs from the live player perspective").toBe(true);
   expect(rows.filter(r=>r.different>0||!r.perspectiveFill),"rendered Off focus and resting glow preserve historical pixels").toEqual([]);
+  return rows;
 }
 
 test("rendered Off focus and resting glow preserve the player perspective", async ({page},info) => {
-  const j=journey(page); await j.boot("/"); await j.land("Mount Top"); await ready(page);
+  const j=journey(page); await j.boot("/", STILL); await j.land("Mount Top"); await ready(page);
   await renderedOff(page,info,"default-off");
   // v1.280.0: was "On then Off by mouse" (the row is gone); now the stored key On, as the row left it for a player
   expect(await storeOn(page)).toBe(true);
   await renderedOff(page,info,"stored-on",true);
+});
+
+// v1.439.0: the same on the map as it comes to players, the rest of it dim
+test("rendered Off focus and resting glow preserve the player perspective with the rest of the map dim", async ({page},info) => {
+  const j=journey(page); await j.boot("/"); await j.land("Mount Top"); await ready(page);
+  const rows=await renderedOff(page,info,"rest-dim");
+  expect(rows.filter(r=>r.fixture==="current-top").every(r=>r.least<0.2),"premise: the rest of the map is dim: "+rows.map(r=>r.least)).toBe(true);
 });
 
 test("overview mixes both halves without ever opening Settings", async ({ page }) => {
@@ -324,7 +335,7 @@ test("a real landing-card grade that completes the deck turns the map's test on 
 test("a delayed palette import with the stored key On paints only the base site mix", async ({ page },info) => {
   const j=journey(page); let release!:()=>void;
   const gate=new Promise<void>(r=>{release=r;});
-  await j.boot("/",{beforeNavigate:async()=>{await page.route(moduleURL,async r=>{await gate;await r.continue();});}});
+  await j.boot("/",{...STILL,beforeNavigate:async()=>{await page.route(moduleURL,async r=>{await gate;await r.continue();});}});
   await j.land("Mount Top");
   try {
     await openSettings(page,j);

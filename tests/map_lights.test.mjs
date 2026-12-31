@@ -221,6 +221,16 @@ test("a page over the place: arrowheads, nothing moves; a page below it: the lig
   f.a.covers = [button]; assert.equal(under(18), 0, "no arrowhead under a control"); assert.equal(along(f, f.at(18)).size, f.a._ways.length, "its way has one beside it");
   f.a._touchT = 0; for (let t = 18; t < 28; t++) assert.equal(under(t), 0, "no light under a control"); assert.ok(runs(f, 16), "a control that does not stand over the place stops nothing");
 });
+test("at rest every arrowhead stands WHOLE beside what covers its line, not half under its edge", () => {
+  // (v1.439.0: a framed place can stand beside the hand, and its lines run on under it: an arrowhead's middle came to lie half a pixel off the row's edge)
+  let heads = 0, near = 0; const cut = [];
+  for (const pick of [SIDE, RUBBER]) for (const size of SIZES) for (let k = 0; k < 24; k++) {
+    const f = stand(pick, size), { W, H } = f.a, box = { l: 0, r: W / 2 - 24 - 3 * k, t: H / 2 + 20 + 2.5 * k, b: H - 40 }; f.a.covers = [box]; f.a._touchT = -99;
+    const p = along(f, f.at(10)); assert.equal(p.size, f.a._ways.length, "every way has one");
+    f.at(10); for (const d of f.at(10).lights) if (d.op === "fill") for (const tri of d.path) { heads++; const inside = tri.filter(([x, y]) => x > box.l && x < box.r && y > box.t && y < box.b).length; near += tri.some(([x, y]) => x > box.l - 9 && x < box.r + 9 && y > box.t - 9 && y < box.b + 9); if (inside) cut.push(`${size} ${k}: ${tri.map((c) => c.map((v) => v.toFixed(1))).join(" ")}`); }
+  }
+  assert.ok(heads > 1500 && near > 20, `premise: arrowheads (${heads}), some of them near the edge (${near})`); assert.deepEqual(cut.slice(0, 5), [], `${cut.length} arrowheads half under it`);
+});
 test("while a move travels there is neither light nor arrowhead, and the layer is wiped", () => {
   const f = stand(RUBBER); assert.ok(runs(f, 10)); f.a.activeMove = { idx: f.a._ways[0].n.idx, col: { r: 1, g: 1, b: 1 } };
   const d = f.at(11).lights; assert.deepEqual(d.map((x) => x.op), ["clear"]); assert.deepEqual(d[0].box, [0, 0, f.a.W, f.a.H]);

@@ -44,6 +44,7 @@
 // faithful harness needs rewrite rules, a different server, or a tree without the duplicates.
 // None of those is measured yet; quartz-cto is not naming a fix until one is.
 import { test, expect, type Page } from "@playwright/test"
+import { expectPlaced } from "../place-framing"
 import { journey } from "../dsl"
 
 type Any = any
@@ -175,7 +176,8 @@ test("the node it navigates to is framed clear of the landing card", async ({ pa
     .toEqual({ flightEnded: true, cameraAtRest: true, chromeAtRest: true })
 
   const a = await arrival(page)
-  expect(a.zoomFrac, "zoomed in to reading distance, not the overview").toBeLessThan(0.1)
+  // (v1.439.0: was under 0.1 of the map; a place stands as near as the names of its moves allow)
+  await expectPlaced(page, "zoomed in to reading distance, not the overview")
   expect(a.cardTop, "there is a landing card to clear").not.toBeNull()
   expect(
     a.cardTop! - a.nodeBottom,
@@ -413,9 +415,7 @@ test(`the opening flight aims once, at the landing, and the aim never drifts und
   })
   expect(end.cardTop, "the landing card exists by now").not.toBeNull()
   expect(end.sy, "the state sits above the card").toBeLessThan(end.cardTop!)
-  expect(
-    end.sy!,
-    `and well above the middle of the screen (y ${Math.round(end.sy!)} of ${end.H})`,
-  ).toBeLessThan(end.H * 0.42)
+  // (v1.439.0: was "well above the middle of the screen", the middle of the band)
+  await expectPlaced(page, "and in the band over it")
 })
 }

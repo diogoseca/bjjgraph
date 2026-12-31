@@ -194,7 +194,7 @@ export class Intro {
     this.dumb = !number(); this.ask(true); await t.say(4); this.dumb = false; await picked;
     // FROM HERE TO WHERE IT LEADS THE CAMERA IS THE APP'S (`_shot`, app.src.jsx), one picture that holds the place, the move, the answer and its end:
     // the words of the chance stand over it too. (Three framings of the story's own came between, and the zoom turned six times in 15 s)
-    this.ask(false); this.dev.pass(4); this.at(5, 7000, 4500); this.stand(false); this.hush("hand"); this.run = this.mute = true;
+    this.ask(false); this.dev.pass(4); this.at(5, 7000, 4500); this.stand(false); this.hush("hand"); this.run = this.mute = this.led = true;
     await t.picked(); this.mute = false; this.now(this.last);   // (the words of the hand are gone before the line of the move begins)
     let b = await this.beat("intro_needle", ...ENDS);
     // AN ATTACK IS ENTERED BEFORE IT IS FINISHED: a hand of its own is dealt there, with the one card of the finish. The story plays it, unseen, once
@@ -277,6 +277,13 @@ export class Intro {
     // its place it stays away, and `stop` asks for it.
     this.over("_edge", () => { a._pins?.clear(); a._marks = []; return () => null; });
     this.over("_fold", (was) => () => !!this.own && was.call(a));   // (a story is told on the page whose question stands under the moves: `_fold`)
+    // THE PLACE A MOVE LEADS TO IS SHOWN AS WIDE AS IT WILL STAND WHEN THE STORY IS GONE: each place has a width of its own, by the room the page leaves (place-view.src.js), and the page of
+    // a story leaves less. Framed for that, the zoom went in to it, and out again after the last words. So from the pressed card on (`led`) `frame` is asked as on the page there will be
+    a._afterStory = (frame) => {
+      if (!this.led || this.own) return; const rd = a._reader, band = rd?.nodeBand, { _fold } = a, { run } = this; a._fold = a.constructor.prototype._fold; this.run = false;
+      try { if (band) rd.nodeBand = a._readerBand(band.top); return frame(); } finally { a._fold = _fold; this.run = run; if (band) rd.nodeBand = band; }
+    };
+    this.undo.push(() => { a._afterStory = null; });
     this.over("_updateHover", () => () => { a._hover = null; });   // a mouse that rests on the map writes no name of its own there: on the lower dot that was BOTTOM, over "You start on top"
     this.over("showCenter", () => () => {});   // the round's end is told by the story's own words, and the app's would lie over the move's name
     // the needle stands at twelve, its green arc drawn, until the words of it are over (a roll without one, `_studyRoll`, has nothing to hold)
@@ -405,10 +412,12 @@ export class Intro {
   }
   style(css) { const s = document.createElement("style"); s.textContent = css; document.head.append(s); return s; }
   el(tag, cls, html) { return el(tag, cls, html); }
-  /** Lay `make(the app's own)` over one of its methods for as long as the story stands. */
+  /** Lay `make(the app's own)` over one of its methods for as long as the story stands. What a file of the app's laid over it meanwhile stays, with
+   *  nothing of the story left in it (place-view.src.js on a slow line: its `draw` went with the story, and the map had its framings without its light). */
   over(name, make) {
-    const a = this.app, own = Object.hasOwn(a, name), was = a[name]; a[name] = make(was);
-    this.undo.push(() => { if (own) a[name] = was; else delete a[name]; });
+    const a = this.app, own = Object.hasOwn(a, name), was = a[name]; let now = make(was);
+    const mine = a[name] = (...x) => now.apply(a, x);
+    this.undo.push(() => { now = was; if (a[name] === mine) if (own) a[name] = was; else delete a[name]; });
   }
 
   // ───── waiting ─────

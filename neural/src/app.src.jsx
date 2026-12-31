@@ -1935,6 +1935,7 @@ class Component extends DCLogic {
       this._introHold = (t) => t < NG_CAM_OPEN_PICK;
       import(this._appAsset(story ? "intro.js" : "opening.js")).then((m) => m.ngFront(this)).catch(() => {});
     }
+    import(this._appAsset("place-view.js")).then((m) => m.installPlaceView(this), () => {});   // a place framed with its moves, the rest dimmed: before the first place is
     let data = null, graphBytes = null;
     this._loadHandOdds();   // beside the graph, so that the first hand can be dealt sorted
     for (let attempt = 0; attempt < 5 && !data; attempt++) {
@@ -3150,7 +3151,7 @@ class Component extends DCLogic {
   // the caller owns it, because every label site draws at its own size.
   _fitText(ctx, text, maxW) {
     if (!(maxW > 0) || !text) return text || "";
-    if (ctx.measureText(text).width <= maxW) return text;
+    if (ctx.measureText(text).width <= maxW + 0.01) return text;   // (room reckoned as a - (a - width) is a hair less than the width: "Turt…" stood where 270 px were free)
     let lo = 0, hi = text.length;
     while (lo < hi) {
       const mid = (lo + hi + 1) >> 1;
@@ -3185,7 +3186,7 @@ class Component extends DCLogic {
       if (t.style && t.style.paddingTop) t.style.paddingTop = "";   // a whole sentence's step (below) is that sentence's only
       if (whole) this._evStepBelowControls(t, k);
     }
-    if (box) box.style.opacity = "1";
+    if (box) box.style.opacity = +!!(kicker || text);   // (emptied, it is let go: at full strength an empty line kept the map's names off the top of a phone, `_nameBlocks`)
   }
   // A WHOLE SENTENCE IS WIDE (v1.262.0). A node's name is short and centred; "Your practice from before you signed in is
   // saved" is not, and at 390 its first line (x 48-342, y 49-66) sat on the phone's top-left "Open the sidebar" and
@@ -26128,7 +26129,7 @@ class Component extends DCLogic {
         // 80 → 84 → 71 → 62 → 66 … (one step toward the fingers, one back toward the staged
         // framing, per frame) and flew from 24 back to 118 the moment the fingers lifted. The
         // owner: "while zooming in, the landcard flickers" — the board jittering under the card.
-        this._cancelCamOpen(); this.releaseCamera(); this._stagedCamFree = false;
+        this._cancelCamOpen(); this.releaseCamera(); this._stagedCamFree = false; this._mapHand = 1;
         this.lastInteract = this.now; return;
       }
       if (!dragging || !this.cam) { this._updateHover(e); return; }
@@ -26138,7 +26139,7 @@ class Component extends DCLogic {
       this.cam.cx -= (e.clientX - lx) / scale; this.cam.cy -= (e.clientY - ly) / scale;
       this.camTarget.cx = this.cam.cx; this.camTarget.cy = this.cam.cy;
       if (e.clientX !== lx || e.clientY !== ly) this._cancelCamOpen();
-      if (moved > 6) { this.releaseCamera(); this._stagedCamFree = false; } // a real pan ends the lease AND the staged framing
+      if (moved > 6) { this.releaseCamera(); this._stagedCamFree = false; this._mapHand = 1; } // a real pan ends the lease AND the staged framing
       lx = e.clientX; ly = e.clientY; this.lastInteract = this.now;
     });
     const end = (e) => {
@@ -26306,7 +26307,7 @@ class Component extends DCLogic {
       const sa = this.W / vw;
       this.cam.cx = wx - (sx - this.W / 2) / sa; this.cam.cy = wy - (sy - this.H / 2) / sa;
       this.camTarget.cx = this.cam.cx; this.camTarget.cy = this.cam.cy; this.camTarget.vw = vw;
-      this._cancelCamOpen(); this.releaseCamera(); this._stagedCamFree = false; // wheel-zoom is the desktop equivalent of a pinch
+      this._cancelCamOpen(); this.releaseCamera(); this._stagedCamFree = false; this._mapHand = 1; // wheel-zoom is the desktop equivalent of a pinch
       if (this._replay) this.stopReplay("input");   // ...and so it ends a film, for the same reason
       if (!this._czLookOn()) this._lookEnd("map");  // and a look (`_showPlace`); a cloze's look is only moved by it (S3)
       this.lastInteract = this.now;
@@ -26337,8 +26338,8 @@ class Component extends DCLogic {
   //   1. what the player is ACTING ON (the card under the pointer, the card holding keyboard focus, a card turned up by
   //      touch; every "point" node): 24 places, and as a last resort across another orb. Named unless every place is on a
   //      name claimed before it, under a control or off the map.
-  //   2. the names WRITTEN LAST TIME, in the row's order, each at its old place first: they keep it down to 3 px of air.
-  //   3. the rest, in the row's order (the cards left to right, as the player reads them, `draw()`), with 6 px of air,
+  //   2. the names WRITTEN LAST TIME, in the order given, each at its old place first: they keep it down to 3 px of air.
+  //   3. the rest, in the order given (the row's, left to right, `draw()`; at a framed place the likeliest first, place-view.src.js), with 6 px of air,
   //      and only a move whose orb stands 6 px clear of every other dealt orb (3 px to keep a name): a name must belong to
   //      ONE orb (the designer's rule 5, practice-r6 section 4).
   // A DECISION PER CAMERA STATE, NOT A RE-DEAL EVERY FRAME (the brief's "names must not blink while the camera eases"): a
@@ -26619,7 +26620,7 @@ class Component extends DCLogic {
     // pass rather than per node is the difference between a filter and a stutter at ~1500 nodes.
     const rsOk = this._rulesetMask();
     const cfg = this.cfg();
-    const A = this.alpha;
+    const A = this.alpha, calm = this._dims;   // (how strong each ball is: place-view.src.js)
     // THE NAME'S ONE FADE IN (OPEN1; it was the v1.168.0 hand-off ramp, the canvas label fading in as the centre's copy
     // faded out): 0 before the state is named, easing to 1 over NG_ARRIVE_FADE, with the kicker's own fade. `_arriveLabelT`
     // is a stamp on the game clock; null (or any past arrival) reads as 1, so every non-arrival frame draws exactly what it
@@ -26729,7 +26730,7 @@ class Component extends DCLogic {
       ctx.beginPath();
       for (const n of this.nodes) {
         if (!n.rep || !n.z) continue;                       // one per site, singles have no pool
-        if (!rsOk[n.idx]) continue;                         // absent in this ruleset
+        if (!rsOk[n.idx] || calm?.K[n.idx] < 0.5) continue;   // absent in this ruleset, or stepped back
         const gyy = n.y + n.z * n.h;                        // the ground point itself
         if (n.x < L - pad || n.x > R + pad || gyy < Tp - pad || gyy > B + pad) continue;
         const rx = n.rSite * nodeK * 2.2, ry = rx / 1.7320508;
@@ -26740,7 +26741,7 @@ class Component extends DCLogic {
     }
 
     // base links
-    ctx.lineWidth = 0.6 / scale; ctx.strokeStyle = "rgba(170,182,215," + (0.12 * A * dim) + ")";
+    ctx.lineWidth = 0.6 / scale; ctx.strokeStyle = "rgba(170,182,215," + (0.12 * A * dim * (calm ? calm.line : 1)) + ")";
     ctx.beginPath();
     for (const [a, b] of this._edge?.(LY, scale, drawFocus) || this.links) { if (!rsOk[a] || !rsOk[b]) continue; const na = this.nodes[a], nb = this.nodes[b]; ctx.moveTo(na.x, LY(na)); ctx.lineTo(nb.x, LY(nb)); }
     ctx.stroke();
@@ -27022,7 +27023,7 @@ class Component extends DCLogic {
         else { aK = kLOD; if (aK < 0.02) continue; }
       }
       const bk = br ? 1 + br * Math.sin(ab * 1.4 + n.idx * 0.83) : 1;
-      const fogK = fogSet && !fogSet.has(n.idx) ? fogLow : 1;
+      const fogK = (fogSet && !fogSet.has(n.idx) ? fogLow : 1) * (calm ? calm.K[n.idx] : 1);
       const rD = rr * nodeK * bk;
       ctx.fillStyle = this.rgba(this._mapColor(n, true), 0.62 * A * dim * fogK * aK);
       ctx.beginPath(); this.shapePath(ctx, n.ty, n.x, ny, rD); ctx.fill();
@@ -27557,11 +27558,12 @@ class Component extends DCLogic {
         const fN = "700 " + namePx + "px " + dfam + ", sans-serif", fQ = "600 " + (focused ? "11.5px " : "10.5px ") + dfam + ", sans-serif", fS = focused ? focusRoleF(1) : "700 11px " + dfam + ", sans-serif";
         const gw = Math.max(wid(fN, nm), wid(fQ, qual), widRole(fS, sub, focused) + 15 + starPx / 2), gt = Math.min(nameY, subY) - namePx, gb = Math.max(qualY, subY) + 4;
         // the position's own group is placed (POSNAME): its usual side, the mirror, or not this frame (`true`: named, nothing
-        // else stands in for it); the pointer's group mirrors once as before (`side`)
-        const ox = focused ? place(sx + hw2 + 11, Math.min(gw, Math.max(60, W - sx - hw2 - 23)), gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
+        // else stands in for it); the pointer's group mirrors once as before (`side`). While the camera flies to a framing: `_flyName`, place-view.src.js
+        const gp = gw > W - sx - hw2 - 23 && gw <= sx - hw2 - 23 ? gw : Math.min(gw, Math.max(60, W - sx - hw2 - 23));
+        const ox = focused ? this._flyName?.(sx + hw2 + 11, gw, sx - hw2 - 11) ?? place(sx + hw2 + 11, gp, gt, gb, sx - hw2 - 11) : side(sx + hw2 + 11, gw, gt, gb, sx - hw2 - 11, this._pickAnchor?.getAttribute("data-seat-star") === String(act.idx));
         if (ox == null) { this._lastPairLabel = null; return true; }
         if (!focused && onYou(ox, ox + gw, gt, gb)) this._nameOnYou = true;
-        const gMaxW = Math.max(60, ox > sx ? W - ox - 12 : sx - hw2 - 11 - ox);
+        const gMaxW = Math.max(60, ox > sx ? Math.max(W - ox - 12, focused && gp) : sx - hw2 - 11 - ox);   // (placed whole, written whole: `place` takes it to 4 px from the edge)
         // in flight (OPEN1): laid out and claimed here, as always; drawn by `drawTravel`, on its way here
         const tr = focused && trav, put = (t, x, y) => { if (!tr) ctx.fillText(t, x, y); };
         ctx.font = fN;
@@ -27837,7 +27839,7 @@ class Component extends DCLogic {
           const c = cand(n, (n.x - this.cam.cx) * scale + W / 2, (LY(n) - this.cam.cy) * scale + H / 2, { act: acted.has(idx) });
           if (on(c)) cands.push(c);
         }
-        const plan = write("move", cands, (c) => this.rgba(c.n.col, 0.95 * A));
+        const plan = write("move", cands, (c) => this.rgba(calm ? this.lerp3(c.n.col, { r: 255, g: 255, b: 255 }, 0.35) : c.n.col, 0.95 * A));
         this._lastOptLabels = cands.filter((c) => plan.has(c.i)).map((c) => c.i);
         // the name's INK box, not a guessed pad
         this._lastOptBoxes = this._lastOptLabels.map((idx) => { const b = plan.get(idx); return { idx, l: b.l, r: b.r, t: b.t, b: b.b }; });
@@ -27871,18 +27873,19 @@ class Component extends DCLogic {
           const x = c.x * scale + ox, y = LY(c) * scale + oy, a = c.r * nodeK * scale, taken = [...nb.blocks, ...this._lastNameBoxes, ...marks]; let foot = H;
           still = this._reducedMotion() || this._winBlur || this.now - (this._touchT || 0) > 45;
           for (const b of nb.blocks) if (b.l < x && b.r > x && b.b > y) if (b.t > y) foot = Math.min(foot, b.t); else still = true;   // (over the place itself: the page is scrolled over the map)
+          const e = still * 4;   // (a resting arrowhead stands whole beside what covers its line: it reaches 4 px from its middle)
           const op = this._camOpen, wait = op?.rip && !op.landed && !op.cancelled;   // (a first opening's own lights leave as its camera lands)
           for (const { n, x: wx, y: wy, k, r } of ways) {   // (`x`, `y`: where this frame drew it: the lights run on between frames, when a held dot's place is given back)
             const dx = wx * scale + ox - x, dy = wy * scale + oy - y, L = Math.hypot(dx, dy), own = Math.sin(n.idx),
               len = L * Math.min(1, ((dx < 0 ? nb.l : W) - x) / dx, ((dy < 0 ? 0 : foot) - y) / dy) - a, put = (u) => {   // one arrowhead `u` px along the stretch, in the line's own axes; it grows from nothing at the stretch's ends
                 const h = k * Math.min(still ? 2 : 1.2, u / 5, (len - u) / 5), v = u + a, px = x + dx / L * v, py = y + dy / L * v;
-                return h * k > still && !taken.some((b) => px > b.l && px < b.r && py > b.t && py < b.b) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
+                return h * k > still && !taken.some((b) => px > b.l - e && px < b.r + e && py > b.t - e && py < b.b + e) && (g.moveTo(v + 2 * h, 0), g.lineTo(v - h, h), g.lineTo(v - h, -h), 1);
               };
             // (never `still ? 1`: a move's card may lie over the place in the frame it lands, and every arrowhead came at once, for one to
             // three frames, under lights that had just left. At rest, and under reduced motion, the clock is long past and gives 1 by itself)
             const up = wait ? 0 : Math.max(0, Math.min(1, (this.now - Math.max(this._wayT || 0, (this.ripples || []).reduce((t, q) => (this._pins?.get(q.b)?.k ?? q.b) === n.idx ? q.t0 + 0.5 : t, 0))) / 0.3));   // (after the landing's own light on this line, the last of them on a number's: `startLandRipple`)
             g.save(); g.translate(x, y); g.rotate(Math.atan2(dy, dx));
-            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up);   // (a lit page fades them with the rest of the map)
+            g.fillStyle = this.rgba(this.lerp3(this._mapColor(n), { r: 255, g: 255, b: 255 }, 0.45), (0.4 + 0.5 * r) * A * fogLow * up * (k < 0 && calm?.on ? calm.low : 1));   // (a lit page fades them with the rest of the map)
             g.beginPath();
             if (still) for (let d = 0, u = len * (0.5 + 0.3 * own); d < len && !put(u + d) && !put(u - d); d += 4);
             else for (let gap = 1 << Math.max(3, Math.log2(len / (2.5 + 12 * r))), from = k * this.now * (26 + 6 * own), m = (-from / gap | 0) - 1, u; (u = from + (m + Math.sin(m) / 6) * gap) < len; m++) put(u);

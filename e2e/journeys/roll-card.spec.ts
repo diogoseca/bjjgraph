@@ -44,6 +44,7 @@
 // faithful harness needs rewrite rules, a different server, or a tree without the duplicates.
 // None of those is measured yet; quartz-cto is not naming a fix until one is.
 import { test, expect } from "@playwright/test"
+import { expectPlaced } from "../place-framing"
 import { journey } from "../dsl"
 
 type Any = any
@@ -128,9 +129,10 @@ test("the roll settles ON the node, and the node names the state it is", async (
     }
   })
 
-  // a TENTH of the deepest read zoom (graphW * 0.0085) — the owner's number
+  // a TENTH of the deepest read zoom (graphW * 0.0085), and since v1.439.0 the zoom of a
+  // place without its framing only (a late file, a film): with it a place stands as near as its moves' names allow
   expect(m.rollZoom, "ROLL_ZOOM is a tenth of the deepest read zoom").toBeCloseTo(0.085, 4)
-  expect(m.zoom, "and the camera actually settles there").toBeLessThan(0.1)
+  const p = await expectPlaced(page, "and the camera actually settles on the place with its moves")
 
   // ON SCREEN, and CLEAR OF THE CARD. The focus used to sit dead centre at y≈450 with the card
   // occupying y≈362..900 — behind the surface that talks about it, at every zoom.
@@ -147,7 +149,8 @@ test("the roll settles ON the node, and the node names the state it is", async (
   // appear inside any node… the label, role and technique name, should appear to the right of
   // it… even when we zoom in or zoom out"). So the claim to check is that the focus label is
   // drawn at all, at this zoom, which the old `rPx > 20` in-node threshold used to SUPPRESS.
-  expect(m.rPx, "the node is drawn at a size a label can hang off").toBeGreaterThan(20)
+  // (v1.439.0: read off the pair as it is drawn; the zoom no longer says how large it is)
+  expect(p.ball.r - p.ball.l, "the node is drawn at a size a label can hang off").toBeGreaterThan(20)
   const named = await page.evaluate(() => {
     const a = (window as Any).__neural
     const n = a.nodes[a.focusIdx]

@@ -69,6 +69,7 @@
 //     a film row whose content arrives after the landing, a card taller than any this viewport has
 //     measured for its rows, the session's first landing at a viewport. Each bound has a mutant.
 import { test, expect } from '@playwright/test';
+import { expectPlaced } from "../place-framing";
 import { journey } from '../dsl';
 
 const seedHalfGuardFilm = async (page: any) => page.evaluate(() => {
@@ -178,7 +179,9 @@ for (const viewport of [{ width: 1440, height: 900 }, { width: 390, height: 844 
         });
         expect(m.path).toBe('/Positions/Half-Guard/Top');
         expect(m.band, 'the reading view frames inside its published node band').toBe(view === 'reading');
-        expect(Math.abs(m.y - m.want), JSON.stringify({ layers, ...m })).toBeLessThan(5);
+        // v1.439.0: was the middle of the band (`want`): a place stands where its moves' names fit, whole in the space there is
+        expect(m.y, JSON.stringify({ layers, ...m })).toBeGreaterThan(0);
+        await expectPlaced(page, JSON.stringify(layers));
       }
     });
   });

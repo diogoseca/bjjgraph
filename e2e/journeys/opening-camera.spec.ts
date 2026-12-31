@@ -56,7 +56,7 @@ import { journey } from "../dsl";
  *   TIME     the opening names its node 1.3 s in and lands 3.7 s after its first frame
  *   ONE      from 0.1 s after the pick to rest, exactly one visible copy of the state's name on every frame
  *   TRAVEL   it sets out centred where the heading's name stood, at its size; mid-flight it is on its way; it never jumps
- *   REST     it ends as the map's label, to the right of its orbs, the flight over, the centre block naming nothing
+ *   REST     it ends as the map's label, whole beside its orbs (v1.439.0: on the side that has the room; was "to the right of"), the flight over, the centre block naming nothing
  *   BREATH   a restart's board waits for a breath out that outlasts the kicker
  *   EXIT     a pause, a drag before the board or a drag mid-flight leaves one name, the label at rest, from the next frame
  *   STILL    under reduced motion the name never flies, and is one name on every frame
@@ -260,7 +260,7 @@ const span = (xs: number[]) => (xs.length ? Math.max(...xs) - Math.min(...xs) : 
  *   ONE     from 0.1 s after the pick (inside its one 0.55 s fade in) to the end: exactly one visible copy on every frame
  *   TRAVEL  it sets out centred where the heading's name stood, at the heading's size; mid-flight it is on its way (never
  *           snapped to its rest) and still larger; it never jumps; the frame after the flight draws the label where it flew to
- *   REST    it ends as the map's label, left-aligned to the right of its orbs, the flight over, the centre block naming nothing */
+ *   REST    it ends as the map's label, whole and beside its orbs, on either side, the flight over, the centre block naming nothing */
 const expectOneName = (S: F[], pick: number) => {
   const named = S.filter((f) => f.t >= pick + 0.1);
   expect(named.length, "premise: at least 40 named instants").toBeGreaterThanOrEqual(40);
@@ -284,7 +284,10 @@ const expectOneName = (S: F[], pick: number) => {
   expect(Math.hypot(after!.label!.ox - last.x, after!.label!.nameY - last.y), "TRAVEL: it rests where it flew to").toBeLessThan(2);
   const end = S.at(-1)!;
   expect([end.tv, end.label?.travel ?? null, end.domName], "REST: the flight is over and the centre block paints no name").toEqual([null, null, 0]);
-  expect(end.label!.ox, "REST: the label stands to the right of its orbs, left-aligned").toBeGreaterThan(end.node!.x);
+  // (v1.439.0: was "to the right of its orbs, left-aligned". A place stands where its moves have room now, near the right edge too, and its name takes the other side there)
+  const side = [end.label!.ox, end.label!.ox + last.w].map(Math.round), orb = Math.round(end.node!.x);
+  expect(side[0] > orb || side[1] < orb, `REST: the label stands beside its orbs, not over them (${side} against ${orb})`).toBe(true);
+  expect(side[0] >= 0 && side[1] <= end.W, `REST: ...and whole on the screen (${side} of ${end.W})`).toBe(true);
 };
 
 // v1.253.0 (U114 a): Book off was a saved state with no way back, and it is no longer read; its variant is retired.

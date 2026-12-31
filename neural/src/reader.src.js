@@ -11,6 +11,7 @@ import { sectionsLook } from "./sections-look.src.js";
 export { sectionsLook };   // (for the dashboard, which can be opened before a reader is: settings-ui.src.js)
 import { sectionLine } from "./section-line.src.js";
 import { ngIntroWanted } from "./intro-ask.src.js";
+import { firstLine } from "./first-line.src.js";
 import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps, NG_EDGE_MS } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
 // the same string; the eager constant cannot reach this bundle), so the meter's count line and its wall's panel are never recorded.
@@ -24,9 +25,9 @@ const GAME_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const CONTENT = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i;
 const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
 // An exchange's picture (`shot`): the widest, in times the roll's own zoom (a whole exchange fits it in 6 of 10 on a phone and in half on a
-// computer; it took up to 24 times), the calm round the places (left, top, right, foot, in px: map-light.src.js's `NG_LIGHT.calm`), and how many
+// computer; it took up to 24 times), but as far out as a place may stand (`far`, in map widths: place-view.src.js's `VIEW.far`) where it begins so wide; the calm round the places (left, top, right, foot, in px: map-light.src.js's `NG_LIGHT.calm`), and how many
 // seconds it goes ahead of the light (what the camera's spring lags: 2 / 14, `trackW` in updateCamera)
-const NG_SHOT = { max: 3, calm: [34, 38, 34, 37], lead: 0.143 };
+const NG_SHOT = { max: 3, far: 0.42, calm: [34, 38, 34, 37], lead: 0.143 };
 const REFERENCE = /^\/(Principles|Learning|Systems)\//;
 const cleanPath = (path) => decodeURI(new URL(path, location.href).pathname).replace(/\.html$/, "").replace(/\/$/, "") || "/";
 // WALL2: the reader opens only an address that resolves to the site's own origin (a path such as `//host/x` does not)
@@ -94,8 +95,6 @@ const POSITION_ORDER = "videos aka confused definition principles options safety
 // the rest as before. A submission's guide still goes last (S1 a, `rank`). Positions and reference pages keep their orders above.
 // Pinned by e2e/journeys/related-principles.spec.ts.
 const TECHNIQUE_ORDER = "videos overview mistakes principles principle-links recognition setup prerequisites options safety".split(" ");
-// Where both stand nobody is on top. The data has a top and a bottom for every place and no mark for these, so they are told by name.
-const UPRIGHT = /^standing (?!guard)|clinch/i;
 /** `b` comes after `a` in the page */
 const stands = (a, b) => !!(a.compareDocumentPosition(b) & 4);
 // `el` to its place beside `ref`, and the keyboard's focus stays in it: moveBefore never takes it out, so nothing is announced again; in a browser
@@ -1796,7 +1795,7 @@ class Reader {
   /** THE PICTURE OF AN EXCHANGE (`_shot`, app.src.jsx): how wide, and where it looks. Read every frame, composed anew only when a light sets
    *  off (`pulse.path`), the window changes size, or the drawer opens or closes: the room is what the drawer leaves once it stands.
    *  HOW WIDE: every place of the exchange so far, if they fit; else those the light goes to now; never closer than the roll's own framing of
-   *  the place, never closer than it was, and never wider than `max`, for past that the places are dots.
+   *  the place, never closer than it was, and never made wider than `max`, for past that the places are dots.
    *  WHERE: the least pan that brings them in. `views` = the picture with the light at each place of its way: that place always in it, then
    *  what comes next, then where it came from, then the rest, each as far as the ones before it allow. While the light travels the picture
    *  goes from one to the next at the light's own pace, a moment ahead of it (`lead`: what the camera's spring lags), so the light stays in it. */
@@ -1829,8 +1828,9 @@ class Reader {
       return [m.x + (W / 2 - R.right) * z + Math.max(E * z, r + g), m.x + (W / 2 - R.left) * z - Math.max(L * z, r + g), m.y + (H / 2 - R.bottom) * z + Math.max(D * z, v + g), m.y + (H / 2 - R.top) * z - Math.max(U * z, v + g)];
     });
     const fits = (ids, w) => { const v = stand(ids, w), most = k => Math.max(...v.map(q => q[k])), least = k => Math.min(...v.map(q => q[k])); return most(0) <= least(1) && most(2) <= least(3); };
-    const rest = a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max = Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
-    const was = s.w || Math.max(rest, Math.min(max, a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
+    // (its limit too is the one it began with: a place it only passes through may stand wider by itself, and raised it)
+    const rest = s.w ? 0 : a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max ||= Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
+    const was = s.w || Math.max(rest, Math.min(Math.max(max, NG_SHOT.far * a.graphW), a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
     s.w = wide(s.ids); if (!fits(s.ids, s.w)) s.w = wide(path);
     // as far as the ones before it allow: each narrows where the camera may stand, or draws it to its own side
     s.near = (ids, at) => {
@@ -1945,10 +1945,7 @@ class Reader {
   }
   // THE LINE ABOVE THE CARDS (v1.434.0): "You are on top. Tap a move to play it.", and "Start here" where the first card's badge says
   // "Suggested". A press plays the move at once, and nothing on the page said so.
-  // FOR WHOM: a device nobody has played a move on. The saved progress tells it, `tut.done`: `commit` (its twin is the challenge
-  // `white.commit`, "Execute a move") is written by the press itself, from a place or a submission, and `escape` by an escape; neither is ever
-  // trimmed. The exchange ledger (`flow`) would not do: it knows no move played from a submission's page and forgets after 180 days.
-  // Somebody who has signed out has played in the account's copy, so a device that holds one is nobody new. No key of its own.
+  // FOR WHOM, and its words: first-line.src.js, which the framing of a place asks too.
   // WHERE: on a page opened on purpose (`_readerIntent`), as its hand stands. Not in a roll: any play ends that
   // (`beginPlay`), and the one the front page begins never had it. Nor in a live catch, a study (its moves are counted nowhere, so it would never
   // end) or a story, which opens over the page it was asked for on. With the first press it is gone.
@@ -1956,19 +1953,14 @@ class Reader {
   // box. It is the reader's and not the row's, because the row's box clips what stands over it and carries what it holds along sideways.
   // Not a live region: a screen reader meets it once, on its way to the cards. e2e/journeys/first-line.spec.ts.
   startHere(hand, row) {
-    const a = this.app, done = a.tut?.done || {};
-    const on = !!(hand && a._readerIntent && !done.commit && !done.escape && !a._defensePressure && !a._studyRoll
-      && !document.getElementById("ng-intro") && !this.accountHere());
+    const a = this.app, say = hand && !a._defensePressure && !a._studyRoll && firstLine(a, a.nodes?.[a.currentPos], a.playerRole), on = !!(say && !document.getElementById("ng-intro"));
     if (on !== !!a._startHere) { a._startHere = on; a.paintChoiceValues(); }
     if (!on) { this.startLine?.remove(); return; }
-    const line = this.startLine ||= element("p", { class: "ng-start-line" }), n = a.nodes[a.currentPos];
-    const say = (n.ty !== "positions" || UPRIGHT.test(n.t) ? "" : a.playerRole === "bottom" ? "You are on the bottom. " : "You are on top. ")
-      + (matchMedia("(hover: none)").matches ? "Tap" : "Click") + " a move to play it.";
+    const line = this.startLine ||= element("p", { class: "ng-start-line" });
     if (line.textContent !== say) line.textContent = say;
     if (line.nextSibling !== row) row.before(line);
     return line;
   }
-  accountHere() { try { return /owner:account:/.test(Object.keys(localStorage)); } catch (e) { return false; } }
   // (Here since v1.434.0, from app.src.jsx: only the reader calls it, and the first download has no room for what comes after it.)
   // The media owner supplies width and spacing; Sections measures its natural height.
   // Below 1152px of free pane, the film fills the 680px reading column (16px phone

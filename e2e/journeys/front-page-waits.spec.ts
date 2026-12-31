@@ -313,9 +313,10 @@ for (const s of [PHONE, PC]) test.describe(`WAY BACK ${s.width}x${s.height}`, ()
 
   test("THE SAME PLACE: a roll begun after a way back stands on the screen where the first one stood", async ({ page }) => {
     const y = async () => { await hand(page); let was = NaN; await expect.poll(async () => { const now = await page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.currentPos], p = a.pairMid(n); return (p.y - a.cam.cy) * a.W / a.cam.vw + a.H / 2 }), still = Math.abs(now - was) < 0.05; was = now; return still }, { message: "premise: the camera has come to rest", intervals: [700], timeout: 20_000 }).toBe(true); return was }
-    await open(page, { settings: { startFrom: "standing" } }); await press(page, await middle(page), s.touch); const first = await y(), at1 = (await state(page)).place
-    await page.goBack({ waitUntil: "commit" }); await stands(page); await press(page, await middle(page), s.touch); const again = await y()
-    expect((await state(page)).place, "premise: the same place").toBe(at1); expect(Math.abs(again - first), `the place stands as at first (${first.toFixed(1)}, ${again.toFixed(1)})`).toBeLessThan(3)
+    await open(page, { settings: { startFrom: "standing" } }); await press(page, await middle(page), s.touch); const first = await y(), side = () => page.evaluate(() => { const a = (window as W).__neural; return a.nodes[a.currentPos].id }), at1 = await side()
+    // (the side is drawn 50/50 for every roll, and each side of a place stands on the map with its own moves, v1.439.0: the same draw both times)
+    await page.goBack({ waitUntil: "commit" }); await stands(page); await page.evaluate(() => (window as W).__neural.rig("role", [0])); await press(page, await middle(page), s.touch); const again = await y()
+    expect(await side(), "premise: the same place, from the same side").toBe(at1); expect(Math.abs(again - first), `the place stands as at first (${first.toFixed(1)}, ${again.toFixed(1)})`).toBeLessThan(3)
   })
 })
 

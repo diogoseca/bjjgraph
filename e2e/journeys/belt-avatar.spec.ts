@@ -1,4 +1,5 @@
 import { expect, test, type Page } from "@playwright/test"
+import { bring } from "../place-framing"
 import { resolve } from "node:path"
 import { barTakes, journey, masterListSeam } from "../dsl"
 import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } from "../fixtures/neural-auth-sdk"
@@ -185,12 +186,9 @@ test("the player gives way to a hovered pair's name: on Mount's page at 1440, El
     const a = await cam(); await j.advance(300); const b = await cam()
     return Math.max(Math.abs(b[0] - a[0]) * b[3], Math.abs(b[1] - a[1]) * b[3], Math.abs(b[2] / a[2] - 1) * 1e4) < 0.05
   }, { timeout: 30_000, message: "premise: the camera at rest" }).toBe(true)
-  // v1.435.0: with the taller map this orb lies at the window's very foot, its name over the moves. A player who wants it drags the map up a little.
-  const from = await page.evaluate(() => { const a = (window as W).__neural
-    for (let y = 300; y < 560; y += 13) for (let x = 40; x < 240; x += 13) if (a._onMap(document.elementFromPoint(x, y)) && a._pickAt(x, y)[0] < 0) return [x, y] as [number, number]
-    return null })
-  expect(from, "premise: a bare point of the map to drag from").not.toBeNull()
-  await page.mouse.move(...from!); await page.mouse.down(); for (let i = 1; i <= 10; i++) await page.mouse.move(from![0], from![1] - 10 * i); await page.mouse.up(); await j.advance(400)
+  // The case is an orb beside the player's corner: the map is dragged until this one is there (v1.435.0: 100 px up; v1.439.0: from wherever it stands)
+  const beside = await page.evaluate(() => { const y = document.querySelector("[data-map-you]")!.getBoundingClientRect(), a = (window as W).__neural; return { i: a.nodes.find((x: W) => x.t === "Elbow Escape from Back")?.idx, to: { x: y.right + 100, y: (y.top + y.bottom) / 2 } } })   // (so far that the name, with the cards to the right of it, goes left and over the corner)
+  await bring(page, j, beside.to, beside.i); await j.advance(400)
   const orb = await page.evaluate(() => {
     const a = (window as W).__neural, rect = a.canvas.getBoundingClientRect(), s = a.W / a.cam.vw, n = a.nodes.find((x: W) => x.t === "Elbow Escape from Back")
     if (!n) return null
