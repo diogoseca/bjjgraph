@@ -20,6 +20,10 @@ const bounded = (ms, p) => Promise.race([p, new Promise(r => setTimeout(r, ms, n
 const GAME_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const CONTENT = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i;
 const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
+// An exchange's picture (`shot`): the widest, in times the roll's own zoom (a whole exchange fits it in 6 of 10 on a phone and in half on a
+// computer; it took up to 24 times), the calm round the places (left, top, right, foot, in px: map-light.src.js's `NG_LIGHT.calm`), and how many
+// seconds it goes ahead of the light (what the camera's spring lags: 2 / 14, `trackW` in updateCamera)
+const NG_SHOT = { max: 3, calm: [34, 38, 34, 37], lead: 0.143 };
 const REFERENCE = /^\/(Principles|Learning|Systems)\//;
 const cleanPath = (path) => decodeURI(new URL(path, location.href).pathname).replace(/\.html$/, "").replace(/\/$/, "") || "/";
 // WALL2: the reader opens only an address that resolves to the site's own origin (a path such as `//host/x` does not)
@@ -1676,6 +1680,56 @@ class Reader {
     if (this.layoutFrame || this.app.__ngDestroyed) return;
     this.layoutFrame = requestAnimationFrame(() => { this.layoutFrame = 0; this.layoutNow(); });
   }
+  /** THE PICTURE OF AN EXCHANGE (`_shot`, app.src.jsx): how wide, and where it looks. Read every frame, composed anew only when a light sets
+   *  off (`pulse.path`), the window changes size, or the drawer opens or closes: the room is what the drawer leaves once it stands.
+   *  HOW WIDE: every place of the exchange so far, if they fit; else those the light goes to now; never closer than the roll's own framing of
+   *  the place, never closer than it was, and never wider than `max`, for past that the places are dots.
+   *  WHERE: the least pan that brings them in. `views` = the picture with the light at each place of its way: that place always in it, then
+   *  what comes next, then where it came from, then the rest, each as far as the ones before it allow. While the light travels the picture
+   *  goes from one to the next at the light's own pace, a moment ahead of it (`lead`: what the camera's spring lags), so the light stays in it. */
+  shot(s) {
+    const a = this.app, p = a.pulse, size = [a.W, a.H, Math.round(a._paneLayout(true).left)].join("x");
+    const fresh = !s.views || p && p.path !== s.path || s.size !== size;
+    if (fresh) { s.size = size; s.end = null; this.compose(s, p ? p.path : s.path || [a.currentPos]); }
+    s.ride = false;
+    // the page can be scrolled while the game stands: the picture is the one of the moment it stopped (v1.437.1's rule: the map stands still under the page)
+    const top = this.root.scrollTop; if (fresh || !a.paused) s.top = top;
+    const view = c => a._paneCameraTarget({ cx: c[0], cy: c[1], vw: s.w, _paneFraction: s.pane }), last = s.views.length - 1;
+    // the move played stands clear of everything that lies over the map, its name with it. Between an attack's entry and its finish no move is under way for a second,
+    // and after a miss none until the opponent's: the picture is kept, it does not fall back and come again
+    const end = a._execution && !(s.end && s.top !== top) ? (s.end = this.frameExecution(view(s.views[last]), a.nodes[a._exchangeAt()])) : s.end || view(s.views[last]);
+    if (!p || p.done || p.path !== s.path || p.seg >= last) return end;
+    const i = p.seg, from = view(a._execution ? s.near([p.path[i]], [end.cx, end.cy]) : s.views[i]), to = i + 1 < last ? view(s.views[i + 1]) : end;
+    // LESS MOTION: placed, not travelled. The picture stands where this leg leads to from when the light sets out
+    if (from.cx === to.cx && from.cy === to.cy || a._reducedMotion()) return to;
+    // (the light waits 0.38 s before it sets out: `updateTravel`)
+    const sec = p.t + ((i || p.t ? 0 : Math.min(0, a.now - p.t0 - .38)) + NG_SHOT.lead) / a._legTime(p.path[i], p.path[i + 1], p.cap), e = a.ease(Math.max(0, Math.min(1, sec)));
+    s.ride = !fresh;
+    return { ...to, cx: from.cx + (to.cx - from.cx) * e, cy: from.cy + (to.cy - from.cy) * e };
+  }
+  compose(s, path) {
+    const a = this.app, n = a.nodes, W = a.W, H = a.H, P = a._paneLayout(true), R = { ...a._viewRect({ band: true }), left: P.left }, T = a.camTarget, ly = a._LY || (q => q.y), [L, U, E, D] = NG_SHOT.calm;
+    s.path = path; s.ids = [...new Set([...path, ...(s.ids || [])])];
+    // where the camera may stand at the width w to have every one of `ids` in the calm of the band, as it is drawn: both its dots, and their light
+    const stand = (ids, w) => ids.map(i => {
+      const q = n[i], m = a.pairMid(q), z = w / W, r = q.r * 1.28 * Math.max(.4, Math.min(1, w / (a.graphW * .5))), v = r + (q.pi >= 0 ? Math.abs(ly(q) - m.y) : 0), g = 8 * z;
+      return [m.x + (W / 2 - R.right) * z + Math.max(E * z, r + g), m.x + (W / 2 - R.left) * z - Math.max(L * z, r + g), m.y + (H / 2 - R.bottom) * z + Math.max(D * z, v + g), m.y + (H / 2 - R.top) * z - Math.max(U * z, v + g)];
+    });
+    const fits = (ids, w) => { const v = stand(ids, w), most = k => Math.max(...v.map(q => q[k])), least = k => Math.min(...v.map(q => q[k])); return most(0) <= least(1) && most(2) <= least(3); };
+    const rest = a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max = Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
+    const was = s.w || Math.max(rest, Math.min(max, a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
+    s.w = wide(s.ids); if (!fits(s.ids, s.w)) s.w = wide(path);
+    // as far as the ones before it allow: each narrows where the camera may stand, or draws it to its own side
+    s.near = (ids, at) => {
+      const c = [-1e9, 1e9, -1e9, 1e9], into = (v, k) => Math.max(c[k], Math.min(c[k + 1], v));
+      for (const [x0, x1, y0, y1] of stand(ids, s.w)) for (const [k, lo, hi] of [[0, x0, x1], [2, y0, y1]]) [c[k], c[k + 1]] = lo > hi ? [into((lo + hi) / 2, k), into((lo + hi) / 2, k)] : [into(lo, k), into(hi, k)];
+      return [into(at[0], 0), into(at[1], 2)];
+    };
+    // what stands in the middle of the band stays there while the picture widens
+    s.pane = P.shift / W;
+    let at = [T.cx - (s.pane - (T._paneFraction || 0)) * T.vw + ((R.left + R.right - W) / 2) * (T.vw - s.w) / W, T.cy + ((R.top + R.bottom - H) / 2) * (T.vw - s.w) / W];
+    s.views = path.map((_, i) => at = s.near([...path.slice(i), ...path.slice(0, i).reverse(), ...s.ids], at));
+  }
   frameExecution(target, node) {
     // D-322: a scrolled-to-top choice must keep its clicked rectangle. Fit the
     // whole pair/name around occupied surfaces, not above an impossible band.
@@ -1696,6 +1750,9 @@ class Reader {
     // Reserve the role and qualifier rows at either naming anchor (seat/pair).
     const box = { left: Math.min(...orbs.map(r => r.left)), right: Math.max(...orbs.map(r => r.right)) + 11 + Math.max(80, a._labelWidthPx(node)),
       top: Math.min(...orbs.map(r => r.top), p.y - 36, midY - 36), bottom: Math.max(...orbs.map(r => r.bottom), p.y + 40, midY + 40) };
+    // ...and the ring of its chance (v1.437.3), which the needle goes all the way round: as wide as draw() has it, 44 to 72 px, and its line. Where there is no room
+    // for all of it (a phone on its side) the pair and the name come first
+    const R = Math.min(72, Math.max(44, 22 * scale)) + 4, ringed = { left: Math.min(box.left, p.x - R), right: Math.max(box.right, p.x + R), top: Math.min(box.top, p.y - R), bottom: Math.max(box.bottom, p.y + R) };
     const root = rect(this.root), occupied = [];
     const visible = el => {
       if (!el?.isConnected) return null;
@@ -1717,9 +1774,9 @@ class Reader {
     const left = a._paneLayout().left + 12, right = W - 12;
     // D-326: a phone's centred reduced-motion stand-in leaves 96px a side, which
     // fits the reserved box only at a 4px clearance. Painted pixels still never touch.
-    const search = (within, reserved) => {
+    const plain = box, search = (within, reserved) => {
       const taken = reserved ? [...occupied, reserved] : occupied;
-      for (const gap of [12, 4]) {
+      for (const box of [ringed, plain]) for (const gap of [12, 4]) {
         const xs = [0, left - box.left, right - box.right], ys = [0, 12 - box.top, H - 12 - box.bottom];
         for (const r of taken) { xs.push(r.left - gap - box.right, r.right + gap - box.left); ys.push(r.top - gap - box.bottom, r.bottom + gap - box.top); }
         if (band) ys.push(toast.bottom + 1 - p.y, card.top - 1 - p.y);
@@ -1746,7 +1803,8 @@ class Reader {
     // now. With no free spot anywhere the pair falls back to the band (D9-N3 (iii), the floor), counted.
     // The painted pair never intersects an occupied rectangle (roll-execution's phone sweep, reader scroll
     // 0-290px at 390x844 and 390x631).
-    const nodeBand = this.nodeBand || null, col = rect(this.articleEl);
+    // (the band as it is to be seen: a story has the map between its own bars, `_viewRect`, intro.src.js)
+    const nodeBand = this.nodeBand ? a._viewRect({ band: true }) : null, col = rect(this.articleEl);
     const free = nodeBand && (search(nodeBand) || col.width && search(null, { left: col.left, right: col.right, top: nodeBand.bottom, bottom: H })) || search(null);
     if (free) return free;
     // U52 b: D-370's free space was the landing card's slot, emptied for the execution. An asking question is a

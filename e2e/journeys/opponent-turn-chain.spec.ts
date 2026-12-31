@@ -9,7 +9,7 @@ import { journey } from "../dsl";
  * exception scoped to the chain, each of the opponent's legs at most 1.0 s, the reward notice held through his turn, the
  * names and lines readable at the widest framing, the banner's two lines clear of the chain at 390.
  *
- *   S1 one framing for the whole chain (`_chainFrame`), the opponent's legs capped (NG_CHAIN.leg), the reward held
+ *   S1 one framing for the whole chain (since v1.437.3 the exchange's own picture, `_shot`: exchange-camera.spec.ts), the opponent's legs capped (NG_CHAIN.leg), the reward held
  *   S2 the path with direction (`_drawChain`, published `_lastChain`), the chain named (pass "chain"), the light's exception
  *   S3 the banner as one sentence (`_chainLine`)
  *   S4 the article stepped back (`_chainArticle`, reading.css)
@@ -20,7 +20,7 @@ import { journey } from "../dsl";
  * The harness serves no dossier chunks, so no film; nothing here reads one (§6.4).
  *
  * MUTANTS (each red after a green control; the run in reports/mapshows.md, OPP1-S1-4):
- *   C1 no framing at the opponent's choice                  → "S1 …" at "every place of the chain is in the visible map"
+ *   C1 no framing at the opponent's choice                  → "S1 …" at "every place of the opponent's way has been in the visible map"
  *   C2 a framing per leg (the follow camera keeps the width) → "S1 …" at "one glide"
  *   C3 the opponent's legs uncapped                          → "S1 the opponent's legs…" at "at most 1.0 s"
  *   C4 the reward not held by the chain                      → "S1 the reward notice…" at "no notice during his turn"
@@ -54,6 +54,7 @@ const snap = (page: Page) => page.evaluate(() => {
   return {
     now: a.now, cur: a.currentPos, t: n.t, role: a.playerRole, url: location.pathname, hist: history.length,
     hand: live.length, pulse: a.pulse && !a.pulse.done ? { path: a.pulse.path.slice(), seg: a.pulse.seg, cap: a.pulse.cap } : null,
+    head: a.pulse && !a.pulse.done ? ((h) => ({ x: (h.x - a.cam.cx) * a.W / a.cam.vw + a.W / 2, y: (h.y - a.cam.cy) * a.W / a.cam.vw + a.H / 2 }))(a.headPos()) : null,
     actor: a.activeMove ? a.activeMove.verb : null, kick: (a.evKickerRef.current || {}).textContent || "", text: (a.evTextRef.current || {}).textContent || "",
     vw: a.cam.vw, tvw: a.camTarget.vw, rest: a.graphW * a.ROLL_ZOOM, held: a.camHeld(),
     band: { l: R.left, t: R.top, r: R.left + R.width, b: R.top + R.height },
@@ -121,7 +122,7 @@ for (const [w, h, touch] of [[1440, 900, false], [1048, 773, false], [390, 631, 
   test.describe(`${w}x${h}`, () => {
     test.use(touch ? { viewport: { width: w, height: h }, hasTouch: true, isMobile: true } : { viewport: { width: w, height: h } });
 
-    test(`S1 one glide frames the whole chain at the opponent's choice and holds it to the hand; never closer than the roll's zoom (${w})`, async ({ page }) => {
+    test(`S1 one picture from the opponent's choice to the hand: it never closes in, never past three times the roll's zoom, and goes with the light from place to place (${w})`, async ({ page }) => {
       const j = journey(page);
       await hisCase(page, j);
       const frames = await playOut(page, j);
@@ -134,12 +135,19 @@ for (const [w, h, touch] of [[1440, 900, false], [1048, 773, false], [390, 631, 
       // ONE GLIDE: from the choice to the landing the camera's width only grows, then holds (never a framing per leg)
       for (let i = 1; i < turn.length; i++) expect(turn[i].vw, `one glide: the width never closes in again during his turn (frame ${i})`).toBeGreaterThanOrEqual(turn[i - 1].vw - 0.5);
       expect(Math.min(...turn.map((f) => f.vw)), "never closer than the roll's zoom").toBeGreaterThanOrEqual(turn[0].rest - 0.5);
-      // once the glide has settled, every place of the chain the frame drew is in the visible map, at every frame to the hand
+      // v1.437.3: three times the roll's zoom at most (a whole chain at any width was nearly the whole map on a phone). Where its places lie further apart than that
+      // the picture pans with the light: every place of the opponent's way has been in it, and the light is, at every settled frame (your own missed
+      // move stays in it where the whole exchange fits: exchange-camera.spec.ts)
+      expect(Math.max(...turn.map((f) => f.vw)), "never wider than three times the roll's zoom").toBeLessThanOrEqual(turn[0].rest * 3 + 0.5);
       const settled = turn.filter((f, i) => i > 0 && Math.abs(f.vw - f.tvw) < 1 && f.chain);
       expect(settled.length, "premise: the glide settles while he travels").toBeGreaterThan(3);
-      for (const f of settled) for (const L of f.chain.legs) {
-        expect(inside({ x: L.x1, y: L.y1 }, f.band) && inside({ x: L.x2, y: L.y2 }, f.band), `every place of the chain is in the visible map (${JSON.stringify(L)})`).toBe(true);
+      const seen = new Map<number, boolean>();
+      for (const f of settled) {
+        expect(f.head && inside(f.head, f.band), `the light is in the visible map (${JSON.stringify({ head: f.head, band: f.band })})`).toBe(true);
+        for (const L of f.chain.legs) if (L.who === "opp") for (const [i, x, y] of [[L.a, L.x1, L.y1], [L.b, L.x2, L.y2]]) seen.set(i, !!seen.get(i) || inside({ x, y }, f.band));
       }
+      expect(seen.size, "premise: the opponent's way has its two places (the move fails, and they stay)").toBe(2);
+      expect([...seen].filter(([, v]) => !v), "every place of the opponent's way has been in the visible map").toEqual([]);
       const last = frames[frames.length - 1];
       expect(last.held, "the camera is his again when he can act").toBe(false);
     });

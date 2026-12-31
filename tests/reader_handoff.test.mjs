@@ -59,13 +59,20 @@ test("D-329: reading-view execution framing stays inside the node band the landi
   const r = Object.create(Reader.prototype), a = r.app = { W: 390, H: 844, graphW: 16000, nodes: [n, partner],
     _execution: { card }, evRef: { current: toast }, accountRef: {}, shareCueRef: {}, _challengeRewardEl: null,
     wrapRef: { current: { querySelectorAll: () => [] } }, _LY: q => q.y, get: (key, fallback) => fallback,
-    _nodeHalfW: () => 17, _labelWidthPx: () => 110, pairMid: () => ({ x: 0, y: 16 }), _paneLayout: () => ({ left: 0 }) };
+    _nodeHalfW: () => 17, _labelWidthPx: () => 110, pairMid: () => ({ x: 0, y: 16 }), _paneLayout: () => ({ left: 0 }), _viewRect: () => ({ left: 0, right: 390, ...r.nodeBand, ...bars }) };
+  let bars = null;
   r.root = { getBoundingClientRect: () => ({ top: 78, bottom: 754 }), contains: () => false };
   r.articleEl = surface(12, 234, 366, 520); r.contents = null; r.gameSections = [];
   r.nodeBand = { top: 78, bottom: 214, height: 136 };
   const fixed = r.frameExecution({ cx: 0, cy: 0, vw: 390, _paneFraction: 0 }, n), p = { x: 195 - fixed.cx, y: 422 - fixed.cy };
   assert.ok(p.y - 36 >= 78 && p.y + 56 <= 214, "the reserved pair box sits inside the node band: " + JSON.stringify(p));
   assert.ok(p.x - 17 >= 150 + 4, "and beside the card, never under it");
+  // v1.437.3: the ring of the chance (44 px here, and its line) is part of what has to fit, and the band is the one that is to be seen: a story lays its bars over it
+  assert.ok(p.x - 48 >= 150 + 4 && p.y - 48 >= 78 && p.y + 48 <= 214, "with the whole ring of its chance: " + JSON.stringify(p));
+  bars = { top: 78, bottom: 190 };   // (the pair stands at the band's foot: that is where a bar bites)
+  const told = 422 - r.frameExecution({ cx: 0, cy: 0, vw: 390, _paneFraction: 0 }, n).cy;
+  assert.ok(told - 48 >= 78 && told + 56 <= 190, "and between a story's bars, where it has some: " + told);
+  bars = null;
   r.nodeBand = null;
   const free = r.frameExecution({ cx: 0, cy: 0, vw: 390, _paneFraction: 0 }, n);
   assert.notDeepEqual(free, fixed, "without the band the free-space search answers differently (the control)");

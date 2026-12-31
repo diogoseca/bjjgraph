@@ -312,12 +312,12 @@ question or plays in place (VID1: "show the video only on top of everything, and
 
 ### The commit hands the camera to the roll (v1.135.1)
 
-`userActiveNow()` (4 game-seconds since `lastInteract`) is the ONE condition that suppresses the
-follow-cam — and the pick's own click wrote it, so the camera stood still while the pulse left.
-`enterAttempt` ages the latch out and releases any focus lease: committing is the ownership
-doctrine's "asking to go somewhere else is a decision" case. Execution framing then owns the
-technique and result until handoff or a deliberate camera gesture. Pinned by `roll-card.spec.ts`
+`userActiveNow()` (4 game-seconds since `lastInteract`) suppresses the follow-cam, and the pick's own
+click writes it: `enterAttempt` ages it out and releases any focus lease. Pinned by `roll-card.spec.ts`
 and `roll-execution.spec.ts`.
+
+**One picture to where it leads** (`_shot`): one zoom out, 3x the roll's at most, and one in;
+where the light goes stays in view. Pinned by `exchange-camera.spec.ts`.
 
 ### The panic drill is multiple choice (v1.135.0)
 
@@ -665,7 +665,8 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 
 **The introduction** (`intro*.src.js`) is the first landing on 2 in 3 new devices:
 a film of six steps, a move; one group picks its side; the game. The third meets the map at rest. The opening waits 1.5 s, then has none. The roll stands while words do;
-Skip or Esc ends it; left, it resumes. An article: one line. Pinned by `introduction.spec.ts`.
+Skip or Esc ends it; left, it resumes. An article: one line. Six marks fill
+as steps run, breathe where the player is asked; Next where a step ends alone. Pinned by `introduction*.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The

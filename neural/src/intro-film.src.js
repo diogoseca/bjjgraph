@@ -14,7 +14,9 @@ const WORDS = {
 /** Step 4's two arrows: a number of the first card, what it says, and where its words begin, in px from the card's edge. */
 const MARKS = [[".ngodds", "How often this move works", 0, 116], ["[data-choice-win]", "How often you win the whole roll", 128, 140]];
 const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointer-events:auto;transform:scaleY(0);transition:transform .7s cubic-bezier(.3,.85,.35,1)}.ngf-shut .ngf-bar{transform:none}.ngi-calm .ngf-bar{transition:none}
-.ngf-top{top:0;height:13%;transform-origin:50% 0}.ngf-low{bottom:0;height:31%;transform-origin:50% 100%}.ngf-line{position:absolute;left:0;bottom:0;height:2px;width:100%;background:#e2c877;transform-origin:0 50%}
+.ngf-top{top:0;height:13%;transform-origin:50% 0}.ngf-low{bottom:0;height:31%;transform-origin:50% 100%}
+.ngf-steps{position:absolute;left:12px;right:12px;bottom:calc(8px + env(safe-area-inset-bottom));display:flex;gap:5px;z-index:9}.ngf-steps i{flex:1;height:4px;border-radius:2px;overflow:hidden;background:rgba(226,200,119,.28)}.ngf-steps b{display:block;height:100%;background:linear-gradient(90deg,#c6a24c,#f0d88f);transform-origin:0 50%;transform:scaleX(0)}
+.ngf-steps .ngf-wait b{transform:none!important;animation:ngfWait 2.4s ease-in-out infinite}@keyframes ngfWait{0%,to{opacity:.1}50%{opacity:.7}}.ngi-calm .ngf-steps .ngf-wait b{animation:none;opacity:.4}
 .ngf-cap{position:absolute;left:24px;right:24px;top:calc(69% + 26px);text-align:center}.ngf-cap h2{font-size:25px;line-height:31px}.ngf-cap p{margin-top:8px!important;font-size:17.5px;line-height:26px}
 .ngf-turn{position:absolute;left:0;right:0;margin:0 auto;width:max-content;max-width:calc(100vw - 48px);text-align:center}.ngf-turn h2{font-size:32px;line-height:38px}.ngf-turn p{margin-top:6px!important;font-size:17px;line-height:25px;color:#e6e8f0!important}
 .ngf-pick{top:calc(69% + 8px)}.ngf-pick p{font-size:17px}
@@ -23,16 +25,16 @@ const CSS = `.ngf-bar{position:absolute;left:0;right:0;background:#07080c;pointe
 @media (min-width:700px){.ngf-top{height:12%}.ngf-low{height:24%}.ngf-cap{top:calc(76% + 30px)}.ngf-cap h2{font-size:34px;line-height:42px}.ngf-cap p{font-size:20px;line-height:29px}.ngf-turn h2{font-size:44px;line-height:52px}.ngf-turn p{font-size:20px;line-height:30px}.ngf-pick{top:calc(76% + 14px)}}
 .ngf-tight{max-width:calc(100vw - 24px)}.ngf-turn.ngf-tight h2{font-size:26px;line-height:30px}.ngf-turn.ngf-tight p{margin-top:4px!important;font-size:15.5px;line-height:22px}
 @media (min-width:700px) and (max-height:719px){.ngf-low{height:31%}.ngf-cap{top:calc(69% + 20px)}}
+@media (max-width:699px) and (max-height:719px){.ngf-cap{top:calc(69% + 8px)}.ngf-cap h2{font-size:min(25px,5.8vw);line-height:1.2}.ngf-cap p{margin-top:6px!important;line-height:24px}}
 @media (max-height:539px){.ngf-cap h2{font-size:min(25px,5.8vw,5.4vh);line-height:1.2}.ngf-cap p{margin-top:.6vh!important;font-size:min(17px,4.4vh);line-height:1.25}.ngf-pick{top:69%}#ng-intro .ngf-pick .ngi-side{margin-top:1.4vh}}
 @media (min-width:560px) and (max-height:539px){.ngf-cap{top:calc(69% + 18px)}.ngf-cap h2{font-size:min(28px,3.2vw)}.ngf-cap p{margin-top:4px!important;font-size:min(17px,2.6vw);line-height:1.4}.ngf-pick{display:grid;grid-template-columns:auto auto;justify-content:center;align-items:center;column-gap:16px;left:12px;right:12px}.ngf-pick div{grid-area:1/2/3}#ng-intro .ngf-pick .ngi-side{margin-top:0}}
 .ngf-near:before{inset:0 -30px -26px}.ngf-over{left:14px;right:auto;margin:0;text-align:left;max-width:calc(100vw - 118px)}.ngf-over:before{inset:-8px -20px -6px}`;
 
 export function tell(T) {
   const { root, app: a, phone } = T, style = T.style(CSS), make = (cls, html) => T.el("div", cls, html);
-  const top = make("ngf-bar ngf-top", ""), low = make("ngf-bar ngf-low", '<i class="ngf-line"></i>'); root.prepend(top, low); T.undo.push(() => style.remove());
+  const top = make("ngf-bar ngf-top", ""), low = make("ngf-bar ngf-low", ""), steps = make("ngf-steps", "<i><b></b></i>".repeat(6)); steps.setAttribute("aria-hidden", "true"); root.prepend(top, low); root.append(steps); T.undo.push(() => style.remove());
   let cap = null, marks = null;
   const bars = (shut) => { void root.offsetWidth; root.classList.toggle("ngf-shut", shut); return T.nap(shut ? 620 : 500); };
-  const far = (n) => { low.firstChild.style.transform = `scaleX(${n / 6})`; };   // how far the film has come
   const clear = async () => { const c = [cap, marks].filter(Boolean); cap = marks = null; if (!c.length) return; for (const e of c) e.classList.add("ngi-out"); await T.nap(240); for (const e of c) e.remove(); };
   /** One caption, by its words; `cls` is where it stands. The words come one after the other, buttons last. A LINE BREAKS BETWEEN ITS SENTENCES AND
    *  NOWHERE ELSE: each is a box of its own, and where a place's long name makes one wider than the screen the line is written smaller. */
@@ -90,23 +92,25 @@ export function tell(T) {
   return {
     frame: { l: 0, r: innerWidth, t: innerHeight * 0.13, b: edge }, low: edge + 26,
     spot: () => ({ at: mid, vw: a.graphW * (phone ? 0.13 : 0.3) }),
+    /** One mark for each step, over the bar and where it is open: those passed are full, the present one is as far as its time, those to come are empty. */
+    marks(k, full, waits) { [...steps.children].forEach((e, i) => { e.classList.toggle("ngf-wait", waits && i === k - 1); e.firstChild.style.transform = `scaleX(${i < k - 1 ? 1 : i > k - 1 ? 0 : full})`; }); },
     async say(n) {
       // the end is the game: no screen, and nothing to press away. (Told aloud by the reader's own line, which outlives the story's)
       if (n === 6) {
-        far(6); if (!a.endZoom && !T.caught) T.back();
-        if (!T.out) await Promise.all([clear(), bars(false)]);   // (who has pressed a way out is in the game already)
+        if (!a.endZoom && !T.caught) T.back();
+        steps.classList.add("ngi-out"); if (!T.out) await Promise.all([clear(), bars(false)]);   // (who has pressed a way out is in the game already)
         return a._reader?.say("The introduction is over. The game is yours.");
       }
-      const w = T.line(WORDS[n] || WORDS[T.group]); far(n);
+      const w = T.line(WORDS[n] || WORDS[T.group]), wait = (ms, soon) => { T.takes(ms); return T.press(soon || T.nap(ms, true)); };
       // a caption stays as long as it takes to read it twice, and a press anywhere goes on at once
-      if (n === 1) { await bars(true); await caption(w); await T.press(T.nap(4200, true)); }
-      if (n === 2) { await bars(true); await caption(w); await T.press(Promise.all([T.nap(5200, true), T.lights()])); await clear(); }
+      if (n === 1) { await bars(true); await caption(w); await wait(4200); clear(); }
+      if (n === 2) { await bars(true); await caption(w); await wait(5200, Promise.all([T.nap(5200, true), T.lights()])); await clear(); }
       if (n === 3) {
         T.both(...mid); await Promise.all([bars(true), T.rest()]);
-        if (T.asks) await T.pick(await caption(w, T.sides()), clear); else { await caption(w); await T.press(T.blink()); await Promise.all([clear(), T.undot()]); }
+        if (T.asks) await T.pick(await caption(w, T.sides()), clear); else { await caption(w); await wait(6050, T.blink()); await Promise.all([clear(), T.undot()]); }
       }
       if (n === 4) turn(w, true);
-      if (n === 5) { await bars(true); await caption(w); await T.press(T.nap(4050, true)); await clear(); }
+      if (n === 5) { await bars(true); await caption(w); T.takes(4050, 4500); await T.press(T.nap(4050, true)); await clear(); }
     },
     /** The player's turn: one flight to the app's own framing of the place, the bars open, and then the cards, once. */
     async hand(ready) { T.home(); await Promise.all([bars(false), T.rest()]); await ready(); T.show("hand"); },
@@ -114,8 +118,8 @@ export function tell(T) {
     picked() { bars(true); return clear(); },
     /** What came of it. Who is caught has the ways out before them, on the page the game goes on with, and may press one at once. */
     async after(w) {
-      far(6); if (T.caught) { T.back(); await Promise.all([bars(false), T.rest()]); T.show("hand"); turn(w); T.ask(true); } else { T.into(); await bars(true); await caption(w); }
-      await T.press(T.nap(3200, true));
+      if (T.caught) { T.back(); await Promise.all([bars(false), T.rest()]); T.show("hand"); turn(w); T.ask(true); } else { T.home(); await bars(true); await caption(w); }   // (where the app has just flown it: it stays there)
+      T.takes(3200); await T.press(T.nap(3200, true), T.caught);
     },
   };
 }
