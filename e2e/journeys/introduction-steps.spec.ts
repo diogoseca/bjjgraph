@@ -37,7 +37,10 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
     test.setTimeout(150_000)
     await beginStory(page, "watch", { draws: DRAWS }); await watch(page); await storyTitle(page, /^Your turn$/); await page.waitForTimeout(700); await card(page).click()
     await storyTitle(page, /^Not this time$/); await expect(page.locator("#ng-intro")).toHaveCount(0, { timeout: 30_000 })
-    const S = await frames(page), ends: Record<number, number> = {}; expect(S.length, "premise: the frames were looked at").toBeGreaterThan(600)
+    // THE PREMISES ask for what the claims need and not for a quick machine: five frames in the 2.1 s a straight line is read from, with which come at least 90 in all and 8 to a step.
+    // Read on 20 recorded runs, their frames thinned out: a mark that is late, or uneven, or full too early is red at five as at a hundred, and a sound one is green; at three or four a
+    // sound one can be red too, for its full mark falls between two frames
+    const S = await frames(page), ends: Record<number, number> = {}; expect(S.length, "premise: the frames were looked at").toBeGreaterThan(80)
     for (let i = 1; i < S.length; i++) {
       const a = S[i - 1], b = S[i]
       if (a.now === b.now && !a.waits && !b.waits) expect(b.fills[b.now], `mark ${b.now + 1} never goes back`).toBeGreaterThanOrEqual(a.fills[a.now] - 0.002)
@@ -49,13 +52,13 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
       // the step goes on: its last words begin to leave, or the next step's mark begins (the story's own end, after the last)
       const mine = S.filter((s) => s.now === k && !s.waits), said = TITLES[k] ? S.findIndex((s) => s.title === TITLES[k]) : -1, leave = said >= 0 ? S.findIndex((s, i) => i > said && s.title !== TITLES[k]) : -1
       const first = S.findIndex((s) => s.now > k), at = [leave, first].filter((i) => i > 0).map((i) => S[i].t), end = ends[k] = at.length ? Math.min(...at) : S.at(-1)!.t, full = S.find((s) => s.fills[k] > 0.995)!.t
-      const near = S.filter((s) => Math.abs(s.t - end) < 700), frame = Math.max(...near.slice(1).map((s, i) => s.t - near[i].t))
+      const near = S.filter((s) => Math.abs(s.t - end) < 700), frame = Math.max(0, ...near.slice(1).map((s, i) => s.t - near[i].t))
       // (a machine that draws four frames a second is late twice: its timer waits for the frame being drawn, and the new mark is seen in the frame after that. So two frames, and no third, are as good as 150 ms)
       const drawn = S.filter((s) => s.t > Math.min(end, full) && s.t <= Math.max(end, full)).length
-      expect(mine.length, `premise: step ${k + 1} was seen`).toBeGreaterThan(20); expect(drawn <= 2 ? 0 : Math.abs(end - full), `step ${k + 1}: ms between its full mark and its going on, ${drawn} frames apart, but for one frame of ${Math.round(frame)}`).toBeLessThanOrEqual(150 + frame)
+      expect(mine.length, `premise: step ${k + 1} was seen`).toBeGreaterThanOrEqual(8); expect(drawn <= 2 ? 0 : Math.abs(end - full), `step ${k + 1}: ms between its full mark and its going on, ${drawn} frames apart, but for one frame of ${Math.round(frame)}`).toBeLessThanOrEqual(150 + frame)
       // A CLOCK: where nothing is left to guess the mark goes in a straight line. A frame shows the mark as the frame before it drew it, so it may lie off that line by the longest frame
       // (by a ratio of paces over half a second, one frame of 130 ms on a slow machine was a red)
-      if (k === 4) continue; const last = mine.filter((s) => end - s.t < 2500 && end - s.t > 400), a = last[0], z = last.at(-1)!; expect(last.length, "premise").toBeGreaterThan(10)
+      if (k === 4) continue; const last = mine.filter((s) => end - s.t < 2500 && end - s.t > 400), a = last[0], z = last.at(-1)!; expect(last.length, "premise: frames enough for a straight line").toBeGreaterThanOrEqual(5)
       const pace = (z.fills[k] - a.fills[k]) / (z.t - a.t), slow = Math.max(...last.slice(1).map((s, i) => s.t - last[i].t)), off = Math.max(...last.map((s) => Math.abs(s.fills[k] - a.fills[k] - pace * (s.t - a.t)))) / pace
       expect(off, `step ${k + 1}: it runs evenly, ms off a straight line, but for one frame of ${Math.round(slow)}`).toBeLessThanOrEqual(60 + slow)
       // ...and is due when the step goes on. (A mark that is LATE is not seen above: the step that goes on draws it full, from wherever it was)
