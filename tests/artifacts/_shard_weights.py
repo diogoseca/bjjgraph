@@ -44,22 +44,37 @@ def files(run):
     return out
 
 
-def cuts(rows, parts):
-    """The weights that keep the longest part as short as whole files allow. A file goes to the part its FIRST test falls in,
-    so each cut aims at the middle of the file before it: a few tests more or fewer do not push a whole file across."""
-    n, at, first = len(rows), [0.0], [0]
-    for r in rows:
-        at.append(at[-1] + r[2])
-        first.append(first[-1] + r[1])
-    best, back = [0.0] + [1e9] * n, []
-    for _ in range(parts):
-        step = [min((max(best[i], at[j] - at[i]), i) for i in range(j)) if j else (1e9, 0) for j in range(n + 1)]
-        best, back = [s[0] for s in step], back + [[s[1] for s in step]]
-    ends, j = [first[n]], n
-    for b in reversed(back[1:]):
-        j = b[j]
-        ends.append((first[j - 1] + first[j] + 1) // 2)
-    return [b - a for a, b in zip([0] + ends[::-1], ends[::-1])]
+def cuts(rows, parts, slip=20):
+    """The weights that keep the longest part as short as whole files allow, ALSO when every cut has slipped by up to `slip` tests.
+    A file goes to the part its FIRST test falls in, and each test added or taken away moves the cuts: v1.438.2's lay on the first
+    test of a file of 17 minutes, and one new test pushed all of it into the part before."""
+    total, starts, at = sum(r[1] for r in rows), collections.defaultdict(float), 0
+    for _, k, t in rows:
+        starts[at] += t
+        at += k
+
+    def fits(limit):
+        """The cuts, each as late as it can be, with no part over `limit` minutes at its widest; None if `parts` do not do."""
+        out, a = [], 0
+        for left in range(parts, 0, -1):
+            low, best = a - slip if a else 0, None
+            t = sum(v for x, v in starts.items() if low <= x < a + slip)
+            for b in range(a + 1, total - left + 2):
+                t += starts.get(b + slip - 1, 0.0)
+                if t > limit:
+                    break
+                best = b
+            if best is None:
+                return None
+            out.append(best - a)
+            a = best
+        return out if a == total else None
+
+    low, high = 0.0, sum(r[2] for r in rows)
+    for _ in range(40):
+        mid = (low + high) / 2
+        low, high = (low, mid) if fits(mid) else (mid, high)
+    return fits(high)
 
 
 def dealt(rows, weights):
