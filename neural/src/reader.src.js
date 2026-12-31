@@ -1829,7 +1829,8 @@ class Reader {
       return [m.x + (W / 2 - R.right) * z + Math.max(E * z, r + g), m.x + (W / 2 - R.left) * z - Math.max(L * z, r + g), m.y + (H / 2 - R.bottom) * z + Math.max(D * z, v + g), m.y + (H / 2 - R.top) * z - Math.max(U * z, v + g)];
     });
     const fits = (ids, w) => { const v = stand(ids, w), most = k => Math.max(...v.map(q => q[k])), least = k => Math.min(...v.map(q => q[k])); return most(0) <= least(1) && most(2) <= least(3); };
-    const rest = a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max = Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
+    // (its limit too is the one it began with: a place it only passes through may stand wider by itself, and raised it)
+    const rest = s.w ? 0 : a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max ||= Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
     const was = s.w || Math.max(rest, Math.min(Math.max(max, NG_SHOT.far * a.graphW), a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
     s.w = wide(s.ids); if (!fits(s.ids, s.w)) s.w = wide(path);
     // as far as the ones before it allow: each narrows where the camera may stand, or draws it to its own side
