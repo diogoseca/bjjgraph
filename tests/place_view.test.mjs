@@ -47,7 +47,7 @@ function stand([W, H], frame, install = true, log) {
   a._nameBlocks = () => ({ blocks: a.over, l: 0, r: W, b: H, v: "" });
   if (install) installPlaceView(a); return a;
 }
-const deals = (a, n) => [...new Set((a._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.idx))].filter((k) => a.nodes[k] && k !== n.pi && a.rsAllowsIdx(k));
+const deals = (a, n) => [...new Set((a._dealtOpts(n.idx, n.role === "bottom" ? "bottom" : "top") || []).map((o) => o.action === "escape" ? o.res : o.idx))].filter((k) => a.nodes[k] && k !== n.pi && a.rsAllowsIdx(k));
 /** `n` stood on: the camera at rest where the app wants it, and drawn there */
 function at(a, n, ks = deals(a, n)) {
   Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, playerRole: n.role === "bottom" ? "bottom" : "top" });
@@ -60,11 +60,11 @@ function at(a, n, ks = deals(a, n)) {
 const places = (a) => a.nodes.filter((n) => n.ty === "positions" && a.rsAllowsIdx(n.idx) && deals(a, n).length), say = (n) => n.id.replace("Positions/", "") + " " + n.role;
 
 for (const [W, H] of SIZES) for (const frame of ["nogi", "gi"]) test(`${W}x${H}, ${frame}: no place names fewer of its moves than the app's own framing, and most name more`, () => {
-  const old = stand([W, H], frame, false), now = stand([W, H], frame), all = places(old), fewer = [], other = []; let was = 0, is = 0, none = 0;
-  for (const n of all) { const p = at(old, n), q = at(now, now.nodes[n.idx]); was += p.named.length; is += q.named.length; none += !q.named.length; const said = now._placeView(now.nodes[n.idx]).n; if (said !== q.named.length) other.push(`${say(n)} ${said}, written ${q.named.length}`); if (q.named.length < p.named.length) fewer.push(`${say(n)} ${q.named.length} of ${q.ks.length}, was ${p.named.length}`); }
+  const old = stand([W, H], frame, false), now = stand([W, H], frame), all = places(old), fewer = [], other = [], lone = []; let was = 0, is = 0, none = 0;
+  for (const n of all) { const p = at(old, n), q = at(now, now.nodes[n.idx]); was += p.named.length; is += q.named.length; none += !q.named.length; if (!now._lastPairLabel) lone.push(say(n)); const said = now._placeView(now.nodes[n.idx]).n; if (said !== q.named.length) other.push(`${say(n)} ${said}, written ${q.named.length}`); if (q.named.length < p.named.length) fewer.push(`${say(n)} ${q.named.length} of ${q.ks.length}, was ${p.named.length}`); }
   assert.ok(all.length > 200, `premise: every side of the ruleset (${all.length})`);
   if (process.env.PLACE_VIEW_SAY) console.log(`${W}x${H} ${frame}: ${all.length} sides, named ${was} -> ${is}, none ${none}, fewer ${fewer.length}: ${fewer.join(" · ")} | counted otherwise ${other.length}: ${other.slice(0, 8).join(" · ")}`);
-  assert.deepEqual(other, [], "THE JUDGE AND THE FRAME count the same names"); assert.deepEqual(fewer, [], "a place names fewer moves than before"); assert.ok(is > was * 1.2, `named ${was} -> ${is}`);
+  assert.deepEqual(lone, [], "the place's own name is not written"); assert.deepEqual(other, [], "THE JUDGE AND THE FRAME count the same names"); assert.deepEqual(fewer, [], "a place names fewer moves than before"); assert.ok(is > was * 1.2, `named ${was} -> ${is}`);
 });
 
 const slug = (a, s) => { const [p, role] = s.split("/"), n = a.nodes.find((q) => q.ty === "positions" && q.role === role && String(q.posId).toLowerCase() === p); assert.ok(n, "premise: " + s + " is in the wire"); return n; }, PLACE = "closed-guard/top";
@@ -107,17 +107,18 @@ test("ON A PHONE the place keeps the app's own margin to the left edge, and its 
 test("NOTHING THAT STANDS TODAY IS LOST to the larger balls: however wide the letters are, no place names fewer of its moves on a phone, and the name of no place and of no move is written shorter", () => {
   // (the letters of the page are not those of this file, and how much room is left is a matter of some px: Half Guard, bottom, named 4 for 5 at 390x691 and "50-50 Guard to
   // Outside Ashi" lost its last word, both in the browser alone. Today's framing stood there, and under it the new sizes)
-  const whole = (a, n) => a._lastPairLabel?.main === a.graphName(n), said = (a, n) => whole(a, n) ? 99 : a._lastPairLabel?.main?.length || 0, fewer = [], cut = []; let sides = 0, long = 0;
+  const whole = (a, n) => a._lastPairLabel?.main === a.graphName(n), said = (a, n) => whole(a, n) ? 99 : a._lastPairLabel?.main?.length || 0, fewer = [], cut = [], by = new Map(), page = (a, n) => { const q = by.get(n.idx); q ? onMove(a, a.nodes[n.idx], a.nodes[q.idx]) : at(a, a.nodes[n.idx], []); }; let sides = 0, long = 0, paged = 0;
+  { const a = stand([390, 691], "nogi", false); for (const [n, p] of moves(a, 1)) by.set(n.idx, p); }
   try { for (WIDE of [0.5, 0.52, 0.54, 0.55, 0.57, 0.6, 0.63]) for (const H of [691, 844]) {
     const old = stand([390, H], "nogi", false), now = stand([390, H], "nogi");
     for (const n of places(old)) { const p = at(old, n), w = said(old, n), q = at(now, now.nodes[n.idx]); sides++; if (q.named.length < p.named.length) fewer.push(`${WIDE} ${H} ${say(n)}: ${q.named.length}, was ${p.named.length}`); if (said(now, now.nodes[n.idx]) < w) cut.push(`${WIDE} ${H} ${say(n)}`); }
-    for (const n of old.nodes.filter((n) => n.ty !== "positions" && old.rsAllowsIdx(n.idx)).sort((p, q) => old._labelWidthPx(q) - old._labelWidthPx(p)).slice(0, 150)) { at(old, n); const w = said(old, n); at(now, now.nodes[n.idx]); long += w === 99; if (said(now, now.nodes[n.idx]) < w) cut.push(`${WIDE} ${H} ${n.id}`); }
+    for (const n of old.nodes.filter((n) => n.ty !== "positions" && old.rsAllowsIdx(n.idx)).sort((p, q) => old._labelWidthPx(q) - old._labelWidthPx(p)).slice(0, 150)) { page(old, n); const w = said(old, n); page(now, n); paged += by.has(n.idx); long += w === 99; if (said(now, now.nodes[n.idx]) < w) cut.push(`${WIDE} ${H} ${n.id}`); }
   }
     // ...and one that is cut today, but whole with the balls of today's size, is written whole
-    WIDE = 0.6; const a = stand([390, 691], "nogi"), b = stand([390, 691], "nogi", false), n = a.nodes.find((n) => a.graphName(n) === "Closed Guard to Overhook Guard"); at(a, n); at(b, b.nodes[n.idx]); assert.deepEqual([whole(b, b.nodes[n.idx]), whole(a, n)], [false, true], "a long name with room is whole");
+    WIDE = 0.6; const a = stand([390, 691], "nogi"), b = stand([390, 691], "nogi", false), n = a.nodes.find((n) => n.id === "Transitions/Closed-Guard-to-Overhook-Guard/Defender"); page(a, n); page(b, n); assert.deepEqual([whole(b, b.nodes[n.idx]), whole(a, n)], [false, true], "a long name with room is whole");
   } finally { WIDE = 0.55; }
   if (process.env.PLACE_VIEW_SAY) console.log(`sides ${sides}, long names whole today ${long}; fewer ${fewer.length}: ${fewer.slice(0, 12).join(" · ")} | cut ${cut.length}: ${cut.slice(0, 12).join(" · ")}`);
-  assert.ok(sides > 2000 && long > 100, `premise: ${sides} sides, ${long} long names whole today`); assert.deepEqual(fewer, [], "fewer moves named"); assert.deepEqual(cut, [], "names cut, or cut shorter");
+  assert.ok(sides > 2000 && long > 100 && paged > 1000, `premise: ${sides} sides, ${long} long names whole today, ${paged} on a page with its hand`); assert.deepEqual(fewer, [], "fewer moves named"); assert.deepEqual(cut, [], "names cut, or cut shorter");
 });
 
 // (today's count: the most it names however its cards lie, for they are dealt anew for every roll)
@@ -219,6 +220,82 @@ test("NO MARKS AT THE EDGE until a hand has moved the map; gone again at the nex
   const marks = (a) => new Set((a._pins || new Map()).values()).size, a = both(true), n = slug(a, "side-control/top"); at(a, n); frames(a); assert.ok(deals(a, n).length > 10, "premise: many moves out of sight");
   assert.equal(marks(a), 0, "at rest"); a._mapHand = 1; frames(a); assert.ok(marks(a) > 2, "after a hand: " + marks(a)); at(a, slug(a, "closed-guard/bottom")); frames(a); assert.equal(marks(a), 0, "at the next place");
   const b = both(false); at(b, slug(b, "side-control/top")); frames(b); assert.ok(marks(b) > 2, "without the file: " + marks(b));
+});
+/** a move's own page, opened from its place: the technique is what the map stands on, the hand on the table is the place's */
+const moves = (a, every) => a.nodes.filter((n) => n.ty !== "positions" && a.rsAllowsIdx(n.idx)).flatMap((n) => { const m = n.role === "defender" ? a.nodes[n.pi] : n, q = m && [...a.adj[m.idx]].map((k) => a.nodes[k]).find((q) => q.ty === "positions" && a._way(q.idx, m.idx) > 0), p = m === n ? q : a.nodes[q?.pi]; return p && deals(a, p).length > 1 ? [[n, p]] : []; }).filter((_, i) => i % every === 0);
+function onMove(a, n, p, ks = deals(a, p)) {
+  Object.assign(a, { focusIdx: n.idx, currentPos: p.idx, playerRole: p.role === "bottom" ? "bottom" : "top", _stagedTech: { idx: n.idx }, optionIdxs: ks, _nm: null, _camPrev: null, _lastOptLabels: null });
+  for (let i = 0; i < 2; i++) { Object.assign(a.cam, a.rollCamTarget(a.pairMid(n), false, n.idx)); a._liftNow(); } for (let i = 0; i < 8; i++) { a.now += 0.5; a.draw(); }
+  const s = a.W / a.cam.vw, seen = (k) => { const q = a.nodes[k], x = (q.x - a.cam.cx) * s + a.W / 2, y = (a._LY(q) - a.cam.cy) * s + a.H / 2; return x > 0 && x < a.W && y > 0 && y < a.b; };
+  return { ks, named: ks.filter((k) => seen(k) && a._lastOptLabels?.includes(k)) };
+}
+test("THE HAND ON THE TABLE IS THE HAND: on a move's own page, from either side, its balls are the own moves and full; and so is each ball a card leads to when you are caught, near or far", () => {
+  const a = stand([1440, 900], "nogi"), dim = [], roles = new Set(); let read = 0;
+  for (const [n, p] of moves(a, 12)) { const { ks } = onMove(a, n, p), K = a._dims.K; roles.add(n.role); read += ks.length; for (const k of ks) if (K[k] < 1) dim.push(`${n.id}: ${a.nodes[k].id} ${K[k].toFixed(2)}`); assert.ok(K[p.idx] === 1, `${n.id}: the place you play from`); if (n.pi >= 0) assert.ok(K[n.idx] === 1 && K[n.pi] === 1); assert.ok(K.some((v) => v < 0.2), "premise: the rest is dim"); }
+  assert.ok(read > 400 && roles.size > 1, `premise: ${read} moves, sides ${[...roles]}`); assert.deepEqual(dim.slice(0, 6), [], `${dim.length} of ${read} moves of the hand are dimmed`);
+  let far = 0, caught = 0; a._stagedTech = null;
+  for (const n of a.nodes.filter((n) => n.ty === "submissions" && a.rsAllowsIdx(n.idx) && n.role === "defender").filter((_, i) => i % 6 === 0)) {
+    const sub = a.submissionNode(n); sub.cal.defenses ||= JSON.parse(readFileSync(resolve(HERE, `../source/quartz/static/neural/submission-details/${a.qhash(sub.t)}.json`), "utf8"))[sub.t].choices;   // (as the page loads them)
+    const ks = [...new Set((a.submissionDefenses(n) || []).map((e) => e.res))].filter((k) => a.nodes[k]); if (!ks.length) continue; Object.assign(a, { focusIdx: n.idx, currentPos: n.idx, optionIdxs: ks }); Object.assign(a.cam, a.rollCamTarget(a.pairMid(n), false, n.idx)); a._liftNow(); frames(a, 8);
+    caught++; for (const k of ks) { far += !a.adj[n.idx].includes(k); assert.ok(a._dims.K[k] >= 1, `caught at ${n.id}: ${a.nodes[k].id} ${a._dims.K[k].toFixed(2)}`); }
+  }
+  assert.ok(caught > 10 && far > 0, `premise: caught at ${caught}, ${far} of the ways out are no neighbours`);
+  const n = slug(a, PLACE), ks = deals(a, n); at(a, n, ks.slice(0, 2)); frames(a); a.optionIdxs = ks.slice(2); frames(a); assert.ok(ks.slice(2).every((k) => a._dims.K[k] >= 1), "a hand dealt anew at the same place");
+});
+for (const size of [[1440, 900], [390, 691]]) test(`${size.join("x")}: ON A MOVE'S PAGE the framing counts the names the frame writes, the cards', and where it writes none the map stands as it does without this file`, () => {
+  const a = stand(size, "nogi"), old = stand(size, "nogi", false), other = [], moved = []; let framed = 0, more = 0, none = 0, asked = 0;
+  for (const [n, p] of moves(a, 9)) {
+    const q = onMove(a, n, p), v = a._placeView(n), o = onMove(old, old.nodes[n.idx], old.nodes[p.idx]); framed++; more += q.named.length - o.named.length; if (v?.n !== q.named.length) other.push(`${n.id}: ${v?.n}, written ${q.named.length}`); if (q.named.length < o.named.length) other.push(`${n.id}: ${q.named.length}, without the file ${o.named.length}`);
+    // the same page before its hand is dealt: framed for the hand that will lie there (both asked from the same spot: the app's own framing reads the camera it stands at)
+    if (framed % 8 === 0) { const [t, w] = [[], q.ks].map((ks) => { const b = stand(size, "nogi"); Object.assign(b, { focusIdx: n.idx, currentPos: p.idx, playerRole: p.role === "bottom" ? "bottom" : "top", _stagedTech: { idx: n.idx }, optionIdxs: ks }); return b.rollCamTarget(b.pairMid(b.nodes[n.idx]), false, n.idx); }); asked++; if (t.vw !== w.vw || t.cx !== w.cx || t.cy !== w.cy) moved.push(n.id); }
+  }
+  assert.ok(framed > 60 && asked > 7, `premise: ${framed} pages, ${asked} asked before`); assert.deepEqual(other.slice(0, 6), [], `${other.length} of ${framed}`); assert.deepEqual(moved, [], "the hand that comes moves the map"); assert.ok(more > framed / 2, `names won: ${more} on ${framed} pages`);
+  for (const [n, p] of moves(a, 40)) for (const [ks, held] of [[[n.idx], 0], [[], 1]]) {   // an attack whose one card is the move itself; a page whose hand waits for play
+    for (const z of [a, old]) { onMove(z, z.nodes[n.idx], z.nodes[p.idx], ks); } const b = stand(size, "nogi"), c = stand(size, "nogi", false); for (const z of [b, c]) { Object.assign(z, { focusIdx: n.idx, currentPos: p.idx, optionIdxs: ks, _stagedTech: held ? { idx: n.idx } : null, _stagedDefense: held ? 1 : null }); }
+    const t = b.rollCamTarget(b.pairMid(b.nodes[n.idx]), false, n.idx), w = c.rollCamTarget(c.pairMid(c.nodes[n.idx]), false, n.idx); none++; assert.deepEqual([t.cx, t.cy, t.vw], [w.cx, w.cy, w.vw], `${n.id}: nothing to name, nothing framed`);
+  }
+  assert.ok(none > 10, "premise: " + none);
+});
+for (const size of [[1440, 900], [1232, 748], [1048, 700]]) test(`${size.join("x")}: THE DRAWER covers neither the place nor its name, whether it opens over a framed place or stood open when the place was reached; and the dimming stays`, () => {
+  for (const frame of ["nogi", "gi"]) {
+    const a = stand(size, frame), under = [], other = []; let sides = 0, near = 0; const W = a.W, shut = () => { a.deckShown = false; a.uiShift = 0; over(0); }, open = () => { a.deckShown = true; a.uiShift = 1; over(360); };
+    const all = a.over, wide = all.filter((b) => b.t !== 60 && b.t !== a.b), over = (l) => { a.over = [...wide.map((b) => ({ ...b, l: b.l + l, r: b.r + l })), B(60, a.b, W, a.H), ...(W - l >= 1350 ? [B(W - 224, 60, W - 24, a.H)] : [])]; };   // (as the page has it: the controls go with the drawer's edge, the index stands only beside room enough)
+    const read = (n, l) => { const s = W / a.cam.vw, x = (n.x - a.cam.cx) * s + W / 2, r = a._nodeHalfW(n, s, a._nodeK, a._lodK, true) * 1.28, box = (a._lastNameBoxes || []).find((b) => b.i === n.idx || b.i === n.pi); near += x - r < l + 60; if (x - r < l || !box || box.l < l || box.r > W) under.push(`${say(n)}: the ball from ${(x - r).toFixed(0)}, the name ${box ? box.l.toFixed(0) + " to " + box.r.toFixed(0) : "gone"}`); };
+    for (const n of places(a)) {
+      shut(); at(a, n); frames(a, 4); const was = [a.cam.cx, a.cam.cy, a.cam.vw]; read(n, 0); open(); Object.assign(a.cam, a.rollCamTarget(a.pairMid(n), false, n.idx)); a._liftNow(); frames(a, 4); read(n, 360); sides++; if (!a._dims.K.some((v) => v < 0.2)) other.push(say(n) + ": all full");
+      shut(); const t = a.rollCamTarget(a.pairMid(n), false, n.idx); if (Math.hypot(t.cx - was[0], t.cy - was[1]) > 1e-3 * t.vw || Math.abs(t.vw / was[2] - 1) > 1e-6) other.push(say(n) + ": shut again, another picture");
+    }
+    const b = stand(size, frame); Object.assign(b, { deckShown: true, uiShift: 1 }); for (const n of places(b).filter((_, i) => i % 4 === 0)) { at(b, n); frames(b, 3); const s = W / b.cam.vw, x = (n.x - b.cam.cx) * s + W / 2, r = b._nodeHalfW(n, s, b._nodeK, b._lodK, true) * 1.28; if (x - r < 360) under.push(say(n) + " reached with the drawer open"); }
+    if (process.env.PLACE_VIEW_SAY) console.log(`${size} ${frame}: ${sides} sides, ${near} near the edge, under ${under.length}: ${under.slice(0, 9).join(" · ")}`);
+    assert.ok(sides > 200, "premise"); assert.deepEqual(under.slice(0, 9), [], `${under.length} of ${sides}, ${frame}`); assert.deepEqual(other.slice(0, 5), []);
+  }
+});
+test("NO FLASH: from the press until the next place stands framed the strengths hold, and go from the one place's to the next in one fade, never through full; so does a walk to another place", () => {
+  for (const size of [[390, 691], [1440, 900]]) for (const walk of [0, 1]) {
+    const a = stand(size, "nogi"), n = slug(a, "half-guard/top"), m = slug(a, "side-control/top"); at(a, n); frames(a); const rest = a.camTarget = { ...a.rollCamTarget(a.pairMid(n), false, n.idx) }, K0 = [...a._dims.K], sum = () => a._dims.K.reduce((x, v) => x + v, 0), full = a.nodes.length, was = sum(), all = []; let way = [n.idx, m.idx];
+    const step = (k, dt = 1 / 60) => { for (let i = 0; i < k; i++) { a._mdt = dt; a.now += dt; a._dims.wall = performance.now(); const c = a.cam, t = a.camTarget; c.cx += (t.cx - c.cx) * 0.08; c.cy += (t.cy - c.cy) * 0.08; c.vw += (t.vw - c.vw) * 0.08; a._liftNow(); a.draw(); all.push([sum(), a._dims.line]); } };
+    if (!walk) {
+      const wide = { cx: m.x + rest.vw * 2, cy: m.y, vw: rest.vw * 2.6 };   // (the exchange's picture: wider, and its middle where the light goes)
+      Object.assign(a, { _shot: {}, optionIdxs: [], camTarget: wide, pulse: { path: way, seg: 0, t: 0, dur: 9, done: false, pts: way.map((i) => a.nodes[i]) } }); const draw = a.draw; a.draw = () => { try { draw.call(a); } catch { /* (this pulse is no whole one) */ } }; step(60); a.pulse.done = true; step(60); a.pulse = null; step(90); a.draw = draw;
+      K0.forEach((v, i) => way.includes(i) || assert.ok(Math.abs(a._dims.K[i] - v) < 0.02, `${size}: during the exchange ${a.nodes[i].id} goes from ${v.toFixed(2)} to ${a._dims.K[i].toFixed(2)}`));
+      a._shot = { home: m.idx, until: a.now + 1.5 };
+    }
+    Object.assign(a, { focusIdx: m.idx, currentPos: m.idx, optionIdxs: deals(a, m) }); a.camTarget = { ...a.rollCamTarget(a.pairMid(m), false, m.idx) }; const from = [...a._dims.K], line = []; for (let i = 0; i < 160; i++) { step(1); line.push([...a._dims.K]); }
+    const end = line.at(-1), back = end.flatMap((v, i) => { const [lo, hi] = [Math.min(from[i], v) - 0.02, Math.max(from[i], v) + 0.02]; return way.includes(i) || line.every((z) => z[i] >= lo && z[i] <= hi) ? [] : [a.nodes[i].id]; });
+    assert.ok(end.some((v, i) => v !== K0[i]) && was < 0.4 * full, "premise: another place, other moves, a dim map"); assert.deepEqual(back.slice(0, 5), [], `${size}${walk ? ", a walk" : ""}: ${back.length} balls take a way round between the two places`); assert.ok(Math.max(...all.map(([v]) => v)) < 0.45 * full && Math.max(...all.map(([, l]) => l)) < 0.4, `${size}: the map lights up on the way (${Math.max(...all.map(([v]) => v / full)).toFixed(2)} of full)`);
+  }
+  // ...and what is full stays full: a map a hand has drawn far out keeps its light through the exchange, a round's end shows all of it
+  const a = stand([1440, 900], "nogi"), n = slug(a, PLACE); at(a, n); frames(a); a._mapHand = 1; a.cam.vw = a.graphW * 0.7; frames(a); a._shot = null; frames(a); assert.ok(a._dims.K.every((v) => v === 1), "by hand, from afar"); a._mapHand = 0; at(a, n); frames(a); Object.assign(a, { _shot: {}, endZoom: 1, camTarget: { cx: a.gcx, cy: a.gcy, vw: a.graphW * 1.55 } }); Object.assign(a.cam, a.camTarget); frames(a); assert.ok(a._dims.K.every((v) => v === 1), "the round's end");
+});
+test("A FILE THAT COMES LATE takes nothing away: names, marks and strengths are what they were until the next place, or until a hand moves the map", async () => {
+  const { installEdgeLine } = await import(pathToFileURL(process.env.EDGE_LINE_FILE ? resolve(process.env.EDGE_LINE_FILE) : resolve(HERE, "../neural/src/edge-line.src.js")));
+  for (const hand of [0, 1]) for (const edgeFirst of [0, 1]) {
+    const a = stand([1440, 900], "nogi", false); a._readerEl = { contains: (e) => e === "card" }; const over = a.over; a._nameBlocks = () => ({ blocks: over.map((b, i) => i < 2 ? b : { ...b, el: "card" }), l: 0, r: a.W, b: a.H, v: "" }); a.small = [];
+    const n = slug(a, "side-control/top"), marks = () => new Set((a._pins || new Map()).values()).size, full = () => !a._dims || a._dims.K.every((v) => v === 1); at(a, n); a.camTarget = { ...a.rollCamTarget(a.pairMid(n), false, n.idx) };
+    if (edgeFirst) { installEdgeLine(a); frames(a); } const was = marks(), names = [...(a._lastOptLabels || [])]; installPlaceView(a); if (!edgeFirst) installEdgeLine(a); frames(a);
+    assert.ok(marks() > 2 && (!edgeFirst || marks() === was), `the marks stand: ${was}, ${marks()}`); assert.ok(full(), "the map is as light as it was"); if (edgeFirst) assert.deepEqual([...(a._lastOptLabels || [])], names, "the names"); assert.ok(a._lastOptLabels?.length > 0, "premise: names");
+    if (hand) { a._mapHand = 1; frames(a); assert.ok(!full() && marks() > 2, "a hand: dim, and marked"); } else { at(a, slug(a, PLACE)); frames(a); assert.ok(!full() && marks() === 0, "the next place"); }
+  }
 });
 test("ITS OWN WORDS: what this file writes on the app nobody else there writes. (Its table once had the name of the app's own count of quiet frames, `_calm`: the app set it to 0, every picture threw, and the map was empty)", () => {
   const file = readFileSync(process.env.PLACE_VIEW_FILE ? resolve(process.env.PLACE_VIEW_FILE) : resolve(HERE, "../neural/src/place-view.src.js"), "utf8"), words = [...new Set([...file.matchAll(/\bapp\.(\w+) = /g)].map((m) => m[1]))];
