@@ -30623,3 +30623,11 @@ The files that come later grow by 404 bytes unpacked: the plan's study knows bot
 **No figure moved.** 218 hands (106 with the gi, 112 without), 103,521 figures of the hand's sum and of the solver behind it, before and after, in full: the same to the last digit. The solver's own tables are made from the full file both times, as on the site. What differs is the sign of three zeros, two strengths and one height on the map: "minus nothing" is 0 in the lean file.
 
 **The trap that stays.** A script that is handed the lean file says nothing. `_mdp_mechanics.py` looks for `s`, finds none and takes its guess, and every hand comes out a little different and looks right: seen in the first measurement for this entry, whose tables had been made from the lean file. Every script opens the full address.
+
+## v1.438.2 — The ten parts of the browser suite, cut anew (31 Dec 2026)
+
+The cuts were from 24 December. Five long files are younger than that (`exchange-camera`, `front-page-waits`, `introduction-steps`, `map-stands-still`, `section-looks`), and the two longest, `exchange-camera` and `front-page-waits`, both fell into part 4: 40 minutes on dev's run 52908835469, and on run 52908969532 it was stopped at its limit of 45, with 425 of its 448 tests passed, none failed and 23 never run. The limit stays; the cuts move.
+
+The figures are the median of every file over three runs of 31 December (52908835469, 52908969532 and 52911708624, the parts of them that had ended), laid on the list of the tree they are for, 3,666 tests in 306 files. By the old cuts part 4 comes to 44 minutes of tests in that reckoning, by the new ones the longest part to 26, and to 28 with every file at its slowest. Figures made from one run alone, on a tree without v1.438.0's files, would have put 33 to 35 minutes into part 3: the list has to be the one of the tree that is cut.
+
+Playwright's own `--list --shard=i/10` under the new figures: each test in exactly one part, no file in two.
