@@ -12,6 +12,7 @@
 
 import test from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 
 import {
   NG_LIST_NAME_MAX,
@@ -257,6 +258,12 @@ test("og text degrades in every direction instead of lying", () => {
   const d = ngShareOgDescription(many, 12);
   assert.match(d, /Technique Number 0/);
   assert.ok(d.length <= 200, `og:description got ${d.length}`);
+  // it promises what the page gives: the techniques lit on the map, and the list to keep. A list has no practice of its own
+  // (v1.437.2), and the static text of a link nothing could be read from (build_share_shell.mjs) says the same
+  for (const said of [d, readFileSync(new URL("../scripts/build_share_shell.mjs", import.meta.url), "utf8").match(/OG_DESC\s*=\s*("[^;]+)/)[1]]) {
+    assert.match(said, /lit up on the .*keep the list\./);
+    assert.doesNotMatch(said, /drill|practi[cs]e/i);
+  }
   // one technique reads singular
   assert.match(ngShareOgDescription(["Kimura"], 1), /1 technique\b/);
 });

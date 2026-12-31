@@ -79,14 +79,14 @@ test("the study deck: the same card answered again counts again", async ({ page 
   expect((await sent(page)).slice(7), "one question answered twice is one answer").toEqual([false])
 })
 
-test("a practice run's cards: options and from memory", async ({ page }) => {
+test("a System's review: options and from memory", async ({ page }) => {
   const j = await start(page); await j.answerMode("mc"); await j.land("Mount Top"); await isIn(page)
   const open = '[data-session-row][aria-expanded="true"] + div'
-  const run = () => page.evaluate(() => {
-    const a = (window as W).__neural, id = a.newList("Answers"), picks = a.nodes.filter((n: W) => { const k = a.deckKeyFor(n).key; return k && a.flashcards.decks[k]?.n >= 3 && a.rsAllowsIdx(n.idx) }).slice(0, 3)
-    for (const n of picks) a.addToList(n.id, id); a.openListSession(id)
-  })
-  await run(); await expect(page.locator(open + " [data-practice-mc-opt]")).toHaveCount(3, { timeout: 20_000 })
+  await page.evaluate(async (id) => {
+    const a = (window as W).__neural
+    a.openPane("explore"); await a._ensureSystems(); await a.openSystem(id); a.openSession("system:" + id, "Armbar system")
+  }, "Systems/Danaher-Armbar-System")
+  await expect(page.locator(open + " [data-practice-mc-opt]")).toHaveCount(3, { timeout: 20_000 })
   await j.clickByMouse(`${open} [data-practice-mc-opt="${await page.evaluate(() => { const m = (window as W).__neural._mc; return (m.correct + 1) % m.n })}"]`, "a wrong answer")
   await expect.poll(() => sent(page), { message: "wrong, by its options" }).toEqual([false])
   await j.answerMode("classic"); await page.evaluate(() => (window as W).__neural.renderSession())

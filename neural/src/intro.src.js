@@ -62,7 +62,7 @@ const CALM2 = "Arrows out: your moves. Arrows in: ways to get here.";
 /** ms: how long the front page's opening waits for the story's file once it is ready itself. */
 const LATE = 1500;
 /** What a move takes from one of the app's beats on, in ms: known, and a guess after it (`takes`): it failed, and then the opponent's answer, to a place or to a catch.
- *  Measured to the next step over eight ends of a move, twice (v1.437.2): 4,150 to 6,170 after a miss, 6,920 to 8,470 where that was a finish (`missed`), 3,100 to 3,900
+ *  Measured to the next step over eight ends of a move, twice (v1.437.3): 4,150 to 6,170 after a miss, 6,920 to 8,470 where that was a finish (`missed`), 3,100 to 3,900
  *  after the opponent's move, 1,820 to 2,210 after an attack. */
 const TAKES = { impact_fail: [1300, 4200], missed: [4600, 3600], opponent_move: [2600, 1300], opponent_attack: [1300, 900] };
 const real = (ms) => new Promise((ok) => setTimeout(ok, ms));

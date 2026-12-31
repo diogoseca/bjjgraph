@@ -317,7 +317,7 @@ export async function installReader(app) {
   // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, a list's menu, the play sheet; the account menu until v1.409.0), and a
   // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
   // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
-  // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
+  // #513's independent reader, 7 Dec 2026): its drawer stays, whatever is pressed outside it.
   // AN APP FROM BEFORE THE DEPLOY HAS NO `_keepDrawer` (N1, PR #513's independent reader, Re-check 2): this file is fetched when
   // the first page comes (`_appAsset`, `?v=` the app's version) and the server holds only the new one, so a tab opened before
   // the deploy runs this pair against an app without it, and a bare call threw on every press while its drawer showed. There the
@@ -1750,7 +1750,7 @@ class Reader {
     // Reserve the role and qualifier rows at either naming anchor (seat/pair).
     const box = { left: Math.min(...orbs.map(r => r.left)), right: Math.max(...orbs.map(r => r.right)) + 11 + Math.max(80, a._labelWidthPx(node)),
       top: Math.min(...orbs.map(r => r.top), p.y - 36, midY - 36), bottom: Math.max(...orbs.map(r => r.bottom), p.y + 40, midY + 40) };
-    // ...and the ring of its chance (v1.437.2), which the needle goes all the way round: as wide as draw() has it, 44 to 72 px, and its line. Where there is no room
+    // ...and the ring of its chance (v1.437.3), which the needle goes all the way round: as wide as draw() has it, 44 to 72 px, and its line. Where there is no room
     // for all of it (a phone on its side) the pair and the name come first
     const R = Math.min(72, Math.max(44, 22 * scale)) + 4, ringed = { left: Math.min(box.left, p.x - R), right: Math.max(box.right, p.x + R), top: Math.min(box.top, p.y - R), bottom: Math.max(box.bottom, p.y + R) };
     const root = rect(this.root), occupied = [];

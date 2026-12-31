@@ -4518,19 +4518,9 @@ class Component extends DCLogic {
   // (`_inSession`: `studyFromSession` sets it, a cold deck included; the session's list, `openStudy` and every exit clear it): the
   // first cut read any deck while a session was open, so a deck opened from the badge over a System's review kept its drawer and a
   // place pressed beside it did nothing (the checker of PR #513's fixes; dev staged it). Read only while the drawer shows (`end`).
-  // A LIST RUN KEEPS IT TOO (LAB ANSWER 9 a, the orchestrator, 8 Dec 2026: "A list run keeps the drawer exactly as a session deck
-  // does under M1 ...; Esc, the close button and Back still end it; on a phone a strip tap keeps it too"): a saved list's run,
-  // "Practice this list" or "Go through every card" (`openListSession`, `deckList`), from the press that opens it to one of its
-  // exits (Esc, ✕, ‹ Back, its end card's Close, a way back in that retires `_session`), WHATEVER IT SHOWS: its loading, its rows,
-  // its empty state, its end card. Exactly as a session's deck, which keeps from its cold start (`studyFromSession` sets
-  // `_inSession` before its cards are in) to "Session complete" (measured, 8 Dec 2026: the first cut kept only while the run's
-  // rows were drawn, so a press beside its "Loading cards…" or its end card closed the drawer where a session's deck kept).
-  // NOT WITH ANOTHER DECK OVER IT (`_studyOpen`): null through every state of the run's own (`renderSession` clears it), set only
-  // by a deck opened over it (the Mastered deck from the badge, `openStudy`), a deck as any, as M1 made a badge deck over a
-  // session's review. Until it a click outside closed the drawer and the run went with it, where dev kept it on a computer.
   // Pinned by e2e/journeys/practice-map-press.spec.ts (a checkpoint, by mouse and by touch; a session's deck, graded to its end
-  // too; a deck that is not one; a list run, each control, by mouse and by touch, while its cards load, finished, a deck over one).
-  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession || s.deckList && !this._studyOpen)); }
+  // too; a deck that is not one).
+  _keepDrawer() { const s = this._session; return !!(this._checkpoint || s && (s.practice || this._inSession)); }
   // Does a System or Concept detail view own the Explore body right now? The SAME predicate
   // renderExplorer branches on (a live query outranks either), kept here so the chrome above
   // the list and the list itself cannot disagree about what is showing.
@@ -5845,10 +5835,6 @@ class Component extends DCLogic {
   set(k, v) { this.requestFrame("setting"); this.settings = this.settings || {}; this.settings[k] = v; (this._settingsAt = this._settingsAt || {})[k] = Date.now(); this._saveProgress(); if (k === "dangerAnimation") this._syncDangerAnimation(); if (k === "hideMoves") { this._hideVia = this._hideViaNext || "settings"; this._hideViaNext = null; this._syncHideMoves(); } }
   // deferred-payload hooks: refresh whatever is open when the heavy files land post-boot
   onFlashcardsReady() {
-    // a list's session pressed before the manifest (`_whenDecks`), and the lists' due figures (`_listsCatchUp`): LISTDECK1, L1
-    const waiting = this._decksWaiters;
-    if (waiting && this.flashcards && this.flashcards.decks) { this._decksWaiters = null; for (const f of waiting) f(); }
-    this._listsCatchUp();
     try {
       // NEVER rebuild the roll panel over a live study surface. buildDrillPanel resets
       // `deck`/`_drillView` (it is the roll-advance entry point), so when this hook fired once
@@ -7382,17 +7368,15 @@ class Component extends DCLogic {
   }
   // `flash`: Practice's own call, the flashcard-only headroom (`_flashMastery`). The default is moves-aware because the
   // study host (gameplan-study-host.src.js, law-hashed) captures it and its presenter checks it against the profile.
-  // `only`: just these keys, and just what a list's order reads (LISTDECK1: the session and the row figure, `_listDueN`)
-  _gameplanDecks(flash, only) {
+  _gameplanDecks(flash) {
     const src = (this.flashcards && this.flashcards.decks) || {}, shared = new Map();
     for (const [qh, keys] of this._sharedQ || []) for (const key of keys) {
       if (!shared.has(key)) shared.set(key, []);
       shared.get(key).push(qh);
     }
-    return Object.fromEntries((only ? only.filter((k) => Object.hasOwn(src, k)).map((k) => [k, src[k]]) : Object.entries(src)).map(([key, d]) => {
+    return Object.fromEntries(Object.entries(src).map(([key, d]) => {
       const cards = this._cardsOf(d), i = this.nodeForKey(key);
       const questions = cards ? cards.filter((c) => c.q).map((c) => this.cardKey(c)) : [...new Set([...(shared.get(key) || []), ...Object.keys((this.srs || {})[key] || {})])];
-      if (only) return [key, { count: this._deckCardCount(d), exact: !!cards, questions }];
       return [key, { count: this._deckCardCount(d), exact: !!cards,
         questions,
         allowed: i < 0 || this.rsAllowsIdx(i), headroom: Math.max(0, 0.15 - (flash ? this._flashMastery(key) : this.mastery(key))),
@@ -7555,7 +7539,6 @@ class Component extends DCLogic {
     const pending = this._gameplanPendingModel; this._gameplanPendingModel = null;
     if (pending) this.setGameplanModelResult(pending.result, pending.context);
     this._refreshGameplanUI();
-    this._listsCatchUp();   // the lists' due figures (LISTDECK1, `_listDueN`)
     return true;
   }
   _ensureGameplanRuntime() {
@@ -8216,14 +8199,6 @@ class Component extends DCLogic {
   }
 
   _gameplanProgress(s) {
-    // a list's session (LISTDECK1) is done when ITS cards are: the day's debt elsewhere never holds it open (list-deck.src.js)
-    // PAST MIDNIGHT IT KEEPS COUNTING (the reader's L4): the snapshot counts the answers of ITS day only, so a new day takes the
-    // list's obligation again, once, on the next beat (`_listDeckSnap`); the answers already given are stored either way
-    if (s.deckList) {
-      const day = this._epochDay();
-      if (s.review.day !== day && !s.resnap) s.resnap = setTimeout(() => { s.resnap = null; if (this._session === s && s.review && s.review.day !== this._epochDay()) this._listDeckSnap(s); }, 0);
-      return (s.live = this._gameplanRuntime.ngListDeckProgress(s.review, { srs: this.srs, day }));
-    }
     const decks = this._gameplanDecks();
     if (s.review) {
       // The eager path owns only the frozen review obligation. Learning selection
@@ -8248,7 +8223,6 @@ class Component extends DCLogic {
       const row = (s.live || this._gameplanProgress(s)).rows.find((r) => r.key === key);
       return !!(row && row.done);
     }
-    if (s.drillAll) { const t = this._deckToday(key); return t.total > 0 && t.done === t.total; }   // H1: never the lesson credit
     return this.lessonDone(key);
   }
   _paintGameplanProgress(s) {
@@ -8273,7 +8247,7 @@ class Component extends DCLogic {
     // L2: a session whose cards are answered is not done while its plan still has a move to ask (a position's cloze)
     const done = p.complete && !(s.plan && s.plan.moves && this._asksMoves() && s.plan.moves.some((m) => this._moveOwed(m)));
     if (complete && !done) complete.remove();
-    if (!complete && done && p.total > 0 && s.completion) s.completion.appendChild(this._sessionDoneCard(s));   // a list's session (LISTDECK1) has no slot: its end card is `renderSession`'s
+    if (!complete && done && p.total > 0 && s.completion) s.completion.appendChild(this._sessionDoneCard(s));
   }
   /**
    * TODAY AGAINST THE DAILY GOAL (owner U56 e: "the goal today is to do 20 flashcards"). `done` is the
@@ -8319,8 +8293,8 @@ class Component extends DCLogic {
   /**
    * Is the inline session surface the thing on screen? THE PREDICATE IS THE SCREEN, NOT A FLAG:
    * `renderDrill` assigns `this.deck` and `renderSession` never does, so this needs no second
-   * bit for someone to forget to set — and `openListSession`'s shared-class queue, which builds
-   * its own `_session` literal and calls `renderSession` directly, gets the keyboard for free.
+   * bit for someone to forget to set — and any session that builds its own `_session` literal
+   * and calls `renderSession` directly gets the keyboard for free.
    */
   _sessionInline() { return !!(this.deckShown && this._session && !this.deck && !this._checkpoint); }
   // A SESSION THE PLAYER HAS OPEN IN FRONT OF THEM IS NEVER ENDED BY WHAT THE PAGE DOES BY ITSELF ON ARRIVAL.
@@ -8407,26 +8381,19 @@ class Component extends DCLogic {
     this._miniReg = {}; this._sessionPaint = {}; this._openMini = null; this._openRow = null; this._focusRow = null;
     this._sessionOpeners = [];
     if (s.practice) { this._renderPractice(s, list); return; }
-    // a list's due cards all answered: it goes on to its new cards (LISTDECK1), as Practice deals new only when nothing is due
-    if (s.deckList && s.review && (s.review.day !== this._epochDay() || (s.review.more && this._gameplanProgress(s).complete))) { this._listDeckSnap(s); return; }
     const n = s.keys.length;
     this.setDrillHeader(s.label, s.sub || n + " techniques", this._sessionDone(s) + "/" + n);
     if (!n) {
       const empty = document.createElement("p"); empty.setAttribute("data-session-empty", "1");
-      empty.textContent = s.empty || "Nothing to practise here right now."; list.appendChild(empty);
-      this._listDeckAllDoor(s, list);   // nothing due in a list, nothing new: every card of it anyway, the drill it had before
-      return;
+      empty.textContent = "Nothing to practise here right now."; list.appendChild(empty); return;
     }
-    // the every-card drill opens on its cards even when all of them were answered today (they read, and cannot be graded twice):
-    // its end card is for a run the player finishes, never the first thing it shows (H1)
-    if (this._sessionDone(s) >= n && !(s.drillAll && !s.gradedHere)) { list.appendChild(this._sessionDoneCard(s)); this._listDeckAllDoor(s, list); return; }
+    if (this._sessionDone(s) >= n) { list.appendChild(this._sessionDoneCard(s)); return; }
     const wrap = document.createElement("div"); wrap.setAttribute("data-session", "1");
     s.keys.forEach((key, i) => {
       const row = this._sessionRow(key, i, s, this.flashcards?.decks || {});
       wrap.appendChild(row.el); this._sessionOpeners.push(row.open);
     });
     list.appendChild(wrap);
-    this._listDeckAllDoor(s, list);
     this._sessionOpeners[Math.max(0, Math.min(n - 1, s.idx || 0))]?.();
     const foot = this.drillFootRef.current;
     if (foot) { foot.replaceChildren(this._sessionFoot(s)); foot.style.display = "flex"; }
@@ -8819,10 +8786,10 @@ class Component extends DCLogic {
   _barTakes(s, e) { return !this._held(s?.dock?.lastChild, e); }
   _held(el, e) { const at = e?.timeStamp, by = el?._by; return performance.now() - el?._at < 400 || !!(at && by) && Math.abs(at - by) < 400; }
   _drawn(el) { el._at = performance.now(); el._by = window.event?.timeStamp; }
-  /** A LIST DRAWN AGAIN UNDER THE PRESS THAT FINISHED IT (v1.416.3; the reader of PR #580): its new cards, or its end card, take the
-   *  place of the card, and on a phone "Go through every card" came to stand where › was, so a quick second tap took it. Nothing of the
-   *  list takes a press in the bar's own hold of such a redraw. Not of any other: the list as it opens, or draws itself when something
-   *  lands, holds nothing. Pinned by e2e/journeys/card-faults.spec.ts ("a list drawn again under the finger") */
+  /** A SESSION'S ROWS DRAWN AGAIN UNDER THE PRESS THAT FINISHED THEM (v1.416.3; the reader of PR #580): the end card takes the place
+   *  of the card, and on a phone its Close can stand where › was, so a quick second tap took it. Nothing of the list takes a press in
+   *  the bar's own hold of such a redraw. Not of any other: the list as it opens, or draws itself when something lands, holds
+   *  nothing. Pinned by e2e/journeys/card-faults.spec.ts ("a list drawn again under the finger") */
   _listAgain() {
     const l = this.drillListRef.current;
     this.renderSession();
@@ -8990,9 +8957,8 @@ class Component extends DCLogic {
     const paint = () => {
       const progress = (s.plan || s.review) && s.live && s.live.rows.find((r) => r.key === key);
       const done = this._sessionRowDone(s, key);
-      const today = !progress && s.drillAll ? this._deckToday(key) : null;   // the every-card drill counts its cards (H1)
-      const goal = progress ? progress.count : today && today.total ? today.total : this._deckGoal(key);
-      const prep = progress ? progress.completed : today ? today.done : Math.min((this.prep && this.prep[key]) || 0, goal);
+      const goal = progress ? progress.count : this._deckGoal(key);
+      const prep = progress ? progress.completed : Math.min((this.prep && this.prep[key]) || 0, goal);
       const open = detail.style.display !== "none";
       if (done) r.setAttribute("data-session-done", "1"); else r.removeAttribute("data-session-done");
       r.setAttribute("aria-expanded", String(open));
@@ -9005,7 +8971,7 @@ class Component extends DCLogic {
         (done ? "rgba(28,58,44,.5)" : open ? "rgba(58,72,118,.5)" : "rgba(255,255,255,.025)") + ";" + (own ? "display:none;" : "");   // last: the row's own display:flex is above
       const label = this._deckCountLabel(key, true);
       // PRACTICE'S MIX, said per row (U56 e): a review or a new deck, read from the plan's own rows
-      const kind = s.plan ? s.plan.due.some((x) => x.key === key) ? "due" : s.plan.fresh.some((x) => x.key === key) ? ((f) => (f.owed && f.owed.length ? "due" : f.source === "place" ? "free" : "new"))(s.plan.fresh.find((x) => x.key === key)) : "" : s.review ? (s.review.rows.find(x => x.key === key) || { kind: "new" }).kind : "";   // a list's new rows say so (LISTDECK1)
+      const kind = s.plan ? s.plan.due.some((x) => x.key === key) ? "due" : s.plan.fresh.some((x) => x.key === key) ? ((f) => (f.owed && f.owed.length ? "due" : f.source === "place" ? "free" : "new"))(s.plan.fresh.find((x) => x.key === key)) : "" : s.review ? s.review.rows.some((x) => x.key === key) ? "due" : "new" : "";
       if (kind) r.setAttribute("data-practice-kind", kind);
       r.innerHTML =
         '<span style="width:9px;height:9px;border-radius:' + (cat === "Position" ? "50%" : "2px") + ';background:' + (done ? "#7ee0a8" : (catCol[cat] || "#9fb0d8")) + ';flex:none;"></span>' +
@@ -9175,24 +9141,22 @@ class Component extends DCLogic {
   _walkOn(any) {
     const s = this._session, key = s && s.keys[s.idx], m = this._focusedMini(), at = m && m.at && m.at(), was = s && s.missed && s.missed[key];
     if (!at || s.czOpen != null || !this._sessionRowDone(s, key) || !(at[0] < at[1] - 1 ? was && was === this.cardKey(m.card()) : was || any)) return false;
-    // nothing is left unfinished: a list draws itself again, its new cards or its end card (Practice's is on the page already). The
-    // every-card drill read through with nothing answered in it has no end to draw (H1)
-    if (!s.practice && s.gradedHere && this._walkTo(s, key) < 0) this._listAgain();
+    // nothing is left unfinished: the session draws itself again, with its end card (Practice's is on the page already)
+    if (!s.practice && this._walkTo(s, key) < 0) this._listAgain();
     else if (!this._walk(s, key)) return false;
     if (was) s.missed[key] = 0;
     return s.moved = true;
   }
   _sessionSay(s) {
     if (s.plan || s.review) this._paintGameplanProgress(s);
-    if (!s.practice) {   // a list's session (LISTDECK1) is a review AND keeps this foot and count
+    if (!s.practice) {
       const f = this.drillFootRef.current; if (f) f.replaceChildren(this._sessionFoot(s));
       this.setDrillHeader(s.label, s.sub || "", this._sessionDone(s) + "/" + s.keys.length);
     }
   }
   _sessionGraded(s, i, ok) {
     if (!this._sessionInline() || this._session !== s) return;
-    s.gradedHere = true;   // the every-card drill shows its end card only after a run (H1)
-    this._sessionSay(s);   // the head's and the foot's counts with the row's tick, at every grade: a list's waited for › (v1.416.3)
+    this._sessionSay(s);   // the head's and the foot's counts with the row's tick, at every grade (v1.416.3)
     for (const paint of Object.values(this._sessionPaint || {})) paint();
     this._masterEnds(s);
     const key = s.keys[i], m = this._focusedMini();
@@ -11540,7 +11504,7 @@ class Component extends DCLogic {
     // UXLAB #25 (owner, 2026-12-04) reversed the desktop half: a click outside the drawer now closes it at any width (`attachInput`:
     // the map's tap router and the press-outside pair). This seam stays the phone's, whose tap is consumed.
     // U258 a (owner, 2026-12-07): never during Master the game: its drawer stays and its session goes on (the tap is consumed).
-    // M1 (7 Dec 2026): nor during a checkpoint or a session's deck (`_keepDrawer`, the one predicate of every closer); LAB ANSWER 9 a: a list run.
+    // M1 (7 Dec 2026): nor during a checkpoint or a session's deck (`_keepDrawer`, the one predicate of every closer).
     if (this.deckOpen && this.sbOffset() === 0 && !this._keepDrawer()) { this.setDeckOpen(false); this._session = null; this._sessionNodes = null; this._inSession = false; }
   }
   renderExplorer() {
@@ -11954,7 +11918,7 @@ class Component extends DCLogic {
   // SHAREABLE LISTS — the gym-WhatsApp loop
   //
   // A coach collects the techniques a class covered, shares ONE link into the group, and the
-  // people who open it see exactly those techniques lit on the graph and can drill them.
+  // people who open it see exactly those techniques lit on the graph and can keep the list.
   //
   // Three rules the rest of this section exists to keep:
   //  1. Lists STORE node ids, in the EXISTING v2 progress blob (no version bump, no
@@ -12303,7 +12267,9 @@ class Component extends DCLogic {
     this.track("neural_list_renamed", { chars: nm.length, via: this._listEditVia || "other" });
     return true;
   }
-  /** Graph indices of a list. "__shared" is the just-received link (not yet a list of theirs). */
+  /** Graph indices of a list. "__shared" is the just-received link (not yet a list of theirs). WHOLE, whatever the ruleset
+   *  (v1.167.0): a list's content is a record, and a class a coach posted stays what they posted. Filtering here would shrink it
+   *  silently and re-encode a shorter share code; what lights or deals from a list filters for itself. */
   listIdxs(listId) {
     if (listId === "__shared") return (this._sharedIncoming && this._sharedIncoming.idxs) || [];
     const l = this._listsMap()[listId]; if (!l) return [];
@@ -12392,7 +12358,7 @@ class Component extends DCLogic {
   //     host it is deleted): fixed, outside the pane, conditional on a live cue.
   //
   // Two zones because they are two different intentions: ◉ lights the class WITHOUT covering
-  // it, and "Class ▸" opens the pane to read / save / drill it.
+  // it, and "Class ▸" opens the pane to read / save it.
   // ══════════════════════════════════════════════════════════════════════════════════════
   // the dock steps aside from the cue pill on a phone (v1.171.0), IN THIS TASK: the reader's shelf is laid
   // out on its coalesced frame unless the card is pending, so the pill and the un-stepped glyphs shared one
@@ -12448,7 +12414,7 @@ class Component extends DCLogic {
     if (cue.kind === "class") {
       const lit = this._listFocusId === cue.target && this._focusIdxSet && this._focusIdxSet.size;
       mk("data-share-cue", (lit ? "◉" : "◎") + " " + cue.n, "Light this class on the graph again", green, () => this.relightShare());
-      mk("data-share-open", "Class ▸", "Read, save or drill the shared class", green, () => this.openShareCue());
+      mk("data-share-open", "Class ▸", "Read or save the shared class", green, () => this.openShareCue());
     } else {
       // the cue says exactly what the panel says (see _brokenCopy): a cue that contradicts
       // the explanation it opens is worse than no cue
@@ -12484,127 +12450,7 @@ class Component extends DCLogic {
     }
     this.track("neural_share_cue_opened", { kind: cue ? cue.kind : "none" });
   }
-  /** A session over a list's decks — the "and drill them" half of the thesis. */
-  // A LIST IS A DECK, STUDIED WITH THE NORMAL REVIEW METHOD (LISTDECK1, v1.383.0; the owner, 7 Dec 2026: "any list can be
-  // turned into a deck for training … and also the normal flashcard review method!"). Until then this dealt EVERY card of every
-  // deck in the list, in list order, whatever was due. Now it asks Practice's way over the list's decks only: what is due
-  // first (oldest first), then, once nothing in the list is due, its new cards in the list's order; a learned card that is
-  // not due is not asked, and every state offers every card anyway (`_listDeckAll`, the old drill, kept; M1). The order is
-  // list-deck.src.js's (deferred, through the study runtime); its cards grade through `gradeRecall` as every surface does,
-  // so a card answered here is answered everywhere. Nothing new is stored. Pinned by e2e/journeys/list-deck.spec.ts.
-  openListSession(listId) {
-    const shared = listId === "__shared", keys = this._listKeys(listId);
-    if (!keys.length) return;
-    const l = this._listsMap()[listId];
-    const label = shared ? "Shared class" : (l && l.name) || "Class list";
-    // it opens at once (the press is answered), loading, and is filled in place when the runtime and the list's cards are in:
-    // what is new can only be read off a deck's cards
-    const s = this._session = { keys: [], all: keys, label, sub: "Loading cards…", empty: "Loading cards…", idx: 0, deckList: listId };
-    this._sessionNodes = this.listIdxs(listId).filter((i) => this.rsAllowsIdx(i));
-    this.frameNodes(this._sessionNodes);
-    this.renderSession();
-    this.deckReady = true; this.deckOpen = true; this.applyDeckVisibility();
-    // TWO FUNNELS, TWO EVENTS (the reader of PR #516, M2). `neural_share_list_drill` is the share funnel's: "Drill these" on a
-    // RECEIVED class, and only that, with the props it always had. An own list's practice has its own event, counts only.
-    if (shared) this.track("neural_share_list_drill", { list: listId, techniques: keys.length, shared: true });
-    else this.track("neural_list_practice_opened", { techniques: keys.length });
-    // A PRESS BEFORE THE DECK MANIFEST LANDS (the reader's L1) opens, as it did on dev: the keys are then every deck key of the
-    // list's playable items (`_listKeys`), and the session waits for the manifest before it reads them again, so an item with
-    // no deck drops out and the cards are known (a share link's recipient presses "Drill these" in exactly that window)
-    this._whenDecks().then(() => {
-      if (this._session !== s) return null;
-      s.all = this._listKeys(listId);
-      return Promise.all([this._ensureGameplanRuntime(), this.hydrateDecks(s.all)]);
-    }).then((r) => {
-      if (!r || this._session !== s) return;
-      if (!s.all.length) { Object.assign(s, { keys: [], sub: null, empty: "None of these techniques has cards to practise yet." }); this.renderSession(); }
-      else if (r[0]) this._listDeckSnap(s); else this._listDeckAll(s);   // no runtime: the whole list, as before, never nothing
-    });
-  }
-  /** Resolves once the deck manifest is in (`onFlashcardsReady` flushes the waiters); at once when it already is. */
-  _whenDecks() {
-    if (this.flashcards && this.flashcards.decks) return Promise.resolve();
-    return new Promise((res) => (this._decksWaiters = this._decksWaiters || []).push(res));
-  }
-  // THE LISTS' DUE FIGURES LAND WHERE THEY STAND (the reader of PR #516, N1). A list drawn before the study runtime or the
-  // deck manifest has no figure yet (`_listDueN`); once both are in, each row's "N due" and its open list's button label are
-  // painted in place. It used to redraw Explore (`renderExplorer`), unguarded, on the first drawer opening of every page
-  // load (the runtime is fetched then, SIDE-R2 B1): the list jumped to its top, a press in flight met a replaced row (the
-  // DRAW2 class) and a rename being typed lost its field. Nothing here rebuilds a row, so scroll, focus, caret and a press
-  // are untouched. Pinned by list-deck.spec.ts ("…land in place when the study runtime does…").
-  _listsCatchUp() {
-    if (!this._listsLate || !this._gameplanRuntime || !(this.flashcards && this.flashcards.decks)) return;
-    this._listsLate = false;
-    for (const row of document.querySelectorAll("[data-list-row]")) {
-      const id = row.getAttribute("data-list-row"), lk = this._listKeys(id), due = lk.length ? this._listDueN(lk) : 0;
-      const old = row.querySelector("[data-list-due]"), count = row.querySelector("[data-list-count]"), go = row.querySelector("[data-list-practice]");
-      if (old) old.remove();
-      if (due && count) count.after(this._listDueChip(due));
-      if (go) { if (lk.length) go.textContent = this._listPracticeLabel(due); else go.remove(); }
-    }
-  }
-  // the row's "3 due", in Practice's Review ink, and the open list's button: one shape for the draw and the late paint
-  _listDueChip(due) {
-    const d = document.createElement("span");
-    d.setAttribute("data-list-due", String(due));
-    d.style.cssText = "flex:none;font-size:10.5px;font-weight:600;color:#e9bd70;";
-    d.textContent = due + " due";
-    return d;
-  }
-  _listPracticeLabel(due) { return due ? "Practice this list · " + due + " due" : "Practice this list"; }
-  // A LIST HAS TWO HALVES AND THEY ANSWER DIFFERENTLY (v1.167.0). Its CONTENT is a record — a class a coach posted stays what
-  // they posted, so `listIdxs` is left whole and the rows still render. What is DEALT from it is material, and material obeys
-  // the ruleset. Filtering `listIdxs` itself would be the tempting half-fix and is wrong in the other direction: it would
-  // silently shrink a received class and re-encode a shorter share code. So: the decks a list deals, in its order, each once,
-  // the ruleset's and the manifest's only (an item with no deck has nothing to ask; LISTDECK1 dropped it from the session).
-  // Before the manifest lands every playable item's deck key is taken, as dev did (the reader of PR #516, L1): the session
-  // takes them again once it is in (`openListSession`). The RULESET filter is pinned by list-deck.spec.ts's no-gi test.
-  _listKeys(listId) {
-    const decks = this.flashcards && this.flashcards.decks, keys = [];
-    for (const i of this.listIdxs(listId)) { const k = this.rsAllowsIdx(i) && this.deckKeyFor(this.nodes[i]).key; if (k && (!decks || decks[k]) && !keys.includes(k)) keys.push(k); }
-    return keys;
-  }
-  // the list's obligation now (`ngListDeck`): its due cards, or, when nothing in it is due, its new cards
-  _listDeckSnap(s) {
-    const R = this._gameplanRuntime, day = this._epochDay(), r = R.ngListDeckReview(R.ngListDeck({ keys: s.all, srs: this.srs, day, decks: this._gameplanDecks(false, s.all), live: this._listLive() }), day);
-    Object.assign(s, { review: r, live: null, drillAll: false, keys: r.rows.map((x) => x.key), sub: r.sub, empty: r.empty, idx: 0 });
-    this.renderSession();
-  }
-  // every card of the list, whatever is due: the drill a list had before LISTDECK1. Its own done rule (`drillAll`, H1):
-  // `_deckAnsweredToday`, never the lesson credit every card of a learned list already has
-  _listDeckAll(s) { Object.assign(s, { review: null, live: null, drillAll: true, gradedHere: false, keys: s.all, sub: null, idx: 0 }); this.renderSession(); }
-  // HOW MANY OF A LIST'S CARDS ARE DUE: the session's own due rows counted (`ngListDeckDue`, the same computation over the same
-  // decks; the reader of PR #516, L2: this read `duePool` until then, and the row and the session could disagree). Until the
-  // study runtime and the manifest are in there is no figure, and the lists are drawn again when they land (`_listsCatchUp`).
-  // It never fetches the runtime itself: the drawer's opening does (SIDE-R2 B1), and nothing here is on the boot path.
-  _listDueN(keys) {
-    const R = this._gameplanRuntime;
-    if (!R || !(this.flashcards && this.flashcards.decks)) { this._listsLate = true; return 0; }
-    return R.ngListDeckDue({ keys, srs: this.srs, day: this._epochDay(), decks: this._gameplanDecks(false, keys), live: this._listLive() });
-  }
-  // A ROW KNOWN RETIRED IS NEVER COUNTED OR ASKED (the reader of PR #516, N2): `_rowLive`, DUE1's own test, as `duePool`
-  // reads it. Without it the row's figure counted every due row of a deck whose cards were not loaded yet, retired ones
-  // too ("3 due" on the row, "1 card due" inside). Not known yet (null) still counts, as `duePool` counts it.
-  _listLive() { return (k, q) => this._rowLive(k, q); }
-  // "GO THROUGH EVERY CARD" IN EVERY STATE of a list's session, own list or received class (the orchestrator's ruling of 7 Dec
-  // 2026 on the reader's M1: "Drill these" can still ask every card whatever is due): under the rows, under the end card, and
-  // as the empty state's one press. Not on the every-card drill itself, nor while the cards are loading.
-  _listDeckAllDoor(s, list) {
-    if (!s.deckList || s.drillAll || !s.review || !(s.all && s.all.length)) return;
-    const all = this.drillBtn("Go through every card");
-    all.setAttribute("data-list-deck-all", "1");
-    all.onclick = () => this._listDeckAll(s);
-    list.appendChild(all);
-  }
-  // EVERY CARD OF A DECK ANSWERED TODAY: the every-card drill's done rule (the reader of PR #516, H1). It never reads lesson
-  // credit (`prep`), which every card of a learned list already has: the old rule (`lessonDone`) opened that drill on
-  // "Session complete" with no card asked. "Today" is the mini deck's own latch (`_gradedToday`: one grade per question per
-  // day), so a card counted done here is one the deck would not grade again; after midnight the count starts again.
-  _deckToday(key) {
-    const cards = this._cardsOf(((this.flashcards && this.flashcards.decks) || {})[key]);
-    const qs = cards ? cards.filter((c) => c.q) : [];
-    return { done: qs.filter((c) => this._gradedToday(key, c)).length, total: qs.length };
-  }
+  /** This card's question answered today, here or in any deck that asks it: a mini deck grades one question once a day. */
   _gradedToday(key, card) {
     const day = this._epochDay();
     if (this._miniGradeDay !== day) { this._miniGradeDay = day; this._miniGraded = new Set(); }
@@ -13002,8 +12848,7 @@ class Component extends DCLogic {
     const el = this._openAnchoredMenu({ open: ["data-list-menu-open", listId], menuKey: listId, label: "Actions for “" + l.name + "”",
       kicker: "List", title: l.name, anchor, byKey,
       // Delete is last and in its own ink: set apart from Share link, the press a coach makes in front of the class
-      // "Practice this list" first (LISTDECK1): shown and skipped when the list has no card to ask (empty, or none in this ruleset)
-      items: [["practice", "Practice this list", { disabled: !this._listKeys(listId).length }], ["rename", "Rename"], ["duplicate", "Duplicate"], ["share", "Share link"], ["delete", "Delete", { warn: true }]],
+      items: [["rename", "Rename"], ["duplicate", "Duplicate"], ["share", "Share link"], ["delete", "Delete", { warn: true }]],
       choose: (k) => this._listMenuChoose(listId, k) });
     this.track("neural_list_menu_opened", { lists: this.listsArray().length });
     return el;
@@ -13076,7 +12921,6 @@ class Component extends DCLogic {
   _listMenuChoose(listId, k) {
     this.closeListPicker();
     const l = this._listsMap()[listId]; if (!l) return false;
-    if (k === "practice") { this.openListSession(listId); return true; }
     if (k === "rename") { this.startListRename(listId, "menu"); return true; }
     if (k === "duplicate") return !!this.duplicateList(listId);
     if (k === "share") { void this.shareList(listId); return true; }
@@ -13268,9 +13112,8 @@ class Component extends DCLogic {
     // lists-picker's clock journey, where committing the move became impossible.) The tray's
     // measured top is the ceiling; only a viewport with no room above it gives way, and then it
     // gives as LITTLE as it can: a menu that sits above its own anchor rises to the 8px inset, so
-    // it overhangs the tray's head and not its cards (LISTDECK1, v1.383.0, 7 Dec 2026: "Practice
-    // this list" made a list's ⋮ menu five thumb rows, 281px, and at 390x631 the room above the
-    // tray is 258px; left by its anchor it covered the hand's cards, lists-menu.spec.ts's 390 pair).
+    // it overhangs the tray's head and not its cards (v1.383.0: five thumb rows are 281px, and at 390x631 the room above
+    // the tray is 258px; a technique's own menu, `openItemMenu`, has six rows).
     // Never when it hangs BELOW its anchor: rising to the inset would put it over the button.
     const tray = this.optionsRef && this.optionsRef.current;
     if (tray) {
@@ -13295,7 +13138,7 @@ class Component extends DCLogic {
    * AN EMPTY LIST HOLDS A DEVICE ONLY UNTIL A RELOAD (accepted, 23 Dec 2026): every load drops a list with nothing in it, or whose
    * items are damaged (`ngListsNormalize`, long before the door), so a device whose only list is empty may be asked after one. It
    * loses no technique: there was none in it.
-   * NOTHING READS LESS: a class they were sent is shown, lit and drilled as before; only keeping it asks.
+   * NOTHING READS LESS: a class they were sent is shown and lit as before; only keeping it asks.
    * NOTHING SAVED IS LOST: the door takes no write path away from what is stored, and a guest's practice, and any list, joins the
    * account at its first pull (`_joinGuestPractice`). e2e/journeys/list-door.spec.ts, tests/list_door.test.mjs.
    */
@@ -13949,8 +13792,6 @@ class Component extends DCLogic {
       // 38px with the 24px desktop figure. A desktop keeps its sizes. `isMobile()` is the house's thumb test (the star's
       // own `_listAddButton` sizes by it).
       const thumb = this.isMobile();
-      // A LIST IS A DECK (LISTDECK1): the decks it deals and how many of its cards are due, said on the row
-      const lk = this._listKeys(id), due = lk.length ? this._listDueN(lk) : 0;
       row.style.cssText = "display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:" + (thumb ? "0 22px" : "7px 22px") + ";border-radius:7px;cursor:pointer;border:0;background:" + (lit ? "rgba(58,72,118,.45)" : "transparent") + ";";
       if (!lit) {
         row.addEventListener("mouseenter", () => { if (this._listFocusId !== id) row.style.background = "rgba(255,255,255,.045)"; });
@@ -14043,8 +13884,6 @@ class Component extends DCLogic {
         count.style.cssText = "flex:none;font-size:10.5px;color:#7e8aa3;";
         count.textContent = String(l.items.length);
         main.appendChild(count);
-        // ...and how many of its cards are due, in Practice's Review ink (LISTDECK1): "3 due"; nothing when none is
-        if (due) main.appendChild(this._listDueChip(due));
       }
       row.appendChild(main);
 
@@ -14055,11 +13894,8 @@ class Component extends DCLogic {
       // v1.293.5's pencil); they all move into one menu (`openListMenu`): Rename · Duplicate · Share link · Delete.
       // Not a cogwheel: that reads as settings. Always visible (hover-only is what hid rename), Share's ink, 44px on a
       // phone with its box in the row's empty right padding (the glyph where the × sat), 24px on a desktop.
-      // A LIST IS STUDIED AS A DECK (LISTDECK1, v1.383.0): "Practice this list" leads this menu and opens the list (below). The
-      // owner's word of 7 December 2026 ("any list can be turned into a deck for training … make that pls!") reverses
-      // v1.103.7's "no drill control on a list row, and none in the menu either". The ROW itself stays one line: its press
-      // still lights the list, and the control is in its menu and on the open list. `[data-shared-drill]` ("Drill these")
-      // runs the same session on a RECEIVED class.
+      // A LIST IS A LIST (v1.437.2): no practice of its own and no due figure, on the row, in the menu, open or received. Its
+      // cards come in the daily practice like all others. Pinned by e2e/journeys/list-is-a-list.spec.ts.
       const menuOpen = this._pickMenu === id && !!this._pickEl;
       const dots = document.createElement("button");
       dots.type = "button";
@@ -14067,7 +13903,7 @@ class Component extends DCLogic {
       dots.setAttribute("aria-haspopup", "menu");
       dots.setAttribute("aria-expanded", menuOpen ? "true" : "false");
       dots.setAttribute("aria-label", "Actions for “" + l.name + "”");
-      dots.title = "Practice, rename, duplicate, share or delete";
+      dots.title = "Rename, duplicate, share or delete";
       dots.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="5" r="2"></circle><circle cx="12" cy="12" r="2"></circle><circle cx="12" cy="19" r="2"></circle></svg>';
       dots.style.cssText = "flex:none;width:" + (thumb ? 44 : 24) + "px;height:" + (thumb ? 44 : 24) + "px;" + (thumb ? "margin-right:-8px;" : "") + "pointer-events:auto;cursor:pointer;font-family:inherit;padding:0;border:0;border-radius:" + (thumb ? 11 : 7) + "px;background:transparent;color:#9ab0e0;display:inline-flex;align-items:center;justify-content:center;line-height:1;transition:background .15s,color .15s;";
       // the hover wash on a pointer that hovers only: a phone emulates the mouse's enter at a tap and never its leave, so
@@ -14109,14 +13945,6 @@ class Component extends DCLogic {
         items.setAttribute("data-list-items", id);
         // no rule, no inset card: Explore's own sections just list their children underneath
         items.style.cssText = "flex-basis:100%;width:100%;min-width:0;margin-top:2px;";
-        // THE OPEN LIST'S ONE CLEAR PRESS (LISTDECK1): its cards as a deck, due first; not drawn when it has nothing to ask
-        if (lk.length) {
-          const go = this.drillBtn(this._listPracticeLabel(due), true);
-          go.setAttribute("data-list-practice", id);
-          go.style.cssText += "display:block;width:calc(100% - 10px);margin:4px 0 6px 10px;min-height:" + (thumb ? 44 : 34) + "px;";
-          go.addEventListener("click", (e) => { e.stopPropagation(); this.openListSession(id); });
-          items.appendChild(go);
-        }
         if (!l.items.length) {
           const em = document.createElement("div");
           em.setAttribute("data-list-empty", id);
@@ -14302,18 +14130,11 @@ class Component extends DCLogic {
     light.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11px;font-weight:700;padding:7px 10px;border-radius:8px;border:1px solid rgba(150,170,210," + (this._listFocusId === "__shared" ? ".5" : ".28") + ");background:rgba(255,255,255," + (this._listFocusId === "__shared" ? ".09" : ".04") + ");color:#c4cde0;";
     light.addEventListener("click", () => this.focusList("__shared"));
     acts.appendChild(light);
-    const drill = document.createElement("button");
-    drill.type = "button";
-    drill.setAttribute("data-shared-drill", "1");
-    drill.textContent = "Drill these";
-    drill.style.cssText = "flex:1;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 9px;border-radius:8px;border:1px solid rgba(110,160,255,.4);background:linear-gradient(135deg,rgba(74,108,255,.32),rgba(74,108,255,.15));color:#eef1f6;";
-    drill.addEventListener("click", () => this.openListSession("__shared"));
-    acts.appendChild(drill);
     const save = document.createElement("button");
     save.type = "button";
     save.setAttribute("data-shared-save", inc.code);   // its class, as a star's `data-list-add` is its technique (`_starOf`)
     this._paintSharedSave(save);
-    save.style.cssText = "flex:none;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
+    save.style.cssText = "flex:none;margin-left:auto;pointer-events:auto;cursor:pointer;font-family:inherit;font-size:11.5px;font-weight:700;padding:7px 11px;border-radius:8px;border:1px solid rgba(126,224,168,.4);background:rgba(126,224,168,.12);color:#cdebd9;";
     save.addEventListener("click", () => { if (save.ariaDisabled) return; if (this._listDoor()) this.openListPicker(inc.code, "shared-save", save); else this._saveClass(); });
     acts.appendChild(save);
     box.appendChild(acts);
@@ -15569,7 +15390,7 @@ class Component extends DCLogic {
    *    already (`clearEngagement`). NOT STOPPED, named: a sound already playing (≤2.5 s). The sound module has no stop for
    *    one cue; its only stop (`NGSound.stop`) closes the audio context, and its unlock is once, so the app would go silent.
    *  · THE RINGS OF A SESSION THE DRAWER DOES NOT SHOW (F9). `_sessionNodes` rings and names a drawer session's places (a
-   *    bucket, a lesson, a list's drill; Master the game only its open card's, RINGS1: `_sessionRings`). Esc shuts the drawer first and keeps `_session`,
+   *    System's review, a lesson; Master the game only its open card's, RINGS1: `_sessionRings`). Esc shuts the drawer first and keeps `_session`,
    *    which every way back in retires (`_exitStudyTo`, `openMasterAt`), so with the drawer shut its rings are a mark of
    *    nothing open: they go. With the drawer showing it (a computer, beside a drawer that keeps: Master the game, U258 a,
    *    `_keepDrawer`; beside any other, since UXLAB #25, U259 a and M2, the first press only closes the drawer and this runs
@@ -23507,7 +23328,7 @@ class Component extends DCLogic {
     const ex = this._execution, p = this.pulse;
     return ex && !ex.result ? ex.idx : p && (!p.done || p.onArrive) ? p.path[p.path.length - 1] : this.currentPos;
   }
-  // ══ FROM THE PRESSED CARD TO THE PLACE IT LEADS TO THE CAMERA HAS ONE OWNER (`_shot`, v1.437.2) ═════════════════════════
+  // ══ FROM THE PRESSED CARD TO THE PLACE IT LEADS TO THE CAMERA HAS ONE OWNER (`_shot`, v1.437.3) ═════════════════════════
   // The zoom turns once at most: out, as far as the picture needs, and in again at the place you end up in. Until then each part of an
   // exchange framed itself (the move at the roll's zoom, the opponent's whole chain at any width, the landing), and a countered move on a
   // phone went out to 7.6 times the roll's zoom and in again; under the introduction, which had three framings more, six turns in 15 s.
@@ -24791,7 +24612,7 @@ class Component extends DCLogic {
    * "|Bottom" card too).
    * `_sessionNodes` stays what it was, the session's places, with every lifter it had (F9, `_bareMap`, each way out), and a
    * session that shows a SET on purpose still rings it whole: a bucket (`openSession`, a System's), a lesson studied from the
-   * Path (`openLessonStudy`), a list's drill (`openListSession`). MASTER THE GAME (`s.practice`: its plan, "Everything owed",
+   * Path (`openLessonStudy`). MASTER THE GAME (`s.practice`: its plan, "Everything owed",
    * a lesson or a free review taken into it) rings ONE place: the open card's, the orb its look names and its cloze holds
    * (`_cardNode`, on the card's side), and only while that card is on screen: the drawer showing the page (`_sessionInline`:
    * no checkpoint and no deck over it), not the list, a card open (a cloze, `s.czOpen`, or the deck row the opener opened,
@@ -25295,7 +25116,7 @@ class Component extends DCLogic {
     // card top of 366, the node 5px INSIDE the card, permanently. A board that has never played
     // therefore keeps tracking — and the moment the user pans (`userActiveNow`), takes a lease,
     // or presses play, every one of the guards around this line takes the camera back.
-    // ...and except an exchange's picture (`_shot`, v1.437.2): nothing in it moves while the game stands, but the drawer that stopped it may cover the move, and
+    // ...and except an exchange's picture (`_shot`, v1.437.3): nothing in it moves while the game stands, but the drawer that stopped it may cover the move, and
     // the picture is composed again for the room beside it. A hand, a look or a film has ended or taken it before this line (its lifters)
     if (this.introDone && this.paused && !stagedIdle && !openFrame && !execution) tgt = null;   // (a place's own page flies before its reader has seated it)
     // …and a live focus lease outranks every AUTOMATIC retarget there is — follow, overview, the
@@ -25369,7 +25190,7 @@ class Component extends DCLogic {
       // zero-offset hold tracking during the flight even before that gate opens: switching the
       // subject on only at contact also starts the spring too late (H142). Forecasting motion
       // instead over-engaged the hover (H143); the actual silhouette decides whether to lift.
-      // WHOSE SILHOUETTE (v1.437.2): of the node the camera has in the middle, never of the one that had the focus before. The focus moves on only with the hand, 0.6 s
+      // WHOSE SILHOUETTE (v1.437.3): of the node the camera has in the middle, never of the one that had the focus before. The focus moves on only with the hand, 0.6 s
       // after the light has come: until then the new place was held with the reach of the old one, a place far away (677 px on a phone, 2457 at 1440x900,
       // for the 30 and the 81 it has), and the lift threw it out of the picture while the camera flew to it. A light between two places has no silhouette.
       const p = this.pulse, at = home ? home.home : !p ? this.focusIdx : p.seg >= p.path.length - 1 ? p.path[p.path.length - 1] : -1;
@@ -26059,7 +25880,7 @@ class Component extends DCLogic {
     return boxes.some((b) => e.clientX >= b.left && e.clientX <= b.right && e.clientY >= b.top && e.clientY <= b.bottom);
   }
   // WHERE A PRESS ON THE MAP SELECTS (ESC2, and PR #513's M2, merged at v1.395.0): never beside a drawer that keeps (a session's
-  // deck, a checkpoint, a list run: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
+  // deck, a checkpoint: `_keepDrawer`); else free roam and a reference page; the place the drawer showed, either
   // half (not a hover's look, `by` 2); a board held before its first move (not a roll the drawer paused); in a roll nothing was
   // played in yet, the pair's other side (`_otherSide`). Anywhere else a press
   // leaves the roll, or, the drawer open, only closes the drawer. The tap router and the hover's light both ask it (HOVER2):
@@ -26358,7 +26179,7 @@ class Component extends DCLogic {
           // it: before the reader's install nothing lies outside the drawer to press but the map (the page, its card, hand and film
           // come with it).
           // M1 (PR #513's independent reader; the orchestrator's ruling, 7 Dec 2026): and not while the drawer keeps (`_keepDrawer`:
-          // Master the game, a checkpoint, a session's deck; a list run, LAB ANSWER 9 a), where a press on a place is a press on the map, as U258-R1 has it.
+          // Master the game, a checkpoint, a session's deck), where a press on a place is a press on the map, as U258-R1 has it.
           // ONLY WHILE THAT DRAWER SHOWS (the checker of PR #513's fixes): Esc shuts the drawer and keeps its session or deck, and a
           // place pressed then did nothing at all until the session ended, where dev staged it (content-capstone.spec.ts, "Esc during
           // the capstone, then Master the game, then a place"; practice-map-press.spec.ts, a session's deck shut by Esc).
@@ -27085,7 +26906,7 @@ class Component extends DCLogic {
     // ring at 7.5x. Seen on screen: the owner's "bigger, wider circle" around every card in the
     // hand, not just under the node you stand on. At overview (nodeK = 1) nothing moves — these
     // are the authored proportions, now honoured at every camera.
-    // session highlight rings (a bucket's, a lesson's, a list's drill; in Master the game the open card's place alone, RINGS1).
+    // session highlight rings (a System's review's, a lesson's; in Master the game the open card's place alone, RINGS1).
     // PUBLISHED (RINGS1): `_lastSessionRings`, what this frame's session rings (`set`) and which of them it drew (`drawn`: not
     // the lit place; what `_nodeHalfW` weighs), null when none, so a spec reads the draw's own set
     const ringSet = this._sessionRings();

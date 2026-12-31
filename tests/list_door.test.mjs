@@ -579,7 +579,7 @@ test("4b. the panel built again for the state on screen leaves a menu up; a land
   assert.equal(left(on, { refresh: true, shown: true }), false, "the drawer shuts with it");
   for (const [at, what] of [[on, "its star still there"], [null, "no star"]]) assert.equal(left(at), false, "every other caller (a landing, a catch, a round's end): " + what);
   // and who the refresh is: the payload hook alone, never the landing
-  const asked = []; const a = app(GUEST, { currentPos: 3, _paneStudyActive: () => false, _listsCatchUp() {}, refreshOptionOdds() {}, _landBackfill() {}, _refreshChallengeEvidence() {}, _knowledgeEffect() {}, buildDrillPanel: (...x) => asked.push(x) });
+  const asked = []; const a = app(GUEST, { currentPos: 3, _paneStudyActive: () => false, refreshOptionOdds() {}, _landBackfill() {}, _refreshChallengeEvidence() {}, _knowledgeEffect() {}, buildDrillPanel: (...x) => asked.push(x) });
   a.onFlashcardsReady(); assert.deepEqual(asked, [[3, undefined, undefined, true]], "the payload hook says it is a refresh");
 }));
 

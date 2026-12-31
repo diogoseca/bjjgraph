@@ -49,7 +49,7 @@ const pump = () => {
   }, 50)
 }
 /** ONE LOOK AT EVERY STEP, taken in the page once its words stand (a caption goes on by itself, so no round trip may come between).
- *  SKIP CAN BE READ AND IS QUIETER THAN NEXT (v1.437.2; from v1.435.9 it had a light edge): light letters, no edge, large enough for a finger, in the corner. Every point of it is its own (`lost`, of `points` looked at),
+ *  SKIP CAN BE READ AND IS QUIETER THAN NEXT (v1.437.3; from v1.435.9 it had a light edge): light letters, no edge, large enough for a finger, in the corner. Every point of it is its own (`lost`, of `points` looked at),
  *  and it covers nothing one reads, presses or waits for (`on`): the words, the cards, the needle's ring, a dot, a name the map writes (`names`, this frame's).
  *  A LINE IS ONE OR TWO SHORT SENTENCES, ten words at most, and none is broken in its middle (`broken`), nor cut.
  *  A STORY SHOWS ONLY WHAT IT NAMES (`beside`): everything else of the page that has words, a picture or a control of its own, is on the screen and is not held back. The map is two
@@ -146,7 +146,7 @@ const watch = () => {
     // how wide the picture is at the needle, and at its widest while a finish works
     if (a._sweep) log.needle = a.cam.vw; if (mine && / works$/.test(text(mine)) && a.nodes[a.currentPos]?.ty === "submissions") log.won = Math.max(log.won, a.cam.vw)
     // the opponent's way: every place it goes through has been over the line and under what lies at the top while it was on its way (the picture is three times the rest at most and pans with
-    // the light where they lie further apart, v1.437.2: exchange-camera.spec.ts); and how far under the upper bar the one it leads to stands
+    // the light where they lie further apart, v1.437.3: exchange-camera.spec.ts); and how far under the upper bar the one it leads to stands
     const c = a._chain; if (c?.opp != null && c.out == null && mine) {
       const s = a.W / a.cam.vw, y0 = a.canvas.getBoundingClientRect().top, top = Math.max(0, root.querySelector(".ngf-shut .ngf-top")?.getBoundingClientRect().bottom ?? 0), low = box(mine).top
       const at = (i: number) => [(a.nodes[i].x - a.cam.cx) * s + a.W / 2, (a._LY(a.nodes[i]) - a.cam.cy) * s + a.H / 2 + y0], way = c.legs.filter((L: any) => L.who === "opp").flatMap((L: any) => [L.a, L.b]); log.room = at(way.at(-1))[1] - top
