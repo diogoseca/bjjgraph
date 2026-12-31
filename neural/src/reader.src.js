@@ -464,6 +464,7 @@ class Reader {
     listen(this.root, "scroll", () => {
       const r = this.root, end = r.scrollHeight - r.clientHeight;
       if (!(r.scrollTop >= end - 1 && this.placeTop > end + 1)) { this.placeTop = r.scrollTop; if (r.scrollTop !== this.heldAt) this.freeSect(); }   // (v1.435.8: a scroll that is not the hold's own)
+      if (r.scrollTop) this.app._ensureBeltArt?.();   // the map stands still under a scrolled page (edge-line.src.js, which rides it): a page opened at a section shows no hand to bring it
       this.layout();
     }, { passive: true });
     this.resize = new ResizeObserver(() => this.layout());
@@ -2083,8 +2084,9 @@ class Reader {
           return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];
         });
         seat = () => {
-          const stop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), up = Math.max(0, Math.round(rest - stop)), now = Math.max(0, Math.round(up - root.scrollTop));
-          for (const [key, value] of Object.entries({ left: lead, right: "auto", top: stop, "--up": up, transform: "translateY(" + now + "px)", "max-height": Math.max(44, Math.min(end, ...column("[data-map-foot]", "top", 0)) - 12 - stop - now) })) style(toc, key, value);
+          const stop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), up = Math.max(0, Math.round(rest - stop)), now = Math.max(0, Math.round(up - root.scrollTop)), foot = Math.min(end, ...column("[data-map-foot]", "top", 0)) - 12;
+          this.indexAt = [stop + up, foot];   // where it stands with the page at its top, and its foot: the map is drawn for that (edge-line.src.js, `rest`)
+          for (const [key, value] of Object.entries({ left: lead, right: "auto", top: stop, "--up": up, transform: "translateY(" + now + "px)", "max-height": Math.max(44, foot - stop - now) })) style(toc, key, value);
           // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) steps left of the index, its right edge on the
           // grid's (the index's 12px clearance), while the two would touch: the notice ends at 162px, a long name's at 180.
           // It reads `--toc-clear` from the host it is appended to; without it the notice keeps its 20px.

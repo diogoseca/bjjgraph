@@ -27,6 +27,10 @@
 //     where it was: forgotten, or kept only when it showed more map · the half second for ever, on the map's clock, or anywhere on the map ·
 //     a control under the finger hears the second tap, gets its click, or loses a key's or its own next one · a link there is followed ·
 //     asked before the map is there · past the wheel's limit · not twice the map · away from its dots · not held
+//   the page scrolled (v1.437.1, all 21 RED on 30 Dec after a clean control): the edges, or the names' places, read from the cards as they are now · the hand's ✕ left behind ·
+//     the index taken where it is · the boxes of the first scrolled frame kept · asked before the map is there · a name under a card not let go, or its star kept, or only
+//     the line of it that is covered let go · the heading over the moves, or the index, covering nothing, or the heading from the very top of its row · a name let go under the empty part of a row · at once, or at once
+//     after a sleep, or slowly under reduced motion · the map not kept awake for it, or for ever · the pointer's name, or a played move's, asking the page at its top · a number let go as a name is
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -44,14 +48,14 @@ globalThis.cancelAnimationFrame ??= () => {};
 /** a context that keeps, in order, what was stroked, filled and written; paths in the units they were given in */
 function recorder(log) {
   let path = [];
-  return new Proxy({}, {
+  return new Proxy({ globalAlpha: 1 }, {
     get(t, key) {
       if (key in t) return t[key];
       if (key === "beginPath") return () => { path = []; };
       if (key === "moveTo" || key === "lineTo") return (x, y) => { path.push([x, y]); };
       if (key === "arc") return (x, y, r) => { path.push([x, y, r]); };
       if (key === "fill" || key === "stroke") return () => { log.push({ op: key, path: path.slice(), style: t[key + "Style"], width: t.lineWidth }); };
-      if (key === "fillText") return (s, x, y) => { log.push({ op: "text", s: String(s), x, y }); };
+      if (key === "fillText") return (s, x, y) => { log.push({ op: "text", s: String(s), x, y, a: t.globalAlpha }); };
       if (key === "measureText") return (s) => ({ width: String(s).length * 6, actualBoundingBoxLeft: 0, actualBoundingBoxRight: String(s).length * 6, actualBoundingBoxAscent: 9, actualBoundingBoxDescent: 3, fontBoundingBoxAscent: 9, fontBoundingBoxDescent: 3 });
       if (key === "createLinearGradient") return (...ends) => ({ ends, stops: [], addColorStop(_at, c) { this.stops.push(+/,\s*([\d.e-]+)\)$/.exec(c)[1]); } });
       if (key === "createRadialGradient") return () => ({ addColorStop() {} });
@@ -61,7 +65,7 @@ function recorder(log) {
   });
 }
 /** a context that measures and keeps nothing: for the long runs, which read the marks and not the ink */
-const blank = () => { const no = () => {}, g = { addColorStop: no }, known = { createLinearGradient: () => g, createRadialGradient: () => g, measureText: (s) => ({ width: s.length * 6, actualBoundingBoxLeft: 0, actualBoundingBoxRight: s.length * 6, actualBoundingBoxAscent: 9, actualBoundingBoxDescent: 3, fontBoundingBoxAscent: 9, fontBoundingBoxDescent: 3 }) }; return new Proxy(known, { get: (t, k) => (k in t ? t[k] : no), set: (t, k, v) => { t[k] = v; return true; } }); };
+const blank = () => { const no = () => {}, g = { addColorStop: no }, known = { globalAlpha: 1, createLinearGradient: () => g, createRadialGradient: () => g, measureText: (s) => ({ width: s.length * 6, actualBoundingBoxLeft: 0, actualBoundingBoxRight: s.length * 6, actualBoundingBoxAscent: 9, actualBoundingBoxDescent: 3, fontBoundingBoxAscent: 9, fontBoundingBoxDescent: 3 }) }; return new Proxy(known, { get: (t, k) => (k in t ? t[k] : no), set: (t, k, v) => { t[k] = v; return true; } }); };
 const B = (l, t, r, b) => ({ l, t, r, b });
 // the page over the map as measured at a place's page: the cards (one under the other, down past the foot), two corner buttons, the player
 const SCREENS = {
@@ -80,7 +84,7 @@ function stand(slug, role, size, more = () => {}, install = installEdgeLine) {
   a.small = [B(10, 10, 44, 44), B(W - 44, 10, W - 10, 44)]; a.cards = cards; a.pane = 0;
   // (the boxes as the app gives them: each with its element, the cards' inside the reader's; `l` eased, as the names read it)
   a._readerEl = { contains: (e) => e === "card" };
-  a._nameBlocks = () => ({ blocks: [...a.small, ...(a.over || []), ...a.cards.map((b) => ({ ...b, el: "card" }))], l: a._paneLayout().left, r: W, b: H, v: "" });
+  a._nameBlocks = () => ({ blocks: [...a.small.map((b) => ({ el: "corner", ...b })), ...(a.over || []), ...a.cards.map((b) => ({ ...b, el: "card", cv: { left: 0, top: 0 } }))], l: a._paneLayout().left, r: W, b: H, v: "" });
   if (first) { a.ingest(structuredClone(WIRE)); GRAPH = Object.fromEntries(["nodes", "links", "adj", "_edgeW", "_maxW", "graphW", "graphR", "gcx", "gcy", "_hasGround", "_giMode", "_rsOk", "_rsFrame"].filter((k) => k in a).map((k) => [k, a[k]])); }
   const n = a.nodes.find((q) => q.ty === "positions" && q.role === role && String(q.posId).toLowerCase() === slug); assert.ok(n, "premise: the place is in the wire");
   Object.assign(a, { ctx: recorder(map), dpr: 1, alpha: 1, now: 10, startTime: 0, focusIdx: n.idx, currentPos: n.idx, playerRole: "top", paused: true, pulse: null, activeMove: null, optionIdxs: [], trail: [], ripples: [], _mdt: 1 / 60 });
@@ -364,7 +368,109 @@ test("the map asks for frames while a mark slides, and for none once they stand"
 const T = { path: [0, 1], seg: 0, t: 0, t0: 9, done: false };
 for (const [name, set] of [["a move travels", (a) => { a.pulse = { ...T, path: [a.focusIdx, a.adj[a.focusIdx][0]] }; a.headPos = () => ({ x: 0, y: 0, col: { r: 1, g: 1, b: 1 } }); }], ["a film plays", (a) => { a._replay = { }; }], ["the opening flies", (a) => { a._camOpen = { url: 1, idx: a.focusIdx }; }], ["nothing is stood on", (a) => { a.focusIdx = -1; }]])
   test(`while ${name} no dot is held`, () => { const f = stand("side-control", "top", "390x691"); f.rest(); assert.ok(f.a._pins.size, "premise: dots are held before"); set(f.a); f.frame(); assert.equal(f.a._pins.size, 0); });
-test("the page scrolled over the whole map: no edge, no mark", () => { const f = stand("side-control", "top", "390x691", (a) => { a.cards = [B(12, -40, 378, 900)]; }); f.rest(); assert.equal(f.a._pins.size, 0); });
+test("a page that stands over the whole map at its top: no edge, no mark", () => { const f = stand("side-control", "top", "390x691", (a) => { a.cards = [B(12, -40, 378, 900)]; }); f.rest(); assert.equal(f.a._pins.size, 0); });
+// ── THE PAGE SCROLLED (v1.437.1): the map is drawn as if it stood at its top ──
+/** the page `y` px down: its cards are that much higher in the window, the hand's ✕ with them (on the row, but outside the column; hidden once the row's top is off the window), and the article's index has gone up as far as it goes (to 118), its foot
+ *  staying where it was. `at`: what the reader says of the index at rest, its top and its foot */
+const scrolled = (a, y) => {
+  a._readerEl.scrollTop = y; a._handCloseEl = "close"; const at = a.indexAt; a._reader = at && { indexAt: at }; a._readerTocEl = at ? "index" : null;
+  a._nameBlocks = () => { const cv = { left: 0, top: 0 }, t = at && Math.max(118, at[0] - y), blocks = [...a.small.map((b) => ({ el: "corner", ...b, cv })), ...a.cards.map((b) => ({ ...b, t: b.t - y, b: b.b - y, el: "card", cv })), ...(a.cards[0].t + 10 >= y ? [{ ...B(a.cards[0].r - 28, a.cards[0].t + 10 - y, a.cards[0].r - 4, a.cards[0].t + 34 - y), el: "close", cv }] : []), ...(at ? [{ ...B(a.W - 224, t, a.W - 24, Math.min(t + 700, at[1])), el: "index", cv }] : [])]; return { blocks, l: a._paneLayout().left, r: a.W, b: a.H, v: blocks.map((b) => [b.l, b.t, b.r, b.b].join()).join(";") }; };
+};
+/** the page scrolled on an app the marks' file already hangs on: its own reading of the boxes is taken over the harness's, as in the page */
+const slide = (slug, role, size, more = () => {}) => { const f = stand(slug, role, size, (a, n) => { more(a, n); scrolled(a, 0); const boxes = () => read0(a); const read0 = (q) => q.boxes(); a.boxes = a._nameBlocks; a._nameBlocks = boxes; a.to = (y) => { const was = a._nameBlocks; scrolled(a, y); a.boxes = a._nameBlocks; a._nameBlocks = was; }; }); return f; };
+const drawn = (f) => { let r; for (let i = 0; i < 12; i++) r = f.frame(0.4); return { marks: r.marks.map((m) => [m.k, m.count, +m.x.toFixed(3), +m.y.toFixed(3)]).sort((p, q) => p[0] - q[0]), text: f.map.filter((d) => d.op === "text").map((d) => [d.s, +d.x.toFixed(3), +d.y.toFixed(3)]).sort() }; };
+const TALL = { "390x691": SCREENS["390x691"], "1280x800": SCREENS["1280x800"], "1440x900": null, "1920x1080": null };
+const page = (size) => TALL[size] || (([W, H]) => { const l = (W - 902) / 2, top = Math.round(H * 0.45); return [W, H, [B(l, top, l + 902, top + 230), B(l, top + 245, l + 902, H * 4)]]; })(size.split("x").map(Number));
+test("the page scrolled: every mark, every number and every name stands as at its top", () => {
+  let names = 0, marks = 0; const bad = [];
+  for (const size of Object.keys(TALL)) for (const [slug, role] of [...PLACES, ["outside-ashi-garami", "top"]]) {
+    const wide = !TALL[size], [W, H, cards] = page(size), f = slide(slug, role, [W, H, cards], (a) => { a.optionIdxs = []; if (wide) a.indexAt = [cards[0].t + 10, H - 12]; }), { a } = f;
+    a.optionIdxs = a.optionsFor(f.n.idx, role).map((o) => o.idx); const rest = drawn(f); names += rest.text.length; marks += rest.marks.length;
+    for (const y of [1, 40, 150, 400, 900, 5000]) { a.to(y); const now = drawn(f); if (JSON.stringify(now.marks) !== JSON.stringify(rest.marks)) bad.push(`${size} ${slug} at ${y} px: ${now.marks.length} marks for ${rest.marks.length}, or elsewhere`);
+      // (none is written anew, and none elsewhere; which are let go, and for what: the next test)
+      const more = now.text.filter((t) => !rest.text.some((q) => q.join() === t.join())), gone = rest.text.filter((t) => /^\d+$/.test(t[0]) && !now.text.some((q) => q.join() === t.join()));
+      if (more.length) bad.push(`${size} ${slug} at ${y} px: written where it did not stand: ${more[0][0]}`);
+      if (gone.length) bad.push(`${size} ${slug} at ${y} px: a number gone: ${gone[0][0]}`); }
+  }
+  assert.ok(names > 60 && marks > 60, `premise: ${names} texts and ${marks} marks at rest`); assert.deepEqual(bad, []);
+});
+/** every label of the last frame, whole: the place's name with its role and its star, each move's name; its box, what was written of it, and how much. The page's own boxes where they are now: a card paints
+ *  everywhere, the row of moves (`upto`) from 32 px under its top, for its heading stands there, one line from 8 px on, both only as far as its last card; the index writes, and paints nothing */
+const labels = (f) => {
+  const { a } = f, by = new Map(), text = f.map.filter((d) => d.op === "text" && !/^\d+$/.test(d.s)); for (const q of a._lastNameBoxes) by.set(q.g, [...(by.get(q.g) || []), q]);
+  const all = a.boxes().blocks.filter((b) => b.el === "card" || b.el === "index" || b.el === "close"), page = all.flatMap((b) => b.upto ? [{ ...b, t: b.t + 8, r: b.upto }] : [b]), near = (q, m) => page.some((b) => q.l < b.r + m && q.r > b.l - m && q.t < b.b + m && q.b > b.t - m);
+  return [...by.values()].map((L) => ({ what: L[0].w, i: L[0].i, cut: L.some((q) => near(q, 0)), close: L.some((q) => near(q, 8)), air: L.some((q) => all.some((b) => b.upto && q.l > b.upto && q.r < b.r && q.t > b.t && q.b < b.b)), said: text.filter((d) => L.some((q) => q.w !== "star" && d.x > q.l - 1 && d.x < q.r + 1 && d.y > q.t - 1 && d.y < q.b + 1)), star: L.find((q) => q.w === "star") }));
+};
+const shown = (f, l) => [...l.said.map((d) => d.a), ...(l.star ? [f.a.stars.find((q) => q.idx === l.star.i)?.alpha ?? 0] : [])];
+const starred = (a) => { a.stars = []; a._syncSeatStars = (S) => { a.stars = S.filter((q) => q.alpha >= 0.15); }; a._hides = (q, o) => q.el !== "index" && (!q.upto || o.b > q.t + 32 && o.l < q.upto); };
+test("the page scrolled: no name in pieces. One that a card, a line of the page or its index covers in part is let go whole, its star too, and no other", () => {
+  let cut = 0, big = 0, clear = 0, air = 0; const bad = [];
+  for (const size of ["390x691", "1440x900"]) for (const [slug, role] of [...PLACES, ["outside-ashi-garami", "top"]]) {
+    const wide = !TALL[size], [W, H, [row, ...more]] = page(size), cards = [{ ...row, upto: (row.l + row.r) / 2 }, ...more], f = slide(slug, role, [W, H, cards], (a) => { starred(a); if (wide) a.indexAt = [cards[0].t + 10, H - 12]; }), { a } = f;
+    a.optionIdxs = a.optionsFor(f.n.idx, role).map((o) => o.idx); drawn(f);
+    for (let y = 10; y <= 900; y += 10) { a.to(y); drawn(f); for (const l of labels(f)) {
+      const much = shown(f, l), at = `${size} ${slug} at ${y} px: ${l.what} ${a.graphName(a.nodes[l.i])}`;
+      if (l.cut) { cut++; if (l.what === "position") big++; if (much.some((v) => v > 0)) bad.push(`${at}: in pieces (${much})`); } else if (!l.close) { clear++; if (l.air) air++; if (!much.length || much.some((v) => v < 0.8)) bad.push(`${at}: gone, and nothing covers it (${much})`); }
+    } }
+  }
+  assert.ok(cut > 300 && big > 100 && clear > 300 && air > 10, `premise: ${cut} labels covered in part, ${big} of them the place's own, ${clear} clear, ${air} in the empty part of the row`); assert.deepEqual(tally(bad), []);
+});
+test("the page scrolled: a name goes and comes calmly, a fifth of a second each way, the map awake for it and no longer; with less motion at once", () => {
+  for (const calm of [false, true]) {
+    const [W, H, cards] = page("390x691"), f = slide("side-control", "top", [W, H, cards], (a) => { starred(a); a.calm = calm; }), { a } = f, why = []; a._live = (w) => why.push(w); drawn(f);
+    const place = () => { const l = labels(f).find((q) => q.what === "position"); return Math.max(0, ...shown(f, l)); }, full = place(); assert.ok(full > 0.8, "premise: the place's name is written");
+    for (const [y, end] of [[120, 0], [0, full]]) {
+      a.to(y); const seen = [], awake = []; for (let i = 0; i < 40; i++) { why.length = 0; f.frame(); seen.push(place()); awake.push(why.includes("names")); }
+      const way = seen.filter((v) => v > 0.01 && v < full - 0.01).length, up = end > 0; assert.equal(seen.at(-1), end, `at ${y} px, in the end`);
+      assert.ok(seen.every((v, i) => !i || (up ? v >= seen[i - 1] : v <= seen[i - 1])), "one way, without a flicker"); assert.ok(calm ? way < 1 : way > 6 && way < 15, `${way} frames on the way, less motion: ${calm}`);
+      assert.ok(!awake.slice(20).includes(true), "then the map may sleep"); if (!calm) assert.ok(awake.slice(0, way).every(Boolean), "awake to the end of it");
+    }
+    // a map that has slept: its clock stood still, and the first frame of the wake is no jump
+    if (!calm) { a.to(120); a.now += 30; f.frame(); f.frame(); assert.ok(place() > full * 0.5, "calmly after a sleep too"); }
+  }
+});
+test("the page scrolled: the pointer's name takes the side the cards leave free, where they are now", () => {
+  let turned = 0; const bad = [];
+  for (const [slug, role] of [...PLACES, ["outside-ashi-garami", "top"]]) {
+    const [W, H, cards] = page("1440x900"), f = slide(slug, role, [W, H, cards], starred), { a } = f; f.rest(); const sc = W / a.cam.vw;
+    for (const y of [200, 400]) { a.to(y); const live = a.boxes().blocks.filter((b) => b.el === "card"), free = (l, r, Y) => l > 6 && r < W - 6 && !live.some((b) => l < b.r + 8 && r > b.l - 8 && Y - 40 < b.b && Y + 30 > b.t);
+      for (const n of a.nodes) { const x = (n.x - a.cam.cx) * sc + W / 2, Y = (a._LY(n) - a.cam.cy) * sc + H / 2; if (!a._rulesetMask()[n.idx] || n.pi >= 0 && !n.rep || x < 20 || x > W - 20 || Y < 50 || Y > H - 70) continue;
+        const w = Math.max(90, a.graphName(n).length * 6) + 40; a._hover = null; f.frame(); if (free(x + 4, x + w, Y) || !free(x - w, x - 4, Y) || a._lastNameBoxes.some((q) => q.l < x && q.r > x - w && q.t < Y + 30 && q.b > Y - 40)) continue;
+        a._hover = { idx: n.idx, t: a.now }; f.frame(); f.frame(); const said = f.map.filter((d) => d.op === "text" && d.s === a.graphName(n) && Math.abs(d.y - Y) < 40); if (!a._lastNameBoxes.some((q) => q.w === "hover")) continue;
+        turned++; if (!said.some((d) => d.x < x && d.a > 0.8)) bad.push(`${slug} at ${y} px: ${a.graphName(n)}`); a._hover = null; } }
+  }
+  assert.ok(turned > 5, `premise: ${turned} dots whose usual side is under a card, the other free`); assert.deepEqual(bad, []);
+});
+test("the page scrolled: a name the article's index passes over is not written while it does, and comes back where it stood", () => {
+  let aside = 0; const bad = [];
+  for (const size of ["1440x900", "1920x1080"]) for (const [slug, role] of [...PLACES, ["outside-ashi-garami", "top"], ["rubber-guard", "bottom"], ["mount", "top"]]) {
+    const [W, H, cards] = page(size), f = slide(slug, role, [W, H, cards], (a) => { a.indexAt = [cards[0].t + 10, H - 12]; }), { a } = f; a.optionIdxs = a.optionsFor(f.n.idx, role).map((o) => o.idx); const rest = drawn(f);
+    for (const y of [60, 200, 900]) { a.to(y); const top = Math.max(118, a.indexAt[0] - y), now = drawn(f); aside += rest.text.length - now.text.length;
+      for (const [s, x, Y] of now.text) if (x + s.length * 6 > W - 224 && x < W - 24 && Y > top && Y - 9 < H - 12 && !/^\d+$/.test(s)) bad.push(`${size} ${slug} at ${y} px: ${s} under the index`); }
+    a.to(0); assert.deepEqual(drawn(f), rest, `${size} ${slug}: the page at its top again`);
+  }
+  assert.ok(aside > 0, "premise: the index passes over a name somewhere"); assert.deepEqual(bad, []);
+});
+test("the page scrolled: while a move is played its names are placed for the page as it stands now, as its camera is, and written", () => {
+  // (`_nm`: the app's plan lets a name that is written keep its spot, so every picture here is planned from nothing, once the marks have slid to their places)
+  let moved = 0; const bad = [], fresh = (q) => { q.a._nm = null; return drawn(q); }, names = (r) => r.text.filter((t) => !/^\d+$/.test(t[0]));
+  for (const [slug, role] of [...PLACES, ["outside-ashi-garami", "top"]]) for (const y of [150, 240, 400]) {
+    const [W, H, cards] = page("390x691"), f = slide(slug, role, [W, H, cards]), { a } = f; a.optionIdxs = a.optionsFor(f.n.idx, role).map((o) => o.idx); fresh(f); const rest = fresh(f);
+    // the same page, but laid out there, with nothing scrolled: where the names stand if nobody asks for its top
+    const g = slide(slug, role, [W, H, cards.map((b) => ({ ...b, t: b.t - y, b: b.b - y }))]); g.a.cam = { ...a.cam }; g.a.optionIdxs = a.optionIdxs; for (const q of [f, g]) q.a._execution = { idx: a.optionIdxs[0] };
+    a.to(y); fresh(f); fresh(g); const now = names(fresh(f)), want = names(fresh(g));
+    if (JSON.stringify(want) !== JSON.stringify(names(rest))) moved++; if (JSON.stringify(now) !== JSON.stringify(want)) bad.push(`${slug} at ${y} px: ${now.length} names for ${want.length}, or elsewhere`);
+    a._execution = null; a.to(0); assert.deepEqual(fresh(f), rest, `${slug}: the move over and the page at its top again`);
+  }
+  assert.ok(moved > 5, `premise: ${moved} pages whose names stand elsewhere there`); assert.deepEqual(bad, []);
+});
+test("the page scrolled: what changes the page itself moves the map all the same: a part put away above it", () => {
+  for (const y of [150, 900]) {
+    const one = slide("closed-guard", "bottom", "1280x800"), two = slide("closed-guard", "bottom", "1280x800"), was = drawn(one); one.a.to(y); drawn(one);
+    for (const f of [one, two]) f.a.cards = [B(360, 460, 930, 1330)];   // the first card put away: the page begins lower
+    one.a.to(y); const now = drawn(one), top = drawn(two); assert.deepEqual(now.marks, top.marks, `at ${y} px: as the same page at its top`); assert.deepEqual(now.text.filter((t) => !top.text.some((q) => q.join() === t.join())), [], `at ${y} px: no name elsewhere`); assert.notDeepEqual(now.marks, was.marks, "premise: that is another map");
+  }
+});
 test("beside an open drawer the map's left edge is the drawer's", () => {
   const f = stand("side-control", "top", "1280x800", (a) => { drawer(a, 1); a.cards = [B(560, 330, 1130, 560), B(560, 575, 1130, 1200)]; const was = a._nameBlocks; a._nameBlocks = () => { const nb = was(); nb.blocks.push(B(0, 0, 360, 800)); return nb; }; }), r = f.rest();
   assert.ok(r.marks.some((m) => m.v && m.c === 360), "marks along the drawer"); assert.deepEqual(tally(faults(f, r)), []);
@@ -477,7 +583,8 @@ test("before the map is there nothing asks it of the edge line: every way in is 
   // puts on the app; one that is in neither table fails the test
   const map = ["nodes", "links", "adj", "cam", "camTarget"], STATES = { "no map": map, "no camera": ["cam", "camTarget"], "no nodes": ["nodes", "links", "adj"] }, box = { closest: () => null }; let walked = 0; const bad = [];
   const ASKS = { draw: (a) => a.draw(), _pickAt: (a) => a._pickAt(200, 200), _pressSelects: (a) => a._pressSelects(3), _updateHover: (a) => [a._updateHover({ clientX: 200, clientY: 200, target: a.canvas, pointerType: "mouse" }), a._updateHover({ clientX: 200, clientY: 200, target: a.canvas, pointerType: "touch" }, 1)],
-    _nameBlocks: (a) => a._nameBlocks(), _nodeHalfW: (a) => a._nodeHalfW({ r: 4, ty: "positions" }, 1, 1, 0, true), _drawLight: (a) => a._drawLight(a.ctx, { LY: (n) => n.y }) };
+    _nameBlocks: (a) => a._nameBlocks(), _hides: (a) => a._hides({ el: a.canvas, cv: { left: 0, top: 0 } }, { l: 0, t: 0, r: 4, b: 4 }, 3), _planNames: (a) => a._planNames("dealt", a.ctx, [], [], [], "", true, { blocks: [], v: "", l: 0, r: 390, b: 691 }), _nodeHalfW: (a) => a._nodeHalfW({ r: 4, ty: "positions" }, 1, 1, 0, true), _drawLight: (a) => a._drawLight(a.ctx, { LY: (n) => n.y }), _syncSeatStars: (a) => a._syncSeatStars([]),
+    "draw, a page that comes scrolled": (a) => { a._readerEl.scrollTop = 400; try { a.draw(); a.draw(); } finally { a._readerEl.scrollTop = 0; } a.draw(); } };
   const INSIDE = ["_edge", "_edgeShow"];   // (asked by a frame that has nodes, and by a press on a number: neither is there before the map)
   for (const [state, gone] of Object.entries(STATES)) {
     let kept, own; const [alone, both] = [() => {}, (a) => { const was = new Map(Object.entries(a)); installEdgeLine(a); own = Object.keys(a).filter((k) => typeof a[k] === "function" && a[k] !== was.get(k)); }].map((install) => { let h; const f = stand("side-control", "top", "390x691", (a) => { a.ctx = blank(); h = hand({ a, W: 390, H: 691 }, false); kept = Object.fromEntries(map.map((k) => [k, a[k]])); for (const k of gone) a[k] = undefined; }, install); return { f, a: f.a, h }; });
