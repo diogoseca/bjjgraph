@@ -13,6 +13,11 @@
 //   today's sizes: the larger balls whatever they cost · today's only where a move is lost, or only where a name is cut · a framing that names fewer, or that
 //     cuts the name, accepted · larger balls where nothing is framed · today's picture drawn with the larger balls
 //   the marks: there at once · never where the file did not come · a hand remembered at the next place
+//   the hand (31 Dec): on a move's page the places it leads to for own moves, or for the names framed for; a way out of a catch not counted as a move; a hand dealt anew not
+//     looked at; the page's own move left out of its hand · the framing of a page whose hand is no hand
+//   the drawer (31 Dec): not reckoned with; its name's room not; the controls that go with its edge not (red in the browser alone)
+//   between two places (31 Dec): not held during the exchange; the place that is on its way counted as gone; held at the round's end, or for a map drawn far out by hand
+//   a late file (31 Dec): takes the marks; dims
 //   the place's own name (in app.src.jsx): cut by the rounding of its room · written to 12 px from the window's edge where it is placed to 4
 // NOT RED, by the data alone: no room kept from balls beyond the picture's edge (the frame does; at no side of today's graph does it change a name).
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
@@ -276,7 +281,7 @@ test("NO FLASH: from the press until the next place stands framed the strengths 
     const step = (k, dt = 1 / 60) => { for (let i = 0; i < k; i++) { a._mdt = dt; a.now += dt; a._dims.wall = performance.now(); const c = a.cam, t = a.camTarget; c.cx += (t.cx - c.cx) * 0.08; c.cy += (t.cy - c.cy) * 0.08; c.vw += (t.vw - c.vw) * 0.08; a._liftNow(); a.draw(); all.push([sum(), a._dims.line]); } };
     if (!walk) {
       const wide = { cx: m.x + rest.vw * 2, cy: m.y, vw: rest.vw * 2.6 };   // (the exchange's picture: wider, and its middle where the light goes)
-      Object.assign(a, { _shot: {}, optionIdxs: [], camTarget: wide, pulse: { path: way, seg: 0, t: 0, dur: 9, done: false, pts: way.map((i) => a.nodes[i]) } }); const draw = a.draw; a.draw = () => { try { draw.call(a); } catch { /* (this pulse is no whole one) */ } }; step(60); a.pulse.done = true; step(60); a.pulse = null; step(90); a.draw = draw;
+      Object.assign(a, { _shot: { ids: way }, optionIdxs: [], camTarget: wide, pulse: { path: way, seg: 0, t: 0, dur: 9, done: false, pts: way.map((i) => a.nodes[i]) } }); const draw = a.draw; a.draw = () => { try { draw.call(a); } catch { /* (this pulse is no whole one) */ } }; step(60); a.pulse.done = true; step(60); a.pulse = null; step(90); a.draw = draw; assert.deepEqual(way.map((i) => a._dims.K[i]), [1, 1], "the places of the exchange stay lit between two lights");
       K0.forEach((v, i) => way.includes(i) || assert.ok(Math.abs(a._dims.K[i] - v) < 0.02, `${size}: during the exchange ${a.nodes[i].id} goes from ${v.toFixed(2)} to ${a._dims.K[i].toFixed(2)}`));
       a._shot = { home: m.idx, until: a.now + 1.5 };
     }

@@ -208,7 +208,9 @@ const ink = (page: Page) => page.evaluate(() => {
   const keep = { shown: a._shown, k: a._lightK, at: a._lightAt, t: a._lightT, s: a._lightS }
   let ctl: W, ctlBare: W
   a._shown = null; a._lightK = 0
-  try { ctl = shot(); ctlBare = shot(true) } finally { a._shown = keep.shown; a._lightK = keep.k; a._lightAt = keep.at; a._lightT = keep.t; a._lightS = keep.s }
+  // (as the light goes out the rest of the map steps back again, v1.439.0: the frame without the light is read with the strengths of the one with it, all full)
+  const dims = a._dims, on = dims?.on; if (dims) Object.defineProperty(dims, "on", { get: () => false, set: () => {}, configurable: true })
+  try { ctl = shot(); ctlBare = shot(true) } finally { if (dims) Object.defineProperty(dims, "on", { value: on, writable: true, configurable: true, enumerable: true }); a._shown = keep.shown; a._lightK = keep.k; a._lightAt = keep.at; a._lightT = keep.t; a._lightS = keep.s }
   a.draw()   // the real frame again on the live canvas, so what the page publishes (`_lastLight`, the labels) is not the control's
   const L = lit.light
   if (!L) return { L: null }
@@ -322,13 +324,16 @@ for (const [label, vp] of [["mouse 1440x900 dpr 1", { viewport: { width: 1440, h
     test.use(vp)
     const touch = label.startsWith("touch")
 
-    test(`Show on the map lights the place: the map steps back, the place and the moves it deals stand clear, no name is dimmed (${label})`, async ({ page }) => {
-      const j = await rolled(page, touch, undefined, STILL)
+    // (and once more on the map as it comes to players, its rest dim before the press, v1.439.0: the light finds it at full strength)
+    for (const dim of [false, true]) test(`Show on the map lights the place: the map steps back, the place and the moves it deals stand clear, no name is dimmed (${label}${dim ? ", the rest dim before" : ""})`, async ({ page }) => {
+      const j = await rolled(page, touch, undefined, dim ? {} : STILL), least = () => page.evaluate(() => Math.min(...((window as W).__neural._dims?.K ?? [1])))
+      if (dim) await expect.poll(async () => { await j.advance(200); return least() }, { message: "premise: the rest of the map is dim" }).toBeLessThan(0.2)
       await show(page, touch)
       // the arrival's bloom (`flare`, 3.2 s) is over, and the light is full: read it at rest, inside the camera's 7 s lease
       await j.advance(3600)
       if (!touch) await page.mouse.move(2, 2)   // the pointer off the map: it names nothing of its own
       await j.advance(100)
+      if (dim) expect(await least(), "what the light steps back is the whole map").toBe(1)
       const r = await ink(page)
       expect(r.L, "the map is lit").not.toBeNull()
       expect(r.L!.k, "at full strength").toBe(1)

@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test"
 import { pressStart } from "../front-page"
+import { expectPlaced } from "../place-framing"
 
 /**
  * A PLACE STANDS ON THE MAP WITH ITS OWN MOVES (v1.439.0): neural/src/place-view.src.js, asked for beside the graph. Which framing names what, on every
@@ -19,7 +20,7 @@ type Opts = { path?: string; file?: "never" | Promise<unknown>; odds?: Promise<u
 async function open(page: Page, { path = PLACE, file, odds, settle = true }: Opts = {}) {
   await page.addInitScript(() => {
     const w = window as W; w.__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
-    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw]); requestAnimationFrame(look) }; requestAnimationFrame(look)
+    const S: W[] = (w.__cams = []); const look = () => { const a = w.__neural; if (a?.cam && a._fr) { const K = a._dims?.K, n = a.nodes?.[a.focusIdx]; S.push([performance.now(), a.cam.cx, a.cam.cy, a.cam.vw, K ? K.reduce((s: number, v: number) => s + v, 0) / K.length : 1, a._dims ? a._dims.line : 1, a.focusIdx, n ? Math.abs(n.x - a.cam.cx) < a.cam.vw / 2 ? 1 : 0 : -1]) } requestAnimationFrame(look) }; requestAnimationFrame(look)
   })
   await page.route("**/*", async (r) => {
     const u = r.request().url()
@@ -37,6 +38,12 @@ const asleep = (page: Page) => expect.poll(() => page.evaluate(() => { const w =
 const seen = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, K = a._dims?.K, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, own = new Set([n.idx, n.pi, ...(a.optionIdxs || [])])
   const far = a.nodes.filter((q: W) => a.rsAllowsIdx(q.idx) && !own.has(q.idx) && !a.adj[n.idx].includes(q.idx) && !a.adj[n.pi]?.includes(q.idx) && ![...own].some((o: W) => a.nodes[o]?.pi === q.idx))
   return { place: n.id, names: (a._lastOptLabels || []).length, marks: new Set((a._pins || new Map()).values()).size, rest: K ? Math.max(...far.map((q: W) => K[q.idx])) : 1, least: K ? Math.min(...[...own].filter((i: W) => i >= 0 && a._dims.out?.has(i)).map((i: W) => K[i])) : 1, seat: [(n.x - a.cam.cx) * k + a.W / 2, (a._LY(n) - a.cam.cy) * k + a.H / 2], cam: [a.cam.cx, a.cam.cy, a.cam.vw] as number[] } })
+/** the cards on the table (the opponent's aside): how strong the balls they lead to are, and how many of those in the picture are named; what the framing counted */
+const table = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], k = a.W / a.cam.vw, ks = [...new Set<number>(a._optionCards.filter((c: W) => !c.opt.threat).map((c: W) => c.opt.action === "escape" ? c.opt.res : c.opt.idx))].filter((i) => i !== n.idx && i !== n.pi)
+  const inside = ks.filter((i) => { const q = a.nodes[i], x = (q.x - a.cam.cx) * k + a.W / 2, y = (a._LY(q) - a.cam.cy) * k + a.H / 2; return x > 0 && x < a.W && y > 0 && y < a._readerBand().bottom })
+  return { ks, K: ks.map((i) => a._dims?.K[i] ?? 1), inside: inside.length, named: inside.filter((i) => a._lastOptLabels?.includes(i)).length, counted: a._placeView?.(n)?.n as number | undefined, vw: a.cam.vw as number } })
+/** the frames since `from`: [time, camera x3, the map's mean strength, its lines', the place lit, whether that is in the picture] */
+const frames = (page: Page, from = 0) => page.evaluate((from) => (window as W).__cams.slice(from) as number[][], from)
 /** where the camera goes for the place, asked now */
 const goes = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, n = a.nodes[a.focusIdx], t = a.rollCamTarget(a.pairMid(n), false, n.idx); return [t.cx, t.cy, t.vw] as number[] })
 /** px of the screen between two cameras */
@@ -120,10 +127,39 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
     await expect.poll(() => new URL(page.url()).pathname, { message: "its page" }).not.toBe(PLACE); await expect.poll(() => page.evaluate((i) => { const a = (window as W).__neural, n = a.nodes[i]; return Math.max(a._dims.K[i], n.pi >= 0 ? a._dims.K[n.pi] : 0) }, p.i), { message: "PRESSED: full", timeout: 20_000 }).toBeGreaterThanOrEqual(1)
   })
 
-  test("FILE: without it the map is as it was, and one that comes late moves nothing", async ({ page, context }) => {
+  // the reader's finding 1 and 4: on a move's own page its place's cards lie on the table, and the map took the places the move leads to for them
+  for (const [what, path] of [["a move, from the other side", "/Transitions/Triangle-Setup/Defender"], ["a move of yours", "/Transitions/Knee-Slice-Pass"], ["a finish", "/Submissions/Kimura/from-Guard"]] as const) test(`THE HAND: on the page of ${what} the balls of the cards are full, the rest is a hint, and the map is framed for the names it writes`, async ({ page, context }) => {
+    await open(page, { path }); const t = await table(page), at = await seen(page); expect(at.place, "premise: the move is what the map stands on").toBe(path.slice(1)); expect(at.rest, "the rest is a hint").toBeLessThan(0.2)
+    expect(t.K.filter((v) => v < 1), `${t.ks.length} cards: a dim ball among them`).toEqual([])
+    if (t.counted != null) { expect(t.ks.length, "premise: a hand").toBeGreaterThan(1); expect(t.named, `${t.inside} of ${t.ks.length} in the picture`).toBe(t.counted) }
+    const other = await context.newPage(); await open(other, { path, file: "never" }); const was = await table(other); if (t.counted == null) expect(apart((await seen(page)).cam, (await seen(other)).cam, s.width), "nothing to name: the app's own framing").toBeLessThan(1); else expect(t.named, `named without the file ${was.named}`).toBeGreaterThanOrEqual(was.named)
+  })
+
+  // the reader's finding 6: the place left is out of the picture long before the next one is reached, and the whole map lit up between any two places
+  for (const [way, draws] of [["it works", { resolve: [0], outcome: Array(6).fill(0) }], ["it is countered", { resolve: [0.999], outcome: Array(6).fill(0.95), "opp-finish": [0.999], "opp-pick": [0] }]] as const) test(`NO FLASH: the strengths, frame by frame, from the press of a move to the next place (${way})`, async ({ page }) => {
+    await open(page, { path: "/Positions/Half-Guard/Top" }); const rest = await seen(page); expect(rest.rest, "premise: dim").toBeLessThan(0.2)
+    await page.evaluate((d) => { for (const [k, v] of Object.entries(d)) (window as W).__neural.rig(k, [...v]) }, draws as Record<string, number[]>); const from = (await frames(page)).length
+    const card = page.locator(".ng-choice-card strong").first(); if (s.touch) await card.tap(); else await card.click()
+    await expect.poll(async () => { const now = await seen(page); return now.place !== rest.place && await page.locator("[data-tech]").count() > 0 }, { message: "premise: the next place, and its hand", timeout: 90_000 }).toBe(true); await asleep(page)
+    const f = await frames(page, from), full = Math.max(...f.map((q) => q[4])), lines = Math.max(...f.map((q) => q[5])); expect(f.length, "premise: the exchange was seen").toBeGreaterThan(60); expect(f.some((q) => q[7] === 0), "premise: the place left the picture on the way").toBe(true)
+    expect(full, "NO FLASH: the mean strength of all balls, 1 is the whole map").toBeLessThan(0.45); expect(lines, "...and of the lines").toBeLessThan(0.5); expect((await seen(page)).rest, "dim at the next place").toBeLessThan(0.2)
+  })
+
+  // the reader's finding 2: the drawer took the ball of the place itself, and as the place then counted as gone the whole map lit up
+  if (!s.touch) for (const [width, height] of [[1440, 900], [1048, 700]]) test(`DRAWER at ${width}x${height}: opened beside a place that stands far left it covers neither the place nor its name, the rest stays dim, and shut again the map stands as before`, async ({ page }) => {
+    await page.setViewportSize({ width, height }); await open(page); const was = await seen(page), l = (await expectPlaced(page, "shut")).ball.l; expect(l, "premise: it stands far left").toBeLessThan(width * 0.3); const from = (await frames(page)).length
+    await page.getByRole("button", { name: "Open the sidebar" }).click(); await expect.poll(() => page.evaluate(() => (window as W).__neural.uiShift), { message: "premise: the drawer is open" }).toBe(1); await asleep(page)
+    const p = await expectPlaced(page, "the drawer open"); expect(p.room.l, "premise: the drawer lies beside the map").toBeGreaterThan(300); expect((await seen(page)).rest, "dim beside the drawer").toBeLessThan(0.2)
+    await page.keyboard.press("Escape"); await expect.poll(() => page.evaluate(() => (window as W).__neural.uiShift), { message: "premise: shut" }).toBe(0); await asleep(page); const now = await seen(page); expect(apart(now.cam, was.cam, width), "the map stands as before").toBeLessThan(0.5)
+    expect(Math.max(...(await frames(page, from)).map((q) => q[4])), "no flash on the way").toBeLessThan(0.45)
+  })
+
+  test("FILE: without it the map is as it was, and one that comes late moves nothing and takes nothing away", async ({ page, context }) => {
     let come = () => {}; const late = new Promise<void>((ok) => { come = ok })
     await open(page, { file: late }); const was = await seen(page); expect(was.rest, "premise: nothing is dim").toBe(1); expect(was.marks, "the marks at the edge as before").toBeGreaterThan(0)
     come(); await page.waitForFunction(() => !!(window as W).__neural._placeView, null, { timeout: 30_000 }); await page.evaluate(() => (window as W).__neural.requestFrame("test")); await page.waitForTimeout(1200); const now = await seen(page); expect(apart(now.cam, was.cam, s.width), "LATE: the map stands").toBeLessThan(0.5)
+    // (the reader's finding 3: the marks went, and with them the names they carry, and nothing came for them)
+    expect([now.names, now.marks, now.rest], "LATE: names, marks and strengths as they were").toEqual([was.names, was.marks, 1]); await drag(page, 60, 0, s.touch); await expect.poll(async () => (await seen(page)).rest, { message: "...until a hand moves the map" }).toBeLessThan(0.2)
     const other = await context.newPage(); await open(other, { file: "never" }); const never = await seen(other); expect(apart(never.cam, was.cam, s.width), "NEVER: the app's own framing").toBeLessThan(1); expect(never.rest).toBe(1)
     const page3 = await context.newPage(); await open(page3); const full = await seen(page3); expect(full.names, `MORE NAMES with it: ${never.names} -> ${full.names}`).toBeGreaterThan(never.names)
   })
