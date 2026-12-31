@@ -7,7 +7,7 @@ import { heldReward, barTakes, journey } from "../dsl"
  * show this aureola? I assumed it'd be just side control and the 2 moves out of side control bot no? why not? ... fix".
  * The rings were `_sessionNodes`, every place of every card in the day's session, each on the half `nodeForKey` registers
  * first. Now `_sessionRings()` (app.src.jsx) rings the open card's place alone, on the card's side, while it is on screen;
- * a session that shows a SET on purpose (a bucket, a Path lesson, a list's drill) rings it whole, as before.
+ * a session that shows a SET on purpose (a System's review, a Path lesson) rings it whole, as before.
  * Read from what the frame PUBLISHED (`_lastSessionRings`: `set`, what the session rings; `drawn`, which of them the frame
  * stroked and weighs, the lit place's left out), never from `_sessionNodes` (CLAUDE.md 6.3). The card's place is the half its
  * side names (`_seatMember`, the cloze's and the card look's own seam, as map-cloze-place.spec.ts and practice-drawer.spec.ts
@@ -219,22 +219,22 @@ for (const size of [{ width: 1440, height: 900, touch: false }, { width: 390, he
       expect([r.list, r.set], "the list: no card open, nothing ringed").toEqual([true, null])
     })
 
-    test(`${size.width}: a list's drill still rings its whole list`, async ({ page }) => {
+    test(`${size.width}: a System's review still rings its whole set`, async ({ page }) => {
       const j = journey(page, { answerMode: "classic" })
       await j.boot("/")
       await expect.poll(() => page.evaluate(() => !!((window as W).__neural?.nodes?.length && (window as W).__neural.flashcards?.decks)), { timeout: 60_000 }).toBe(true)
       await j.land("Mount Top")
-      const ids = await page.evaluate(() => {
-        const a = (window as W).__neural, id = a.newList("Rings")
-        for (const t of ["Americana from Mount", "Armbar from Mount", "Upa Escape"]) a.addToList(a.nodes.find((n: W) => n.t === t).id, id)
-        a.openListSession(id)
-        return a.listIdxs(id).filter((i: number) => a.rsAllowsIdx(i))
-      })
+      const ids = await page.evaluate(async (id) => {
+        const a = (window as W).__neural
+        a.openPane("explore"); await a._ensureSystems(); await a.openSystem(id)
+        a.openSession("system:" + id, "Armbar system")
+        return (a._session.keys as string[]).map((k) => a.nodeForKey(k) as number).filter((i) => i >= 0 && a.rsAllowsIdx(i))
+      }, "Systems/Danaher-Armbar-System")
       await j.advance(1200)
       const r = await rings(page)
-      expect(ids.length, "premise: the list holds three places").toBe(3)
-      expect([...(r.set || [])].sort(), "the drill rings its whole list, as before").toEqual([...ids].sort())
-      expect([...(r.drawn || [])].sort(), "and draws every ring").toEqual([...ids].sort())
+      expect(new Set(ids).size, "premise: the review holds several places").toBeGreaterThan(2)
+      expect([...(r.set || [])].sort(), "the review rings its whole set, not the open card's place alone").toEqual([...new Set(ids)].sort())
+      expect([...(r.drawn || [])].sort(), "and draws every ring").toEqual([...new Set(ids)].sort())
     })
   })
 }

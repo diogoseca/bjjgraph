@@ -81,7 +81,7 @@ for (const [width, height] of SIZES) test.describe(`${width}x${height}`, () => {
 
   test("three quick presses: each is one move, the last light is home before the next sets out, and the camera never jumps", async ({ page }) => {
     const j = await seat(page); await j.pick(MOVE)
-    let { s } = await landed(j, page), onTheWay = 0, most = 0
+    let { s } = await landed(j, page), onTheWay = 0, most = 0, wide = 0
     for (let n = 1; n <= 2; n++) {
       if (s.still) onTheWay++
       // a move with a needle, pressed twice at one spot by a real mouse
@@ -92,7 +92,7 @@ for (const [width, height] of SIZES) test.describe(`${width}x${height}`, () => {
       expect(q.commits, "one press, one move").toBe(before.commits + 1)
       for (let t = 0; t < 12; t++) {
         q = await step(j, page, 40); if (!home && !q.still) home = q.now - before.now
-        most = Math.max(most, Math.hypot(q.cam[0] - was.cam[0], q.cam[1] - was.cam[1]) / q.cam[2]); was = q
+        most = Math.max(most, Math.hypot(q.cam[0] - was.cam[0], q.cam[1] - was.cam[1]) / q.cam[2]); wide = Math.max(wide, q.cam[2]); was = q
       }
       expect(home, "s from the press to the last light's arrival: the last light runs home, it is not cut off").toBeGreaterThan(0.2)
       expect(home, "before the next light sets out (0.38 s)").toBeLessThan(0.38)
@@ -102,6 +102,9 @@ for (const [width, height] of SIZES) test.describe(`${width}x${height}`, () => {
     }
     expect(onTheWay, "premise: both were pressed while a light was on its way").toBe(2)
     expect(most, "the camera's longest way in 0.04 s, in views").toBeLessThan(0.12)
+    // (nearly a whole view to the next picture: a flight left to itself would rise over it, and show half as much of the map again)
+    const rest = await page.evaluate(() => { const a = (window as any).__neural; return a.graphW * a.ROLL_ZOOM })
+    expect(wide / rest, "on its way to the next picture the camera shows three times what the roll does at most").toBeLessThan(3.15)
   })
 })
 

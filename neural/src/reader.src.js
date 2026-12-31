@@ -7,6 +7,9 @@
 // landMap and landFeedback, so those three are never read again either: a saved "off" can strand nobody. The article-away map view,
 // hiding the map and hiding the game's feedback went with them (his call).
 import { ngIntroMet } from "./intro-draw.src.js";
+import { sectionsLook } from "./sections-look.src.js";
+export { sectionsLook };   // (for the dashboard, which can be opened before a reader is: settings-ui.src.js)
+import { sectionLine } from "./section-line.src.js";
 import { ngIntroWanted } from "./intro-ask.src.js";
 import { NG_METER, NG_METER_PAGE, ngMeterYM, ngMeterMonth, ngMeterSite, ngMeterRead, ngMeterAdd, ngMeterHalf, ngMeterCounts, ngMeterCards, ngMeterCardsLine, NG_WALL_SHOWN, NG_WALL_ACTION, NG_WALL_ACTIONS, NG_WALL_HOST, ngWallProps, NG_EDGE_MS } from "./meter.src.js";
 // METER1: the session replay and autocapture skip any element carrying the app's no-capture class (`NG_NO_CAPTURE` in app.src.jsx,
@@ -20,6 +23,10 @@ const bounded = (ms, p) => Promise.race([p, new Promise(r => setTimeout(r, ms, n
 const GAME_KEYS = { film: "landFilm", card: "landCard", hand: "landHand" };
 const CONTENT = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)(?:\/|$)/i;
 const ROLES = /\/(Top|Bottom|Attacker|Defender)$/i;
+// An exchange's picture (`shot`): the widest, in times the roll's own zoom (a whole exchange fits it in 6 of 10 on a phone and in half on a
+// computer; it took up to 24 times), the calm round the places (left, top, right, foot, in px: map-light.src.js's `NG_LIGHT.calm`), and how many
+// seconds it goes ahead of the light (what the camera's spring lags: 2 / 14, `trackW` in updateCamera)
+const NG_SHOT = { max: 3, calm: [34, 38, 34, 37], lead: 0.143 };
 const REFERENCE = /^\/(Principles|Learning|Systems)\//;
 const cleanPath = (path) => decodeURI(new URL(path, location.href).pathname).replace(/\.html$/, "").replace(/\/$/, "") || "/";
 // WALL2: the reader opens only an address that resolves to the site's own origin (a path such as `//host/x` does not)
@@ -43,9 +50,12 @@ export const SECTION_TYPES = [
   ["assessment", "Self-assessment"], ["progress", "Progress markers"], ["integration", "Position integration"],
   ["sources", "Sources"], ["course", "Course"], ["related", "Related"], ["additional", "Additional reading"],
 ];
-export function sectionShown(app, type) {
-  return app.get("readerSection." + type, true) !== false;
+export function sectionShown(app, type, open = true) {
+  return app.get("readerSection." + type, open) !== false;
 }
+// v1.438.0, the look `new` on a phone: a kind nobody here has closed or opened starts closed, its line saying what is inside, unless it is one of these:
+// what one reads through, and what may hurt somebody. Asked, never stored.
+const STARTS_OPEN = /^(videos|aka|confused|definition|overview|principles|safety)$/;
 // Group aliases by their semantic type; identity aliases below ship each name only once.
 const SECTION_IDS = Object.fromEntries(Object.entries({
   "videos": "film-study official-preview",
@@ -123,6 +133,10 @@ function eyeOff() { const icon = element("span", { class: "ng-section-eye", "ari
 const NOTICE_MS = 5000, AGAIN_MS = 2000, FADE_MS = 400, QUIET_MS = 400, SHIELD_MS = 400;
 // A message moves focus to its Undo only after a key press, so a mouse or a finger never sees a ring.
 let byKey = false;
+// v1.438.0, THE LOOKS THAT FOLD (`accordion`, `new`; sections-look.src.js): the whole head is the press, 44px high from edge to edge, an arrow at its
+// right end. A closed section stays as its head, so nothing has gone: no message, no way back to look for. Its text stays findable by the
+// browser's own search where the browser can do that (`hidden="until-found"`), and is printed. What was closed in one look is closed in every other.
+// Pinned by e2e/journeys/section-looks.spec.ts.
 function faces(type, title) {
   const close = element("span", { class: "ng-section-x", "aria-hidden": "true" }, "✕");
   const label = element("span", { class: "ng-section-closed" });
@@ -168,6 +182,7 @@ export async function installReader(app) {
   // poison the camera's tighten-only band cache before the CSS arrives.
   if (!await app._ensureReadCSS()) throw new Error("Reading styles could not be loaded.");
   if (app._reader || app.__ngDestroyed) return;
+  sectionsLook(app);
   const reader = app._reader = new Reader(app);
   app._readerFailed = false;
   // Game intent is explicit. Restoring a layer, closing Browse or leaving Focus is
@@ -294,7 +309,21 @@ export async function installReader(app) {
   // THE SECTION AN ADDRESS ASKED FOR (`askedSect`, layoutNow) is held until the player's first own input, wherever it is, and then never again (v1.435.8, `freeSect`): a wheel, a
   // finger, a key, a press on the map or a card.
   // A scroll the hold did not write (the bar's, a screen reader's) says the same by itself, in the reader's scroll listener.
+  on(reader.root, "scroll", () => { reader.giveBack(); reader.spy(); }, { passive: true });
   for (const type of ["wheel", "pointerdown", "keydown"]) on(window, type, () => reader.freeSect(), { capture: true, passive: true });
+  // A WHEEL IN THE STRIP BETWEEN TWO CARDS IS THE PAGE'S (v1.438.0): the map shows in it, 16 px between the moves and what stands under them, and a
+  // mouse there met the map: the page stood still under the pointer and the map was pulled smaller. The browser scrolls only what the pointer meets,
+  // so the page is moved here, as the row's own glide is. Only where the page is met close above and close below: beside the cards the wheel is the
+  // map's. Only the wheel: a press in the strip stays the map's, and closes the page. On a touch screen what is met is the page's ground, never the
+  // canvas, and the wheel between the cards is the map's there (`ground`; touch-scroll.spec.ts). The ground lies under the whole window, so "the page
+  // close above and below" says nothing there: the canvas must be the event's target AND what the browser meets at the pointer (an event handed to the
+  // canvas has the first alone; one of a scroll that began on a card has the second alone, and the browser moves the page itself). strip-wheel.spec.ts.
+  on(app.wrapRef.current, "wheel", (event) => {
+    const { clientX: x, clientY: y, deltaX, deltaY, deltaMode } = event, at = (d) => document.elementFromPoint(x, y + d), page = (d) => reader.root.contains(at(d));
+    if (event.target !== app.canvas || at(0) !== app.canvas || event.ctrlKey || Math.abs(deltaX) > Math.abs(deltaY) || !page(-17) || !page(17)) return;
+    event.preventDefault(); event.stopPropagation();
+    reader.root.scrollBy(0, deltaY * (deltaMode === 1 ? 16 : deltaMode === 2 ? innerHeight : 1));
+  }, { capture: true, passive: false });
   for (const type of ["pointerdown", "mousedown", "touchstart", "pointerup", "mouseup", "touchend", "click"]) {
     // #372's review (D4): a window touch listener that is not passive holds every touch scroll on the page for the main thread. Only
     // the click and the pointer's own events are cancelled; a touch event is stopped, never cancelled, so it can stay passive.
@@ -313,7 +342,7 @@ export async function installReader(app) {
   // account banner, the replay bar), the z ladder's deliberate screens (90-99: the modal, a list's menu, the play sheet; the account menu until v1.409.0), and a
   // press that closed a menu (`_pressAway`, as on the map: that press is the menu's). NOT WHILE THE DRAWER KEEPS (`_keepDrawer`,
   // the one predicate of every closer): Master the game (U258 a, owner 2026-12-07), a checkpoint and a session's deck (M1, PR
-  // #513's independent reader, 7 Dec 2026), a list run (LAB ANSWER 9 a): its drawer stays, whatever is pressed outside it.
+  // #513's independent reader, 7 Dec 2026): its drawer stays, whatever is pressed outside it.
   // AN APP FROM BEFORE THE DEPLOY HAS NO `_keepDrawer` (N1, PR #513's independent reader, Re-check 2): this file is fetched when
   // the first page comes (`_appAsset`, `?v=` the app's version) and the server holds only the new one, so a tab opened before
   // the deploy runs this pair against an app without it, and a bare call threw on every press while its drawer showed. There the
@@ -460,6 +489,7 @@ class Reader {
     listen(this.root, "scroll", () => {
       const r = this.root, end = r.scrollHeight - r.clientHeight;
       if (!(r.scrollTop >= end - 1 && this.placeTop > end + 1)) { this.placeTop = r.scrollTop; if (r.scrollTop !== this.heldAt) this.freeSect(); }   // (v1.435.8: a scroll that is not the hold's own)
+      if (r.scrollTop) this.app._ensureBeltArt?.();   // the map stands still under a scrolled page (edge-line.src.js, which rides it): a page opened at a section shows no hand to bring it
       this.layout();
     }, { passive: true });
     this.resize = new ResizeObserver(() => this.layout());
@@ -495,18 +525,24 @@ class Reader {
   }
   /** WHO GETS AS FAR AS AN ARTICLE'S SECTIONS (v1.436.12): `neural_section_seen`, once a visit, with the kind of page and nothing else (docs/SEO.md).
    *  Seen is: 60px of them, the first one's head, in the reader's window for a second. The second because a page draws its article before its moves and
-   *  its video, which then stand over it and push it under the first screen: that counts nobody. It is this file's own, no byte of the first download. */
+   *  its video, which then stand over it and push it under the first screen: that counts nobody. It is this file's own, no byte of the first download.
+   *  The sections' own test draws here (v1.438.0, sections-look.src.js): at once where somebody has scrolled to them, for nothing has differed on the
+   *  screen until then, else after the same second. What is watched is whatever stands first, the row of names or the sections: both begin at one height,
+   *  so that no look is counted sooner than the other. */
   seeSection() {
     const type = /^\/(Positions|Transitions|Submissions|Principles|Learning|Systems)\//.exec(this.path)?.[1].toLowerCase();
     this.seeing?.disconnect(); clearTimeout(this.seen);
-    if (sectionSeen || !type || !window.IntersectionObserver) return;
+    if (!type || !window.IntersectionObserver) return;
+    const draw = () => this.app._sectionsLook.seen(this.root.dataset.sections, type);
     this.seeing = new IntersectionObserver(all => {
-      clearTimeout(this.seen);
-      if (all.pop().isIntersecting) this.seen = setTimeout(() => {
-        sectionSeen = true; this.seeing.disconnect(); this.app.track("neural_section_seen", { node_type: type });
+      clearTimeout(this.seen); if (!all.pop().isIntersecting) return;
+      if (this.root.scrollTop > 0) draw();
+      this.seen = setTimeout(() => {
+        this.seeing.disconnect(); draw();
+        if (!sectionSeen) { sectionSeen = true; this.app.track("neural_section_seen", { node_type: type }); }
       }, 1000);
     }, { root: this.root, rootMargin: "0px 0px -60px" });
-    this.seeing.observe(this.body);
+    this.seeing.observe(this.jump?.offsetHeight ? this.jump : this.body);
   }
   extract(doc) {
     const article = doc.querySelector("article");
@@ -812,6 +848,7 @@ class Reader {
     if (at < 0) at = this.sections.length;
     const next = this.sections[at], card = this.tile(group, this.sections.length + 1, at), section = this.sections[at];
     this.body.insertBefore(card, next?.card || null);
+    this.jumpRow();
     const row = this.tocRow(section), after = this.sections.slice(at + 1).find(s => s.row)?.row;
     this.contents?.insertBefore(row, after || null);
     this.syncSections();
@@ -1005,7 +1042,7 @@ class Reader {
     // section (the section's own ✕ and label do), and "Section settings" is gone from it.
     for (const section of this.readingOrder(!!node)) if (!section.more) contents.append(this.tocRow(section));
     // U131 b2 retired U25 a's "Hidden sections" disclosure: a closed section stays where it is, hidden (syncSections).
-    this.articleEl.append(body);
+    this.articleEl.append(body); this.jumpRow();
     // METER1: the wall names the page as the index does (its heading here is the one a reader can see: the head's h1 is hidden),
     // and a page that has just spent one of the last new pages says how many are left, once, above its first tile. Either is the
     // body's first block, full width, and `sortColumns` starts it under the stage, as it starts a first tile (`meterEl`).
@@ -1017,7 +1054,24 @@ class Reader {
     this.app.wrapRef.current.append(contents);
     this.syncSections();
   }
+  /** The look an article is drawn in, asked once an article, so that nothing changes under a reader. */
+  dress() {
+    const look = this.root.dataset.sections = this.app._sectionsLook.look();
+    this.folds = look !== "original"; this.lines = look === "new"; this.tail = this.lines && innerWidth <= 640;
+    this.found = new Set(); this.findable = "onbeforematch" in this.root; if (this.room) this.room.style.height = 0;
+  }
+  /** Another look chosen in the dashboard: the article behind it is drawn again at once, and the section that fills most of the screen stays where it stood. */
+  relook() {
+    const root = this.root, was = this.sections;
+    if (!this.last || !this.body?.isConnected || this.metered?.wall || root.dataset.readerReady !== "true") return;
+    const box = rect(root), seen = s => { const r = rect(s.card); return Math.min(r.bottom, box.bottom) - Math.max(r.top, box.top); };
+    const most = root.scrollTop > 0 && [...was].sort((a, b) => seen(b) - seen(a))[0], at = most && rect(most.card).top;
+    this.render(...this.last); this.sync(); this.layoutNow();
+    const now = most && this.sections.slice(was.indexOf(most)).find(s => rect(s.card).height);
+    if (now) { root.scrollTop += rect(now.card).top - at; this.placeTop = root.scrollTop; }
+  }
   splitSections(body) {
+    this.dress();
     const path = this.path, parts = [], position = /^\/Positions\//.test(path);
     for (const article of [...body.children]) {
       if (!article.matches("article")) continue;
@@ -1028,7 +1082,15 @@ class Reader {
       };
       [...article.childNodes].forEach(walk);
       let range;
+      const places = [];
       for (const node of flat) {
+        // A System page keeps empty <span>s where its old addresses pointed. Each goes into the part after it, where the static page lands:
+        // as parts of their own they were blank lines under "How it works", and `key-principles` a card "Essential principles" with
+        // nothing in it. (Its own <h1>, the name the head already says, is hidden in reading.css; `anchor` lands on the card for both.)
+        if (node.nodeType === 1) {
+          if (node.matches("span:empty")) { places.push(node); continue; }
+          node.prepend(...places.splice(0));
+        }
         if (node.nodeType === 1 && node.matches("h2")) {
           range = element("section", { "data-source-id": node.dataset.sourceId || "" });
           parts.push({ node: range, source: article }); range.append(node);
@@ -1129,8 +1191,9 @@ class Reader {
     const id = "reader-section-" + this.renderSerial + "-" + index;
     const card = element("section", { class: "ng-section-card", "data-section-type": group.type, id });
     card.toggleAttribute("data-media-control", control);
-    const heading = element("h2", { id: id + "-title" });
+    const heading = element("h2", { id: id + "-title" }), folds = this.folds;
     const toggle = button("", () => {
+      if (folds && !control) return this.pressHead(group.type, toggle);
       const opening = !sectionShown(this.app, group.type);
       this.toggleSection(group.type);
       if (!opening) this.notice(group.type, card);
@@ -1138,8 +1201,14 @@ class Reader {
       this.layoutNow();
       if (opening) this.scrollTo(card, toggle);
     }, { "data-section-toggle": group.type, "aria-controls": id + "-body" });
-    toggle.append(...faces(group.type, group.title)); heading.append(element("span", { class: "ng-section-title" }, group.title), toggle);
+    toggle.append(...folds ? [element("span", { class: "ng-section-x", "aria-hidden": "true" })] : faces(group.type, group.title)); heading.append(element("span", { class: "ng-section-title" }, group.title), toggle);
+    // (the button says the section's name itself; said by both, a screen reader would read the heading twice)
+    if (folds) { heading.dataset.fold = ""; heading.firstChild.ariaHidden = "true"; }
+    const sum = this.lines && !group.more && element("span", { class: "ng-section-sum", id: id + "-sum", "aria-hidden": "true", hidden: "" });
+    if (sum) { heading.append(sum); toggle.setAttribute("aria-describedby", sum.id); }
     const content = element("div", { class: "ng-section-body", id: id + "-body" });
+    // found by the browser's search: open for this visit, and no choice of the reader's
+    if (folds) listen(content, "beforematch", () => { this.found.add(group.type); this.sync(); this.layoutNow(); });
     if (group.type === "videos") { this.mediaSlot = element("div", { "data-reader-media-slot": "" }); content.append(this.mediaSlot); }
     for (const part of control ? [] : group.parts) {
       const fragment = element("article", { "data-reader-article": part.source.dataset.readerArticle, "data-source-path": part.source.dataset.sourcePath });
@@ -1162,7 +1231,7 @@ class Reader {
     if (walled) toggle.remove();
     if (!group.more) { card.setAttribute("aria-labelledby", heading.id); card.append(heading); }
     card.append(content);
-    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control, walled });
+    this.sections.splice(at, 0, { ...group, id, card, body: content, toggle, control, walled, sum });
     this.tileSizer.observe(card);
     return card;
   }
@@ -1180,7 +1249,44 @@ class Reader {
     return [...(game ? this.gameSections : []), ...video, ...this.sections.filter(s => s.type !== "videos")];
   }
   partEl(part) { return part === "card" ? this.app._landEl : part === "hand" ? this.app.optionsRef.current : null; }
-  toggleSection(type, shown = !sectionShown(this.app, type)) {
+  // A head's press: it closes or opens under the finger, and the head stays where it is and keeps the focus. Closing at the page's very end would pull
+  // everything down, so the page keeps the missing room under itself, and gives it back as one scrolls up again (`giveBack`).
+  pressHead(type, head) {
+    const root = this.root, y = rect(head).top, off = () => rect(head).top - y;
+    const shown = !this.shown({ type }); this.found.delete(type);
+    this.toggleSection(type, shown); this.layoutNow(); head.focus({ preventScroll: true });
+    if (Math.abs(off()) >= .5) root.scrollTop += off();
+    const lack = Math.ceil(off()); if (lack < 1) return;
+    const room = this.room ||= element("div", { class: "ng-reader-room", "aria-hidden": "true" }); this.articleEl.append(room);
+    room.style.height = room.offsetHeight + lack + "px"; root.scrollTop += off();
+  }
+  giveBack() {
+    const root = this.root, h = this.room?.offsetHeight; if (!h) return;
+    const need = Math.max(0, Math.ceil(root.scrollTop + root.clientHeight - root.scrollHeight + h)); if (need < h) this.room.style.height = need + "px";
+  }
+  // THE ROW OF THE SECTIONS' NAMES (`new`, on a phone, where there is no index): it stays at the pane's top while one reads, lights the section being read
+  // and follows it. A press on a name goes there and opens it if it is closed. A video on a game page is no section of the row: it stands over the
+  // article. reading.css shows it up to 640px.
+  jumpRow() {
+    this.jump?.remove(); this.jump = this.lit = null; if (!this.lines || !this.sections.length) return;
+    const strip = element("div", { class: "ng-jump-in" });
+    for (const s of this.sections) if (!s.more && !s.walled && !s.control) strip.append(s.chip = button(s.title, () => {
+      if (!this.shown(s)) { this.toggleSection(s.type, true); this.layoutNow(); }
+      this.root.scrollTop += rect(s.card).top - rect(this.jump).bottom - 6; s.toggle.focus({ preventScroll: true });
+    }, { "data-jump": s.type }));
+    this.jump = element("nav", { class: "ng-jump", "aria-label": "Sections of this page" });
+    this.jump.append(strip, button("", () => { this.root.scrollTop = 0; }, { "data-jump-top": "", "aria-label": "To the top of the page" }));
+    this.body.before(this.jump); this.syncSections(); this.spy();
+  }
+  spy() {
+    if (!this.jump?.offsetHeight) return;
+    const line = rect(this.jump).bottom + 12, now = this.sections.filter(s => s.chip && rect(s.card).height && rect(s.card).top <= line).pop()?.chip;
+    if (now === this.lit) return;
+    this.lit?.removeAttribute("aria-current"); this.lit = now; if (!now) return;
+    now.setAttribute("aria-current", "true");
+    const strip = now.parentElement; strip.scrollLeft = Math.max(Math.min(strip.scrollLeft, now.offsetLeft - 16), now.offsetLeft + now.offsetWidth + 16 - strip.clientWidth);
+  }
+  toggleSection(type, shown = !this.shown({ type })) {
     // D-354 N2: reopening Videos is the player's own input, so it settles a pinned landing as a grade
     // does; while pinned, the home the close hid stayed hidden (D-352's sticky rule) until the parts settled.
     if (shown && type === "videos") this.app._readerGraded();
@@ -1203,16 +1309,20 @@ class Reader {
         // and both of the old paths (moveBefore, and its absence in Safari and Firefox) are one. A phase goes with Training's first tile.
         const held = this.noticeMap.get(s.type)?.home === s.card;
         s.card.toggleAttribute("data-notice", held);
-        body.hidden = !shown; body.inert = !shown; s.card.hidden = !shown && !held;
+        const folds = this.folds;
+        if (folds && this.findable) { if (shown) body.removeAttribute("hidden"); else body.setAttribute("hidden", "until-found"); } else body.hidden = body.inert = !shown;
+        s.card.hidden = !shown && !held && (!folds || !!s.more);
+        s.chip?.toggleAttribute("data-closed", !shown);
+        if (s.sum) { if (!shown && !s.sum.textContent) s.sum.textContent = s.control ? "" : sectionLine(s.type, this.sections.filter(x => x.type === s.type).map(x => x.body)); s.sum.parentElement.toggleAttribute("data-sum", !(s.sum.hidden = shown || !s.sum.textContent)); }
         if (s.type !== "videos") s.row?.setAttribute("data-collapsed", String(!shown));
         if (s.toggle.getAttribute("aria-expanded") !== String(shown)) {
-          s.toggle.setAttribute("aria-expanded", String(shown)); s.toggle.setAttribute("aria-label", (shown ? "Hide " : "Show ") + s.title);
+          s.toggle.setAttribute("aria-expanded", String(shown)); s.toggle.setAttribute("aria-label", (folds ? "" : shown ? "Hide " : "Show ") + s.title);
         }
       }
       // U11: where the index shows, a closed section has no control in the content, so focus goes to its index row.
       // U131 b2: nothing is left where it was, so focus goes to its index row, else the reader (the message's Undo takes it only after a
       // key, in notice()).
-      if (focused) focus = this.root.hasAttribute("data-indexed") && s.row?.querySelector("a") || this.root;
+      if (focused) focus = this.folds && !s.more ? s.toggle : this.root.hasAttribute("data-indexed") && s.row?.querySelector("a") || this.root;
     }
     focus?.focus({ preventScroll: true });
   }
@@ -1221,6 +1331,8 @@ class Reader {
     const link = event.target.closest("a[href]");
     // WALLEV1: only while a wall is up. WALL2: the self-host line is its own action, never also "link"
     if (link && this.wallAt) this.wallPress(link.closest(".ng-section-card"), link.hasAttribute("data-wall-host") ? NG_WALL_ACTIONS.host : "link");
+    // The one listener that counts a press on a course link stands on the document (app.src.jsx), where nothing stopped here arrives.
+    this.app._onAffiliateClick(event);
     // Quartz's global handler ignores defaultPrevented. Stop propagation even for
     // modified clicks, while leaving the browser's new-tab behavior untouched.
     event.stopPropagation();
@@ -1266,7 +1378,8 @@ class Reader {
     if (section?.dataset.collapsed === "true") {
       this.toggleSection(section.dataset.sectionType, true); this.layoutNow();
     }
-    const to = this.scrollTo(node.classList.contains("ng-section-source-title") ? section.querySelector("[data-section-toggle]") : node);
+    // (a heading its card's own stands for, and a place with nothing in it, have no width: the card's head is where to land)
+    const to = this.scrollTo(rect(node).width ? node : section.querySelector("[data-section-toggle]"));
     this.app._writeUrl(this.path + hash, { ngReading: !!this.intent }, true);
     return to;
   }
@@ -1277,7 +1390,8 @@ class Reader {
       node = this.mediaHome;
       focus = node.querySelector("[data-film-close]");
     }
-    this.root.scrollTop += rect(node).top - rect(this.root).top - 6;
+    // (the row of names stands over the article's top, never over the game above it; what the browser scrolls to by itself: `scroll-padding`, reading.css)
+    this.root.scrollTop += rect(node).top - rect(this.root).top - 6 - (this.articleEl.contains(node) && this.jump?.offsetHeight || 0);
     if (focus) focus.focus({ preventScroll: true });
     return node;
   }
@@ -1297,7 +1411,7 @@ class Reader {
     if (scroll && this.app._rch() || this.interacting && this.app.paused) { if (!scroll && !this.intent) this.app._declineLandQ("reading"); return; }
     this.interacting = true;
     if (!this.intent) this.app._declineLandQ("reading", scroll);
-    this.app.setPaused(true);
+    this.app.setPaused(true); this.app._chainArticle(false);   // (in the opponent's turn page and index are stepped back: not under a reader)
     // Do not move text during a drag selection. The clock is already declined;
     // expanding after pointerup keeps the browser's native selection intact.
     if (type === "pointerdown") {
@@ -1381,6 +1495,8 @@ class Reader {
     const title = part ? part.title : key === "videos" ? "Video" : this.sections.find(s => s.card === home)?.title;
     this.dropNotice(key);
     if (!home || !title) return;
+    // v1.438.0: where a closed part keeps its head, that is the way back, and it does not go after five seconds
+    if (this.folds) { this.sync(); this.layoutNow(); (part || this.sections.find(s => s.type === key)).toggle.focus({ preventScroll: true }); return; }
     // A screen reader hears the plain sentence once, from one live region that is always in the tree; the painted copy is not live.
     const said = title + " hidden. You can show it again in Settings.";
     this.say(said);
@@ -1490,7 +1606,7 @@ class Reader {
   // background tap" was its second clause, `_landAway`; a press on the map closes the whole page now, so the clause is gone.)
   partClosed(s) { return !this.shown(s); }
   // A tile's or a part's look: its preference, but a tile that holds the edge's wall always shows (WALL2, `tile`).
-  shown(s) { return s.part ? this.on(s.part) : s.walled || sectionShown(this.app, s.type); }
+  shown(s) { return s.part ? this.on(s.part) : s.walled || this.found?.has(s.type) || sectionShown(this.app, s.type, !this.tail || STARTS_OPEN.test(s.type)); }
   paintPart(s) {
     const closed = this.partClosed(s);
     s.row?.setAttribute("data-collapsed", String(closed));
@@ -1502,7 +1618,9 @@ class Reader {
     // its preference is on", was the card a background tap took away (`_landAway`): the "Questions" label with the struck eye.
     // A press on the map closes the whole page now, so that case cannot arise, and the label itself is never shown (its
     // button stays as the part's `aria-controls` holder and focus fallback; the stylesheet hides it under a message).
-    s.card.hidden = !held || REFERENCE.test(this.path);
+    // (v1.438.0: but in a look that folds a closed part is its head, like any section)
+    s.card.toggleAttribute("data-fold", !!this.folds);
+    s.card.hidden = !(this.folds ? closed : held) || REFERENCE.test(this.path);
     if (s.toggle.getAttribute("aria-expanded") !== String(!closed)) {
       s.toggle.setAttribute("aria-expanded", String(!closed)); s.toggle.setAttribute("aria-label", (closed ? "Show " : "Hide ") + s.title);
     }
@@ -1675,6 +1793,56 @@ class Reader {
     if (this.layoutFrame || this.app.__ngDestroyed) return;
     this.layoutFrame = requestAnimationFrame(() => { this.layoutFrame = 0; this.layoutNow(); });
   }
+  /** THE PICTURE OF AN EXCHANGE (`_shot`, app.src.jsx): how wide, and where it looks. Read every frame, composed anew only when a light sets
+   *  off (`pulse.path`), the window changes size, or the drawer opens or closes: the room is what the drawer leaves once it stands.
+   *  HOW WIDE: every place of the exchange so far, if they fit; else those the light goes to now; never closer than the roll's own framing of
+   *  the place, never closer than it was, and never wider than `max`, for past that the places are dots.
+   *  WHERE: the least pan that brings them in. `views` = the picture with the light at each place of its way: that place always in it, then
+   *  what comes next, then where it came from, then the rest, each as far as the ones before it allow. While the light travels the picture
+   *  goes from one to the next at the light's own pace, a moment ahead of it (`lead`: what the camera's spring lags), so the light stays in it. */
+  shot(s) {
+    const a = this.app, p = a.pulse, size = [a.W, a.H, Math.round(a._paneLayout(true).left)].join("x");
+    const fresh = !s.views || p && p.path !== s.path || s.size !== size;
+    if (fresh) { s.size = size; s.end = null; this.compose(s, p ? p.path : s.path || [a.currentPos]); }
+    s.ride = false;
+    // the page can be scrolled while the game stands: the picture is the one of the moment it stopped (v1.437.1's rule: the map stands still under the page)
+    const top = this.root.scrollTop; if (fresh || !a.paused) s.top = top;
+    const view = c => a._paneCameraTarget({ cx: c[0], cy: c[1], vw: s.w, _paneFraction: s.pane }), last = s.views.length - 1;
+    // the move played stands clear of everything that lies over the map, its name with it. Between an attack's entry and its finish no move is under way for a second,
+    // and after a miss none until the opponent's: the picture is kept, it does not fall back and come again
+    const end = a._execution && !(s.end && s.top !== top) ? (s.end = this.frameExecution(view(s.views[last]), a.nodes[a._exchangeAt()])) : s.end || view(s.views[last]);
+    if (!p || p.done || p.path !== s.path || p.seg >= last) return end;
+    const i = p.seg, from = view(a._execution ? s.near([p.path[i]], [end.cx, end.cy]) : s.views[i]), to = i + 1 < last ? view(s.views[i + 1]) : end;
+    // LESS MOTION: placed, not travelled. The picture stands where this leg leads to from when the light sets out
+    if (from.cx === to.cx && from.cy === to.cy || a._reducedMotion()) return to;
+    // (the light waits 0.38 s before it sets out: `updateTravel`)
+    const sec = p.t + ((i || p.t ? 0 : Math.min(0, a.now - p.t0 - .38)) + NG_SHOT.lead) / a._legTime(p.path[i], p.path[i + 1], p.cap), e = a.ease(Math.max(0, Math.min(1, sec)));
+    s.ride = !fresh;
+    return { ...to, cx: from.cx + (to.cx - from.cx) * e, cy: from.cy + (to.cy - from.cy) * e };
+  }
+  compose(s, path) {
+    const a = this.app, n = a.nodes, W = a.W, H = a.H, P = a._paneLayout(true), R = { ...a._viewRect({ band: true }), left: P.left }, T = a.camTarget, ly = a._LY || (q => q.y), [L, U, E, D] = NG_SHOT.calm;
+    s.path = path; s.ids = [...new Set([...path, ...(s.ids || [])])];
+    // where the camera may stand at the width w to have every one of `ids` in the calm of the band, as it is drawn: both its dots, and their light
+    const stand = (ids, w) => ids.map(i => {
+      const q = n[i], m = a.pairMid(q), z = w / W, r = q.r * 1.28 * Math.max(.4, Math.min(1, w / (a.graphW * .5))), v = r + (q.pi >= 0 ? Math.abs(ly(q) - m.y) : 0), g = 8 * z;
+      return [m.x + (W / 2 - R.right) * z + Math.max(E * z, r + g), m.x + (W / 2 - R.left) * z - Math.max(L * z, r + g), m.y + (H / 2 - R.bottom) * z + Math.max(D * z, v + g), m.y + (H / 2 - R.top) * z - Math.max(U * z, v + g)];
+    });
+    const fits = (ids, w) => { const v = stand(ids, w), most = k => Math.max(...v.map(q => q[k])), least = k => Math.min(...v.map(q => q[k])); return most(0) <= least(1) && most(2) <= least(3); };
+    const rest = a.rollCamTarget(a.pairMid(n[path[0]]), false, path[0]).vw, max = s.max = Math.max(rest, NG_SHOT.max * a.graphW * a.ROLL_ZOOM);
+    const was = s.w || Math.max(rest, Math.min(max, a.cam.vw)), wide = ids => { let w = was; while (w < max && !fits(ids, w)) w = Math.min(max, w * 1.02); return w; };
+    s.w = wide(s.ids); if (!fits(s.ids, s.w)) s.w = wide(path);
+    // as far as the ones before it allow: each narrows where the camera may stand, or draws it to its own side
+    s.near = (ids, at) => {
+      const c = [-1e9, 1e9, -1e9, 1e9], into = (v, k) => Math.max(c[k], Math.min(c[k + 1], v));
+      for (const [x0, x1, y0, y1] of stand(ids, s.w)) for (const [k, lo, hi] of [[0, x0, x1], [2, y0, y1]]) [c[k], c[k + 1]] = lo > hi ? [into((lo + hi) / 2, k), into((lo + hi) / 2, k)] : [into(lo, k), into(hi, k)];
+      return [into(at[0], 0), into(at[1], 2)];
+    };
+    // what stands in the middle of the band stays there while the picture widens
+    s.pane = P.shift / W;
+    let at = [T.cx - (s.pane - (T._paneFraction || 0)) * T.vw + ((R.left + R.right - W) / 2) * (T.vw - s.w) / W, T.cy + ((R.top + R.bottom - H) / 2) * (T.vw - s.w) / W];
+    s.views = path.map((_, i) => at = s.near([...path.slice(i), ...path.slice(0, i).reverse(), ...s.ids], at));
+  }
   frameExecution(target, node) {
     // D-322: a scrolled-to-top choice must keep its clicked rectangle. Fit the
     // whole pair/name around occupied surfaces, not above an impossible band.
@@ -1695,6 +1863,9 @@ class Reader {
     // Reserve the role and qualifier rows at either naming anchor (seat/pair).
     const box = { left: Math.min(...orbs.map(r => r.left)), right: Math.max(...orbs.map(r => r.right)) + 11 + Math.max(80, a._labelWidthPx(node)),
       top: Math.min(...orbs.map(r => r.top), p.y - 36, midY - 36), bottom: Math.max(...orbs.map(r => r.bottom), p.y + 40, midY + 40) };
+    // ...and the ring of its chance (v1.437.3), which the needle goes all the way round: as wide as draw() has it, 44 to 72 px, and its line. Where there is no room
+    // for all of it (a phone on its side) the pair and the name come first
+    const R = Math.min(72, Math.max(44, 22 * scale)) + 4, ringed = { left: Math.min(box.left, p.x - R), right: Math.max(box.right, p.x + R), top: Math.min(box.top, p.y - R), bottom: Math.max(box.bottom, p.y + R) };
     const root = rect(this.root), occupied = [];
     const visible = el => {
       if (!el?.isConnected) return null;
@@ -1716,9 +1887,9 @@ class Reader {
     const left = a._paneLayout().left + 12, right = W - 12;
     // D-326: a phone's centred reduced-motion stand-in leaves 96px a side, which
     // fits the reserved box only at a 4px clearance. Painted pixels still never touch.
-    const search = (within, reserved) => {
+    const plain = box, search = (within, reserved) => {
       const taken = reserved ? [...occupied, reserved] : occupied;
-      for (const gap of [12, 4]) {
+      for (const box of [ringed, plain]) for (const gap of [12, 4]) {
         const xs = [0, left - box.left, right - box.right], ys = [0, 12 - box.top, H - 12 - box.bottom];
         for (const r of taken) { xs.push(r.left - gap - box.right, r.right + gap - box.left); ys.push(r.top - gap - box.bottom, r.bottom + gap - box.top); }
         if (band) ys.push(toast.bottom + 1 - p.y, card.top - 1 - p.y);
@@ -1745,7 +1916,8 @@ class Reader {
     // now. With no free spot anywhere the pair falls back to the band (D9-N3 (iii), the floor), counted.
     // The painted pair never intersects an occupied rectangle (roll-execution's phone sweep, reader scroll
     // 0-290px at 390x844 and 390x631).
-    const nodeBand = this.nodeBand || null, col = rect(this.articleEl);
+    // (the band as it is to be seen: a story has the map between its own bars, `_viewRect`, intro.src.js)
+    const nodeBand = this.nodeBand ? a._viewRect({ band: true }) : null, col = rect(this.articleEl);
     const free = nodeBand && (search(nodeBand) || col.width && search(null, { left: col.left, right: col.right, top: nodeBand.bottom, bottom: H })) || search(null);
     if (free) return free;
     // U52 b: D-370's free space was the landing card's slot, emptied for the execution. An asking question is a
@@ -2028,8 +2200,9 @@ class Reader {
           return r.height && (any || r.right > lead && r.left < lead + tocWidth) && getComputedStyle(el).visibility != "hidden" && !el.hasAttribute("data-crowd") ? [r[edge] + gap] : [];
         });
         seat = () => {
-          const stop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), up = Math.max(0, Math.round(rest - stop)), now = Math.max(0, Math.round(up - root.scrollTop));
-          for (const [key, value] of Object.entries({ left: lead, right: "auto", top: stop, "--up": up, transform: "translateY(" + now + "px)", "max-height": Math.max(44, Math.min(end, ...column("[data-map-foot]", "top", 0)) - 12 - stop - now) })) style(toc, key, value);
+          const stop = Math.max(top, ...column(".ng-logo,.ng-search", "bottom", 12, 1)), up = Math.max(0, Math.round(rest - stop)), now = Math.max(0, Math.round(up - root.scrollTop)), foot = Math.min(end, ...column("[data-map-foot]", "top", 0)) - 12;
+          this.indexAt = [stop + up, foot];   // where it stands with the page at its top, and its foot: the map is drawn for that (edge-line.src.js, `rest`)
+          for (const [key, value] of Object.entries({ left: lead, right: "auto", top: stop, "--up": up, transform: "translateY(" + now + "px)", "max-height": Math.max(44, foot - stop - now) })) style(toc, key, value);
           // TOCR1: the reward notice (challenge-feedback.css: 4.8s, the top right corner, z 14) steps left of the index, its right edge on the
           // grid's (the index's 12px clearance), while the two would touch: the notice ends at 162px, a long name's at 180.
           // It reads `--toc-clear` from the host it is appended to; without it the notice keeps its 20px.
@@ -2300,7 +2473,8 @@ class Reader {
         style(a._landNavEl, "--guide-y", Math.max(22, Math.min(cardHeight - 22, middle)));
       }
       style(game, "height", gameHeight);
-      style(art, "margin-top", 6);
+      // (v1.438.0: under a question closed to its head the article keeps the room its sections keep from each other, reading.css's --gap)
+      style(art, "margin-top", !this.folds || this.gameSections[1].card.hidden ? 6 : W < 600 ? 18 : 24);
       // #354's review (finding 3): Answer for Points' 23px hang (helmet.html) reaches a tile's ✕ where the film is closed: 328px² of the
       // first tile's 1,936px² at 390x631 (ask-line.spec.ts, every point sampled with elementsFromPoint), as it reached the retired
       // article ✕; that ✕ takes the shared corner. Only where the card's own ✕ is clear of it: the card is one stacking context, so a tile
@@ -2344,7 +2518,7 @@ class Reader {
       // Only the skipped ones are written: rewriting an open tile would lay it out again on every pass.
       const css = s.card.style;
       // HIDESEC2: a closed tile holding its message keeps its place in its column until the message has gone.
-      if (s.body.hidden && !s.card.hasAttribute("data-notice") || s.control) { css.marginTop = css.clear = ""; continue; }
+      if (s.card.hidden || s.control && this.shown(s)) { css.marginTop = css.clear = ""; continue; }
       // Within a pixel is a draw: a reader sees one line, and the left wins it.
       const right = l > r + 1, height = rect(s.card).height + 24, at = right ? r : l;
       s.card.toggleAttribute("data-right", right);

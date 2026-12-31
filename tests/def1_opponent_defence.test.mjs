@@ -256,7 +256,7 @@ test("3. the game's draw lands on the solver's success share, at combo 0 and 3, 
 test("4. the opponent's turn hands the draw your defence, and the threat card shows the rate it leaves him", () => {
   for (const frame of ["gi", "nogi"]) {
     const a = game(frame);
-    for (const k of ["clearExecution", "setEvent", "_chainOn", "_chainLine", "_chainFrame", "flare", "_prefetchDefendDeck", "after", "startTravel"]) a[k] = () => {};
+    for (const k of ["clearExecution", "setEvent", "_chainOn", "_chainLine", "flare", "_prefetchDefendDeck", "after", "startTravel"]) a[k] = () => {};
     const mount = a.nodes.find((n) => n.ty === "positions" && n.posId === "mount" && n.role === "top");
     let seen = null;
     const draw = a.drawOutcome.bind(a);

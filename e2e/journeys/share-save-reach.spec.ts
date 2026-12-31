@@ -8,7 +8,7 @@ import { journey } from "../dsl";
  * shorter) a stranger's 5-technique class opened from "Class ▸" drew Save at y 523-551, under the drawer's two-tier foot
  * (`.ng-acctwrap`, 512-631): 0 px of it could be pressed until the list was scrolled. share-mobile.spec.ts never saw it: it
  * runs at 390x844 and presses Save with `locator.click()`, which scrolls the element into view and dispatches on it (§6.3).
- * The class's actions (Show on graph · Drill these · Save) now sit under its title, above its techniques (`_sharedBlock`).
+ * The class's actions (Show on graph · Save) now sit under its title, above its techniques (`_sharedBlock`).
  *   1. a stranger's 5-technique class: Save inside the drawer's list and above its foot with the list at scroll 0, a
  *      thumb's every point down its centre line on Save, and a tap there saves the class;
  *   2. a 12-technique class, taller than the list's room (its last technique is drawn under the foot): Save still is.

@@ -275,6 +275,7 @@ const OUT: Record<string, (page: Page, touch: boolean) => Promise<unknown>> = {
   "a dot": async (p, t) => { await press(p, await spot(p, true), t); await elsewhere(p); await hand(p); await p.waitForTimeout(600) },
   "a link": async (p, t) => {
     await OUT["a dot"](p, t); const was = (await state(p)).path
+    await expect(p.locator('#neural-root [data-reader][data-reader-ready="true"]'), "premise: its article is there (seconds after the hand, on a busy machine)").toBeVisible({ timeout: 30_000 })
     await p.evaluate(() => { const a = [...document.querySelectorAll<HTMLAnchorElement>("#neural-root [data-reader] a[href]")].find((e) => /^\/(Positions|Transitions|Submissions)\/./.test(new URL(e.href).pathname) && !new URL(e.href).pathname.startsWith(location.pathname.split("/").slice(0, 3).join("/")) && e.checkVisibility())!; a.dataset.on = "link"; a.scrollIntoView({ block: "center" }) })
     await p.locator("[data-on=link]").click(); await elsewhere(p, was); await read(p)
   },

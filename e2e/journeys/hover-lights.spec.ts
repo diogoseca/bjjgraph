@@ -478,7 +478,7 @@ test.describe("1440x900", () => {
     expect((await lightOf(page, t!.idx)).hv, "its look is not a place shown: still nothing lit").toBe(-1)
   })
 
-  // A DRAWER THAT KEEPS (a session's deck, a checkpoint, a list run: `_keepDrawer`, dev v1.395.0's M1): a press on the map
+  // A DRAWER THAT KEEPS (a session's deck, a checkpoint: `_keepDrawer`, dev v1.395.0's M1): a press on the map
   // beside it selects nothing, so nothing lights, on the bare map too (K1: `_pressSelects` without the keep term)
   test("the bare map beside a session's deck (a drawer that keeps): a resting mouse lights nothing, as a press there selects nothing", async ({ page }) => {
     const j = journey(page)
