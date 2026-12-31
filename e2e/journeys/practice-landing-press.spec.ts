@@ -1,6 +1,7 @@
 import { expect, test, type Page } from "@playwright/test"
 import { barTakes, journey } from "../dsl"
 import { pressStart } from "../front-page"
+import { holdPrice } from "../price-hold"
 
 /** A PLAN LANDING NEVER TAKES A CONTROL FROM UNDER THE PLAYER (PLAN3, v1.399.2; restated for v1.400.0's card, M4; since v1.424.4
  * the card itself stays too). Practice opens on its first card before its value is priced (PUX1, PLAN2; this player owes two
@@ -22,7 +23,10 @@ import { pressStart } from "../front-page"
  * places changes (it did here). So 1 names what this card keeps, and 2 presses the card's own › where dev's pressed ≡.
  * The BUILT page and the player the study spec runs (gameplan-study-live.spec.ts's boot: a fresh player, two Mount cards due
  * today, the planner loaded first), who knows the plan's moves and answers classic, so the first ask is a card with its Show;
- * 4x CPU from the open on (CDP) and the clock real: no clock is installed and no rail holds the landing. A held press ends on
+ * 4x CPU from the open on (CDP) and the clock real. THE PRICE IS HELD at its own timer (`holdPrice`) until the card is open and, in 2 to 4, the
+ * press is down (`landed` lets it go): it is worked out from the moment the drawer is drawn, some 1.5 s before the press on Practice, and the
+ * slower processor alone left it to the machine which came first. The card opened 0.6 to 2.8 s ahead of the whole price in 40 runs of v1.438.2 (2.8 to
+ * 4.4 s in 20 of v1.436.13, whose price took twice as long), and behind it once on dev (v1.437.3). A held press ends on
  * the landing itself: a count on `_practiceValueLanded` that calls straight through, then three tasks and a frame.
  *   1. the landing keeps the card's dock and the page's controls: the dock and its bar, the button, the belt, Belt lessons,
  *      More new cards and Session details are the elements they were, and the same card is open (both sizes)
@@ -83,6 +87,7 @@ async function press(page: Page, selector: string, what: string, touch: boolean)
 
 /** the study spec's boot (gameplan-study-live.spec.ts): a fresh record, the first roll rigged, nothing off the machine */
 async function boot(page: Page) {
+  const letGo = await holdPrice(page)
   await page.addInitScript(() => {
     localStorage.clear(); sessionStorage.clear();
     (window as W).__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] }
@@ -100,12 +105,13 @@ async function boot(page: Page) {
     const a = (window as W).__neural
     return !!a?._progressCurrent?.() && a?._gameValueGraph?.status === "verified"
   }), { timeout: 45_000, message: "the game and its values in" }).toBe(true)
+  return letGo
 }
 
 /** two Mount cards due today, the planner loaded first, the plan's moves known, classic answers; Practice opened like a player
  *  at 4x CPU, its first card open, before the value is priced */
 async function openOnCard(page: Page, touch: boolean) {
-  await boot(page)
+  const letGo = await boot(page)
   await page.evaluate(async () => {
     const a = (window as W).__neural; a.setPaused(true)
     await a.hydrateDecks(["Mount|Top", "Mount|Bottom"])
@@ -147,18 +153,20 @@ async function openOnCard(page: Page, touch: boolean) {
     return { ...w.__state(), there: Object.fromEntries(Object.entries(w.__kept).map(([k, el]) => [k, !!el])) }
   }, KEPT)
   // the premise of every claim here: the page opened before its value was priced, and nobody has touched it
-  expect(["pending", "first"], "the open came before the whole price").toContain(pre.value)
+  expect(await page.evaluate(() => (window as W).__held.length), "premise: the price is held at its own timer").toBeGreaterThan(0)
+  expect(pre.value, "the open came before the price").toBe("pending")
   expect([pre.touched, pre.list, pre.landings], "the session untouched; a card open").toEqual([false, false, 0])
   expect(pre.there, "premise: each control is on the page before the landing").toEqual(Object.fromEntries(Object.keys(KEPT).map((k) => [k, true])))
-  return { cdp, pre }
+  return { cdp, pre, letGo }
 }
 
 const state = (page: Page) => page.evaluate(() => (window as W).__state() as { value: string | null, touched: boolean, list: boolean, keys: string[],
   warmed: number, listShown: boolean, answer: boolean, landings: number, face: string })
 
-/** hold until the value's landing has been called (the count), then three tasks and a frame, so it has run, or been owed to
- *  the press in flight */
-async function landed(page: Page) {
+/** let the price go and wait until the value's landing has been called (the count), then three tasks and a frame, so it has run, or
+ *  been owed to the press in flight */
+async function landed(page: Page, letGo: () => Promise<void>) {
+  await letGo()
   await expect.poll(async () => (await state(page)).landings, { timeout: 60_000, message: "the value lands" }).toBeGreaterThan(0)
   await page.evaluate(() => new Promise((r) => setTimeout(() => setTimeout(() => setTimeout(() => requestAnimationFrame(() => r(0)), 0), 0), 0)))
 }
@@ -175,10 +183,10 @@ for (const z of [{ name: "1440x900, mouse", vp: { width: 1440, height: 900 }, to
     test.use({ viewport: z.vp, hasTouch: z.touch, isMobile: z.touch })
     test("the value landing keeps the card's dock and the page's controls: the same elements, and the same card open", async ({ page }) => {
       test.setTimeout(180_000)
-      const { cdp, pre } = await openOnCard(page, z.touch)
+      const { cdp, pre, letGo } = await openOnCard(page, z.touch)
       const asked = () => page.locator("[data-master-ask]:not([hidden]) [data-mini-deck]").innerText()
       const was = await asked()
-      await landed(page)
+      await landed(page, letGo)
       await expect.poll(async () => (await state(page)).value, { timeout: 30_000, message: "the untouched session took the priced plan" }).toBe("ok")
       const same = await page.evaluate((kept) => Object.fromEntries(Object.entries(kept).map(([k, sel]) => {
         const was = (window as W).__kept[k] as Element | null
@@ -198,11 +206,11 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
 
   test("a press on the open card's › held across the landing steps to the next ask, and the session keeps its rows", async ({ page }) => {
     test.setTimeout(180_000)
-    const { cdp, pre } = await openOnCard(page, false)
+    const { cdp, pre, letGo } = await openOnCard(page, false)
     const at = await centre(page, "[data-master-dock] .mn:not([disabled])", "the open card's ›")
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     expect((await state(page)).landings, "the press went down before the landing: it is held across it").toBe(0)
-    await landed(page)
+    await landed(page, letGo)
     await page.mouse.up()
     await expect.poll(async () => (await state(page)).face, { timeout: 15_000, message: "the press on › stepped to the next ask" }).not.toBe(pre.face)
     const after = await state(page)
@@ -213,11 +221,11 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
 
   test("a press on the open card's Show held across the landing shows the answer, and the session keeps its rows", async ({ page }) => {
     test.setTimeout(180_000)
-    const { cdp, pre } = await openOnCard(page, false)
+    const { cdp, pre, letGo } = await openOnCard(page, false)
     const at = await centre(page, "[data-master-dock] .mr:not([disabled])", "the open card's Show")
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     expect((await state(page)).landings, "the press went down before the landing: it is held across it").toBe(0)
-    await landed(page)
+    await landed(page, letGo)
     await page.mouse.up()
     await expect.poll(async () => (await state(page)).answer, { timeout: 15_000, message: "the press on Show showed the answer" }).toBe(true)
     const after = await state(page)
@@ -228,7 +236,7 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
 
   test("a press on the open card's › held across the landing, slid off and let go: no click lands, and the owed landing takes the priced plan", async ({ page }) => {
     test.setTimeout(180_000)
-    const { cdp } = await openOnCard(page, false)
+    const { cdp, letGo } = await openOnCard(page, false)
     // every click the page gets from here, by what it landed on (a press let go off its control clicks their common ancestor)
     await page.evaluate(() => { const w = window as W; w.__clicks = []; window.addEventListener("click", (e) => { const t = e.target as HTMLElement, b = t.closest && t.closest("button"); w.__clicks.push(b ? "button." + b.className : t.tagName.toLowerCase() + "." + t.className) }, true) })
     const at = await centre(page, "[data-master-dock] .mn:not([disabled])", "the open card's ›")
@@ -246,7 +254,7 @@ test.describe("1440x900, mouse: a press held across the landing", () => {
     await page.mouse.move(at.x, at.y); await page.mouse.down()
     expect((await state(page)).landings, "the press went down before the landing: it is held across it").toBe(0)
     await page.mouse.move(off.x, off.y, { steps: 4 })
-    await landed(page)
+    await landed(page, letGo)
     const held = await state(page)
     expect([held.value === "ok", held.touched], "the landing is owed to the press: the whole price not taken under it, the session untouched").toEqual([false, false])
     await page.mouse.up()
