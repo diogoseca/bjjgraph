@@ -17,7 +17,8 @@ import { installNeuralAuthSDK } from "../fixtures/neural-auth-sdk"
  *              address, a link, the browser itself) puts it under the row of names, never behind it   14. the front page while it waits: the choice is in the dashboard,
  *              and a word in its address is kept from the first moment   15. a closed Outcomes head says each result once, with all its places together
  *              16. two tabs: a word that waits in one does not beat a later choice in the other   17. two accounts: a word in the address of one's page
- *              does not reach the one that signs in after it, on the page or in the account
+ *              does not reach the one that signs in after it, on the page or in the account   18. Settings opened there is drawn once: what one presses first stays
+ *              under the finger, and the press lands
  *   dashboard  10. the same choice is a row beside the sections' boxes: the page behind follows at once, at the section one was reading, the choice is kept, and which
  *              kinds are closed is not touched; a box says what the page shows, also of a list that starts closed
  */
@@ -282,5 +283,15 @@ test.describe("the front page, 390x664", () => {
     await signs(null); await signs("two"); await none(page); expect(await kept("two"), "premise").toBe("accordion"); file.comes()
     await expect(way(page), "the second one's own look").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 }); expect(await kept("two"), "and its account keeps what was chosen in it").toBe("accordion")
     file.waits.clear(); await page.goto(PLACE, { waitUntil: "commit" }); await expect(way(page), "on the next page too").toHaveAttribute("data-sections", "accordion", { timeout: 45_000 }); expect(await kept("two")).toBe("accordion")
+  })
+  test("18. Settings opened while it waits is drawn once: the first button one meets stays, and a press on it lands", async ({ page }) => {
+    await page.addInitScript(() => { (window as W).__NEURAL_RIG = { "start-pos": [0], role: [0], "ai-skill": [0.5], "max-moves": [0.5] } })
+    await page.route("**/*", (r) => /^(http:\/\/localhost|http:\/\/127\.|data:|blob:|about:)/.test(r.request().url()) ? r.continue().catch(() => {}) : r.abort())
+    await page.goto("/", { waitUntil: "commit" }); await expect(page.locator("#ng-open[data-on]"), "premise: the front page waits").toBeVisible({ timeout: 45_000 }); await none(page)
+    // every group list that comes onto the page, and the first one's button
+    await page.evaluate(() => { const w = window as W; w.__lists = []; new MutationObserver((all) => { for (const m of all) for (const n of m.addedNodes) if (n instanceof Element) for (const e of [n, ...n.querySelectorAll("*")]) if (e.matches("[data-settings-tabs]")) w.__lists.push(e) }).observe(document.body, { childList: true, subtree: true }); w.__neural.openSettings() })
+    const tab = page.locator('[data-settings-tab="flashcards"]'); await expect(tab).toBeVisible(); await page.waitForTimeout(1000)
+    expect(await page.evaluate(() => ({ drawn: (window as W).__lists.length, stands: (window as W).__lists[0].isConnected })), "drawn once, and it stands").toEqual({ drawn: 1, stands: true })
+    await expect(tab, "premise: not chosen yet").toHaveAttribute("aria-selected", "false"); await tab.tap(); await expect(tab, "the press lands").toHaveAttribute("aria-selected", "true")
   })
 })
