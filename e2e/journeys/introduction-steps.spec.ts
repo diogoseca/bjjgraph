@@ -58,6 +58,9 @@ for (const [w, h] of [[390, 691], [1440, 900]] as const) test.describe(`${w}x${h
       if (k === 4) continue; const last = mine.filter((s) => end - s.t < 2500 && end - s.t > 400), a = last[0], z = last.at(-1)!; expect(last.length, "premise").toBeGreaterThan(10)
       const pace = (z.fills[k] - a.fills[k]) / (z.t - a.t), slow = Math.max(...last.slice(1).map((s, i) => s.t - last[i].t)), off = Math.max(...last.map((s) => Math.abs(s.fills[k] - a.fills[k] - pace * (s.t - a.t)))) / pace
       expect(off, `step ${k + 1}: it runs evenly, ms off a straight line, but for one frame of ${Math.round(slow)}`).toBeLessThanOrEqual(60 + slow)
+      // ...and is due when the step goes on. (A mark that is LATE is not seen above: the step that goes on draws it full, from wherever it was)
+      const due = z.t + (1 - z.fills[k]) / pace - end
+      expect(due, `step ${k + 1}: ms its mark still had to go when it went on, but for one frame of ${Math.round(slow)}`).toBeLessThanOrEqual(150 + slow)
     }
     // while the move plays and is answered there are no words to go on from for seconds, and time is seen to pass all the while
     const plays = S.filter((s) => s.now === 4); let still = 0, most = 0; for (let i = 1; i < plays.length; i++) { still = plays[i].fills[4] - plays[i - 1].fills[4] > 1e-5 ? 0 : still + plays[i].t - plays[i - 1].t; most = Math.max(most, still) }
