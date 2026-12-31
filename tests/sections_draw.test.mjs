@@ -18,7 +18,7 @@ function library(loaded = true, out = false) {
 }
 /** A page of a browser. `throws`: what the app's dice give, in turn. */
 function page(store, { href = "/Positions/Mount/Top", lib = library(), throws = [0.9], winner = "", settings = {}, width = 390, robot = false, locks, asks, user } = {}) {
-  const tags = [], told = [], app = { settings, _settingsAt: Object.fromEntries(Object.keys(settings).map((k) => [k, 5])), _authUserId: user, get(k, d) { return this.settings[k] ?? d; }, set(k, v) { this.settings[k] = v; this._settingsAt[k] = Date.now(); },
+  const tags = [], told = [], app = { settings, _settingsAt: Object.fromEntries(Object.keys(settings).map((k) => [k, 5])), _authUserId: user, _progressOwner: { kind: user ? "account" : "guest" }, get(k, d) { return this.settings[k] ?? d; }, set(k, v) { this.settings[k] = v; this._settingsAt[k] = Date.now(); },
     rng(tag) { tags.push(tag); return throws[(tags.length - 1) % throws.length]; }, isTest: () => robot, track: (n, p) => { told.push([n, p]); }, _saveProgress() {} };
   const win = { location: { href: "https://site.test" + href }, localStorage: store, innerWidth: width, NG_APP_VERSION: "1.2.3", posthog: lib?.ph, navigator: { webdriver: robot, locks }, performance: { getEntriesByType: () => [] }, history: { state: null, replaceState() {} }, __NG_SECTIONS__: asks };
   return { look: winner == null ? new SectionsLook(app, win) : new SectionsLook(app, win, winner), app, win, lib, tags, told };
@@ -52,6 +52,8 @@ test("4. whoever has chosen is never drawn", async () => {
     const s = memory(), p = page(s, o), look = p.look.look(); await p.look.seen(look, "positions"); assert.equal(p.lib.sent.length, 0, JSON.stringify(o)); assert.equal(p.tags.length, 0); assert.deepEqual(p.lib.marks, {}); if (/=auto|:"auto"/.test(JSON.stringify(o))) assert.equal(look, "original");
     if (o.href) { const q = page(s); await q.look.seen(q.look.look(), "positions"); assert.equal(q.lib.sent.length + q.tags.length, 0, "nor later"); assert.deepEqual(p.told, [["neural_sections_chosen", { to: o.href.split("=")[1], how: "address", group: "" }]]); }
   }
+  // another account's word in this browser: this one gets today's sections and is no part of the test, and nothing is thrown for it
+  const s = memory({ [KEY]: JSON.stringify({ w: "accordion", t: 1, o: 1 }) }), p = page(s, { user: "B" }); assert.equal(p.look.look(), "original"); await p.look.seen("original", "positions"); assert.deepEqual([p.lib.sent, p.tags, key(s).g], [[], [], undefined], "another account's word");
 });
 
 test("5. whoever chooses after the draw is told with the group, and marked from then on", async () => {

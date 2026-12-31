@@ -6,6 +6,7 @@
 //   5. ...not over a later one of the account's   6. nothing of it is written before the account has been read
 //   7. the reader's file comes after the pull: the guest's choice still gets there   8. a guest's choice alone makes no saved progress
 //   9. an account that never chose saves no such key, and every captured older validator takes one that did
+//   10. two accounts in one browser: each gets its own choice or none, whichever chose later; a guest after them goes on as the browser was left
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -129,4 +130,21 @@ test('9. an account that never chose saves no such key, and every older validato
   tick(); O.get()._sectionsLook.choose('new'); await flush(); const captured = JSON.parse(read('./artifacts/progress_validators.json')).clients; let checked = 0;
   for (const [name, c] of Object.entries(captured)) { const validate = new Function(c.validator + '\nreturn ngProgressValidateBlob;')(); assert.doesNotThrow(() => validate(clone(cloud.get(ACCOUNT))), name); checked++; }
   assert.ok(checked >= 4, 'the older clients were asked');
+}));
+
+test('10. a second account in the same browser gets its own choice, or none, never the first one\'s', () => run(async ({ flush, tick }) => {
+  for (const later of ['the first', 'the second']) {
+    const cloud = new Map(), S = await signedIn(cloud, flush), E = device(cloud); await E.boot(); E.switchTo('B2'); await sync(E, flush); reader(S); reader(E); tick();
+    const picks = [() => S.get()._sectionsLook.choose('new'), () => E.get()._sectionsLook.choose('accordion')]; if (later === 'the first') picks.reverse();
+    for (const pick of picks) { pick(); await flush(); tick(); }
+    assert.deepEqual([inCloud(cloud)[0], inCloud(cloud, 'B2')[0]], ['new', 'accordion'], 'premise: each has chosen');
+    S.switchTo('B2'); reader(S); assert.equal(S.get()._sectionsLook.look(), 'original', later + ' chose later: before its account is read it is shown nobody else\'s');
+    await flush(); await sync(S, flush); assert.equal(S.get()._sectionsLook.look(), 'accordion', later + ' chose later: its own');
+    const P = device(cloud, S.mem); P.setIdentity({ id: 'B2', email: 'b2@example.invalid' }); await P.boot(); reader(P); assert.deepEqual([P.get()._progressOwner.kind, !!P.get()._authUserId], ['account', false], 'premise: a page just opened, the sign-in has not answered');
+    assert.equal(P.get()._sectionsLook.look(), 'accordion', 'its own from the first moment');
+    S.switchTo('C3'); reader(S); await flush(); await sync(S, flush); assert.equal(S.get()._sectionsLook.look(), 'original', 'one that never chose gets what everybody gets'); assert.deepEqual(inCloud(cloud, 'C3'), [undefined, undefined]);
+    const G = device(cloud, S.mem); await G.boot(); reader(G); assert.equal(G.get()._progressOwner.kind, 'guest', 'premise: signed out'); assert.equal(G.get()._sectionsLook.look(), 'new', 'a guest goes on with the last word chosen in this browser');
+    G.switchTo(ACCOUNT); reader(G); assert.equal(G.get()._sectionsLook.look(), 'new', 'the first one back again: at once'); await flush(); await sync(G, flush); assert.equal(G.get()._sectionsLook.look(), 'new');
+    assert.deepEqual([inCloud(cloud)[0], inCloud(cloud, 'B2')[0]], ['new', 'accordion'], 'neither account was written over');
+  }
 }));

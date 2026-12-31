@@ -21,7 +21,8 @@
 // WITH AN ACCOUNT the choice travels as one setting, `articleSections` (the same words, `auto` among them), stamped and merged as every setting is:
 // the later of the two, the browser's or the account's, is what one gets, from the next article on. What a GUEST chose goes, with its own time, into
 // the first account signed in to in this browser, once that account has been read (`give`), only where it is the later one, and into no second one
-// (`o`: it has an owner). tests/sections_account.test.mjs, against a cloud that already holds something.
+// (`o`: it has an owner). An account's own word in the key is no other account's: signed in, one gets one's own or none, whichever is the later, and
+// only a guest after it goes on with it. tests/sections_account.test.mjs, against a cloud that already holds something.
 //
 // THE TEST: two groups, equal shares, `today` (original) and `new`, while `NG_SECTIONS_WINNER` is empty. A group's name there ends it: everybody who has
 // not chosen gets that look from then on, and nothing is drawn or counted. Only for a browser where nobody has chosen, `auto` included, nor the
@@ -71,7 +72,7 @@ export class SectionsLook {
   /** True when it was kept. */
   write(v) { this.kept = v; try { const s = JSON.stringify(v); this.store.setItem(NG_SECTIONS_KEY, s); return this.store.getItem(NG_SECTIONS_KEY) === s; } catch (e) { return false; } }
   choose(word, how) {
-    const a = this.app, own = a._authUserId || a._progressLocalOnly ? 1 : 0;
+    const a = this.app, own = +this.own();
     const v = { ...this.read(), w: word, t: Date.now(), o: own, ...(how === "address" && { a: word }) }; this.write(v);
     if (own) a.set(NG_SECTIONS_SETTING, word);
     this.carry(v); a.track("neural_sections_chosen", { to: word, how, group: v.c == null ? "" : v.g });
@@ -84,10 +85,12 @@ export class SectionsLook {
     if (at[NG_SECTIONS_SETTING] >= v.t) return;
     a.settings[NG_SECTIONS_SETTING] = v.w; a._settingsAt = { ...at, [NG_SECTIONS_SETTING]: v.t }; a._saveProgress();
   }
+  /** The progress on this page is an account's (known from its first moment, before the sign-in has answered). */
+  own() { return this.app._progressOwner?.kind === "account"; }
   look() {
-    let v = this.read(); const mine = this.app.get(NG_SECTIONS_SETTING), w = mine && !(v.t > this.app._settingsAt?.[NG_SECTIONS_SETTING]) ? mine : v.w;
+    let v = this.read(); const mine = this.app.get(NG_SECTIONS_SETTING), w = v.o && this.own() || mine && !(v.t > this.app._settingsAt?.[NG_SECTIONS_SETTING]) ? mine : v.w;
     if (NG_SECTIONS_LOOKS.includes(w)) return w;
-    if (!this.winner && !w && !NG_SECTIONS_GROUPS.includes(v.g) && (this.win.__NG_SECTIONS__ || !(this.app.isTest() || this.win.navigator.webdriver))) {
+    if (!this.winner && !w && !v.w && !NG_SECTIONS_GROUPS.includes(v.g) && (this.win.__NG_SECTIONS__ || !(this.app.isTest() || this.win.navigator.webdriver))) {
       v = { ...v, g: NG_SECTIONS_GROUPS[Math.floor(this.app.rng("sections") * 2)] }; if (!this.write(v)) v = {};
     }
     return (this.winner || v.g) === "new" ? "new" : "original";
