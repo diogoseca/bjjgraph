@@ -2,7 +2,7 @@
  * /l/<code> — the share-link edge tier (Cloudflare Pages Function).
  *
  * THIS TIER IS OPTIONAL BY DESIGN. Everything a recipient actually does — the lit graph, the
- * named list, drilling the class — happens in the browser off the plain static shell, reached
+ * named list, keeping the class — happens in the browser off the plain static shell, reached
  * by the `/l/* /l.html 200` rewrite in `_redirects`. If this file never builds, never deploys,
  * or throws, the feature still works and only the social preview degrades to generic text.
  * e2e/journeys/share-lists.spec.ts tests that rung explicitly, with no Function in the path.

@@ -29,7 +29,7 @@ import { holdPrice } from "../price-hold"
  *      takes nothing from a player who is writing meanwhile (7, 8, and 9 with a "Guess the moves" card).
  *   10. 1440x900, a new player, the plan in and its PRICE later than the 3 s (v1.424.6): the frame waits for the price, then opens the
  *      first card of the plan as it is, and the price landing leaves that card.
- *   11. 1440x900, a list practised while the first card's deck is on its way (v1.424.6): that deck, landing late, takes no keys from
+ *   11. 1440x900, a System reviewed while the first card's deck is on its way (v1.424.6): that deck, landing late, takes no keys from
  *      the card on the page, whose row has the same id.
  * Read at every change of the drawer from the press (a MutationObserver, after each batch of changes, before the next paint):
  * the sheet's and the bar's boxes (top, left, width, height) within 1 px of the frame's to the end of the read, and no text on
@@ -346,7 +346,7 @@ test.describe("1440x900, mouse", () => {
     expect(await page.evaluate(() => (window as W).__asks), "one card since the press").toHaveLength(1)
   })
 
-  test("11: a list practised while the first card's deck is on its way: that deck, landing late, takes no keys from the card on the page", async ({ page }) => {
+  test("11: a System reviewed while the first card's deck is on its way: that deck, landing late, takes no keys from the card on the page", async ({ page }) => {
     const j = await boot(page, false, true, true), held: (() => void)[] = []
     let hold = true   // the first card's deck, and what is asked for beside it; a deck asked for later comes at once
     await page.route(/\/flashcards\/[0-9a-f]{8}\.json/, async (r) => { if (hold) await new Promise<void>((go) => held.push(go)); await r.fallback() })
@@ -356,23 +356,18 @@ test.describe("1440x900, mouse", () => {
       return s && !s.list && m && m.el.isConnected ? { rid: a._focusRow, deck: a.deckStatus(s.keys[s.idx]) } : null })
     await expect.poll(first, { timeout: 30_000, message: "premise: the first card is open, its deck not in" }).toEqual({ rid: "s0", deck: "loading" })
     hold = false
-    // a list of one move whose deck nobody has asked for
-    const was = await page.evaluate(() => {
-      const w = window as W, a = w.__neural, key = a._session.keys[a._session.idx]
-      const n = a.nodes.find((x: W, i: number) => { const k = x.ty === "transitions" && a.rsAllowsIdx(i) && a.deckKeyFor(x).key; return k && k !== key && a.deckStatus(k) === "pending" })
-      w.__row = a._openMini.el
-      w.__list = a.newList(); a.addToList(n.id, w.__list)
-      return key as string
-    })
-    // BY A PLAYER'S PRESSES, practice left and the list's own button: the focus goes with them. A call of `openListSession` leaves it on
+    const was = await page.evaluate(() => { const w = window as W, a = w.__neural; w.__row = a._openMini.el; return a._session.keys[a._session.idx] as string })
+    // BY A PLAYER'S PRESSES, practice left and the System's own button: the focus goes with them. A call of `openSession` leaves it on
     // the Practice button, and Space then presses THAT (the day's practice opens again, on the clean app too: red 3 of 3)
     await foldPractice(page, false)
-    const id = await page.evaluate(() => (window as W).__list as string), go = page.locator(`[data-list-practice="${id}"]`), door = page.locator(`[data-list-open="${id}"]`)
-    await page.evaluate(() => (window as W).__neural.openPane("explore"))
-    if (!(await go.count())) { await door.scrollIntoViewIfNeeded(); await door.click() }
-    await expect(go, "premise: the open list's own button").toBeVisible(); await go.click()
-    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { list: !!s.deckList, rid: a._focusRow, deck: a.deckStatus(s.keys[0]), card: !!a._openMini?.el.isConnected, row: (window as W).__row.isConnected } }),
-      { timeout: 30_000, message: "premise: the list's card is on the page, in a row of the same id, and the first card's row is gone" }).toEqual({ list: true, rid: "s0", deck: "ready", card: true, row: false })
+    await page.evaluate(async (id) => { const a = (window as W).__neural; a.openPane("explore"); await a._ensureSystems(); await a.openSystem(id) }, "Systems/Danaher-Armbar-System")
+    const go = page.locator("[data-system-drill]")
+    if (!(await go.isVisible())) await j.clickByMouse("[data-reader-study]", "Study tools")
+    // the harness has no text for a System: the page is drawn once more when that answer comes, and a button taken hold of before is gone
+    await expect(page.getByRole("button", { name: "Retry guide" }), "premise: the System's page as it stays").toBeVisible({ timeout: 30_000 })
+    await go.scrollIntoViewIfNeeded(); await j.scrollSettled("[data-system-drill]"); await expect(go, "premise: the System's own button").toBeVisible(); await go.click()
+    await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural, s = a._session; return { review: String(s?.bucket).startsWith("system:"), rid: a._focusRow, deck: s && a.deckStatus(s.keys[0]), card: !!a._openMini?.el.isConnected, row: (window as W).__row.isConnected } }),
+      { timeout: 30_000, message: "premise: the review's card is on the page, in a row of the same id, and the first card's row is gone" }).toEqual({ review: true, rid: "s0", deck: "ready", card: true, row: false })
     const shown = page.locator("[data-mini-a]:visible")
     await expect(shown, "premise: its answer not shown yet").toHaveCount(0)
     expect(await page.evaluate((k) => (window as W).__neural.deckStatus(k), was), "premise: the first card's deck is still on its way").toBe("loading")

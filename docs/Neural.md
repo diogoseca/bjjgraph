@@ -315,12 +315,12 @@ question or plays in place (VID1: "show the video only on top of everything, and
 
 ### The commit hands the camera to the roll (v1.135.1)
 
-`userActiveNow()` (4 game-seconds since `lastInteract`) is the ONE condition that suppresses the
-follow-cam — and the pick's own click wrote it, so the camera stood still while the pulse left.
-`enterAttempt` ages the latch out and releases any focus lease: committing is the ownership
-doctrine's "asking to go somewhere else is a decision" case. Execution framing then owns the
-technique and result until handoff or a deliberate camera gesture. Pinned by `roll-card.spec.ts`
+`userActiveNow()` (4 game-seconds since `lastInteract`) suppresses the follow-cam, and the pick's own
+click writes it: `enterAttempt` ages it out and releases any focus lease. Pinned by `roll-card.spec.ts`
 and `roll-execution.spec.ts`.
+
+**One picture to where it leads** (`_shot`): one zoom out, 3x the roll's at most, and one in;
+where the light goes stays in view. Pinned by `exchange-camera.spec.ts`.
 
 ### The panic drill is multiple choice (v1.135.0)
 
@@ -618,15 +618,15 @@ Pinned by `tests/mastery_gold.test.mjs`.
 qualified lower roles join the subtitle stack. `richLabel` retains name/qualifier at merge;
 `graphName` never bakes in role.
 
-**Direction (v1.417.0).** From your place, lights run out on ways out, in on ways in (over 12: the
+**Direction.** From your place, lights run out on ways out, in on ways in (over 12: the
 busiest per 15°), more where likelier; after 45 s idle or under reduced motion, still
 arrowheads. None elsewhere, or while a move travels.
 
-**What is lit (v1.427.1).** The moves a place's hand deals, by share against the likeliest;
+**What is lit.** The moves a place's hand deals, by share against the likeliest;
 others listed stay faint. One filter, `_dealt`, for hand and map (`_plays`).
 
 **Out of sight** (`edge-line.src.js`) dealt moves stand where lines leave; touching ones, a number.
-Others: no mark.
+Others: no mark. Scrolling moves none; a half-covered name fades.
 
 ---
 
@@ -667,7 +667,8 @@ or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-came
 
 **The introduction** (`intro*.src.js`) is the first landing on 2 in 3 new devices:
 a film of six steps, a move; one group picks its side; the game. The third meets the map at rest. The opening waits 1.5 s, then has none. The roll stands while words do;
-Skip or Esc ends it; left, it resumes. An article: one line. Pinned by `introduction.spec.ts`.
+Skip or Esc ends it; left, it resumes. An article: one line. Six marks fill
+as steps run, breathe where the player is asked; Next where a step ends alone. Pinned by `introduction*.spec.ts`.
 
 A focus flight takes a **lease** (`holdCamera`, ~7s). While it is live every automatic retarget
 yields; a real pan, pinch or wheel releases it, as do the user's own "go somewhere else" paths. The
@@ -713,7 +714,7 @@ the free width; game-control overlap paints beneath the pane. Phones retain the 
 retains its two columns. Closing restores the layout without resetting the card or reading position.
 
 **Pane law: the pane is manual-only.** Nothing in the roll loop opens or closes it; a click off it does (#25), a map
-press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, a session's deck or a list run (U258, M1, LAB ANSWER 9 a).
+press keeps the light (H1); on the bare map or in a live roll only that (U259, M2); not in Master the game, a checkpoint, or a session's deck (U258, M1).
 **Open = the game stops. Close = it resumes, only if the pane stopped it**: one latch (`_paneAutoPaused`) in `applyDeckVisibility`
 (entry points set `deckOpen`). A hand-paused roll stays paused.
 Closing Settings through its backdrop keeps the pause while the drawer is open, including during a catch.

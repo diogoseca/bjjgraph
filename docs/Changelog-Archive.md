@@ -30494,6 +30494,88 @@ The front page threw a visitor into a roll before they could look around: a seco
 
 **A test of v1.436.11 mended with it.** "The column takes the finger only once its ground is there, at /" (`e2e/journeys/touch-scroll.spec.ts`) asked for the reader's layout without waiting for the reader's file, which comes by the network's clock while the test pumps its own: 2 of 40 runs red, before this change and with it. It waits for the file now; with that file held back 0.8 s the old wording was red 4 of 4 and the new one green 4 of 4.
 
+## v1.437.1 — The map stands still while the page slides over it (30 Dec 2026)
+
+**What was wrong.** Found by pressing today's app. A move whose dot is out of sight stands on the edge of the map (v1.428.0), and the cards' top and sides are edges too. Where the cards stand was read from the page as it is in each frame, so with every step of a scroll the dots under the rising cards were out of sight anew: pushed out beside them, moved along the edges, counted into other numbers. A name's choice of a side read the same boxes and jumped. On a computer some of both came to stand right under the article's index and read as its next lines.
+
+**The rule now.** The map is drawn as if the page stood at its top, however far it is scrolled: the edges, what is out of sight, the marks and their numbers, each name's side and whether it is written, the star of the place. The cards slide over all of it and cover the dots, the rings and the numbers they cover. There is one source for where the cards stand, `rest` in edge-line.src.js: the boxes measured once a frame as before, and the way the page is scrolled added to those of the page. Nothing is kept from one frame to the next, so what changes the page itself still moves the map at once: a landing, a part or a section put away, another window, the drawer; so do a drag and a zoom. A page that comes scrolled (Back, an address with a section) finds the map as it is at its top.
+
+**No name in pieces.** A name that stands still would look out between two cards in parts, an "i" here and an "e A" there. So a name asks where the page is now: one that a card, a line of the page's text (the question's, the heading over the moves as far as it has cards below it) or the article's index covers in any part goes whole, in a fifth of a second (at once under reduced motion), and comes back the same way when nothing covers it. That holds for the place's own name with its role line and its star, and for every move's name. It keeps its claim meanwhile, so no other name moves for it. The frame publishes the box of every label it wrote (`_lastNameBoxes`); the next one asks them of the page (`cut`, with the app's own `_hides`) and writes each at its share.
+
+**What else still asks where the page is.** A name under the pointer looks for its free side, as before. The lights on the ways rest while the page lies over the place, as before. And a dot under the page takes no press: beside the card that covers it, a press is one on the bare map.
+
+**While a move is played** the whole map asks for the page as it is, as before: its camera frames that move in what the page leaves free there. Its name placed for the page at its top went under the very card that was pressed (a phone, the page 240 px down; `roll-execution.spec.ts` found it, before the merge).
+
+**Two things that would have been missed.** The ✕ of the moves hangs beside the column, not in it, so it stayed where it was drawn while its row went up: on a phone it took the place of a name and moved a dot. It goes with the page now. And a page opened at a section shows no hand, so nothing had asked for the edge line's file until the first press or key: such a page stood without its marks. Its scroll asks for the file now; nothing is loaded that was not before, only sooner on such a page.
+
+**What it costs.** Nothing in the first download; 2,083 bytes in the files that come later (edge-line.js 2,015, about half of it for the names, and reader.js 68). A scroll wakes the map no more than before: 45 to 66 frames for the same way down and up, 46 to 67 on v1.436.13, and the same time for each; on a phone it sleeps sooner after it.
+
+Tests: e2e/journeys/map-stands-still.spec.ts holds every frame of a scroll by wheel and by finger, to the end and back, to the frame at the top: each linked dot, each number, each text the map writes, the star, within 1 px; at five sizes, on places, a move and a finish, and with a question taken up, the moves or the sections put away, the drawer open, the map dragged and zoomed, a roll in play. All 25 were red on v1.436.13 at their claims. Two more places at two sizes are looked at every 40 px of a scroll: no name in pieces, none half there, and none gone that nothing covers. The rule without a browser: tests/edge_line.test.mjs. Rows `still-*` in neural_app_mutants.mjs.
+
+**A sentence of the introduction**, found by reading today's app. "Top attacks, bottom defends." is not true of jiu-jitsu: from closed guard the player on the bottom has the upper hand, and many pull guard for it. The group that is shown its side reads "Top and bottom can both attack. You start on top." now, with the upper dot's light on the first half and the lower's on the second, as before. Test: introduction.spec.ts holds the words.
+
+## v1.437.2 — A list is a list again (31 Dec 2026)
+
+**What changed.** A list keeps techniques, lights them on the map and can be shared. It is not practised any more: its cards come in the daily practice like all others. From v1.383.0 a list's row also said how many of its cards were due, and three controls opened a practice of that list alone: a button in the opened list, a row in its menu, and "Drill these" on a class received by link. All of that is gone, with the session that served it, its file (`list-deck.src.js`) and its two events (`neural_list_practice_opened`, `neural_share_list_drill`).
+
+**What stays as it was.** A list's name, the number of its techniques, the press on the row that lights them, the arrow, the menu (Rename, Duplicate, Share link, Delete), the order and moving of its items, sharing, and saving a class received by link. The row keeps its height.
+
+**Nothing stored is lost.** An answer given in a list's practice was written into the same schedule as every other answer, so the card is asked by the daily practice on its day. A test holds that, with the row as v1.437.1 wrote it.
+
+**What a shared link says.** Its preview, both the one with the names and the general one, promised that the techniques can be drilled. It says now that they are lit up on the map and that the list can be kept.
+
+**What is lost, by decision:** practising exactly the techniques of one list, and going through every card of them.
+
+**Where the old session view is still used:** a System's "Review related technique cards", and nowhere else. It has not changed. (A lesson's study shows its one deck in the drawer, a view of its own.)
+
+Tests: `e2e/journeys/list-is-a-list.spec.ts` (new) holds that no list, own or received, offers a practice or a due figure, for a guest and for an account, with cards due, learned and new, and with no technique in it, on a phone and on a computer. `list-deck.spec.ts` and `tests/list_deck.test.mjs` went with what they tested, and so did the list's runs in `practice-map-press.spec.ts` (their drawer stayed open beside a press on the map). Tests that only used a list as their stage now stand on a System's review, with the same claims: the card's way on after a miss, the hold after a redraw, the counts (`card-faults.spec.ts`), the answer mode, the rings on the map, the answers sent, the deck that lands late.
+
+## v1.437.3 — The camera is calm after a counter, and the introduction's steps fill (31 Dec 2026)
+
+Found by playing today's app: after a move that was countered the camera went out, in, out and in again, and the introduction looked stuck between its words, with Skip as the only button.
+
+**The camera had nine writers in that stretch, and each framed its own part.** In map units of width (147 is the roll's own zoom, 1724 the whole map), a countered move on a phone of 390x691:
+
+| | before | now |
+|---|---|---|
+| the introduction | 147, out to 727, in to 93, out to 1114, in to 144, out to 224: six turns in 15 s | 147, out to 440, in to 147: one |
+| a roll, one move | 147, out to 1117, in to 147 | 147, out to 440, in to 147 |
+
+An ordinary roll could do the same: Side Control to North-South, countered, went out to 394, in to 147, out to 398, in to 201, out to 686 and in, five turns, and 1064 wide at the end at 1166x790.
+
+The move at the roll's zoom, the follow camera's own width while a light travels, the story's framing of the needle and its two releases, the opponent's whole chain at any width, the landing: each was right for its part. **Now one owner has the camera from the pressed card to the place it leads to** (`_shot`, app.src.jsx; `shot` and `compose`, reader.src.js). It has two phases: a picture, and home. The picture is as wide as it takes for the place, the move, the answer and where that leads, never closer than the roll's zoom, never wider than three times it, and it only ever widens; where the places lie further apart than that it pans, at the pace of the light and a moment ahead of it. At the place one ends up in it goes home, once. Of 1,019 dealt moves in 218 seats the place and the move fit in three times the rest in 93 % on a phone and 86 % at 1440, the opponent's answer with them in 60 % and 47 %: the rest pan. Lifters: a hand on the map, a lease, a catch (which frames its ways out itself, as before), a film, every way elsewhere. `_chainFrame`, `_chainBackTo` and `_execution.camera` are gone.
+
+The introduction adds no framing of its own any more between the press and the landing: "Every move has a chance of success" stands over the picture that is there. An attack's entry, which is the middle of the move there, does not send the camera home. A finish that works stays where it happens: the round's end drew back to the whole map under it.
+
+**The place one lands on was lost in motion.** On the way in it swung out of the picture and came back from below, 0.6 s of empty map. The zoom's own path is straight (it goes about a fixed point): the lift threw the place out, which keeps the node in the middle clear of the cards. It had the new place's point and the size of the node that had the focus before, for the focus moves on only with the hand: a reach of 677 px on a phone and 2457 at 1440x900, where the place has 30 and 81. It holds the place the camera flies to now, with that place's own size, and a light between two places has none. Between an attack's entry and its finish the picture fell back by 70 px for a second and came again: it is kept. And the introduction framed a landing once more itself, 63 px to the right and back at its end: it leaves it where the app has it.
+
+**The drawer opened while a move plays** stops the game, and a stopped game drops every target the camera sets by itself; the picture was then moved by half the drawer's width, and a place near its left edge lay under the drawer. The picture is composed for the room beside the drawer now, and again when it opens or closes. **A card pressed while the camera is on its way home** from the last picture gets a flight as long as its way needs (0.72 s a view): 0.45 s for a whole view was a jerk.
+
+The ring of the chance is 44 px at least: at the picture's width its 22 map units were 19 px on a phone. And it is part of what has to fit: a move near the edge of the picture had its ring cut off at the left and behind the introduction's upper bar, under the very words that speak of it. The map counts between the introduction's bars there, and where there is no room for all of it the two dots and the name come first.
+
+**Six marks at the foot of the introduction**, one for each step. The present one fills from left to right while its step runs, and full means it goes on: within 150 ms, whatever the step waits for. Where a part of the wait cannot be known (a camera's flight, the opponent's answer) the mark slows down as it goes over it and stays short of full until the step is; it never goes back. The two sides light up by the clock the mark runs on: ten short waits one after the other, each ending late, made that step 2.5 s longer than its mark on a slow machine. Where the player is asked it claims no time and breathes, and what can be pressed is what moves: the two dots with their buttons, the cards. With less motion nothing breathes. In a page in the background the words, the waits and the marks stand still together; until now the story ran on unseen.
+
+**Next** stands low on the right wherever a step would go on by itself, does what a press anywhere does, and is away where a choice is asked. It is dim between two steps, never moves, and nothing moves when it comes. A second press within 0.4 s does nothing. It answers to a finger's lift too, as the front page's button does: after a fast flick of the map the browser sends no click for the next tap. **Skip** is plain small text in the corner it had.
+
+**Three ends of it.** With less motion the map is placed, it does not travel: the picture stands where the light goes to from when the light sets out, and the place one lands on is there at once (the first build glided 160 to 982 px for up to 3.8 s). A page scrolled under a move that was stopped in its middle leaves the map alone, as over a landing. And where the choices of an attack do not load, the picture goes home all the same: it stayed out until Retry.
+
+Weight: the first download is 479 bytes smaller; the files that load later 6,293 larger: the introduction's two 3,811, the reader's 2,482.
+
+Tests: e2e/journeys/exchange-camera.spec.ts counts the turns of the zoom in every frame drawn, in a roll and in the introduction, both sides, three windows, countered to a place and to a finish, a move that works, an attack's entry, a way out; and it follows each place the light goes to, which never leaves the strip of the map again once it is in it, and whose distance to where it will stand only shrinks; introduction-steps.spec.ts holds the marks and Next. tests/exchange_picture.test.mjs has what the picture promises on any map, for today's exchanges seldom need it: no closer than the camera stands, no closer than the way before, three times the roll's zoom at most, the room beside a drawer. The flight between two pictures is held to the same width in cards-at-the-verdict.spec.ts. Rows `exchange-camera-*`, `steps-*`: each red at its own claim.
+
+## v1.437.4 — A System page's head reads as one (31 Dec 2026)
+
+**What was wrong, found by pressing the app.** The article of a System begins with a `<header>` of its own. The site's stylesheet lays every bare `header` out as a row, so in the reader the title, the two tags and the count of its references stood in three narrow columns, the count one word to a line. The title was read twice, the tags touched, the course link was plain text, and on a phone the search icon lay on the title. Between the parts stood a card "Essential principles" with nothing in it.
+
+**No text was missing.** The template keeps eleven empty `<span>`s in a System page, one for each old address inside it (`#key-principles` and the others). The reader made a part of each: one became the empty card, the others blank lines under "How it works". Each goes into the part after it now, and an old address lands on that part's card, as it does on the static page.
+
+**What it reads like now.** The tags in one line with a gap, the count in one line under them, the title once, the course link a button in the static page's shape. Below 812 px of width a reference page's title begins right of the search icon. The static page is untouched, its `<h1>` included.
+
+**A press on a course link in an article was not counted.** The reader stops a click on its way up, and the listener that counts stands on the document. The reader hands it every click it stops now, once. A press with the middle button opens the link too and is no `click` for the browser: the document listens for it as well, so it counts wherever such a link stands. A link among the sources is counted as the same link of the static page is. The link's own tab and its address are as before.
+
+**What it weighs.** The first download 22 bytes more, packed; the later files 598 bytes more: `reading.css` +506, `reader.js` +92.
+
+Tests: `e2e/journeys/system-pages-head.spec.ts` (new) holds the head at 390x631, 390x691 and 1440x900 for the page with the longest title, one with a film and one with no course, reached by address, by a press on the row in the drawer's list, with the drawer open beside it and by a link in an article; two old addresses; and the press on a course link by mouse, middle button, keyboard and touch. All eight were red before. All 83 System pages were counted by a script at four sizes: before, every one had an empty card, its title twice, touching tags and a count over more than one line, 68 of 68 course links were plain text, and on a phone the icon lay on the title of all 83; now none has any of it. Rows `system-head-*`, `course-press-*`: each red at its own claim.
 
 ## v1.438.0 — Three ways to close a section, and a test between two (30 Dec 2026)
 

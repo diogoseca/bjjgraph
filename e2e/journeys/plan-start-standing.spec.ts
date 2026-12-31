@@ -78,7 +78,7 @@ const WORTH_WHY = "New cards, picked for how much they help you win and how ofte
 const MORE = "[data-plan-more]";
 
 /** Hold the planner's chunk (gameplan.js) until `release()`: the warm-up lives in it, so nothing is priced while it is held.
- *  Armed after boot (boot's routes come first; this one wins: list-deck.spec.ts does the same) and counted (§6.4). */
+ *  Armed after boot (boot's routes come first; this one wins) and counted (§6.4). */
 async function holdPlanner(page: Page) {
   let release!: () => void, asked = 0;
   const gate = new Promise<void>((r) => { release = r; });

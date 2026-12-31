@@ -17,7 +17,7 @@ globalThis.window ??= { __NEURAL_TEST__: true };
 let pairs = 0;   // journeys whose questions were compared with their landing's
 /** The app with its journeys real and its surfaces quiet. `run(go)` returns what was asked for before the arrival and what the landing reads. */
 function app({ layers = { card: true, film: true } } = {}) {
-  const a = new Component({}), quiet = ["clearExecution", "executionEvent", "setEvent", "_chainOn", "_chainLine", "_chainFrame", "_chainBack", "_chainEnd", "flare", "flashFx", "fx",
+  const a = new Component({}), quiet = ["clearExecution", "executionEvent", "setEvent", "_chainOn", "_chainLine", "_chainBack", "_chainEnd", "flare", "flashFx", "fx",
     "endRound", "track", "_saveProgress", "_studyFinish"];
   Object.assign(a, { props: {}, settings: {}, get: (_k, f) => f, set() {}, anim: (_k, f) => f, _syncSeatStars() {} });
   for (const k of quiet) a[k] = () => {};
