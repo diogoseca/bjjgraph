@@ -123,7 +123,7 @@ export const controls = [
   ['section-let-go-while-a-card-is-built', 'back-keeps-app.spec.ts', 'a section.s address at .*the moves and the video come in',
     [['?.offsetWidth&&(d=this.', '?.offsetWidth&&this.app._landEl?.dataset.readerPending!==""&&(d=this.']], 'no pass took it from there', null, 'reader.js'],
   ['section-held-over-the-next-page', 'back-keeps-app.spec.ts', 'the page a step brings after a section nobody touched',
-    [['this.root.scrollTop=this.h=this.M=0', 'this.root.scrollTop=this.h=0']], 'the next page stands at its top', null, 'reader.js'],
+    [['this.root.scrollTop=this.h=this.T=0', 'this.root.scrollTop=this.h=0']], 'the next page stands at its top', null, 'reader.js'],
   ['section-held-against-a-wheel', 'back-keeps-app.spec.ts', 'a wheel whose scroll a pass of the layout comes before',
     [['["wheel","pointerdown","keydown"]', '["pointerdown","keydown"]']], "the player's own scroll stands", null, 'reader.js'],
   ['section-held-against-a-press', 'back-keeps-app.spec.ts', 'a press on the (article.s card|map) ends',
@@ -133,7 +133,7 @@ export const controls = [
   ['section-held-against-the-bar', 'back-keeps-app.spec.ts', 'the bar ends a section',
     [['.scrollTop!==this.', '.scrollTop===!this.']], 'nothing scrolls the page after it', null, 'reader.js'],
   ['section-comes-back-with-the-pane', 'back-keeps-app.spec.ts', 'a key ends a section',
-    [['{this.M&&(this.M=this.B=0)}', '{this.M=0}']], 'nor as the pane opens', null, 'reader.js'],
+    [['{this.T&&(this.T=this.B=0)}', '{this.T=0}']], 'nor as the pane opens', null, 'reader.js'],
   ['back-listener-a-step', 'page-listeners.spec.ts', 'twelve steps the app answers',
     [['this._writeUrl(),this._closeRoll();let l=history.state', 'this._writeUrl(),this._on(document,"click",()=>{}),this._closeRoll();let l=history.state']], 'the same listeners at the same places'],
   // THE VERDICT ENDS THE EXCHANGE (v1.433.0): the cards of the place you land in come as the needle stops, and the light travels on over them.
