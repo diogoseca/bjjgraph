@@ -146,6 +146,12 @@ for (const { width, height, touch } of SIZES) test.describe(`original and new, $
     await page.evaluate(() => document.querySelector('[data-source-id="mount-variation-flow-drill"]')!.scrollIntoView({ block: "start" })); expect((await air('[data-source-id="mount-variation-flow-drill"]')).gap, "scrolled to by the browser itself").toBeGreaterThanOrEqual(0)
   })
 
+  test("15. the closed head of a move's outcomes says each result once, all its places together", async ({ page }) => {
+    // two places it may end well in, 45% and 20%; and a move with one of each
+    for (const [path, says] of [["/Transitions/Knee-Extraction", "Success 65% \u00b7 Failure 25% \u00b7 Counter 10%"], ["/Transitions/Arm-Drag-to-Back", "Success 58% \u00b7 Failure 30% \u00b7 Counter 12%"]]) {
+      const j = journey(page); await j.boot(path + "?sections=new", { initialState: { v: 2, settings: { "readerSection.outcomes": false } } }); await ready(page, j); expect((await line(page, "outcomes"))?.words, path).toBe(says)
+    }
+  })
 })
 
 const states = (page: Page) => page.evaluate(() => Object.fromEntries([...document.querySelectorAll<HTMLElement>(".ng-section-card:not([hidden])")].filter((c) => c.querySelector("h2")?.checkVisibility()).map((c) => [c.dataset.sectionType!, c.querySelector("h2 button")!.getAttribute("aria-expanded") === "true"])))

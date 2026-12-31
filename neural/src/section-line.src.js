@@ -14,9 +14,13 @@ const lead = (el) => { const b = el.querySelector("strong,b,a"), name = b && sai
 /** `bodies`: the text of every tile of one kind (Training's phases are several). */
 export function sectionLine(type, bodies) {
   const all = (selector) => bodies.flatMap((b) => [...b.querySelectorAll(selector)]), names = (list) => [...new Set(list.map(bare).filter(Boolean))];
-  const rows = all("tbody tr").map((tr) => [...tr.children].map(said)).filter((c) => c.length > 1);
-  const figures = rows.filter((c) => /^\d[\d.,]*\s*%?$/.test(c.at(-1))).map((c) => c[0].replace(/ (Rate|Probability)$/i, "") + " " + c.at(-1));
-  if (figures.length > 1) return figures.slice(0, 4).join(" \u00b7 ");
+  // figures: the first table that has them (a move's own page and its hub's both bring the same one), each name once, two rows of one name added up (a move
+  // that may end well in two places)
+  const tables = all("tbody").map((t) => [...t.children].map((tr) => [...tr.children].map(said)).filter((c) => c.length > 1)), rows = tables.flat();
+  for (const table of tables) {
+    const sums = {}; for (const [name, ...c] of table) { const n = name.replace(/ (Rate|Probability)$/i, ""), v = c.at(-1); if (/^\d[\d.,]*\s*%?$/.test(v)) sums[n] = sums[n] ? parseFloat(sums[n]) + parseFloat(v) + "%" : v; }
+    const four = Object.entries(sums).slice(0, 4); if (four[1]) return four.map((f) => f.join(" ")).join(" \u00b7 ");
+  }
   const found = [
     () => rows.map((c) => c[0]),
     () => all("h3:not(.ng-section-source-title)").map(said),
