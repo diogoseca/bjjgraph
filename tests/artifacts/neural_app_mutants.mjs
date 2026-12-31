@@ -1807,6 +1807,9 @@ export const controls = [
   // (each place has a width of its own, v1.439.0: the one it will have when the story is gone; and a picture begun at a wide one)
   ['exchange-camera-landing-as-wide-as-the-story-has-it', 'exchange-camera.spec.ts', 'pick at 390, Bottom: it works',
     [['if(!this.led||this.own)return;', 'return;']], 'the zoom turns at most once', null, 'intro.js'],
+  // (a place really too high, by 40 px: the strip that is free once the words are gone reaches up to where a place may stand, and no further)
+  ['exchange-camera-place-too-high', 'exchange-camera.spec.ts', 'pick at 390, Bottom: it works',
+    [['cy:w.z.P.y-(w.y-o/2)/w.z.s', 'cy:w.z.P.y-(w.y-40-o/2)/w.z.s']], 'the strip', null, 'place-view.js'],
   ['exchange-camera-under-the-last-words-as-the-story-has-it', 'exchange-camera.spec.ts', 'watch at 390, Top: countered, to a place',
     [['if(!this.led||this.own)return;', 'if(!this.run)return;']], 'the zoom turns at most once', null, 'intro.js'],
   ['exchange-camera-in-to-its-limit-first', 'exchange-camera.spec.ts', 'watch at 1440, Top: countered, to a finish',
