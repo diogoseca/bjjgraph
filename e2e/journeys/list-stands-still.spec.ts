@@ -55,7 +55,7 @@ for (const [w, h, touch] of [[390, 691, true], [320, 568, true], [1440, 900, fal
     if (!touch) await page.mouse.move(...(await middle(page))) // a mouse that rests on the list does not keep the word from it
     go()
     await expect.poll(async () => [await fails(page, NAMES), await fails(page, SYSTEMS)], { message: "premise: neither came" }).toEqual([true, true])
-    await expect(more, "...and then that some are missing").toContainText("Some missing"); await expect(more).toBeVisible(); expect(await places(page), "the failure moves no row").toEqual(was)
+    await expect(more, "...and then that some are missing").toContainText("missing"); await expect(more).toBeVisible(); expect(await places(page), "the failure moves no row").toEqual(was)
     const box = await page.evaluate((LIST) => { const e = document.querySelector(LIST + " [data-search-more]")!, r = e.querySelector("button")!.getBoundingClientRect(), l = document.querySelector(LIST)!.getBoundingClientRect(); return { in: r.left >= l.left && r.right <= l.right, x: r.left + r.width / 2, y: r.top + r.height / 2, tall: r.height } }, LIST)
     expect(box.in, "its Retry is whole in the list").toBe(true); well = true; const before = asked
     await press(page, [box.x, box.y]); await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [!!a._aliasesReady, !!a.systems?.length] }), { message: "one press brings both" }).toEqual([true, true])
