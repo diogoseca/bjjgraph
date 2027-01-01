@@ -183,8 +183,8 @@ export function installFigures(app, base) {
       // THE MAP RESTS: nothing has moved for half a second, and the hand lies (or none comes: a place only looked at)
       if (at && !at.ring) {
         const e = [app.cam.cx, app.cam.cy, app.cam.vw].join(), still = e === eye; eye = e;
-        if (!still || app.activeMove || down.size) rested = now;
-        if (!app._before((rested ||= now) + (app._firstHandDone ? 0.5 : 4))) fetchNext();
+        // (while something moves no moment is named: the map draws again by itself when it is over, and naming one woke it twice a second under a move)
+        if (!still || app.activeMove || down.size) rested = 0; else if (!app._before((rested ||= now) + (app._firstHandDone ? 0.5 : 4))) fetchNext();
       }
     }
   };

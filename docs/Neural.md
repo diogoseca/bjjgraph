@@ -639,6 +639,15 @@ showing row; also `frameNodes`), measured, before a landing's rows mount too.
 (`_planNames`), the likeliest first, never fewer than there. The rest is dim (`_dims`) while the place is in
 sight. Edge marks wait for a hand (`_mapHand`). Pinned by `place_view.test.mjs`, `place-view.spec.ts`.
 
+**A figure stands in the ball you stand on** (`figures.src.js`, v1.441.0), from a store of pictures. The store's address
+is one constant, `NG_FIGURES` (`figures-store.src.js`), **empty until the store stands: empty asks for nothing**. To try
+one, `?figures=<address>`, taken only for the machine the page comes from or the constant's own origin. Once the hand lies:
+the list (once a visit), the place's still, then its ring of sides. With its still the ball grows to 64 px (72 on a
+computer), its other ball steps aside, the camera stands. It turns by itself in 20 s on a small canvas of its own, so the
+map sleeps; a press that begins on the ball turns it (its width is half a round), elsewhere the map drags. Less motion: the
+still only. One ring is held at most; unseen, nothing is painted; any failure leaves the ball there was. Pinned by
+`figures.test.mjs`, `figures.spec.ts`.
+
 The camera has velocity (v1.219.0, `_camStep`): a new destination is an eased flight (out
 for a long pan), tracking a damped spring; an unannounced row is cleared
 within 0.35 s.

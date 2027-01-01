@@ -39,7 +39,7 @@ async function open(page: Page, { path = PLACE, store = "good", word = STORE, se
     const u = r.request().url()
     if (u.startsWith(STORE)) {
       const f = u.slice(STORE.length); asked.push(f)
-      if (store === "gone") return r.abort("connectionrefused")
+      if (store === "gone") return r.abort("connectionrefused").catch(() => {})
       if (store === "404") return r.fulfill({ status: 404, contentType: "text/html", body: "<h1>not here</h1>" })
       if (store === "slow") return   // (no answer, as long as the page stands)
       if (f === "manifest.json") return r.fulfill({ contentType: "application/json", body: store === "broken list" ? '{"version":1,"places":{' : LIST(store === "not in it" ? [OTHER] : [PLACE, NEXT]) })
@@ -53,8 +53,10 @@ async function open(page: Page, { path = PLACE, store = "good", word = STORE, se
   await page.goto(path + (word == null ? "" : "?figures=" + encodeURIComponent(word)), { waitUntil: "commit" }); if (settle) await rests(page)
 }
 /** the hand is dealt, the files that hang on the map are there, and the map sleeps */
-const rests = async (page: Page) => { await expect(page.locator("[data-tech]").first(), "the hand comes").toBeVisible({ timeout: 60_000 }); await page.waitForFunction(() => { const a = (window as W).__neural; return !!a._edge && !!a._placeView }, null, { timeout: 30_000 }); await asleep(page) }
-const asleep = (page: Page) => expect.poll(() => page.evaluate(() => { const w = window as W, a = w.__neural, d = a._fr.drawn; if (w.__d !== d || a._zz == null) { w.__d = d; w.__q = performance.now(); return 0 } return performance.now() - w.__q }), { message: "the map sleeps", timeout: 45_000 }).toBeGreaterThan(400)
+// (asked again and again, with nothing to await in the page: under load Chromium lets go of a wait of Playwright's own, and it ends at once, as if there were no hand)
+const rests = async (page: Page) => { await expect.poll(() => page.evaluate(() => (document.querySelector("[data-tech]")?.getBoundingClientRect().width || 0) > 0).catch(() => false), { message: "the hand comes", timeout: 60_000 }).toBe(true); await page.waitForFunction(() => { const a = (window as W).__neural; return !!a._edge && !!a._placeView }, null, { timeout: 30_000 }); await asleep(page) }
+// (says what it sees: an app that draws on is one thing, a browser that gives it no frame another)
+const asleep = (page: Page) => expect.poll(() => page.evaluate(() => { const w = window as W, a = w.__neural, d = a._fr.drawn, q = w.__d !== d || a._zz == null; if (q) { w.__d = d; w.__q = performance.now() } return !q && performance.now() - w.__q > 400 ? "asleep" : JSON.stringify({ drawn: d, zz: a._zz, why: a._fr.why, woke: a._fr.woke, due: a._dueWhy, figure: a._figure }) }).catch(() => "no answer"), { message: "the map sleeps", timeout: 45_000 }).toBe("asleep")
 const figure = (page: Page) => page.evaluate(() => { const a = (window as W).__neural, f = a._figure; return f ? { ...f } as W : null })
 const turns = async (page: Page, key = PLACE) => { await expect.poll(async () => { const f = await figure(page); return f && f.grow === 1 && f.ring && f.key }, { message: "the figure turns in the ball", timeout: 30_000 }).toBe(key.slice(1)); await asleep(page) }
 /** where a ball stands on the screen, the camera, and how wide the place's ball is */
