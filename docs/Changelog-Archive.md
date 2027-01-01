@@ -30768,6 +30768,6 @@ Tests: two claims about the lights became their opposite in `front-page-waits.sp
 
 **Left as it is, and measured.** What lands late can also add rows among the first eight. Over about 2,200 searches (the names in the app, their first words, first letters) the other names do that in 0 to 0.7 of 100, the Systems in 1 to 6 of 100, and nearly never is a row that was there put in another order. To keep every row in its place a System that fits best would have to stand under all the others until the next letter.
 
-**What it weighs.** The first download is 399,454 of 404,000 (356 B more).
+**What it weighs.** The first download is 399,456 of 404,000 (358 B more).
 
 Tests: `list-stands-still.spec.ts`, each file held and let go at the moment that is asked about, rows to the pixel at 320, 390 and 1440, by finger and by mouse; red before the change. Eight broken copies, `list-*`.
