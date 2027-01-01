@@ -23,7 +23,7 @@ const middle = async (page: Page) => { const b = (await page.locator(ROW).first(
 
 /** The search opened and "half guard" typed, the drawer come to rest. */
 async function search(page: Page, j: Journey, touch: boolean) {
-  await expect(page.locator(READY)).toBeVisible({ timeout: 45_000 })
+  await expect(page.locator(READY)).toBeVisible({ timeout: 45_000 }); await j.dismissReward() // on a phone the notice of the harness visitor's patch lies over the first row
   if (touch) { const b = (await page.locator(".ng-search").boundingBox())!; await page.touchscreen.tap(b.x + b.width / 2, b.y + b.height / 2) } else await j.clickByMouse(".ng-search", "the search icon")
   await expect(page.locator(".ng-explorer-search input")).toBeFocused(); await page.keyboard.type("half guard")
   await expect(page.locator(ROW).first()).toBeVisible({ timeout: 30_000 })
@@ -55,7 +55,7 @@ for (const [w, h, touch] of [[390, 691, true], [320, 568, true], [1440, 900, fal
     if (!touch) await page.mouse.move(...(await middle(page))) // a mouse that rests on the list does not keep the word from it
     go()
     await expect.poll(async () => [await fails(page, NAMES), await fails(page, SYSTEMS)], { message: "premise: neither came" }).toEqual([true, true])
-    await expect(more, "...and then that some are missing").toContainText("Some results missing"); await expect(more).toBeVisible(); expect(await places(page), "the failure moves no row").toEqual(was)
+    await expect(more, "...and then that some are missing").toContainText("Some missing"); await expect(more).toBeVisible(); expect(await places(page), "the failure moves no row").toEqual(was)
     const box = await page.evaluate((LIST) => { const e = document.querySelector(LIST + " [data-search-more]")!, r = e.querySelector("button")!.getBoundingClientRect(), l = document.querySelector(LIST)!.getBoundingClientRect(); return { in: r.left >= l.left && r.right <= l.right, x: r.left + r.width / 2, y: r.top + r.height / 2, tall: r.height } }, LIST)
     expect(box.in, "its Retry is whole in the list").toBe(true); well = true; const before = asked
     await press(page, [box.x, box.y]); await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [!!a._aliasesReady, !!a.systems?.length] }), { message: "one press brings both" }).toEqual([true, true])

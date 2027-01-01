@@ -15624,14 +15624,15 @@ class Component extends DCLogic {
       return;
     }
     // WHAT IS STILL ON ITS WAY IS SAID IN THE HEADING (v1.440.2), never on a line over the rows: as a file landed its line went, and every row moved up by
-    // 30 px under a finger on its way to one. The heading stands there anyway, and its height is its own word's: the other is taken out of it by its margin.
+    // 30 px under a finger on its way to one. The heading stands there anyway, and its height is its own word's: the other is taken out of it by its margin, and is
+    // short enough for one line at 320 wide ("Some results missing" took two, and the rows went down by 12 px).
     // With no result there is nothing to move, and the lines stay (above). e2e/journeys/list-stands-still.spec.ts
     const late = list.querySelectorAll(":scope > [data-alias-status], :scope > [data-systems-status]"), head = mk('<span style="font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#7b8aa8;font-weight:700;">' + rows.length + ' result' + (rows.length === 1 ? "" : "s") + '</span>', 12);
     if (late.length) {
       const more = document.createElement("span"), bad = this._aliasesFailed || this._systemsError;
       more.setAttribute("data-search-more", ""); more.setAttribute("role", "status");
-      more.style.cssText = "margin:-9px 0 -9px auto;font-size:12px;color:#9aa6bd;";
-      more.textContent = bad ? "Some results missing " : "Loading more…";
+      more.style.cssText = "margin:-9px 0 -9px auto;font-size:12px;white-space:nowrap;color:#9aa6bd;";
+      more.textContent = bad ? "Some missing " : "Loading more…";
       for (const line of late) { for (const a of ["data-alias-status", "data-systems-status"]) if (line.hasAttribute(a)) more.setAttribute(a, line.getAttribute(a)); line.remove(); }
       if (bad) {
         const again = document.createElement("button");

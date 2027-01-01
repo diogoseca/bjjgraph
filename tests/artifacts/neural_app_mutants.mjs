@@ -838,6 +838,8 @@ export const controls = [
     [['if(d.length){let k=document.createElement("span"),S=this._aliasesFailed||this._systemsError;', 'if(!1){let k=document.createElement("span"),S=this._aliasesFailed||this._systemsError;']], 'every row stands where it stood'],
   ['list-heading-grows', 'list-stands-still.spec.ts', '390: neither comes',
     [['margin:-9px 0 -9px auto;font-size:12px', 'margin:0 0 0 auto;font-size:12px']], 'the failure moves no row'],
+  ['list-heading-takes-two-lines', 'list-stands-still.spec.ts', '320: neither comes',
+    [['"Some missing "', '"Some results missing "'], ['font-size:12px;white-space:nowrap;color:#9aa6bd', 'font-size:12px;color:#9aa6bd']], 'the failure moves no row'],
   ['list-retry-names-only', 'list-stands-still.spec.ts', '390: neither comes',
     [['this._aliasesFailed=!1,this._systemsError&&this._ensureSystems(!0),a()', 'this._aliasesFailed=!1,a()']], 'one press brings both'],
   // v1.255.1: the dossier is retired; its close's one live line (the landing card's suppression lifted unless the tray holds it)
