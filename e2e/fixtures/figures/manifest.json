@@ -1,0 +1,62 @@
+{
+ "version": 1,
+ "about": "Which place has a figure, and its files. Paths are counted from the folder this file lies in. A place that is not named has none: the ball stays as it is.",
+ "how": {
+  "size": "dots along one edge of one side; every side is a square; pick the smallest size that is at least the ball's width in dots, else the largest",
+  "still": "one picture, side 0; it is shown first and it is all that less motion ever shows",
+  "ring": "ONE picture with all the sides: `columns` in a row, rows from the top, side 0 top left; side i lies at column i % columns, row floor(i / columns)",
+  "sides": "how many sides the ring has; side i is the figure turned on by i * 360 / sides degrees, and the last side is followed by side 0",
+  "round": "where the ball is: the circle that touches all four edges of a side; outside it every side is see-through",
+  "bytes": "[still, ring], so that a page can say what it is about to ask for"
+ },
+ "places": {
+  "Positions/Example-Place/Top": {
+   "sides": 120,
+   "columns": 12,
+   "sizes": [
+    {
+     "size": 128,
+     "still": "stand-in/stand-in-128.webp",
+     "ring": "stand-in/stand-in-128-120.webp",
+     "bytes": [
+      1882,
+      84512
+     ]
+    },
+    {
+     "size": 144,
+     "still": "stand-in/stand-in-144.webp",
+     "ring": "stand-in/stand-in-144-120.webp",
+     "bytes": [
+      2140,
+      93994
+     ]
+    }
+   ]
+  },
+  "Positions/Example-Place/Bottom": {
+   "sides": 120,
+   "columns": 12,
+   "sizes": [
+    {
+     "size": 128,
+     "still": "stand-in/stand-in-128.webp",
+     "ring": "stand-in/stand-in-128-120.webp",
+     "bytes": [
+      1882,
+      84512
+     ]
+    },
+    {
+     "size": 144,
+     "still": "stand-in/stand-in-144.webp",
+     "ring": "stand-in/stand-in-144-120.webp",
+     "bytes": [
+      2140,
+      93994
+     ]
+    }
+   ]
+  }
+ }
+}
