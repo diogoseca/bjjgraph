@@ -295,6 +295,10 @@ test.describe("a practice begun on the front page", () => {
   test("ITS WAY OUT: Back from the front page it leaves behind is one step off the site, however often it was opened, and the practice goes on where it was", async ({ page }) => {
     await open(page); await OUT["a practice"](page, true); const card = () => page.evaluate(() => { const s = (window as W).__neural._session; return s && [s.idx || 0, s.keys.length, s.czOpen ?? null].join() }), was = await card(); expect(was, "premise: a session").toBeTruthy()
     for (let i = 0; i < 2; i++) { await page.keyboard.press("Escape"); await stands(page); expect(await state(page)).toMatchObject({ path: "/", up: true }); if (!i) { await OUT["a practice"](page, true); await page.waitForTimeout(400); expect(await card(), "the practice goes on where it was").toBe(was) } }
+    // (today's session is begun from the sidebar, which gives a session left open its address back as it opens: that wrote over the mark of the second entry,
+    // so each practice left one more front page behind, and Back went from one to the next: v1.440.0)
+    expect(await page.evaluate(() => history.length), "two entries of the front page at the most, after the empty page the visit began on").toBe(3)
+    await tap(page, "[data-map-player]", true); await page.waitForTimeout(600); await page.keyboard.press("Escape"); await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "premise: the sidebar, looked at and shut" }).toBe(false); await stands(page)
     await page.waitForTimeout(500); await page.goBack({ waitUntil: "commit" }).catch(() => {}); await expect.poll(() => page.url(), { message: "one Back leaves the site" }).toBe("about:blank")
   })
 })

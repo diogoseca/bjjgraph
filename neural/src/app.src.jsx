@@ -4727,8 +4727,9 @@ class Component extends DCLogic {
       this.focusIdx = origin.node;
       this._putReaderAway("practice");   // the card's fold: its article stays away until you go somewhere else (v1.400.0, #48)
       // and the close's mark comes back with the address (BGCLOSE-R1, F2): the card's own replace (its place as the address,
-      // master-list.src.js `ngCardPage`, v1.400.0) is a new path, which drops `ngMap`, so the origin keeps it (v1.400.0)
-      this._writeUrl(origin.path, origin.mark ? { ngMap: true } : {}, true, origin.title);
+      // master-list.src.js `ngCardPage`, v1.400.0) is a new path, which drops `ngMap`, so the origin keeps it (v1.400.0). Where the entry is marked
+      // already, its own mark stays: the front page's second entry says 2 (opening.src.js), and the sidebar opened over it wrote 1 (v1.440.0)
+      this._writeUrl(origin.path, origin.mark ? { ngMap: globalThis.history?.state?.ngMap || true } : {}, true, origin.title);
       this.explorerListRef.current.scrollTop = origin.scroll;
       const focus = origin.focus?.isConnected ? origin.focus : this._goalSlab()?.querySelector('[data-b="due"]') || this.explorerListRef.current?.querySelector("[data-track]");
       focus?.focus({ preventScroll: true });
