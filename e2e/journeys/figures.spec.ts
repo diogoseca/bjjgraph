@@ -104,9 +104,13 @@ for (const s of [PHONE, PC]) test.describe(`${s.width}x${s.height}`, () => {
   })
 
   test("A TAP on the ball does what it did", async ({ page, context }) => {
-    const state = (p: Page) => p.evaluate(() => { const a = (window as W).__neural; return { path: location.pathname, at: a.focusIdx, seat: a.currentPos, paused: !!a.paused, page: !!a._pageOpen, cards: document.querySelectorAll("[data-tech]").length } })
-    const tap = async (p: Page) => { const q = await at(p); if (s.touch) await p.touchscreen.tap(q.x, q.y); else await p.mouse.click(q.x, q.y); await p.waitForTimeout(1200); await asleep(p); return state(p) }
-    const other = await context.newPage(); await open(other, { word: null }); const before = await state(other), today = await tap(other); await open(page); await turns(page); expect(await state(page), "premise: the same place before").toEqual(before); expect(await tap(page), "A TAP").toEqual(today)
+    // (a tap on the place you stand on opens its page anew, which may look just as before: so what the map asks of the app is written down as well)
+    const state = (p: Page) => p.evaluate(() => { const a = (window as W).__neural; return { path: location.pathname, at: a.focusIdx, seat: a.currentPos, paused: !!a.paused, cards: document.querySelectorAll("[data-tech]").length, calls: ((window as W).__calls || []).map(String) as string[] } })
+    const tap = async (p: Page) => {
+      await p.evaluate(() => { const w = window as W, a = w.__neural; w.__calls = []; for (const k of ["openDossier", "_tapBackground", "_closePage"]) { const own = a[k]; a[k] = function (...q: W[]) { w.__calls.push([k, ...q]); return own.apply(this, q) } } })
+      const q = await at(p); if (s.touch) await p.touchscreen.tap(q.x, q.y); else await p.mouse.click(q.x, q.y); await p.waitForTimeout(1200); await asleep(p); return state(p) }
+    const other = await context.newPage(); await open(other, { word: null }); const before = await state(other), today = await tap(other); expect(today.calls.length, "premise: a tap asks for something").toBeGreaterThan(0)
+    await open(page); await turns(page); expect(await state(page), "premise: the same place before").toEqual(before); expect(await tap(page), "A TAP").toEqual(today)
   })
 
   test("FAILS: whatever the store does, the map is the one without it, and nobody hears of it", async ({ page }) => {

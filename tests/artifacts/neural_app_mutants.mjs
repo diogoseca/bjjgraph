@@ -1777,7 +1777,7 @@ export const controls = [
   ['figure-painted-under-a-box', 'figures.spec.ts', '390x691 UNSEEN:',
     [['o.seen=lt(n,r,t)', 'o.seen=!0']], 'COVERED', null, 'figures.js'],
   ['figure-ring-in-less-motion', 'figures.spec.ts', '390x691 LESS MOTION:',
-    [['t.ring||t.asked||W()||', 't.ring||t.asked||'], ['if(W())return t.asked=!1,a.close();', '']], 'NO RING', null, 'figures.js'],
+    [['t.ring||t.asked||W()||', 't.ring||t.asked||'], ['if(W())return t.asked=!1,a.close();', ''], ['c?.ring&&W()&&(', '0&&(']], 'NO RING', null, 'figures.js'],
   // A place framed with its own moves (v1.439.0). Which framing names what, on every side of both rulesets, is tests/place_view.test.mjs, without a browser;
   // these aim at place-view.js, the late file, and at what the page does with it.
   ['place-name-stays-under-the-index', 'article-sections.spec.ts', 'current node stays where it is framed',
