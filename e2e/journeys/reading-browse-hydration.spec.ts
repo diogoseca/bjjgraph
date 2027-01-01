@@ -57,6 +57,7 @@ for (const width of [1440, 390]) for (const action of ['click', 'leave', 'press'
       if (await page.evaluate(() => (window as any).__neural._viewMode !== 'explore')) await j.clickByMouse('[data-view="explore"]', 'the Explore tab')
       await page.locator('.ng-explorer-search input').fill(action === 'leave' ? 'Rear' : 'Mount')
       await expect(page.locator(target)).toHaveCount(1)
+      await j.dismissReward() // at 390 the notice of the harness visitor's patch lies over the first row (y 82 to 184)
       await expect.poll(() => requests).toBe(1)
       // Isolate aliases: the other genuine index has already ingested and rendered.
       await page.waitForFunction(() => { const a = (window as any).__neural; return a.systems?.length > 0 && !a._systemsLoading })

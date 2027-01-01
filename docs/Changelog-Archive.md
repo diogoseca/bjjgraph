@@ -30759,3 +30759,15 @@ Tests: `front-page-waits.spec.ts` is rewritten for the count. Gone from it, beca
 **What it weighs.** `opening.js` 5,735 to 4,885 B: the later files' line goes down by 850 B to their exact use, 658,758; the first download stays at 399,098 of 404,000.
 
 Tests: two claims about the lights became their opposite in `front-page-waits.spec.ts` (NOTHING MOVES BUT THE COUNT: the map asleep under it, then, after a key and after a tap, nothing that moves, no frame, no timer); reduced motion and the early act keep all they said beside the lights. `opening-once.spec.ts` keeps its named place. One broken copy is out with its subject, two are in: the lights back, and a page at rest that comes back by a timer.
+
+## v1.440.2 — A list somebody is looking at stands still (1 Jan 2027)
+
+**What a player met.** Two ways for a press on a row of the sidebar's list to open nothing. A file that lands late draws the list again, and every row is a new element after it: the button went down on the old row and came up on the new one, which is no click. Most late files waited for the end of a press already; the curriculum did not, and neither did the word that the Systems had not come. And a search had a line over its results for each file still on its way ("Loading aliases…", "Loading systems…"): as the file landed its line went and every row moved up by 30 px, so a finger on its way to one came down beside it.
+
+**What is different.** Both wait for the end of a press now. They do not wait for a mouse that merely rests on the list: that one has pressed nothing, and the word that something is missing has to be seen. In a search, what is still on its way is said at the right of the heading that stands there anyway ("70 results · Loading more…"), and the heading keeps its height; when a file did not come it says "Some missing", with one Retry for both. With no result there is nothing to move, and the lines are as they were. Browsing had its line put under the tree in v1.198.3.
+
+**Left as it is, and measured.** What lands late can also add rows among the first eight. Over about 2,200 searches (the names in the app, their first words, first letters) the other names do that in 0 to 0.7 of 100, the Systems in 1 to 6 of 100, and nearly never is a row that was there put in another order. To keep every row in its place a System that fits best would have to stand under all the others until the next letter.
+
+**What it weighs.** The first download is 399,459 of 404,000 (361 B more).
+
+Tests: `list-stands-still.spec.ts`, each file held and let go at the moment that is asked about, rows to the pixel at 320, 390 and 1440, by finger and by mouse; red before the change. And the keys, while files are on their way, when some did not come and when all did: ↓ goes to the first row and Enter opens it (the first form of the heading had a mark that the keys walk, and took both). Nine broken copies, `list-*`. `reading-browse-hydration.spec.ts` puts the reward notice away first: the first row of a search stands 30 px higher while a file is out, at 390 where the notice lies.
