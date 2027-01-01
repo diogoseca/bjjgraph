@@ -59,7 +59,7 @@ const failed = new Set();
 
 export function installFigures(app, base) {
   if (app._figure || app.__ngDestroyed) return;
-  const { draw, _nodeHalfW: half, _pickAt: pick, _nameBlocks: blocks, nameFontPx: font } = app, S = app._figure = { key: null, still: false, ring: false, side: 0, grow: 0, held: false, seen: false, r: 0, painted: 0 };
+  const { draw, _nodeHalfW: half, _pickAt: pick, _nameBlocks: blocks, _liftNow: lift, pairMid: mid, nameFontPx: font } = app, S = app._figure = { key: null, still: false, ring: false, side: 0, grow: 0, held: false, seen: false, r: 0, painted: 0 };
   const el = document.createElement("canvas"), g = el.getContext("2d");
   // (pointer-events none: every press goes to the map, which is asked first whether it is the ball's, below)
   el.className = "ng-figure"; el.width = el.height = 1; el.setAttribute("aria-hidden", "true"); el.style.cssText = "position:absolute;left:0;top:0;border-radius:50%;pointer-events:none;visibility:hidden;transform-origin:0 0";
@@ -110,7 +110,17 @@ export function installFigures(app, base) {
   /** From afar the map is the one people know: no figure, and every ball its own size. */
   const near = () => Math.max(0, Math.min(1, (app.W / app.cam.vw - 1.2) / 0.3));
   /** What the ball is, in the map's own measure: a radius that makes it `R` px wide in half, as `draw()` draws it. */
-  const radius = () => { const t = today(ball), k = S.grow * (2 - S.grow) * near(); return k > 0 ? t + Math.max(0, big() - t) * k : 0; };
+  const part = () => S.grow * (2 - S.grow) * near(), radius = () => { const t = today(ball), k = part(); return k > 0 ? t + Math.max(0, big() - t) * k : 0; };
+  // ITS OTHER BALL STEPS ASIDE, by what the larger one needs and no more, straight away from it: on a phone the two stand 15 px apart, and under a ball of 64 nobody
+  // could see it, nor press it for the other side. Said through the frame's own lift, so that it is drawn, lined and pressed in one place; the middle of the two stays
+  // what it was (`pairMid`), for the camera goes by that, and the map does not move
+  let plain = null;
+  app._liftNow = () => {
+    plain = null; const ly = lift.call(app), q = ball && app.nodes[ball.pi], e = q && part(); if (!e) return ly;
+    const k = app.W / app.cam.vw, d = ly(q) - ly(ball), aside = Math.max(0, big() + half.call(app, q, k, app._nodeK, app._lodK, true) + 3 - Math.abs(d) * k) * e / k * (d < 0 ? -1 : 1);
+    plain = ly; return app._LY = (n) => n === q ? ly(n) + aside : ly(n);
+  };
+  app.pairMid = (n) => { const now = app._LY; if (plain) app._LY = plain; try { return mid.call(app, n); } finally { app._LY = now; } };
 
   // ───── the picture ─────
   const paint = () => {
@@ -157,7 +167,7 @@ export function installFigures(app, base) {
     const n = stands(), now = app.now, dt = Math.max(0, Math.min(0.05, now - then)); then = now; app._liftNow();
     if (at && at.n !== n) leave();
     if (n && !at) arrive(n);
-    if (at?.still && ball !== at.n) { ball = at.n; S.grow = 0; }
+    if (at?.still && ball !== at.n) { ball = at.n; S.grow = 0; slim = app.isMobile() && !fits(ball); }
     if (at?.ring && less()) { at.ring.close(); at.ring = null; at.asked = S.ring = false; fresh = true; hold = null; rest(); turn = 0; }
     if (ball) {
       const to = at?.still && at.n === ball ? 1 : 0;
@@ -181,7 +191,14 @@ export function installFigures(app, base) {
   // what is asked between two frames, and by the names within one: how wide the ball is
   app._nodeHalfW = (n, scale, k, q, bare) => { const R = !lent && n === ball ? radius() : 0, w = half.call(app, n, scale, k, q, bare); return Math.max(w, R); };
   // (the size of the name's letters is the place's own, as place-view.src.js has it)
-  app.nameFontPx = (n) => { if (!lent) return font.call(app, n); const q = lent[0], { r } = q; q.r = lent[1]; try { return font.call(app, n); } finally { q.r = r; } };
+  // THE PLACE'S NAME STAYS WHOLE: where a phone has no room for it beside the larger ball, on either side, its letters go down to the phone's smaller size as the ball
+  // grows. Asked once, as it begins to (`slim`), so that no drag changes them
+  let slim = false;
+  const fits = (n) => { const [x] = place(n), need = big() + 11 + 12 + app._labelWidthPx(n, font.call(app, n)); return x + need <= app.W || x - need >= 0; };
+  app.nameFontPx = (n) => {
+    const q = lent?.[0], r = q?.r; if (q) q.r = lent[1];
+    try { const px = font.call(app, n); return slim && n === ball ? px + (Math.min(px, app.NG_NAME_PX_NARROW) - px) * part() : px; } finally { if (q) q.r = r; }
+  };
   // (the small canvas lies over the map as the lights' does: no control, and no name keeps clear of its box)
   app._nameBlocks = () => { const q = blocks.call(app); return { ...q, blocks: q.blocks.filter((b) => b.el !== el) }; };
   // A PRESS ON THE BALL IS THE PLACE'S, all over it: the map looks no farther than 28 px from a ball's middle, and a press on this one's rim was one beside it
