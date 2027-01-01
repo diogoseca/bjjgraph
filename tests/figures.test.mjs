@@ -85,11 +85,94 @@ const where = (a, n) => { const k = a.W / a.cam.vw; return [(n.x - a.cam.cx) * k
 const LISTED = "manifest.json", STILL = "stand-in/stand-in-128.webp", RING = "stand-in/stand-in-128-120.webp";
 
 test("NOTHING IS ASKED FOR before a place is opened, nor for any other node; then the list, the still and the ring, one after the other", async () => {
-  const a = await app(); await run(a, 3); assert.deepEqual(world.asked, [], "THE WHOLE MAP asks for nothing");
-  const t = a.nodes.find((n) => n.ty === "transitions" && a.rsAllowsIdx(n.idx)); a.focusIdx = t.idx; await run(a, 2); assert.deepEqual(world.asked, [], "A MOVE asks for nothing");
-  const n = stand(a, PLACES[0]); a._afterStory = () => {}; await run(a, 2); assert.deepEqual(world.asked, [], "UNDER A STORY nothing"); a._afterStory = null;
-  for (let i = 0; i < 90; i++) { a.cam.cx += 0.5; await run(a, 1 / 60); } assert.deepEqual(world.asked, [], "WHILE THE CAMERA MOVES nothing"); stand(a, PLACES[0]);
-  await run(a, 0.4); assert.deepEqual(world.asked, [], "nor as it comes to rest"); await run(a, 0.3); assert.deepEqual(world.asked.slice(0, 2), [LISTED, STILL]); assert.ok(!world.asked.includes(RING), "THE RING WAITS for the ball that grows"); await run(a, 1);
+  const a = await app(); await run(a, 3, true, 20); assert.deepEqual(world.asked, [], "THE WHOLE MAP asks for nothing");
+  const t = a.nodes.find((n) => n.ty === "transitions" && a.rsAllowsIdx(n.idx)); a.focusIdx = t.idx; await run(a, 2, true, 20); assert.deepEqual(world.asked, [], "A MOVE asks for nothing");
+  const n = stand(a, PLACES[0]); a._afterStory = () => {}; await run(a, 2, true, 20); assert.deepEqual(world.asked, [], "UNDER A STORY nothing"); a._afterStory = null;
+  for (let i = 0; i < 30; i++) { a.cam.cx += 0.5; await run(a, 1 / 20, true, 20); } assert.deepEqual(world.asked, [], "WHILE THE CAMERA MOVES nothing"); stand(a, PLACES[0]);
+  await run(a, 0.4); assert.deepEqual(world.asked, [], "nor as it comes to rest"); await run(a, 0.3); assert.deepEqual(world.asked.slice(0, 2), [LISTED, STILL]); assert.ok(!world.asked.includes(RING), "THE RING WAITS for the ball that grows"); await run(a, 1, true, 20);
   assert.deepEqual(world.asked, [LISTED, STILL, RING]); assert.ok(a._figure.ring && a._figure.grow === 1); assert.ok(world.how.every((h) => h.priority === "low" && h.credentials === "omit" && h.redirect === "error"), "what matters least, without a name, and to no other address");
-  await run(a, 3); assert.equal(world.asked.length, 3, "ONCE"); stand(a, PLACES[2]); await run(a, 2); assert.deepEqual(world.asked.slice(3), [STILL, RING], "THE LIST once a visit"); assert.equal(n.r, graph.nodes[n.idx].r, "what was lent is given back");
+  await run(a, 3, true, 20); assert.equal(world.asked.length, 3, "ONCE"); stand(a, PLACES[2]); await run(a, 2, true, 20); assert.deepEqual(world.asked.slice(3), [STILL, RING], "THE LIST once a visit"); assert.equal(n.r, graph.nodes[n.idx].r, "what was lent is given back");
+});
+
+const drawn = async (o, key = PLACES[0], s = 2) => { const log = [], a = await app({ ...o, log }); stand(a, key); const out = []; for (let i = 0; i < s * 10; i++) { log.length = 0; await run(a, 0.1, true, 10); out.push(JSON.stringify(log)); } return { a, out }; };
+const never = () => new Promise(() => {}), json = (j) => async (f) => f === LISTED ? { ok: true, json: async () => j } : good(f);
+const FAILS = {
+  "NO STORE": async () => { throw new TypeError("Failed to fetch"); }, "A STORE THAT ANSWERS 404": async (f) => ({ ...await good(f), ok: false, status: 404 }), "A SLOW ONE": never,
+  "A BROKEN LIST": async () => ({ ok: true, json: async () => JSON.parse("{") }), "A LIST OF ANOTHER VERSION": json({ version: 2, places: LIST.places }), "A PLACE THAT IS NOT IN IT": json({ version: 1, places: { [PLACES[2]]: LIST.places[PLACES[2]] } }),
+  "A PICTURE THAT DOES NOT COME": async (f) => f === LISTED ? good(f) : { ...await good(f), ok: false, status: 404 }, "A PICTURE THAT IS NONE": async (f) => f === LISTED ? good(f) : { ok: true, blob: async () => ({}) }, "A PICTURE OF ANOTHER SIZE": async (f) => f === LISTED ? good(f) : { ok: true, blob: async () => ({ w: 300, h: 300 }) },
+};
+test("EVERY WAY TO FAIL IS TODAY'S MAP, line for line, in every frame, without a word and without a second try", async () => {
+  const today = (await drawn({ install: false })).out, said = [], { error, warn } = console; assert.ok(today[5].length > 5000, "premise: a whole map is drawn"); const lost = (e) => said.push("unhandled: " + e); process.on("unhandledRejection", lost); console.error = console.warn = (...a) => said.push(a.join(" "));
+  try {
+    for (const [how, answer] of Object.entries(FAILS)) {
+      const { a, out } = await drawn({ answer }); const i = out.findIndex((q, i) => q !== today[i]); assert.equal(i, -1, how + ": another picture, from frame " + i); assert.equal(a._figure.grow, 0, how); assert.equal(world.small.style.visibility, "hidden", how);
+      const asked = world.asked.length; assert.ok(asked >= 1 && asked <= 2, `${how}: asked ${world.asked}`); await run(a, 1, true, 10); assert.equal(world.asked.length, asked, how + ": NO SECOND TRY"); assert.equal(world.open.size, 0, how + ": nothing stays open");
+    }
+    assert.deepEqual(said, [], "NOT A WORD");
+  } finally { console.error = error; console.warn = warn; process.off("unhandledRejection", lost); }
+});
+test("A RING THAT DOES NOT COME leaves the still figure standing, and no finger turns it", async () => {
+  const a = await app({ answer: async (f) => f === RING ? { ok: false, status: 500 } : good(f) }), n = stand(a, PLACES[0]); await run(a, 3, true, 20);
+  assert.deepEqual([a._figure.still, a._figure.ring, a._figure.grow], [true, false, 1]); assert.deepEqual(world.asked, [LISTED, STILL, RING]); press("pointerdown", ...where(a, n)); assert.equal(a._figure.held, false); assert.ok(press("pointermove", where(a, n)[0] + 30, where(a, n)[1]), "the map hears the drag");
+});
+test("THE BALL GROWS WITH ITS FIGURE, its middle where it was; the other one steps aside, the camera does not hear of it, and all of it goes back", async () => {
+  for (const [size, half] of [[[390, 691], NG_FIGURE_HALF[0]], [[1440, 900], NG_FIGURE_HALF[1]]]) {
+    let free; const a = await app({ size, answer: async (f) => { if (f === STILL || /144\.webp/.test(f)) await new Promise((r) => free = r); return good(f); } }), n = stand(a, PLACES[0]), p = a.nodes[n.pi], wide = (q = n) => a._nodeHalfW(q, a.W / a.cam.vw, a._nodeK, a._lodK, true), at = (q) => where(a, q);
+    await run(a, 1.5, true, 20); const was = { w: wide(), n: at(n), p: at(p), mid: a.pairMid(n), goes: a.rollCamTarget(a.pairMid(n), false, n.idx), near: a._pickAt(...at(n).map((v, i) => v + 29 * (1 - i))) }; assert.ok(was.w < 20, "AS IT WAS until its figure is there"); assert.equal(was.near[0] === n.idx, false, "premise: 29 px beside the middle was no press on it");
+    free(); await settle(); const way = []; for (let i = 0; i < 20; i++) { await run(a, 1 / 60); way.push(a._figure.r); } assert.ok(way.filter((r) => r > was.w * 1.28 + 1 && r < half - 1).length > 5, "SOFTLY: " + way.map((r) => r.toFixed(1))); assert.ok(way.every((r, i) => !i || r >= way[i - 1] - 1e-9));
+    assert.ok(Math.abs(a._figure.r - half) < 1e-6, "as wide as it is meant to be"); assert.ok(Math.abs(wide() - half) < 1e-6, "and the names know it"); assert.deepEqual(at(n), was.n, "its middle"); assert.deepEqual(a.pairMid(n), was.mid, "THE CAMERA'S POINT"); assert.deepEqual(a.rollCamTarget(a.pairMid(n), false, n.idx), was.goes, "and where it goes");
+    const d = Math.hypot(at(p)[0] - at(n)[0], at(p)[1] - at(n)[1]); assert.ok(d - half - wide(p) > 2.9, "ASIDE: the other ball stands clear of it"); assert.equal(a._pickAt(...at(p))[0], p.idx, "and is pressed there"); assert.equal(a._pickAt(at(n)[0] + half - 1, at(n)[1])[0], n.idx, "a press on its rim is the place's"); assert.equal(world.small.width, half * 4, "a dot for a dot");
+    a.pulse = { path: [n.idx, a.optionIdxs[0]], seg: 0, t: 0, dur: 9, t0: a.now }; await run(a, 1 / 60); assert.ok(a._figure.r > half * 0.7, "going back softly"); await run(a, 0.5); assert.deepEqual([a._figure.r, a._figure.grow, wide(), at(p)], [0, 0, was.w, was.p], "AS IT WAS when a move has begun"); assert.equal(world.small.style.visibility, "hidden");
+  }
+});
+test("THE PLACE'S NAME IS WHOLE beside the larger ball on a phone", async () => {
+  let asked = 0; for (const key of ["Positions/Feet-on-Hips-Guard/Bottom", "Positions/Williams-Guard/Top", "Positions/Inside-Sankaku/Top"]) {
+    LIST.places[key] = LIST.places[PLACES[0]]; const log = [], a = await app({ log }), n = stand(a, key), name = a.graphName(n), whole = () => log.some((l) => l[0] === "fillText" && l[1] === name); await run(a, 0.3, true, 10); assert.ok(whole(), "premise: whole before"); await run(a, 2.5, true, 20); log.length = 0; await run(a, 0.1, true, 10); assert.equal(a._figure.grow, 1); assert.ok(whole(), "WHOLE: " + name + ", not " + log.filter((l) => /…/.test(l[1])).map((l) => l[1])); asked++; delete LIST.places[key];
+  } assert.equal(asked, 3);
+});
+test("LESS MOTION: the still and nothing else, at once as wide as it is, and the finger is the map's", async () => {
+  const a = await app({ less: true }), n = stand(a, PLACES[0]); await run(a, 4, true, 20); assert.deepEqual(world.asked, [LISTED, STILL], "NO RING"); assert.equal(a._figure.grow, 1); const k = a._figure.painted; await run(a, 3, true, 20); assert.equal(a._figure.painted, k, "STILL: painted once");
+  press("pointerdown", ...where(a, n)); assert.equal(a._figure.held, false); press("pointerup", ...where(a, n)); world.less = false; await run(a, 2, true, 20); assert.ok(a._figure.ring, "asked for otherwise, it turns"); world.less = true; await run(a, 0.1); assert.equal(a._figure.ring, false); assert.equal([...world.open].filter((p) => p.width > 200).length, 0, "and stands again, its ring given back"); assert.equal(a._figure.grow, 1);
+});
+test("IT TURNS BY ITSELF while the map sleeps: a round in twenty seconds, some twenty pictures a second, one side fading into the next", async () => {
+  const a = await app(); stand(a, PLACES[0]); await run(a, 3, true, 20); assert.ok(a._figure.ring); const s0 = a._figure.side, k0 = a._figure.painted, woke = world.woke.length; world.ink.length = 0; await run(a, 5, false);
+  const went = (a._figure.side - s0 + 120) % 120; assert.ok(Math.abs(went - 30) < 1, "A QUARTER in five seconds: " + went); const n = a._figure.painted - k0; assert.ok(n > 80 && n < 130, "pictures in five seconds: " + n); assert.equal(world.woke.length, woke, "THE MAP IS NOT WOKEN");
+  // the strengths of the two sides make one, in every picture of them
+  const q = []; let now = 1; for (const [op, v] of world.ink) { if (op === "clearRect") q.push([]); else if (op === "globalAlpha") now = v; else if (op === "drawImage" && q.length) q.at(-1).push(now); } assert.ok(q.length > 80 && q.every((v) => v.length && v.length < 3 && Math.abs(v.reduce((x, y) => x + y, 0) - 1) < 1e-9), "ONE STRENGTH"); assert.ok(q.some((v) => v.length === 2 && v[1] > 0.3 && v[1] < 0.7), "premise: seen between two sides");
+});
+test("A FINGER ON THE BALL turns it by what it is dragged, the map hears none of it; let go it runs on a little; beside the ball, and for a tap, the map has its own", async () => {
+  const a = await app(), n = stand(a, PLACES[0]); await run(a, 3, true, 20); const [x, y] = where(a, n), R = a._figure.r, F = a._figure;
+  assert.ok(press("pointerdown", x + 5, y + 3), "the map hears the press, for it may be a tap"); assert.ok(F.held); const from = F.side; assert.equal(from % 1, 0, "one whole side under a finger"); await run(a, 1, false); assert.equal(F.side, from, "HELD, it stands"); assert.equal(press("pointermove", x + 7, y + 3), false, "no move of it is the map's"); assert.equal(world.let, 0, "a tap may still tremble");
+  for (let i = 1; i <= 8; i++) { assert.equal(press("pointermove", x + 5 + 4 * i, y + 3 + i), false, "THE MAP HEARS NO DRAG"); await run(a, 1 / 60, false); } assert.equal(world.let, 1, "the map let go of it, once"); assert.equal((F.side - from + 120) % 120, 32 / (2 * R) * 60, "BY ITS WIDTH: half a ball, a quarter round");
+  const at = F.side; press("pointerup", x + 37, y + 11); assert.equal(F.held, false); await run(a, 0.25, false); const on = (F.side - at + 120) % 120; assert.ok(on > 8, "IT RUNS ON: " + on); await run(a, 4, false); const s = F.side; await run(a, 1, false); assert.ok(Math.abs((F.side - s + 120) % 120 - 6) < 0.5, "and turns by itself again");
+  // a tap; a finger that rested before it was lifted; beside the ball; the other button
+  press("pointerdown", x, y); press("pointermove", x + 2, y + 1); assert.ok(press("pointerup", x + 2, y + 1), "A TAP is the map's"); assert.equal(world.let, 1);
+  press("pointerdown", x, y); for (let i = 1; i <= 6; i++) { press("pointermove", x + 5 * i, y); await run(a, 1 / 60, false); } await run(a, 0.3, false); const held = F.side; press("pointerup", x + 30, y); await run(a, 0.1, false); assert.ok((F.side - held + 120) % 120 < 0.5, "rested, it is not thrown"); await run(a, 1, false);
+  for (const [dx, o, what] of [[R + 2, {}, "BESIDE THE BALL"], [0, { button: 2 }, "the other button"]]) { press("pointerdown", x + dx, y, o); assert.equal(F.held, false, what); assert.ok(press("pointermove", x + dx + 40, y), what + ": the map drags"); press("pointerup", x + dx + 40, y); }
+  // a second finger is a pinch, and the map gets both
+  press("pointerdown", x, y); press("pointermove", x + 20, y); assert.ok(press("pointerdown", x + 90, y, { pointerId: 2, isPrimary: false })); assert.equal(F.held, false, "A PINCH"); assert.deepEqual(world.back.map((e) => [e.pointerId, e.clientX]), [[1, x + 20]], "the first finger handed back where it is"); assert.ok(press("pointermove", x + 25, y), "and heard by the map");
+});
+test("ONE RING AT MOST: leaving gives it back at once, also one that is still on its way or being opened", async () => {
+  const a = await app(), rings = () => [...world.open].filter((p) => p.width > 200).length; for (const k of [0, 2, 1, 0]) { stand(a, PLACES[k]); await run(a, 2.5, true, 20); assert.ok(a._figure.ring, "premise: it came"); assert.equal(world.open.size, 2, "its still and its ring"); } assert.equal(world.most, 1, "NEVER TWO"); a.focusIdx = -1; await run(a, 1 / 60); assert.equal(world.open.size, 0, "GIVEN BACK in the next frame");
+  let free; const slow = await app({ answer: async (f, s) => { if (f === RING) { world.signal = s; await new Promise((r) => free = r); } return good(f); } }); stand(slow, PLACES[0]); await run(slow, 2, true, 20); assert.ok(free, "premise: on its way"); slow.focusIdx = -1; await run(slow, 1 / 60); assert.ok(world.signal.aborted, "ON ITS WAY: called off"); free(); await settle(); assert.equal(rings(), 0);
+  let opened; const b = await app({ answer: async (f) => { if (f === RING) world.opens = new Promise((r) => opened = r); return good(f); } }); stand(b, PLACES[0]); await run(b, 2, true, 20); assert.ok(opened && !b._figure.ring && world.open.size === 1, "premise: come, and not open yet"); b.focusIdx = -1; await run(b, 1 / 60); opened(); await settle(); assert.deepEqual([world.open.size, b._figure.ring], [0, false], "BEING OPENED: closed as it comes");
+  const c = await app(); stand(c, PLACES[0]); await run(c, 2.5, true, 20); assert.equal(world.open.size, 2); c._life.abort(); assert.equal(world.open.size, 0, "THE APP GONE"); assert.ok(world.small.gone);
+});
+test("NOT FOR A MAP THAT SPEAKS OF SOMETHING ELSE: a catch, a film, a round's end, a lit page, a session", async () => {
+  const a = await app(); stand(a, PLACES[0]); await run(a, 2.5, true, 20); let n = 0; for (const [k, v] of Object.entries({ _dangerSet: new Set([1]), _replay: {}, endZoom: 1, _focusIdxSet: new Set([3]), _sessionNodes: [3] })) { const was = a[k]; try { a[k] = v; await run(a, 1 / 60); } catch { /* (the map itself may want more of a state than its name) */ } assert.equal(world.open.size, 0, k); a[k] = was; await run(a, 2.5, true, 20); assert.ok(a._figure.ring, "and back after " + k); n++; } assert.equal(n, 5);
+});
+test("NOTHING IS PAINTED THAT NOBODY SEES: a hidden page, the article or a box over the ball; part of it seen is seen", async () => {
+  const a = await app(), n = stand(a, PLACES[0]); await run(a, 3, true, 20); const [x, y] = where(a, n), R = a._figure.r, still = async (what) => { const k = a._figure.painted; await run(a, 2, false); assert.equal(a._figure.painted, k, what); assert.deepEqual([clock.raf.length, clock.q.length], [0, 0], what + ": NO FRAME ASKED FOR"); }, goes = async (what) => { await run(a, 1 / 60); const k = a._figure.painted; await run(a, 1, false); assert.ok(a._figure.painted > k + 10, what); };
+  await goes("premise: it turns"); world.over = () => ({}); await run(a, 1 / 60); await still("COVERED"); world.over = (px, py) => py > y - R * 0.4 ? {} : null; await goes("its upper part is seen"); world.over = () => null;
+  a._playConfirmClose = () => {}; await run(a, 1 / 60); await still("UNDER A BOX"); a._playConfirmClose = null; await goes("and on"); document.hidden = true; document.dispatchEvent(new Event("visibilitychange")); await still("THE PAGE HIDDEN"); document.hidden = false; document.dispatchEvent(new Event("visibilitychange")); await goes("and on again");
+  a.cam.cx += a.cam.vw * 2; world.over = (px) => px < 0 || px > a.W ? {} : null; await run(a, 1 / 60); await still("OUT OF THE PICTURE");
+});
+test("FROM AFAR it is the map one knows", async () => { const a = await app(), n = stand(a, PLACES[0]); await run(a, 2.5, true, 20); a.cam.vw = a.graphW; await run(a, 1 / 60); assert.equal(a._figure.r, 0); assert.ok(a._nodeHalfW(n, a.W / a.cam.vw, a._nodeK, a._lodK, true) < NG_FIGURE_HALF[0] / 2); });
+test("THE FILE ITSELF is asked for only where the store has an address, and only once a place is stood on with its hand", async () => {
+  const visitAt = async (href) => { globalThis.location = { href }; try { const a = await app({ install: false }); a.files = []; a._appAsset = (f) => (a.files.push(f), "data:text/javascript," + encodeURIComponent("export const installFigures = (app, base) => { app.base = base; }")); return a; } finally { delete globalThis.location; } };
+  const none = await visitAt("http://box:9214/Positions/Mount/Top"); stand(none, PLACES[0]); await run(none, 6, true, 10); assert.deepEqual(none.files, [], "EMPTY: never");
+  const foreign = await visitAt("http://box:9214/Positions/Mount/Top?figures=https://evil.example/f/"); stand(foreign, PLACES[0]); await run(foreign, 6, true, 10); assert.deepEqual(foreign.files, [], "FOREIGN: never");
+  const a = await visitAt("http://box:9214/?figures=http://box:9300/f/"); await run(a, 2, true, 10); assert.deepEqual(a.files, [], "ON THE WHOLE MAP: not yet"); a._afterStory = () => {}; stand(a, PLACES[0]); await run(a, 1, true, 10); assert.deepEqual(a.files, [], "UNDER A STORY: not yet"); a._afterStory = null;
+  a._firstHandDone = false; await run(a, 1, true, 10); assert.deepEqual(a.files, [], "BEFORE THE HAND LIES: not yet"); a._firstHandDone = true; await run(a, 2, true, 10); assert.deepEqual(a.files, ["figures.js"], "ONCE"); assert.equal(a.base, "http://box:9300/f/");
+  const late = await visitAt("http://box:9214/?figures=http://box:9300/f/"); late._firstHandDone = false; stand(late, PLACES[0]); await run(late, 5, true, 10); assert.deepEqual(late.files, ["figures.js"], "a place without a hand: after four seconds");
 });
