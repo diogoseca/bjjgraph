@@ -825,6 +825,21 @@ export const controls = [
     [['for(let s of t)this._afterPress(s)', 'for(let s of t);']], 'a family alias finds its site'],
   ['alias-retry-dead', 'alias-search.spec.ts', 'explicit Retry recovers',
     [['{this._aliasesFailed=!1,t()}', '{t()}']], 'Kosoto Gari'],
+  // v1.440.2: a list somebody is looking at stands still
+  ['list-curriculum-under-a-press', 'list-stands-still.spec.ts', 'the curriculum comes: the row opens',
+    [['this._afterPress(()=>{this.deckShown&&this._renderPaneBody()},!0),this._refreshChallengeEvidence()', 'this.deckShown&&this._renderPaneBody(),this._refreshChallengeEvidence()']], 'the press still opens its row'],
+  ['list-failure-under-a-press', 'list-stands-still.spec.ts', 'the Systems do not come: the row opens',
+    [['this._systemsError=!0,this._afterPress(()=>{this.deckShown&&this._viewMode==="explore"&&this._renderPaneBody()},!0)', 'this._systemsError=!0,this.deckShown&&this._viewMode==="explore"&&this._renderPaneBody()']], 'the press still opens its row'],
+  ['list-failure-waits-for-the-mouse', 'list-stands-still.spec.ts', '1440: neither comes',
+    [['s&&!e&&!this._paneHoverTouch&&s.matches(":hover")', 's&&!this._paneHoverTouch&&s.matches(":hover")']], 'that some are missing'],
+  ['list-line-over-the-rows-names', 'list-stands-still.spec.ts', '390: the other names land',
+    [['if(d.length){let k=document.createElement("span"),S=this._aliasesFailed||this._systemsError;', 'if(!1){let k=document.createElement("span"),S=this._aliasesFailed||this._systemsError;']], 'every row stands where it stood'],
+  ['list-line-over-the-rows-systems', 'list-stands-still.spec.ts', '1440: the Systems land',
+    [['if(d.length){let k=document.createElement("span"),S=this._aliasesFailed||this._systemsError;', 'if(!1){let k=document.createElement("span"),S=this._aliasesFailed||this._systemsError;']], 'every row stands where it stood'],
+  ['list-heading-grows', 'list-stands-still.spec.ts', '390: neither comes',
+    [['margin:-9px 0 -9px auto;font-size:12px', 'margin:0 0 0 auto;font-size:12px']], 'the failure moves no row'],
+  ['list-retry-names-only', 'list-stands-still.spec.ts', '390: neither comes',
+    [['this._aliasesFailed=!1,this._systemsError&&this._ensureSystems(!0),a()', 'this._aliasesFailed=!1,a()']], 'one press brings both'],
   // v1.255.1: the dossier is retired; its close's one live line (the landing card's suppression lifted unless the tray holds it)
   // moved into _tapBackground. NOT KILLED, recorded (both rows): EQUIVALENT, as expected: only _suppressTray and the fresh-card
   // rule suppress the card, both while _traySup is true, when this line does not run. Kept as the record, not as coverage.

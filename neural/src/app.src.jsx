@@ -5260,7 +5260,7 @@ class Component extends DCLogic {
     note.textContent = this._aliasesFailed ? "Alias search unavailable. Names still work. " : "Loading aliases…";
     host.appendChild(note);
     if (!this._aliasReaders) this._aliasReaders = new Map();
-    this._aliasReaders.set(host, () => { if (note.isConnected && active()) refresh(); });
+    this._aliasReaders.set(host, () => { if (host.querySelector("[data-alias-status]") && active()) refresh(); });   // the line, or a search's heading
     if (this._aliasesFailed) {
       const retry = document.createElement("button");
       retry.type = "button"; retry.textContent = "Retry"; retry.setAttribute("data-alias-retry", "");
@@ -5291,7 +5291,7 @@ class Component extends DCLogic {
     }).catch(() => {
       if (!this.__ngDestroyed) {
         this._systemsError = true;
-        if (this.deckShown && this._viewMode === "explore") this._renderPaneBody();
+        this._afterPress(() => { if (this.deckShown && this._viewMode === "explore") this._renderPaneBody(); }, true);
       }
       return [];
     }).finally(() => { this._systemsLoading = false; });
@@ -5384,10 +5384,11 @@ class Component extends DCLogic {
   // included. The hold now applies only while the pointer that last entered the drawer can hover; a
   // finger is still covered by `_panePress` above, which owes its jobs until the tap's click lands.
   // Pinned by e2e/journeys/practice-tap-plan.spec.ts (a tap and a click must give the same plan).
-  _afterPress(job) {
+  // `pressOnly`: a mouse that merely rests on the list does not hold it (v1.440.2). For a change that must be seen now: a file that did not come, and its Retry.
+  _afterPress(job, pressOnly) {
     const list = this.explorerListRef && this.explorerListRef.current;
     if (this._panePress) (this._paneOwed || (this._paneOwed = [])).push(() => this._keepsFocus(list, job));
-    else if (list && !this._paneHoverTouch && list.matches(":hover"))
+    else if (list && !pressOnly && !this._paneHoverTouch && list.matches(":hover"))
       list.addEventListener("pointerleave", () => this._afterPress(job), { once: true });
     else this._keepsFocus(list, job);
   }
@@ -10145,7 +10146,9 @@ class Component extends DCLogic {
       this.set("challengeView", migrated);
     }
     this.styleViewToggle();
-    if (this.deckShown) this._renderPaneBody();
+    // after a press, as the other late files: every row is a new element after it, and a button that goes down on the old one and comes up on the new one
+    // is no click (v1.440.2; e2e/journeys/list-stands-still.spec.ts). Not after a hover: the toggle above may have changed the view already
+    this._afterPress(() => { if (this.deckShown) this._renderPaneBody(); }, true);
     this._refreshChallengeEvidence();
     // THE CURRICULUM'S ARRIVAL IS A KNOWLEDGE CHANGE (v1.215.6, gen triage). It carries the score
     // weights, and `gameScore()` memoises per `_stageVer`: when the deck manifest landed first, its
@@ -15620,7 +15623,26 @@ class Component extends DCLogic {
       if (this._aliasesReady) list.appendChild(mk('<span style="font-size:12.5px;color:#7e8aa3;padding:8px 0;">No techniques match “' + this.escHTML(raw.trim()) + '”</span>', 12));
       return;
     }
-    list.appendChild(mk('<span style="font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#7b8aa8;font-weight:700;">' + rows.length + ' result' + (rows.length === 1 ? "" : "s") + '</span>', 12));
+    // WHAT IS STILL ON ITS WAY IS SAID IN THE HEADING (v1.440.2), never on a line over the rows: as a file landed its line went, and every row moved up by
+    // 30 px under a finger on its way to one. The heading stands there anyway, and its height is its own word's: the other is taken out of it by its margin.
+    // With no result there is nothing to move, and the lines stay (above). e2e/journeys/list-stands-still.spec.ts
+    const late = list.querySelectorAll(":scope > [data-alias-status], :scope > [data-systems-status]"), head = mk('<span style="font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#7b8aa8;font-weight:700;">' + rows.length + ' result' + (rows.length === 1 ? "" : "s") + '</span>', 12);
+    if (late.length) {
+      const more = document.createElement("span"), bad = this._aliasesFailed || this._systemsError;
+      more.setAttribute("data-search-more", ""); more.setAttribute("role", "status");
+      more.style.cssText = "margin:-9px 0 -9px auto;font-size:12px;color:#9aa6bd;";
+      more.textContent = bad ? "Some results missing " : "Loading more…";
+      for (const line of late) { for (const a of ["data-alias-status", "data-systems-status"]) if (line.hasAttribute(a)) more.setAttribute(a, line.getAttribute(a)); line.remove(); }
+      if (bad) {
+        const again = document.createElement("button");
+        again.type = "button"; again.textContent = "Retry"; again.setAttribute("data-alias-retry", "");
+        again.style.cssText = "font:inherit;color:inherit;background:none;border:0;padding:7px 0 7px 10px;text-decoration:underline;cursor:pointer;";
+        again.addEventListener("click", () => { this._aliasesFailed = false; if (this._systemsError) this._ensureSystems(true); rerender(); });
+        more.appendChild(again);
+      }
+      head.appendChild(more);
+    }
+    list.appendChild(head);
     // BLOCKS: one per result in rank order (a family and its open starts are one block); each appends its rows and
     // returns how many it appended, so the page counts ROWS drawn, not results.
     const famOf = (r) => { if (!r.n || r.n.ty !== "submissions") return null; const p = r.n.id.split("/"); return p.length === 3 ? p[1] : null; };
