@@ -77,7 +77,7 @@ const busy = (app) => !!(app._refPage || app._sharedIncoming || app._staged != n
  *  choose its first place: that is when the group is drawn, in every group alike. The opening is then held, the whole map standing, until the
  *  story's file has run, and for `LATE` at the most: by the clock, not by frames, which come seldom where a machine is slow. A wait one
  *  can notice has a word on the map. A file later than that has lost its visit: it is told as `late`, in its own group, and the opening goes on.
- *  WHOM NO STORY IS MEANT FOR gets the map at rest and its button (v1.437.0, opening.src.js), asked for from here. The group `today` is drawn at the
+ *  WHOM NO STORY IS MEANT FOR gets the map at rest and its count (v1.437.0, opening.src.js), asked for from here. The group `today` is drawn at the
  *  moment it always was: that file says when the app would have chosen its first place. Where it does not come, all goes on as before it. */
 export async function ngFront(app) {
   const line = el("p", "", "Setting up your first roll\u2026"), look = new URLSearchParams(location.search).get("onboarding");

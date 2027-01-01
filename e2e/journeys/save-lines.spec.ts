@@ -352,7 +352,7 @@ for (const v of VIEWS) test(`✕ (${v.name}): a line's ✕ hides it for a week; 
 })
 
 // THE FOOT STAYS ON MASTER THE GAME'S PAGE (v1.401.0), ITS LINE DOES NOT (challenge-ui.css): a drawer opened straight onto that
-// page, by the map's play, must not spend a line there that nobody sees (the independent reader of v1.401.0, finding 3: the
+// page (until v1.440.0 by the map's small play; now by the player and the goal slab, pressed one after the other) must not spend a line there that nobody sees (the independent reader of v1.401.0, finding 3: the
 // badge's line was placed hidden, its day marked and `neural_save_line_shown` sent, and the list showed none that day). The
 // badge's line went with UXLAB #81 (v1.401.0 here); restated on the belt's (8 Dec). Master the game draws its own belt row on
 // top of its card (PUX1), so there the belt's line stands under that row, seen, and the foot is not where it goes; the day it
@@ -367,7 +367,8 @@ for (const v of VIEWS) test(`foot (${v.name}): a drawer opened straight into Mas
   await page.exposeFunction("__lineShown", (line: string) => { shown.push(line) })
   await page.evaluate(() => { const a = (window as W).__neural, track = a.track.bind(a); a.track = (n: string, p: W) => { if (n === "neural_save_line_shown") (window as W).__lineShown(p.line); return track(n, p) } })
   expect(await page.evaluate(() => (window as W).__neural._saveLater()), "premise: his first day, the belt's").toBe(false)
-  await press(page, "[data-map-play]", "the map's play", v.touch)
+  await press(page, "[data-map-player]", "the map's player", v.touch)
+  await press(page, '[data-goal-slab] [data-b="due"]', "the goal, which opens Master the game", v.touch)
   await expect(page.locator("[data-practice-page]"), "the drawer opens on Master the game's page").toHaveCount(1)
   await expect(page.locator(".ng-acctwrap"), "premise: the foot is on screen there (v1.401.0)").toBeVisible()
   await expect(page.locator(".ngAcctChip .ng-you-av"), "premise: his number is in").toHaveAttribute("data-belt-state", "ok", { timeout: 30_000 })

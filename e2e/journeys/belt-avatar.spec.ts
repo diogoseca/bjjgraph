@@ -8,8 +8,8 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  *
  * What a player sees and what a press does, on the served build at 1440x900 by mouse:
  *   1. THE PLAYER OPENS THE SIDEBAR: the belted avatar in the map's bottom-left corner sits on the very spot of the drawer
- *      foot's own avatar, and a press on it opens the drawer on its list; the play above it sits at the foot's play's height.
- *   2. THE PLAY OPENS MASTER THE GAME: a press on the map's play opens today's session in the drawer.
+ *      foot's own avatar, and a press on it opens the drawer on its list; it stands there alone (the small play above it went in v1.440.0).
+ *   2. TODAY'S SESSION IS ONE PRESS BEHIND IT: in the drawer it opens, the goal slab opens Master the game.
  *   3. THE SLAB SAYS A REAL PRACTICE COUNT: a card answered and graded in Master the game, by presses, moves the goal slab's
  *      "n of 20" by one, read against `practiceToday()`; while practising the slab says "n of 20 a day" and, once the number
  *      is in and 20 things are held, the days to the next step (v1.413.0: the answers the step needs, at the player's pace,
@@ -32,7 +32,6 @@ import { beforeNeuralAuthNavigate, signInNeuralAuthSDK, waitNeuralAuthOwner } fr
  * Red-proof (each applied to the source, rebuilt, this file run, restored; all five RED at the test named, 4 Dec 2026, on a
  * build where this file is green; recorded in the archive entry, v1.401.0):
  *   E1 the player's press handler emptied (`_mapPlayer`)              → "the player opens the sidebar"
- *   E2 the play's press guard dropped (§6.1: the press reaches the map) → "the play opens Master the game"
  *   E3 the map avatar's top token off by 4 px (helmet.html)            → "on the very spot of the foot's avatar"
  *   E4 `_paintGoal` counts `this.cardsToday` (the day's first credits)  → "the slab says a real practice count"
  *   E5 `_paintYou` skips the map's avatar                              → "both avatars wear it"
@@ -129,17 +128,18 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   await expect(page.locator("[data-map-player]"), "the player holds the map's corner").toBeVisible()
   const shut = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
-    // the reading index's seam (v1.401.0): the corner's box, the player's, carries `data-map-foot`, holding the play and the avatar.
+    // the reading index's seam (v1.401.0): the corner's box, the player's, carries `data-map-foot`, holding the avatar.
     // TOCR1 (v1.404.3) gave the seam a second box, the legend's (bottom right, where the index stands); v1.436.10 took it back: the
     // legend's key shows on the map alone, where no index stands, and its empty box cut the index short. This read finds the
     // corner's box by its own mark, and pins the whole set, the player's alone, so a second is caught.
     const foot = [...document.querySelectorAll("[data-map-foot]")], you = foot.filter((e) => e.hasAttribute("data-map-you")), box = you[0]?.getBoundingClientRect()
-    return { disc: r("[data-map-player] .ng-badge-av"), play: r("[data-map-play]"),
+    return { disc: r("[data-map-player] .ng-badge-av"), corner: document.querySelectorAll("[data-map-you] button").length,
       seam: { count: you.length, isYou: !!you[0]?.matches(".ng-mapyou"), visibility: you[0] ? getComputedStyle(you[0]).visibility : null,
-        holds: !!box && r("[data-map-play]")[1] >= box.top && r("[data-map-player] .ng-badge-av")[1] + 38 <= box.bottom,
+        holds: !!box && r("[data-map-player] .ng-badge-av")[1] >= box.top && r("[data-map-player] .ng-badge-av")[1] + 38 <= box.bottom,
         others: foot.filter((e) => !you.includes(e)).map((e) => (e.matches(".ng-legend") ? "legend" : e.tagName + "." + e.className)) } }
   })
-  expect(shut.seam, "the corner's seat is the index's seam, shown, and holds the play and the avatar").toEqual({ count: 1, isYou: true, visibility: "visible", holds: true, others: [] })
+  expect(shut.seam, "the corner's seat is the index's seam, shown, and holds the avatar").toEqual({ count: 1, isYou: true, visibility: "visible", holds: true, others: [] })
+  expect(shut.corner, "the avatar stands there alone").toBe(1)
   await j.clickByMouse("[data-map-player]", "the player on the map")
   await expect.poll(() => page.evaluate(() => !!(window as W).__neural.deckShown), { message: "the press opens the drawer" }).toBe(true)
   await expect(page.locator(".ng-learning-list"), "on its list").toBeVisible()
@@ -158,22 +158,10 @@ test("the player opens the sidebar: on the foot avatar's very spot, and its pres
   expect(drawn, "the drawer is drawn on the press, its foot styled (nothing waits for belt-art.js)").toBe(true)
   const open = await page.evaluate(() => {
     const r = (s: string) => { const b = document.querySelector(s)!.getBoundingClientRect(); return [b.left, b.top, b.width, b.height] }
-    return { disc: r(".ngAcctChip .ng-badge-av"), play: r("[data-goal-slab] .ng-goal-play") }
+    return { disc: r(".ngAcctChip .ng-badge-av") }
   })
   expect(open.disc, "on the very spot of the foot's avatar (#13)").toEqual(shut.disc)
-  expect(shut.play[0] + shut.play[2] / 2, "the map's play is centred over the avatar").toBe(shut.disc[0] + shut.disc[2] / 2)
-  // THE FOOT'S PLAY (#30) stands over the avatar signed in; a guest's goal is on the avatar's own row since v1.418.0, and what the
-  // map's play stands beside there is "Create account"
-  const join = await page.evaluate(() => { const b = document.querySelector(".ng-join")!.getBoundingClientRect(); return [b.top, b.bottom] })
-  const at = shut.play[1] + shut.play[3] / 2
-  expect(at > join[0] && at < join[1], `a guest's: at the height of Create account (${at} in ${join})`).toBe(true)
-  await signInNeuralAuthSDK(page, "belt-avatar-a", { email: "player@example.com", name: "Player" })
-  if (!(await page.evaluate(() => !!(window as W).__neural.deckShown))) await j.clickByMouse(".ng-logo", "the drawer icon")
-  await expect(page.locator(".ngAcctChip b"), "premise: signed in, the drawer open").toHaveText("Player")
-  await expect.poll(() => page.evaluate(() => { const b = document.querySelector("[data-goal-slab] .ng-goal-play")!.getBoundingClientRect(); return b.top + b.height / 2 }),
-    { message: "signed in: at the height of the foot's play (#30)" }).toBe(at)
 })
-
 test("the player gives way to a hovered pair's name: on Mount's page at 1440, Elbow Escape from Back's name keeps the clear side and its star takes the press", async ({ page }) => {
   const j = journey(page)
   await j.boot("/Positions/Mount")
@@ -313,13 +301,14 @@ test("the player gives way to a single name too: zoomed out on the bare map, a n
   }, { message: "the mouse gone, the player is back", timeout: 10_000 }).toEqual([false, "visible"])
 })
 
-test("the play opens Master the game, and the slab says a real practice count", async ({ page }) => {
+test("the player, then today's session at the drawer's foot, opens Master the game, and the slab says a real practice count", async ({ page }) => {
   const j = journey(page, { answerMode: "classic" })
   await j.boot("/")
   await page.waitForFunction(() => !!(window as W).__neural?.curriculum && !!(window as W).__neural._progressLoaded)
   await j.knowsPlanMoves()
   const before = await page.evaluate(() => Object.assign({ credits: (window as W).__neural.cardsToday || 0 }, (window as W).__neural.practiceToday()))
-  await j.clickByMouse("[data-map-play]", "the play on the map")
+  await j.clickByMouse("[data-map-player]", "the player on the map")
+  await j.clickByMouse('[data-goal-slab] [data-b="due"]', "today's session, at the drawer's foot")
   await expect(page.locator("[data-practice-page]"), "the press opens Master the game").toHaveCount(1)
   await expect(page.locator(".ng-drill[data-practice-page]"), "the press opens today's session (before: the brand read ‹ Master the game; v1.400.0, the owner's lab #65: the head keeps the BJJGraph logo over the practice card; the card names the view)").toHaveCount(1)
   await expect(page.locator("[data-goal-slab]"), "the slab knows it is practising (#44)").toHaveAttribute("data-practicing", "")
@@ -685,10 +674,7 @@ test("a black belt's label is 11 px and its digits sit centred in it (Q8 a)", as
 /**
  * LAB PARITY AT 390x631 (v1.401.0, the phone's map player and rail against the lab on 3987, the owner's "medal" lab, read as a
  * client; the landing put aside on both pages by a tap on the bare map, BGCLOSE). What a player sees of the map's rail and of the
- * drawer's foot, as the lab computes it; at 1440x900 by mouse too, where the hover and the press show:
- *   - THE MAP'S PLAY (#26, #29): an outline glyph with no shadow under it (the lab's `.mxp-go`: filter none; the logo and the
- *     search keep theirs), lit rgba(255,255,255,.06) and white under the mouse, pressed to 0.95. Before: the map icons' drop
- *     shadow (0 1px 3px rgba(0,0,0,.7)), lit .07, no press.
+ * drawer's foot, as the lab computes it; at 1440x900 by mouse too:
  *   - THE MAP'S DISC (#11's `.mxp-av`): a 1 px dark ring and nothing round it; the foot's disc keeps its glow (#10's `.mxr7-av`:
  *     the ring and 0 0 3px 1px rgba(0,0,0,.3)). Before: the foot's glow on both.
  *   - THE MAP'S TAG, a black belt's number (#11's `.mxp-elo`, placed by #37): one soft shadow, 0 1px 3px rgba(0,0,0,.55); the
@@ -706,9 +692,6 @@ test("a black belt's label is 11 px and its digits sit centred in it (Q8 a)", as
 test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear the lab's computed values", () => {
   test.use({ hasTouch: true })
   const LOOK = {
-    play: { filter: "none", transition: "opacity 0.2s, filter 0.15s, transform 0.15s" },
-    playHover: { bg: "rgba(255, 255, 255, 0.06)", color: "rgb(255, 255, 255)", filter: "none" },
-    playPressed: "matrix(0.95, 0, 0, 0.95, 0, 0)",
     mapDisc: "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px",
     // a guest's disc is the quiet grey of v1.418.0; signed in it keeps the lab's glow (guest-foot.spec.ts claim 4 pins it:
     // "rgba(0, 0, 0, 0.32) 0px 0px 0px 1px, rgba(0, 0, 0, 0.3) 0px 0px 3px 1px")
@@ -730,25 +713,8 @@ test.describe("LAB PARITY (v1.401.0): the map's rail and the drawer's foot wear 
     await expect(page.locator("[data-map-player] [data-belt-tag]"), "premise: a black belt's number on the map's player").toHaveText(number, { timeout: 30_000 })
     await expect(page.locator("[data-map-player]"), "premise: the player holds the map's corner").toBeVisible()
     // THE MAP'S RAIL
-    const play = await style(page, "[data-map-play]")
-    expect.soft({ filter: play.filter, transition: play.transition }, "the map's play: no shadow under the glyph (the lab's #29)").toEqual(LOOK.play)
     expect.soft((await style(page, "[data-map-player] .ng-badge-av")).shadow, "the map's disc: a 1 px dark ring, no glow (the lab's #11)").toBe(LOOK.mapDisc)
     expect.soft((await style(page, "[data-map-player] [data-belt-tag]")).shadow, "the map's tag: one soft shadow (the lab's #11)").toBe(LOOK.mapTag)
-    if (!v.touch) {
-      const at = await page.locator("[data-map-play]").evaluate((e) => { const r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2 } })
-      await page.mouse.move(at.x, at.y)
-      await expect.poll(async () => (await style(page, "[data-map-play]")).color, { message: "premise: the mouse is over the play" }).toBe(LOOK.playHover.color)
-      const lit = await style(page, "[data-map-play]")
-      expect.soft({ bg: lit.bg, color: lit.color, filter: lit.filter }, "the map's play under the mouse: lit .06, white, still no shadow (the lab's #29)").toEqual(LOOK.playHover)
-      await page.mouse.down()
-      // the press eases in (the lab's transform .15s): read until it lands, or 2 s, then claimed
-      const pressed = await expect.poll(async () => (await style(page, "[data-map-play]")).transform, { timeout: 2_000 }).toBe(LOOK.playPressed)
-        .then(() => LOOK.playPressed, async () => (await style(page, "[data-map-play]")).transform)
-      expect.soft(pressed, "the map's play pressed: 0.95 (the lab's #26)").toBe(LOOK.playPressed)
-      await page.mouse.move(v.w / 2, v.h / 2)
-      await page.mouse.up()
-      expect(await page.evaluate(() => !!(window as W).__neural.deckShown), "premise: a press let go off the play opens nothing").toBe(false)
-    }
     // THE DRAWER'S FOOT, opened from the map's player as a player opens it
     if (v.touch) await tap(page, "[data-map-player]", "the player on the map")
     else await j.clickByMouse("[data-map-player]", "the player on the map")

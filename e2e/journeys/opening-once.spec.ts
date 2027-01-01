@@ -56,7 +56,11 @@ type Frame = { t: number; opening: boolean; hush: boolean; hand: Part; close: Pa
 const LOG = () => {
   const w = window as W, L: W[] = (w.__open = []), t0 = performance.now()
   let u = 0.37
-  Math.random = () => (u = (u * 9301 + 0.49297) % 1)   // the same place on every run
+  Math.random = () => (u = (u * 9301 + 0.49297) % 1)
+  // THE SAME PLACE ON EVERY RUN, by the app's own rig: Back Control, bottom. The stream above gave it until v1.440.0, but the small lights of the resting
+  // map draw from it too, and how many run before the roll is the clock's. (SOON's measure is the old overview's width: where a place is framed widest,
+  // Half Guard or Side Control on a computer, it reads 0.49 to 0.53 with the same two thirds of the flight to come.)
+  w.__NEURAL_RIG = { "start-pos": [0.029185], role: [0.946454] }
   const said: W[] = [], P = CanvasRenderingContext2D.prototype as W, orig = P.fillText
   P.fillText = function (t: string, x: number, y: number) { const c = String(this.fillStyle), m = /^rgba\(.*,\s*([\d.]+)\)$/.exec(c); said.push({ text: String(t), a: m ? +m[1] : 1, x, y }); return orig.apply(this, arguments as W) }
   const part = (el: HTMLElement | null | undefined, laid = false) => {
