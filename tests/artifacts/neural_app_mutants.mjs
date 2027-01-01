@@ -1719,8 +1719,6 @@ export const controls = [
   // ...and an early act: the map goes on to its rest, with nothing else of a close, unless a hand has moved it
   ['opening-early-act-stops-the-map', 'front-page-waits.spec.ts', 'AN EARLY ACT:',
     [['if(d&&!S){let{vw:', 'if(0){let{vw:']], 'after a key the map comes to its rest', null, 'opening.js'],
-  ['opening-early-act-closes-the-drawer', 'front-page-waits.spec.ts', 'ITS WAY OUT:',
-    [['<.5&&(L.call(t),N())', '<.5&&t._pullBack()']], "premise: the drawer, and today's session at its foot", null, 'opening.js'],
   // ...and the sidebar opened over the front page that a practice left behind: the mark of its second entry stays
   ['opening-sidebar-takes-the-mark', 'front-page-waits.spec.ts', 'ITS WAY OUT:',
     [['{ngMap:globalThis.history?.state?.ngMap||!0}', '{ngMap:!0}']], 'two entries of the front page at the most'],

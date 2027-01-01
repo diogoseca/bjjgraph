@@ -13,6 +13,9 @@ import { expect, test, type Page } from "@playwright/test"
  * GONE WITH THE BUTTON (v1.440.0), its claims being about a press on it: two quick presses, a second press while the start is under way, a tap after a
  * flick, a finger lifted beside it, the lift of a tap that closed a page, Tab and Enter, a press while the map loads and its taking back, the roll begun
  * from a way back and where its place stands; and with the small play over the player, a practice begun by it while the map loads.
+ *
+ * NOT CAUGHT BY ANY TEST: the whole close (`app._pullBack()`) run after an early act, where the app sends the camera alone to its rest. It shut the sidebar
+ * until the second entry's mark was kept (`opening-sidebar-takes-the-mark`); since then nothing here sees it, so do not take it for covered.
  */
 type W = any
 const PHONE = { width: 390, height: 631, touch: true }, TALL = { width: 390, height: 691, touch: true }, PC = { width: 1440, height: 900, touch: false }

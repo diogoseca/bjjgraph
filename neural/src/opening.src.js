@@ -91,7 +91,8 @@ export function ngFront(app, ready) {
   // AN ACT ENDS THE COUNT, NOT THE MAP'S WAY TO ITS REST. A key or a press stops a pull-back where it is (`_pullStop`), so that a dot holds still under the
   // finger; here that left the map small for good, with no lights, whenever the act came in its first seconds. So it goes on (`look`): at once after a key,
   // as the press is lifted after a press, and not at all where the hand has moved the map, or opened a page. THE CAMERA ALONE GOES ON: a whole `_pullBack`
-  // is a close, with its step of the history, and shut the drawer that the press had just opened
+  // is a close, with its step of the history where there is one to take. (That step shut the drawer the press had just opened, until the sidebar kept the mark of
+  // the second entry, `_exitStudyTo`: it no longer does, and no test holds this; the camera alone is the smaller act all the same)
   app._pullStop = () => { if (on && app.now < app._pull) way = { ...app.cam }; stop.call(app); };
   // A PRACTICE BEGUN HERE takes the address for its cards (`ngCardPage`: the page follows the card), by a replace, so that Back is not filled with cards: it took
   // the front page's own entry, and Back left the site. The first card gets an entry of its own, and Back leads here. When its drawer closes that entry is the
