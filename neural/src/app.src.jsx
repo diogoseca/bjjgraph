@@ -15630,7 +15630,7 @@ class Component extends DCLogic {
     const late = list.querySelectorAll(":scope > [data-alias-status], :scope > [data-systems-status]"), head = mk('<span style="font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#7b8aa8;font-weight:700;">' + rows.length + ' result' + (rows.length === 1 ? "" : "s") + '</span>', 12);
     if (late.length) {
       const more = document.createElement("span"), bad = this._aliasesFailed || this._systemsError;
-      more.setAttribute("data-search-more", ""); more.setAttribute("role", "status");
+      more.setAttribute("data-search-late", ""); more.setAttribute("role", "status");   // not `data-search-more`: that one is a result ("All N starts"), and the keys walk it (`_wireSearchKeys`)
       more.style.cssText = "margin:-9px 0 -9px auto;font-size:12px;white-space:nowrap;color:#9aa6bd;";
       more.textContent = bad ? "Some missing " : "Loading more…";
       for (const line of late) { for (const a of ["data-alias-status", "data-systems-status"]) if (line.hasAttribute(a)) more.setAttribute(a, line.getAttribute(a)); line.remove(); }

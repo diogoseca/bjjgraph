@@ -50,18 +50,33 @@ for (const [w, h, touch] of [[390, 691, true], [320, 568, true], [1440, 900, fal
     let well = false, asked = 0
     const j = journey(page); let go!: () => void; const held = new Promise<void>((ok) => { go = ok })
     await j.boot("/Positions/Mount/Top", { beforeNavigate: async () => { for (const file of [NAMES, SYSTEMS]) await page.route(new RegExp("/" + file.replace(".", "\\.")), async (route) => { asked++; if (well) return route.fallback(); await held; return route.fulfill({ status: 503, body: "" }) }) } })
-    await search(page, j, touch); const was = await places(page), more = page.locator(`${LIST} [data-search-more]`)
+    await search(page, j, touch); const was = await places(page), more = page.locator(`${LIST} [data-search-late]`)
     await expect(more, "while both are on their way the heading says that more comes").toHaveText("Loading more…")
     if (!touch) await page.mouse.move(...(await middle(page))) // a mouse that rests on the list does not keep the word from it
     go()
     await expect.poll(async () => [await fails(page, NAMES), await fails(page, SYSTEMS)], { message: "premise: neither came" }).toEqual([true, true])
     await expect(more, "...and then that some are missing").toContainText("missing"); await expect(more).toBeVisible(); expect(await places(page), "the failure moves no row").toEqual(was)
-    const box = await page.evaluate((LIST) => { const e = document.querySelector(LIST + " [data-search-more]")!, r = e.querySelector("button")!.getBoundingClientRect(), l = document.querySelector(LIST)!.getBoundingClientRect(); return { in: r.left >= l.left && r.right <= l.right, x: r.left + r.width / 2, y: r.top + r.height / 2, tall: r.height } }, LIST)
+    const box = await page.evaluate((LIST) => { const e = document.querySelector(LIST + " [data-search-late]")!, r = e.querySelector("button")!.getBoundingClientRect(), l = document.querySelector(LIST)!.getBoundingClientRect(); return { in: r.left >= l.left && r.right <= l.right, x: r.left + r.width / 2, y: r.top + r.height / 2, tall: r.height } }, LIST)
     expect(box.in, "its Retry is whole in the list").toBe(true); well = true; const before = asked
     await press(page, [box.x, box.y]); await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return [!!a._aliasesReady, !!a.systems?.length] }), { message: "one press brings both" }).toEqual([true, true])
     expect(asked, "premise: asked again").toBeGreaterThan(before); if (!touch) await page.mouse.move(w - 20, h - 20)
     await expect(more, "and nothing is said any more").toHaveCount(0); expect(await places(page), "...with every row where it stood").toEqual(was)
   })
+})
+
+// THE KEYS WALK THE RESULTS, not what the heading says over them: a word there with a result's mark took the first ↓ and the Enter, and nothing opened.
+for (const [when, says] of [["files are on their way", "Loading more…"], ["some did not come", "missing"], ["all came", ""]] as const) test(`1440: ${when}: the keys find the first row`, async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  const j = journey(page), never = { payloads: { [NAMES]: { never: true }, [SYSTEMS]: { never: true } } }
+  const none = { beforeNavigate: async () => { for (const file of [NAMES, SYSTEMS]) await page.route(new RegExp("/" + file.replace(".", "\\.")), (route) => route.fulfill({ status: 503, body: "" })) } }
+  await j.boot("/Positions/Mount/Top", says === "" ? {} : says === "missing" ? none : never); await search(page, j, false)
+  const on = () => page.evaluate(() => { const e = document.activeElement!; return e.getAttribute("data-search-row") || e.tagName })
+  if (says) await expect(page.locator(LIST).getByText(says), `premise: ${when}`).toBeVisible({ timeout: 20_000 })
+  else await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a._aliasesReady && !!a.systems?.length }), { message: "premise: all came" }).toBe(true)
+  if (says === "missing") await expect.poll(async () => [await fails(page, NAMES), await fails(page, SYSTEMS)], { message: "premise: neither came" }).toEqual([true, true])
+  await page.keyboard.press("ArrowDown"); expect(await on(), `${when}: ↓ from the box goes to the first row`).toBe("Positions/Half-Guard")
+  await page.keyboard.press("ArrowUp"); expect(await on(), "...and ↑ back to the box").toBe("INPUT")
+  await page.keyboard.press("Enter"); await expect.poll(() => opened(page), { message: `${when}: Enter in the box opens the first result` }).toMatch(/\/Positions\/Half-Guard/)
 })
 
 // A BUTTON THAT IS DOWN KEEPS ITS ROW. By mouse: the press can be held for as long as the file needs.

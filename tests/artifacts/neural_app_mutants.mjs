@@ -840,6 +840,8 @@ export const controls = [
     [['margin:-9px 0 -9px auto;font-size:12px', 'margin:0 0 0 auto;font-size:12px']], 'the failure moves no row'],
   ['list-heading-takes-two-lines', 'list-stands-still.spec.ts', '320: neither comes',
     [['"Some missing "', '"Some results missing "'], ['font-size:12px;white-space:nowrap;color:#9aa6bd', 'font-size:12px;color:#9aa6bd']], 'the failure moves no row'],
+  ['list-heading-in-the-way-of-the-keys', 'list-stands-still.spec.ts', '1440: files are on their way: the keys',
+    [['.setAttribute("data-search-late","")', '.setAttribute("data-search-more","")']], '↓ from the box goes to the first row'],
   ['list-retry-names-only', 'list-stands-still.spec.ts', '390: neither comes',
     [['this._aliasesFailed=!1,this._systemsError&&this._ensureSystems(!0),a()', 'this._aliasesFailed=!1,a()']], 'one press brings both'],
   // v1.255.1: the dossier is retired; its close's one live line (the landing card's suppression lifted unless the tray holds it)

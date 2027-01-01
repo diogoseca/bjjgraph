@@ -30770,4 +30770,4 @@ Tests: two claims about the lights became their opposite in `front-page-waits.sp
 
 **What it weighs.** The first download is 399,456 of 404,000 (358 B more).
 
-Tests: `list-stands-still.spec.ts`, each file held and let go at the moment that is asked about, rows to the pixel at 320, 390 and 1440, by finger and by mouse; red before the change. Eight broken copies, `list-*`.
+Tests: `list-stands-still.spec.ts`, each file held and let go at the moment that is asked about, rows to the pixel at 320, 390 and 1440, by finger and by mouse; red before the change. And the keys, while files are on their way, when some did not come and when all did: ↓ goes to the first row and Enter opens it (the first form of the heading had a mark that the keys walk, and took both). Nine broken copies, `list-*`. `reading-browse-hydration.spec.ts` puts the reward notice away first: the first row of a search stands 30 px higher while a file is out, at 390 where the notice lies.
