@@ -1,6 +1,7 @@
 // A FIGURE IN THE BALL YOU STAND ON (v1.441.0): which store is asked, how its list is read, what is asked for and when, what is given back, and how a turn goes. The
 // real app on the real graph with a recording context (as tests/place_view.test.mjs has it), a store that lives in this file, and a clock of its own. Under a real hand,
 // with real pictures: e2e/journeys/figures.spec.ts.
+// MUTANTS of the source, each run through FIGURES_FILE, FIGURES_STORE_FILE or PLACE_VIEW_FILE: tests/artifacts/figures_mutants.mjs, one row a claim, each red by its test's name.
 import { knowledgeSource } from "./_knowledge_profile_harness.mjs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
