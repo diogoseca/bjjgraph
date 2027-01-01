@@ -193,6 +193,8 @@ DEFERRED = (
     # v1.437.0: the front page's map at rest, its button and its clock, asked for on "/" alone, beside the graph (or by intro.js, for whom it has no story).
     "app/opening.js",
     "app/place-view.js",
+    # v1.441.0: the figure in the ball you stand on, imported by place-view.js where its store has an address (figures-store.src.js: none yet).
+    "app/figures.js",
     # v1.428.0 (EDGE1): the marks for the linked dots out of sight, imported with belt-art.js.
     "app/edge-line.js",
     # The belt lessons and the collection, drawn (v1.429.0): imported when Master the game first opens (`_ensureCorridor`).

@@ -134,7 +134,7 @@ the screen or is inert behind the pane or video viewer (`_recallLive`). An open 
 shortcuts; exposed landing controls still accept pointers. Grading releases the key. Space goes to a study surface and a
 focused mini-row first.
 
-**Answer mode, one switch for every card** (v1.282.0): Auto (nothing stored, never written), Multiple choice
+**Answer mode, one switch for every card**: Auto (nothing stored, never written), Multiple choice
 (`mc`), Recall (`classic`); `_cardAsksMc` decides everywhere but checkpoints and the defence drill.
 Auto: multiple choice until the question reaches stage 2 in any deck, then front and back for good (the grade's floor). `recallInPlay`, `recallCarry`, `quizOnPages`, `focus`: kept, read by nothing. **Win chance explains itself** in the score tooltip (§4).
 
@@ -145,7 +145,7 @@ an attacking technique through the ordinary pick path. Another commit or `clearO
 consumes the latch. Family hubs resolve to their most-connected member. Telemetry remains
 `roll_staged {technique}` and `staged_exchange {technique, side}`.
 
-**Every navigation starts a calm journey** (v1.227.0):
+**Every navigation starts a calm journey**:
 URL/reload, Back/Forward, sidebar/Browse/search, article/perspective/list/shared links, orb
 clicks and manual restaging. Submission defenders receive their escape hand and generic card;
 transitions keep their staged landing. Answering or starting a dormant defense also stays calm.
@@ -169,7 +169,7 @@ A capture-phase suppressor swallows synthesized clicks after movement >6px. Live
 uses the same paging controls. Paging resets the native game scroll; Home/End read the question, while focused
 article content retains native document keys.
 
-**Every card counts; momentum and evidence once per landing** (v1.221.0). The FIRST card resolved
+**Every card counts; momentum and evidence once per landing**. The FIRST card resolved
 (answered or timed out) is the landing question: combo and `land_q_answered` (evidence), once. The k-th resolved adds row k of `NG_LAND_ANSWER_STEPS` to `_qMod` (none
 past the table) and takes the same hit; a later one emits `land_q_extra {k}`. A timeout takes its
 card's wrong step. Skips are free; a card keeps one clock window per landing (`_landResolved`;
@@ -189,7 +189,7 @@ half selects them on reader/link arrivals and live catches. `renderLandCard` ass
 before selection. Missing or unauthored defender clips show no reel and never borrow another half's
 content. Position clips use the half-local array followed by explicitly tagged hub clips,
 deduplicated by video ID.
-**Recognition comes first, everywhere** (v1.132.2): the emitter's `_hard_clip` bridge
+**Recognition comes first, everywhere**: the emitter's `_hard_clip` bridge
 makes every display answer one-line-comparable (word-boundary ≤150 + ellipsis, full text in `d`),
 so every deck in the corpus builds a real MC. The recall block survives only as a last-resort safety net (a deliberately-opened card
 is never chrome-only) with no live trigger in this corpus; authored `answer_line` (Phase B)
@@ -197,7 +197,7 @@ remains the quality upgrade over truncation. Dealt, lit names (`_planNames`, v1.
 clear every name, control, edge, orb (acted-on may cross an orb); claims: flight or position,
 pointer, acted-on, kept, row, trail. Pointer's label mirrors once, may trim.
 
-**Three options, and the trap is always one of them** (v1.148.0). `MC_DISTRACTORS = 2`
+**Three options, and the trap is always one of them**. `MC_DISTRACTORS = 2`
 (`app.src.jsx`, mirrored in `scripts/audit_mc_viability.py`) is the one seam, read by `_mcBlock`
 AND `_warmMcPool`'s dry pass. The ask now equals the recall floor, so a block is exactly three
 options or it is not an MC block. **Selection order is load-bearing:** the corpus is uniformly 2
@@ -266,7 +266,7 @@ an escape `e` + qhash(label)) rides the blob beside `srs`, never inside `stage` 
 by `srs`'s rule (`ngProgressMergeMoves`). `ok = 1` (the last answer a Yes) is a known move.
 Pinned by `e2e/journeys/hidden-moves.spec.ts`.
 
-**What a known move is worth (v1.256.0, U124 a, U122 a).** As much as a learned deck: +0.15 on its
+**What a known move is worth (U124 a, U122 a).** As much as a learned deck: +0.15 on its
 technique deck, and 0.15 × the share of its seat's dealt moves known on the seat's deck, under one
 0.15 cap with the flashcards: one count per deck (`_knowCount`), and the card (`mastery`) and the
 worker (`_knowledgePrep`) apply the law's own function to it, so they read one double; a No takes it
@@ -412,7 +412,7 @@ Watch control or next-video step. Video belongs to the video card or Videos sect
 catch covers only its question; native Moves remain separate and untimed. U37: there is no
 next-step overlay inside a video player.
 
-The clock times the QUESTION, never the hand (v1.133.0). `decisionSec` (the "Answer time" slider, 5–15s, flat) arms when the player presses **Answer for Points**
+The clock times the QUESTION, never the hand. `decisionSec` (the "Answer time" slider, 5–15s, flat) arms when the player presses **Answer for Points**
 (`_armLandClock`) — or, for a card that arrives already shown (after one take-up in this tab, U52 b), once
 44px of it show and the player engaged; with the pane open (study) it does not run (`_clockGate`: `!deckShown`) — and drains a 3px bar on the card's top edge (neutral, red at ≤3s, "Answer
 3…2…1" in the announcer). Expiry (`_expireLandQ`) reveals the answer as a MISS — correct option
@@ -636,13 +636,14 @@ Others: no mark. Scrolling moves none; a half-covered name fades.
 in the visible graph rect (`_viewRect`: beside the pane, below the announcer, above the highest
 showing row; also `frameNodes`), measured, before a landing's rows mount too.
 **A place is framed with its moves** (`place-view.src.js`), once per arrival, where most are named
-(`_planNames`), the likeliest first, never fewer than there. The rest is dim (`_dims`) while the place is in
-sight. Edge marks wait for a hand (`_mapHand`). Pinned by `place_view.test.mjs`, `place-view.spec.ts`.
+(`_planNames`), the likeliest first, never fewer than there. The rest is dim (`_dims`) while the place is in sight. Edge marks wait for a hand (`_mapHand`). Pinned by `place_view.test.mjs`, `place-view.spec.ts`.
 
-The camera has velocity (v1.219.0, `_camStep`): a new destination is an eased flight (out
-for a long pan), tracking a damped spring; an unannounced row is cleared
-within 0.35 s.
-Without that file a node parks at ~44% of a desktop's width; on a phone the **orb + label block** is centred
+**A figure stands in the place's ball** (`figures.src.js`), its pictures from the store `NG_FIGURES` names; **empty:
+nothing is asked for**. It turns by itself, or by a press on the ball. Pinned by `figures.test.mjs`, `figures.spec.ts`.
+
+The camera has velocity (`_camStep`): a new destination is an eased flight (out
+for a long pan), tracking a damped spring; an unannounced row clears in 0.35 s.
+Without `place-view` a node parks at ~44% of a desktop's width; a phone centres the **orb + label block**
 (`NG_LABEL_LEFT_MIN`).
 
 **Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in the first
@@ -658,12 +659,12 @@ pick, landing at rest. **The first opening turns about its place** ("/" and a pl
 map glides once, unlit, till its place stands where it ends (0.9 s), then lights, named; only the
 distance changes. **Its board comes once**: hand, film, article together, placed
 by the reader; an article later than 0.8 s leaves its room empty; reduced motion: no flight.
-**A restart** breathes out while the old board fades, its article held; the named node holds until the reader section
-mounts, then rises into the band in 0.8 s; **the name is one text**
+**A restart** breathes out while the old board fades, its article held; the named node holds until the reader
+mounts, then rises in 0.8 s; **the name is one text**
 (`_arriveName`) carried from the heading's place to the orbs; reduced motion snaps twice. The board's state is on the
 app wrap (`data-ng-open`, `NG_CAM_OPEN_CSS`); below 10% opacity the rows are hidden and take no tap; Win chance is
 asked again as they show. A pan, pinch or drag takes the camera until the next move, navigation or roll; a pause
-or a lease only ends the flight. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
+or lease ends the flight. Pinned by `opening-once.spec.ts`, `opening-camera.spec.ts` and
 `tests/camera_opening.test.mjs`.
 
 **The introduction** (`intro*.src.js`) is the first landing on 2 in 3 new devices:
@@ -773,7 +774,7 @@ through the same persisted `exploreOpenSections` map a header click uses (neighb
 folds), and starts nothing. Deferred sections land expanded: the map is written before their first
 render.
 
-**Path and Practice belt sections** (v1.248.0, U76; U163 c, v1.270.0). Every section is open. In Practice, earlier belts
+**Path and Practice belt sections** (U76; U163 c). Every section is open. In Practice, earlier belts
 sit behind “Show earlier belts” at the end. The worn belt drives default
 opening and Path arrival; lesson progress still drives the next-lesson highlight. All material
 stays available through reference, lists and gameplay, and due reviews stay eligible.
@@ -787,7 +788,7 @@ opens by itself takes the focus only from where the press left it (`_ownFocus`).
 rebuild the registry and reopen the same deck/card. `_miniDeck` advances before grading: a
 grade's repaint shows the next card.
 
-**Every ▶ asks, and the seat is the player's** (v1.197.0). `confirmPlayFrom` — behind an Explore or list row's ▶, the option
+**Every ▶ asks, and the seat is the player's**. `confirmPlayFrom` — behind an Explore or list row's ▶, the option
 sheet's "Play from here" and a Last-rolls ▶ — offers both seats with the derived one preselected,
 so an untouched Start plays what it always did: Attacker / Defender for a technique (Defender: the
 other side of the same origin position, as the sheet says), Top / Bottom for a position. The
@@ -800,7 +801,7 @@ needs no sheet: the pair's two orbs are the seat choice.
 held), ⟲ (replay), its gold, Show on the map (`Space`, lit; a phone holds the clock) and Practise here
 (`⏎`; a focused button keeps its key).
 
-**Every roll you played reaches the shelf, and the shelf repaints when it does (v1.174.0).**
+**Every roll you played reaches the shelf, and the shelf repaints when it does.**
 `_closeRoll()` is the ONE seam the three roll-enders call — `startRoll`, `rollFromPosition`,
 `_enterRoam` — and it archives, clears `rollLog`, emits `roll_archived` / `roll_discarded`, and
 refreshes the tab through `_refreshHistoryRows()`. A roll counts if it ran (`_played`) and either
@@ -830,7 +831,7 @@ account's local copy under a banner, never syncs, and on re-verify merges before
 of the graph as a Markov chain, computed at build time into `curriculum.weights`. `mastery_i` is
 `deckMastery(key)`. No rare technique is cut: it counts proportionally to how rare it is.
 
-**The score spans the WHOLE corpus (v1.145.13).** One roll step exercises three separable kinds of
+**The score spans the WHOLE corpus.** One roll step exercises three separable kinds of
 knowledge, each happening once per step: **where you are**, **what you do from there**, and **what
 is being done to you**. Three blocks — position occupancy `pi`, technique visit-rate `visits`, and
 those visits mirrored to the defending seat — each summing to 1; the score is their mean. Not a
@@ -874,7 +875,7 @@ once by node ordinal, per ruleset, with both technique seats in each `t` entry. 
 `o` is the union; zero means "not attemptable here". `frame` is required. `gameScore` memoises on
 `(_stageVer, frame)` and expansion is cached per frame. Gate: `validate:score-coverage -- --gate`.
 
-**Game Knowledge is a percentage and decides no belt** (v1.211.0, owner). Its bands (white .20 ·
+**Game Knowledge is a percentage and decides no belt** (owner). Its bands (white .20 ·
 blue .40 · purple .60 · brown .70 · black .80; MC caps a card at 2/3, so recognition tops out at
 0.667) were the knowledge belt and gated recall in play and the Recall Mode lock. They now decide
 nothing; the grandfather reads them once.
@@ -982,7 +983,7 @@ sets a 24px row's layout box. Flex `gap` measures between **margin** boxes: allo
 margins. `title` is not an accessible name: use `aria-label`. Hover, active and focus-visible
 states belong in CSS, never JS hover painting.
 
-**A row of tabs never decides its panel's width** (v1.196.1). Settings' tabs are one declared list
+**A row of tabs never decides its panel's width**. Settings' tabs are one declared list
 (`NG_SETTINGS_TABS`), rendered as a real tablist by `_settingsTabRow`. ←/→ wrap and Home/End jump,
 each selecting on arrival, and none of these keys reaches `_onKey`. Opening Settings focuses the
 active tab, and Esc still closes it. The tabs use one scrolling row: all five tabs
