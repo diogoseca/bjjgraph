@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "c4339546eb6c433b0baee88d61860627b2e54470",
+   "git_head": "407878c85ed5def9224e4f022e213c06fb898e80",
    "inputs": {
-    "tree": "42a74f6beb36f2e4ec4082add3a7a3360321bf0b"
+    "tree": "fd1fc7983baf33d3aa3cbf421dbd67404c1d63e5"
    },
-   "package_version": "1.440.0",
+   "package_version": "1.440.1",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -139,8 +139,8 @@
     "version_token": "normalised"
    },
    "static/neural/app/opening.js": {
-    "bytes": 5735,
-    "sha256": "7724b8124801d103549c1ab21d73011b53a2d1a16d5b7fe53bc94e42911fe69e"
+    "bytes": 4885,
+    "sha256": "f40c21036b11f12bc37de9b56fbd3933a371d03226dcc2a2cfd2edfe1efee83e"
    },
    "static/neural/app/place-view.js": {
     "bytes": 11235,

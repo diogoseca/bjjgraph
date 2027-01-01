@@ -14,6 +14,9 @@ import { expect, test, type Page } from "@playwright/test"
  * flick, a finger lifted beside it, the lift of a tap that closed a page, Tab and Enter, a press while the map loads and its taking back, the roll begun
  * from a way back and where its place stands; and with the small play over the player, a practice begun by it while the map loads.
  *
+ * GONE WITH THE SMALL LIGHTS (v1.440.1), which ran over the resting map: that they run from dot to dot and never over the count, that none is left in the
+ * roll, once a hand has moved the map or thirty seconds after the last touch, that a touch brings them back. NOTHING MOVES BUT THE COUNT is their opposite.
+ *
  * NOT CAUGHT BY ANY TEST: the whole close (`app._pullBack()`) run after an early act, where the app sends the camera alone to its rest. It shut the sidebar
  * until the second entry's mark was kept (`opening-sidebar-takes-the-mark`); since then nothing here sees it, so do not take it for covered.
  */
@@ -53,6 +56,8 @@ const stands = (page: Page, what = "the opening stands, its map with it") => exp
 const fill = "document.querySelector('#ng-open circle:last-child').getAnimations()[0]"
 const clock = (page: Page): Promise<number> => page.evaluate(`${fill}?.currentTime ?? -1`) as Promise<number>
 const at = (page: Page, ms: number) => page.evaluate(`void (${fill}.currentTime = ${ms})`)
+/** what moves in the opening's own layer beside the ring: every animation and every fade that runs, by its element */
+const moving = (page: Page) => page.evaluate(() => document.querySelector("#ng-open")!.getAnimations({ subtree: true }).filter((a) => a.playState === "running").map((a) => (a.effect as KeyframeEffect).target!).filter((e) => !e.matches("circle:last-child")).map((e) => e.localName))
 /** the words of the count, or null where there is none */
 const line = (page: Page) => page.evaluate(() => document.querySelector("#ng-open[data-on][data-count] b")?.textContent ?? null)
 const counts = async (page: Page, what: string, as = /^Rolling in \d$/) => expect(await line(page) ?? "no count", what).toMatch(as)   // (a null would fail by the matcher's own words, not by these)
@@ -101,7 +106,7 @@ for (const s of [PHONE, TALL, PC]) test.describe(`${s.width}x${s.height}`, () =>
   test("START: the count's end starts the roll as it always began, once, and Back leads to the opening, without the count, Forward to the place", async ({ page }) => {
     await open(page); await expect.poll(async () => { await at(page, 0); return page.evaluate(() => { const z = (window as W).__cams.slice(-20); return z.length === 20 && z.every((c: W) => c.on && Math.abs(c.vw / z[0].vw - 1) + Math.hypot(c.cx - z[0].cx, c.cy - z[0].cy) / c.vw < 1e-5) }) }, { message: "premise: the map rests, its count on it" }).toBe(true)
     const rest = await page.evaluate(() => { const c = (window as W).__cams.at(-1); return [c.cx, c.cy, c.vw] })
-    await start(page); expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "clock"]]); await quiet(page, "in the roll"); expect(await page.evaluate(() => [...document.querySelectorAll("#ng-open em")].some((e) => e.checkVisibility({ visibilityProperty: true }))), "...nor a light").toBe(false)
+    await start(page); expect(await sent(page)).toEqual([["opening_shown"], ["roll_started", "clock"]]); await quiet(page, "in the roll")
     const there = await state(page); expect(there).toMatchObject({ paused: false, up: false }); expect(there.path).toMatch(/^\/Positions\//)
     // FLIGHT: it begins where the map rested. How far the resting map's middle goes from the last picture of the count to the first of the zoom, and
     // to the next (share of the window's short side): the zoom sets off gently, so a step there is the camera put somewhere else (0.12 without `x`, `y`). (The map
@@ -177,27 +182,30 @@ test.describe("the clock", () => {
 
   test("CALM: under reduced motion nothing runs and there is no ring, the seconds count in words, and the roll begins", async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" }); await open(page)
-    const look = () => page.evaluate(() => ({ lit: document.querySelector("#ng-open span")!.getAnimations({ subtree: true }).length, fill: document.querySelector("#ng-open i")!.checkVisibility(), p: document.querySelector("#ng-open[data-count] b")?.textContent }))
-    const one = await look(); await page.waitForTimeout(1600); const two = await look()
-    expect([one.lit, two.lit, one.fill, two.fill]).toEqual([0, 0, false, false]); expect(one.p).toMatch(/^Rolling in \d$/); expect(two.p).not.toBe(one.p)
+    const look = () => page.evaluate(() => ({ fill: document.querySelector("#ng-open i")!.checkVisibility(), p: document.querySelector("#ng-open[data-count] b")?.textContent }))
+    await expect.poll(() => moving(page), { message: "nothing moves" }).toEqual([]); const one = await look(); await page.waitForTimeout(1600); const two = await look()
+    expect(await moving(page), "...nor a second and a half later").toEqual([]); expect([one.fill, two.fill]).toEqual([false, false]); expect(one.p).toMatch(/^Rolling in \d$/); expect(two.p).not.toBe(one.p)
     await at(page, 4900); await expect.poll(() => rolls(page)).toEqual(["clock"]); await hand(page)
   })
 
-  test("LIGHTS run over the map from place to place while it rests, the map asleep under them; none once a hand has moved it", async ({ page }) => {
+  // The resting map stands still, and a page at rest asks for nothing (v1.440.1; small lights ran over it until then)
+  test("NOTHING MOVES BUT THE COUNT: under it the map sleeps; when it has ended nothing moves at all, no frame is asked for and no timer comes back, after a tap as after a key", async ({ page }) => {
+    await page.addInitScript(() => { const w = window as W, raf = w.requestAnimationFrame.bind(w), late = w.setTimeout.bind(w); w.__asked = { raf: 0, late: 0 }; w.requestAnimationFrame = (f: W) => { if (f.name !== "look") w.__asked.raf++; return raf(f) }; w.setTimeout = (f: W, ms: number, ...a: W[]) => { w.__asked.late++; return late(f, ms, ...a) } })
     await open(page)
-    /** the lights in sight, each with its place on the screen and what it is farthest from: a dot of the map at both its ends (px) */
-    const lit = () => page.evaluate(() => { const b = document.querySelector("#ng-open div")!.getBoundingClientRect(); return [...document.querySelectorAll("#ng-open em")].filter((e) => e.checkVisibility() && +getComputedStyle(e).opacity > 0.2).map((e) => { const r = e.getBoundingClientRect(); return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, b: b.top } }) })
-    await expect.poll(async () => (await lit()).length, { message: "lights" }).toBeGreaterThan(2); const all = await lit()
-    expect(all.filter((l) => l.x < 0 || l.x > 390 || l.y < 40 || l.y > l.b), "over the map, never over the count").toEqual([])
-    const ends = await page.evaluate(() => { const a = (window as W).__neural, k = a.W / a.cam.vw, c = a.canvas.getBoundingClientRect(), dots = a.nodes.map((n: W) => a.pairMid(n)).map((p: W) => [(p.x - a.cam.cx) * k + a.W / 2 + c.left, (p.y - a.cam.cy) * k + a.H / 2 + c.top])
-      return [...document.querySelectorAll("#ng-open em")].flatMap((e) => e.getAnimations()).flatMap((an) => (an.effect as KeyframeEffect).getKeyframes().filter((f) => f.transform && /translate/.test(String(f.transform))).map((f) => { const m = new DOMMatrix(String(f.transform)); return Math.min(...dots.map((d: number[]) => Math.hypot(d[0] - m.e, d[1] - m.f))) })) })
-    expect(ends.length, "premise: their ways were read").toBeGreaterThan(8); expect(Math.max(...ends), "every light runs from dot to dot").toBeLessThan(1)
-    // THE MAP SLEEPS under them and under the seconds: three seconds with no wake of its own ahead (as map-sleeps.spec.ts opens its windows), the clock running
-    await page.waitForFunction(() => { const a = (window as W).__neural; document.querySelector("#ng-open circle:last-child")!.getAnimations()[0].currentTime = 0; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 }, undefined, { timeout: 20_000 }); await at(page, 0)
-    const fr = () => page.evaluate(() => { const f = (window as W).__neural._fr; return { drawn: f.drawn, woke: { ...f.woke }, p: document.querySelector("#ng-open[data-count] b")!.textContent } }), was = await fr(); await page.waitForTimeout(3000); const is = await fr()
-    expect((await lit()).length, "...they still run").toBeGreaterThan(0); expect(is.p, "premise: the seconds went on").not.toBe(was.p)
-    expect(is.drawn, `THE MAP SLEEPS under them (woke before ${JSON.stringify(was.woke)}, after ${JSON.stringify(is.woke)})`).toBe(was.drawn); await page.keyboard.press("Shift")
-    await drag(page, await spot(page, false), true); await expect.poll(async () => (await lit()).length, { message: "the map moved by hand: none" }).toBe(0)
+    const asked = () => page.evaluate(() => { const f = (window as W).__neural._fr; return { ...(window as W).__asked, drawn: f.drawn, woke: JSON.stringify(f.woke), p: document.querySelector("#ng-open[data-count] b")?.textContent } })
+    /** three seconds in which the app has no wake of its own ahead (as map-sleeps.spec.ts opens its windows), looked at ten times */
+    const window3 = async (counting: boolean) => {
+      await page.waitForFunction((c) => { const a = (window as W).__neural; if (c) document.querySelector("#ng-open circle:last-child")!.getAnimations()[0].currentTime = 0; return a._zz != null && a._dueT - performance.now() / 1000 > 3.25 }, counting, { timeout: 20_000 })
+      await expect.poll(() => moving(page), { message: counting ? "under the count nothing moves but the ring" : "the count over, nothing moves" }).toEqual([]); if (counting) await at(page, 0)
+      const was = await asked(), seen: string[] = []; for (let i = 0; i < 10; i++) { await page.waitForTimeout(300); seen.push(...await moving(page)) } return { was, is: await asked(), seen }
+    }
+    const one = await window3(true); expect(one.is.p, "premise: the seconds went on").not.toBe(one.was.p); expect(one.seen, "under the count nothing moves but the ring").toEqual([])
+    expect(one.is.drawn - one.was.drawn, `THE MAP SLEEPS under the count (woke before ${one.was.woke}, after ${one.is.woke})`).toBe(0)
+    for (const [what, act] of [["a key", () => page.keyboard.press("Shift")], ["a tap", async () => press(page, await spot(page, false), true)]] as const) {
+      await act(); await quiet(page, what); const z = await window3(false); expect(z.seen, `after ${what} nothing moves`).toEqual([])
+      expect([z.is.raf - z.was.raf, z.is.drawn - z.was.drawn], `after ${what} the map sleeps, and nothing asks for a frame`).toEqual([0, 0]); expect(z.is.late - z.was.late, `after ${what} nothing comes back by a timer`).toBeLessThan(4)
+    }
+    expect(await rolls(page)).toEqual([])
   })
 })
 
@@ -321,16 +329,15 @@ test.describe("a roll begins from the opening on the screen, and from nothing el
     come(); await stands(page); await page.waitForTimeout(1500); await quiet(page, "the press came first"); expect(await rolls(page)).toEqual([])
   })
   // AN EARLY ACT ENDS THE COUNT, NOT THE MAP'S WAY TO ITS REST (v1.440.0). Where the small file comes once the map is on its way in, the map flies to its rest; a key
-  // or a press in those seconds stopped it where it was: small for good, with no lights (2 of 7 tries by hand)
-  test("AN EARLY ACT: the map still comes to its rest, its lights with it, after a key and after a tap; where a hand has moved it, it stays", async ({ page }) => {
+  // or a press in those seconds stopped it where it was: small for good (2 of 7 tries by hand)
+  test("AN EARLY ACT: the map still comes to its rest, after a key and after a tap; where a hand has moved it, it stays", async ({ page }) => {
     let come!: () => void; await open(page, { file: new Promise<void>((ok) => { come = ok }), wait: false })
     await page.waitForFunction(() => { const a = (window as W).__neural; if (!a?._camOpen || !a._introHold) return false; a._introHold = () => true; return !a.introDone && a.alpha > 0.3 }, undefined, { timeout: 30_000, polling: 16 }); come()
     const flies = () => page.waitForFunction(() => { const a = (window as W).__neural; return !!document.querySelector("#ng-open[data-on]") && a.now < a._pull }, undefined, { timeout: 20_000, polling: 16 })
     /** how far the picture is from the map's rest: the share of its width, and of its middle */
     const off = () => page.evaluate(() => { const a = (window as W).__neural, t = a._fitView(a.nodes.filter((n: W) => n.rep !== false && a.rsAllowsIdx(n.idx)).map((n: W) => n.idx), { box: { left: 0, top: 64, width: a.W, height: a.H - 200, padding: 1.12 } }); return Math.abs(a.cam.vw / t.vw - 1) + Math.hypot(a.cam.cx - t.cx, a.cam.cy - t.cy) / t.vw })
-    const lit = () => page.evaluate(() => [...document.querySelectorAll("#ng-open em")].filter((e) => e.checkVisibility() && +getComputedStyle(e).opacity > 0.1).length)
     await flies(); await page.keyboard.press("Shift"); expect(await off(), "premise: the key came on the way").toBeGreaterThan(0.01)
-    await expect.poll(off, { message: "after a key the map comes to its rest", timeout: 8000 }).toBeLessThan(0.002); await expect.poll(lit, { message: "...and its lights run", timeout: 8000 }).toBeGreaterThan(0); await quiet(page, "after the key")
+    await expect.poll(off, { message: "after a key the map comes to its rest", timeout: 8000 }).toBeLessThan(0.002); await quiet(page, "after the key")
     const away = async () => { await page.evaluate(() => { const a = (window as W).__neural, vw = a.cam.vw * 1.7; Object.assign(a.cam, { vw, lvw: Math.log(vw) }); a._pullBack() }); await flies(); expect(await off(), "premise: on its way again").toBeGreaterThan(0.1) }
     await away(); await press(page, { x: 330, y: 120 }, true); await expect.poll(off, { message: "after a tap too", timeout: 8000 }).toBeLessThan(0.002)
     await away(); await drag(page, { x: 330, y: 200 }, true); await page.waitForTimeout(3500); expect(await off(), "a hand moved it: it stays where the hand left it").toBeGreaterThan(0.05); expect(await rolls(page)).toEqual([])
@@ -346,15 +353,5 @@ test.describe("a roll begins from the opening on the screen, and from nothing el
   })
   test("AN UNKNOWN WORD in ?onboarding= is as none: the map waits, and nobody is drawn", async ({ page }) => {
     await open(page, { path: "/?onboarding=nonsense" }); expect(await sent(page)).toEqual([["opening_shown"]]); expect(await page.evaluate(() => (window as W).posthog.filter((c: W) => /onboarding/.test(c[1])).length)).toBe(0)
-  })
-  test("THE LIGHTS stop thirty seconds after the last touch, and then the page asks for no frame and no timer of its own", async ({ page }) => {
-    test.setTimeout(120_000)
-    await page.addInitScript(() => { const w = window as W, raf = w.requestAnimationFrame.bind(w), late = w.setTimeout.bind(w); w.__asked = { raf: 0, late: 0 }; w.requestAnimationFrame = (f: W) => { if (f.name !== "look") w.__asked.raf++; return raf(f) }; w.setTimeout = (f: W, ms: number, ...a: W[]) => { w.__asked.late++; return late(f, ms, ...a) } })
-    await open(page); await page.keyboard.press("Shift"); const lit = () => page.evaluate(() => [...document.querySelectorAll("#ng-open em")].flatMap((e) => e.getAnimations()).filter((a) => a.playState === "running").length)
-    await page.waitForTimeout(24_000); expect(await lit(), "twenty-four seconds after it they still run").toBeGreaterThan(0)
-    await page.waitForTimeout(10_000); expect(await lit(), "thirty-four seconds after it the last ones have run out").toBe(0)
-    const asked = () => page.evaluate(() => ({ ...(window as W).__asked, drawn: (window as W).__neural._fr.drawn })), was = await asked(); await page.waitForTimeout(3000); const is = await asked()
-    expect([is.raf - was.raf, is.drawn - was.drawn], "the map sleeps, and nothing asks for a frame").toEqual([0, 0]); expect(is.late - was.late, "...nor comes back by a timer").toBeLessThan(4)
-    await press(page, await spot(page, false), true); await expect.poll(lit, { message: "a touch brings them back", timeout: 8000 }).toBeGreaterThan(0)
   })
 })
