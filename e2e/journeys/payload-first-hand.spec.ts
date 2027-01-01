@@ -119,6 +119,7 @@ const BANNED_ON_BOOT = [
   /\/belt-art\.js(\?|$)/,   // v1.401.0: the belt drawn and the slab's pace, after the first hand (`_ensureBeltArt`)
   /\/intro(-\w+)?\.js(\?|$)/,   // v1.430.0: the introduction, for a newcomer alone: measured by itself, in the last test of this file
   /\/edge-line\.js(\?|$)/,   // v1.427.0: the marks for the linked dots out of sight, with it
+  /\/figures\.js(\?|$)/,   // v1.441.0: the figure in the ball you stand on, where its store has an address (none yet, figures-store.src.js)
   /\/errors\.js(\?|$)/,   // v1.431.0: asked for only once something has failed, so a first visit that fails anywhere is red here
 ]
 

@@ -15,6 +15,7 @@
 // NO MARKS AT THE EDGE (edge-line.src.js) until a hand has moved the map; the next arrival takes them away again.
 
 import { firstLineOver } from "./first-line.src.js";
+import { figuresAt } from "./figures-store.src.js";
 
 /** THE BALL YOU STAND ON: its one size, never less than this, px in half. */
 export const NG_SEAT = 12;
@@ -251,6 +252,13 @@ export function installPlaceView(app) {
   let eye = [0, 0, 1], fly;
   app._flyName = (right, w, left) => fly ? fly.left ? left - w : right : undefined;
   app._fitText = (ctx, t, w) => fly && drawing && (t === app.graphName(app.nodes[app.focusIdx]) || t === app.splitName(app.nodes[app.focusIdx].t).from) ? t : fit.call(app, ctx, t, w);
+  // A FIGURE IN THE PLACE'S BALL (figures.src.js, v1.441.0): its file is asked for once a place is stood on and the hand lies (or none has come for four seconds), and
+  // only where the store has an address (`figuresAt`). Nothing on the front page, nor under its story. Where it does not come the ball is the ball
+  let store = figuresAt(globalThis.location?.href), stood;
+  const figures = () => {
+    if (!store || app.nodes[app.focusIdx]?.ty !== "positions" || app._afterStory || !app._firstHandDone && app._before((stood ??= app.now) + 4)) return;
+    const base = store; store = ""; import(app._appAsset("figures.js")).then((m) => m.installFigures(app, base)).catch(() => {});
+  };
   app.draw = (...a) => {
     if (!app.nodes || !app.cam) return draw.apply(app, a);
     const { cx, cy, vw } = app.cam, went = Math.hypot(cx - eye[0], cy - eye[1]) / vw + Math.abs(eye[2] / vw - 1); eye = [cx, cy, vw];
@@ -258,6 +266,6 @@ export function installPlaceView(app) {
     const scale = app.W / app.cam.vw, LY = app._liftNow(); lent = []; calm(LY, scale);
     for (const i of new Set([app.focusIdx, ...(app._dims.out || [])])) { const n = app.nodes[i], R = n ? least(n) / app._nodeK / scale : 0; if (R > n?.r || R > n?.rSite) { lent.push([n, n.r, n.rSite]); n.r = Math.max(n.r, R); if (n.rSite) n.rSite = Math.max(n.rSite, R); } }
     drawing = 1;
-    try { return draw.apply(app, a); } finally { drawing = 0; for (const [n, r, s] of lent) { n.r = r; n.rSite = s; } lent = []; }
+    try { return draw.apply(app, a); } finally { drawing = 0; for (const [n, r, s] of lent) { n.r = r; n.rSite = s; } lent = []; figures(); }
   };
 }
