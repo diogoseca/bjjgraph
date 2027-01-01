@@ -3,11 +3,11 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "407878c85ed5def9224e4f022e213c06fb898e80",
+   "git_head": "0689205a90f2c018820d7abde7585cc4ed05aba2",
    "inputs": {
-    "tree": "fd1fc7983baf33d3aa3cbf421dbd67404c1d63e5"
+    "tree": "5bb0201c38709fded7a3f899ed0fa287f6a64e65"
    },
-   "package_version": "1.440.1",
+   "package_version": "1.441.0",
    "rows_from": "neural/dist",
    "schema": "app-assets-rebuild-v2"
   },
@@ -73,7 +73,7 @@
  },
  "_note": "Committed census for scripts/check_build_fingerprint.py. Re-seed with --update (and a guarded capture's receipt) whenever the emit legitimately changes (content edits move article_links and the @type histogram), or with --update-app-assets when only static/neural/app/** moved (its rows, and the counts a file moves by being there: _meta.outside_app plus the rows), and say in the commit message what moved and why. This is the cheap shape gate; per-page byte/field comparison is scripts/emit_diff.py against an external golden snapshot.",
  "app_assets": {
-  "count": 21,
+  "count": 22,
   "files": {
    "static/neural/app/belt-art.js": {
     "bytes": 8401,
@@ -90,6 +90,10 @@
    "static/neural/app/errors.js": {
     "bytes": 375,
     "sha256": "8a26131fee97abe8f1c732e99f4dd5900fda6ab8231d72de36f1d9314f59a0f3"
+   },
+   "static/neural/app/figures.js": {
+    "bytes": 8591,
+    "sha256": "efda19b52b63d0d6abe8838b9584cd09b5337d54a8dc0db5cb70369ec22262ec"
    },
    "static/neural/app/game-study.js": {
     "bytes": 78894,
@@ -143,8 +147,8 @@
     "sha256": "f40c21036b11f12bc37de9b56fbd3933a371d03226dcc2a2cfd2edfe1efee83e"
    },
    "static/neural/app/place-view.js": {
-    "bytes": 11235,
-    "sha256": "fdf2fd98fce4b1c74480d887513f6728b6eb0fc1fe778176037bb49c09727143"
+    "bytes": 11833,
+    "sha256": "b584dfe923ffff14d1109e27d1e159e788eddeb46472646c22d005c853862505"
    },
    "static/neural/app/reader.js": {
     "bytes": 74378,
@@ -190,7 +194,7 @@
   "css": 5,
   "gzip": 1,
   "html": 6121,
-  "js": 21,
+  "js": 22,
   "json_opaque": 4991,
   "json_semantic": 5,
   "text_opaque": 4604,
@@ -207,13 +211,13 @@
   "Systems": 84,
   "Transitions": 4045,
   "markdown": 4537,
-  "static": 5097,
+  "static": 5098,
   "tags": 73
  },
  "census": {
   "article_headings": 89823,
   "article_links": 198973,
-  "files": 15787,
+  "files": 15788,
   "gzip_files": 1,
   "head_links": 73524,
   "html_pages": 6121,
@@ -229,7 +233,7 @@
   "semantic_json": 5,
   "semantic_text": 7,
   "semantic_xml": 13,
-  "static_files": 5097
+  "static_files": 5098
  },
  "distinct_values": {
   "name=description": 4542,
