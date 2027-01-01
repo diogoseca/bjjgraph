@@ -30756,4 +30756,6 @@ Tests: `front-page-waits.spec.ts` is rewritten for the count. Gone from it, beca
 
 **What a page at rest asks for.** The lights came back by a timer for thirty seconds after every touch. Now the opening has a timer only while the clock runs, or until the app can draw its first place; when the count has ended nothing there asks for a frame or comes back by itself, and the map sleeps.
 
+**What it weighs.** `opening.js` 5,735 to 4,885 B: the later files' line goes down by 850 B to their exact use, 658,758; the first download stays at 399,098 of 404,000.
+
 Tests: two claims about the lights became their opposite in `front-page-waits.spec.ts` (NOTHING MOVES BUT THE COUNT: the map asleep under it, then, after a key and after a tap, nothing that moves, no frame, no timer); reduced motion and the early act keep all they said beside the lights. `opening-once.spec.ts` keeps its named place. One broken copy is out with its subject, two are in: the lights back, and a page at rest that comes back by a timer.
