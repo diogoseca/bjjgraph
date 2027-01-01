@@ -1744,11 +1744,16 @@ export const controls = [
   ['opening-two-steps-off-the-site', 'front-page-waits.spec.ts', 'ITS WAY OUT:',
     [['A&&history.state?.ngMap===!0&&history.back()', '0']], 'one Back leaves the site', null, 'opening.js'],
   ['opening-clock-outlives-its-app', 'front-page-waits.spec.ts', 'MOUNTED ANEW UNDER A RUNNING CLOCK:',
-    [['()=>{O=l=_=0,clearTimeout(T),i.getAnimations({subtree:!0}).forEach(e=>e.cancel())}', '()=>{}']], "the old one's end ends nothing here", null, 'opening.js'],
+    [['()=>{O=l=_=0,clearTimeout(T),u.cancel()}', '()=>{}']], "the old one's end ends nothing here", null, 'opening.js'],
   ['opening-clock-deaf-to-a-set-focus', 'front-page-waits.spec.ts', 'FOCUS set on Search',
     [['"keydown","focusin"]', '"keydown"]']], 'no roll begins', null, 'opening.js'],
-  ['opening-lights-for-ever', 'front-page-waits.spec.ts', 'THE LIGHTS stop thirty seconds',
-    [['t._touchT||0)<30', 't._touchT||0)<3e9']], 'the last ones have run out', null, 'opening.js'],
+  // ...and the map that stands still (v1.440.1): the small lights back over it, and a page at rest that comes back by a timer
+  ['opening-lights-back', 'front-page-waits.spec.ts', 'NOTHING MOVES BUT THE COUNT:',
+    [['</style><div>', '</style><span data-lit style="position:absolute;width:6px;height:6px;background:#b0caff;opacity:0"></span><div>'],
+      ['if(clearTimeout(M),!b)return;', 'if(clearTimeout(M),!b)return;document.querySelector("[data-lit]").animate({translate:["90px 200px","240px 330px"],opacity:[0,1,1,0]},2400);']],
+    'under the count nothing moves but the ring', null, 'opening.js'],
+  ['opening-at-rest-by-a-timer', 'front-page-waits.spec.ts', 'NOTHING MOVES BUT THE COUNT:',
+    [['(!f||r)&&(M=setTimeout(', '(M=setTimeout(']], 'after a key nothing comes back by a timer', null, 'opening.js'],
   // A place framed with its own moves (v1.439.0). Which framing names what, on every side of both rulesets, is tests/place_view.test.mjs, without a browser;
   // these aim at place-view.js, the late file, and at what the page does with it.
   ['place-name-stays-under-the-index', 'article-sections.spec.ts', 'current node stays where it is framed',

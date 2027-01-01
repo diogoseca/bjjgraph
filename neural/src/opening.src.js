@@ -1,6 +1,7 @@
 // THE FRONT PAGE WAITS (v1.437.0), AND COUNTS DOWN (v1.440.0). The front page used to throw a visitor into a roll before they could look around:
-// about a second of map, then a place and a hand nobody had asked for. Now "/" shows the whole map at rest from its first picture, small lights
-// running over it. Once it stands, a thin ring runs out low in the middle beside "Rolling in 5", 4, 3, 2, 1; then the roll starts as it always did.
+// about a second of map, then a place and a hand nobody had asked for. Now "/" shows the whole map at rest from its first picture, and it
+// stands still: the count is the one thing that moves (v1.440.1: small lights ran over it from place to place, and nobody could follow them).
+// Once it stands, a thin ring runs out low in the middle beside "Rolling in 5", 4, 3, 2, 1; then the roll starts as it always did.
 // (Until v1.440.0 a button stood there, which filled in eight seconds.)
 //
 //   ANY touch, click, drag, wheel or key, a drawer or a dialog that opens, ends the count for as long as the page lives: it fades away and does not
@@ -9,7 +10,7 @@
 //   Back from a place leads here again (`_step`: the entry carries `ngMap`), never to a new draw, and without the count: nothing of a page read before
 //   is left over the map (`own`), and a practice begun here gives the front page back when its drawer closes (`card`).
 //   The clock runs only while the page is in sight, and from the picture on which the map has come up whole (`alpha`). It IS the ring, one animation:
-//   what is seen running out, what is counted and what starts the roll cannot come apart. Reduced motion: no lights, no ring, the number alone.
+//   what is seen running out, what is counted and what starts the roll cannot come apart. Reduced motion: no ring, the number alone.
 //   A screen reader is told once, in one sentence, as the count begins; the seconds are not read out.
 //   Settings, Rolling, "Start rolling when I open the app" (`rollOnOpen`, off): the opening as it was. Then this file is not asked for.
 //
@@ -21,7 +22,7 @@
 // WHAT IS SENT: neural_opening_shown, once in a page's life; `by` on neural_roll_started: "clock" from here ("button" until v1.440.0), "auto" where the app
 // started it by itself (the setting, or this file missing; `_firstOpening`). A press on a dot starts no roll: it is counted as a place opened, as anywhere.
 //
-// EVERY BYTE HERE IS ON THE WAY TO THE FIRST PICTURE (payload-first-hand.spec.ts counts it): a fifth of it is the style, a tenth the lights.
+// EVERY BYTE HERE IS ON THE WAY TO THE FIRST PICTURE (payload-first-hand.spec.ts counts it): a fifth of it is the style.
 const SECONDS = 5;
 /** The map's own measures in graph widths: how high it is, and where its middle lies beside the graph's (`gcx`, `gcy`): the page's outline of it is laid
  *  with them before the graph is here. tests/opening_waits.test.mjs measures them again. */
@@ -36,7 +37,6 @@ let over, told;
 
 // (the count stands at the height of the player's disc, in the size of a place's name on the map and the colour of the icons)
 const CSS = `#ng-open{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .2s,visibility 0s .2s}#ng-open[data-on]{visibility:visible;opacity:1;transition:opacity .2s}
-#ng-open em{position:absolute;left:0;top:0;width:6px;height:6px;margin:-3px;border-radius:9px;background:#b0caff;box-shadow:0 0 7px 2px #6c84c0;opacity:0}
 #ng-open div{position:absolute;left:50%;bottom:calc(var(--ng-you-pb) + 20px);transform:translateX(-50%);display:flex;gap:9px;white-space:nowrap;font:600 13px/18px var(--bodyFont);font-variant-numeric:tabular-nums;color:#cbd4e6;opacity:0;transition:opacity .2s}#ng-open[data-count] div{opacity:1}
 #ng-open svg{display:block;width:18px;transform:rotate(-90deg);fill:none;stroke:currentColor;stroke-width:1.5;stroke-dasharray:1}#ng-open circle:first-child{opacity:.22}
 #ng-open p{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}`;
@@ -45,11 +45,11 @@ const CSS = `#ng-open{position:absolute;inset:0;z-index:4;pointer-events:none;op
 export function ngFront(app, ready) {
   if (app.__ngDestroyed || app.get("rollOnOpen", app.isTest())) return void (app._introHold = null);
   const root = document.createElement("section"), ring = '<circle cx="9" cy="9" r="8" pathLength="1"/>'; root.id = "ng-open";
-  root.innerHTML = `<style>${CSS}</style><span>${"<em></em>".repeat(12)}</span><div><i aria-hidden="true"><svg viewBox="0 0 18 18">${ring + ring}</svg></i><b aria-hidden="true">-</b><p role="status"></p></div>`;
-  const [pool, fill, count, word] = ["span", "i", "b", "p"].map((q) => root.querySelector(q));
+  root.innerHTML = `<style>${CSS}</style><div><i aria-hidden="true"><svg viewBox="0 0 18 18">${ring + ring}</svg></i><b aria-hidden="true">-</b><p role="status"></p></div>`;
+  const [fill, count, word] = ["i", "b", "p"].map((q) => root.querySelector(q));
   // `here` the opening belongs to the page's entry, `on` it is on the screen (not beside a practice's card); `stood` since when the map stands, by the app's clock;
   // `due` the clock has run out; `seen` the window and the camera at rest; `down` a press is on the page, `way` where it or a key stopped the map on its way there
-  let here, on, stood, due, seen, down, way, href, was, twin, timer, next = 0, lit = 0;
+  let here, on, stood, due, seen, down, way, href, was, twin, timer;
 
   // ───── the clock ─────
   const clock = fill.querySelector("circle:last-child").animate({ strokeDashoffset: [0, -1] }, { duration: SECONDS * 1000, fill: "both" });
@@ -69,7 +69,7 @@ export function ngFront(app, ready) {
   for (const e of ["pointerup", "pointercancel"]) app._on(window, e, () => { down = false; if (way) app.requestFrame("camera"); }, { capture: true, passive: true });
   app._on(document, "visibilitychange", run);
   // an app that is taken down under a running clock (a sign-out in another tab) leaves nothing that could end the clock of the next one's opening
-  app._life.signal.addEventListener("abort", () => { here = on = due = 0; clearTimeout(timer); root.getAnimations({ subtree: true }).forEach((a) => a.cancel()); });
+  app._life.signal.addEventListener("abort", () => { here = on = due = 0; clearTimeout(timer); clock.cancel(); });
 
   // ───── the map at rest ─────
   const size = () => app.W + "," + app.H, still = () => Math.abs(app.cam.vw - seen[1]) + Math.abs(app.cam.cx - seen[2]) < 2, left = () => app._paneLayout(true).left;
@@ -89,7 +89,7 @@ export function ngFront(app, ready) {
     if (twin && history.state?.ngMap === true) history.back();   // (from one front page onto the same one, below: one step for the player)
   };
   // AN ACT ENDS THE COUNT, NOT THE MAP'S WAY TO ITS REST. A key or a press stops a pull-back where it is (`_pullStop`), so that a dot holds still under the
-  // finger; here that left the map small for good, with no lights, whenever the act came in its first seconds. So it goes on (`look`): at once after a key,
+  // finger; here that left the map small for good whenever the act came in its first seconds. So it goes on (`look`): at once after a key,
   // as the press is lifted after a press, and not at all where the hand has moved the map, or opened a page. THE CAMERA ALONE GOES ON: a whole `_pullBack`
   // is a close, with its step of the history where there is one to take. (That step shut the drawer the press had just opened, until the sidebar kept the mark of
   // the second entry, `_exitStudyTo`: it no longer does, and no test holds this; the camera alone is the smaller act all the same)
@@ -137,12 +137,12 @@ export function ngFront(app, ready) {
     if (on) look(); else end();
   };
   const say = (el, text) => { if (el.firstChild.data !== text) el.firstChild.data = text; };   // (the text node's own data: anything else wakes the map, app.src.jsx `_mo`)
-  /** WHAT IS TRUE NOW, read with every frame the app draws, at every press, and by a timer only while the clock or the lights run: a page at rest asks
+  /** WHAT IS TRUE NOW, read with every frame the app draws, at every press, and by a timer only while the clock runs: a page at rest asks
    *  for nothing, and its map sleeps as any bare map does. */
   const look = () => {
     clearTimeout(timer);
     if (!here) return;
-    const t = app.now; let lights;
+    const t = app.now;
     if (stood != null) {
       const mine = card(), s = app._session;
       if (!app._roam || !mine && location.pathname !== "/") return show(false);
@@ -157,22 +157,10 @@ export function ngFront(app, ready) {
       if (t - stood > 1.3 || app.curriculum && app.startFrom() !== "weak") { ready?.(); ready = null; if (due) return roll(); }
       if (app.deckOpen || app.modalRef.current?.style.display === "flex") end();
       if (still() && size() !== seen[0]) rest(true);   // the window turned or resized, and no hand has moved the map
-      // THE LIGHTS run for thirty seconds from the last touch (`_touchT`, the app's own) or the opening's first picture, and the last ones run out
-      lights = !(pool.hidden = !still() || app._reducedMotion()) && t - Math.max(stood, app._touchT || 0) < 30;
-      if (lights && t > next) { next = t + 0.7; light(); }
     }
     // (the next look as the next second begins, so that the number keeps step with the ring)
     if (!over) { run(); say(count, "Rolling in " + (Math.ceil(SECONDS - clock.currentTime / 1000) || 1)); }
-    if (!over || ready || lights) timer = setTimeout(look, over ? 240 : Math.min(240, 1001 - clock.currentTime % 1000));
-  };
-  // SMALL LIGHTS, one after another, while the map stands where it rests: from a place over one of its moves to where that move leads. Twelve dots, three
-  // to a light, moved by the browser: the map sleeps under them, and nothing is painted here. Drawn by itself, no part of a replay, so not through `rng`.
-  const any = (list) => list[Math.random() * list.length | 0], onward = (i) => any((app.adj[i] || []).filter((k) => app.rsAllowsIdx(k) && app._way(i, k) > 0));
-  const light = () => {
-    const { W, H, cam } = app, k = W / cam.vw, a = any(app.nodes.filter((n) => n.ty === "positions" && app.rsAllowsIdx(n.idx))).idx, b = onward(a), c = onward(b);
-    if (c == null) return;
-    const transform = [a, b, c, c].map((i, z) => { const p = app.pairMid(app.nodes[i]); return `translate(${(p.x - cam.cx) * k + W / 2}px,${(p.y - cam.cy) * k + H / 2}px)scale(${z > 2 ? 4 : 1})`; });
-    for (const i of [1, 2, 3]) pool.children[lit++ % 12].animate({ transform, opacity: [0, 1 / i, 1 / i, 0] }, { duration: 2400, delay: i * 60 });
+    if (!over || ready) timer = setTimeout(look, over ? 240 : Math.min(240, 1001 - clock.currentTime % 1000));
   };
 
   app.wrapRef.current.append(root);

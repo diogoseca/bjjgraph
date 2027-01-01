@@ -57,8 +57,8 @@ const LOG = () => {
   const w = window as W, L: W[] = (w.__open = []), t0 = performance.now()
   let u = 0.37
   Math.random = () => (u = (u * 9301 + 0.49297) % 1)
-  // THE SAME PLACE ON EVERY RUN, by the app's own rig: Back Control, bottom. The stream above gave it until v1.440.0, but the small lights of the resting
-  // map draw from it too, and how many run before the roll is the clock's. (SOON's measure is the old overview's width: where a place is framed widest,
+  // THE SAME PLACE ON EVERY RUN, by the app's own rig: Back Control, bottom. The stream above gave it until v1.440.0; then the small lights of the
+  // resting map drew from it too, as many as the clock had time for. They are gone (v1.440.1), and the place stays named, so that nothing else can move it. (SOON's measure is the old overview's width: where a place is framed widest,
   // Half Guard or Side Control on a computer, it reads 0.49 to 0.53 with the same two thirds of the flight to come.)
   w.__NEURAL_RIG = { "start-pos": [0.029185], role: [0.946454] }
   const said: W[] = [], P = CanvasRenderingContext2D.prototype as W, orig = P.fillText

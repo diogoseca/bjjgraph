@@ -648,7 +648,7 @@ Without that file a node parks at ~44% of a desktop's width; on a phone the **or
 **Until the app draws, a page shows its map's outline** (`opening.inline.ts`, `_mapOutline`): dots as in the first
 frame; words: only reduced motion, high contrast.
 **A covered map is not drawn** (`_mapCovered`: a box over the page, no open panel); all else runs.
-**The front page waits** (`opening.src.js`): "/" shows the whole map at rest under small lights; once it stands, a ring
+**The front page waits** (`opening.src.js`): "/" shows the whole map, standing still; once it has come, a ring
 and "Rolling in 5" run out in five seconds and the first roll starts. Any act ends the count for good; a dot opens its page; every way back, a practice's too, leads here. Hidden, it stands. No file in 1.5 s: the
 roll starts by itself, as with "Start rolling when I open the app" (Settings, `rollOnOpen`; on in test mode).
 `neural_opening_shown` once a visit; `neural_roll_started` has `by`: `clock`, `auto`. Pinned by
