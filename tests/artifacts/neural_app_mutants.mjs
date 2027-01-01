@@ -1732,8 +1732,8 @@ export const controls = [
   ['opening-flight-from-the-middle', 'front-page-waits.spec.ts', '1440x900 START:',
     [['{by:"clock",x:e+(t.camTarget._paneFraction||0)*o,y:n}', '{by:"clock"}']], 'FLIGHT: no jump', null, 'opening.js'],
   // ...and the front page after every way back, and what a page at rest asks for
-  ['opening-reader-keeps-the-clock', 'front-page-waits.spec.ts', 'WAY BACK 390x631 a search, Back:',
-    [['H=()=>{t._dropReading(),t._readerIntent=t._refPage=!1,t._reader?.leaveReading()}', 'H=()=>{t._refPage=!1}']], 'THE PRESS: its page comes, with its moves', null, 'opening.js'],
+  ['opening-reader-keeps-the-clock', 'front-page-waits.spec.ts', 'A PAGE ASKED FOR AND NOT YET THERE as the count runs out',
+    [['H=()=>{t._dropReading(),t._readerIntent=t._refPage=!1,t._reader?.leaveReading()}', 'H=()=>{t._refPage=!1}']], 'the hand comes', null, 'opening.js'],
   ['opening-framed-as-a-page-of-ideas', 'front-page-waits.spec.ts', 'WAY BACK 390x631 a dot, Back:',
     [['t._readerIntent=t._refPage=!1', 't._readerIntent=!1']], 'framed as a place, not as a page of ideas', null, 'opening.js'],
   ['opening-practice-keeps-the-front-page', 'front-page-waits.spec.ts', 'WAY BACK 390x631 a practice, Esc:',
