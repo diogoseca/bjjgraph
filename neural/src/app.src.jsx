@@ -611,7 +611,7 @@ class Component extends DCLogic {
   acctChipRef = React.createRef();
   acctCtaRef = React.createRef();
   goalSlabRef = React.createRef();   // the drawer foot's goal slab (v1.401.0): `[data-goal-slab]`, the old Master the game row's handles
-  mapYouRef = React.createRef();     // the map's bottom-left player and play (v1.401.0): `[data-map-you]`, the index's `[data-map-foot]`
+  mapYouRef = React.createRef();     // the map's bottom-left player (v1.401.0): `[data-map-you]`, the index's `[data-map-foot]`
   modalRef = React.createRef();
   modalCardRef = React.createRef();
   // the merged learning pane IS the drill pane — explorerRef stays as an alias so every
@@ -679,7 +679,7 @@ class Component extends DCLogic {
       accountRef: this.accountRef, acctChipRef: this.acctChipRef, acctCtaRef: this.acctCtaRef, ghChipRef: this.ghChipRef,
       openYou: (e) => this._footPress(e, "account"), openCog: (e) => this._footPress(e), openLast: (e) => this._lastPress(e),
       goalSlabRef: this.goalSlabRef, openGoal: () => this._goalPress(),
-      mapYouRef: this.mapYouRef, mapPlay: () => this._mapPlay(), mapPlayer: () => this._mapPlayer(),
+      mapYouRef: this.mapYouRef, mapPlayer: () => this._mapPlayer(),
       modalRef: this.modalRef, modalCardRef: this.modalCardRef,
       explorerListRef: this.explorerListRef, explorerSearchRef: this.explorerSearchRef, explorerSearchWrapRef: this.explorerSearchWrapRef, explorerToolsRef: this.explorerToolsRef, dossierRef: this.dossierRef,  viewToggleRef: this.viewToggleRef,
       toggleExplorer: () => this.toggleExplorer(), openSearchPane: () => this.openSearchPane("icon"),
@@ -1557,7 +1557,7 @@ class Component extends DCLogic {
     // Listeners above survive the move; a list's menu portals the same way when opened (the badge's menu did, until v1.409.0).
     if (this.modalRef.current && this.__ngRoot && this.modalRef.current.parentElement !== this.__ngRoot) this.__ngRoot.appendChild(this.modalRef.current);
     // The drawer button and the search icon beside it (v1.254.0): a press must not reach attachInput's capture on the wrap (§6.1).
-    // The map's player and play (v1.401.0) are the same kind of control, so they take the same guard.
+    // The map's player (v1.401.0) is the same kind of control, so it takes the same guard.
     this._paintYou();
     // THE BELT DRAWN COMES AT THE FIRST PRESS OR KEY TOO (v1.401.0), if the first hand has not brought it (`_ensureBeltArt`): a
     // visit that holds the board or reads, or that left the roll before its hand, still sees its belt once it touches anything
@@ -1927,7 +1927,7 @@ class Component extends DCLogic {
     // THE INTRODUCTION (v1.430.0): asked for beside the graph, so that a newcomer's first landing on the front page is the story's own
     // place. `_introHold` is asked by updateCamera when it is ready to choose that place. For this file the opening waits no longer than it
     // may take by itself, and the visit then has none; `ngFront` lays its own over it, with its own limit, and lets go.
-    // EVERYBODY ELSE MEETS THE MAP AT REST, and a button that fills in eight seconds (v1.437.0, opening.src.js): the same request, the same limit, so a
+    // EVERYBODY ELSE MEETS THE MAP AT REST, and five seconds counted down before the roll (v1.437.0, opening.src.js): the same request, the same limit, so a
     // file that does not come leaves the roll that starts by itself, as before. "Start rolling when I open the app" (Settings, Rolling) asks for
     // neither; in test mode it stands on by default, so a journey that boots there has its roll at once.
     const story = ngIntroWanted(this);
@@ -10401,14 +10401,6 @@ class Component extends DCLogic {
   }
   /** the map's player: a press opens the drawer, on its list, as the drawer button does */
   _mapPlayer() { if (!this.deckShown) this.toggleExplorer(); }
-  /** the map's play: Master the game, as the slab opens it (a session already under way is shown again) */
-  _mapPlay() {
-    // (before the map's data its press is remembered, as the drawer's and the search's are: EARLY1, `openPane`. Until v1.437.0 it opened the drawer
-    // at once, and `ingest` then took the drawer for shut while it stood there: Esc did nothing, and nothing led on)
-    if (!Array.isArray(this.nodes)) return this._setEarlyOpen({ call: "play" });
-    if (this._session?.practice && !this.deckShown) { this.deckReady = true; this.deckOpen = true; this.applyDeckVisibility(); }
-    this.openPlanSession("due", undefined, "map");
-  }
   /**
    * THE BELT DRAWN AND THE SLAB'S PACE, AFTER THE FIRST HAND (v1.401.0, the owner's U264 a: the boot payload trimmed to fit
    * under his 400,000 B line). belt-art.src.js is a deferred module (`app/belt-art.js`), never on the boot path (the first-hand
@@ -10485,8 +10477,8 @@ class Component extends DCLogic {
       const cs = getComputedStyle(node);
       // A SURFACE THAT IS ARRIVING TAKES THE CORNER FROM ITS FIRST FRAME (SIDE2, v1.409.0): an entry that starts at opacity 0
       // (`ngCardInX`: the film's bar, put back on the map when a phone's drawer shuts) reads "0" in the frame that docks it, and
-      // was let through as absent, so the player stood under the bar until a later frame (at 390x631 the bar's foot meets his
-      // box since he rose with the sidebar's foot; history-replay.spec.ts, "the page closed (631)"). A FINITE animation running
+      // was let through as absent, so the player stood under the bar until a later frame (at 390x631, while a small play stood
+      // over him: until v1.440.0; history-replay.spec.ts). A FINITE animation running
       // is an arrival; a surface faded out has none left running, and an endless one (a pulse) is not an entry.
       const arriving = () => node.getAnimations().some((a) => a.playState === "running" && Number.isFinite(a.effect?.getComputedTiming?.().endTime));
       return cs.visibility !== "hidden" && cs.display !== "none" && (cs.opacity !== "0" || arriving());
@@ -11280,7 +11272,6 @@ class Component extends DCLogic {
     if (p.page !== location.pathname || (this.deckShown && p.call !== "search")) return;
     if (p.call === "search") this.openSearchPane(p.via);
     else if (p.call === "logo") this.toggleExplorer();
-    else if (p.call === "play") this._mapPlay();
     else this.openPane(p.view);
   }
   // AN EMPTY QUERY ON A REFERENCE PAGE SHOWS THAT PAGE'S ENTRY, HOWEVER IT BECAME EMPTY (REFSEARCH-R1, the orchestrator's
@@ -11302,8 +11293,8 @@ class Component extends DCLogic {
   // back: a press that seems dead invites the second press that takes it back (the reader of #432, its note)
   _setEarlyOpen(p) {
     this._earlyOpen = p ? { ...p, page: location.pathname } : null;
-    for (const el of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search,.ng-mapyou-play") || []) {
-      if (p && el.classList.contains({ search: "ng-search", play: "ng-mapyou-play" }[p.call] || "ng-logo")) el.setAttribute("aria-busy", "true");
+    for (const el of this.wrapRef.current?.querySelectorAll(".ng-logo,.ng-search") || []) {
+      if (p && el.classList.contains(p.call === "search" ? "ng-search" : "ng-logo")) el.setAttribute("aria-busy", "true");
       else el.removeAttribute("aria-busy");
     }
   }
@@ -22435,7 +22426,7 @@ class Component extends DCLogic {
     const kept = !!keepShownSession && this._studyShown();   // EARLY1; the quiz in the open drawer too (v1.425.4)
     if (!kept) this._cancelCheckpoint(); // and never a stale checkpoint quiz
     this._combo = 0; this._landPending = false; this._updateComboChip(); // momentum is per-MATCH: a new roll starts cold
-    this.track("neural_roll_started", { by: opening?.by });   // (the front page's first roll: "auto", by itself; "button" or "clock", opening.src.js)
+    this.track("neural_roll_started", { by: opening?.by });   // (the front page's first roll: "auto", by itself; "clock", counted down, opening.src.js)
     // the roll that just ended becomes a PAST roll here — archive, clear, repaint (_closeRoll)
     this._closeRoll();
     this._roam = false; // any fresh roll leaves free roam

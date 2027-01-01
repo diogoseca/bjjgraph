@@ -13,7 +13,7 @@ import { journey } from "../dsl"
  *   1440x900 by mouse and 390x844 by touch: the drawer opened by the logo is drawn at once (no ancestor at opacity 0, no
  *   `data-foot-wait`); a press made at once inside its box lands in the drawer (on the drawer or a control in it), never on the
  *   map below it: the drawer stays open and the map stays where it was. Released, the drawing lands into the open drawer.
- *   AND INTO THE PRACTICE CARD (1440x900 by mouse, 390x631 by touch): the map's play opens the drawer straight on Master the
+ *   AND INTO THE PRACTICE CARD (1440x900 by mouse, 390x631 by touch): the map's player, then the goal slab, open the drawer on Master the
  *   game's card, drawn at once and up; a press made at once inside the drawer lands in it and folds no card: the card is still
  *   up, the session kept; released, the card is the one the play opened.
  * REMOVED BY THE RE-RULING (each named in the PR body with what replaced it): "the drawer is open and waiting" (now: open and
@@ -101,11 +101,14 @@ test.describe("390x844 by touch", () => {
   })
 })
 
-/** the map's play: the drawer opens straight on Master the game's card */
+/** the map's player, then today's session at the drawer's foot: the drawer stands on Master the game's card (until v1.440.0 the map's small play opened it there straight) */
 async function playIntoCard(page: Page, touch: boolean) {
-  const p = await page.evaluate(() => { const r = document.querySelector("[data-map-play]")!.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2] })
-  if (touch) await page.touchscreen.tap(p[0], p[1]); else await page.mouse.click(p[0], p[1])
-  await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a.deckShown && !!a._practiceInDrawer() }), { message: "premise: the map's play opened the drawer on the practice card", timeout: 15_000 }).toBe(true)
+  for (const sel of ["[data-map-player]", '[data-goal-slab] [data-b="due"]']) {
+    await expect(page.locator(sel), `premise: ${sel} stands there`).toBeVisible()
+    const p = await page.evaluate((s) => { const r = document.querySelector(s)!.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2] }, sel)
+    if (touch) await page.touchscreen.tap(p[0], p[1]); else await page.mouse.click(p[0], p[1])
+  }
+  await expect.poll(() => page.evaluate(() => { const a = (window as W).__neural; return !!a.deckShown && !!a._practiceInDrawer() }), { message: "premise: the drawer stands on the practice card", timeout: 15_000 }).toBe(true)
 }
 const cardUp = (page: Page) => page.evaluate(() => {
   const a = (window as W).__neural, d = document.querySelector(".ng-drill") as HTMLElement

@@ -14,7 +14,7 @@ import { journey } from "../dsl"
  *       off that build, 08f9a8d11, and this file runs green there). And with the module held, nothing it styles is ever on
  *       screen: no drawing and no tag exist, in any frame, and the moment they are put in, the sheet is already in.
  *   D2. THE DRAWER IS DRAWN AT ONCE AND NEVER UNSTYLED: with the module held, the drawer opened by every way the app has (the
- *       logo, the search, the map's player and play, "/", a touch on the logo and on the player at 390x844, a hub that opens it
+ *       logo, the search, the map's player, "/", a touch on the logo and on the player at 390x844, a hub that opens it
  *       at boot, a press made before the data and honoured at boot) is sampled on every animation frame and every DOM change
  *       from the press: shown on the press (no frame with the drawer open and not shown), its foot styled whenever it is shown,
  *       and released, the drawing lands into the open drawer. Esc shuts it, and the release does not reopen it. Landed before
@@ -179,7 +179,7 @@ test("D1: with the drawing held, nothing it styles is on screen before its sheet
 
 // ── D2 ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 // THE FOOT'S LOOK, as the sheet styles it (unstyled, each of these is the browser's default): the foot a column, the slab 44 px
-// with 12 px corners, you a 48 px flex row, the cog 34 px, the line a block. WHILE MASTER THE GAME IS OPEN (the map's play opens
+// with 12 px corners, you a 48 px flex row, the cog 34 px, the line a block. WHILE MASTER THE GAME IS OPEN (the slab opens
 // the drawer straight on the practice card) the sheet gives the slab the card's lower corners only (v1.401.0, LAB PARITY: the
 // owner's lab #38, #58, belt-art.css): that look is the sheet's too, and still not the browser's default (0px). STALE SPEC: the
 // one-look claim ran first on the build with the slab joined to the card, red at "the map's play" (radius "0px 0px 12px 12px")
@@ -241,7 +241,6 @@ test.describe("D2: the drawer opened is drawn at once, by every way it opens, th
     { how: "the logo", press: (_p, j) => j.clickByMouse(".ng-logo", "the drawer icon") },
     { how: "the search", press: (_p, j) => j.clickByMouse(".ng-search", "the search icon") },
     { how: "the map's player", press: (_p, j) => j.clickByMouse("[data-map-player]", "the player on the map") },
-    { how: "the map's play", press: (_p, j) => j.clickByMouse("[data-map-play]", "the play on the map") },
     { how: "the key /", press: async (p) => { await p.keyboard.press("/") } },
   ]
   for (const w of ways) test(w.how, async ({ page }) => {

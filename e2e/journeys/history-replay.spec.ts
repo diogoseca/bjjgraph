@@ -1139,10 +1139,14 @@ for (const [vw, vh] of [[390, 631], [390, 844]] as const) {
  * (631)"): that test pumps 1.5 s of the map's frames after the shut, and a later one reads the bar opaque, so it is blind to a
  * player left under the bar for those frames. The step below holds an entry at its start by hand, a second pin that does not
  * depend on which frame the dock lands in.
+ * v1.440.0: the small play that stood over the player went, his box ends 51 px lower, and the docked bar ends above it at 390x631, 390x844, 390x560
+ * and 320x568: THE PLAYER STAYS, the first claim below. The rule is for whatever surface does reach him, so the second claim keeps its journey, in
+ * a corner made as tall as it was (`TALL`, a forced state; a premise reads that the two meet).
  */
+const TALL = "[data-map-you]{height:107px!important}"
 test.describe("on a phone the film's bar docks over the map's player, 390x631 by touch", () => {
   test.use({ viewport: { width: 390, height: 631 }, hasTouch: true, isMobile: true })
-  test("the player steps aside in the dock's own frame, before the map draws again", async ({ page }) => {
+  for (const tall of [false, true]) test(tall ? "the player steps aside in the dock's own frame, before the map draws again" : "the film's bar docks clear of the player, who stays and takes a press", async ({ page }) => {
     const j = journey(page)
     const past = await archivedRoll(j, page)
     await PLACES["the page closed"](j, page)
@@ -1151,15 +1155,22 @@ test.describe("on a phone the film's bar docks over the map's player, 390x631 by
     await tapOn(page, '[data-view="history"]', "Last rolls")
     await tapOn(page, `[data-replay-roll="${past.ts}"]`, "the past roll's replay control")
     await j.advance(300)
+    if (tall) await page.addStyleTag({ content: TALL })
     await tapOn(page, ".ng-explorer-close", "shut the drawer: how a phone watches the film")
     const seen = await page.evaluate(async () => {
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
       const a = (window as any).__neural, bar = document.querySelector("[data-replay-bar]") as HTMLElement, box = a.mapYouRef.current as HTMLElement
       const b = bar.getBoundingClientRect(), m = box.getBoundingClientRect()
-      return { drawer: !!a.deckShown, docked: !bar.hasAttribute("data-in-drawer") && !!bar.style.bottom, meets: b.bottom > m.top - 8 && b.left < m.right + 8, crowd: box.hasAttribute("data-crowd"), play: getComputedStyle(box.querySelector("[data-map-play]") as HTMLElement).pointerEvents }
+      return { drawer: !!a.deckShown, docked: !bar.hasAttribute("data-in-drawer") && !!bar.style.bottom, meets: b.bottom > m.top - 8 && b.left < m.right + 8, crowd: box.hasAttribute("data-crowd"), player: getComputedStyle(box.querySelector("[data-map-player]") as HTMLElement).pointerEvents }
     })
+    if (!tall) {
+      expect([seen.drawer, seen.docked], "premise: the drawer shut, the bar docked on the map").toEqual([false, true])
+      expect([seen.meets, seen.crowd, seen.player], "the bar ends above the player, who stays").toEqual([false, false, "auto"])
+      await tapOn(page, "[data-map-player]", "the player, under the running film"); await expect.poll(() => page.evaluate(() => !!(window as any).__neural.deckShown), { message: "...and his press opens the drawer" }).toBe(true)
+      return
+    }
     expect([seen.drawer, seen.docked, seen.meets], "premise: the drawer shut, the bar docked on the map and meeting the player's box").toEqual([false, true, true])
-    expect([seen.crowd, seen.play], "in the dock's own frame: the player stepped aside and his play takes no press").toEqual([true, "none"])
+    expect([seen.crowd, seen.player], "in the dock's own frame: the player stepped aside and takes no press").toEqual([true, "none"])
     // AN ARRIVAL COUNTS, HELD BY HAND: the bar caught at the first frame of its entry (`ngCardInX` from opacity 0, the frame the
     // probe found the map asking in, and the dock's own): the entry restarted and set to its start within one task (time does not
     // move inside a task), running at opacity 0 while the player is asked.

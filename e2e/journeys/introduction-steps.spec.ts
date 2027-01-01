@@ -9,7 +9,7 @@ import { TITLE, beginStory, storyTitle } from "../fixtures/intro-story"
  *   2  a step that waits for the player claims no time: its mark breathes, there is no Next, and what one can press is what moves
  *   3  Next goes on at once, stands in one place, and nothing else moves when it comes   4  one press is one step   5  a page in the background: all of it stands still
  *   6  with less motion nothing breathes, and the marks fill all the same   7  what is read out
- *   8  a tap on Next right after a flick of the map goes on too, though the browser sends no click for it (front-page-waits.spec.ts, FLICK)
+ *   8  a tap on Next right after a flick of the map goes on too, though the browser sends no click for it
  */
 type W = any
 type Frame = { t: number; fills: number[]; now: number; waits: boolean; title: string; going: boolean; next: number[] | null; words: number[] | null }
