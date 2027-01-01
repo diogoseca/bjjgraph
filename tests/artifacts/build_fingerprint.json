@@ -3,9 +3,9 @@
   "app_provenance": {
    "command": "npm run regenerate:neural",
    "esbuild": "0.27.0",
-   "git_head": "c3ff08ea030b2941932f18b5840d840081b09ef3",
+   "git_head": "a74122be0380bcc5bd9488505a0e0283447a78e2",
    "inputs": {
-    "tree": "0390c1e9dca30ed9cb54a38f301263c9219738b7"
+    "tree": "df0d9505e46fbbc19e688a7c696a168f2c68e321"
    },
    "package_version": "1.440.2",
    "rows_from": "neural/dist",
@@ -93,12 +93,12 @@
    },
    "static/neural/app/game-study.js": {
     "bytes": 78894,
-    "sha256": "e7f9ad5e930640aae1fc32bc238a89d570bca2d1be3a60ab6fd099889a714c0e",
+    "sha256": "79b162ff372a42c3849fccb5aa5f54101d474cd660847e87a942a041adea9299",
     "version_token": "normalised"
    },
    "static/neural/app/game-study.worker.js": {
     "bytes": 112596,
-    "sha256": "3ab6e2cf5a47a0d33d13f3d9e8b23179d365a97c736a4fb78d9018b9382d4958",
+    "sha256": "a3f58e46da7cf57b17637e36970868a403f091a7387014f15ef1e24c2036beb5",
     "version_token": "normalised"
    },
    "static/neural/app/game-worker-core-27167e522b1fc5e364cae951a2d7e1aee68312a3e02af13e8e62f9a287b1e17a.js": {
@@ -135,7 +135,7 @@
    },
    "static/neural/app/neural.js": {
     "bytes": 803510,
-    "sha256": "c03ead6b7f0bdf2961bae6321c24ae227a68f473af85f62a37f8f3acba3176aa",
+    "sha256": "be0b36bea3615d29cffec09979e0c13567eec3bc2e3fbc74059b0ed86eb8ffd8",
     "version_token": "normalised"
    },
    "static/neural/app/opening.js": {
